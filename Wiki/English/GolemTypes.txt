@@ -8,7 +8,7 @@ ENDTAGS
 
 #!Workers#
 
-#Straw golem: grows, hauls and cleans. Cheap and fragile.#
+#Straw golem: grows, hauls and cleans. Cheap and fragile. It folds its arms while dormant, and carved runes glow violet in either form.#
 @TM_StrawGolem@
 
 #Wood golem: handles animals, cooks, builds, hauls and cleans. An axe upgrade adds plant cutting.#
@@ -27,7 +27,9 @@ ENDTAGS
 
 #Stone golem: slow and tough. It smashes the ground around its target. A compactor upgrade lets it crush chunks into blocks while dormant.#
 
-#The material decides the variant. Sandstone, limestone, granite, slate and marble blocks each give their own golem. Any other stony material, such as jade, gives the plain stone golem.#
+#A stone golem with a carved rune glows violet, even while dormant. Scour away its last rune and the glow fades.#
+
+#The material decides the variant. Sandstone, limestone, granite, slate and marble each have their own color and stone texture, even while dormant. Any other stony material, such as jade, gives the plain stone golem.#
 @TM_StoneGolem@
 @TM_SandstoneGolem@
 @TM_LimestoneGolem@
