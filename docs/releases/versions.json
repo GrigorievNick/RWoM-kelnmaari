@@ -6,7 +6,7 @@
       "id": "content",
       "packageId": "Torann.ARimworldOfMagic",
       "about": "About/About.xml",
-      "version": "1.7.2.126"
+      "version": "1.7.2.127"
     },
     {
       "id": "core",
@@ -18,7 +18,7 @@
       "id": "integrations",
       "packageId": "huginn.rwom.integrations",
       "about": "TorannMagic.Integrations/About/About.xml",
-      "version": "1.7.2.46"
+      "version": "1.7.2.47"
     }
   ],
   "history": [
@@ -1456,6 +1456,22 @@
         "integrations"
       ],
       "note": "Add [FSF] Complex Jobs compatibility (ComplexJobsCompat): grant Silk Golems FSFNurse (no tending/surgery) so they feed incapacitated prisoners and patients."
+    },
+    {
+      "date": "2026-12-27",
+      "version": "1.7.2.127",
+      "components": [
+        "content"
+      ],
+      "note": "Golem ability work types, vanilla work coverage, and Complex Jobs work-type mapping/rules (PR #49-#51 + post-merge polish, 9-lang parity, perf memo); add hidden Aether conduits (Industrial/Medieval/Neolithic at 2x cost, transparent atlas) and isolate conduit linkType from electric power lines (Basic); fix Odyssey TM_MagicalGravEngine footprint outline, X/500 counter, and PlaceWorker_InRangeOfGravEngine for magical extenders & shared facilities; fix Spirit Rebirth blocked by transient ambient Aether flow hediffs; add public MentorInitiation API for Arcane Academy."
+    },
+    {
+      "date": "2026-12-27",
+      "version": "1.7.2.47",
+      "components": [
+        "integrations"
+      ],
+      "note": "Add optional Immersive Farming (explo.agriculture) CropProfileDefs for all 4 base RWoM ground crops (Pomanasyrrium, Paracyte, Tree of Knowledge, Frost Tree of Knowledge)."
     }
   ]
 }
