@@ -17,7 +17,8 @@ namespace TorannMagic.ClassProgression
         private static readonly HashSet<string> PhysicalDefs = new HashSet<string> {
             "BloodLoss", "Anesthetic", "FoodPoisoning", "ToxicBuildup", "DrugOverdose",
             "Malnutrition", "Heatstroke", "Hypothermia", "BadBack", "Frail", "Cataract",
-            "Asthma", "Carcinoma", "Cirrhosis", "Alzheimers", "Dementia"
+            "Asthma", "Carcinoma", "Cirrhosis", "Alzheimers", "Dementia",
+            "TM_AetherOverloadHD", "TM_AetherSilenceHD", "TM_AetherNecroticChillHD", "TM_AetherAnimaGraceHD"
         };
         private static readonly HashSet<string> PhysicalComps = new HashSet<string> {
             "Verse.HediffComp_TendDuration", "Verse.HediffComp_GetsPermanent",
@@ -130,6 +131,14 @@ namespace TorannMagic.ClassProgression
             if (effect.def == TorannMagicDefOf.TM_LichHD && SpiritNecromancyRenunciation.Required(effect.pawn))
                 return effect.GetType() == typeof(HediffWithComps) && ((HediffWithComps)effect).comps?.All(c =>
                     c is HediffComp_Lich || c is HediffComp_SeverityPerDay) == true;
+            // Ambient Aether Flow readout is a transient, recomputed environmental effect with no identity or links.
+            if (effect.def.defName == "TM_AmbientAetherInfluenceHD")
+                return effect.GetType() == typeof(AetherFlow.Hediff_AmbientAether)
+                    && effect.def.hediffClass == typeof(AetherFlow.Hediff_AmbientAether)
+                    && ReferenceEquals(DefDatabase<HediffDef>.GetNamedSilentFail(effect.def.defName), effect.def)
+                    && effect.Part == null && effect.def.lethalSeverity <= 0f
+                    && (effect.def.comps == null || effect.def.comps.Count == 0)
+                    && (((HediffWithComps)effect).comps == null || ((HediffWithComps)effect).comps.Count == 0);
             var type = effect.GetType();
             bool structural = type == typeof(Hediff_Injury) || type == typeof(Hediff_MissingPart)
                 || ((type == typeof(Hediff_AddedPart) || type == typeof(Hediff_Implant))

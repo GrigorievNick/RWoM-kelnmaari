@@ -27,7 +27,47 @@ internal static class SpiritRebirthHealthPlanTests
         yield return new("SpiritRebirthHealthPlan.UnsupportedLinkLeavesOriginalGraph", Unsupported);
         yield return new("SpiritRebirthHealthPlan.NativePhysicalRemovalKeepsExactClassMarker", PhysicalRemoval);
         yield return new("SpiritRebirthHealthPlan.StaleSnapshotCannotApply", Stale);
+        yield return new("SpiritRebirthHealthPlan.AmbientAetherHediffsRemovedSafely", AmbientAetherHediffs);
         yield return new("SpiritRebirthHealthPlan.UnknownCompAndIdentityImplantRejected", UnsafePhysical);
+    }
+
+    static void AmbientAetherHediffs(RuntimeFixture r)
+    {
+        using var f = new SpiritRebirthStateTests.Fixture(r); Dead(f.Original);
+        using var defs = new HealthDefinitions();
+        using var capacities = (IDisposable)Activator.CreateInstance(typeof(SpiritNativeResurrectionTests)
+            .GetNestedType("CapacityDefinitions", BindingFlags.NonPublic)!, true)!;
+        var world = (RimWorld.Planet.World)RuntimeHelpers.GetUninitializedObject(typeof(RimWorld.Planet.World));
+        world.factionManager = new FactionManager();
+        Set(Current.Game, "worldInt", world); Set(Current.Game, "tickManager", new TickManager());
+        var part = Part();
+        part.def.hitPoints = 100; part.coverage = 1f;
+        f.Original.def.race.body = new BodyDef { defName = "SpiritAmbientFixtureBody", corePart = part };
+        f.Original.def.race.body.ResolveReferences();
+        var ambientDef = new HediffDef { defName = "TM_AmbientAetherInfluenceHD", hediffClass = typeof(TorannMagic.AetherFlow.Hediff_AmbientAether) };
+        var overloadDef = new HediffDef { defName = "TM_AetherOverloadHD", hediffClass = typeof(HediffWithComps), comps = [new HediffCompProperties { compClass = typeof(HediffComp_SeverityPerDay) }] };
+        var silenceDef = new HediffDef { defName = "TM_AetherSilenceHD", hediffClass = typeof(HediffWithComps), comps = [new HediffCompProperties { compClass = typeof(HediffComp_SeverityPerDay) }] };
+        var chillDef = new HediffDef { defName = "TM_AetherNecroticChillHD", hediffClass = typeof(HediffWithComps), comps = [new HediffCompProperties { compClass = typeof(HediffComp_SeverityPerDay) }] };
+        var graceDef = new HediffDef { defName = "TM_AetherAnimaGraceHD", hediffClass = typeof(HediffWithComps), comps = [new HediffCompProperties { compClass = typeof(HediffComp_SeverityPerDay) }] };
+        foreach (var d in new[] { ambientDef, overloadDef, silenceDef, chillDef, graceDef }) DefDatabase<HediffDef>.Add(d);
+
+        var ambient = new TorannMagic.AetherFlow.Hediff_AmbientAether { def = ambientDef, pawn = f.Original };
+        var overload = new HediffWithComps { def = overloadDef, pawn = f.Original, comps = [new HediffComp_SeverityPerDay()] };
+        var silence = new HediffWithComps { def = silenceDef, pawn = f.Original, comps = [new HediffComp_SeverityPerDay()] };
+        var chill = new HediffWithComps { def = chillDef, pawn = f.Original, comps = [new HediffComp_SeverityPerDay()] };
+        var grace = new HediffWithComps { def = graceDef, pawn = f.Original, comps = [new HediffComp_SeverityPerDay()] };
+        f.Original.health.hediffSet.hediffs.AddRange([ambient, overload, silence, chill, grace]);
+
+        Check.Equal(true, Prepare(f.Original, out var plan, out var unsupported), $"transient aether hediffs allowed (unsupported={unsupported?.def?.defName})");
+        Check.Equal(true, Apply(plan!), "transient aether hediffs cleanly removed on spirit rebirth");
+        SameGraph(f.Original, [], "all transient aether hediffs removed");
+
+        // Spoofed/extra comp on TM_AmbientAetherInfluenceHD must still be rejected.
+        var badDef = new HediffDef { defName = "TM_AmbientAetherInfluenceHD", hediffClass = typeof(TorannMagic.AetherFlow.Hediff_AmbientAether), comps = [new HediffCompProperties { compClass = typeof(HediffComp_SeverityPerDay) }] };
+        DefDatabase<HediffDef>.Clear();
+        DefDatabase<HediffDef>.Add(badDef);
+        f.Original.health.hediffSet.hediffs.Add(new TorannMagic.AetherFlow.Hediff_AmbientAether { def = badDef, pawn = f.Original });
+        Check.Equal(false, Prepare(f.Original, out _, out _), "ambient hediff with unexpected comp rejected");
     }
 
     static void ApothecaryStock(RuntimeFixture r)
