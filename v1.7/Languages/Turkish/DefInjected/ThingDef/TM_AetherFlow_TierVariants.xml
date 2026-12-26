@@ -34,4 +34,8 @@
   <TM_NecroControlObelisk.description>Kafatası nişinde nekrotik mana kristali barındıran demir kuşaklı taş dikilitaş. Bu haritadaki bir Nekromansere bağlanır (Nekromanser başına maks. 4) ve bir Koloni Kalbinin 8,9 kare içinde olmalıdır. 2 günde 1 Nekrotik Mana Kristali tüketir (en fazla 5 alır) ve +5 güvenli kontrol yuvası ekler.
 
 Temel sınır 5 yuvadır (1,5+ boyutundaki büyük canavarlar 2 yuva kaplar). Sınırın üzerindeki her 5 yuva kişisel mana tüketimini katlar: ×2, ×2,5, ×3, ×3,5…</TM_NecroControlObelisk.description>
+  <TM_AetherConduit_Medieval_Hidden.label>gizli bakır eter borusu</TM_AetherConduit_Medieval_Hidden.label>
+  <TM_AetherConduit_Medieval_Hidden.description>Zemin ve döşemelerin derinliğine döşenmiş gizli bakır-ahşap eter borusu. Tamamen görünmez, saldırılara bağışık ve güzellik cezası yok; maliyeti iki katıdır ve inşası daha uzun sürer.</TM_AetherConduit_Medieval_Hidden.description>
+  <TM_AetherConduit_Neolithic_Hidden.label>gizli taş eter oluğu</TM_AetherConduit_Neolithic_Hidden.label>
+  <TM_AetherConduit_Neolithic_Hidden.description>Zemin ve döşemelerin altına gömülmüş gizli oymalı taş kanal. Tamamen görünmez, saldırılara bağışık ve güzellik cezası yok; maliyeti iki katıdır ve inşası daha uzun sürer.</TM_AetherConduit_Neolithic_Hidden.description>
 </LanguageData>

@@ -101,4 +101,6 @@
   <TM_ParacyteAccelerator_Medieval.description>10x10 alanda paracyte büyümesini hızlandırmak (x1.6, birikmez) için günde 2,5 Saf Mana Kristali yakan pirinç çanlı demir yetiştirme teknesi. Elektrik gerektirmez.</TM_ParacyteAccelerator_Medieval.description>
   <TM_ParacyteAccelerator_Neolithic.label>runik paracyte havzası</TM_ParacyteAccelerator_Neolithic.label>
   <TM_ParacyteAccelerator_Neolithic.description>8x8 alanda paracyte büyümesini hafifçe hızlandırmak (x1.35, birikmez) için günde 1,5 Saf Mana Kristali yakan botanik runik taş havza. Metal veya elektrik gerektirmez.</TM_ParacyteAccelerator_Neolithic.description>
+  <TM_AetherConduit_Hidden.label>gizli eter borusu</TM_AetherConduit_Hidden.label>
+  <TM_AetherConduit_Hidden.description>Vanilya gizli kablolar örnek alınarak yapılmış gizli çelik ve majisit boru hattı. Hem çıplak zeminin hem de döşemelerin altında tamamen görünmez, saldırılara karşı bağışık ve güzellik cezası yok; ancak maliyeti iki katıdır ve inşası daha uzun sürer. Boru yerleştirirken veya eter ağı yapıları seçildiğinde vurgulanır.</TM_AetherConduit_Hidden.description>
 </LanguageData>

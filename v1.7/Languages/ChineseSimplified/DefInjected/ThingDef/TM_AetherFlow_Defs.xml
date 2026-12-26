@@ -101,4 +101,6 @@
   <TM_ParacyteAccelerator_Medieval.description>上方悬有黄铜铃的铁质培育槽，每日消耗 2.5 枚纯净魔晶，使 10x10 范围内寄生魔草的生长速度提升至 x1.6（不可叠加）。无需电力。</TM_ParacyteAccelerator_Medieval.description>
   <TM_ParacyteAccelerator_Neolithic.label>符文寄生魔草石盆</TM_ParacyteAccelerator_Neolithic.label>
   <TM_ParacyteAccelerator_Neolithic.description>刻有植物魔力符文的石盆，每日消耗 1.5 枚纯净魔晶，使 8x8 范围内寄生魔草的生长速度提升至 x1.35（不可叠加）。无需金属或电力。</TM_ParacyteAccelerator_Neolithic.description>
+  <TM_AetherConduit_Hidden.label>隐藏以太管道</TM_AetherConduit_Hidden.label>
+  <TM_AetherConduit_Hidden.description>仿照原版隐藏电缆设计的隐蔽钢与魔晶管道。在裸露地面和地板下都完全不可见，免疫攻击与乱砸目标，无美观惩罚，但造价翻倍且建造更慢。放置管道或选中以太网络建筑时会高亮显示。</TM_AetherConduit_Hidden.description>
 </LanguageData>

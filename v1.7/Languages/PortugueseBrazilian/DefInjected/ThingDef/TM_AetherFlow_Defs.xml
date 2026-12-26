@@ -101,4 +101,6 @@
   <TM_ParacyteAccelerator_Medieval.description>Calha de ferro com sino de latão que consome 2,5 cristais de mana puro por dia para acelerar o paracyte (x1.6) em uma área de 10x10 (não acumulável). Não requer eletricidade.</TM_ParacyteAccelerator_Medieval.description>
   <TM_ParacyteAccelerator_Neolithic.label>bacia rúnica de paracyte</TM_ParacyteAccelerator_Neolithic.label>
   <TM_ParacyteAccelerator_Neolithic.description>Bacia de pedra esculpida com runas botânicas que consome 1,5 cristais de mana puro por dia para acelerar suavemente o paracyte (x1.35) em uma área de 8x8 (não acumulável). Não requer metal nem eletricidade.</TM_ParacyteAccelerator_Neolithic.description>
+  <TM_AetherConduit_Hidden.label>conduto de éter oculto</TM_AetherConduit_Hidden.label>
+  <TM_AetherConduit_Hidden.description>Tubulação oculta de aço e magicyte inspirada nos condutos ocultos do jogo base. Completamente invisível sob solo e pisos, imune a ataques e sem penalidade de beleza, custando o dobro dos recursos e mais tempo de construção. Destacado ao posicionar condutos ou selecionar construções da rede de éter.</TM_AetherConduit_Hidden.description>
 </LanguageData>

@@ -101,4 +101,6 @@
   <TM_ParacyteAccelerator_Medieval.description>真鍮の鐘を冠した鉄製の培養槽。1日に純粋なマナクリスタルを2.5個消費し、10x10範囲内のパラサイトの成長速度をx1.6（重複不可）にします。電力不要。</TM_ParacyteAccelerator_Medieval.description>
   <TM_ParacyteAccelerator_Neolithic.label>ルーンのパラサイト盤</TM_ParacyteAccelerator_Neolithic.label>
   <TM_ParacyteAccelerator_Neolithic.description>植物ルーンを刻んだ石盤。1日に純粋なマナクリスタルを1.5個消費し、8x8範囲内のパラサイトの成長速度をx1.35（重複不可）にします。金属も電力も不要。</TM_ParacyteAccelerator_Neolithic.description>
+  <TM_AetherConduit_Hidden.label>隠蔽エーテル導管</TM_AetherConduit_Hidden.label>
+  <TM_AetherConduit_Hidden.description>バニラの隠し導線を模した、鋼鉄とマジサイトの隠蔽パイプ。地面でも床の下でも完全に見えず、攻撃や破壊対象にならず美観ペナルティもありませんが、コストは2倍で建築に時間がかかります。導管配置時やエーテル設備選択時にハイライト表示されます。</TM_AetherConduit_Hidden.description>
 </LanguageData>

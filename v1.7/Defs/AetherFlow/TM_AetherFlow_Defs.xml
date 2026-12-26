@@ -968,6 +968,75 @@
     </placeWorkers>
   </ThingDef>
 
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AetherConduit_Hidden</defName>
+    <designatorDropdown>TM_DD_AetherConduits</designatorDropdown>
+    <label>hidden aether conduit</label>
+    <description>Concealed steel-and-magicyte pipeline modeled after vanilla hidden conduits. Completely invisible beneath both bare terrain and floors, immune to damage and trash targeting, with zero beauty penalty, at twice the resource cost and longer build time. Highlighted whenever placing conduits or selecting Aether network buildings.</description>
+    <thingClass>Building</thingClass>
+    <category>Building</category>
+    <noRightClickDraftAttack>true</noRightClickDraftAttack>
+    <graphicData>
+      <texPath>Buildings/AetherFlow/AetherConduit_Hidden_Atlas</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0,0,0,0)</color>
+      <shaderType>Transparent</shaderType>
+      <linkType>Transmitter</linkType>
+      <linkFlags>
+        <li>Custom8</li>
+      </linkFlags>
+      <damageData>
+        <rect>(0,0.35,1,0.3)</rect>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Buildings/AetherFlow/AetherConduit_Hidden_MenuIcon</uiIconPath>
+    <uiIconScale>0.85</uiIconScale>
+    <building>
+      <ai_chillDestination>false</ai_chillDestination>
+      <ai_neverTrashThis>true</ai_neverTrashThis>
+      <isTargetable>false</isTargetable>
+      <expandHomeArea>false</expandHomeArea>
+      <canBeDamagedByAttacks>false</canBeDamagedByAttacks>
+      <isInert>true</isInert>
+      <isEdifice>false</isEdifice>
+      <canLandGravshipOn>true</canLandGravshipOn>
+      <canConstructInCorner>true</canConstructInCorner>
+      <blueprintGraphicData>
+        <texPath>Buildings/AetherFlow/AetherConduit_Blueprint_Atlas</texPath>
+      </blueprintGraphicData>
+    </building>
+    <drawerType>MapMeshOnly</drawerType>
+    <altitudeLayer>BelowTerrain</altitudeLayer>
+    <passability>Standable</passability>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <resourcesFractionWhenDeconstructed>0.75</resourcesFractionWhenDeconstructed>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>180</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+    </statBases>
+    <drawStyleCategory>Conduits</drawStyleCategory>
+    <costList>
+      <Steel>4</Steel>
+      <RawMagicyte>2</RawMagicyte>
+    </costList>
+    <rotatable>false</rotatable>
+    <selectable>true</selectable>
+    <neverMultiSelect>true</neverMultiSelect>
+    <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <designationCategory>TM_RWoM</designationCategory>
+    <constructEffect>ConstructDirt</constructEffect>
+    <clearBuildingArea>false</clearBuildingArea>
+    <researchPrerequisites>
+      <li>TM_AetherEngineering</li>
+    </researchPrerequisites>
+    <placeWorkers>
+      <li>TorannMagic.AetherFlow.PlaceWorker_ShowAetherFlow</li>
+    </placeWorkers>
+  </ThingDef>
+
   <!-- #6 Pump Outlet (6:C) -->
   <ThingDef ParentName="BuildingBase">
     <defName>TM_AetherOutlet</defName>
@@ -2879,6 +2948,67 @@
     <placeWorkers><li>TorannMagic.AetherFlow.PlaceWorker_ShowAetherFlow</li></placeWorkers>
   </ThingDef>
 
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AetherConduit_Medieval_Hidden</defName>
+    <designatorDropdown>TM_DD_AetherConduits</designatorDropdown>
+    <label>hidden copper aether conduit</label>
+    <description>Concealed copper-and-timber aether pipe laid deep beneath terrain and floors. Completely invisible, immune to damage and trash targeting, with zero beauty penalty, at twice the resource cost and longer build time.</description>
+    <thingClass>Building</thingClass>
+    <category>Building</category>
+    <noRightClickDraftAttack>true</noRightClickDraftAttack>
+    <graphicData>
+      <texPath>Buildings/AetherFlow/AetherConduit_Hidden_Atlas</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0,0,0,0)</color>
+      <shaderType>Transparent</shaderType>
+      <linkType>Transmitter</linkType>
+      <linkFlags><li>Custom8</li></linkFlags>
+      <damageData><rect>(0,0.35,1,0.3)</rect></damageData>
+    </graphicData>
+    <uiIconPath>Buildings/AetherFlow/AetherConduit_Hidden_MenuIcon</uiIconPath>
+    <uiIconColor>(205, 148, 96)</uiIconColor>
+    <uiIconScale>0.85</uiIconScale>
+    <building>
+      <ai_chillDestination>false</ai_chillDestination>
+      <ai_neverTrashThis>true</ai_neverTrashThis>
+      <isTargetable>false</isTargetable>
+      <expandHomeArea>false</expandHomeArea>
+      <canBeDamagedByAttacks>false</canBeDamagedByAttacks>
+      <isInert>true</isInert>
+      <isEdifice>false</isEdifice>
+      <canLandGravshipOn>true</canLandGravshipOn>
+      <canConstructInCorner>true</canConstructInCorner>
+      <blueprintGraphicData><texPath>Buildings/AetherFlow/AetherConduit_Blueprint_Atlas</texPath></blueprintGraphicData>
+    </building>
+    <drawerType>MapMeshOnly</drawerType>
+    <altitudeLayer>BelowTerrain</altitudeLayer>
+    <passability>Standable</passability>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <resourcesFractionWhenDeconstructed>0.75</resourcesFractionWhenDeconstructed>
+    <statBases>
+      <MaxHitPoints>85</MaxHitPoints>
+      <WorkToBuild>180</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+    </statBases>
+    <drawStyleCategory>Conduits</drawStyleCategory>
+    <costList>
+      <Steel>4</Steel>
+      <WoodLog>2</WoodLog>
+      <RawMagicyte>2</RawMagicyte>
+    </costList>
+    <rotatable>false</rotatable>
+    <selectable>true</selectable>
+    <neverMultiSelect>true</neverMultiSelect>
+    <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <designationCategory>TM_RWoM</designationCategory>
+    <constructEffect>ConstructDirt</constructEffect>
+    <clearBuildingArea>false</clearBuildingArea>
+    <researchPrerequisites><li>TM_ManaStorage</li></researchPrerequisites>
+    <placeWorkers><li>TorannMagic.AetherFlow.PlaceWorker_ShowAetherFlow</li></placeWorkers>
+  </ThingDef>
+
   <!-- Neolithic Carved Stone Trough -->
   <ThingDef ParentName="BuildingBase">
     <defName>TM_AetherConduit_Neolithic</defName>
@@ -2929,6 +3059,67 @@
     <soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
     <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
     <designationCategory>TM_RWoM</designationCategory>
+    <clearBuildingArea>false</clearBuildingArea>
+    <researchPrerequisites><li>TM_ArcaneConstruction</li></researchPrerequisites>
+    <placeWorkers><li>TorannMagic.AetherFlow.PlaceWorker_ShowAetherFlow</li></placeWorkers>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AetherConduit_Neolithic_Hidden</defName>
+    <designatorDropdown>TM_DD_AetherConduits</designatorDropdown>
+    <label>hidden stone aether trough</label>
+    <description>Concealed carved stone channel buried beneath terrain and floors. Completely invisible, immune to damage and trash targeting, with zero beauty penalty, at twice the resource cost and longer build time.</description>
+    <thingClass>Building</thingClass>
+    <category>Building</category>
+    <noRightClickDraftAttack>true</noRightClickDraftAttack>
+    <graphicData>
+      <texPath>Buildings/AetherFlow/AetherConduit_Hidden_Atlas</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0,0,0,0)</color>
+      <shaderType>Transparent</shaderType>
+      <linkType>Transmitter</linkType>
+      <linkFlags><li>Custom8</li></linkFlags>
+      <damageData><rect>(0,0.35,1,0.3)</rect></damageData>
+    </graphicData>
+    <uiIconPath>Buildings/AetherFlow/AetherConduit_Hidden_MenuIcon</uiIconPath>
+    <uiIconColor>(156, 152, 140)</uiIconColor>
+    <uiIconScale>0.85</uiIconScale>
+    <building>
+      <ai_chillDestination>false</ai_chillDestination>
+      <ai_neverTrashThis>true</ai_neverTrashThis>
+      <isTargetable>false</isTargetable>
+      <expandHomeArea>false</expandHomeArea>
+      <canBeDamagedByAttacks>false</canBeDamagedByAttacks>
+      <isInert>true</isInert>
+      <isEdifice>false</isEdifice>
+      <canLandGravshipOn>true</canLandGravshipOn>
+      <canConstructInCorner>true</canConstructInCorner>
+      <blueprintGraphicData><texPath>Buildings/AetherFlow/AetherConduit_Blueprint_Atlas</texPath></blueprintGraphicData>
+    </building>
+    <drawerType>MapMeshOnly</drawerType>
+    <altitudeLayer>BelowTerrain</altitudeLayer>
+    <passability>Standable</passability>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <resourcesFractionWhenDeconstructed>0.75</resourcesFractionWhenDeconstructed>
+    <statBases>
+      <MaxHitPoints>75</MaxHitPoints>
+      <WorkToBuild>220</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>0</Beauty>
+    </statBases>
+    <drawStyleCategory>Conduits</drawStyleCategory>
+    <stuffCategories><li>Stony</li></stuffCategories>
+    <costStuffCount>4</costStuffCount>
+    <costList>
+      <RawMagicyte>2</RawMagicyte>
+    </costList>
+    <rotatable>false</rotatable>
+    <selectable>true</selectable>
+    <neverMultiSelect>true</neverMultiSelect>
+    <soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <designationCategory>TM_RWoM</designationCategory>
+    <constructEffect>ConstructDirt</constructEffect>
     <clearBuildingArea>false</clearBuildingArea>
     <researchPrerequisites><li>TM_ArcaneConstruction</li></researchPrerequisites>
     <placeWorkers><li>TorannMagic.AetherFlow.PlaceWorker_ShowAetherFlow</li></placeWorkers>

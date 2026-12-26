@@ -34,4 +34,8 @@
   <TM_NecroControlObelisk.description>Кам'яний обеліск із залізними стяжками та некрокристалом у ніші з черепом. Прив'язується до некроманта на цій мапі (макс. 4 на некроманта) у радіусі 8,9 клітини від Серця колонії. Споживає 1 некрокристал за 2 ігрові дні (вміщує до 5) і додає +5 безпечних слотів контролю нежиті.
 
 Базовий ліміт — 5 слотів (великі монстри 1,5+ займають 2 слоти). Кожні 5 слотів понад ліміт різко збільшують особисту витрату мани: ×2, ×2,5, ×3, ×3,5 і т. д.</TM_NecroControlObelisk.description>
+  <TM_AetherConduit_Medieval_Hidden.label>прихований мідний ефірний канал</TM_AetherConduit_Medieval_Hidden.label>
+  <TM_AetherConduit_Medieval_Hidden.description>Прихована мідно-дерев'яна ефірна труба, прокладена глибоко під землею та підлогою. Повністю невидима, невразлива до атак і не псує красу, але коштує вдвічі дорожче та будується довше.</TM_AetherConduit_Medieval_Hidden.description>
+  <TM_AetherConduit_Neolithic_Hidden.label>прихований кам'яний ефірний жолоб</TM_AetherConduit_Neolithic_Hidden.label>
+  <TM_AetherConduit_Neolithic_Hidden.description>Прихований різьблений кам'яний канал, закопаний під землею та підлогою. Повністю невидимий, невразливий до атак і не псує красу, але коштує вдвічі дорожче та будується довше.</TM_AetherConduit_Neolithic_Hidden.description>
 </LanguageData>

@@ -34,4 +34,8 @@
   <TM_NecroControlObelisk.description>髑髏の窪みに壊死マナクリスタルを収めた鉄帯の石柱。同一マップ上のネクロマンサーに紐付け（1人最大4基）、コロニーの心から8.9マス以内に設置します。2日に1個の壊死マナクリスタルを消費し（最大5個収納）、安全なアンデッド支配枠を+5します。
 
 基本枠は5（体格1.5+の大型モンスターは2枠）。上限を5超えるごとに個人マナ消費が×2、×2.5、×3、×3.5…と急増します。</TM_NecroControlObelisk.description>
+  <TM_AetherConduit_Medieval_Hidden.label>隠蔽銅製エーテル導管</TM_AetherConduit_Medieval_Hidden.label>
+  <TM_AetherConduit_Medieval_Hidden.description>地面や床の奥深くに敷設された隠蔽銅木エーテルパイプ。完全に見えず攻撃にも強く美観ペナルティもありませんが、コストは2倍で建築に時間がかかります。</TM_AetherConduit_Medieval_Hidden.description>
+  <TM_AetherConduit_Neolithic_Hidden.label>隠蔽石製エーテル水路</TM_AetherConduit_Neolithic_Hidden.label>
+  <TM_AetherConduit_Neolithic_Hidden.description>地面や床の奥深くに埋められた隠蔽石彫りエーテル水路。完全に見えず攻撃にも強く美観ペナルティもありませんが、コストは2倍で建築に時間がかかります。</TM_AetherConduit_Neolithic_Hidden.description>
 </LanguageData>

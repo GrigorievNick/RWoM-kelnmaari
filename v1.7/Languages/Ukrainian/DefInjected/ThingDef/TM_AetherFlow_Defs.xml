@@ -97,4 +97,6 @@
   <TM_ParacyteAccelerator_Medieval.description>Залізна баддя під латунним дзвоном: спалює 2,5 чисті манакристали на добу й прискорює ріст парациту (x1.6) у зоні 10x10 (не стакається). Не потребує електрики.</TM_ParacyteAccelerator_Medieval.description>
   <TM_ParacyteAccelerator_Neolithic.label>рунічна чаша парациту</TM_ParacyteAccelerator_Neolithic.label>
   <TM_ParacyteAccelerator_Neolithic.description>Висічена з каменю чаша з ботанічними рунами: спалює 1,5 чисті манакристали на добу й м’яко прискорює ріст парациту (x1.35) у зоні 8x8 (не стакається). Не потребує металу й електрики.</TM_ParacyteAccelerator_Neolithic.description>
+  <TM_AetherConduit_Hidden.label>прихований ефірний трубопровід</TM_AetherConduit_Hidden.label>
+  <TM_AetherConduit_Hidden.description>Прихований трубопровід зі сталі та магіциту за зразком ванільних прихованих кабелів. Повністю невидимий як під голою землею, так і під підлогою, невразливий до атак і не псує красу, але коштує вдвічі дорожче та будується довше. Підсвічується під час прокладання труб і вибору будівель ефірної мережі.</TM_AetherConduit_Hidden.description>
 </LanguageData>

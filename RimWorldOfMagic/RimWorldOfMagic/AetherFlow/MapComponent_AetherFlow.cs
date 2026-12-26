@@ -314,6 +314,16 @@ namespace TorannMagic.AetherFlow
             }
         }
 
+        public static bool IsAetherConduitDefName(string dn)
+        {
+            return dn == "TM_AetherConduit"
+                || dn == "TM_AetherConduit_Hidden"
+                || dn == "TM_AetherConduit_Medieval"
+                || dn == "TM_AetherConduit_Medieval_Hidden"
+                || dn == "TM_AetherConduit_Neolithic"
+                || dn == "TM_AetherConduit_Neolithic_Hidden";
+        }
+
         public void RegisterThing(Thing t)
         {
             if (t == null) return;
@@ -323,7 +333,7 @@ namespace TorannMagic.AetherFlow
                 arcaneDucts.Add(t);
                 MarkCellDirty(t.Position);
             }
-            if (dn == "TM_AetherConduit" || dn == "TM_AetherConduit_Medieval" || dn == "TM_AetherConduit_Neolithic")
+            if (IsAetherConduitDefName(dn))
             {
                 aetherConduits.Add(t);
                 pipeNetworksDirty = true;
@@ -387,7 +397,7 @@ namespace TorannMagic.AetherFlow
                     aetherBreezeNodes.Add(breezeNode);
 
                 if (t.def.fillPercent >= 0.2f || t is Building_Door || grate != null
-                    || dn == "TM_ArcaneDuct" || dn == "TM_AetherConduit" || dn == "TM_AetherConduit_Medieval" || dn == "TM_AetherConduit_Neolithic"
+                    || dn == "TM_ArcaneDuct" || IsAetherConduitDefName(dn)
                     || dn == "TM_AetherConductingWall" || dn == "TM_AetherBlockingWall" || dn == "TM_AetherFilteringWall"
                     || IsOdysseyShipHullWall(t.def)
                     || IsPermeableEmbrasure(t.def)
@@ -538,7 +548,7 @@ namespace TorannMagic.AetherFlow
                     for (int i = 0; i < here.Count; i++)
                     {
                         Thing t = here[i];
-                        if (t.def?.defName == "TM_AetherConduit")
+                        if (IsAetherConduitDefName(t.def?.defName))
                             net.ConduitCells.Add(cur);
 
                         if (!seenThings.Add(t)) continue;
@@ -1987,7 +1997,7 @@ namespace TorannMagic.AetherFlow
                         continue;
                     }
 
-                    if (dn == "TM_AetherConduit")
+                    if (IsAetherConduitDefName(dn))
                     {
                         hasPipeConduit = 1;
                         continue;

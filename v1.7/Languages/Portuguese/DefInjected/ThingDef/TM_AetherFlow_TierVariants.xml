@@ -34,4 +34,8 @@
   <TM_NecroControlObelisk.description>Obelisco de pedra com cintas de ferro e um cristal necrótico num nicho de caveira. Vincula-se a um Necromante neste mapa (máx. 4 por Necromante) a até 8,9 células de um Coração da Colónia. Consome 1 Cristal de Mana Necrótico a cada 2 dias (armazena até 5) e concede +5 espaços seguros.
 
 Limite base: 5 espaços (monstros 1,5+ ocupam 2). Cada 5 espaços acima do limite multiplica o consumo pessoal de mana: ×2, ×2,5, ×3, ×3,5…</TM_NecroControlObelisk.description>
+  <TM_AetherConduit_Medieval_Hidden.label>conduta de éter de cobre oculta</TM_AetherConduit_Medieval_Hidden.label>
+  <TM_AetherConduit_Medieval_Hidden.description>Tubagem oculta de cobre e madeira sob o terreno e pavimentos. Completamente invisível, imune a ataques e sem penalidade de beleza, pelo dobro do custo e maior tempo de construção.</TM_AetherConduit_Medieval_Hidden.description>
+  <TM_AetherConduit_Neolithic_Hidden.label>calha de éter de pedra oculta</TM_AetherConduit_Neolithic_Hidden.label>
+  <TM_AetherConduit_Neolithic_Hidden.description>Canal de pedra esculpida enterrado sob o terreno e pavimentos. Completamente invisível, imune a ataques e sem penalidade de beleza, pelo dobro do custo e maior tempo de construção.</TM_AetherConduit_Neolithic_Hidden.description>
 </LanguageData>

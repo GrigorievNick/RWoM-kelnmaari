@@ -34,4 +34,8 @@
   <TM_NecroControlObelisk.description>Obelisco de piedra reforzado con hierro y un cristal necrótico en un nicho con calavera. Se vincula a un Nigromante en este mapa (máx. 4 por Nigromante) a menos de 8,9 casillas de un Corazón de la Colonia. Consume 1 Cristal de Maná Necrótico cada 2 días (almacena hasta 5) y añade +5 espacios seguros.
 
 Límite base: 5 espacios (monstruos 1,5+ ocupan 2). Cada 5 espacios extra multiplica el consumo personal de maná: ×2, ×2,5, ×3, ×3,5…</TM_NecroControlObelisk.description>
+  <TM_AetherConduit_Medieval_Hidden.label>conducto de éter de cobre oculto</TM_AetherConduit_Medieval_Hidden.label>
+  <TM_AetherConduit_Medieval_Hidden.description>Tubería oculta de cobre y madera tendida bajo el terreno y el suelo. Completamente invisible, inmune a ataques y sin penalización de belleza, por el doble de coste y mayor tiempo de construcción.</TM_AetherConduit_Medieval_Hidden.description>
+  <TM_AetherConduit_Neolithic_Hidden.label>canalón de éter de piedra oculto</TM_AetherConduit_Neolithic_Hidden.label>
+  <TM_AetherConduit_Neolithic_Hidden.description>Canal de piedra tallada enterrado bajo el terreno y el suelo. Completamente invisible, inmune a ataques y sin penalización de belleza, por el doble de coste y mayor tiempo de construcción.</TM_AetherConduit_Neolithic_Hidden.description>
 </LanguageData>

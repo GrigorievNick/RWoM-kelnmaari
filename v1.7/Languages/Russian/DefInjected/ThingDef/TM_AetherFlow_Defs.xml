@@ -101,4 +101,6 @@
   <TM_ParacyteAccelerator_Medieval.description>Железная бадья под латунным колоколом: сжигает 2,5 чистых манакристалла в сутки и ускоряет рост парацита (x1.6) в области 10x10 (не стакается). Не требует электричества.</TM_ParacyteAccelerator_Medieval.description>
   <TM_ParacyteAccelerator_Neolithic.label>руническая чаша парацита</TM_ParacyteAccelerator_Neolithic.label>
   <TM_ParacyteAccelerator_Neolithic.description>Высеченная из камня чаша с ботаническими рунами: сжигает 1,5 чистых манакристалла в сутки и мягко ускоряет рост парацита (x1.35) в области 8x8 (не стакается). Не требует металла и электричества.</TM_ParacyteAccelerator_Neolithic.description>
+  <TM_AetherConduit_Hidden.label>скрытый эфирный трубопровод</TM_AetherConduit_Hidden.label>
+  <TM_AetherConduit_Hidden.description>Скрытый трубопровод из стали и магицита по образцу ванильных скрытых кабелей. Полностью невидим как под обычной землёй, так и под полом, неуязвим к атакам и не портит красоту, но стоит вдвое дороже и строится дольше. Подсвечивается при прокладке труб и выборе зданий эфирной сети.</TM_AetherConduit_Hidden.description>
 </LanguageData>

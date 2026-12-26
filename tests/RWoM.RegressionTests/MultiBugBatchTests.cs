@@ -26,6 +26,7 @@ internal static class MultiBugBatchTests
         yield return new("MultiBugBatch.UndeadAetherOptionABalanceAndSettings", UndeadAetherOptionABalance);
         yield return new("MultiBugBatch.AtlasQuestRewardsHookRimWorld17AndInjectWithoutItemReward", AtlasQuestRewardsFix);
         yield return new("MultiBugBatch.AetherConduitRendersUnderFloors", AetherConduitUnderFloors);
+        yield return new("MultiBugBatch.HiddenAetherConduitsContract", HiddenAetherConduitsContract);
         yield return new("MultiBugBatch.AlphaBooksRuinedLibraryPoolAndChances", AlphaBooksRuinedLibraryIntegration);
         yield return new("MultiBugBatch.FR1NeolithicAndMedievalAetherBuildingsAndParity", FR1TierBuildingsAndParity);
         yield return new("MultiBugBatch.StaminaRegenMultiplierArrowAndClamp", StaminaRegenMultiplierArrowAndClamp);
@@ -218,6 +219,60 @@ internal static class MultiBugBatchTests
         string? altLayer = conduitDef!.Element("altitudeLayer")?.Value;
         Check.Equal("BelowTerrain", altLayer, "TM_AetherConduit uses BelowTerrain so it renders underneath built floor plates");
         Check.Equal(true, (int)AltitudeLayer.BelowTerrain < (int)AltitudeLayer.Terrain, "BelowTerrain is strictly below Terrain (built floor plates)");
+    }
+
+    private static void HiddenAetherConduitsContract(RuntimeFixture f)
+    {
+        string xmlPath = Path.Combine(f.Repository, "v1.7/Defs/AetherFlow/TM_AetherFlow_Defs.xml");
+        var defsByName = XDocument.Load(xmlPath).Descendants("ThingDef")
+            .Where(e => e.Element("defName") != null)
+            .ToDictionary(e => e.Element("defName")!.Value, StringComparer.Ordinal);
+        string moPatch = File.ReadAllText(Path.Combine(f.Repository, "v1.7/Patches/MO_AetherFlow_Patch.xml"));
+
+        var pairs = new (string normal, string hidden)[]
+        {
+            ("TM_AetherConduit", "TM_AetherConduit_Hidden"),
+            ("TM_AetherConduit_Medieval", "TM_AetherConduit_Medieval_Hidden"),
+            ("TM_AetherConduit_Neolithic", "TM_AetherConduit_Neolithic_Hidden"),
+        };
+        foreach (var (n, h) in pairs)
+        {
+            Check.Equal(true, TorannMagic.AetherFlow.MapComponent_AetherFlow.IsAetherConduitDefName(n), $"{n} recognized as conduit");
+            Check.Equal(true, TorannMagic.AetherFlow.MapComponent_AetherFlow.IsAetherConduitDefName(h), $"{h} recognized as conduit");
+            Check.Equal(true, defsByName.TryGetValue(n, out var nDef), $"{n} exists");
+            Check.Equal(true, defsByName.TryGetValue(h, out var hDef), $"{h} exists");
+
+            // Visual hiding matches vanilla HiddenConduit + transparent atlas (works even for Stuff-made Neolithic troughs)
+            Check.Equal("Buildings/AetherFlow/AetherConduit_Hidden_Atlas", hDef!.Element("graphicData")?.Element("texPath")?.Value, $"{h} uses transparent atlas");
+            Check.Equal("(0,0,0,0)", hDef.Element("graphicData")?.Element("color")?.Value, $"{h} transparent color");
+            Check.Equal("Transparent", hDef.Element("graphicData")?.Element("shaderType")?.Value, $"{h} Transparent shader");
+            Check.Equal("BelowTerrain", hDef.Element("altitudeLayer")?.Value, $"{h} BelowTerrain");
+            Check.Equal("0", hDef.Element("statBases")?.Element("Beauty")?.Value, $"{h} zero beauty penalty");
+            Check.Equal("0", hDef.Element("statBases")?.Element("Flammability")?.Value, $"{h} non-flammable");
+            Check.Equal("true", hDef.Element("building")?.Element("ai_neverTrashThis")?.Value, $"{h} ai_neverTrashThis");
+            Check.Equal("false", hDef.Element("building")?.Element("isTargetable")?.Value, $"{h} not targetable");
+            Check.Equal("false", hDef.Element("building")?.Element("expandHomeArea")?.Value, $"{h} does not expand home area");
+            Check.Equal("false", hDef.Element("building")?.Element("canBeDamagedByAttacks")?.Value, $"{h} immune to attack damage");
+            Check.Equal("TM_DD_AetherConduits", hDef.Element("designatorDropdown")?.Value, $"{h} shares conduit dropdown");
+
+            // Exact 2x cost parity with vanilla HiddenConduit
+            var nCost = nDef!.Element("costList")?.Elements().ToDictionary(e => e.Name.LocalName, e => int.Parse(e.Value)) ?? new();
+            var hCost = hDef.Element("costList")?.Elements().ToDictionary(e => e.Name.LocalName, e => int.Parse(e.Value)) ?? new();
+            Check.Equal(nCost.Count, hCost.Count, $"{h} same costList resources");
+            foreach (var kv in nCost)
+                Check.Equal(kv.Value * 2, hCost[kv.Key], $"{h} costs 2x {kv.Key}");
+            int nStuff = int.Parse(nDef.Element("costStuffCount")?.Value ?? "0");
+            int hStuff = int.Parse(hDef.Element("costStuffCount")?.Value ?? "0");
+            Check.Equal(nStuff * 2, hStuff, $"{h} costs 2x stuff");
+
+            string icon = hDef.Element("uiIconPath")?.Value ?? "";
+            Check.Equal(true, File.Exists(Path.Combine(f.Repository, "v1.7/Textures", icon + ".png")), $"{h} icon exists ({icon}.png)");
+        }
+
+        Check.Equal(true, moPatch.Contains("defName=\"TM_AetherConduit_Medieval_Hidden\""), "MO patch covers hidden medieval conduit");
+        Check.Equal(true, moPatch.Contains("defName=\"TM_AetherConduit_Neolithic_Hidden\""), "MO patch covers hidden neolithic conduit");
+        Check.Equal(true, moPatch.Contains("<DankPyon_IronIngot>4</DankPyon_IronIngot>"), "MO patch doubles medieval hidden iron ingot cost");
+        Check.Equal(false, TorannMagic.AetherFlow.MapComponent_AetherFlow.IsAetherConduitDefName("TM_AetherPump"), "non-conduit rejected");
     }
 
     private static ThingDef MakeBookTestDef(string defName, Type thingClass, string? categoryDefName = null, string? tradeTag = null, Tradeability tradeability = Tradeability.All)

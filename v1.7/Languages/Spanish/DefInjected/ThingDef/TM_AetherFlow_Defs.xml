@@ -101,4 +101,6 @@
   <TM_ParacyteAccelerator_Medieval.description>Artesa de hierro con campana de latón que consume 2,5 cristales de maná puro al día para acelerar el crecimiento del paracyte (x1.6) en un área de 10x10 (no acumulable). No requiere electricidad.</TM_ParacyteAccelerator_Medieval.description>
   <TM_ParacyteAccelerator_Neolithic.label>cuenco rúnico de paracyte</TM_ParacyteAccelerator_Neolithic.label>
   <TM_ParacyteAccelerator_Neolithic.description>Cuenco de piedra tallado con runas botánicas que consume 1,5 cristales de maná puro al día para acelerar suavemente el paracyte (x1.35) en un área de 8x8 (no acumulable). No requiere metal ni electricidad.</TM_ParacyteAccelerator_Neolithic.description>
+  <TM_AetherConduit_Hidden.label>conducto de éter oculto</TM_AetherConduit_Hidden.label>
+  <TM_AetherConduit_Hidden.description>Tubería oculta de acero y magicyte inspirada en los conductos ocultos del juego base. Completamente invisible tanto bajo el terreno como bajo el suelo, inmune a ataques y sin penalización de belleza, pero cuesta el doble y tarda más en construirse. Se resalta al colocar conductos o seleccionar edificios de la red de éter.</TM_AetherConduit_Hidden.description>
 </LanguageData>

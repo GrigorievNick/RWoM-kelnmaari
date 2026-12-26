@@ -34,4 +34,8 @@
   <TM_NecroControlObelisk.description>镶嵌死灵魔力水晶的铁箍石碑。绑定至当前地图上的死灵法师（每名最多 4 座），需位于殖民地之心 8.9 格内。每 2 天消耗 1 颗死灵魔力水晶（最多容纳 5 颗），增加 +5 个安全亡灵控制槽位。
 
 基础控制上限为 5（体型 1.5+ 的大型怪物占 2 格）。每超出 5 格，个人魔力消耗倍增：×2、×2.5、×3、×3.5……</TM_NecroControlObelisk.description>
+  <TM_AetherConduit_Medieval_Hidden.label>隐藏铜制以太管道</TM_AetherConduit_Medieval_Hidden.label>
+  <TM_AetherConduit_Medieval_Hidden.description>深埋在地面和地板下的隐蔽铜木以太管道。完全不可见，免疫攻击且无美观惩罚，但造价翻倍且建造更慢。</TM_AetherConduit_Medieval_Hidden.description>
+  <TM_AetherConduit_Neolithic_Hidden.label>隐藏石制以太水槽</TM_AetherConduit_Neolithic_Hidden.label>
+  <TM_AetherConduit_Neolithic_Hidden.description>深埋在地面和地板下的隐蔽石雕以太渠道。完全不可见，免疫攻击且无美观惩罚，但造价翻倍且建造更慢。</TM_AetherConduit_Neolithic_Hidden.description>
 </LanguageData>

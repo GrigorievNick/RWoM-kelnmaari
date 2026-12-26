@@ -20,7 +20,9 @@
             defName="TM_AetherPump_Medieval" or
             defName="TM_AetherPump_Neolithic" or
             defName="TM_AetherConduit_Medieval" or
+            defName="TM_AetherConduit_Medieval_Hidden" or
             defName="TM_AetherConduit_Neolithic" or
+            defName="TM_AetherConduit_Neolithic_Hidden" or
             defName="TM_AetherOutlet_Medieval" or
             defName="TM_AetherOutlet_Neolithic" or
             defName="TM_AetherAstrolabe_Medieval" or
@@ -38,7 +40,9 @@
             defName="TM_AetherPump_Medieval" or
             defName="TM_AetherPump_Neolithic" or
             defName="TM_AetherConduit_Medieval" or
+            defName="TM_AetherConduit_Medieval_Hidden" or
             defName="TM_AetherConduit_Neolithic" or
+            defName="TM_AetherConduit_Neolithic_Hidden" or
             defName="TM_AetherOutlet_Medieval" or
             defName="TM_AetherOutlet_Neolithic" or
             defName="TM_AetherAstrolabe_Medieval" or
@@ -75,6 +79,12 @@
           <xpath>Defs/ThingDef[defName="TM_AetherConduit_Medieval"]/costList/Steel</xpath>
           <value>
             <DankPyon_IronIngot>2</DankPyon_IronIngot>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="TM_AetherConduit_Medieval_Hidden"]/costList/Steel</xpath>
+          <value>
+            <DankPyon_IronIngot>4</DankPyon_IronIngot>
           </value>
         </li>
         <li Class="PatchOperationReplace">
@@ -119,6 +129,7 @@
           <xpath>Defs/ThingDef[
             defName="TM_AetherPump_Medieval" or
             defName="TM_AetherConduit_Medieval" or
+            defName="TM_AetherConduit_Medieval_Hidden" or
             defName="TM_AetherOutlet_Medieval" or
             defName="TM_AetherFieldSuppressor_Medieval"
           ]/researchPrerequisites</xpath>
