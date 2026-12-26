@@ -219,6 +219,7 @@ internal static class MultiBugBatchTests
         string? altLayer = conduitDef!.Element("altitudeLayer")?.Value;
         Check.Equal("BelowTerrain", altLayer, "TM_AetherConduit uses BelowTerrain so it renders underneath built floor plates");
         Check.Equal(true, (int)AltitudeLayer.BelowTerrain < (int)AltitudeLayer.Terrain, "BelowTerrain is strictly below Terrain (built floor plates)");
+        Check.Equal("Basic", conduitDef.Element("graphicData")?.Element("linkType")?.Value, "TM_AetherConduit uses Basic linkType so it never visually attaches to electric power lines");
     }
 
     private static void HiddenAetherConduitsContract(RuntimeFixture f)
@@ -239,6 +240,8 @@ internal static class MultiBugBatchTests
         {
             Check.Equal(true, TorannMagic.AetherFlow.MapComponent_AetherFlow.IsAetherConduitDefName(n), $"{n} recognized as conduit");
             Check.Equal(true, TorannMagic.AetherFlow.MapComponent_AetherFlow.IsAetherConduitDefName(h), $"{h} recognized as conduit");
+            Check.Equal("Basic", defsByName[n].Element("graphicData")?.Element("linkType")?.Value, $"{n} uses Basic linkType (no electric power link)");
+            Check.Equal("Basic", defsByName[h].Element("graphicData")?.Element("linkType")?.Value, $"{h} uses Basic linkType (no electric power link)");
             Check.Equal(true, defsByName.TryGetValue(n, out var nDef), $"{n} exists");
             Check.Equal(true, defsByName.TryGetValue(h, out var hDef), $"{h} exists");
 

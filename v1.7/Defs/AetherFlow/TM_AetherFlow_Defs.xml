@@ -916,7 +916,7 @@
     <graphicData>
       <texPath>Buildings/AetherFlow/AetherConduit_Atlas</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <linkType>Transmitter</linkType>
+      <linkType>Basic</linkType>
       <linkFlags>
         <li>Custom8</li>
       </linkFlags>
@@ -981,7 +981,7 @@
       <graphicClass>Graphic_Single</graphicClass>
       <color>(0,0,0,0)</color>
       <shaderType>Transparent</shaderType>
-      <linkType>Transmitter</linkType>
+      <linkType>Basic</linkType>
       <linkFlags>
         <li>Custom8</li>
       </linkFlags>
@@ -2905,7 +2905,7 @@
       <texPath>Buildings/AetherFlow/AetherConduit_Atlas</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <color>(205, 148, 96)</color>
-      <linkType>Transmitter</linkType>
+      <linkType>Basic</linkType>
       <linkFlags><li>Custom8</li></linkFlags>
       <damageData><rect>(0,0.35,1,0.3)</rect></damageData>
     </graphicData>
@@ -2961,7 +2961,7 @@
       <graphicClass>Graphic_Single</graphicClass>
       <color>(0,0,0,0)</color>
       <shaderType>Transparent</shaderType>
-      <linkType>Transmitter</linkType>
+      <linkType>Basic</linkType>
       <linkFlags><li>Custom8</li></linkFlags>
       <damageData><rect>(0,0.35,1,0.3)</rect></damageData>
     </graphicData>
@@ -3022,7 +3022,7 @@
       <texPath>Buildings/AetherFlow/AetherConduit_Atlas</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <color>(156, 152, 140)</color>
-      <linkType>Transmitter</linkType>
+      <linkType>Basic</linkType>
       <linkFlags><li>Custom8</li></linkFlags>
       <damageData><rect>(0,0.35,1,0.3)</rect></damageData>
     </graphicData>
@@ -3077,7 +3077,7 @@
       <graphicClass>Graphic_Single</graphicClass>
       <color>(0,0,0,0)</color>
       <shaderType>Transparent</shaderType>
-      <linkType>Transmitter</linkType>
+      <linkType>Basic</linkType>
       <linkFlags><li>Custom8</li></linkFlags>
       <damageData><rect>(0,0.35,1,0.3)</rect></damageData>
     </graphicData>
