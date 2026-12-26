@@ -243,8 +243,89 @@ internal static partial class OdysseyBeaconTests
             Check.Equal(0,MagicalThrusterFuel.Sources(thruster).Count,"foreign engine cannot use colony network");
         } finally {odyssey.SetValue(null,old);}
     }
+    static void GravcorePlacementRange()
+    {
+        var active = typeof(ModsConfig).GetField("odysseyActive", BindingFlags.Static | BindingFlags.NonPublic)!;
+        var old = active.GetValue(null); active.SetValue(null, true);
+        var oldVanillaDef = ThingDefOf.GravEngine;
+        ThingDefOf.GravEngine = (ThingDef)RuntimeHelpers.GetUninitializedObject(typeof(ThingDef));
+        ThingDefOf.GravEngine.defName = "RegressionVanillaEngine";
+        var assembly = Assembly.Load("0Harmony");
+        var ht = assembly.GetType("HarmonyLib.Harmony")!;
+        string patchId = "rwom.regression.gravcore.range." + Guid.NewGuid();
+        var harmony = Activator.CreateInstance(ht, patchId)!;
+        try {
+            var asm = typeof(MagicalThrusterFuel).Assembly;
+            foreach (var name in new[] {
+                "TorannMagic.Odyssey.MagicalGravEngineFootprintPatch",
+                "TorannMagic.Odyssey.MagicalGravEngineSubstructureCountPatch",
+                "TorannMagic.Odyssey.MagicalGravEnginePlacementRangePatch",
+                "TorannMagic.Odyssey.MagicalGravEnginePlacementGhostPatch"
+            }) {
+                var patchType = asm.GetType(name, true)!;
+                var procType = assembly.GetType("HarmonyLib.PatchClassProcessor")!;
+                var proc = Activator.CreateInstance(procType, harmony, patchType)!;
+                procType.GetMethod("Patch")!.Invoke(proc, null);
+            }
+
+            map.listerThings = new ListerThings(ListerThingsUse.Global);
+            var defs = new Dictionary<ThingDef, List<Thing>>();
+            Set(map.listerThings, "listsByDef", defs);
+
+            var magic = MagicalEngineFrom(NativeEngine(new HashSet<IntVec3>()));
+            Set(magic, "positionInt", new IntVec3(20, 0, 20));
+            Set(magic, "mapIndexOrState", (sbyte)0);
+
+            var vanilla = NativeEngine(new HashSet<IntVec3>());
+            Set(vanilla, "positionInt", new IntVec3(80, 0, 80));
+            Set(vanilla, "mapIndexOrState", (sbyte)0);
+            defs[ThingDefOf.GravEngine] = [vanilla];
+            Set(map.listerBuildings, "allBuildingsColonist", new List<Building> { magic, vanilla });
+
+            var worker = new PlaceWorker_InRangeOfGravEngine();
+
+            var magicExtDef = (ThingDef)RuntimeHelpers.GetUninitializedObject(typeof(ThingDef));
+            magicExtDef.defName = "TM_MagicalGravExtender";
+            magicExtDef.comps = [new CompProperties_GravshipFacility {
+                maxDistance = 18.9f,
+                statOffsets = [new StatModifier { stat = StatDefOf.SubstructureSupport, value = 250f }]
+            }];
+            Check.Equal(true, worker.AllowsPlacing(magicExtDef, new IntVec3(25, 0, 20), Rot4.North, map).Accepted,
+                "magical extender allowed in range of magical grav engine");
+            Check.Equal(false, worker.AllowsPlacing(magicExtDef, new IntVec3(82, 0, 80), Rot4.North, map).Accepted,
+                "magical extender rejected near vanilla grav engine only");
+            Check.Equal(false, worker.AllowsPlacing(magicExtDef, new IntVec3(50, 0, 50), Rot4.North, map).Accepted,
+                "magical extender rejected out of range");
+
+            var vanillaExtDef = (ThingDef)RuntimeHelpers.GetUninitializedObject(typeof(ThingDef));
+            vanillaExtDef.defName = "GravFieldExtender";
+            vanillaExtDef.comps = [new CompProperties_GravshipFacility {
+                maxDistance = 18.9f,
+                statOffsets = [new StatModifier { stat = StatDefOf.SubstructureSupport, value = 250f }]
+            }];
+            Check.Equal(false, worker.AllowsPlacing(vanillaExtDef, new IntVec3(25, 0, 20), Rot4.North, map).Accepted,
+                "vanilla extender rejected near magical grav engine only");
+            Check.Equal(true, worker.AllowsPlacing(vanillaExtDef, new IntVec3(82, 0, 80), Rot4.North, map).Accepted,
+                "vanilla extender allowed near vanilla grav engine");
+
+            var sharedFacDef = (ThingDef)RuntimeHelpers.GetUninitializedObject(typeof(ThingDef));
+            sharedFacDef.defName = "PilotConsole";
+            sharedFacDef.comps = [new CompProperties_GravshipFacility { maxDistance = 18.9f }];
+            Check.Equal(true, worker.AllowsPlacing(sharedFacDef, new IntVec3(25, 0, 20), Rot4.North, map).Accepted,
+                "shared facility allowed in range of magical grav engine");
+            Check.Equal(true, worker.AllowsPlacing(sharedFacDef, new IntVec3(82, 0, 80), Rot4.North, map).Accepted,
+                "shared facility allowed in range of vanilla grav engine");
+            Check.Equal(false, worker.AllowsPlacing(sharedFacDef, new IntVec3(50, 0, 50), Rot4.North, map).Accepted,
+                "shared facility rejected when out of range of all engines");
+        } finally {
+            ht.GetMethod("UnpatchAll")!.Invoke(harmony, [patchId]);
+            ThingDefOf.GravEngine = oldVanillaDef;
+            active.SetValue(null, old);
+        }
+    }
     internal static IEnumerable<TestCase> GravcoreCases()
     {
+        yield return new("Odyssey.Gravcore.PlacementRangeAndSubstructureFootprintPatches", f => Run(f, () => ThrusterEnvironment(GravcorePlacementRange)));
         yield return new("Odyssey.Gravcore.SharedCoreAndExternalFuelOwnership", f => Run(f, () => ThrusterEnvironment(GravcoreSharedFuel)));
         yield return new("Odyssey.Gravcore.NativeFootprintExclusivity", f => Run(f, () => ThrusterEnvironment(GravcoreFootprint)));
         yield return new("Odyssey.Gravcore.NativeCaptureScribeAndResources", f => OdysseyReservoirTransportTests.Transport(f, true));
