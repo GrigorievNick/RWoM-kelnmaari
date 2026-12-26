@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WoodGolem_FishingTool_Wood.label>釣り竿と網（木）</TM_WoodGolem_FishingTool_Wood.label>
+  <TM_WoodGolem_FishingTool_Wood.description>木のゴーレムの腕にルーンの釣り竿と網を取り付ける。釣りが可能になり、スキル強化で動物スキルが上昇する。別の道具を装着中は不可。木の竿：スキルボーナスなし。道具ごとに1素材を選択。</TM_WoodGolem_FishingTool_Wood.description>
+  <TM_WoodGolem_FishingTool_Wood.jobString>釣り竿と網を取り付け中（木）</TM_WoodGolem_FishingTool_Wood.jobString>
+  <TM_WoodGolem_FishingTool.label>釣り竿と網（スチール）</TM_WoodGolem_FishingTool.label>
+  <TM_WoodGolem_FishingTool.description>木のゴーレムの腕にルーンの釣り竿と網を取り付ける。釣りが可能になり、スキル強化で動物スキルが上昇する。別の道具を装着中は不可。スチールの竿：動物+2。道具ごとに1素材を選択。</TM_WoodGolem_FishingTool.description>
+  <TM_WoodGolem_FishingTool.jobString>釣り竿と網を取り付け中（スチール）</TM_WoodGolem_FishingTool.jobString>
+  <TM_Bone_FishingTool.label>釣り竿と網を結び付ける</TM_Bone_FishingTool.label>
+  <TM_Bone_FishingTool.description>骨のゴーレムの腕に釣り竿と網を結び付け、釣りを可能にする。同時に装着できる道具は1つまで。骨の竿（動物の死体1体）と布の網：スキルボーナスなし。</TM_Bone_FishingTool.description>
+  <TM_Bone_FishingTool.jobString>釣り竿と網を結び付け中</TM_Bone_FishingTool.jobString>
+</LanguageData>

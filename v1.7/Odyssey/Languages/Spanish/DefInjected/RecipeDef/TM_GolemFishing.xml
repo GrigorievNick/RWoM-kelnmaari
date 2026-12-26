@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WoodGolem_FishingTool_Wood.label>caña de pescar y red (madera)</TM_WoodGolem_FishingTool_Wood.label>
+  <TM_WoodGolem_FishingTool_Wood.description>Acopla una caña de pescar y red rúnicas al brazo del gólem de madera. Así podrá pescar; la mejora de habilidad aumenta Animales. No es posible mientras otra herramienta esté equipada. Caña de madera: sin bonificación de habilidad. Elige un material por herramienta.</TM_WoodGolem_FishingTool_Wood.description>
+  <TM_WoodGolem_FishingTool_Wood.jobString>acoplando caña de pescar y red (madera)</TM_WoodGolem_FishingTool_Wood.jobString>
+  <TM_WoodGolem_FishingTool.label>caña de pescar y red (acero)</TM_WoodGolem_FishingTool.label>
+  <TM_WoodGolem_FishingTool.description>Acopla una caña de pescar y red rúnicas al brazo del gólem de madera. Así podrá pescar; la mejora de habilidad aumenta Animales. No es posible mientras otra herramienta esté equipada. Caña de acero: +2 en Animales. Elige un material por herramienta.</TM_WoodGolem_FishingTool.description>
+  <TM_WoodGolem_FishingTool.jobString>acoplando caña de pescar y red (acero)</TM_WoodGolem_FishingTool.jobString>
+  <TM_Bone_FishingTool.label>atar caña de pescar y red</TM_Bone_FishingTool.label>
+  <TM_Bone_FishingTool.description>Ata una caña de pescar y red al brazo del gólem de hueso: podrá pescar. Solo una herramienta a la vez. Caña de hueso (un cadáver animal) y red de tela: sin bonificación de habilidad.</TM_Bone_FishingTool.description>
+  <TM_Bone_FishingTool.jobString>atando caña de pescar y red</TM_Bone_FishingTool.jobString>
+</LanguageData>

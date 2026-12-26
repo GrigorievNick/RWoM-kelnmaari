@@ -13,7 +13,7 @@
   <TM_Golem_MechaEnergyRate.description>Aumenta a velocidade de carga de energia em 20% por nível. A velocidade inicial de recarga é de 50 custos de energia por hora quando desligado da rede elétrica. A conexão com a fonte de alimentação aumenta a velocidade de recarga.</TM_Golem_MechaEnergyRate.description>
 
   <TM_Golem_MechaExtinguisher.label>extintor de incêndio</TM_Golem_MechaExtinguisher.label>
-  <TM_Golem_MechaExtinguisher.description>Adiciona a possibilidade de apagar fogos rapidamente.</TM_Golem_MechaExtinguisher.description>
+  <TM_Golem_MechaExtinguisher.description>Adiciona a possibilidade de apagar fogos rapidamente. Ativa o trabalho de combate a incêndios.</TM_Golem_MechaExtinguisher.description>
 
   <TM_Golem_MechaBallisticPlate.label>placa balística</TM_Golem_MechaBallisticPlate.label>
   <TM_Golem_MechaBallisticPlate.description>Aumenta a blindagem, mas reduz o movimento para cada nível:

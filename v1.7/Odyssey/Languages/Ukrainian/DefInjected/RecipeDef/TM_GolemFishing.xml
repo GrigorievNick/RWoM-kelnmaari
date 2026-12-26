@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WoodGolem_FishingTool_Wood.label>вудка та сітка (дерево)</TM_WoodGolem_FishingTool_Wood.label>
+  <TM_WoodGolem_FishingTool_Wood.description>Встановлює рунні вудку та рибальську сітку на руку дерев'яного голема. Він зможе ловити рибу; посилення навичок підвищує поводження з тваринами. Неможливо, доки встановлено інший інструмент. Вудка з дерева: без бонусу навички. Оберіть один матеріал для інструмента.</TM_WoodGolem_FishingTool_Wood.description>
+  <TM_WoodGolem_FishingTool_Wood.jobString>встановлення вудки та сітки (дерево)</TM_WoodGolem_FishingTool_Wood.jobString>
+  <TM_WoodGolem_FishingTool.label>вудка та сітка (сталь)</TM_WoodGolem_FishingTool.label>
+  <TM_WoodGolem_FishingTool.description>Встановлює рунні вудку та рибальську сітку на руку дерев'яного голема. Він зможе ловити рибу; посилення навичок підвищує поводження з тваринами. Неможливо, доки встановлено інший інструмент. Вудка зі сталі: +2 до поводження з тваринами. Оберіть один матеріал для інструмента.</TM_WoodGolem_FishingTool.description>
+  <TM_WoodGolem_FishingTool.jobString>встановлення вудки та сітки (сталь)</TM_WoodGolem_FishingTool.jobString>
+  <TM_Bone_FishingTool.label>прив'язати вудку та сітку</TM_Bone_FishingTool.label>
+  <TM_Bone_FishingTool.description>Прив'язує вудку та рибальську сітку до руки кістяного голема: він зможе ловити рибу. Лише один інструмент одночасно. Вудка з кістки (один труп тварини) та сітка з тканини: без бонусу навички.</TM_Bone_FishingTool.description>
+  <TM_Bone_FishingTool.jobString>прив'язування вудки та сітки</TM_Bone_FishingTool.jobString>
+</LanguageData>

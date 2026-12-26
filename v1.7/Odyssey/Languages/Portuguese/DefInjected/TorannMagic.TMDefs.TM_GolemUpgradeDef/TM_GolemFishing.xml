@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Golem_WoodFishingTool.label>cana de pesca e rede</TM_Golem_WoodFishingTool.label>
+  <TM_Golem_WoodFishingTool.description>Acopla uma cana de pesca e rede rúnicas ao braço do golem.\n- Ativa o trabalho de Pesca.\n- Usa a habilidade Animais: 4, +2 por nível de melhoria de habilidade.\n- Bónus de material em Animais: madeira +0, aço +2 (escolha a tarefa).\nFERRAMENTA: apenas uma entre machado, picareta, pá, multiferramenta ou cana de pesca e rede (Odyssey).</TM_Golem_WoodFishingTool.description>
+  <TM_Bone_FishingTool.label>cana de pesca e rede</TM_Bone_FishingTool.label>
+  <TM_Bone_FishingTool.description>Ata uma cana de pesca e rede ao braço: ativa a pesca (habilidade: crânio esculpido; cana de osso e rede de pano, sem bónus). FERRAMENTA: apenas uma entre picareta, machado, pá, multiferramenta ou cana de pesca e rede (Odyssey).</TM_Bone_FishingTool.description>
+</LanguageData>

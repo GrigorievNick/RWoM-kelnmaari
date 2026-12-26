@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WoodGolem_FishingTool_Wood.label>olta ve ağ (ahşap)</TM_WoodGolem_FishingTool_Wood.label>
+  <TM_WoodGolem_FishingTool_Wood.description>Ahşap golemin koluna rünlü bir olta ve ağ takar. Golem balık tutabilir; yetenek geliştirmesi Hayvanlar yeteneğini artırır. Başka bir alet takılıyken yapılamaz. Ahşap olta: yetenek bonusu yok. Her alet için tek malzeme seçin.</TM_WoodGolem_FishingTool_Wood.description>
+  <TM_WoodGolem_FishingTool_Wood.jobString>olta ve ağ takılıyor (ahşap)</TM_WoodGolem_FishingTool_Wood.jobString>
+  <TM_WoodGolem_FishingTool.label>olta ve ağ (çelik)</TM_WoodGolem_FishingTool.label>
+  <TM_WoodGolem_FishingTool.description>Ahşap golemin koluna rünlü bir olta ve ağ takar. Golem balık tutabilir; yetenek geliştirmesi Hayvanlar yeteneğini artırır. Başka bir alet takılıyken yapılamaz. Çelik olta: +2 Hayvanlar. Her alet için tek malzeme seçin.</TM_WoodGolem_FishingTool.description>
+  <TM_WoodGolem_FishingTool.jobString>olta ve ağ takılıyor (çelik)</TM_WoodGolem_FishingTool.jobString>
+  <TM_Bone_FishingTool.label>olta ve ağ bağla</TM_Bone_FishingTool.label>
+  <TM_Bone_FishingTool.description>Kemik golemin koluna olta ve ağ bağlar: balık tutabilir. Aynı anda yalnızca bir alet takılabilir. Kemik olta (bir hayvan cesedi) ve bez ağ: yetenek bonusu yok.</TM_Bone_FishingTool.description>
+  <TM_Bone_FishingTool.jobString>olta ve ağ bağlanıyor</TM_Bone_FishingTool.jobString>
+</LanguageData>

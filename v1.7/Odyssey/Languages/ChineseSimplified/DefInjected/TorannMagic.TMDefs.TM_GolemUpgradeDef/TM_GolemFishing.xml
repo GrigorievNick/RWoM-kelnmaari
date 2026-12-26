@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Golem_WoodFishingTool.label>钓竿与渔网</TM_Golem_WoodFishingTool.label>
+  <TM_Golem_WoodFishingTool.description>在魔像手臂上安装符文钓竿与渔网。\n- 启用钓鱼工作。\n- 使用驯兽技能：初始4，每级技能强化+2。\n- 材料加成：木材+0、钢铁+2（选择配方）。\n工具：斧、矿镐、铁锹、多功能工具或钓竿与渔网（Odyssey）仅限其一。</TM_Golem_WoodFishingTool.description>
+  <TM_Bone_FishingTool.label>钓竿与渔网</TM_Bone_FishingTool.label>
+  <TM_Bone_FishingTool.description>将钓竿与渔网绑定到手臂上：启用钓鱼（技能：雕刻头骨；骨制钓竿与布网，无加成）。工具：矿镐、斧、铁锹、多功能工具或钓竿与渔网（Odyssey）仅限其一。</TM_Bone_FishingTool.description>
+</LanguageData>

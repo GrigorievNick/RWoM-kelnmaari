@@ -177,7 +177,7 @@ internal static class GolemToolUpgradesTests
             ("Stone", WorkTypes(main, "Name", "TM_StoneGolem"), true, true),
             ("Maharal", WorkTypes(main, "defName", "TM_Golem_Maharal"), true, true),
             ("Mecha", WorkTypes(main, "defName", "TM_Golem_Mecha"), true, true),
-            ("Hollow", WorkTypes(main, "defName", "TM_Golem_Hollow"), true, false),
+            ("Hollow", WorkTypes(main, "defName", "TM_Golem_Hollow"), true, true),
             ("Bone", WorkTypes(bone, "defName", "TM_Golem_Bone"), true, true),
             ("Crab", WorkTypes(crab, "defName", "TM_Golem_CrabHauler"), true, true),
             ("Sphere", WorkTypes(sphere, "defName", "TM_Golem_MagicSphere"), true, false),

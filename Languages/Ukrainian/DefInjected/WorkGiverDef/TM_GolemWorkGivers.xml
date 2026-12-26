@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+	<TM_GolemMineWithLaser.label>добувати гірничим лазером голема</TM_GolemMineWithLaser.label>
+	<TM_GolemMineWithLaser.verb>добувати лазером</TM_GolemMineWithLaser.verb>
+	<TM_GolemMineWithLaser.gerund>лазерне добування</TM_GolemMineWithLaser.gerund>
+	<TM_GolemHarvestWithCleaver.label>збирати врожай тесаком голема</TM_GolemHarvestWithCleaver.label>
+	<TM_GolemHarvestWithCleaver.verb>зрізати врожай тесаком</TM_GolemHarvestWithCleaver.verb>
+	<TM_GolemHarvestWithCleaver.gerund>збір врожаю тесаком</TM_GolemHarvestWithCleaver.gerund>
+	<TM_GolemCutWithCleaver.label>рубати рослини тесаком голема</TM_GolemCutWithCleaver.label>
+	<TM_GolemCutWithCleaver.verb>рубати тесаком</TM_GolemCutWithCleaver.verb>
+	<TM_GolemCutWithCleaver.gerund>рубання рослин тесаком</TM_GolemCutWithCleaver.gerund>
 	<TM_GolemRescueDowned.label>рятувати поранених союзників (големи)</TM_GolemRescueDowned.label>
 	<TM_GolemRescueDowned.verb>врятувати</TM_GolemRescueDowned.verb>
 	<TM_GolemRescueDowned.gerund>порятунок</TM_GolemRescueDowned.gerund>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Golem_WoodFishingTool.label>вудка та сітка</TM_Golem_WoodFishingTool.label>
+  <TM_Golem_WoodFishingTool.description>Встановлює рунні вудку та рибальську сітку на руку голема.\n- Відкриває риболовлю.\n- Використовує навичку поводження з тваринами: 4, +2 за рівень посилення навичок.\n- Бонус матеріалу до поводження з тваринами: дерево +0, сталь +2 (оберіть замовлення).\nІНСТРУМЕНТ: лише один із сокири, кайла, лопати, мультиінструмента або вудки та сітки (Odyssey).</TM_Golem_WoodFishingTool.description>
+  <TM_Bone_FishingTool.label>вудка та сітка</TM_Bone_FishingTool.label>
+  <TM_Bone_FishingTool.description>Прив'язує вудку та рибальську сітку до руки: відкриває риболовлю (навичка: різьблений череп; вудка з кістки та сітка з тканини, без бонусу). ІНСТРУМЕНТ: лише один із кайла, сокири, лопати, мультиінструмента або вудки та сітки (Odyssey).</TM_Bone_FishingTool.description>
+</LanguageData>

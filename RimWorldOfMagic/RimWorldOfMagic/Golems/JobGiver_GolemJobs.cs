@@ -56,12 +56,10 @@ namespace TorannMagic.Golems
             for (int i = 0; i < givers.Count; i++)
             {
                 WorkGiver_GolemAbility giver = givers[i];
-                TM_GolemUpgrade gu = GolemAbilityWork.UsableUpgrade(pawn, giver.def.workType, giver.AbilityJobDef);
-                if (gu == null)
+                if (!GolemAbilityWork.TryGetUsable(pawn, golemDef, giver.def.workType, giver.AbilityJobDef, out _, out int priority))
                 {
                     continue;
                 }
-                int priority = GolemAbilityWork.WorkPriority(pawn, golemDef, giver.def.workType, gu.golemUpgradeDef);
                 if (priority > bestPriority)
                 {
                     continue;
@@ -69,11 +67,13 @@ namespace TorannMagic.Golems
                 IEnumerable<Thing> workThings = giver.PotentialWorkThingsGlobal(pawn);
                 if (workThings == null || (workThings is ICollection<Thing> col && col.Count == 0))
                 {
+                    GolemAbilityWork.MarkEmptyThisTick(pawn, giver.AbilityJobDef);
                     continue;
                 }
                 Thing jobThing = GenClosest.ClosestThing_Global_Reachable(pawn.Position, pawn.Map, workThings, PathEndMode.ClosestTouch, TraverseParms.For(pawn), 9999f, t => giver.HasJobOnThing(pawn, t));
                 if (jobThing == null)
                 {
+                    GolemAbilityWork.MarkEmptyThisTick(pawn, giver.AbilityJobDef);
                     continue;
                 }
                 float dist = (jobThing.Position - pawn.Position).LengthHorizontalSquared;

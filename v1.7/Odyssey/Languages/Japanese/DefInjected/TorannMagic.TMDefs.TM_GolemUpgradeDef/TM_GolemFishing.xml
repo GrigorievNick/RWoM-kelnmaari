@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Golem_WoodFishingTool.label>釣り竿と網</TM_Golem_WoodFishingTool.label>
+  <TM_Golem_WoodFishingTool.description>ゴーレムの腕にルーンの釣り竿と網を取り付ける。\n- 釣り作業が有効化。\n- 動物スキルを使用（初期4、スキル強化ごとに+2）。\n- 素材ボーナス：木+0、スチール+2（レシピで選択）。\n道具：斧・ツルハシ・シャベル・マルチツール・釣り竿と網（Odyssey）のいずれか1つのみ。</TM_Golem_WoodFishingTool.description>
+  <TM_Bone_FishingTool.label>釣り竿と網</TM_Bone_FishingTool.label>
+  <TM_Bone_FishingTool.description>腕に釣り竿と網を結び付ける：釣りが有効化（スキル：彫られた頭蓋骨、骨の竿と布の網、ボーナスなし）。道具：ツルハシ・斧・シャベル・マルチツール・釣り竿と網（Odyssey）のいずれか1つのみ。</TM_Bone_FishingTool.description>
+</LanguageData>

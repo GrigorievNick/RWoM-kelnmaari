@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Golem_WoodFishingTool.label>olta ve ağ</TM_Golem_WoodFishingTool.label>
+  <TM_Golem_WoodFishingTool.description>Golemin koluna rünlü bir olta ve ağ takar.\n- Balıkçılık işini açar.\n- Hayvanlar yeteneğini kullanır: 4, yetenek geliştirmesi seviyesi başına +2.\n- Malzeme bonusu (Hayvanlar): ahşap +0, çelik +2 (siparişi seçin).\nALET: balta, kazma, kürek, çoklu alet veya olta ve ağ (Odyssey) içinden yalnızca biri.</TM_Golem_WoodFishingTool.description>
+  <TM_Bone_FishingTool.label>olta ve ağ</TM_Bone_FishingTool.label>
+  <TM_Bone_FishingTool.description>Kola bir olta ve ağ bağlar: balıkçılığı açar (yetenek: oyulmuş kafatası; kemik olta ve bez ağ, bonus yok). ALET: kazma, balta, kürek, çoklu alet veya olta ve ağ (Odyssey) içinden yalnızca biri.</TM_Bone_FishingTool.description>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<TM_GolemMineWithLaser.label>ゴーレムの採掘レーザーで採掘</TM_GolemMineWithLaser.label>
+	<TM_GolemMineWithLaser.verb>レーザー採掘</TM_GolemMineWithLaser.verb>
+	<TM_GolemMineWithLaser.gerund>レーザー採掘中</TM_GolemMineWithLaser.gerund>
+	<TM_GolemHarvestWithCleaver.label>ゴーレムのクリーバーで収穫</TM_GolemHarvestWithCleaver.label>
+	<TM_GolemHarvestWithCleaver.verb>クリーバー収穫</TM_GolemHarvestWithCleaver.verb>
+	<TM_GolemHarvestWithCleaver.gerund>クリーバーで収穫中</TM_GolemHarvestWithCleaver.gerund>
+	<TM_GolemCutWithCleaver.label>ゴーレムのクリーバーで植物を刈る</TM_GolemCutWithCleaver.label>
+	<TM_GolemCutWithCleaver.verb>クリーバー伐採</TM_GolemCutWithCleaver.verb>
+	<TM_GolemCutWithCleaver.gerund>クリーバーで植物を刈り取り中</TM_GolemCutWithCleaver.gerund>
+	<TM_GolemRescueDowned.label>倒れた味方を救助（ゴーレム）</TM_GolemRescueDowned.label>
+	<TM_GolemRescueDowned.verb>救助</TM_GolemRescueDowned.verb>
+	<TM_GolemRescueDowned.gerund>救助中</TM_GolemRescueDowned.gerund>
+</LanguageData>

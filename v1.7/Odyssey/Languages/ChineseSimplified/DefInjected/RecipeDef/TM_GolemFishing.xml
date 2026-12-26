@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WoodGolem_FishingTool_Wood.label>钓竿与渔网（木材）</TM_WoodGolem_FishingTool_Wood.label>
+  <TM_WoodGolem_FishingTool_Wood.description>在木魔像手臂上安装符文钓竿与渔网。此后它可以钓鱼；技能强化会提升其驯兽技能。已安装其他工具时无法安装。木制钓竿：无技能加成。每种工具只能选择一种材料。</TM_WoodGolem_FishingTool_Wood.description>
+  <TM_WoodGolem_FishingTool_Wood.jobString>正在安装钓竿与渔网（木材）</TM_WoodGolem_FishingTool_Wood.jobString>
+  <TM_WoodGolem_FishingTool.label>钓竿与渔网（钢铁）</TM_WoodGolem_FishingTool.label>
+  <TM_WoodGolem_FishingTool.description>在木魔像手臂上安装符文钓竿与渔网。此后它可以钓鱼；技能强化会提升其驯兽技能。已安装其他工具时无法安装。钢制钓竿：驯兽+2。每种工具只能选择一种材料。</TM_WoodGolem_FishingTool.description>
+  <TM_WoodGolem_FishingTool.jobString>正在安装钓竿与渔网（钢铁）</TM_WoodGolem_FishingTool.jobString>
+  <TM_Bone_FishingTool.label>绑定钓竿与渔网</TM_Bone_FishingTool.label>
+  <TM_Bone_FishingTool.description>将钓竿与渔网绑定到骨魔像手臂上，使其能够钓鱼。同时只能装备一种工具。骨制钓竿（一具动物尸体）与布网：无技能加成。</TM_Bone_FishingTool.description>
+  <TM_Bone_FishingTool.jobString>正在绑定钓竿与渔网</TM_Bone_FishingTool.jobString>
+</LanguageData>

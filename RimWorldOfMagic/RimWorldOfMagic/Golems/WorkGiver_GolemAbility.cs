@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Runtime.CompilerServices;
 using RimWorld;
 using TorannMagic.TMDefs;
 using Verse;
@@ -46,7 +47,7 @@ namespace TorannMagic.Golems
         public override IEnumerable<Thing> PotentialWorkThingsGlobal(Pawn pawn)
         {
             JobDef jobDef = AbilityJobDef;
-            if (jobDef == null) return NoThings;
+            if (jobDef == null || GolemAbilityWork.WasEmptyThisTick(pawn, jobDef)) return NoThings;
             return GolemAbilityWorker.PotentialAvailableWorkThingsForJob(pawn, jobDef) ?? NoThings;
         }
 
@@ -65,7 +66,35 @@ namespace TorannMagic.Golems
 
     public static class GolemAbilityWork
     {
+        private sealed class EmptyTickMemo
+        {
+            public int tick = -1;
+            public readonly HashSet<JobDef> emptyJobs = new HashSet<JobDef>();
+        }
+
+        private static readonly ConditionalWeakTable<Pawn, EmptyTickMemo> emptyMemos = new ConditionalWeakTable<Pawn, EmptyTickMemo>();
         private static List<WorkGiver_GolemAbility> givers;
+
+        // Avoids scanning designations twice in the same tick when JobGiver_GolemJobs finds no target and JobGiver_Work runs right after
+        public static void MarkEmptyThisTick(Pawn pawn, JobDef jobDef)
+        {
+            if (pawn == null || jobDef == null || Find.TickManager == null) return;
+            int now = Find.TickManager.TicksGame;
+            EmptyTickMemo memo = emptyMemos.GetOrCreateValue(pawn);
+            if (memo.tick != now)
+            {
+                memo.tick = now;
+                memo.emptyJobs.Clear();
+            }
+            memo.emptyJobs.Add(jobDef);
+        }
+
+        public static bool WasEmptyThisTick(Pawn pawn, JobDef jobDef)
+        {
+            if (pawn == null || jobDef == null || Find.TickManager == null) return false;
+            if (!emptyMemos.TryGetValue(pawn, out EmptyTickMemo memo)) return false;
+            return memo.tick == Find.TickManager.TicksGame && memo.emptyJobs.Contains(jobDef);
+        }
 
         // All golem ability work givers, highest priorityInType first; resolved once after defs load
         public static List<WorkGiver_GolemAbility> Givers
@@ -127,7 +156,11 @@ namespace TorannMagic.Golems
         public static bool WorkAllowed(TM_GolemDef golemDef, List<TM_GolemUpgrade> upgrades, WorkTypeDef workType, TM_GolemUpgrade upgrade)
         {
             if (upgrade == null || upgrade.currentLevel <= 0) return false;
-            TM_GolemDef.GolemWorkTypes gwt = WorkEntry(golemDef, workType, upgrade.golemUpgradeDef);
+            return WorkAllowed(upgrades, WorkEntry(golemDef, workType, upgrade.golemUpgradeDef), upgrade);
+        }
+
+        private static bool WorkAllowed(List<TM_GolemUpgrade> upgrades, TM_GolemDef.GolemWorkTypes gwt, TM_GolemUpgrade upgrade)
+        {
             if (gwt == null) return true;
             // An ability-work entry names the upgrade whose ability does this work; other abilities don't do it
             if (gwt.abilityWork && gwt.golemUpgradeDef != null) return gwt.golemUpgradeDef == upgrade.golemUpgradeDef;
@@ -145,20 +178,35 @@ namespace TorannMagic.Golems
         // Installed, allowed and affordable ability upgrade for this work, or null
         public static TM_GolemUpgrade UsableUpgrade(Pawn pawn, WorkTypeDef workType, JobDef jobDef)
         {
-            if (jobDef == null || !(pawn is TMPawnGolem pg)) return null;
+            return TryGetUsable(pawn, null, workType, jobDef, out TM_GolemUpgrade gu, out _) ? gu : null;
+        }
+
+        // Single-lookup variant for JobGiver_GolemJobs: resolves WorkEntry and priority once per giver
+        public static bool TryGetUsable(Pawn pawn, TM_GolemDef knownDef, WorkTypeDef workType, JobDef jobDef, out TM_GolemUpgrade upgrade, out int priority)
+        {
+            upgrade = null;
+            priority = 3;
+            if (jobDef == null || !(pawn is TMPawnGolem pg)) return false;
             CompGolem cg = pg.Golem;
-            if (cg?.Golem == null || cg.shouldDespawn) return null;
+            if (cg?.Golem == null || cg.shouldDespawn) return false;
             List<TM_GolemUpgrade> upgrades = cg.Golem.upgrades;
             TM_GolemUpgrade gu = InstalledUpgrade(upgrades, jobDef);
-            if (gu == null) return null;
-            TM_GolemDef golemDef = cg.Golem.golemDef ?? pg.GolemDef;
-            if (!WorkAllowed(golemDef, upgrades, workType, gu)) return null;
+            if (gu == null) return false;
+            TM_GolemDef golemDef = cg.Golem.golemDef ?? knownDef ?? pg.GolemDef;
+            TM_GolemDef.GolemWorkTypes gwt = WorkEntry(golemDef, workType, gu.golemUpgradeDef);
+            if (!WorkAllowed(upgrades, gwt, gu)) return false;
             // Listed ability work runs only while the golem's own work setting has its work type on (Work tab, Abilities window)
-            if (WorkEntry(golemDef, workType, gu.golemUpgradeDef) != null && PawnWorkPriority(pg, workType) <= 0) return null;
+            if (gwt != null)
+            {
+                int pawnPriority = PawnWorkPriority(pg, workType);
+                if (pawnPriority <= 0) return false;
+                priority = pawnPriority;
+            }
             Need_GolemEnergy energy = pg.needs?.TryGetNeed(TorannMagicDefOf.TM_GolemEnergy) as Need_GolemEnergy;
-            if (energy == null || energy.CurCategory == GolemEnergyCategory.Critical) return null;
-            if (energy.CurLevel < energy.ActualNeedCost(gu.golemUpgradeDef.ability.needCost)) return null;
-            return gu;
+            if (energy == null || energy.CurCategory == GolemEnergyCategory.Critical) return false;
+            if (energy.CurLevel < energy.ActualNeedCost(gu.golemUpgradeDef.ability.needCost)) return false;
+            upgrade = gu;
+            return true;
         }
 
         // The golem's own priority for the work type (0 = off), as normal work scheduling reads it

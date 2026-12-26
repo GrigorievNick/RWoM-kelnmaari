@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<TM_GolemMineWithLaser.label>使用魔像采矿激光开采</TM_GolemMineWithLaser.label>
+	<TM_GolemMineWithLaser.verb>激光开采</TM_GolemMineWithLaser.verb>
+	<TM_GolemMineWithLaser.gerund>激光开采中</TM_GolemMineWithLaser.gerund>
+	<TM_GolemHarvestWithCleaver.label>使用魔像切肉刀收获</TM_GolemHarvestWithCleaver.label>
+	<TM_GolemHarvestWithCleaver.verb>切肉刀收获</TM_GolemHarvestWithCleaver.verb>
+	<TM_GolemHarvestWithCleaver.gerund>切肉刀收获中</TM_GolemHarvestWithCleaver.gerund>
+	<TM_GolemCutWithCleaver.label>使用魔像切肉刀割除植物</TM_GolemCutWithCleaver.label>
+	<TM_GolemCutWithCleaver.verb>切肉刀割除</TM_GolemCutWithCleaver.verb>
+	<TM_GolemCutWithCleaver.gerund>切肉刀割除植物中</TM_GolemCutWithCleaver.gerund>
+	<TM_GolemRescueDowned.label>救援倒地盟友（魔像）</TM_GolemRescueDowned.label>
+	<TM_GolemRescueDowned.verb>救援</TM_GolemRescueDowned.verb>
+	<TM_GolemRescueDowned.gerund>救援中</TM_GolemRescueDowned.gerund>
+</LanguageData>

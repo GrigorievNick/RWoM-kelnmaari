@@ -12,7 +12,7 @@
   <TM_Golem_MechaEnergyRate.description>Enerji dolum hızını seviye başına %20 artırır. Elektrik şebekesinden bağımsızken başlangıç yenilenme hızı saatte 50 enerjidir. Bir güç kaynağına bağlanmak dolum hızını artırır.</TM_Golem_MechaEnergyRate.description>
 
   <TM_Golem_MechaExtinguisher.label>yangın söndürücü</TM_Golem_MechaExtinguisher.label>
-  <TM_Golem_MechaExtinguisher.description>Yangınları hızlıca söndürme yeteneği ekler.</TM_Golem_MechaExtinguisher.description>
+  <TM_Golem_MechaExtinguisher.description>Yangınları hızlıca söndürme yeteneği ekler. Yangın söndürme işini etkinleştirir.</TM_Golem_MechaExtinguisher.description>
 
   <TM_Golem_MechaBallisticPlate.label>balistik plaka</TM_Golem_MechaBallisticPlate.label>
   <TM_Golem_MechaBallisticPlate.description>Her seviyede zırhı artırır ancak hareketi azaltır:

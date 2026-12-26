@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WoodGolem_FishingTool_Wood.label>vara de pesca e rede (madeira)</TM_WoodGolem_FishingTool_Wood.label>
+  <TM_WoodGolem_FishingTool_Wood.description>Acopla uma vara de pesca e rede rúnicas ao braço do golem de madeira. Ele passa a pescar; a melhoria de habilidade aumenta Animais. Não é possível enquanto outra ferramenta estiver equipada. Vara de madeira: sem bônus de habilidade. Escolha um material por ferramenta.</TM_WoodGolem_FishingTool_Wood.description>
+  <TM_WoodGolem_FishingTool_Wood.jobString>acoplando vara de pesca e rede (madeira)</TM_WoodGolem_FishingTool_Wood.jobString>
+  <TM_WoodGolem_FishingTool.label>vara de pesca e rede (aço)</TM_WoodGolem_FishingTool.label>
+  <TM_WoodGolem_FishingTool.description>Acopla uma vara de pesca e rede rúnicas ao braço do golem de madeira. Ele passa a pescar; a melhoria de habilidade aumenta Animais. Não é possível enquanto outra ferramenta estiver equipada. Vara de aço: +2 em Animais. Escolha um material por ferramenta.</TM_WoodGolem_FishingTool.description>
+  <TM_WoodGolem_FishingTool.jobString>acoplando vara de pesca e rede (aço)</TM_WoodGolem_FishingTool.jobString>
+  <TM_Bone_FishingTool.label>amarrar vara de pesca e rede</TM_Bone_FishingTool.label>
+  <TM_Bone_FishingTool.description>Amarra uma vara de pesca e rede ao braço do golem de ossos: ele pode pescar. Apenas uma ferramenta por vez. Vara de osso (um cadáver animal) e rede de pano: sem bônus de habilidade.</TM_Bone_FishingTool.description>
+  <TM_Bone_FishingTool.jobString>amarrando vara de pesca e rede</TM_Bone_FishingTool.jobString>
+</LanguageData>

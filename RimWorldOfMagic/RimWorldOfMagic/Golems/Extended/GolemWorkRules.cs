@@ -22,6 +22,8 @@ namespace TorannMagic.Golems.Extended
 
         private static readonly Dictionary<TM_GolemDef, HashSet<WorkGiverDef>> blockedCache = new Dictionary<TM_GolemDef, HashSet<WorkGiverDef>>();
 
+        public static void ResetCache() => blockedCache.Clear();
+
         public static HashSet<WorkGiverDef> Blocked(TM_GolemDef def)
         {
             if (def == null) return null;
@@ -178,6 +180,9 @@ namespace TorannMagic.Golems.Extended
                     golemUpgradeDef = parent.golemUpgradeDef,
                     requiresUpgrade = parent.requiresUpgrade,
                     enabled = parent.enabled,
+                    upgradedSkill = parent.upgradedSkill,
+                    initialSkillLevel = parent.initialSkillLevel,
+                    skillBonusPerUpgrade = parent.skillBonusPerUpgrade,
                 });
                 LockWithParent(def, parent.workTypeDef, child);
             }

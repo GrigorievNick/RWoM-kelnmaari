@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Golem_WoodFishingTool.label>caña de pescar y red</TM_Golem_WoodFishingTool.label>
+  <TM_Golem_WoodFishingTool.description>Acopla una caña de pescar y red rúnicas al brazo del gólem.\n- Activa el trabajo de Pesca.\n- Usa la habilidad Animales: 4, +2 por nivel de mejora de habilidad.\n- Bonificación de material en Animales: madera +0, acero +2 (elige la receta).\nHERRAMIENTA: solo una entre hacha, pico, pala, multiherramienta o caña de pescar y red (Odyssey).</TM_Golem_WoodFishingTool.description>
+  <TM_Bone_FishingTool.label>caña de pescar y red</TM_Bone_FishingTool.label>
+  <TM_Bone_FishingTool.description>Ata una caña de pescar y red al brazo: activa la pesca (habilidad: cráneo tallado; caña de hueso y red de tela, sin bonificación). HERRAMIENTA: solo una entre pico, hacha, pala, multiherramienta o caña de pescar y red (Odyssey).</TM_Bone_FishingTool.description>
+</LanguageData>

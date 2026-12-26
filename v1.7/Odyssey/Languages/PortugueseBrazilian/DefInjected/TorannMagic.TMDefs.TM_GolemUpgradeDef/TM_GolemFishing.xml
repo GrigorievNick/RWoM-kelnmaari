@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Golem_WoodFishingTool.label>vara de pesca e rede</TM_Golem_WoodFishingTool.label>
+  <TM_Golem_WoodFishingTool.description>Acopla uma vara de pesca e rede rúnicas ao braço do golem.\n- Ativa o trabalho de Pesca.\n- Usa a habilidade Animais: 4, +2 por nível de melhoria de habilidade.\n- Bônus de material em Animais: madeira +0, aço +2 (escolha a tarefa).\nFERRAMENTA: apenas uma entre machado, picareta, pá, multiferramenta ou vara de pesca e rede (Odyssey).</TM_Golem_WoodFishingTool.description>
+  <TM_Bone_FishingTool.label>vara de pesca e rede</TM_Bone_FishingTool.label>
+  <TM_Bone_FishingTool.description>Amarra uma vara de pesca e rede ao braço: ativa a pesca (habilidade: crânio esculpido; vara de osso e rede de pano, sem bônus). FERRAMENTA: apenas uma entre picareta, machado, pá, multiferramenta ou vara de pesca e rede (Odyssey).</TM_Bone_FishingTool.description>
+</LanguageData>

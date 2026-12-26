@@ -21,8 +21,8 @@
   <TM_Ext_WoodGolemAxeDesc>オフ：木こりの斧、つるはし、シャベル、マルチツールのアップグレード項目が非表示になります。</TM_Ext_WoodGolemAxeDesc>
   <TM_Ext_ManaConcentrator>マナ濃縮器</TM_Ext_ManaConcentrator>
   <TM_Ext_ManaConcentratorDesc>オフ：建築メニューからマナ濃縮器が非表示になります。建築済みのものは引き続き動作します。</TM_Ext_ManaConcentratorDesc>
-  <TM_Ext_GolemExtraLabor>石のゴーレム・マハラルが採掘・運搬・雑用を行い、肉のゴーレムは運搬・雑用を行う</TM_Ext_GolemExtraLabor>
-  <TM_Ext_GolemExtraLaborDesc>オフ：次回再起動後、これらのゴーレムには採掘・運搬・雑用の作業タイプが付与されません。次に目覚めた時点で変更が反映されます。</TM_Ext_GolemExtraLaborDesc>
+  <TM_Ext_GolemExtraLabor>石のゴーレム・マハラルが採掘・運搬を行い、肉のゴーレムは運搬を行う</TM_Ext_GolemExtraLabor>
+  <TM_Ext_GolemExtraLaborDesc>オフ：次回再起動後、これらのゴーレムには採掘・運搬の作業タイプが付与されません（雑用と消火は残ります）。次に目覚めた時点で変更が反映されます。</TM_Ext_GolemExtraLaborDesc>
   <TM_Ext_FleshGolemMining>肉のゴーレムも採掘を行う（採掘スキル2）</TM_Ext_FleshGolemMining>
   <TM_Ext_FleshGolemMiningDesc>オン：次回再起動後、肉のゴーレムがスキル2で採掘の作業タイプを得ます。上のゴーレム労働の設定が必要です。</TM_Ext_FleshGolemMiningDesc>
   <TM_Ext_GolemRestIdleDefault>支援ゴーレムは初期状態で「待機中は休眠」をオンにする</TM_Ext_GolemRestIdleDefault>
