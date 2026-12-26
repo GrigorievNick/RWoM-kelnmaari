@@ -18,11 +18,15 @@ namespace TorannMagic.Enchantment
         public int hediffActionRate = 1;
 
         public override void CompExposeData()
-        {            
+        {
             Scribe_Values.Look<bool>(ref this.initialized, "initialized", false, false);
             Scribe_Values.Look<int>(ref this.checkActiveRate, "checkActiveRate", 60, false);
             Scribe_Values.Look<int>(ref this.hediffActionRate, "hediffActionRate", 1, false);
             base.CompExposeData();
+            if (Scribe.mode == LoadSaveMode.PostLoadInit && this.hediffActionRate <= 1 && GetType() != typeof(HediffComp_EnchantedItem))
+            {
+                this.initialized = false;
+            }
         }
 
         public string labelCap
@@ -77,10 +81,10 @@ namespace TorannMagic.Enchantment
 
         private void Initialize()
         {
-            bool spawned = base.Pawn.Spawned;
-            if (spawned)
+            if (base.Pawn != null && base.Pawn.Spawned)
             {
                 PostInitialize();
+                this.initialized = true;
             }
         }
 
@@ -91,23 +95,18 @@ namespace TorannMagic.Enchantment
         public override void CompPostTick(ref float severityAdjustment)
         {
             base.CompPostTick(ref severityAdjustment);
-            bool flag = base.Pawn != null;
-            if (flag)
+            if (base.Pawn != null && !initialized)
             {
-                if (!initialized)
-                {
-                    initialized = true;
-                    this.Initialize();
-                }
+                this.Initialize();
             }
-            if(Find.TickManager.TicksGame % this.checkActiveRate == 0)
+            if (Find.TickManager.TicksGame % this.checkActiveRate == 0)
             {
-                if(CheckActiveApparel() && CheckActiveEquipment())
+                if (CheckActiveApparel() && CheckActiveEquipment())
                 {
                     this.removeNow = true;
-                }                
+                }
             }
-            if(this.hediffActionRate != 0 && Find.TickManager.TicksGame % this.hediffActionRate == 0)
+            if (this.initialized && this.hediffActionRate > 0 && Find.TickManager.TicksGame % this.hediffActionRate == 0)
             {
                 HediffActionTick();
             }
