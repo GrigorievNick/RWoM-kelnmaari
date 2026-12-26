@@ -5,6 +5,7 @@
   <TM_SuperSoldierSpec_InspectActive>Especialización de arma activa: {0} rango {1} ({2})</TM_SuperSoldierSpec_InspectActive>
   <TM_SuperSoldierSpec_InspectNotRecognized>Especialización de arma inactiva: {0} no se reconoce como arma de {1}</TM_SuperSoldierSpec_InspectNotRecognized>
   <TM_SuperSoldierSpec_InspectNotRanged>Especialización de arma inactiva: {0} requiere un arma a distancia</TM_SuperSoldierSpec_InspectNotRanged>
+  <TM_SuperSoldierSpec_InspectTechnoCopy>Especialización de arma inactiva: {0} no se aplica a copias de Arma de Ingeniero</TM_SuperSoldierSpec_InspectTechnoCopy>
   <TM_MessageRitualRoleMustBeOfficiant>{0} debe ocupar el rol de {1}.</TM_MessageRitualRoleMustBeOfficiant>
   <TM_IdeoAbility_TargetMustBeAlly>El objetivo debe ser un aliado.</TM_IdeoAbility_TargetMustBeAlly>
   <TM_WitchfinderBrand_Mote>¡Cercenado!</TM_WitchfinderBrand_Mote>

@@ -5,6 +5,7 @@
   <TM_SuperSoldierSpec_InspectActive>Especialização de arma ativa: {0} nível {1} ({2})</TM_SuperSoldierSpec_InspectActive>
   <TM_SuperSoldierSpec_InspectNotRecognized>Especialização de arma inativa: {0} não é reconhecida como arma de {1}</TM_SuperSoldierSpec_InspectNotRecognized>
   <TM_SuperSoldierSpec_InspectNotRanged>Especialização de arma inativa: {0} requer uma arma de longo alcance</TM_SuperSoldierSpec_InspectNotRanged>
+  <TM_SuperSoldierSpec_InspectTechnoCopy>Especialização de arma inativa: {0} não se aplica a cópias de Arma de Engenharia</TM_SuperSoldierSpec_InspectTechnoCopy>
   <TM_MessageRitualRoleMustBeOfficiant>{0} tem de ocupar o papel de {1}.</TM_MessageRitualRoleMustBeOfficiant>
   <TM_IdeoAbility_TargetMustBeAlly>O alvo tem de ser um aliado.</TM_IdeoAbility_TargetMustBeAlly>
   <TM_WitchfinderBrand_Mote>Cortado!</TM_WitchfinderBrand_Mote>

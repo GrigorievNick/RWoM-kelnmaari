@@ -5,6 +5,7 @@
   <TM_SuperSoldierSpec_InspectActive>Silah uzmanlığı etkin: {0} kademe {1} ({2})</TM_SuperSoldierSpec_InspectActive>
   <TM_SuperSoldierSpec_InspectNotRecognized>Silah uzmanlığı etkin değil: {0}, bir {1} silahı olarak tanınmıyor</TM_SuperSoldierSpec_InspectNotRecognized>
   <TM_SuperSoldierSpec_InspectNotRanged>Silah uzmanlığı etkin değil: {0} menzilli bir silah gerektirir</TM_SuperSoldierSpec_InspectNotRanged>
+  <TM_SuperSoldierSpec_InspectTechnoCopy>Silah uzmanlığı etkin değil: {0} Mühendis Silahı kopyalarına uygulanmaz</TM_SuperSoldierSpec_InspectTechnoCopy>
   <TM_MessageRitualRoleMustBeOfficiant>{0}, {1} rolüne sahip olmalıdır.</TM_MessageRitualRoleMustBeOfficiant>
   <TM_IdeoAbility_TargetMustBeAlly>Hedef bir müttefik olmalıdır.</TM_IdeoAbility_TargetMustBeAlly>
   <TM_WitchfinderBrand_Mote>Koparıldı!</TM_WitchfinderBrand_Mote>

@@ -1,15 +1,99 @@
+using System.Collections.Generic;
 using System.Linq;
+using System.Text;
+using HarmonyLib;
 using RimWorld;
 using UnityEngine;
 using Verse;
 
 namespace TorannMagic
 {
+    // ThingDef.SpecialDisplayStats emits the placeholder TM_TechnoWeapon_Base*
+    // projectile/range entries (Bullet_ChargeRifle, Range 1) independently of
+    // Thing.SpecialDisplayStats. Filter only those ranged rows for live copies.
+    [HarmonyPatch(typeof(ThingDef), nameof(ThingDef.SpecialDisplayStats), new[] { typeof(StatRequest) })]
+    internal static class TechnoWeaponCopyDefDisplayStatsPatch
+    {
+        private static IEnumerable<StatDrawEntry> Postfix(IEnumerable<StatDrawEntry> __result, StatRequest req)
+        {
+            bool hideRanged = req.Thing is Thing_TechnoWeaponCopy copy && copy.TryGetComp<CompTechnoWeaponCopy>()?.Template != null;
+            foreach (var entry in __result)
+            {
+                if (hideRanged && entry?.category == StatCategoryDefOf.Weapon_Ranged) continue;
+                yield return entry;
+            }
+        }
+    }
+
     public class Thing_TechnoWeaponCopy : ThingWithComps
     {
         private ThingDef Template => this.TryGetComp<CompTechnoWeaponCopy>()?.Template;
         public override Graphic Graphic => Template?.graphicData?.GraphicColoredFor(this) ?? base.Graphic;
         public override string DescriptionFlavor => Template == null ? base.DescriptionFlavor : Template.description + "\n\n" + def.description;
+
+        public override IEnumerable<StatDrawEntry> SpecialDisplayStats()
+        {
+            var copy = this.TryGetComp<CompTechnoWeaponCopy>();
+            var verb = this.TryGetComp<CompEquippable>()?.PrimaryVerb?.verbProps;
+            if (copy?.Template == null || verb == null)
+            {
+                foreach (var entry in base.SpecialDisplayStats()) yield return entry;
+                yield break;
+            }
+
+            foreach (var entry in base.SpecialDisplayStats())
+            {
+                if (entry?.category == StatCategoryDefOf.Weapon_Ranged) continue;
+                yield return entry;
+            }
+
+            var proj = verb.defaultProjectile?.projectile;
+            if (proj != null)
+            {
+                var dmgSb = new StringBuilder();
+                int dmg = proj.GetDamageAmount(this, dmgSb);
+                yield return new StatDrawEntry(StatCategoryDefOf.Weapon_Ranged, "Damage".Translate(), dmg.ToString(),
+                    "Stat_Thing_Damage_Desc".Translate() + (dmgSb.Length > 0 ? "\n\n" + dmgSb.ToString().TrimEnd() : ""), 5500);
+                if (proj.stoppingPower > 0f)
+                {
+                    yield return new StatDrawEntry(StatCategoryDefOf.Weapon_Ranged, "StoppingPower".Translate(),
+                        proj.stoppingPower.ToString("F1"), "StoppingPowerExplanation".Translate(), 5402);
+                }
+                var apSb = new StringBuilder();
+                float ap = proj.GetArmorPenetration(this, apSb);
+                yield return new StatDrawEntry(StatCategoryDefOf.Weapon_Ranged, "ArmorPenetration".Translate(),
+                    ap.ToStringPercent(),
+                    "ArmorPenetrationExplanation".Translate() + (apSb.Length > 0 ? "\n\n" + apSb.ToString().TrimEnd() : ""), 5400);
+            }
+
+            if (verb.burstShotCount > 1 && verb.ticksBetweenBurstShots > 0)
+            {
+                float rpm = 60f / (verb.ticksBetweenBurstShots / 60f);
+                yield return new StatDrawEntry(StatCategoryDefOf.Weapon_Ranged, "BurstShotFireRate".Translate(),
+                    Mathf.RoundToInt(rpm) + " rpm", "Stat_Thing_Weapon_BurstShotFireRate_Desc".Translate(), 5391);
+                yield return new StatDrawEntry(StatCategoryDefOf.Weapon_Ranged, "BurstShotCount".Translate(),
+                    verb.burstShotCount.ToString(), "Stat_Thing_Weapon_BurstShotCount_Desc".Translate(), 5390);
+            }
+
+            yield return new StatDrawEntry(StatCategoryDefOf.Weapon_Ranged, "Range".Translate(),
+                verb.range.ToString("F0"), "Stat_Thing_Weapon_Range_Desc".Translate(), 5380);
+            yield return new StatDrawEntry(StatCategoryDefOf.Weapon_Ranged, "RangedWarmupTime".Translate(),
+                verb.warmupTime.ToString("F2") + " s", "Stat_Thing_Weapon_RangedWarmupTime_Desc".Translate(), 3550);
+
+            var req = StatRequest.For(this);
+            foreach (var stat in new[]
+            {
+                StatDefOf.AccuracyTouch,
+                StatDefOf.AccuracyShort,
+                StatDefOf.AccuracyMedium,
+                StatDefOf.AccuracyLong,
+                StatDefOf.RangedWeapon_Cooldown
+            })
+            {
+                if (stat == null || stat.Worker.IsDisabledFor(this)) continue;
+                yield return new StatDrawEntry(StatCategoryDefOf.Weapon_Ranged, stat, this.GetStatValue(stat), req);
+            }
+        }
     }
 
     public class CompProperties_TechnoWeaponCopy : CompProperties

@@ -5,6 +5,7 @@
   <TM_SuperSoldierSpec_InspectActive>Weapon specialization active: {0} rank {1} ({2})</TM_SuperSoldierSpec_InspectActive>
   <TM_SuperSoldierSpec_InspectNotRecognized>Weapon specialization inactive: {0} is not recognized as a {1} weapon</TM_SuperSoldierSpec_InspectNotRecognized>
   <TM_SuperSoldierSpec_InspectNotRanged>Weapon specialization inactive: {0} requires a ranged weapon</TM_SuperSoldierSpec_InspectNotRanged>
+  <TM_SuperSoldierSpec_InspectTechnoCopy>Weapon specialization inactive: {0} cannot be applied to Engineer Weapon copies</TM_SuperSoldierSpec_InspectTechnoCopy>
   <TM_MessageRitualRoleMustBeOfficiant>{0} must hold the {1} role.</TM_MessageRitualRoleMustBeOfficiant>
   <TM_IdeoAbility_TargetMustBeAlly>Target must be an ally.</TM_IdeoAbility_TargetMustBeAlly>
   <TM_WitchfinderBrand_Mote>Severed!</TM_WitchfinderBrand_Mote>

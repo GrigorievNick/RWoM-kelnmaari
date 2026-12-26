@@ -5,6 +5,7 @@
   <TM_SuperSoldierSpec_InspectActive>武器特化が有効：{0} ランク {1}（{2}）</TM_SuperSoldierSpec_InspectActive>
   <TM_SuperSoldierSpec_InspectNotRecognized>武器特化は無効：{0} は「{1}」の武器として認識されていません</TM_SuperSoldierSpec_InspectNotRecognized>
   <TM_SuperSoldierSpec_InspectNotRanged>武器特化は無効：「{0}」には遠距離武器が必要です</TM_SuperSoldierSpec_InspectNotRanged>
+  <TM_SuperSoldierSpec_InspectTechnoCopy>武器特化は無効：「{0}」はエンジニアウェポンの複製には適用されません</TM_SuperSoldierSpec_InspectTechnoCopy>
   <TM_MessageRitualRoleMustBeOfficiant>{0}は次の役職でなければなりません：{1}。</TM_MessageRitualRoleMustBeOfficiant>
   <TM_IdeoAbility_TargetMustBeAlly>対象は味方でなければなりません。</TM_IdeoAbility_TargetMustBeAlly>
   <TM_WitchfinderBrand_Mote>断絶！</TM_WitchfinderBrand_Mote>

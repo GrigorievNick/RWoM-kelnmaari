@@ -14,7 +14,7 @@ namespace TorannMagic.ClassProgression
     {
         internal const string ActiveMarker = " \u2605";
 
-        internal enum Status { None, Active, NotRecognized, NotRanged }
+        internal enum Status { None, Active, NotRecognized, NotRanged, TechnoCopy }
 
         internal static Status Evaluate(Pawn pawn, out ThingWithComps weapon, out string school, out int rank)
         {
@@ -23,6 +23,11 @@ namespace TorannMagic.ClassProgression
             rank = 0;
             if (weapon == null) return Status.None;
             if (SuperSoldierWeaponProfile.TryGet(weapon, out school, out rank)) return Status.Active;
+            if (Compatibility.NativeTechnoWeaponCopy.IsCopy(weapon))
+            {
+                school = SuperSoldierWeaponProfile.FindLearnedSchool(pawn);
+                return string.IsNullOrEmpty(school) ? Status.None : Status.TechnoCopy;
+            }
             // TryGet resolves the pawn's school before rejecting the weapon; a null
             // school means this pawn is simply not a Super Soldier.
             if (string.IsNullOrEmpty(school)) return Status.None;
@@ -47,6 +52,9 @@ namespace TorannMagic.ClassProgression
                         weapon.LabelShortCap, schoolLabel);
                 case Status.NotRanged:
                     return Tr("TM_SuperSoldierSpec_InspectNotRanged", "Weapon specialization inactive: {0} requires a ranged weapon",
+                        schoolLabel);
+                case Status.TechnoCopy:
+                    return Tr("TM_SuperSoldierSpec_InspectTechnoCopy", "Weapon specialization inactive: {0} cannot be applied to Engineer Weapon copies",
                         schoolLabel);
                 default:
                     return null;

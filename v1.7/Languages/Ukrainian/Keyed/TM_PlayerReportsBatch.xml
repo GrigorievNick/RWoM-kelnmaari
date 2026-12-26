@@ -5,6 +5,7 @@
   <TM_SuperSoldierSpec_InspectActive>Спеціалізація зброї активна: {0}, ранг {1} ({2})</TM_SuperSoldierSpec_InspectActive>
   <TM_SuperSoldierSpec_InspectNotRecognized>Спеціалізація зброї не діє: {0} не розпізнано як зброю для «{1}»</TM_SuperSoldierSpec_InspectNotRecognized>
   <TM_SuperSoldierSpec_InspectNotRanged>Спеціалізація зброї не діє: «{0}» потребує стрілецької зброї</TM_SuperSoldierSpec_InspectNotRanged>
+  <TM_SuperSoldierSpec_InspectTechnoCopy>Спеціалізація зброї не діє: «{0}» не застосовується до копій «Інженерної зброї»</TM_SuperSoldierSpec_InspectTechnoCopy>
   <TM_MessageRitualRoleMustBeOfficiant>{0} має обіймати роль: {1}.</TM_MessageRitualRoleMustBeOfficiant>
   <TM_IdeoAbility_TargetMustBeAlly>Ціль має бути союзником.</TM_IdeoAbility_TargetMustBeAlly>
   <TM_WitchfinderBrand_Mote>Відсічено!</TM_WitchfinderBrand_Mote>

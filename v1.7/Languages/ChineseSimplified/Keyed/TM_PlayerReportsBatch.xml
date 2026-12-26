@@ -5,6 +5,7 @@
   <TM_SuperSoldierSpec_InspectActive>武器专精已生效：{0} 等级 {1}（{2}）</TM_SuperSoldierSpec_InspectActive>
   <TM_SuperSoldierSpec_InspectNotRecognized>武器专精未生效：{0} 未被识别为「{1}」武器</TM_SuperSoldierSpec_InspectNotRecognized>
   <TM_SuperSoldierSpec_InspectNotRanged>武器专精未生效：「{0}」需要远程武器</TM_SuperSoldierSpec_InspectNotRanged>
+  <TM_SuperSoldierSpec_InspectTechnoCopy>武器专精未生效：「{0}」不适用于工程武器复制品</TM_SuperSoldierSpec_InspectTechnoCopy>
   <TM_MessageRitualRoleMustBeOfficiant>{0} 必须担任以下职位：{1}。</TM_MessageRitualRoleMustBeOfficiant>
   <TM_IdeoAbility_TargetMustBeAlly>目标必须是友方。</TM_IdeoAbility_TargetMustBeAlly>
   <TM_WitchfinderBrand_Mote>已斩断！</TM_WitchfinderBrand_Mote>

@@ -134,6 +134,25 @@ namespace TorannMagic.ClassProgression
             return true;
         }
         private static bool Matches(ThingDef weapon,string school) => SuperSoldierWeapons.Matches(weapon,school);
+        internal static string FindLearnedSchool(Pawn body)
+        {
+            if(body==null) return null;
+            var owner=HasLegacySchool(body)?body:SuperSoldierMartialPath.Owner(body);
+            var path=SuperSoldierMartialPath.Path(owner);
+            var comp=owner?.GetCompAbilityUserMight();
+            var data=comp?.MightData;
+            if(data==null) return null;
+            string school=SuperSoldierMartialPath.Existing(path)?.School;
+            if(school==null && HasLegacySchool(owner))
+                school=data.MightPowersSS?.FirstOrDefault(p=>p?.learned==true &&
+                    SuperSoldierMartialPath.Schools.Contains(p.abilityDef?.defName))?.abilityDef.defName;
+            if(school==null) return null;
+            var power=data.MightPowersSS?.FirstOrDefault(p=>p?.abilityDef?.defName==school);
+            if(power?.learned!=true) return null;
+            var local=body.GetCompAbilityUserMight();
+            if(owner!=body && local?.customClass!=null && TM_ClassUtility.ClassHasAbility((TMAbilityDef)power.abilityDef,null,local)) return null;
+            return school;
+        }
         internal static bool HasWeapon(Pawn body) => TryGet(body?.equipment?.Primary,out _,out _);
         private static bool HasLegacySchool(Pawn pawn) => pawn?.story?.traits?.HasTrait(TorannMagicDefOf.TM_SuperSoldier)==true ||
             pawn?.GetCompAbilityUserMight()?.customClass?.classFighterAbilities?.Any(a=>a!=null && SuperSoldierMartialPath.Schools.Contains(a.defName))==true;
