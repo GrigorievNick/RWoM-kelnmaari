@@ -12,4 +12,26 @@
   <TM_BattleBrandMoteRegen>Немає мітки: низький реген</TM_BattleBrandMoteRegen>
   <TM_BattleBrandMoteMana>Немає мітки: мало мани</TM_BattleBrandMoteMana>
   <TM_BrandBlockedRegen>{0} не може утримати ще одну мітку: реген мани впаде з {1}% до {2}% (ліміт {3}%). Спочатку зніміть існуючі.</TM_BrandBlockedRegen>
+
+  <TM_BattleBrandBlockedDailyShort>Пауза: наступна мітка перевищить денний ліміт мани.</TM_BattleBrandBlockedDailyShort>
+  <TM_BattleBrandBlockedDaily>{0} призупинив бойове таврування: наступна мітка перевищить денний ліміт мани.</TM_BattleBrandBlockedDaily>
+  <TM_BattleBrandMoteDaily>Немає мітки: денний ліміт мани</TM_BattleBrandMoteDaily>
+  <TM_BattleBrandWarnOnlySuffix>Лише попередження: таврування триває (налаштування мода).</TM_BattleBrandWarnOnlySuffix>
+  <TM_BattleBrandWhyTitle>Чому не таврує?</TM_BattleBrandWhyTitle>
+  <TM_BattleBrandWhyOff>Бойове таврування вимкнено для цього пішака.</TM_BattleBrandWhyOff>
+  <TM_BattleBrandWhyUndrafted>Не в бойовому режимі: бойове таврування працює лише в бойовому режимі.</TM_BattleBrandWhyUndrafted>
+  <TM_BattleBrandWhyNone>Ніщо не заважає.</TM_BattleBrandWhyNone>
+  <TM_BattleBrandWhyMana>Резерв мани: після мітки залишиться менше {0}% мани.</TM_BattleBrandWhyMana>
+  <TM_BattleBrandWhyRegen>Захист регену: ще одна мітка знизить реген мани з {0}% до {1}% (ліміт {2}%).</TM_BattleBrandWhyRegen>
+  <TM_BattleBrandWhyDaily>Денний ліміт мани: сьогодні витрачено {0} з {1}; наступна мітка перевищить ліміт.</TM_BattleBrandWhyDaily>
+  <TM_BattleBrandWhyNoTarget>Немає придатної цілі: у радіусі {0} кл. немає призваного союзника чи власного голема без вибраної мітки.</TM_BattleBrandWhyNoTarget>
+  <TM_BattleBrandWhyWarnOnly>Увімкнено «лише попереджати»: таврує попри резерв мани та захист регену.</TM_BattleBrandWhyWarnOnly>
+  <TM_BattleBrandPageStatus>Бойове таврування: {0}</TM_BattleBrandPageStatus>
+  <TM_BattleBrandStatusOff>вимк.</TM_BattleBrandStatusOff>
+  <TM_BattleBrandStatusIdle>увімк. (чекає бойового режиму)</TM_BattleBrandStatusIdle>
+  <TM_BattleBrandStatusOn>увімк.</TM_BattleBrandStatusOn>
+  <TM_BattleBrandStatusPaused>пауза</TM_BattleBrandStatusPaused>
+  <TM_BattleBrandStatusWarning>увімк., понад захист</TM_BattleBrandStatusWarning>
+  <TM_BattleBrandRegenPreview>Реген зараз: {0}% → після наступної мітки: {1}% (ліміт {2}%)</TM_BattleBrandRegenPreview>
+
 </LanguageData>

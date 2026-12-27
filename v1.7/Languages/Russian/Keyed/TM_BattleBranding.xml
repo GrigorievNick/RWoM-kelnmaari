@@ -12,4 +12,26 @@
   <TM_BattleBrandMoteRegen>Нет метки: низкий реген</TM_BattleBrandMoteRegen>
   <TM_BattleBrandMoteMana>Нет метки: мало маны</TM_BattleBrandMoteMana>
   <TM_BrandBlockedRegen>{0} не может удержать ещё одну метку: реген маны упадёт с {1}% до {2}% (лимит {3}%). Метки расходуют реген даже в дремоте. Сначала снимите существующие.</TM_BrandBlockedRegen>
+
+  <TM_BattleBrandBlockedDailyShort>Пауза: следующая метка превысит дневной лимит маны.</TM_BattleBrandBlockedDailyShort>
+  <TM_BattleBrandBlockedDaily>{0} приостановил боевое клеймение: следующая метка превысит дневной лимит маны.</TM_BattleBrandBlockedDaily>
+  <TM_BattleBrandMoteDaily>Нет метки: дневной лимит маны</TM_BattleBrandMoteDaily>
+  <TM_BattleBrandWarnOnlySuffix>Только предупреждение: клеймение продолжается (настройка мода).</TM_BattleBrandWarnOnlySuffix>
+  <TM_BattleBrandWhyTitle>Почему не клеймит?</TM_BattleBrandWhyTitle>
+  <TM_BattleBrandWhyOff>Боевое клеймение выключено для этой пешки.</TM_BattleBrandWhyOff>
+  <TM_BattleBrandWhyUndrafted>Не в боевом режиме: боевое клеймение работает только в боевом режиме.</TM_BattleBrandWhyUndrafted>
+  <TM_BattleBrandWhyNone>Ничто не мешает.</TM_BattleBrandWhyNone>
+  <TM_BattleBrandWhyMana>Резерв маны: после метки останется меньше {0}% маны.</TM_BattleBrandWhyMana>
+  <TM_BattleBrandWhyRegen>Защита регена: ещё одна метка снизит реген маны с {0}% до {1}% (лимит {2}%).</TM_BattleBrandWhyRegen>
+  <TM_BattleBrandWhyDaily>Дневной лимит маны: сегодня потрачено {0} из {1}; следующая метка превысит лимит.</TM_BattleBrandWhyDaily>
+  <TM_BattleBrandWhyNoTarget>Нет подходящей цели: в радиусе {0} кл. нет призванного союзника или своего голема без выбранной метки.</TM_BattleBrandWhyNoTarget>
+  <TM_BattleBrandWhyWarnOnly>Включено «только предупреждать»: клеймит, несмотря на резерв маны и защиту регена.</TM_BattleBrandWhyWarnOnly>
+  <TM_BattleBrandPageStatus>Боевое клеймение: {0}</TM_BattleBrandPageStatus>
+  <TM_BattleBrandStatusOff>выкл.</TM_BattleBrandStatusOff>
+  <TM_BattleBrandStatusIdle>вкл. (ждёт боевого режима)</TM_BattleBrandStatusIdle>
+  <TM_BattleBrandStatusOn>вкл.</TM_BattleBrandStatusOn>
+  <TM_BattleBrandStatusPaused>пауза</TM_BattleBrandStatusPaused>
+  <TM_BattleBrandStatusWarning>вкл., сверх защиты</TM_BattleBrandStatusWarning>
+  <TM_BattleBrandRegenPreview>Реген сейчас: {0}% → после следующей метки: {1}% (лимит {2}%)</TM_BattleBrandRegenPreview>
+
 </LanguageData>

@@ -12,4 +12,26 @@
   <TM_BattleBrandMoteRegen>刻印不可：回復低下</TM_BattleBrandMoteRegen>
   <TM_BattleBrandMoteMana>刻印不可：マナ不足</TM_BattleBrandMoteMana>
   <TM_BrandBlockedRegen>{0} はこれ以上刻印を維持できません：マナ回復が {1}% から {2}% に下がります（下限 {3}%）。</TM_BrandBlockedRegen>
+
+  <TM_BattleBrandBlockedDailyShort>Paused: the next brand would go past the daily mana limit.</TM_BattleBrandBlockedDailyShort>
+  <TM_BattleBrandBlockedDaily>{0} paused battle branding: the next brand would go past the daily mana limit.</TM_BattleBrandBlockedDaily>
+  <TM_BattleBrandMoteDaily>No brand: daily mana limit</TM_BattleBrandMoteDaily>
+  <TM_BattleBrandWarnOnlySuffix>Warning only: still branding (mod setting).</TM_BattleBrandWarnOnlySuffix>
+  <TM_BattleBrandWhyTitle>Why isn't it branding?</TM_BattleBrandWhyTitle>
+  <TM_BattleBrandWhyOff>Battle branding is off for this pawn.</TM_BattleBrandWhyOff>
+  <TM_BattleBrandWhyUndrafted>Not drafted: battle branding only works while drafted.</TM_BattleBrandWhyUndrafted>
+  <TM_BattleBrandWhyNone>Nothing is blocking it.</TM_BattleBrandWhyNone>
+  <TM_BattleBrandWhyMana>Mana reserve: a brand would leave less than {0}% mana.</TM_BattleBrandWhyMana>
+  <TM_BattleBrandWhyRegen>Regen guard: one more brand would drop mana regen from {0}% to {1}% (limit {2}%).</TM_BattleBrandWhyRegen>
+  <TM_BattleBrandWhyDaily>Daily mana limit: {0} of {1} already spent today; the next brand would go past it.</TM_BattleBrandWhyDaily>
+  <TM_BattleBrandWhyNoTarget>No valid target: no drafted ally or own golem within {0} cells needs a chosen brand.</TM_BattleBrandWhyNoTarget>
+  <TM_BattleBrandWhyWarnOnly>Warn only is on: it still brands past the mana reserve and regen guard.</TM_BattleBrandWhyWarnOnly>
+  <TM_BattleBrandPageStatus>Battle branding: {0}</TM_BattleBrandPageStatus>
+  <TM_BattleBrandStatusOff>off</TM_BattleBrandStatusOff>
+  <TM_BattleBrandStatusIdle>on (waits for draft)</TM_BattleBrandStatusIdle>
+  <TM_BattleBrandStatusOn>on</TM_BattleBrandStatusOn>
+  <TM_BattleBrandStatusPaused>paused</TM_BattleBrandStatusPaused>
+  <TM_BattleBrandStatusWarning>on, past a guard</TM_BattleBrandStatusWarning>
+  <TM_BattleBrandRegenPreview>Regen now: {0}% → after next brand: {1}% (limit {2}%)</TM_BattleBrandRegenPreview>
+
 </LanguageData>
