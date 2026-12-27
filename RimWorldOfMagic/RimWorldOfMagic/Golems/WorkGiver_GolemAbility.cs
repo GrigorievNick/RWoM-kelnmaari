@@ -225,6 +225,46 @@ namespace TorannMagic.Golems
             return priority <= 0 ? 3 : priority;
         }
 
+        public static void ApplyWorkPriorities(Pawn_WorkSettings workSettings, TM_GolemDef golemDef,
+            List<TM_GolemUpgrade> upgrades, bool preserveExistingPriorities)
+        {
+            if (workSettings == null) return;
+
+            Extended.GolemWorkFix.EnsureTableSize(workSettings);
+
+            if (!preserveExistingPriorities)
+            {
+                foreach (WorkTypeDef workType in DefDatabase<WorkTypeDef>.AllDefs)
+                {
+                    workSettings.SetPriority(workType, 0);
+                }
+            }
+
+            if (golemDef?.golemWorkTypes == null) return;
+
+            foreach (TM_GolemDef.GolemWorkTypes workType in golemDef.golemWorkTypes)
+            {
+                ApplyWorkPriority(workSettings, workType, upgrades, preserveExistingPriorities);
+            }
+        }
+
+        public static void ApplyWorkPriority(Pawn_WorkSettings workSettings, TM_GolemDef.GolemWorkTypes workType,
+            List<TM_GolemUpgrade> upgrades, bool preserveExistingPriority)
+        {
+            if (workSettings == null || workType?.workTypeDef == null) return;
+
+            bool upgradeAvailable = !workType.requiresUpgrade
+                || (upgrades != null && Installed(upgrades, workType.golemUpgradeDef));
+            if (!workType.enabled || !upgradeAvailable)
+            {
+                workSettings.SetPriority(workType.workTypeDef, 0);
+            }
+            else if (!preserveExistingPriority)
+            {
+                workSettings.SetPriority(workType.workTypeDef, workType.priority);
+            }
+        }
+
         // Golems saved before their def listed this ability work have its work type off in their saved work settings.
         // Turn it on once for installed upgrades, as golem activation does. False while the golem isn't set up yet.
         public static bool EnableListedAbilityWork(TMPawnGolem pg)

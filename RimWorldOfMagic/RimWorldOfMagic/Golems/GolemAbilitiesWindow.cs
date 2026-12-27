@@ -82,7 +82,7 @@ namespace TorannMagic.Golems
                         cg.PawnGolem.ValidRangedVerbs(true);
                     }
                 }
-                cg?.PawnGolem?.SetGolemWorkPrioritiesAndSkills();
+                cg?.PawnGolem?.SetGolemWorkPrioritiesAndSkills(preserveExistingPriorities: true);
             }
             catch (NullReferenceException)
             {
@@ -171,7 +171,14 @@ namespace TorannMagic.Golems
                     if (workTypes[i].workTypeDef.relevantSkills?.Count > 0)
                     {
                         Rect upgradeRect = GetRowRect(rect1, num);
+                        bool wasEnabled = workTypes[i].enabled;
                         Widgets.CheckboxLabeled(upgradeRect, workTypes[i].workTypeDef.pawnLabel + " [" + cg.PawnGolem.skills.GetSkill(workTypes[i].upgradedSkill).Level + "]", ref workTypes[i].enabled, false);
+                        if (wasEnabled != workTypes[i].enabled && cg.PawnGolem.workSettings != null)
+                        {
+                            Extended.GolemWorkFix.EnsureTableSize(cg.PawnGolem.workSettings);
+                            cg.PawnGolem.workSettings.SetPriority(workTypes[i].workTypeDef,
+                                workTypes[i].enabled ? workTypes[i].priority : 0);
+                        }
                         TooltipHandler.TipRegion(upgradeRect, "TM_GolemWorkTypeEnabledDesc".Translate(workTypes[i].workTypeDef.pawnLabel));
                         num++;
                     }
@@ -190,6 +197,11 @@ namespace TorannMagic.Golems
                 foreach (TM_GolemDef.GolemWorkTypes gwt in workTypes)
                 {
                     gwt.enabled = true;
+                    if (cg.PawnGolem.workSettings != null)
+                    {
+                        Extended.GolemWorkFix.EnsureTableSize(cg.PawnGolem.workSettings);
+                        cg.PawnGolem.workSettings.SetPriority(gwt.workTypeDef, gwt.priority);
+                    }
                 }
             }
             GUI.EndScrollView();
