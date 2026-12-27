@@ -606,6 +606,8 @@ namespace TorannMagic
         private HashSet<string> defaulted = new HashSet<string>();
         // branders who also brand golems that don't follow them while drafted; empty on old saves = follow-only for all
         private HashSet<string> allGolems = new HashSet<string>(StringComparer.Ordinal);
+        // Not saved: per-pulse lookup keyed by thingIDNumber so it doesn't build the ThingID string
+        private readonly Dictionary<int, bool> followOnlyCache = new Dictionary<int, bool>();
 
         private HashSet<string> enabledSet = new HashSet<string>(StringComparer.Ordinal);
         // Runtime caches below are keyed by thingIDNumber so per-pulse lookups don't build the ThingID string
@@ -705,13 +707,23 @@ namespace TorannMagic
         }
 
         // On (default): battle branding brands only own golems that follow their master while drafted
-        public bool GolemsFollowOnly(Pawn p) => p == null || !allGolems.Contains(p.ThingID);
+        public bool GolemsFollowOnly(Pawn p)
+        {
+            if (p == null) return true;
+            if (!followOnlyCache.TryGetValue(p.thingIDNumber, out bool on))
+            {
+                on = !allGolems.Contains(p.ThingID);
+                followOnlyCache[p.thingIDNumber] = on;
+            }
+            return on;
+        }
 
         public void SetGolemsFollowOnly(Pawn p, bool on)
         {
             if (p == null) return;
             if (on) allGolems.Remove(p.ThingID);
             else allGolems.Add(p.ThingID);
+            followOnlyCache[p.thingIDNumber] = on;
         }
 
         public void SetEnabled(Pawn p, bool on)
@@ -827,6 +839,7 @@ namespace TorannMagic
                 enabledSet = new HashSet<string>(enabled, StringComparer.Ordinal);
                 chosenSets.Clear();
                 enabledCache.Clear();
+                followOnlyCache.Clear();
             }
         }
     }
