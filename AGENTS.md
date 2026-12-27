@@ -69,6 +69,22 @@ pwsh -File tests/run-regression-tests.ps1 -ArtifactsDir "<ExternalTempDir>/rwom-
 - **Cadence:** run focused `-Filter` checks while iterating; run the full suite once at a completed feature/block gate. Never report a full-suite pass by combining separate filtered runs.
 - **Graphical tests (when needed):** run only one graphical RimWorld instance at a time with an isolated profile and muted audio. In automated screenshot probes, set `TorannMagic.ModOptions.Settings.Instance.vfxQualityStartupChoiceDone = true` and close modal popups first.
 
+### Token-saving test workflow (local model offload)
+
+When the `local-vision` MCP or a local Ollama (`http://localhost:11434`, default model `qwen3.5:9b`) is available, the expensive agent plans, runs, and debugs; cheap local tools do the reading. Filter **before** you read an artifact — never summarize something already in context.
+
+1. **Exact checks → scripts, not models.** Exit codes, `grep -c` on expected/forbidden log lines (`Exception`, `Battle branding failed`), test-runner summaries, game state via RimBridge/C# queries. Read only the summary line and failing excerpts (`tail`/`grep -n -C3`), never full logs.
+2. **Screenshots → `local-vision` first, never raw full-screen images.**
+   - Text, numbers, labels, row order: `ocr` / `find_text` (deterministic, authoritative).
+   - Before/after or regression: `diff` (pixel ratio + changed boxes).
+   - Several visual expectations: one `check_ui` call; `ask_screenshot` for a single question.
+   - Only `unsure`, surprising `fail`, or icon/colour judgements reach you, and then only as a `crop` (≤768 px) of the relevant region.
+   - The model can be confidently wrong: never mark PASS/FAIL on its word alone when OCR/diff/state can decide.
+3. **Noisy text → local Qwen via Ollama** (grouping repeated exceptions, first relevant error, what changed between runs). Ask for a compact JSON verdict with evidence, e.g. `{"status":"needs_review","test":"save_reload","evidence":"Player.log:418"}`, then open only the cited lines:
+   `curl -s localhost:11434/api/chat -d '{"model":"qwen3.5:9b","stream":false,"think":false,"format":"json","messages":[{"role":"user","content":"<instruction + excerpt>"}]}'`
+4. **Report** which checks used API/state queries, OCR/diff, the local model, or your own image view, so token cost stays visible.
+
+
 ## 4. Performance rules & tips
 
 RWoM runs complex simulation systems (`AetherFlow`, `ColonyAtlas`, `Golems`, `ClassProgression`, autocast AI) alongside large modded RimWorld colonies. Profile heavy changes in-game with **Dubs Performance Analyzer** on an active stress base (pumps, pipes, active benches, moving golems with energy, casters, dense aether).
