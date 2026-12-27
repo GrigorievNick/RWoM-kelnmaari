@@ -153,7 +153,8 @@ namespace TorannMagic
     public sealed class GameComponent_BattleBrandingTargets : GameComponent
     {
         private Dictionary<string, string> rules = new Dictionary<string, string>();
-        private readonly Dictionary<string, BattleBrandTargetRules> cache = new Dictionary<string, BattleBrandTargetRules>(StringComparer.Ordinal);
+        // Keyed by thingIDNumber so the per-pulse lookup doesn't build the ThingID string
+        private readonly Dictionary<int, BattleBrandTargetRules> cache = new Dictionary<int, BattleBrandTargetRules>();
 
         public GameComponent_BattleBrandingTargets(Game game)
         {
@@ -165,10 +166,9 @@ namespace TorannMagic
         public BattleBrandTargetRules RulesFor(Pawn p)
         {
             if (p == null) return BattleBrandTargetRules.Default;
-            string id = p.ThingID;
-            if (cache.TryGetValue(id, out BattleBrandTargetRules r)) return r;
-            r = rules.TryGetValue(id, out string code) ? BattleBrandTargetRules.Parse(code) : BattleBrandTargetRules.Default;
-            cache[id] = r;
+            if (cache.TryGetValue(p.thingIDNumber, out BattleBrandTargetRules r)) return r;
+            r = rules.TryGetValue(p.ThingID, out string code) ? BattleBrandTargetRules.Parse(code) : BattleBrandTargetRules.Default;
+            cache[p.thingIDNumber] = r;
             return r;
         }
 
@@ -189,9 +189,8 @@ namespace TorannMagic
 
         private void Store(Pawn p, BattleBrandTargetRules r)
         {
-            string id = p.ThingID;
-            cache[id] = r;
-            rules[id] = r.Encode();
+            cache[p.thingIDNumber] = r;
+            rules[p.ThingID] = r.Encode();
         }
 
         public override void ExposeData()
