@@ -92,6 +92,7 @@ internal static class UserReportedBugFixesTests
         yield return new("UserBugFixes.Batch93.ChronomancerVfxRitualSurgeBioferriteArcanistAndPerspectiveShift", ChronomancerVfxRitualSurgeBioferriteArcanistAndPerspectiveShift);
         yield return new("UserBugFixes.Wiki.AetherEngineeringProstheticsReactionsDeviceGuidesCodexAnd8LanguageParity", WikiAetherEngineeringProstheticsReactionsDeviceGuidesCodexAnd8LanguageParity);
         yield return new("UserBugFixes.Classic.PhaseStrikeReachHighlightAndElixirPermanentScarHealing", PhaseStrikeReachHighlightAndElixirPermanentScarHealing);
+        yield return new("UserBugFixes.ArcaneForge.DoMagicBillDelegatesToVanillaIngredientSearchAndRimLayersScope", DoMagicBillDelegatesToVanillaIngredientSearchAndRimLayersScope);
     }
 
     private static void CeEquipmentCacheAndSmokeRewardFallback(RuntimeFixture f)
@@ -6363,6 +6364,120 @@ internal static class UserReportedBugFixesTests
         {
             harmonyType.GetMethod("UnpatchAll")!.Invoke(harmony, [patchId]);
             JobDefOf.DoBill = oldDoBill;
+            BillRepeatModeDefOf.Forever = oldRepeat;
+            Current.Game = oldGame;
+        }
+    }
+
+    private static bool s_doBillHelperCalled;
+
+    private static bool TestDoBillHelperPrefix(List<ThingCount> chosen, ref bool __result)
+    {
+        s_doBillHelperCalled = true;
+        var sentinel = (Thing)RuntimeHelpers.GetUninitializedObject(typeof(ThingWithComps));
+        sentinel.stackCount = 1;
+        chosen.Clear();
+        chosen.Add(new ThingCount(sentinel, 1));
+        __result = true;
+        return false;
+    }
+
+    private static void DoMagicBillDelegatesToVanillaIngredientSearchAndRimLayersScope(RuntimeFixture f)
+    {
+        var harmonyAsm = Assembly.Load("0Harmony");
+        Type harmonyType = harmonyAsm.GetType("HarmonyLib.Harmony", throwOnError: true)!;
+        Type harmonyMethodType = harmonyAsm.GetType("HarmonyLib.HarmonyMethod", throwOnError: true)!;
+        const string patchId = "rwom.test.domagicbill.vanilla_delegate";
+        object harmony = Activator.CreateInstance(harmonyType, patchId)!;
+
+        s_doBillHelperCalled = false;
+        var oldGame = Current.Game;
+        var oldRepeat = BillRepeatModeDefOf.Forever;
+        try
+        {
+            var fakeGame = (Game)RuntimeHelpers.GetUninitializedObject(typeof(Game));
+            fakeGame.tickManager = (TickManager)RuntimeHelpers.GetUninitializedObject(typeof(TickManager));
+            fakeGame.uniqueIDsManager = new UniqueIDsManager();
+            Current.Game = fakeGame;
+            BillRepeatModeDefOf.Forever ??= new BillRepeatModeDef { defName = "Forever" };
+
+            MethodInfo helper = typeof(WorkGiver_DoBill).GetMethod(
+                "TryFindBestIngredientsHelper",
+                BindingFlags.NonPublic | BindingFlags.Static)!;
+            Check.NotNull(helper, "WorkGiver_DoBill.TryFindBestIngredientsHelper exists");
+
+            var prefix = Activator.CreateInstance(
+                harmonyMethodType,
+                typeof(UserReportedBugFixesTests).GetMethod(nameof(TestDoBillHelperPrefix), BindingFlags.NonPublic | BindingFlags.Static)!)!;
+            harmonyType.GetMethod("Patch")!.Invoke(harmony, [helper, prefix, null, null, null]);
+
+            var forgeDef = (ThingDef)RuntimeHelpers.GetUninitializedObject(typeof(ThingDef));
+            forgeDef.defName = "TableArcaneForge";
+            forgeDef.hasInteractionCell = false;
+            var forge = (Building_WorkTable)RuntimeHelpers.GetUninitializedObject(typeof(Building_WorkTable));
+            forge.def = forgeDef;
+            forge.Position = new IntVec3(5, 0, 5);
+            forge.billStack = new BillStack(forge);
+
+            var magicyteDef = (ThingDef)RuntimeHelpers.GetUninitializedObject(typeof(ThingDef));
+            magicyteDef.defName = "RawMagicyte";
+            var ing = new IngredientCount();
+            ing.filter = new ThingFilter();
+            var allowedDefsField = typeof(ThingFilter).GetField("allowedDefs", BindingFlags.Instance | BindingFlags.NonPublic)!;
+            var allowedDefs = allowedDefsField.GetValue(ing.filter) as HashSet<ThingDef>;
+            if (allowedDefs == null)
+            {
+                allowedDefs = new HashSet<ThingDef>();
+                allowedDefsField.SetValue(ing.filter, allowedDefs);
+            }
+            allowedDefs.Add(magicyteDef);
+            ing.SetBaseCount(10f);
+
+            var recipe = new RecipeDef
+            {
+                defName = "TM_TestMagicForgeRecipe",
+                ingredients = new List<IngredientCount> { ing },
+                fixedIngredientFilter = new ThingFilter(),
+                defaultIngredientFilter = new ThingFilter()
+            };
+            var bill = new Bill_Production(recipe)
+            {
+                billStack = forge.billStack,
+                ingredientSearchRadius = 999f,
+                ingredientFilter = new ThingFilter()
+            };
+            var pawn = (Pawn)RuntimeHelpers.GetUninitializedObject(typeof(Pawn));
+            var chosen = new List<ThingCount>();
+
+            MethodInfo magicTryFind = typeof(WorkGiver_DoMagicBill).GetMethod(
+                "TryFindBestBillIngredients",
+                BindingFlags.NonPublic | BindingFlags.Static)!;
+            Check.NotNull(magicTryFind, "WorkGiver_DoMagicBill.TryFindBestBillIngredients exists");
+
+            bool found = (bool)magicTryFind.Invoke(null, [bill, pawn, forge, chosen])!;
+            Check.Equal(true, found, "WorkGiver_DoMagicBill ingredient search succeeds via vanilla helper");
+            Check.Equal(true, s_doBillHelperCalled, "WorkGiver_DoMagicBill must delegate through WorkGiver_DoBill.TryFindBestIngredientsHelper so RimLayers multi-floor patches run");
+            Check.Equal(1, chosen.Count, "chosen ingredients populated by patched WorkGiver_DoBill helper");
+
+            // Also verify RimLayersAdapter.ComputeScopedQueryMap contract in Integrations assembly
+            string? intAsmPath = Environment.GetEnvironmentVariable("RWOM_INTEGRATIONS_ASSEMBLY");
+            if (!string.IsNullOrEmpty(intAsmPath) && File.Exists(intAsmPath))
+            {
+                var intAsm = Assembly.LoadFrom(intAsmPath);
+                Type adapterType = intAsm.GetType("TorannMagic.Integrations.RimLayersAdapter", throwOnError: true)!;
+                MethodInfo scopeMethod = adapterType.GetMethod("ComputeScopedQueryMap", BindingFlags.Public | BindingFlags.Static)!;
+                Check.NotNull(scopeMethod, "RimLayersAdapter.ComputeScopedQueryMap exists");
+                var map = (Map)RuntimeHelpers.GetUninitializedObject(typeof(Map));
+                Check.Equal(map, scopeMethod.Invoke(null, [map, true, true]), "spawned pawn on layered map scopes QueryGeometry.CurrentMap");
+                Check.Equal(null, scopeMethod.Invoke(null, [map, true, false]), "non-layered map clears QueryGeometry.CurrentMap");
+                Check.Equal(null, scopeMethod.Invoke(null, [map, false, true]), "unspawned pawn clears QueryGeometry.CurrentMap");
+                Check.Equal(null, scopeMethod.Invoke(null, [null, true, true]), "null map clears QueryGeometry.CurrentMap");
+            }
+        }
+        finally
+        {
+            harmonyType.GetMethod("UnpatchAll")!.Invoke(harmony, [patchId]);
+            s_doBillHelperCalled = false;
             BillRepeatModeDefOf.Forever = oldRepeat;
             Current.Game = oldGame;
         }

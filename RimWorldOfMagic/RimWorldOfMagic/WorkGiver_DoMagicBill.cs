@@ -105,7 +105,31 @@ namespace TorannMagic
 
         private static List<IngredientCount> ingredientsOrdered = new List<IngredientCount>();
 
+        private static List<IngredientCount> tmpMissingIngredients = new List<IngredientCount>();
+
         private static List<Thing> tmpMedicine = new List<Thing>();
+
+        private delegate bool VanillaTryFindBestBillIngredientsDelegate(Bill bill, Pawn pawn, Thing billGiver, List<ThingCount> chosen, List<IngredientCount> missingIngredients);
+
+        private static readonly VanillaTryFindBestBillIngredientsDelegate VanillaTryFindBestBillIngredients = ResolveVanillaTryFindBestBillIngredients();
+
+        private static VanillaTryFindBestBillIngredientsDelegate ResolveVanillaTryFindBestBillIngredients()
+        {
+            var method = AccessTools.Method(
+                typeof(WorkGiver_DoBill),
+                "TryFindBestBillIngredients",
+                new[] { typeof(Bill), typeof(Pawn), typeof(Thing), typeof(List<ThingCount>), typeof(List<IngredientCount>) });
+            if (method == null)
+                return null;
+            try
+            {
+                return (VanillaTryFindBestBillIngredientsDelegate)Delegate.CreateDelegate(typeof(VanillaTryFindBestBillIngredientsDelegate), method);
+            }
+            catch
+            {
+                return null;
+            }
+        }
 
         private static DefCountList availableCounts = new DefCountList();
 
@@ -422,6 +446,24 @@ namespace TorannMagic
 
         private static bool TryFindBestBillIngredients(Bill bill, Pawn pawn, Thing billGiver, List<ThingCount> chosen)
         {
+            if (VanillaTryFindBestBillIngredients != null)
+            {
+                tmpMissingIngredients.Clear();
+                try
+                {
+                    return VanillaTryFindBestBillIngredients(bill, pawn, billGiver, chosen, tmpMissingIngredients);
+                }
+                finally
+                {
+                    tmpMissingIngredients.Clear();
+                }
+            }
+
+            return TryFindBestBillIngredientsFallback(bill, pawn, billGiver, chosen);
+        }
+
+        private static bool TryFindBestBillIngredientsFallback(Bill bill, Pawn pawn, Thing billGiver, List<ThingCount> chosen)
+        {
             chosen.Clear();
             newRelevantThings.Clear();
             if (bill.recipe.ingredients.Count == 0)
@@ -583,7 +625,7 @@ namespace TorannMagic
             availableCounts.GenerateFrom(availableThings);
             for (int i = 0; i < ingredientsOrdered.Count; i++)
             {
-                IngredientCount ingredientCount = recipe.ingredients[i];
+                IngredientCount ingredientCount = ingredientsOrdered[i];
                 bool flag = false;
                 for (int j = 0; j < availableCounts.Count; j++)
                 {

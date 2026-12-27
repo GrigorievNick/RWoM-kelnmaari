@@ -1,4 +1,7 @@
+using System.Reflection;
+using System.Runtime.CompilerServices;
 using System.Xml.Linq;
+using Verse;
 
 namespace RWoM.RegressionTests;
 
@@ -7,6 +10,7 @@ internal static class Stage3AppliancesTests
     public static IEnumerable<TestCase> Cases()
     {
         yield return new("Stage3.AetherAppliances11DefsTexturesRecipesAndRussianL10n", AetherAppliances11DefsTexturesRecipesAndRussianL10n);
+        yield return new("Stage3.AetherAppliancesRuntimeRecipeMirror", AetherAppliancesRuntimeRecipeMirror);
     }
 
     private static void AetherAppliances11DefsTexturesRecipesAndRussianL10n(RuntimeFixture fixture)
@@ -102,5 +106,73 @@ internal static class Stage3AppliancesTests
             Check.Equal(true, patchText.Contains($"defName='{wg}'", StringComparison.Ordinal) && patchText.Contains($"<li>{wb}</li>", StringComparison.Ordinal),
                 $"WorkGiver {wg} registers {wb} in fixedBillGiverDefs");
         }
+    }
+
+    private static void AetherAppliancesRuntimeRecipeMirror(RuntimeFixture fixture)
+    {
+        string? aaDll = Environment.GetEnvironmentVariable("RWOM_AETHER_APPLIANCES_ASSEMBLY");
+        if (string.IsNullOrEmpty(aaDll) || !File.Exists(aaDll))
+            aaDll = Path.Combine(fixture.Repository, "RWOM-Aether-Appliance/v1.7/Assemblies/TorannMagic.AetherAppliances.dll");
+        Check.Equal(true, File.Exists(aaDll), "TorannMagic.AetherAppliances.dll exists");
+
+        var asm = Assembly.LoadFrom(aaDll);
+        Type mirrorType = asm.GetType("TorannMagic.AetherAppliances.AetherRecipeMirror", throwOnError: true)!;
+        MethodInfo mirrorMethod = mirrorType.GetMethod("MirrorRecipes", BindingFlags.Public | BindingFlags.Static)!;
+        Check.NotNull(mirrorMethod, "AetherRecipeMirror.MirrorRecipes exists");
+
+        ThingDef MakeBench(string name)
+        {
+            var td = (ThingDef)RuntimeHelpers.GetUninitializedObject(typeof(ThingDef));
+            td.defName = name;
+            return td;
+        }
+
+        var electricSmithy = MakeBench("ElectricSmithy");
+        var fueledSmithy = MakeBench("FueledSmithy");
+        var machining = MakeBench("TableMachining");
+        var fab = MakeBench("FabricationBench");
+        var aaSmithy = MakeBench("TM_AA_Smithy");
+        var aaMachining = MakeBench("TM_AA_MachiningTable");
+        var aaFab = MakeBench("TM_AA_FabricationBench");
+
+        var directRecipe = new RecipeDef { defName = "TM_TestDirectMachiningRecipe" };
+        machining.recipes = new List<RecipeDef> { directRecipe };
+
+        FieldInfo cacheField = typeof(ThingDef).GetField("allRecipesCached", BindingFlags.Instance | BindingFlags.NonPublic)!;
+        cacheField.SetValue(aaSmithy, new List<RecipeDef>());
+        cacheField.SetValue(aaMachining, new List<RecipeDef>());
+        cacheField.SetValue(aaFab, new List<RecipeDef>());
+
+        var rElectric = new RecipeDef { defName = "TM_TestLateElectricWeapon", recipeUsers = new List<ThingDef> { electricSmithy } };
+        var rFueledOnly = new RecipeDef { defName = "TM_TestFueledOnlyWeapon", recipeUsers = new List<ThingDef> { fueledSmithy } };
+        var rBothSmithies = new RecipeDef { defName = "TM_TestBothSmithiesWeapon", recipeUsers = new List<ThingDef> { electricSmithy, fueledSmithy } };
+        var rMachining = new RecipeDef { defName = "TM_TestLateGun", recipeUsers = new List<ThingDef> { machining } };
+        var rFab = new RecipeDef { defName = "TM_TestLateSpacerGun", recipeUsers = new List<ThingDef> { fab } };
+
+        var allThings = new[] { electricSmithy, fueledSmithy, machining, fab, aaSmithy, aaMachining, aaFab };
+        var allRecipes = new[] { rElectric, rFueledOnly, rBothSmithies, rMachining, rFab };
+
+        object?[] args1 = [allThings, allRecipes, 0];
+        int added1 = (int)mirrorMethod.Invoke(null, args1)!;
+        int addedBuildings1 = (int)args1[2]!;
+
+        Check.Equal(5, added1, "all 5 late recipes mirror onto matching Aether benches without duplicates");
+        Check.Equal(1, addedBuildings1, "direct ThingDef.recipes entry mirrors from TableMachining to TM_AA_MachiningTable");
+        Check.Equal(true, rElectric.recipeUsers.Contains(aaSmithy), "ElectricSmithy recipe mirrored to TM_AA_Smithy");
+        Check.Equal(true, rFueledOnly.recipeUsers.Contains(aaSmithy), "FueledSmithy-only recipe mirrored to TM_AA_Smithy");
+        Check.Equal(1, rBothSmithies.recipeUsers.Count(u => u == aaSmithy), "combined smithy recipe adds TM_AA_Smithy once");
+        Check.Equal(true, rMachining.recipeUsers.Contains(aaMachining), "TableMachining recipe mirrored to TM_AA_MachiningTable");
+        Check.Equal(true, rFab.recipeUsers.Contains(aaFab), "FabricationBench recipe mirrored to TM_AA_FabricationBench");
+        Check.Equal(true, aaMachining.recipes != null && aaMachining.recipes.Contains(directRecipe), "TM_AA_MachiningTable.recipes contains direct recipe");
+        Check.Equal(null, cacheField.GetValue(aaSmithy), "allRecipesCached cleared on dirty TM_AA_Smithy");
+        Check.Equal(null, cacheField.GetValue(aaMachining), "allRecipesCached cleared on dirty TM_AA_MachiningTable");
+        Check.Equal(null, cacheField.GetValue(aaFab), "allRecipesCached cleared on dirty TM_AA_FabricationBench");
+
+        // Second pass must be idempotent
+        object?[] args2 = [allThings, allRecipes, 0];
+        int added2 = (int)mirrorMethod.Invoke(null, args2)!;
+        int addedBuildings2 = (int)args2[2]!;
+        Check.Equal(0, added2, "second MirrorRecipes pass adds no duplicate recipeUsers");
+        Check.Equal(0, addedBuildings2, "second MirrorRecipes pass adds no duplicate building recipes");
     }
 }
