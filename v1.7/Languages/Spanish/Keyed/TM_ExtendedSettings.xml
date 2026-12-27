@@ -75,6 +75,8 @@
   <TM_Ext_BrandMinRegenDesc>Se rechaza un nuevo vínculo de marca si la regeneración de maná del marcador cayera por debajo de este valor. 0 desactiva el límite.</TM_Ext_BrandMinRegenDesc>
   <TM_Ext_BrandRegenGuardManual>Aplicar también el límite de regeneración de maná a los lanzamientos manuales</TM_Ext_BrandRegenGuardManual>
   <TM_Ext_BrandRegenGuardManualDesc>Desactivado: el límite solo detiene el marcado de combate.</TM_Ext_BrandRegenGuardManualDesc>
+  <TM_Ext_BrandGuardWarnOnly>Battle branding: warn only, don't block</TM_Ext_BrandGuardWarnOnly>
+  <TM_Ext_BrandGuardWarnOnlyDesc>On: battle branding still casts past the mana reserve and the regen guard and only shows a warning. Off: it stops casting. The daily mana limit always blocks.</TM_Ext_BrandGuardWarnOnlyDesc>
   <TM_Ext_BrandManaReserve>Maná que reserva el marcado de combate:</TM_Ext_BrandManaReserve>
   <TM_Ext_BrandManaReserveDesc>El marcado de combate deja de lanzar por debajo de esta cantidad de maná.</TM_Ext_BrandManaReserveDesc>
   <TM_Ext_BrandAutoDispel>Disipar marcas cuando el marcador y el objetivo están separados</TM_Ext_BrandAutoDispel>

@@ -33,5 +33,7 @@
   <TM_BattleBrandStatusPaused>пауза</TM_BattleBrandStatusPaused>
   <TM_BattleBrandStatusWarning>увімк., понад захист</TM_BattleBrandStatusWarning>
   <TM_BattleBrandRegenPreview>Реген зараз: {0}% → після наступної мітки: {1}% (ліміт {2}%)</TM_BattleBrandRegenPreview>
+  <TM_BattleBrandingGolemsFollowOnly>Бойове таврування: лише големи, що йдуть за господарем у бойовому режимі</TM_BattleBrandingGolemsFollowOnly>
+  <TM_BattleBrandingGolemsFollowOnlyDesc>Увімк.: бойове таврування таврує лише тих големів цього таврувальника, які йдуть за господарем у бойовому режимі. Вимк.: таврує всіх його големів у радіусі.</TM_BattleBrandingGolemsFollowOnlyDesc>
 
 </LanguageData>

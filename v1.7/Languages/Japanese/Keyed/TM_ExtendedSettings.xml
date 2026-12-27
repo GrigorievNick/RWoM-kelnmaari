@@ -75,6 +75,8 @@
   <TM_Ext_BrandMinRegenDesc>新しい刻印リンクによって術者のマナ回復がこの値を下回る場合、付与を拒否します。0 で制限を解除します。</TM_Ext_BrandMinRegenDesc>
   <TM_Ext_BrandRegenGuardManual>手動での刻印付与にもマナ回復制限を適用する</TM_Ext_BrandRegenGuardManual>
   <TM_Ext_BrandRegenGuardManualDesc>オフ：制限は戦闘刻印のみに適用されます。</TM_Ext_BrandRegenGuardManualDesc>
+  <TM_Ext_BrandGuardWarnOnly>Battle branding: warn only, don't block</TM_Ext_BrandGuardWarnOnly>
+  <TM_Ext_BrandGuardWarnOnlyDesc>On: battle branding still casts past the mana reserve and the regen guard and only shows a warning. Off: it stops casting. The daily mana limit always blocks.</TM_Ext_BrandGuardWarnOnlyDesc>
   <TM_Ext_BrandManaReserve>戦闘刻印で予備として残すマナ：</TM_Ext_BrandManaReserve>
   <TM_Ext_BrandManaReserveDesc>マナがこの値を下回ると、戦闘刻印の付与を停止します。</TM_Ext_BrandManaReserveDesc>
   <TM_Ext_BrandAutoDispel>術者と対象が離れたら刻印を解除する</TM_Ext_BrandAutoDispel>
