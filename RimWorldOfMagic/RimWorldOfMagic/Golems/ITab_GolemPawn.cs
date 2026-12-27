@@ -13,7 +13,9 @@ namespace TorannMagic.Golems
     internal class ITab_GolemPawn : ITab
     {
         private static readonly Vector2 WinSize = new Vector2(432f, 584f);
+        private static readonly List<TM_GolemUpgrade> NoUpgrades = new List<TM_GolemUpgrade>();
         private Vector2 scrollPosition = Vector2.zero;
+        private int selectedSubTab;
         private string pawnMasterName = "None";
         private bool abilityOptions = false;
         private bool changeName = false;
@@ -54,7 +56,9 @@ namespace TorannMagic.Golems
             get
             {
                 int num = 0;
-                foreach(TM_GolemUpgrade gu in Upgrades)
+                List<TM_GolemUpgrade> upgrades = Upgrades;
+                if (upgrades == null) return num;
+                foreach(TM_GolemUpgrade gu in upgrades)
                 {
                     if(Extended.GolemUpgradeList.Shows(gu))
                     {
@@ -69,7 +73,8 @@ namespace TorannMagic.Golems
         {
             get
             {
-                return Upgrades != null && Upgrades.Count > 0;
+                return Find.Selector.SingleSelectedThing is TMPawnGolem golem
+                    && golem.TryGetComp<CompGolem>() != null;
             }
         }
 
@@ -80,9 +85,19 @@ namespace TorannMagic.Golems
         }
 
         protected override void FillTab()
-        {            
+        {
             TMPawnGolem golem_pawn  = Find.Selector.SingleSelectedThing as TMPawnGolem;
-            if(golem_pawn != null && Upgrades != null)
+            if (golem_pawn == null || golem_pawn.Golem == null) return;
+
+            DrawSubTabs();
+            if (selectedSubTab == 1)
+            {
+                DrawWorkPriorities(golem_pawn);
+                return;
+            }
+
+            List<TM_GolemUpgrade> installedUpgrades = Upgrades ?? NoUpgrades;
+            if (installedUpgrades != null)
             {
                 if (golem_pawn.Golem.pawnMaster != null)
                 {
@@ -94,8 +109,8 @@ namespace TorannMagic.Golems
                 }
                 int num = 2;
                 float scrollHeight = ActiveUpgradeCount > 3 ? 470 + ActiveUpgradeCount * 20 : 550;
-                Rect canvas = new Rect(17f, 17f, ITab_GolemPawn.WinSize.x, ITab_GolemPawn.WinSize.y);
-                Rect rect = new Rect(canvas.x, canvas.y, ITab_GolemPawn.WinSize.x - 34f, ITab_GolemPawn.WinSize.y - 34f);
+                Rect canvas = new Rect(17f, 48f, ITab_GolemPawn.WinSize.x, ITab_GolemPawn.WinSize.y);
+                Rect rect = new Rect(canvas.x, canvas.y, ITab_GolemPawn.WinSize.x - 34f, ITab_GolemPawn.WinSize.y - 68f);
                 Rect sRect = new Rect(rect.x, rect.y, rect.width - 34, scrollHeight);
                 scrollPosition = GUI.BeginScrollView(rect, scrollPosition, sRect, false, true);
 
@@ -233,7 +248,7 @@ namespace TorannMagic.Golems
                 num++;                
                 Text.Font = GameFont.Tiny;
                 Rect rectUpgrades = GetRowRect(rect2, num);                
-                foreach(TM_GolemUpgrade gu in Upgrades)
+                foreach(TM_GolemUpgrade gu in installedUpgrades)
                 {                    
                     if (Extended.GolemUpgradeList.Shows(gu) && gu.golemUpgradeDef.maxLevel > 0)
                     {
@@ -259,6 +274,102 @@ namespace TorannMagic.Golems
                 GUI.color = Color.white;
                 Text.Anchor = TextAnchor.UpperLeft;
             }
+        }
+
+        private void DrawSubTabs()
+        {
+            Rect tabBar = new Rect(17f, 17f, WinSize.x - 34f, 28f);
+            float tabWidth = (tabBar.width - 6f) / 2f;
+            if (Widgets.ButtonText(new Rect(tabBar.x, tabBar.y, tabWidth, tabBar.height),
+                "TM_GolemSettingsTab".Translate(), true, selectedSubTab == 0, true))
+            {
+                selectedSubTab = 0;
+                scrollPosition = Vector2.zero;
+            }
+            if (Widgets.ButtonText(new Rect(tabBar.x + tabWidth + 6f, tabBar.y, tabWidth, tabBar.height),
+                "TM_GolemWorkPrioritiesTab".Translate(), true, selectedSubTab == 1, true))
+            {
+                selectedSubTab = 1;
+                scrollPosition = Vector2.zero;
+            }
+        }
+
+        private void DrawWorkPriorities(TMPawnGolem golem)
+        {
+            List<TM_GolemDef.GolemWorkTypes> workTypes = golem.GolemDef?.golemWorkTypes;
+            Pawn_WorkSettings workSettings = golem.workSettings;
+            if (workSettings != null)
+            {
+                Extended.GolemWorkFix.EnsureTableSize(workSettings);
+            }
+
+            Rect rect = new Rect(17f, 48f, WinSize.x - 34f, WinSize.y - 68f);
+            int rowCount = workTypes?.Count ?? 0;
+            float contentHeight = Math.Max(rect.height, 40f + rowCount * 34f);
+            Rect viewRect = new Rect(0f, 0f, rect.width - 16f, contentHeight);
+            scrollPosition = GUI.BeginScrollView(rect, scrollPosition, viewRect, false, true);
+
+            Text.Font = GameFont.Medium;
+            Widgets.Label(new Rect(0f, 0f, viewRect.width, 30f), "TM_GolemWorkPrioritiesTab".Translate());
+            Text.Font = GameFont.Small;
+
+            if (workTypes == null || workTypes.Count == 0)
+            {
+                Widgets.Label(new Rect(0f, 36f, viewRect.width, 28f), "TM_GolemNoWorkTypes".Translate());
+            }
+            else
+            {
+                HashSet<WorkTypeDef> drawnWorkTypes = new HashSet<WorkTypeDef>();
+                float y = 36f;
+                foreach (TM_GolemDef.GolemWorkTypes workType in workTypes)
+                {
+                    WorkTypeDef def = workType?.workTypeDef;
+                    if (def == null || !drawnWorkTypes.Add(def)) continue;
+
+                    bool available = WorkTypeAvailable(workTypes, def, golem.Golem.Upgrades);
+                    Rect row = new Rect(0f, y, viewRect.width, 30f);
+                    Widgets.Label(new Rect(row.x, row.y, 150f, row.height), def.pawnLabel);
+                    if (available && workSettings != null)
+                    {
+                        int priority = workSettings.GetPriority(def);
+                        Rect sliderRect = new Rect(row.x + 154f, row.y, row.width - 194f, row.height);
+                        int newPriority = Mathf.RoundToInt(Widgets.HorizontalSlider(sliderRect,
+                            priority, 0f, 4f, false, null, "0", "4", 1f));
+                        if (newPriority != priority)
+                        {
+                            workSettings.SetPriority(def, newPriority);
+                        }
+                        Widgets.Label(new Rect(row.xMax - 36f, row.y, 36f, row.height),
+                            newPriority == 0 ? "TM_GolemWorkPriorityOff".Translate() : newPriority.ToString());
+                    }
+                    else
+                    {
+                        Widgets.Label(new Rect(row.x + 154f, row.y, row.width - 154f, row.height),
+                            "TM_GolemWorkTypeUnavailable".Translate());
+                    }
+                    y += 34f;
+                }
+            }
+
+            GUI.EndScrollView();
+            Text.Font = GameFont.Small;
+            Text.Anchor = TextAnchor.UpperLeft;
+        }
+
+        private static bool WorkTypeAvailable(List<TM_GolemDef.GolemWorkTypes> workTypes, WorkTypeDef workTypeDef,
+            List<TM_GolemUpgrade> upgrades)
+        {
+            foreach (TM_GolemDef.GolemWorkTypes workType in workTypes)
+            {
+                if (workType?.workTypeDef != workTypeDef || !workType.enabled) continue;
+                if (!workType.requiresUpgrade) return true;
+                if (upgrades == null || workType.golemUpgradeDef == null) continue;
+                foreach (TM_GolemUpgrade upgrade in upgrades)
+                {
+                    if (upgrade?.golemUpgradeDef == workType.golemUpgradeDef && upgrade.currentLevel > 0) return true;
+                }
+            }
+            return false;
         }
 
         public static Rect GetRowRect(Rect inRect, int row, float addedHeight = 0f)

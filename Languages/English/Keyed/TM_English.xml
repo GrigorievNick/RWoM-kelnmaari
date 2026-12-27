@@ -2277,6 +2277,11 @@ Level 3: all 4 effects</TM_CombatDrugs_pwr_desc>
 
 <!-- ============ Golem Menu's ===================-->
 <TabGolem>Golem</TabGolem>
+<TM_GolemSettingsTab>Settings</TM_GolemSettingsTab>
+<TM_GolemWorkPrioritiesTab>Work priorities</TM_GolemWorkPrioritiesTab>
+<TM_GolemWorkPriorityOff>Off</TM_GolemWorkPriorityOff>
+<TM_GolemWorkTypeUnavailable>Unavailable</TM_GolemWorkTypeUnavailable>
+<TM_GolemNoWorkTypes>No work types are configured for this golem.</TM_GolemNoWorkTypes>
 <TM_GolemAbilities>{0}'s Abilities</TM_GolemAbilities>
 <TM_GolemAbilitiesButton>Abilities</TM_GolemAbilitiesButton>
 <TM_GolemAbilityEnabledDesc>Toggles use of {0}: {1}</TM_GolemAbilityEnabledDesc>
