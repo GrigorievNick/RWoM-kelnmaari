@@ -17,6 +17,7 @@ internal static class GolemAbilityWorkTests
         yield return new("GolemAbilityWork.WorkTypeGatesAbility", WorkTypeGatesAbility);
         yield return new("GolemAbilityWork.PawnWorkSettingGatesAbilityJob", PawnWorkSettingGatesAbilityJob);
         yield return new("GolemAbilityWork.OldSaveGolemsGetAbilityWorkEnabled", OldSaveGolemsGetAbilityWorkEnabled);
+        yield return new("GolemAbilityWork.WorkPrioritySyncPreservesExistingPriority", WorkPrioritySyncPreservesExistingPriority);
         yield return new("GolemAbilityWork.BothCleaversWorkIndependently", BothCleaversWorkIndependently);
         yield return new("GolemAbilityWork.VanillaGiversDroppedForAbilityWorkTypes", VanillaGiversDropped);
     }
@@ -150,6 +151,38 @@ internal static class GolemAbilityWorkTests
         }
         Check.Equal(2, w.Golem.workSettings.GetPriority(mining), "saved golem with the laser gets Mining on");
         Check.Equal(0, w.Golem.workSettings.GetPriority(cutting), "work for an upgrade that isn't installed stays off");
+    }
+
+    private static void WorkPrioritySyncPreservesExistingPriority(RuntimeFixture f)
+    {
+        var mining = Work("Mining");
+        var hauling = Work("Hauling");
+        using var w = new World();
+        var laser = w.Upgrade("Laser", 20f);
+        var entry = new TM_GolemDef.GolemWorkTypes
+        {
+            workTypeDef = mining,
+            priority = 3,
+            golemUpgradeDef = laser.golemUpgradeDef,
+            requiresUpgrade = true,
+            abilityWork = true
+        };
+
+        w.Priority(mining, 1);
+        w.Priority(hauling, 2);
+        w.GolemDef.golemWorkTypes = [entry];
+        GolemAbilityWork.ApplyWorkPriorities(w.Golem.workSettings, w.GolemDef, [laser], preserveExistingPriorities: true);
+        Check.Equal(1, w.Golem.workSettings.GetPriority(mining), "load sync preserves the Work tab priority");
+        Check.Equal(2, w.Golem.workSettings.GetPriority(hauling), "load sync preserves work types absent from the current golem definition");
+
+        entry.enabled = false;
+        GolemAbilityWork.ApplyWorkPriorities(w.Golem.workSettings, w.GolemDef, [laser], preserveExistingPriorities: true);
+        Check.Equal(0, w.Golem.workSettings.GetPriority(mining), "the Abilities toggle still disables its work type");
+
+        entry.enabled = true;
+        GolemAbilityWork.ApplyWorkPriorities(w.Golem.workSettings, w.GolemDef, [laser], preserveExistingPriorities: false);
+        Check.Equal(3, w.Golem.workSettings.GetPriority(mining), "initialization applies the definition priority");
+        Check.Equal(0, w.Golem.workSettings.GetPriority(hauling), "initialization clears work types not allowed by the golem definition");
     }
 
     private static void BothCleaversWorkIndependently(RuntimeFixture f)

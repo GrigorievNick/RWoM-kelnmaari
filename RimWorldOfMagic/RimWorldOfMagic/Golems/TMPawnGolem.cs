@@ -271,7 +271,7 @@ namespace TorannMagic.Golems
                 workRulesSynced = true;
                 try
                 {
-                    if (GolemDef != null && Golem?.Upgrades != null) SetGolemWorkPrioritiesAndSkills();
+                    if (GolemDef != null && Golem?.Upgrades != null) SetGolemWorkPrioritiesAndSkills(preserveExistingPriorities: true);
                 }
                 catch (Exception e)
                 {
@@ -656,28 +656,9 @@ namespace TorannMagic.Golems
             }
         }
 
-        public void SetGolemWorkPrioritiesAndSkills()
+        public void SetGolemWorkPrioritiesAndSkills(bool preserveExistingPriorities = false)
         {
-            Extended.GolemWorkFix.EnsureTableSize(this.workSettings);
-            IEnumerable<WorkTypeDef> wtds = from def in DefDatabase<WorkTypeDef>.AllDefs
-                                            where (true)
-                                            select def;
-            foreach(WorkTypeDef wtd in wtds)
-            {
-                this.workSettings.SetPriority(wtd, 0);
-            }
-
-            foreach(TM_GolemDef.GolemWorkTypes gwt in this.GolemDef.golemWorkTypes)
-            {
-                if (gwt.enabled && (!gwt.requiresUpgrade || this.Golem.Upgrades.Any((TM_GolemUpgrade x) => x.golemUpgradeDef == gwt.golemUpgradeDef && x.currentLevel > 0)))
-                {
-                    this.workSettings.SetPriority(gwt.workTypeDef, gwt.priority);
-                }          
-                else
-                {
-                    this.workSettings.SetPriority(gwt.workTypeDef, 0);
-                }
-            }
+            GolemAbilityWork.ApplyWorkPriorities(this.workSettings, this.GolemDef, this.Golem?.Upgrades, preserveExistingPriorities);
 
             foreach (TM_GolemDef.GolemWorkTypes gwt in this.GolemDef.golemWorkTypes)
             {
