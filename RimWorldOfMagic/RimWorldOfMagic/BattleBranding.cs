@@ -9,6 +9,7 @@ namespace TorannMagic
 {
     // Battle branding: while drafted, a brander with the toggle on brands the nearest drafted ally (or own golem)
     // within Radius that lacks a chosen brand, one brand every PulseTicks. Same effect, mana and XP as a manual cast.
+    // Targets follow the brander's allowed target groups in priority order (Grimoire > Brands), nearest first within a group.
     // Keeps ManaReserve and never adds a brand link that would drop mana regen below MinRegen.
     public static class BattleBranding
     {
@@ -33,6 +34,7 @@ namespace TorannMagic
         private static Dictionary<AbilityUser.AbilityDef, BrandSpell> byAbility;
         private static readonly List<BrandSpell> tmpChosen = new List<BrandSpell>();
         private static readonly List<Pawn> tmpTargets = new List<Pawn>();
+        private static readonly List<long> tmpKeys = new List<long>();
         private static readonly List<Pawn> tmpColonists = new List<Pawn>();
 
         private static void EnsureCache()
@@ -70,6 +72,15 @@ namespace TorannMagic
                 EnsureCache();
                 return all;
             }
+        }
+
+        // The brand's icon, or the Branding icon when the brand has none
+        public static Texture2D IconOf(BrandSpell b)
+        {
+            Texture2D icon = b?.ability?.uiIcon;
+            if (icon != null && icon != BaseContent.BadTex) return icon;
+            icon = TorannMagicDefOf.TM_Branding?.uiIcon;
+            return icon != null ? icon : BaseContent.BadTex;
         }
 
         public static bool HasAnyKnown(Pawn p)
@@ -188,19 +199,23 @@ namespace TorannMagic
 
             Map map = caster.Map;
             IntVec3 cPos = caster.Position;
+            BattleBrandTargetRules rules = GameComponent_BattleBrandingTargets.Get()?.RulesFor(caster) ?? BattleBrandTargetRules.Default;
             tmpTargets.Clear();
+            tmpKeys.Clear();
             IReadOnlyList<Pawn> playerPawns = map.mapPawns.SpawnedPawnsInFaction(Faction.OfPlayer);
             for (int i = 0; i < playerPawns.Count; i++)
             {
                 Pawn t = playerPawns[i];
                 if (t == null || t == caster || t.Dead || t.health?.hediffSet == null) continue;
-                if (!t.Drafted && !IsGolemOf(t, caster)) continue;
-                if ((t.Position - cPos).LengthHorizontalSquared > RadiusSq) continue;
+                int distSq = (t.Position - cPos).LengthHorizontalSquared;
+                if (distSq > RadiusSq) continue;
+                BattleBrandTarget kind = BattleBrandingTargets.KindOf(t);
+                if (!rules.Allows(kind) || !Joins(t, caster, kind)) continue;
                 if (t.Position.Fogged(map)) continue;
                 tmpTargets.Add(t);
+                tmpKeys.Add(TargetKey(rules.RankOf(kind), distSq));
             }
-            if (tmpTargets.Count > 1)
-                tmpTargets.Sort((a, b) => (a.Position - cPos).LengthHorizontalSquared.CompareTo((b.Position - cPos).LengthHorizontalSquared));
+            SortByKey(tmpTargets, tmpKeys);
 
             float reserve = ManaReserve * Mathf.Max(0.01f, mana.MaxLevel);
             for (int ti = 0; ti < tmpTargets.Count; ti++)
@@ -234,6 +249,7 @@ namespace TorannMagic
                 }
             }
             tmpTargets.Clear();
+            tmpKeys.Clear();
             tmpChosen.Clear();
             state.SetBlock(caster, Block.None); // nothing left to brand
             return false;
@@ -242,6 +258,36 @@ namespace TorannMagic
         internal static List<Pawn> ColonistsBuffer => tmpColonists;
 
         private static bool IsGolemOf(Pawn t, Pawn caster) => t is Golems.TMPawnGolem && t.TryGetComp<Golems.CompGolem>()?.pawnMaster == caster;
+
+        // Drafted allies join; also own golems and animals that follow the drafted brander
+        private static bool Joins(Pawn t, Pawn caster, BattleBrandTarget kind)
+        {
+            if (t.Drafted) return true;
+            if (kind == BattleBrandTarget.Golems) return IsGolemOf(t, caster);
+            return kind == BattleBrandTarget.Animals && BattleBrandingTargets.AnimalFollows(t, caster);
+        }
+
+        // Group priority first, then distance
+        public static long TargetKey(int rank, int distSq) => ((long)rank << 32) | (uint)distSq;
+
+        // Insertion sort by key (few targets; no allocation)
+        public static void SortByKey(List<Pawn> pawns, List<long> keys)
+        {
+            for (int i = 1; i < pawns.Count; i++)
+            {
+                Pawn p = pawns[i];
+                long k = keys[i];
+                int j = i - 1;
+                while (j >= 0 && keys[j] > k)
+                {
+                    pawns[j + 1] = pawns[j];
+                    keys[j + 1] = keys[j];
+                    j--;
+                }
+                pawns[j + 1] = p;
+                keys[j + 1] = k;
+            }
+        }
 
         private static bool Cast(Pawn caster, CompAbilityUserMagic comp, Pawn target, BrandSpell b, float cost)
         {
@@ -354,7 +400,7 @@ namespace TorannMagic
                     string defName = b.ability.defName;
                     bool on = state.IsChosen(pawn, defName);
                     string label = (on ? "[x] " : "[  ] ") + b.ability.label.CapitalizeFirst();
-                    yield return new FloatMenuOption(label, () => state.SetChosen(pawn, defName, !on));
+                    yield return new FloatMenuOption(label, () => state.SetChosen(pawn, defName, !on), BattleBranding.IconOf(b), Color.white);
                 }
             }
         }
