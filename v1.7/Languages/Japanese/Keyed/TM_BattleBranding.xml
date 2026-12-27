@@ -12,4 +12,7 @@
   <TM_BattleBrandMoteRegen>刻印不可：回復低下</TM_BattleBrandMoteRegen>
   <TM_BattleBrandMoteMana>刻印不可：マナ不足</TM_BattleBrandMoteMana>
   <TM_BrandBlockedRegen>{0} はこれ以上刻印を維持できません：マナ回復が {1}% から {2}% に下がります（下限 {3}%）。</TM_BrandBlockedRegen>
+  <TM_BattleBrandingGolemsFollowOnly>Battle branding: only brand golems that follow their master while drafted</TM_BattleBrandingGolemsFollowOnly>
+  <TM_BattleBrandingGolemsFollowOnlyDesc>On: battle branding brands only this brander's golems set to follow their master while drafted. Off: it brands all of this brander's golems in range.</TM_BattleBrandingGolemsFollowOnlyDesc>
+
 </LanguageData>

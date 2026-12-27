@@ -12,4 +12,7 @@
   <TM_BattleBrandMoteRegen>Sem marca: regen. baixa</TM_BattleBrandMoteRegen>
   <TM_BattleBrandMoteMana>Sem marca: pouca mana</TM_BattleBrandMoteMana>
   <TM_BrandBlockedRegen>{0} não consegue manter outra marca: a regen. cairia de {1}% para {2}% (limite {3}%).</TM_BrandBlockedRegen>
+  <TM_BattleBrandingGolemsFollowOnly>Battle branding: only brand golems that follow their master while drafted</TM_BattleBrandingGolemsFollowOnly>
+  <TM_BattleBrandingGolemsFollowOnlyDesc>On: battle branding brands only this brander's golems set to follow their master while drafted. Off: it brands all of this brander's golems in range.</TM_BattleBrandingGolemsFollowOnlyDesc>
+
 </LanguageData>

@@ -12,4 +12,7 @@
   <TM_BattleBrandMoteRegen>Damga yok: düşük yenilenme</TM_BattleBrandMoteRegen>
   <TM_BattleBrandMoteMana>Damga yok: düşük mana</TM_BattleBrandMoteMana>
   <TM_BrandBlockedRegen>{0} başka damga tutamaz: mana yenilenmesi %{1} değerinden %{2} değerine düşer (sınır %{3}).</TM_BrandBlockedRegen>
+  <TM_BattleBrandingGolemsFollowOnly>Battle branding: only brand golems that follow their master while drafted</TM_BattleBrandingGolemsFollowOnly>
+  <TM_BattleBrandingGolemsFollowOnlyDesc>On: battle branding brands only this brander's golems set to follow their master while drafted. Off: it brands all of this brander's golems in range.</TM_BattleBrandingGolemsFollowOnlyDesc>
+
 </LanguageData>

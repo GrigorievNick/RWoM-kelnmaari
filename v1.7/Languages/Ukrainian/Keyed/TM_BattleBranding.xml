@@ -12,4 +12,7 @@
   <TM_BattleBrandMoteRegen>Немає мітки: низький реген</TM_BattleBrandMoteRegen>
   <TM_BattleBrandMoteMana>Немає мітки: мало мани</TM_BattleBrandMoteMana>
   <TM_BrandBlockedRegen>{0} не може утримати ще одну мітку: реген мани впаде з {1}% до {2}% (ліміт {3}%). Спочатку зніміть існуючі.</TM_BrandBlockedRegen>
+  <TM_BattleBrandingGolemsFollowOnly>Бойове таврування: лише големи, що йдуть за господарем у бойовому режимі</TM_BattleBrandingGolemsFollowOnly>
+  <TM_BattleBrandingGolemsFollowOnlyDesc>Увімк.: бойове таврування таврує лише тих големів цього таврувальника, які йдуть за господарем у бойовому режимі. Вимк.: таврує всіх його големів у радіусі.</TM_BattleBrandingGolemsFollowOnlyDesc>
+
 </LanguageData>
