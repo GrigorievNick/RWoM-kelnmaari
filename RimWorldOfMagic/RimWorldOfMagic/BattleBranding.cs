@@ -454,16 +454,18 @@ namespace TorannMagic
         private HashSet<string> defaulted = new HashSet<string>();
 
         private HashSet<string> enabledSet = new HashSet<string>(StringComparer.Ordinal);
-        private readonly Dictionary<string, HashSet<string>> chosenSets = new Dictionary<string, HashSet<string>>(StringComparer.Ordinal);
+        // Runtime caches below are keyed by thingIDNumber so per-pulse lookups don't build the ThingID string
+        private readonly Dictionary<int, HashSet<string>> chosenSets = new Dictionary<int, HashSet<string>>();
+        private readonly Dictionary<int, bool> enabledCache = new Dictionary<int, bool>();
 
         // Not saved: why each brander's last pulse cast nothing, and when the player was last told
-        private readonly Dictionary<string, BattleBranding.Block> blocks = new Dictionary<string, BattleBranding.Block>();
-        private readonly Dictionary<string, float> blockRegenAfter = new Dictionary<string, float>();
-        private readonly Dictionary<string, float> blockRegenNow = new Dictionary<string, float>();
-        private readonly HashSet<string> warned = new HashSet<string>();
-        private readonly Dictionary<string, int> lastMote = new Dictionary<string, int>();
-        private readonly Dictionary<string, int> lastMessageTick = new Dictionary<string, int>();
-        private readonly Dictionary<string, BattleBranding.Block> lastMessageBlock = new Dictionary<string, BattleBranding.Block>();
+        private readonly Dictionary<int, BattleBranding.Block> blocks = new Dictionary<int, BattleBranding.Block>();
+        private readonly Dictionary<int, float> blockRegenAfter = new Dictionary<int, float>();
+        private readonly Dictionary<int, float> blockRegenNow = new Dictionary<int, float>();
+        private readonly HashSet<int> warned = new HashSet<int>();
+        private readonly Dictionary<int, int> lastMote = new Dictionary<int, int>();
+        private readonly Dictionary<int, int> lastMessageTick = new Dictionary<int, int>();
+        private readonly Dictionary<int, BattleBranding.Block> lastMessageBlock = new Dictionary<int, BattleBranding.Block>();
 
         public GameComponent_BattleBranding(Game game)
         {
@@ -472,26 +474,26 @@ namespace TorannMagic
         public static GameComponent_BattleBranding Get() => Current.Game?.GetComponent<GameComponent_BattleBranding>();
 
         public BattleBranding.Block GetBlock(Pawn p)
-            => p != null && blocks.TryGetValue(p.ThingID, out BattleBranding.Block b) ? b : BattleBranding.Block.None;
+            => p != null && blocks.TryGetValue(p.thingIDNumber, out BattleBranding.Block b) ? b : BattleBranding.Block.None;
 
         // Regen the blocked (or warned) brand link would have left
         public float GetBlockRegenAfter(Pawn p)
-            => p != null && blockRegenAfter.TryGetValue(p.ThingID, out float f) ? f : 0f;
+            => p != null && blockRegenAfter.TryGetValue(p.thingIDNumber, out float f) ? f : 0f;
 
         // Regen before the blocked (or warned) brand link
         public float GetBlockRegenNow(Pawn p)
-            => p != null && blockRegenNow.TryGetValue(p.ThingID, out float f) ? f : 0f;
+            => p != null && blockRegenNow.TryGetValue(p.thingIDNumber, out float f) ? f : 0f;
 
         // True if the last pulse cast past a guard because of the warn-only mod setting
-        public bool IsWarned(Pawn p) => p != null && warned.Contains(p.ThingID);
+        public bool IsWarned(Pawn p) => p != null && warned.Contains(p.thingIDNumber);
 
         // Records why a pulse cast nothing (or, with warned, cast past a guard) and tells the player:
         // a message on change, floating text every 10 s, and a once-only log warning per brander and reason
         public void SetBlock(Pawn p, BattleBranding.Block block, float regenAfter = 0f, float regenNow = 0f, bool warnedCast = false)
         {
             if (p == null) return;
-            string id = p.ThingID;
-            BattleBranding.Block prev = GetBlock(p);
+            int id = p.thingIDNumber;
+            BattleBranding.Block prev = blocks.TryGetValue(id, out BattleBranding.Block pb) ? pb : BattleBranding.Block.None;
             bool prevWarned = warned.Contains(id);
             blocks[id] = block;
             if (warnedCast) warned.Add(id);
@@ -525,7 +527,7 @@ namespace TorannMagic
                 }
                 if (!warnedCast)
                 {
-                    Log.WarningOnce("[TM] Battle branding blocked: " + text, GenText.StableStringHash("TM_BattleBrandBlock_" + id + "_" + (int)block));
+                    Log.WarningOnce("[TM] Battle branding blocked: " + text, GenText.StableStringHash("TM_BattleBrandBlock_" + p.ThingID + "_" + (int)block));
                 }
             }
 
@@ -537,7 +539,16 @@ namespace TorannMagic
             }
         }
 
-        public bool IsEnabled(Pawn p) => p != null && enabledSet.Contains(p.ThingID);
+        public bool IsEnabled(Pawn p)
+        {
+            if (p == null) return false;
+            if (!enabledCache.TryGetValue(p.thingIDNumber, out bool on))
+            {
+                on = enabledSet.Contains(p.ThingID);
+                enabledCache[p.thingIDNumber] = on;
+            }
+            return on;
+        }
 
         public void SetEnabled(Pawn p, bool on)
         {
@@ -545,40 +556,34 @@ namespace TorannMagic
             string id = p.ThingID;
             if (on) enabledSet.Add(id);
             else enabledSet.Remove(id);
+            enabledCache[p.thingIDNumber] = on;
         }
 
-        private HashSet<string> GetChosenSet(string id, bool create)
+        // Cached per brander (also when empty, so later lookups don't build the ThingID string again)
+        private HashSet<string> GetChosenSet(Pawn p)
         {
-            if (chosenSets.TryGetValue(id, out HashSet<string> set)) return set;
-            if (!chosen.TryGetValue(id, out string s) || string.IsNullOrEmpty(s))
-            {
-                if (!create) return null;
-                set = new HashSet<string>(StringComparer.Ordinal);
-                chosenSets[id] = set;
-                return set;
-            }
-            set = new HashSet<string>(s.Split(','), StringComparer.Ordinal);
+            if (chosenSets.TryGetValue(p.thingIDNumber, out HashSet<string> set)) return set;
+            set = chosen.TryGetValue(p.ThingID, out string s) && !string.IsNullOrEmpty(s)
+                ? new HashSet<string>(s.Split(','), StringComparer.Ordinal)
+                : new HashSet<string>(StringComparer.Ordinal);
             set.Remove(string.Empty);
-            chosenSets[id] = set;
+            chosenSets[p.thingIDNumber] = set;
             return set;
         }
 
         public bool IsChosen(Pawn p, string brand)
         {
             if (p == null || string.IsNullOrEmpty(brand)) return false;
-            HashSet<string> set = GetChosenSet(p.ThingID, false);
-            return set != null && set.Contains(brand);
+            return GetChosenSet(p).Contains(brand);
         }
 
         public void SetChosen(Pawn p, string brand, bool on)
         {
             if (p == null || string.IsNullOrEmpty(brand)) return;
-            string id = p.ThingID;
-            HashSet<string> set = GetChosenSet(id, on);
-            if (set == null) return;
+            HashSet<string> set = GetChosenSet(p);
             if (on) set.Add(brand);
             else set.Remove(brand);
-            chosen[id] = string.Join(",", set);
+            chosen[p.ThingID] = string.Join(",", set);
         }
 
         // Mod setting "on for new branders": a colonist who knows a brand starts with battle branding on, once
@@ -620,7 +625,7 @@ namespace TorannMagic
                 for (int pi = 0; pi < spawned.Count; pi++)
                 {
                     Pawn p = spawned[pi];
-                    if (enabledSet.Contains(p.ThingID)) buffer.Add(p);
+                    if (IsEnabled(p)) buffer.Add(p);
                 }
                 for (int i = 0; i < buffer.Count; i++)
                 {
@@ -655,6 +660,7 @@ namespace TorannMagic
                 defaulted ??= new HashSet<string>();
                 enabledSet = new HashSet<string>(enabled, StringComparer.Ordinal);
                 chosenSets.Clear();
+                enabledCache.Clear();
             }
         }
     }

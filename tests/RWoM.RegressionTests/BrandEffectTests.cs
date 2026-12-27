@@ -27,6 +27,7 @@ internal static class BrandEffectTests
         yield return new("BrandEffect.Fitness.NativePaymentSeparateFromMaintenance", Payment);
         yield return new("BrandEffect.Fitness.InvalidTargetsReportFailureWithoutEffectOrPayment", InvalidTargets);
         yield return new("BrandEffect.BattleBranding.RegenGuardBoundaryIgnoresFloatNoise", RegenBoundary);
+        yield return new("BrandEffect.BattleBranding.SteadyStatePulseStateDoesNotAllocate", SteadyStateNoAlloc);
         foreach (string name in new[] { "Awareness", "Emotion", "Fitness", "Protection", "Vitality", "Siphon" })
         {
             string brand = name;
@@ -323,6 +324,34 @@ internal static class BrandEffectTests
         {
             TorannMagic.ModOptions.Settings.Instance = old;
         }
+    }
+    static void SteadyStateNoAlloc(RuntimeFixture _)
+    {
+        var state = new GameComponent_BattleBranding(null);
+        var def = (ThingDef)RuntimeHelpers.GetUninitializedObject(typeof(ThingDef));
+        def.defName = "BattleBrandAllocPawn";
+        var pawn = (Pawn)RuntimeHelpers.GetUninitializedObject(typeof(Pawn));
+        pawn.def = def;
+        pawn.thingIDNumber = 4242;
+        state.SetEnabled(pawn, true);
+        state.SetChosen(pawn, "TM_FitnessBrand", true);
+        void Pulse()
+        {
+            state.IsEnabled(pawn);
+            state.IsChosen(pawn, "TM_FitnessBrand");
+            state.GetBlock(pawn);
+            state.IsWarned(pawn);
+            state.GetBlockRegenNow(pawn);
+            state.SetBlock(pawn, BattleBranding.Block.NoTarget);
+        }
+        Pulse();
+        long before = GC.GetAllocatedBytesForCurrentThread();
+        for (int i = 0; i < 100; i++) Pulse();
+        long allocated = GC.GetAllocatedBytesForCurrentThread() - before;
+        Check.Equal(0L, allocated, "repeated pulses with an unchanged block allocate nothing");
+        Check.Equal(BattleBranding.Block.NoTarget, state.GetBlock(pawn), "the no-target block is recorded");
+        state.SetEnabled(pawn, false);
+        Check.Equal(false, state.IsEnabled(pawn), "disabling updates the cached flag");
     }
     static void Payment(RuntimeFixture f)
     {
