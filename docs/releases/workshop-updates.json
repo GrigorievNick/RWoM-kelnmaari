@@ -7,9 +7,14 @@
       "packageId": "Torann.ARimworldOfMagic",
       "workshopId": 3823345404,
       "name": "A RimWorld of Magic",
-      "version": "1.7.2.127",
+      "version": "1.7.2.128",
       "updatedDate": "2026-12-27",
       "changelog": [
+        {
+          "version": "1.7.2.128",
+          "date": "2026-12-27",
+          "note": "Delegate WorkGiver_DoMagicBill ingredient search to vanilla WorkGiver_DoBill.TryFindBestBillIngredients (fixes RimLayers multi-floor/cargo hoist search, IHaulSource containers, and fallback ingredient ordering bug); fix Winter's Reign / HediffComp_EnchantedItem initialization on unspawned pawns, auto-repair legacy rate=1 saves, and floor Winter's Chill room cooling at -10C (magic users only, Heatstroke removal kept for all holders); clarify inactive Super Soldier spec on Engineer Weapon copies and display real copied stats in InfoCard (9-language parity)."
+        },
         {
           "version": "1.7.2.127",
           "date": "2026-12-27",
@@ -64,11 +69,6 @@
           "version": "1.7.2.117",
           "date": "2026-12-23",
           "note": "Community PR #31-#37 by GrigorievNick (Exiled Golemancer scenario, Arcane Aristocracy ideoligion with auto-pick & forced overwrite off by default, optional Medieval mecha golem research, 2->5 golems alignment across 9 languages, 20 crab carapaces, extra wood-axe upgrade, Brand Manager / Battle Branding / Brand magic use, slim Spell Bar & extended settings with 9-language parity, AA static cache resets, ScenarioLister.MarkDirty, v1.6 Keyed stub cleanup); Necromancer undead management window, colonist bar toggle & external resource multiplier compatibility; improved As above, So below II v3.0.3 multi-level & AetherFlow support (AB_MountainTop walkable fix, projectile guard, AetherFlow level isolation/risers); fixed Gladiator missing Grapple in Beta Class Progression Foundation."
-        },
-        {
-          "version": "1.7.2.116",
-          "date": "2026-12-23",
-          "note": "Full early-game & cross-system overhaul (P0-P3 + Frost Tree & Knowledge Planter): P0 fixes (TM_InfernalRift void emitter, TM_GolemEnchant_arcaneRes -> TM_ArcaneResistance, ElementalRift Mathf.Max, TM_NecroControlObelisk aether slot tax & list, medievalAtlasRecipes/enableAetherFlow sync, ClassTomeLabels.Restore, WeatherMage guards, Wiki Aether hiding, TM_AtlasCoreShard contract); P1 early-game bridge (guaranteed starting magicyte vein, research-free weathervane/brazier, campfire/arcane stove mana recipes, TM_BrewManaPotion_ArcaneStove -> TM_Enchanting, pomana sowMinSkill 4, golem craft costs 20/60, tier-1 scroll/staff trade tags, Arcane Bandits 200, Colony Atlas MainButtonWorker); P2 cross-system synergy (ElementalReactionSystem expansion, TM_StuffPower_ArcaneResistance on 7 vanilla/DLC materials incl. Leather_Thrumbo + TM_KnowledgeWood, MageHunterSuppression + CompSpellItem, CompManaSiphon, trader stock updates incl. TM_GolemEnergyCore tradeable); Section 8 cold-biome Knowledge (6-stage Frost Tree of Knowledge, Knowledge Planter with centered tree rendering, Memory Crystal Node + 3 recipes, 8 custom PNG sprites, 9-language DefInjected); P3 storyline & toggles (GameComponent_RWoMCampaign & ChoiceLetter_RWoMStory covering Leyline Whispers, Academy, legacy MageTower, Worlds Collide, Spirit Covenant; Chronicle Wiki tab; 5 new Settings toggles; 9-language TM_Campaign.xml); Aether Reservoir AutoBuffer/VentOut external-consumer fix."
         }
       ]
     },
@@ -112,9 +112,14 @@
       "packageId": "huginn.rwom.integrations",
       "workshopId": 3833946677,
       "name": "RWoM Integrations",
-      "version": "1.7.2.47",
+      "version": "1.7.2.48",
       "updatedDate": "2026-12-27",
       "changelog": [
+        {
+          "version": "1.7.2.48",
+          "date": "2026-12-27",
+          "note": "Scope RimLayers QueryGeometry.CurrentMap around WorkGiver_DoMagicBill.JobOnThing (cached delegates, exception-safe Finalizer) so unfinished bill items are found across RimLayers floors."
+        },
         {
           "version": "1.7.2.47",
           "date": "2026-12-27",
@@ -169,11 +174,6 @@
           "version": "1.7.2.37",
           "date": "2026-12-23",
           "note": "Register RWoM: Aether Appliances and RWoM: Aether Realms with In-game wiki when active."
-        },
-        {
-          "version": "1.7.2.36",
-          "date": "2026-12-22",
-          "note": "Added VGE TM_GiantMagicalThruster (3x3, 4-view art, linked to GravEngine/TM_MagicalGravEngine/VGE engines, placed in RWoM Ship tab & thruster dropdown) and Royalty throne-room brazier compatibility for TM_AetherDraftBrazier."
         }
       ]
     },

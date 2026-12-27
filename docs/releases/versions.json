@@ -6,7 +6,7 @@
       "id": "content",
       "packageId": "Torann.ARimworldOfMagic",
       "about": "About/About.xml",
-      "version": "1.7.2.127"
+      "version": "1.7.2.128"
     },
     {
       "id": "core",
@@ -18,7 +18,7 @@
       "id": "integrations",
       "packageId": "huginn.rwom.integrations",
       "about": "TorannMagic.Integrations/About/About.xml",
-      "version": "1.7.2.47"
+      "version": "1.7.2.48"
     }
   ],
   "history": [
@@ -1472,6 +1472,22 @@
         "integrations"
       ],
       "note": "Add optional Immersive Farming (explo.agriculture) CropProfileDefs for all 4 base RWoM ground crops (Pomanasyrrium, Paracyte, Tree of Knowledge, Frost Tree of Knowledge)."
+    },
+    {
+      "date": "2026-12-27",
+      "version": "1.7.2.128",
+      "components": [
+        "content"
+      ],
+      "note": "Delegate WorkGiver_DoMagicBill ingredient search to vanilla WorkGiver_DoBill.TryFindBestBillIngredients (fixes RimLayers multi-floor/cargo hoist search, IHaulSource containers, and fallback ingredient ordering bug); fix Winter's Reign / HediffComp_EnchantedItem initialization on unspawned pawns, auto-repair legacy rate=1 saves, and floor Winter's Chill room cooling at -10C (magic users only, Heatstroke removal kept for all holders); clarify inactive Super Soldier spec on Engineer Weapon copies and display real copied stats in InfoCard (9-language parity)."
+    },
+    {
+      "date": "2026-12-27",
+      "version": "1.7.2.48",
+      "components": [
+        "integrations"
+      ],
+      "note": "Scope RimLayers QueryGeometry.CurrentMap around WorkGiver_DoMagicBill.JobOnThing (cached delegates, exception-safe Finalizer) so unfinished bill items are found across RimLayers floors."
     }
   ]
 }
