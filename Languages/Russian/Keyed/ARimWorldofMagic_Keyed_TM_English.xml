@@ -2167,6 +2167,11 @@ DR: [5, 9, 13, 17, 20]%</TM_Golemancy_pwr_desc>
   <TM_CannotDrop>Нельзя выбросить {0}</TM_CannotDrop>
   <TM_NeedManaForEnchant>Зачарование: {0} из 0,5 маны</TM_NeedManaForEnchant>
   <TabGolem>Голем</TabGolem>
+  <TM_GolemSettingsTab>Настройки</TM_GolemSettingsTab>
+  <TM_GolemWorkPrioritiesTab>Приоритеты работы</TM_GolemWorkPrioritiesTab>
+  <TM_GolemWorkPriorityOff>Выкл.</TM_GolemWorkPriorityOff>
+  <TM_GolemWorkTypeUnavailable>Недоступно</TM_GolemWorkTypeUnavailable>
+  <TM_GolemNoWorkTypes>Для этого голема не настроены типы работ.</TM_GolemNoWorkTypes>
   <TM_GolemAbilities>Способности {0}</TM_GolemAbilities>
   <TM_GolemAbilitiesButton>Способности</TM_GolemAbilitiesButton>
   <TM_GolemAbilityEnabledDesc>Переключает использование {0}: {1}</TM_GolemAbilityEnabledDesc>
