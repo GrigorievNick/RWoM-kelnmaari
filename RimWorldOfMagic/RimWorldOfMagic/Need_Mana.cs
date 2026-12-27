@@ -749,6 +749,10 @@ namespace TorannMagic
         }
 
         public static bool AllowsAutocastManaSpend(Pawn caster, TMAbilityDef ability, bool? draftedOverride = null)
+            => AllowsAutocastManaSpend(caster, ability, draftedOverride, -1f);
+
+        // casterCost: the caster's ActualManaCost when already known (negative = compute it); used only when the caster pays
+        public static bool AllowsAutocastManaSpend(Pawn caster, TMAbilityDef ability, bool? draftedOverride, float casterCost)
         {
             if (caster == null || ability == null)
                 return true;
@@ -776,7 +780,7 @@ namespace TorannMagic
             if (comp == null || mana == null)
                 return true;
 
-            float costInternal = comp.ActualManaCost(ability);
+            float costInternal = casterCost >= 0f && owner == caster ? casterCost : comp.ActualManaCost(ability);
             if (!float.IsFinite(costInternal) || costInternal <= 0.0001f)
                 return true;
 
