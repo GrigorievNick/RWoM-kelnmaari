@@ -75,6 +75,8 @@
   <TM_Ext_BrandMinRegenDesc>Новий зв'язок мітки відхиляється, якщо реген мани того, хто накладає, впаде нижче цього значення. 0 вимикає захист.</TM_Ext_BrandMinRegenDesc>
   <TM_Ext_BrandRegenGuardManual>Застосовувати захист регену мани й до ручного накладання міток</TM_Ext_BrandRegenGuardManual>
   <TM_Ext_BrandRegenGuardManualDesc>Вимк.: захист обмежує лише бойове таврування.</TM_Ext_BrandRegenGuardManualDesc>
+  <TM_Ext_BrandGuardWarnOnly>Бойове таврування: лише попереджати, не блокувати</TM_Ext_BrandGuardWarnOnly>
+  <TM_Ext_BrandGuardWarnOnlyDesc>Увімк.: бойове таврування накладає мітки попри резерв мани й захист регену і лише показує попередження. Вимк.: зупиняється. Денний ліміт мани блокує завжди.</TM_Ext_BrandGuardWarnOnlyDesc>
   <TM_Ext_BrandManaReserve>Резерв мани для бойового таврування:</TM_Ext_BrandManaReserve>
   <TM_Ext_BrandManaReserveDesc>Бойове таврування припиняє накладати мітки нижче цього рівня мани.</TM_Ext_BrandManaReserveDesc>
   <TM_Ext_BrandAutoDispel>Знімати мітки, коли заклинач і ціль нарізно</TM_Ext_BrandAutoDispel>

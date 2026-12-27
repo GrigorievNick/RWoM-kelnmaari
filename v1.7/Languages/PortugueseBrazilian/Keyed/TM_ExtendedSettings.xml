@@ -75,6 +75,8 @@
   <TM_Ext_BrandMinRegenDesc>Uma nova ligação de marca é recusada se a regeneração de mana do marcador cair abaixo disso. 0 desativa a proteção.</TM_Ext_BrandMinRegenDesc>
   <TM_Ext_BrandRegenGuardManual>Aplicar também a proteção de regeneração de mana a marcas manuais</TM_Ext_BrandRegenGuardManual>
   <TM_Ext_BrandRegenGuardManualDesc>Desativado: a proteção apenas impede a marcação de combate.</TM_Ext_BrandRegenGuardManualDesc>
+  <TM_Ext_BrandGuardWarnOnly>Battle branding: warn only, don't block</TM_Ext_BrandGuardWarnOnly>
+  <TM_Ext_BrandGuardWarnOnlyDesc>On: battle branding still casts past the mana reserve and the regen guard and only shows a warning. Off: it stops casting. The daily mana limit always blocks.</TM_Ext_BrandGuardWarnOnlyDesc>
   <TM_Ext_BrandManaReserve>Mana que a marcação de combate mantém em reserva:</TM_Ext_BrandManaReserve>
   <TM_Ext_BrandManaReserveDesc>A marcação de combate para de lançar abaixo dessa quantidade de mana.</TM_Ext_BrandManaReserveDesc>
   <TM_Ext_BrandAutoDispel>Dissipar marcas quando marcador e alvo estão separados</TM_Ext_BrandAutoDispel>

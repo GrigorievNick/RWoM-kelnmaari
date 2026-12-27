@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <TM_BattleBranding>戦闘刻印</TM_BattleBranding>
-  <TM_BattleBrandingDesc>徴兵中、{0}マス以内の徴兵された味方に2秒ごとに選択した刻印を付与します。マナ20%未満やマナ回復が低すぎる場合は停止します。\n\n右クリックで刻印を選択。\n\n選択中：{1}</TM_BattleBrandingDesc>
+  <TM_BattleBrandingDesc>徴兵中、{0}マス以内の徴兵された味方に2秒ごとに選択した刻印を付与します。マナ{2}%未満やマナ回復が低すぎる場合は停止します。\n\n右クリックで刻印を選択。\n\n選択中：{1}</TM_BattleBrandingDesc>
   <TM_BattleBrandingNone>なし（右クリックで選択）</TM_BattleBrandingNone>
   <TM_BattleBrandingPaused>戦闘刻印（一時停止）</TM_BattleBrandingPaused>
   <TM_BattleBrandingRegen>マナ回復：{0}%。追加ごとの消費：{1}%。下限：{2}%。</TM_BattleBrandingRegen>
@@ -17,6 +17,8 @@
   <TM_BattleBrandBlockedDaily>{0} paused battle branding: the next brand would go past the daily mana limit.</TM_BattleBrandBlockedDaily>
   <TM_BattleBrandMoteDaily>No brand: daily mana limit</TM_BattleBrandMoteDaily>
   <TM_BattleBrandWarnOnlySuffix>Warning only: still branding (mod setting).</TM_BattleBrandWarnOnlySuffix>
+  <TM_BattleBrandWarnedMana>{0} cast a battle brand past the {1}% mana reserve.</TM_BattleBrandWarnedMana>
+  <TM_BattleBrandWarnedRegen>{0} cast a battle brand past the regen guard: mana regen {1}% → {2}% (limit {3}%). Brands cost regen even while dormant.</TM_BattleBrandWarnedRegen>
   <TM_BattleBrandWhyTitle>Why isn't it branding?</TM_BattleBrandWhyTitle>
   <TM_BattleBrandWhyOff>Battle branding is off for this pawn.</TM_BattleBrandWhyOff>
   <TM_BattleBrandWhyUndrafted>Not drafted: battle branding only works while drafted.</TM_BattleBrandWhyUndrafted>

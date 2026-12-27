@@ -28,6 +28,14 @@ namespace TorannMagic
         public static bool DailyBlocked(Pawn caster, TMAbilityDef ability)
             => !Need_Mana.AllowsAutocastManaSpend(caster, ability, true);
 
+        // Same, reusing the caster's already computed mana cost (ActualManaCost allocates)
+        public static bool DailyBlocked(Pawn caster, TMAbilityDef ability, float casterCost)
+            => !Need_Mana.AllowsAutocastManaSpend(caster, ability, true, casterCost);
+
+        // Regen guard rule shared by casts and the page preview; the small margin keeps float noise
+        // (0.7f - 0.1f = 0.59999996) from refusing a link that lands exactly on the limit
+        public static bool BelowMinRegen(float regen) => regen < MinRegen - 0.0005f;
+
         public sealed class BrandSpell
         {
             public TMAbilityDef ability;
@@ -163,7 +171,7 @@ namespace TorannMagic
             float upkeep = BrandUpkeep(comp);
             if (upkeep <= 0f) return false;
             regenAfter = comp.mpRegenRate - upkeep;
-            return regenAfter < MinRegen;
+            return BelowMinRegen(regenAfter);
         }
 
         public static string RegenBlockedText(Pawn brander, CompAbilityUserMagic comp, float regenAfter)
@@ -193,7 +201,7 @@ namespace TorannMagic
                         why = "TM_BattleBrandWhyMana".Translate(Pct(ManaReserve));
                         break;
                     case Block.Regen:
-                        why = "TM_BattleBrandWhyRegen".Translate(Pct(comp?.mpRegenRate ?? 1f), Pct(state.GetBlockRegenAfter(p)), Pct(MinRegen));
+                        why = "TM_BattleBrandWhyRegen".Translate(Pct(state.GetBlockRegenNow(p)), Pct(state.GetBlockRegenAfter(p)), Pct(MinRegen));
                         break;
                     case Block.Daily:
                         Need_Mana mana = comp?.Mana;
@@ -262,7 +270,7 @@ namespace TorannMagic
                     if (t.health.hediffSet.HasHediff(b.hediff)) continue; // already branded, by anyone
                     if (!b.verb.Accepts(caster, t) || (b.targets != null && !b.targets.Allows(t))) continue;
                     float cost = comp.ActualManaCost(b.ability);
-                    if (DailyBlocked(caster, b.ability))
+                    if (DailyBlocked(caster, b.ability, cost))
                     {
                         state.SetBlock(caster, Block.Daily);
                         tmpTargets.Clear();
@@ -387,7 +395,7 @@ namespace TorannMagic
                     chosenLabels.Add(b.ability.label);
             }
             string chosen = chosenLabels.Count > 0 ? string.Join(", ", chosenLabels) : "TM_BattleBrandingNone".Translate().ToString();
-            defaultDesc = "TM_BattleBrandingDesc".Translate((int)BattleBranding.Radius, chosen);
+            defaultDesc = "TM_BattleBrandingDesc".Translate((int)BattleBranding.Radius, chosen, BattleBranding.Pct(BattleBranding.ManaReserve));
             CompAbilityUserMagic comp = pawn.GetCompAbilityUserMagic();
             if (comp != null)
             {
@@ -451,6 +459,7 @@ namespace TorannMagic
         // Not saved: why each brander's last pulse cast nothing, and when the player was last told
         private readonly Dictionary<string, BattleBranding.Block> blocks = new Dictionary<string, BattleBranding.Block>();
         private readonly Dictionary<string, float> blockRegenAfter = new Dictionary<string, float>();
+        private readonly Dictionary<string, float> blockRegenNow = new Dictionary<string, float>();
         private readonly HashSet<string> warned = new HashSet<string>();
         private readonly Dictionary<string, int> lastMote = new Dictionary<string, int>();
         private readonly Dictionary<string, int> lastMessageTick = new Dictionary<string, int>();
@@ -469,6 +478,10 @@ namespace TorannMagic
         public float GetBlockRegenAfter(Pawn p)
             => p != null && blockRegenAfter.TryGetValue(p.ThingID, out float f) ? f : 0f;
 
+        // Regen before the blocked (or warned) brand link
+        public float GetBlockRegenNow(Pawn p)
+            => p != null && blockRegenNow.TryGetValue(p.ThingID, out float f) ? f : 0f;
+
         // True if the last pulse cast past a guard because of the warn-only mod setting
         public bool IsWarned(Pawn p) => p != null && warned.Contains(p.ThingID);
 
@@ -484,7 +497,11 @@ namespace TorannMagic
             if (warnedCast) warned.Add(id);
             else if (prevWarned) warned.Remove(id);
             if (block == BattleBranding.Block.None || block == BattleBranding.Block.NoTarget) return;
-            if (block == BattleBranding.Block.Regen) blockRegenAfter[id] = regenAfter;
+            if (block == BattleBranding.Block.Regen)
+            {
+                blockRegenAfter[id] = regenAfter;
+                blockRegenNow[id] = regenNow;
+            }
             int now = Find.TickManager.TicksGame;
             bool regen = block == BattleBranding.Block.Regen;
             bool daily = block == BattleBranding.Block.Daily;
@@ -495,10 +512,10 @@ namespace TorannMagic
                 bool sameAsLast = lastMessageBlock.TryGetValue(id, out BattleBranding.Block lb) && lb == block
                     && lastMessageTick.TryGetValue(id, out int lt) && now - lt < SameMessageEvery;
                 string text = regen
-                    ? "TM_BattleBrandBlockedRegen".Translate(p.LabelShort, BattleBranding.Pct(regenNow), BattleBranding.Pct(regenAfter), BattleBranding.Pct(BattleBranding.MinRegen)).ToString()
+                    ? (warnedCast ? "TM_BattleBrandWarnedRegen" : "TM_BattleBrandBlockedRegen").Translate(p.LabelShort, BattleBranding.Pct(regenNow), BattleBranding.Pct(regenAfter), BattleBranding.Pct(BattleBranding.MinRegen)).ToString()
                     : daily
                     ? "TM_BattleBrandBlockedDaily".Translate(p.LabelShort).ToString()
-                    : "TM_BattleBrandBlockedMana".Translate(p.LabelShort, BattleBranding.Pct(BattleBranding.ManaReserve)).ToString();
+                    : (warnedCast ? "TM_BattleBrandWarnedMana" : "TM_BattleBrandBlockedMana").Translate(p.LabelShort, BattleBranding.Pct(BattleBranding.ManaReserve)).ToString();
                 if (warnedCast) text += " " + "TM_BattleBrandWarnOnlySuffix".Translate();
                 if (!sameAsLast)
                 {
@@ -674,7 +691,7 @@ namespace TorannMagic
                 float now = comp.mpRegenRate;
                 float after = now - BattleBranding.BrandUpkeep(comp);
                 Rect regenLine = new Rect(r.x, y, r.width, RowH);
-                GUI.color = after < BattleBranding.MinRegen ? ColorLibrary.RedReadable : Color.white;
+                GUI.color = BattleBranding.BelowMinRegen(after) ? ColorLibrary.RedReadable : Color.white;
                 Widgets.Label(regenLine, "TM_BattleBrandRegenPreview".Translate(BattleBranding.Pct(now), BattleBranding.Pct(after), BattleBranding.Pct(BattleBranding.MinRegen)));
                 GUI.color = Color.white;
                 y += RowH + 4f;

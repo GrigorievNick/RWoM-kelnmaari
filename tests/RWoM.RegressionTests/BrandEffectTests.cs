@@ -26,6 +26,7 @@ internal static class BrandEffectTests
         yield return new("BrandEffect.Fitness.RefreshDoesNotStackEffectOrUpkeep", Refresh);
         yield return new("BrandEffect.Fitness.NativePaymentSeparateFromMaintenance", Payment);
         yield return new("BrandEffect.Fitness.InvalidTargetsReportFailureWithoutEffectOrPayment", InvalidTargets);
+        yield return new("BrandEffect.BattleBranding.RegenGuardBoundaryIgnoresFloatNoise", RegenBoundary);
         foreach (string name in new[] { "Awareness", "Emotion", "Fitness", "Protection", "Vitality", "Siphon" })
         {
             string brand = name;
@@ -306,6 +307,22 @@ internal static class BrandEffectTests
         w.Tick(422, 1263); FitnessActive(marker);
         Check.Equal(1, w.Target.health.hediffSet.hediffs.Count(h => h.def == w.Fitness), "refresh cannot duplicate capacity bonus");
         Check.Equal(1, w.Magic.BrandPawns.Count, "refresh cannot duplicate upkeep");
+    }
+    static void RegenBoundary(RuntimeFixture _)
+    {
+        var old = TorannMagic.ModOptions.Settings.Instance;
+        try
+        {
+            TorannMagic.ModOptions.Settings.Instance = new TorannMagic.ModOptions.Settings { extended = new TorannMagic.ModOptions.ExtendedSettings { brandMinRegen = 0.6f } };
+            Check.Equal(false, BattleBranding.BelowMinRegen(0.7f - 0.1f), "regen landing exactly on the 60% limit is allowed despite float noise");
+            Check.Equal(true, BattleBranding.BelowMinRegen(0.59f), "regen below the limit is refused");
+            TorannMagic.ModOptions.Settings.Instance.extended.brandMinRegen = 0.2f;
+            Check.Equal(false, BattleBranding.BelowMinRegen(0.3f - 0.1f), "regen landing exactly on the 20% limit is allowed");
+        }
+        finally
+        {
+            TorannMagic.ModOptions.Settings.Instance = old;
+        }
     }
     static void Payment(RuntimeFixture f)
     {

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <TM_BattleBranding>Savaş damgalama</TM_BattleBranding>
-  <TM_BattleBrandingDesc>Silah altındayken 2 sn'de bir {0} kare içindeki müttefiklere seçili damgaları uygular. Mana %20 altına inerse veya mana yenilenmesi çok düşerse durur.\n\nDamga seçmek için sağ tıklayın.\n\nSeçili: {1}</TM_BattleBrandingDesc>
+  <TM_BattleBrandingDesc>Silah altındayken 2 sn'de bir {0} kare içindeki müttefiklere seçili damgaları uygular. Mana %{2} altına inerse veya mana yenilenmesi çok düşerse durur.\n\nDamga seçmek için sağ tıklayın.\n\nSeçili: {1}</TM_BattleBrandingDesc>
   <TM_BattleBrandingNone>yok (seçmek için sağ tıklayın)</TM_BattleBrandingNone>
   <TM_BattleBrandingPaused>Savaş damgalama (duraklatıldı)</TM_BattleBrandingPaused>
   <TM_BattleBrandingRegen>Mana yenilenmesi: %{0}. Her yeni damga: %{1}. Sınır: %{2}.</TM_BattleBrandingRegen>
@@ -17,6 +17,8 @@
   <TM_BattleBrandBlockedDaily>{0} paused battle branding: the next brand would go past the daily mana limit.</TM_BattleBrandBlockedDaily>
   <TM_BattleBrandMoteDaily>No brand: daily mana limit</TM_BattleBrandMoteDaily>
   <TM_BattleBrandWarnOnlySuffix>Warning only: still branding (mod setting).</TM_BattleBrandWarnOnlySuffix>
+  <TM_BattleBrandWarnedMana>{0} cast a battle brand past the {1}% mana reserve.</TM_BattleBrandWarnedMana>
+  <TM_BattleBrandWarnedRegen>{0} cast a battle brand past the regen guard: mana regen {1}% → {2}% (limit {3}%). Brands cost regen even while dormant.</TM_BattleBrandWarnedRegen>
   <TM_BattleBrandWhyTitle>Why isn't it branding?</TM_BattleBrandWhyTitle>
   <TM_BattleBrandWhyOff>Battle branding is off for this pawn.</TM_BattleBrandWhyOff>
   <TM_BattleBrandWhyUndrafted>Not drafted: battle branding only works while drafted.</TM_BattleBrandWhyUndrafted>
