@@ -7,9 +7,13 @@ using Verse;
 
 namespace TorannMagic
 {
-    // Battle branding: while drafted, a brander with the toggle on brands the nearest drafted ally (or own golem)
-    // within Radius that lacks a chosen brand, one brand every PulseTicks. Same effect, mana and XP as a manual cast.
-    // Keeps ManaReserve and never adds a brand link that would drop mana regen below MinRegen.
+    // Battle branding: while drafted, a brander with the toggle on brands a drafted ally (or own golem) in line of sight
+    // and within the brand's own range (capped at Radius) that lacks a chosen brand, one brand every PulseTicks.
+    // Brands spread: the target holding the fewest chosen brands goes first, nearest on ties. Same effect, mana and XP
+    // as a manual cast. Keeps ManaReserve and never adds a brand link that would drop mana regen below MinRegen.
+    // Brands do not expire while their brander lives and keeps the link, so live own brands are never recast;
+    // an own brand whose link was lost, or a brand whose brander is gone (decaying), is recast. Another caster's live
+    // brand is never overwritten.
     public static class BattleBranding
     {
         public const float Radius = 40f;
@@ -34,6 +38,8 @@ namespace TorannMagic
         private static readonly List<BrandSpell> tmpChosen = new List<BrandSpell>();
         private static readonly List<Pawn> tmpTargets = new List<Pawn>();
         private static readonly List<Pawn> tmpColonists = new List<Pawn>();
+        private static readonly List<float> tmpCost = new List<float>();
+        private static readonly List<float> tmpRangeSq = new List<float>();
 
         private static void EnsureCache()
         {
@@ -152,7 +158,7 @@ namespace TorannMagic
             Faction player = Faction.OfPlayerSilentFail;
             if (player == null || comp?.Pawn?.Faction != player || target?.health?.hediffSet == null || brand == null) return false;
             Hediff held = target.health.hediffSet.GetFirstHediffOfDef(brand);
-            if (held?.TryGetComp<HediffComp_BrandingBase>()?.BranderPawn == comp.Pawn) return false; // a refresh adds no link
+            if (held?.TryGetComp<HediffComp_BrandingBase>()?.BranderPawn == comp.Pawn && IsLinked(comp, target, brand)) return false; // a refresh adds no link
             float upkeep = BrandUpkeep(comp);
             if (upkeep <= 0f) return false;
             regenAfter = comp.mpRegenRate - upkeep;
@@ -163,6 +169,60 @@ namespace TorannMagic
             => "TM_BrandBlockedRegen".Translate(brander.LabelShort, Pct(comp.mpRegenRate), Pct(regenAfter), Pct(MinRegen));
 
         public static int Pct(float f) => Mathf.RoundToInt(f * 100f);
+
+        // Battle branding reach of one brand: its own verb range, capped at Radius
+        public static float RangeOf(BrandSpell b)
+        {
+            float range = b?.ability?.MainVerb?.range ?? 0f;
+            return range > 0f ? Mathf.Min(range, Radius) : Radius;
+        }
+
+        // Largest reach among brands, for tooltips
+        public static float MaxRange(List<BrandSpell> brands)
+        {
+            float max = 0f;
+            if (brands != null)
+            {
+                for (int i = 0; i < brands.Count; i++) max = Mathf.Max(max, RangeOf(brands[i]));
+            }
+            return max > 0f ? max : Radius;
+        }
+
+        // True if the brander's link list holds this exact brand on this target
+        public static bool IsLinked(CompAbilityUserMagic comp, Pawn target, HediffDef brand)
+        {
+            if (comp == null) return false;
+            List<Pawn> pawns = comp.BrandPawns;
+            List<HediffDef> defs = comp.BrandDefs;
+            int n = Math.Min(pawns.Count, defs.Count);
+            for (int i = 0; i < n; i++)
+            {
+                if (pawns[i] == target && defs[i] == brand) return true;
+            }
+            return false;
+        }
+
+        // True if the caster may (re)brand: no brand, a brand whose brander is gone (decaying), or the caster's own brand
+        // that lost its link and would expire. A live own brand needs no refresh; another caster's brand is never overwritten.
+        public static bool NeedsBrand(Pawn caster, CompAbilityUserMagic comp, Pawn t, HediffDef brand)
+        {
+            Hediff held = t.health.hediffSet.GetFirstHediffOfDef(brand);
+            if (held == null) return true;
+            HediffComp_BrandingBase marker = held.TryGetComp<HediffComp_BrandingBase>();
+            if (marker == null) return false;
+            Pawn brander = marker.BranderPawn;
+            if (brander == null || brander.Dead || brander.Destroyed) return true;
+            return brander == caster && (marker.ShouldRemove || !IsLinked(comp, t, brand));
+        }
+
+        // Golem target rule: own golems only, and with followOnly only those that follow their drafted master
+        public static bool GolemQualifies(Pawn t, Pawn caster, bool followOnly)
+        {
+            if (!(t is Golems.TMPawnGolem)) return false;
+            Golems.CompGolem golem = t.TryGetComp<Golems.CompGolem>();
+            if (golem == null || golem.pawnMaster != caster) return false;
+            return !followOnly || (golem.followsMaster && golem.followsMasterDrafted);
+        }
 
         // Tries one brand for one brander; true if a brand was cast
         public static bool TryPulse(Pawn caster, GameComponent_BattleBranding state)
@@ -186,62 +246,92 @@ namespace TorannMagic
                 return false;
             }
 
+            float reserve = ManaReserve * Mathf.Max(0.01f, mana.MaxLevel);
+            float scanSq = 0f;
+            tmpCost.Clear();
+            tmpRangeSq.Clear();
+            for (int bi = 0; bi < tmpChosen.Count; bi++)
+            {
+                float r = RangeOf(tmpChosen[bi]);
+                tmpRangeSq.Add(r * r);
+                if (r * r > scanSq) scanSq = r * r;
+                tmpCost.Add(comp.ActualManaCost(tmpChosen[bi].ability));
+            }
+
             Map map = caster.Map;
             IntVec3 cPos = caster.Position;
+            bool golemFollowOnly = state.GolemsFollowOnly(caster);
             tmpTargets.Clear();
             IReadOnlyList<Pawn> playerPawns = map.mapPawns.SpawnedPawnsInFaction(Faction.OfPlayer);
             for (int i = 0; i < playerPawns.Count; i++)
             {
                 Pawn t = playerPawns[i];
                 if (t == null || t == caster || t.Dead || t.health?.hediffSet == null) continue;
-                if (!t.Drafted && !IsGolemOf(t, caster)) continue;
-                if ((t.Position - cPos).LengthHorizontalSquared > RadiusSq) continue;
+                if (!t.Drafted && !GolemQualifies(t, caster, golemFollowOnly)) continue;
+                if ((t.Position - cPos).LengthHorizontalSquared > scanSq) continue;
                 if (t.Position.Fogged(map)) continue;
+                if (!GenSight.LineOfSight(cPos, t.Position, map, skipFirstCell: true)) continue;
                 tmpTargets.Add(t);
             }
-            if (tmpTargets.Count > 1)
-                tmpTargets.Sort((a, b) => (a.Position - cPos).LengthHorizontalSquared.CompareTo((b.Position - cPos).LengthHorizontalSquared));
 
-            float reserve = ManaReserve * Mathf.Max(0.01f, mana.MaxLevel);
+            // Pick the target holding the fewest chosen brands (nearest on ties) that has a castable brand
+            Pawn best = null;
+            BrandSpell bestBrand = null;
+            float bestCost = 0f;
+            int bestHeld = int.MaxValue;
+            int bestDist = int.MaxValue;
+            bool sawMana = false, sawRegen = false;
+            float regenAfter = 0f;
             for (int ti = 0; ti < tmpTargets.Count; ti++)
             {
                 Pawn t = tmpTargets[ti];
+                int dist = (t.Position - cPos).LengthHorizontalSquared;
+                int held = 0;
+                for (int bi = 0; bi < tmpChosen.Count; bi++)
+                {
+                    if (t.health.hediffSet.HasHediff(tmpChosen[bi].hediff) && !NeedsBrand(caster, comp, t, tmpChosen[bi].hediff)) held++;
+                }
+                if (held > bestHeld || (held == bestHeld && dist >= bestDist)) continue;
                 for (int bi = 0; bi < tmpChosen.Count; bi++)
                 {
                     BrandSpell b = tmpChosen[bi];
-                    if (t.health.hediffSet.HasHediff(b.hediff)) continue; // already branded, by anyone
+                    if (dist > tmpRangeSq[bi]) continue;
+                    if (!NeedsBrand(caster, comp, t, b.hediff)) continue;
                     if (!b.verb.Accepts(caster, t) || (b.targets != null && !b.targets.Allows(t))) continue;
-                    float cost = comp.ActualManaCost(b.ability);
-                    if (mana.CurLevel - cost < reserve)
+                    if (mana.CurLevel - tmpCost[bi] < reserve)
                     {
-                        state.SetBlock(caster, Block.Mana);
-                        tmpTargets.Clear();
-                        tmpChosen.Clear();
-                        return false;
+                        sawMana = true; // too expensive now; a cheaper brand may still fit
+                        continue;
                     }
                     if (RegenBlocked(comp, t, b.hediff, out float after))
                     {
-                        state.SetBlock(caster, Block.Regen, after, comp.mpRegenRate);
-                        tmpTargets.Clear();
-                        tmpChosen.Clear();
-                        return false;
+                        sawRegen = true;
+                        regenAfter = after;
+                        continue;
                     }
-                    if (!Cast(caster, comp, t, b, cost)) continue;
-                    state.SetBlock(caster, Block.None);
-                    tmpTargets.Clear();
-                    tmpChosen.Clear();
-                    return true;
+                    best = t;
+                    bestBrand = b;
+                    bestCost = tmpCost[bi];
+                    bestHeld = held;
+                    bestDist = dist;
+                    break;
                 }
             }
             tmpTargets.Clear();
             tmpChosen.Clear();
-            state.SetBlock(caster, Block.None); // nothing left to brand
+
+            if (best != null && Cast(caster, comp, best, bestBrand, bestCost))
+            {
+                state.SetBlock(caster, Block.None);
+                return true;
+            }
+            if (best == null && sawRegen) state.SetBlock(caster, Block.Regen, regenAfter, comp.mpRegenRate);
+            else if (best == null && sawMana) state.SetBlock(caster, Block.Mana);
+            else state.SetBlock(caster, Block.None); // nothing left to brand
             return false;
         }
 
         internal static List<Pawn> ColonistsBuffer => tmpColonists;
-
-        private static bool IsGolemOf(Pawn t, Pawn caster) => t is Golems.TMPawnGolem && t.TryGetComp<Golems.CompGolem>()?.pawnMaster == caster;
 
         private static bool Cast(Pawn caster, CompAbilityUserMagic comp, Pawn target, BrandSpell b, float cost)
         {
@@ -249,6 +339,7 @@ namespace TorannMagic
             var marker = target.health.hediffSet.GetFirstHediffOfDef(b.hediff)?.TryGetComp<HediffComp_BrandingBase>();
             if (marker == null) return false;
             marker.BranderPawn = caster;
+            marker.ShouldRemove = false; // relinked: a lost-link or brander-less brand would otherwise be removed
             comp.Mana.UseMagicPower(cost);
             float xpMultiplier = ModOptions.Settings.Instance?.xpMultiplier ?? 1f;
             comp.MagicUserXP += Mathf.Clamp((int)(b.ability.manaCost * 300f * comp.xpGain * xpMultiplier), 0, 9999);
@@ -298,6 +389,34 @@ namespace TorannMagic
         }
     }
 
+    // Battle branding options on the Branding page (Brands window)
+    [StaticConstructorOnStartup]
+    public static class BattleBrandingBrandsSection
+    {
+        static BattleBrandingBrandsSection()
+        {
+            Func<Rect, Pawn, float> previous = Brands.BrandsWindow.DrawExtraSection;
+            Brands.BrandsWindow.DrawExtraSection = (rect, brander) =>
+            {
+                float used = previous != null ? previous(rect, brander) : 0f;
+                return used + Draw(new Rect(rect.x, rect.y + used, rect.width, rect.height - used), brander);
+            };
+        }
+
+        public static float Draw(Rect rect, Pawn brander)
+        {
+            GameComponent_BattleBranding state = GameComponent_BattleBranding.Get();
+            if (state == null || brander == null || !ModOptions.ExtendedSettings.Get.battleBranding || !BattleBranding.HasAnyKnown(brander)) return 0f;
+            Rect row = new Rect(rect.x, rect.y, rect.width, 24f);
+            bool on = state.GolemsFollowOnly(brander);
+            bool before = on;
+            Widgets.CheckboxLabeled(row, "TM_BattleBrandingGolemsFollowOnly".Translate(), ref on);
+            TooltipHandler.TipRegion(row, "TM_BattleBrandingGolemsFollowOnlyDesc".Translate());
+            if (on != before) state.SetGolemsFollowOnly(brander, on);
+            return 28f;
+        }
+    }
+
     public class Command_BattleBranding : Command_Toggle
     {
         private readonly Pawn pawn;
@@ -317,7 +436,7 @@ namespace TorannMagic
                     chosenLabels.Add(b.ability.label);
             }
             string chosen = chosenLabels.Count > 0 ? string.Join(", ", chosenLabels) : "TM_BattleBrandingNone".Translate().ToString();
-            defaultDesc = "TM_BattleBrandingDesc".Translate((int)BattleBranding.Radius, chosen);
+            defaultDesc = "TM_BattleBrandingDesc".Translate((int)BattleBranding.MaxRange(known), chosen);
             CompAbilityUserMagic comp = pawn.GetCompAbilityUserMagic();
             if (comp != null)
             {
@@ -370,6 +489,8 @@ namespace TorannMagic
         private Dictionary<string, string> chosen = new Dictionary<string, string>();
         // branders already given the "on for new branders" default (mod setting)
         private HashSet<string> defaulted = new HashSet<string>();
+        // branders who also brand golems that don't follow them while drafted; empty on old saves = follow-only for all
+        private HashSet<string> allGolems = new HashSet<string>(StringComparer.Ordinal);
 
         private HashSet<string> enabledSet = new HashSet<string>(StringComparer.Ordinal);
         private readonly Dictionary<string, HashSet<string>> chosenSets = new Dictionary<string, HashSet<string>>(StringComparer.Ordinal);
@@ -424,6 +545,16 @@ namespace TorannMagic
         }
 
         public bool IsEnabled(Pawn p) => p != null && enabledSet.Contains(p.ThingID);
+
+        // On (default): battle branding brands only own golems that follow their master while drafted
+        public bool GolemsFollowOnly(Pawn p) => p == null || !allGolems.Contains(p.ThingID);
+
+        public void SetGolemsFollowOnly(Pawn p, bool on)
+        {
+            if (p == null) return;
+            if (on) allGolems.Remove(p.ThingID);
+            else allGolems.Add(p.ThingID);
+        }
 
         public void SetEnabled(Pawn p, bool on)
         {
@@ -534,11 +665,13 @@ namespace TorannMagic
             Scribe_Collections.Look(ref enabled, "tmBattleBrandEnabled", LookMode.Value);
             Scribe_Collections.Look(ref chosen, "tmBattleBrandChosen", LookMode.Value, LookMode.Value);
             Scribe_Collections.Look(ref defaulted, "tmBattleBrandDefaulted", LookMode.Value);
+            Scribe_Collections.Look(ref allGolems, "tmBattleBrandAllGolems", LookMode.Value);
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {
                 enabled ??= new List<string>();
                 chosen ??= new Dictionary<string, string>();
                 defaulted ??= new HashSet<string>();
+                allGolems = allGolems == null ? new HashSet<string>(StringComparer.Ordinal) : new HashSet<string>(allGolems, StringComparer.Ordinal);
                 enabledSet = new HashSet<string>(enabled, StringComparer.Ordinal);
                 chosenSets.Clear();
             }

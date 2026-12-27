@@ -3,8 +3,10 @@
 
   <!-- Battle branding toggle -->
   <TM_BattleBranding>Battle branding</TM_BattleBranding>
-  <TM_BattleBrandingDesc>While drafted, brand every drafted ally within {0} cells with the chosen brands, one every 2 seconds. Stops below 20% mana, and skips any brand that would drop mana regen too low (brands cost regen even while dormant; negative regen at 0 mana causes mana sickness).\n\nRight-click to choose brands.\n\nChosen: {1}</TM_BattleBrandingDesc>
+  <TM_BattleBrandingDesc>While drafted, brand drafted allies in sight within {0} cells (each brand within its own range) with the chosen brands, one every 2 seconds. Stops below 20% mana, and skips any brand that would drop mana regen too low (brands cost regen even while dormant; negative regen at 0 mana causes mana sickness).\n\nRight-click to choose brands.\n\nChosen: {1}</TM_BattleBrandingDesc>
   <TM_BattleBrandingNone>none (right-click to choose)</TM_BattleBrandingNone>
+  <TM_BattleBrandingGolemsFollowOnly>Battle branding: only brand golems that follow their master while drafted</TM_BattleBrandingGolemsFollowOnly>
+  <TM_BattleBrandingGolemsFollowOnlyDesc>On: battle branding brands only this brander's golems set to follow their master while drafted. Off: it brands all of this brander's golems in range.</TM_BattleBrandingGolemsFollowOnlyDesc>
   <TM_BattleBrandingPaused>Battle branding (paused)</TM_BattleBrandingPaused>
   <TM_BattleBrandingRegen>Mana regen: {0}%. Each new brand costs {1}%. Limit: {2}%.</TM_BattleBrandingRegen>
   <TM_BattleBrandBlockedRegenShort>Paused: one more brand would drop mana regen below {0}%. Dispel Branding or turn off some brands.</TM_BattleBrandBlockedRegenShort>
