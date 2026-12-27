@@ -371,6 +371,7 @@ internal static class BrandEffectTests
         state.SetGolemsFollowOnly(w.Caster, true);
         Check.Equal(true, state.GolemsFollowOnly(w.Caster), "opt back in");
         Check.Equal(false, BattleBranding.GolemQualifies(w.Target, w.Caster, true), "non-golem never qualifies as a golem target");
+    }
     static void RegenBoundary(RuntimeFixture _)
     {
         var old = TorannMagic.ModOptions.Settings.Instance;
