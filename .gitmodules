@@ -37,3 +37,6 @@
 [submodule "RWOM-Elemental-Aether"]
 	path = RWOM-Elemental-Aether
 	url = https://github.com/kelnmaari/RWOM-Elemental-Aether.git
+[submodule "RWOM-Aetheric-Bestiary"]
+	path = RWOM-Aetheric-Bestiary
+	url = https://github.com/kelnmaari/RWOM-Aetheric-Bestiary.git
