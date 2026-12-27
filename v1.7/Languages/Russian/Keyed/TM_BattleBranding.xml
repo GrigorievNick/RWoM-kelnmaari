@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <TM_BattleBranding>Боевое клеймение</TM_BattleBranding>
-  <TM_BattleBrandingDesc>В боевом режиме клеймит всех призванных союзников в радиусе {0} кл. выбранными метками (раз в 2 сек.). Останавливается ниже 20% маны и не накладывает метку, если реген маны упадёт слишком низко (метки расходуют реген даже в дремоте; отрицательный реген при 0 маны вызывает мана-болезнь).\n\nПКМ — выбрать метки.\n\nВыбрано: {1}</TM_BattleBrandingDesc>
+  <TM_BattleBrandingDesc>В боевом режиме клеймит призванных союзников в прямой видимости в радиусе {0} кл. (каждую метку — в пределах её дальности) выбранными метками (раз в 2 сек.). Останавливается ниже 20% маны и не накладывает метку, если реген маны упадёт слишком низко (метки расходуют реген даже в дремоте; отрицательный реген при 0 маны вызывает мана-болезнь).\n\nПКМ — выбрать метки.\n\nВыбрано: {1}</TM_BattleBrandingDesc>
   <TM_BattleBrandingNone>нет (ПКМ для выбора)</TM_BattleBrandingNone>
+  <TM_BattleBrandingGolemsFollowOnly>Боевое клеймение: только големы, следующие за хозяином в боевом режиме</TM_BattleBrandingGolemsFollowOnly>
+  <TM_BattleBrandingGolemsFollowOnlyDesc>Вкл.: боевое клеймение клеймит только тех големов этого клеймителя, которые следуют за хозяином в боевом режиме. Выкл.: клеймит всех его големов в радиусе.</TM_BattleBrandingGolemsFollowOnlyDesc>
   <TM_BattleBrandingPaused>Боевое клеймение (пауза)</TM_BattleBrandingPaused>
   <TM_BattleBrandingRegen>Реген маны: {0}%. Новая метка стоит: {1}%. Лимит: {2}%.</TM_BattleBrandingRegen>
   <TM_BattleBrandBlockedRegenShort>Пауза: ещё одна метка опустит реген маны ниже {0}%. Снимите часть меток.</TM_BattleBrandBlockedRegenShort>
