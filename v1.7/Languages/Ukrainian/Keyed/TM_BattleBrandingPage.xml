@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Grimoire > Brands: battle branding settings -->
+  <TM_BattleBrandPageHeader>Налаштування бойового таврування</TM_BattleBrandPageHeader>
+  <TM_BattleBrandPageEnabled>Бойове таврування в бойовому режимі</TM_BattleBrandPageEnabled>
+  <TM_BattleBrandPageEnabledDesc>У бойовому режимі пішак таврує дозволені цілі в радіусі вибраними мітками, по одній раз на 2 секунди, миттєво і без завдання касту. Те саме, що кнопка бойового таврування. Працює окремо від звичайного автокасту.</TM_BattleBrandPageEnabledDesc>
+  <TM_BattleBrandPageBrands>Які мітки накладати:</TM_BattleBrandPageBrands>
+  <TM_BattleBrandPageNotLearned>Ще не вивчено.</TM_BattleBrandPageNotLearned>
+  <TM_BattleBrandPageReserve>Залишати мани після касту: {0}%</TM_BattleBrandPageReserve>
+  <TM_BattleBrandPageReserveDesc>Бойове таврування не накладає мітку, якщо після неї мани залишиться менше. Спільне налаштування для всіх; також у налаштуваннях мода &gt; Мітки големанта.</TM_BattleBrandPageReserveDesc>
+  <TM_BattleBrandPageMinRegen>Мінімальний реген мани після нової мітки: {0}%</TM_BattleBrandPageMinRegen>
+  <TM_BattleBrandPageMinRegenDesc>Нова мітка не накладається (з попередженням), якщо реген мани впаде нижче. 0 вимикає захист. Спільне налаштування для всіх; також у налаштуваннях мода &gt; Мітки големанта.</TM_BattleBrandPageMinRegenDesc>
+  <TM_BattleBrandPageTargets>Цілі (верхні таврують першими):</TM_BattleBrandPageTargets>
+  <TM_BattleBrandPageTargetsDesc>Позначте групу, щоб дозволити її, зніміть позначку, щоб заборонити. Стрілки задають порядок: верхні групи таврують першими, всередині групи — найближчих.</TM_BattleBrandPageTargetsDesc>
+  <TM_BattleBrandTarget_Pawns>Пішаки</TM_BattleBrandTarget_Pawns>
+  <TM_BattleBrandTarget_PawnsDesc>Призвані колоністи та інші призвані союзники.</TM_BattleBrandTarget_PawnsDesc>
+  <TM_BattleBrandTarget_Golems>Големи</TM_BattleBrandTarget_Golems>
+  <TM_BattleBrandTarget_GolemsDesc>Власні големи цього таврувальника.</TM_BattleBrandTarget_GolemsDesc>
+  <TM_BattleBrandTarget_Automatons>Автоматони</TM_BattleBrandTarget_Automatons>
+  <TM_BattleBrandTarget_AutomatonsDesc>Призвані автоматони (Магічна аристократія): механоїди та інші големи. Големи RoM і тварини мають свої групи.</TM_BattleBrandTarget_AutomatonsDesc>
+  <TM_BattleBrandTarget_Animals>Тварини</TM_BattleBrandTarget_Animals>
+  <TM_BattleBrandTarget_AnimalsDesc>Призвані тварини і тварини, що йдуть за таврувальником у бойовому режимі. Деякі мітки не можна накласти на тварин.</TM_BattleBrandTarget_AnimalsDesc>
+
+</LanguageData>

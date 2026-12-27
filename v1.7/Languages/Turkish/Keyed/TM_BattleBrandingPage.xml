@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Grimoire > Brands: battle branding settings -->
+  <TM_BattleBrandPageHeader>Battle branding settings</TM_BattleBrandPageHeader>
+  <TM_BattleBrandPageEnabled>Battle branding while drafted</TM_BattleBrandPageEnabled>
+  <TM_BattleBrandPageEnabledDesc>While drafted, this pawn brands allowed targets in range with the chosen brands, one every 2 seconds, instantly and with no cast job. Same as the battle branding button. It stays separate from regular autocast.</TM_BattleBrandPageEnabledDesc>
+  <TM_BattleBrandPageBrands>Brands to cast:</TM_BattleBrandPageBrands>
+  <TM_BattleBrandPageNotLearned>Not learned yet.</TM_BattleBrandPageNotLearned>
+  <TM_BattleBrandPageReserve>Keep mana after a cast: {0}%</TM_BattleBrandPageReserve>
+  <TM_BattleBrandPageReserveDesc>Battle branding never casts a brand that would leave less mana than this. Shared by all branders; also in Mod settings &gt; Golemancer Brands.</TM_BattleBrandPageReserveDesc>
+  <TM_BattleBrandPageMinRegen>Lowest mana regen a new brand may leave: {0}%</TM_BattleBrandPageMinRegen>
+  <TM_BattleBrandPageMinRegenDesc>A new brand link is refused, with a warning, if mana regen would drop below this. 0 turns the guard off. Shared by all branders; also in Mod settings &gt; Golemancer Brands.</TM_BattleBrandPageMinRegenDesc>
+  <TM_BattleBrandPageTargets>Targets (top is branded first):</TM_BattleBrandPageTargets>
+  <TM_BattleBrandPageTargetsDesc>Tick a group to allow it, untick to deny it. Use the arrows to set the order: higher groups are branded first, nearest first within a group.</TM_BattleBrandPageTargetsDesc>
+  <TM_BattleBrandTarget_Pawns>Pawns</TM_BattleBrandTarget_Pawns>
+  <TM_BattleBrandTarget_PawnsDesc>Drafted colonists and other drafted allies.</TM_BattleBrandTarget_PawnsDesc>
+  <TM_BattleBrandTarget_Golems>Golems</TM_BattleBrandTarget_Golems>
+  <TM_BattleBrandTarget_GolemsDesc>This brander's own golems.</TM_BattleBrandTarget_GolemsDesc>
+  <TM_BattleBrandTarget_Automatons>Automatons</TM_BattleBrandTarget_Automatons>
+  <TM_BattleBrandTarget_AutomatonsDesc>Drafted automatons (Arcane Aristocracy): mechanoids and other golems. RoM golems and animals have their own groups.</TM_BattleBrandTarget_AutomatonsDesc>
+  <TM_BattleBrandTarget_Animals>Animals</TM_BattleBrandTarget_Animals>
+  <TM_BattleBrandTarget_AnimalsDesc>Drafted animals and animals that follow this brander while drafted. Some brands can't be placed on animals.</TM_BattleBrandTarget_AnimalsDesc>
+
+</LanguageData>

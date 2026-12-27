@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Grimoire > Brands: battle branding settings -->
+  <TM_BattleBrandPageHeader>Настройки боевого клеймения</TM_BattleBrandPageHeader>
+  <TM_BattleBrandPageEnabled>Боевое клеймение в боевом режиме</TM_BattleBrandPageEnabled>
+  <TM_BattleBrandPageEnabledDesc>В боевом режиме пешка клеймит разрешённые цели в радиусе выбранными метками, по одной раз в 2 секунды, мгновенно и без задачи каста. То же, что кнопка боевого клеймения. Работает отдельно от обычного автокаста.</TM_BattleBrandPageEnabledDesc>
+  <TM_BattleBrandPageBrands>Какие метки накладывать:</TM_BattleBrandPageBrands>
+  <TM_BattleBrandPageNotLearned>Ещё не изучено.</TM_BattleBrandPageNotLearned>
+  <TM_BattleBrandPageReserve>Оставлять маны после каста: {0}%</TM_BattleBrandPageReserve>
+  <TM_BattleBrandPageReserveDesc>Боевое клеймение не накладывает метку, если после неё маны останется меньше. Общая настройка для всех; также в настройках мода &gt; Метки големанта.</TM_BattleBrandPageReserveDesc>
+  <TM_BattleBrandPageMinRegen>Минимальный реген маны после новой метки: {0}%</TM_BattleBrandPageMinRegen>
+  <TM_BattleBrandPageMinRegenDesc>Новая метка не накладывается (с предупреждением), если реген маны упадёт ниже. 0 отключает защиту. Общая настройка для всех; также в настройках мода &gt; Метки големанта.</TM_BattleBrandPageMinRegenDesc>
+  <TM_BattleBrandPageTargets>Цели (верхние клеймятся первыми):</TM_BattleBrandPageTargets>
+  <TM_BattleBrandPageTargetsDesc>Отметьте группу, чтобы разрешить её, снимите отметку, чтобы запретить. Стрелки задают порядок: верхние группы клеймятся первыми, внутри группы — ближайшие.</TM_BattleBrandPageTargetsDesc>
+  <TM_BattleBrandTarget_Pawns>Пешки</TM_BattleBrandTarget_Pawns>
+  <TM_BattleBrandTarget_PawnsDesc>Призванные колонисты и другие призванные союзники.</TM_BattleBrandTarget_PawnsDesc>
+  <TM_BattleBrandTarget_Golems>Големы</TM_BattleBrandTarget_Golems>
+  <TM_BattleBrandTarget_GolemsDesc>Собственные големы этого клеймителя.</TM_BattleBrandTarget_GolemsDesc>
+  <TM_BattleBrandTarget_Automatons>Автоматоны</TM_BattleBrandTarget_Automatons>
+  <TM_BattleBrandTarget_AutomatonsDesc>Призванные автоматоны (Магическая аристократия): механоиды и другие големы. У големов RoM и животных свои группы.</TM_BattleBrandTarget_AutomatonsDesc>
+  <TM_BattleBrandTarget_Animals>Животные</TM_BattleBrandTarget_Animals>
+  <TM_BattleBrandTarget_AnimalsDesc>Призванные животные и животные, следующие за клеймителем в боевом режиме. Некоторые метки нельзя наложить на животных.</TM_BattleBrandTarget_AnimalsDesc>
+
+</LanguageData>
