@@ -131,16 +131,6 @@
       <cullMode>None</cullMode>
       <blendMode>Alpha</blendMode>
       <renderQueue>3612</renderQueue>
-      <textureWrapOverrides>
-        <li>
-          <key>_FieldTex</key>
-          <value>Clamp</value>
-        </li>
-        <li>
-          <key>_ImpurityTex</key>
-          <value>Clamp</value>
-        </li>
-      </textureWrapOverrides>
     </shaderProgram>
   </ShaderDef>
 
@@ -229,6 +219,38 @@
     <shaderProgram>
       <vertexShaderFileName>TM_WorldSpace.vert.glsl</vertexShaderFileName>
       <fragmentShaderFileName>TM_ClassAuraBatch.frag.glsl</fragmentShaderFileName>
+      <useTexture>false</useTexture>
+      <flipTextureST>false</flipTextureST>
+      <transparent>true</transparent>
+      <depthTest>true</depthTest>
+      <depthWrite>false</depthWrite>
+      <cullMode>None</cullMode>
+      <blendMode>Alpha</blendMode>
+      <renderQueue>2904</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+
+  <ShaderDef>
+    <defName>TM_Shader_AetherStreamInstanced</defName>
+    <shaderProgram>
+      <vertexShaderFileName>TM_AetherStreamInstanced.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>TM_AetherStreamInstanced.frag.glsl</fragmentShaderFileName>
+      <useTexture>false</useTexture>
+      <flipTextureST>false</flipTextureST>
+      <transparent>true</transparent>
+      <depthTest>true</depthTest>
+      <depthWrite>false</depthWrite>
+      <cullMode>None</cullMode>
+      <blendMode>Alpha</blendMode>
+      <renderQueue>3626</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+
+  <ShaderDef>
+    <defName>TM_Shader_ClassAuraInstanced</defName>
+    <shaderProgram>
+      <vertexShaderFileName>TM_ClassAuraInstanced.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>TM_ClassAuraInstanced.frag.glsl</fragmentShaderFileName>
       <useTexture>false</useTexture>
       <flipTextureST>false</flipTextureST>
       <transparent>true</transparent>

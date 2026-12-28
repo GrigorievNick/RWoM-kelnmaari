@@ -36,6 +36,9 @@ namespace TorannMagic.Visuals
         public static readonly int PropRiftGlow = Shader.PropertyToID("_RiftGlow");
         public static readonly int PropConduitParams = Shader.PropertyToID("_ConduitParams");
         public static readonly int PropAuraParams = Shader.PropertyToID("_AuraParams");
+        public static readonly int PropStreamSegs = Shader.PropertyToID("_StreamSegs");
+        public static readonly int PropAuraData = Shader.PropertyToID("_AuraData");
+        public static readonly int PropAetherCells = Shader.PropertyToID("_AetherCells");
 
         public static readonly MaterialPropertyBlock SharedBlock = new MaterialPropertyBlock();
 
@@ -56,6 +59,8 @@ namespace TorannMagic.Visuals
         private static Material matPortalRift;
         private static Material matAetherConduit;
         private static Material matClassAuraBatch;
+        private static Material matAetherStreamInstanced;
+        private static Material matClassAuraInstanced;
 
         private static Mesh unitUvQuad;
         private static Mesh[] ejectaMeshes;
@@ -80,6 +85,7 @@ namespace TorannMagic.Visuals
         public static Material PortalRiftMat => GetOrBuildSimpleMat(ref matPortalRift, "TM_Shader_PortalRift", 3140);
         public static Material AetherConduitMat => GetOrBuildSimpleMat(ref matAetherConduit, "TM_Shader_AetherConduit", 2012);
         public static Material ClassAuraBatchMat => GetOrBuildSimpleMat(ref matClassAuraBatch, "TM_Shader_ClassAuraBatch", 2904);
+        public static Material ClassAuraInstancedMat => GetOrBuildSimpleMat(ref matClassAuraInstanced, "TM_Shader_ClassAuraInstanced", 2904);
 
         public static Shader TryGetShader(string shaderDefName)
         {
@@ -187,7 +193,46 @@ namespace TorannMagic.Visuals
             return slot;
         }
 
-        public static Material CreateAetherFieldMaterial(Texture2D fieldTex, Texture2D impTex)
+        public static Material GetAetherStreamInstancedMaterial(Texture2D ribbonTex)
+        {
+            if (!UnityData.IsInMainThread || ribbonTex == null) return null;
+            Shader sh = TryGetShader("TM_Shader_AetherStreamInstanced");
+            if (sh == null) return null;
+
+            if (matAetherStreamInstanced == null || matAetherStreamInstanced.shader != sh)
+            {
+                matAetherStreamInstanced = new Material(sh)
+                {
+                    name = "TM_Mat_AetherStreamInstanced",
+                    renderQueue = 3626
+                };
+                matAetherStreamInstanced.SetTexture("_RibbonTex", ribbonTex);
+                matAetherStreamInstanced.SetTexture("_FlowAtlas", FluidJetsAtlas);
+            }
+            else if (matAetherStreamInstanced.GetTexture("_RibbonTex") != ribbonTex)
+            {
+                matAetherStreamInstanced.SetTexture("_RibbonTex", ribbonTex);
+            }
+            return matAetherStreamInstanced;
+        }
+
+        public static Material CreateAetherStreamInstancedMaterial(Texture2D ribbonTex)
+        {
+            if (!UnityData.IsInMainThread || ribbonTex == null) return null;
+            Shader sh = TryGetShader("TM_Shader_AetherStreamInstanced");
+            if (sh == null) return null;
+
+            var m = new Material(sh)
+            {
+                name = "TM_Mat_AetherStreamInstanced",
+                renderQueue = 3626
+            };
+            m.SetTexture("_RibbonTex", ribbonTex);
+            m.SetTexture("_FlowAtlas", FluidJetsAtlas);
+            return m;
+        }
+
+        public static Material CreateAetherFieldMaterial()
         {
             if (!UnityData.IsInMainThread) return null;
             Shader sh = TryGetShader("TM_Shader_AetherField");
@@ -197,11 +242,12 @@ namespace TorannMagic.Visuals
                 name = "TM_Mat_AetherFieldInstance",
                 renderQueue = 3612
             };
-            m.SetTexture("_FieldTex", fieldTex);
-            m.SetTexture("_ImpurityTex", impTex);
             m.SetTexture("_FlowAtlas", FluidJetsAtlas);
             return m;
         }
+
+        public static Material CreateAetherFieldMaterial(Texture2D fieldTex, Texture2D impTex)
+            => CreateAetherFieldMaterial();
 
         private static Material GetOrBuildAtlasMat(ref Material slot, string shaderDefName, string texUniform, Texture2D atlas, int queue)
         {

@@ -350,6 +350,27 @@ namespace TorannMagic
             int skipped = 0;
             foreach (Type patchClass in patchClasses)
             {
+                // Dynamic hot-getter patches stay detached until runtime state requires them
+                // (active load deferral, active magical thermal effects, or active spirit possession).
+                // Keeping their [HarmonyPatch] attributes preserves standalone test/reflection callers.
+                if (patchClass == typeof(SpiritTraitSuppressedPatch)
+                    || patchClass == typeof(SpiritTraitLabelCapPatch)
+                    || patchClass == typeof(SpiritTraitLabelPatch)
+                    || patchClass == typeof(Odyssey.MagicalThermalTemperaturePatch)
+                    || patchClass == typeof(ClassProgression.SpiritWorkDriverPatch)
+                    || patchClass == typeof(ClassProgression.SpiritRebirthPendingTickPatch)
+                    || patchClass == typeof(ClassProgression.SpiritRebirthPendingIntervalPatch)
+                    || patchClass == typeof(Scenarios.Academy.AcademyDormantPawnTick)
+                    || patchClass == typeof(FertilityGrid_Patch)
+                    || patchClass == typeof(ThoughtSuppression_Patch)
+#if RW17
+                    || patchClass == typeof(Compatibility.LoadingAbilityCurrentToilPatch)
+#endif
+                    )
+                {
+                    skipped++;
+                    continue;
+                }
                 // Saved possessions and their death/holder callbacks must survive an opt-out.
                 // Original-weapon specialization profiles also serve classic soldiers;
                 // their source/learned gates do not depend on enabling beta progression.
@@ -1171,6 +1192,83 @@ namespace TorannMagic
         [HarmonyPatch(typeof(ThoughtUtility), "CanGetThought", null)]
         public class ThoughtSuppression_Patch
         {
+            private static readonly object PatchLock = new object();
+            private static Harmony dynamicHarmony;
+            private static bool patchApplied;
+
+            internal static void EnsurePatched() => SyncPatch(true);
+
+            internal static void SyncPatch(bool needed)
+            {
+                if (needed == patchApplied) return;
+                lock (PatchLock)
+                {
+                    if (needed == patchApplied) return;
+                    var target = AccessTools.Method(typeof(ThoughtUtility), nameof(ThoughtUtility.CanGetThought));
+                    var postfix = AccessTools.Method(typeof(ThoughtSuppression_Patch), nameof(Postfix));
+                    if (target == null || postfix == null) return;
+                    dynamicHarmony ??= new Harmony("rimworld.torann.tmagic.dynamic.thoughtsuppression");
+                    if (needed)
+                    {
+                        var info = Harmony.GetPatchInfo(target);
+                        bool already = false;
+                        if (info?.Postfixes != null)
+                        {
+                            for (int i = 0; i < info.Postfixes.Count; i++)
+                                if (info.Postfixes[i].PatchMethod == postfix) { already = true; break; }
+                        }
+                        if (!already)
+                            dynamicHarmony.Patch(target, postfix: new HarmonyMethod(postfix));
+                        patchApplied = true;
+                    }
+                    else
+                    {
+                        dynamicHarmony.Unpatch(target, postfix);
+                        patchApplied = false;
+                    }
+                }
+            }
+
+            internal static void SyncFromGame(Game game)
+            {
+                var suppressionDef = TorannMagicDefOf.TM_EmotionSuppressionHD;
+                if (game == null || suppressionDef == null)
+                {
+                    SyncPatch(false);
+                    return;
+                }
+                var maps = game.Maps;
+                if (maps != null)
+                {
+                    for (int m = 0; m < maps.Count; m++)
+                    {
+                        var pawns = maps[m]?.mapPawns?.AllPawns;
+                        if (pawns == null) continue;
+                        for (int i = 0; i < pawns.Count; i++)
+                        {
+                            if (pawns[i]?.health?.hediffSet?.HasHediff(suppressionDef) == true)
+                            {
+                                SyncPatch(true);
+                                return;
+                            }
+                        }
+                    }
+                }
+                var worldPawns = game.World?.worldPawns?.AllPawnsAliveOrDead;
+                if (worldPawns != null)
+                {
+                    for (int i = 0; i < worldPawns.Count; i++)
+                    {
+                        if (worldPawns[i]?.health?.hediffSet?.HasHediff(suppressionDef) == true)
+                        {
+                            SyncPatch(true);
+                            return;
+                        }
+                    }
+                }
+                SyncPatch(false);
+            }
+
             // Runs for every thought check on every pawn — one hediff scan, no LINQ.
             [HarmonyPriority(Priority.High)]
             private static void Postfix(Pawn pawn, ThoughtDef def, ref bool __result)
@@ -6578,6 +6676,41 @@ namespace TorannMagic
         [HarmonyPatch(typeof(FertilityGrid), "CalculateFertilityAt", null)]
         public static class FertilityGrid_Patch
         {
+            private static readonly object PatchLock = new object();
+            private static Harmony dynamicHarmony;
+            private static bool patchApplied;
+
+            internal static void SyncPatch(bool needed)
+            {
+                if (needed == patchApplied) return;
+                lock (PatchLock)
+                {
+                    if (needed == patchApplied) return;
+                    var target = AccessTools.Method(typeof(FertilityGrid), "CalculateFertilityAt");
+                    var postfix = AccessTools.Method(typeof(FertilityGrid_Patch), nameof(Postfix));
+                    if (target == null || postfix == null) return;
+                    dynamicHarmony ??= new Harmony("rimworld.torann.tmagic.dynamic.fertilitygrid");
+                    if (needed)
+                    {
+                        var info = Harmony.GetPatchInfo(target);
+                        bool already = false;
+                        if (info?.Postfixes != null)
+                        {
+                            for (int i = 0; i < info.Postfixes.Count; i++)
+                                if (info.Postfixes[i].PatchMethod == postfix) { already = true; break; }
+                        }
+                        if (!already)
+                            dynamicHarmony.Patch(target, postfix: new HarmonyMethod(postfix));
+                        patchApplied = true;
+                    }
+                    else
+                    {
+                        dynamicHarmony.Unpatch(target, postfix);
+                        patchApplied = false;
+                    }
+                }
+            }
+
             private static void Postfix(Map ___map, IntVec3 loc, ref float __result)
             {
                 if (ModOptions.Constants.GetGrowthCells().Count > 0)
@@ -8238,9 +8371,59 @@ namespace TorannMagic
         [HarmonyPatch(typeof(MapParent), "CheckRemoveMapNow", null)]
         public class CheckRemoveMapNow_Patch
         {
+            private static List<ThingDef> cachedDefsRef;
+            private static int cachedDefCount = -1;
+            private static ThingDef defDragonStrike, defPsionicDash, defPsionicLeap, defPsionicStorm, defWhirlwind, defSummonDemon;
+
+            private static void EnsureDefs()
+            {
+                var all = DefDatabase<ThingDef>.AllDefsListForReading;
+                if (ReferenceEquals(all, cachedDefsRef) && all.Count == cachedDefCount) return;
+                cachedDefsRef = all;
+                cachedDefCount = all.Count;
+                defDragonStrike = DefDatabase<ThingDef>.GetNamedSilentFail("FlyingObject_DragonStrike");
+                defPsionicDash = DefDatabase<ThingDef>.GetNamedSilentFail("FlyingObject_PsionicDash");
+                defPsionicLeap = DefDatabase<ThingDef>.GetNamedSilentFail("FlyingObject_PsionicLeap");
+                defPsionicStorm = DefDatabase<ThingDef>.GetNamedSilentFail("FlyingObject_PsionicStorm");
+                defWhirlwind = DefDatabase<ThingDef>.GetNamedSilentFail("FlyingObject_Whirlwind");
+                defSummonDemon = DefDatabase<ThingDef>.GetNamedSilentFail("Projectile_SummonDemon");
+            }
+
+            internal static ThingDef CachedDef(string name)
+            {
+                EnsureDefs();
+                return name switch
+                {
+                    "FlyingObject_DragonStrike" => defDragonStrike,
+                    "FlyingObject_PsionicDash" => defPsionicDash,
+                    "FlyingObject_PsionicLeap" => defPsionicLeap,
+                    "FlyingObject_PsionicStorm" => defPsionicStorm,
+                    "FlyingObject_Whirlwind" => defWhirlwind,
+                    "Projectile_SummonDemon" => defSummonDemon,
+                    _ => DefDatabase<ThingDef>.GetNamedSilentFail(name)
+                };
+            }
+
             public static bool Prefix(MapParent __instance)
             {
-                return !ModOptions.Constants.GetPawnInFlight() && !FlyingObject_ValiantCharge.ProtectsMap(__instance.Map) && !FlyingObject_Whirlwind.ProtectsMap(__instance.Map) && !FlyingObject_DragonStrike.ProtectsMap(__instance.Map) && !FlyingObject_PsionicDash.ProtectsMap(__instance.Map) && !FlyingObject_PsionicLeap.ProtectsMap(__instance.Map) && !FlyingObject_PsionicStorm.ProtectsMap(__instance.Map) && !FlyingObject_TimeDelay.ProtectsMap(__instance.Map) && !Projectile_Scorn.ProtectsMap(__instance.Map) && !Projectile_SummonDemon.ProtectsMap(__instance.Map) && !Projectile_Possess.ProtectsMap(__instance.Map);
+                if (ModOptions.Constants.GetPawnInFlight()) return false;
+                Map map = __instance.Map;
+                if (map?.listerThings == null) return true;
+                EnsureDefs();
+                var lister = map.listerThings;
+                if (TorannMagicDefOf.FlyingObject_ValiantCharge != null && lister.ThingsOfDef(TorannMagicDefOf.FlyingObject_ValiantCharge).Count > 0 && FlyingObject_ValiantCharge.ProtectsMap(map)) return false;
+                if (defWhirlwind != null && lister.ThingsOfDef(defWhirlwind).Count > 0 && FlyingObject_Whirlwind.ProtectsMap(map)) return false;
+                if (defDragonStrike != null && lister.ThingsOfDef(defDragonStrike).Count > 0 && FlyingObject_DragonStrike.ProtectsMap(map)) return false;
+                if (defPsionicDash != null && lister.ThingsOfDef(defPsionicDash).Count > 0 && FlyingObject_PsionicDash.ProtectsMap(map)) return false;
+                if (defPsionicLeap != null && lister.ThingsOfDef(defPsionicLeap).Count > 0 && FlyingObject_PsionicLeap.ProtectsMap(map)) return false;
+                if (defPsionicStorm != null && lister.ThingsOfDef(defPsionicStorm).Count > 0 && FlyingObject_PsionicStorm.ProtectsMap(map)) return false;
+                if (TorannMagicDefOf.FlyingObject_TimeDelay != null && lister.ThingsOfDef(TorannMagicDefOf.FlyingObject_TimeDelay).Count > 0 && FlyingObject_TimeDelay.ProtectsMap(map)) return false;
+                var scornDef = TorannMagicDefOf.TM_Scorn?.MainVerb?.defaultProjectile;
+                if (scornDef != null && lister.ThingsOfDef(scornDef).Count > 0 && Projectile_Scorn.ProtectsMap(map)) return false;
+                if (defSummonDemon != null && lister.ThingsOfDef(defSummonDemon).Count > 0 && Projectile_SummonDemon.ProtectsMap(map)) return false;
+                var possessDef = TorannMagicDefOf.TM_Possess?.MainVerb?.defaultProjectile;
+                if (possessDef != null && lister.ThingsOfDef(possessDef).Count > 0 && Projectile_Possess.ProtectsMap(map)) return false;
+                return true;
             }
         }
 

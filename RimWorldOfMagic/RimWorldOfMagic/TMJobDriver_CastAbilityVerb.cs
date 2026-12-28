@@ -37,6 +37,7 @@ namespace TorannMagic
                 if (value) System.Threading.Interlocked.Increment(ref waitingForLoadedToilsCount);
                 else if (System.Threading.Interlocked.Decrement(ref waitingForLoadedToilsCount) < 0)
                     System.Threading.Interlocked.Exchange(ref waitingForLoadedToilsCount, 0);
+                Compatibility.AbilityVerbPersistence.SyncCurrentToilPatch();
             }
         }
         private bool rebuildingLoadedToils;

@@ -147,6 +147,7 @@ namespace TorannMagic.ClassProgression
             this.original = original;
             version = CurrentVersion;
             form = SpiritRebirthForm.Ethereal;
+            SpiritRebirthIndex.EnsureWorkDriverPatch();
             MarkHealthFormDirty();
             SpiritRebirthIndex.Register(original);
         }
@@ -158,6 +159,7 @@ namespace TorannMagic.ClassProgression
             if (!IsCurrent(pawn) || form != SpiritRebirthForm.Dormant || host != null || stone != null
                 || receipt == null || !receipt.CanCommitRelease(pawn)) return false;
             form = SpiritRebirthForm.Ethereal;
+            SpiritRebirthIndex.EnsureWorkDriverPatch();
             MarkHealthFormDirty();
             return true;
         }
@@ -317,6 +319,7 @@ namespace TorannMagic.ClassProgression
             SpiritHostedAura.EndAuras(pawn);
             host = null;
             form = SpiritRebirthForm.Ethereal;
+            SpiritRebirthIndex.EnsureWorkDriverPatch();
             MarkHealthFormDirty();
             lastRecoveryTick = -1;
             // The soul left the container: give its learned abilities back. The

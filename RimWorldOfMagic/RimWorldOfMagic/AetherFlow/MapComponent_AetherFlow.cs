@@ -118,12 +118,15 @@ namespace TorannMagic.AetherFlow
         private Task activeStepTask;
         private bool fullTopologyDirty = true;
         private readonly HashSet<int> dirtyCells = new HashSet<int>();
+        private readonly object pendingImpulsesLock = new object();
         private readonly List<PendingImpulse> pendingImpulses = new List<PendingImpulse>(64);
+        private readonly Dictionary<int, float> pendingDensityDrains = new Dictionary<int, float>();
 
         // Registered buildings & magical art emitters (event-maintained + periodic lightweight validation)
         private readonly HashSet<Thing> magicalArtEmitters = new HashSet<Thing>();
         private readonly HashSet<Thing> arcaneDucts = new HashSet<Thing>();
         private readonly HashSet<Thing> aetherConduits = new HashSet<Thing>();
+        private readonly HashSet<Thing> visibleAetherConduits = new HashSet<Thing>();
         private readonly HashSet<CompAetherGrate> aetherGrates = new HashSet<CompAetherGrate>();
         private readonly HashSet<CompAetherPump> aetherPumps = new HashSet<CompAetherPump>();
         private readonly HashSet<CompAetherOutlet> aetherOutlets = new HashSet<CompAetherOutlet>();
@@ -143,9 +146,16 @@ namespace TorannMagic.AetherFlow
 
         // Pressurized Pump Conduit network cache
         private bool pipeNetworksDirty = true;
+        private int pipeNetworksVersion;
         private readonly List<AetherPipeNetwork> pipeNetworks = new List<AetherPipeNetwork>();
         private readonly Dictionary<Thing, AetherPipeNetwork> thingPipeNetwork = new Dictionary<Thing, AetherPipeNetwork>();
+        private readonly Dictionary<IntVec3, AetherPipeNetwork> cellPipeNetwork = new Dictionary<IntVec3, AetherPipeNetwork>();
         private readonly List<IntVec3> tmpConduitHighlightCells = new List<IntVec3>();
+
+        internal HashSet<Thing> VisibleAetherConduits => visibleAetherConduits;
+        internal HashSet<CompAetherPump> AetherPumps => aetherPumps;
+        internal HashSet<CompAetherCrystallizer> AetherCrystallizers => aetherCrystallizers;
+        internal int PipeNetworksVersion => pipeNetworksVersion;
 
         // Cached natural emitters refreshed every 300 ticks
         private readonly List<IntVec3> cachedAnimaCells = new List<IntVec3>();
@@ -335,6 +345,13 @@ namespace TorannMagic.AetherFlow
                 || dn == "TM_AetherConduit_Neolithic_Hidden";
         }
 
+        public static bool IsVisibleAetherConduitDefName(string dn)
+        {
+            return dn == "TM_AetherConduit"
+                || dn == "TM_AetherConduit_Medieval"
+                || dn == "TM_AetherConduit_Neolithic";
+        }
+
         public void RegisterThing(Thing t)
         {
             if (t == null) return;
@@ -347,6 +364,8 @@ namespace TorannMagic.AetherFlow
             if (IsAetherConduitDefName(dn))
             {
                 aetherConduits.Add(t);
+                if (IsVisibleAetherConduitDefName(dn))
+                    visibleAetherConduits.Add(t);
                 pipeNetworksDirty = true;
                 MarkCellDirty(t.Position);
             }
@@ -424,6 +443,7 @@ namespace TorannMagic.AetherFlow
         {
             if (t == null) return;
             arcaneDucts.Remove(t);
+            visibleAetherConduits.Remove(t);
             if (aetherConduits.Remove(t))
                 pipeNetworksDirty = true;
             magicalArtEmitters.Remove(t);
@@ -481,12 +501,7 @@ namespace TorannMagic.AetherFlow
         public AetherPipeNetwork GetPipeNetworkAt(IntVec3 cell)
         {
             EnsurePipeNetworksBuilt();
-            for (int i = 0; i < pipeNetworks.Count; i++)
-            {
-                if (pipeNetworks[i].ConduitCells.Contains(cell))
-                    return pipeNetworks[i];
-            }
-            return null;
+            return cellPipeNetwork.TryGetValue(cell, out AetherPipeNetwork net) ? net : null;
         }
 
         public void DrawPipeConduitHighlights()
@@ -513,8 +528,10 @@ namespace TorannMagic.AetherFlow
         {
             if (!pipeNetworksDirty) return;
             pipeNetworksDirty = false;
+            pipeNetworksVersion++;
             pipeNetworks.Clear();
             thingPipeNetwork.Clear();
+            cellPipeNetwork.Clear();
 
             var cellThings = new Dictionary<IntVec3, List<Thing>>();
             void AddNode(Thing t)
@@ -571,7 +588,10 @@ namespace TorannMagic.AetherFlow
                     {
                         Thing t = here[i];
                         if (IsAetherConduitDefName(t.def?.defName))
+                        {
                             net.ConduitCells.Add(cur);
+                            cellPipeNetwork[cur] = net;
+                        }
 
                         if (!seenThings.Add(t)) continue;
                         thingPipeNetwork[t] = net;
@@ -873,17 +893,32 @@ namespace TorannMagic.AetherFlow
             return basePurityMult;
         }
 
-        private float ConsumeAboveFloor(int cellIdx, float requested, float minFloorDensity)
+        private float ConsumeAboveFloor(int cellIdx, float requested, float minFloorDensity, bool busy)
         {
             if (requested <= 1e-6f) return 0f;
-            float avail = Mathf.Max(0f, solver.ReadDensity[cellIdx] - minFloorDensity);
-            if (avail <= 1e-6f) return 0f;
-            return solver.ConsumeDensityImmediate(cellIdx, Mathf.Min(requested, avail));
+            if (!busy)
+            {
+                float availSync = Mathf.Max(0f, solver.ReadDensity[cellIdx] - minFloorDensity);
+                if (availSync <= 1e-6f) return 0f;
+                return solver.ConsumeDensityImmediate(cellIdx, Mathf.Min(requested, availSync));
+            }
+            lock (pendingImpulsesLock)
+            {
+                float already = pendingDensityDrains.TryGetValue(cellIdx, out float drained) ? drained : 0f;
+                float avail = Mathf.Max(0f, solver.ReadDensity[cellIdx] - already - minFloorDensity);
+                if (avail <= 1e-6f) return 0f;
+                float take = Mathf.Min(requested, avail);
+                pendingDensityDrains[cellIdx] = already + take;
+                pendingImpulses.Add(new PendingImpulse { CellIndex = cellIdx, DensityDelta = -take });
+                return take;
+            }
         }
 
         /// <summary>
         /// Physically draws ambient aether from a cell and its permeable cardinal neighbors
         /// so living mages and moving golems sip smoothly from the surrounding air pocket.
+        /// Non-blocking while the background fluid step runs: queues drains into pendingImpulses
+        /// with per-cell reservation accounting so the main thread never stalls on StepSimulation.
         /// </summary>
         public float ConsumeAmbientAetherCluster(IntVec3 center, float requestedAether, float minFloorDensity = 0f)
         {
@@ -891,11 +926,11 @@ namespace TorannMagic.AetherFlow
             if (solver == null || !solver.InBounds(center.x, center.z) || requestedAether <= 1e-6f)
                 return 0f;
 
-            if (activeStepTask != null && !activeStepTask.IsCompleted)
-                activeStepTask.Wait(20);
+            Task step = activeStepTask;
+            bool busy = step != null && !step.IsCompleted;
 
             int centerIdx = solver.CellToIndex(center.x, center.z);
-            float drawn = ConsumeAboveFloor(centerIdx, requestedAether * 0.65f, minFloorDensity);
+            float drawn = ConsumeAboveFloor(centerIdx, requestedAether * 0.65f, minFloorDensity, busy);
             float rem = requestedAether - drawn;
             if (rem <= 1e-6f) return drawn;
 
@@ -917,14 +952,14 @@ namespace TorannMagic.AetherFlow
                     if (!solver.InBounds(nc.x, nc.z)) continue;
                     int nIdx = solver.CellToIndex(nc.x, nc.z);
                     if (solver.Permeability[nIdx] <= 0.05f) continue;
-                    drawn += ConsumeAboveFloor(nIdx, share, minFloorDensity);
+                    drawn += ConsumeAboveFloor(nIdx, share, minFloorDensity, busy);
                 }
             }
 
             rem = requestedAether - drawn;
             if (rem > 1e-6f)
             {
-                drawn += ConsumeAboveFloor(centerIdx, rem, minFloorDensity);
+                drawn += ConsumeAboveFloor(centerIdx, rem, minFloorDensity, busy);
                 rem = requestedAether - drawn;
                 for (int d = 0; d < 4 && rem > 1e-6f; d++)
                 {
@@ -932,7 +967,7 @@ namespace TorannMagic.AetherFlow
                     if (!solver.InBounds(nc.x, nc.z)) continue;
                     int nIdx = solver.CellToIndex(nc.x, nc.z);
                     if (solver.Permeability[nIdx] <= 0.05f) continue;
-                    float extra = ConsumeAboveFloor(nIdx, rem, minFloorDensity);
+                    float extra = ConsumeAboveFloor(nIdx, rem, minFloorDensity, busy);
                     drawn += extra;
                     rem -= extra;
                 }
@@ -1192,13 +1227,15 @@ namespace TorannMagic.AetherFlow
             EnsureSolverInitialized();
             if (solver == null || !solver.InBounds(undead.Position.x, undead.Position.z))
                 return false;
-            LocalAetherCellSample s = solver.SampleIndex(solver.CellToIndex(undead.Position.x, undead.Position.z));
-            density = s.Density;
+            int uIdx = solver.CellToIndex(undead.Position.x, undead.Position.z);
+            float uDensity = solver.ReadDensity[uIdx];
+            int uCh = solver.AllocatedChannelCount;
+            density = uDensity;
             EvaluateUndeadAetherModifiers(
-                s.Density,
-                s.Impurity0,
-                s.Impurity1,
-                s.Impurity2,
+                uDensity,
+                uCh > 0 ? solver.ReadImpurity(0)[uIdx] : 0f,
+                uCh > 1 ? solver.ReadImpurity(1)[uIdx] : 0f,
+                uCh > 2 ? solver.ReadImpurity(2)[uIdx] : 0f,
                 baseShare,
                 out maxAetherCoverageShare,
                 out upkeepCostMultiplier);
@@ -1288,10 +1325,9 @@ namespace TorannMagic.AetherFlow
 
             if (settings != null && settings.hardcoreAetherConservation && hardcoreAetherDraw > 1e-6f)
             {
-                if (activeStepTask != null && !activeStepTask.IsCompleted)
-                    activeStepTask.Wait(25);
-
-                float drawn = solver.ConsumeDensityImmediate(idx, hardcoreAetherDraw);
+                Task step = activeStepTask;
+                bool busy = step != null && !step.IsCompleted;
+                float drawn = ConsumeAboveFloor(idx, hardcoreAetherDraw, 0f, busy);
                 float fulfill = Mathf.Clamp01(drawn / hardcoreAetherDraw);
                 float surgeMult = s.Density > 1.08f
                     ? Mathf.Lerp(1.0f, 1.65f, Mathf.Clamp01((s.Density - 1.08f) / 1.35f))
@@ -1336,24 +1372,27 @@ namespace TorannMagic.AetherFlow
         {
             EnsureSolverInitialized();
             if (solver == null || !solver.InBounds(cell.x, cell.z) || requestedAether <= 0f) return 0f;
-            if (activeStepTask != null && !activeStepTask.IsCompleted)
-                activeStepTask.Wait(15);
-            return solver.ConsumeDensityImmediate(solver.CellToIndex(cell.x, cell.z), requestedAether);
+            Task step = activeStepTask;
+            bool busy = step != null && !step.IsCompleted;
+            return ConsumeAboveFloor(solver.CellToIndex(cell.x, cell.z), requestedAether, 0f, busy);
         }
 
         public void InjectAetherAt(IntVec3 cell, float densityDelta, int impuritySlot = -1, float impurityDelta = 0f, float vxDelta = 0f, float vzDelta = 0f)
         {
             EnsureSolverInitialized();
             if (solver == null || !solver.InBounds(cell.x, cell.z)) return;
-            pendingImpulses.Add(new PendingImpulse
+            lock (pendingImpulsesLock)
             {
-                CellIndex = solver.CellToIndex(cell.x, cell.z),
-                DensityDelta = densityDelta,
-                VelXDelta = vxDelta,
-                VelZDelta = vzDelta,
-                ImpuritySlot = impuritySlot,
-                ImpurityDelta = impurityDelta
-            });
+                pendingImpulses.Add(new PendingImpulse
+                {
+                    CellIndex = solver.CellToIndex(cell.x, cell.z),
+                    DensityDelta = densityDelta,
+                    VelXDelta = vxDelta,
+                    VelZDelta = vzDelta,
+                    ImpuritySlot = impuritySlot,
+                    ImpurityDelta = impurityDelta
+                });
+            }
         }
 
         /// <summary>
@@ -1368,9 +1407,10 @@ namespace TorannMagic.AetherFlow
 
             EnsureSolverInitialized();
             if (solver == null) return;
-            if (activeStepTask != null && !activeStepTask.IsCompleted)
-                activeStepTask.Wait(15);
-            FlushPendingTopologyUpdates();
+            Task step = activeStepTask;
+            bool busy = step != null && !step.IsCompleted;
+            if (!busy)
+                FlushPendingTopologyUpdates();
 
             float strength = Mathf.Clamp(manaCost, 0.05f, 0.90f);
             IntVec3 origin = caster.Position;
@@ -1419,7 +1459,7 @@ namespace TorannMagic.AetherFlow
                     else
                         immediateDrain = strength * 0.30f * falloff;
 
-                    solver.ConsumeDensityImmediate(cIdx, immediateDrain);
+                    ConsumeAboveFloor(cIdx, immediateDrain, 0f, busy);
 
                     float ivx = 0f, ivz = 0f;
                     if (dist > 0.5f)
@@ -1509,15 +1549,17 @@ namespace TorannMagic.AetherFlow
                     PrepareMainThreadPreStep();
                     WorldAetherSample worldSample = EvaluateAmbientWorldSample();
                     Vector2 wind = ApplyMapConditionsAndExternalBridge(worldSample, out float boundaryDensity, out int impSlot, out float impStr);
-                    if (Mathf.Abs(now - lastResonanceDriftTick) >= 180)
-                    {
+                    bool refreshResonance = Mathf.Abs(now - lastResonanceDriftTick) >= 180;
+                    if (refreshResonance)
                         lastResonanceDriftTick = now;
-                        RefreshDynamicNaturalResonance(now, wind);
-                    }
                     float visc = settings != null ? settings.aetherViscosity : 1.0f;
 
                     activeStepTask = Task.Run(() =>
-                        solver.StepSimulation(boundaryDensity, wind, impSlot, impStr, visc));
+                    {
+                        if (refreshResonance)
+                            RefreshDynamicNaturalResonance(now, wind);
+                        solver.StepSimulation(boundaryDensity, wind, impSlot, impStr, visc);
+                    });
                 }
             }
         }
@@ -1584,11 +1626,16 @@ namespace TorannMagic.AetherFlow
                 FlushPendingTopologyUpdates();
 
             overlayDrawer ??= new AetherOverlayDrawer(map, this);
-            if (lastOverlayVersion != solver.CompletedSteps || lastRenderedSubMode != OverlaySubMode)
+            if (lastRenderedSubMode != OverlaySubMode)
+            {
+                lastRenderedSubMode = OverlaySubMode;
+                lastOverlayVersion = solver.CompletedSteps;
+                overlayDrawer.SetDirty();
+            }
+            else if (lastOverlayVersion != solver.CompletedSteps)
             {
                 lastOverlayVersion = solver.CompletedSteps;
-                lastRenderedSubMode = OverlaySubMode;
-                overlayDrawer.SetDirty();
+                overlayDrawer.MarkSolverStepDirty();
             }
             overlayDrawer.MarkForDraw();
             overlayDrawer.Update();
@@ -1634,15 +1681,19 @@ namespace TorannMagic.AetherFlow
         {
             FlushPendingTopologyUpdates();
 
-            // 1. Apply queued spell/explosion impulses
-            for (int i = 0; i < pendingImpulses.Count; i++)
+            // 1. Apply queued spell/explosion impulses & deferred non-blocking consumption drains
+            lock (pendingImpulsesLock)
             {
-                PendingImpulse imp = pendingImpulses[i];
-                if (imp.DensityDelta != 0f) solver.AddDensityImmediate(imp.CellIndex, imp.DensityDelta);
-                if (imp.VelXDelta != 0f || imp.VelZDelta != 0f) solver.AddVelocityImmediate(imp.CellIndex, imp.VelXDelta, imp.VelZDelta);
-                if (imp.ImpuritySlot >= 0 && imp.ImpurityDelta != 0f) solver.AddImpurityImmediate(imp.CellIndex, imp.ImpuritySlot, imp.ImpurityDelta);
+                for (int i = 0; i < pendingImpulses.Count; i++)
+                {
+                    PendingImpulse imp = pendingImpulses[i];
+                    if (imp.DensityDelta != 0f) solver.AddDensityImmediate(imp.CellIndex, imp.DensityDelta);
+                    if (imp.VelXDelta != 0f || imp.VelZDelta != 0f) solver.AddVelocityImmediate(imp.CellIndex, imp.VelXDelta, imp.VelZDelta);
+                    if (imp.ImpuritySlot >= 0 && imp.ImpurityDelta != 0f) solver.AddImpurityImmediate(imp.CellIndex, imp.ImpuritySlot, imp.ImpurityDelta);
+                }
+                pendingImpulses.Clear();
+                pendingDensityDrains.Clear();
             }
-            pendingImpulses.Clear();
 
             // 2. Magical Statuettes & Sculptures (Wood of Knowledge, Unrefined Magicyte, Arcalleum)!
             // Passive art pieces enrich depleted sanctums rapidly up to a safe aura equilibrium (142%..188% by size/quality)
@@ -1964,6 +2015,7 @@ namespace TorannMagic.AetherFlow
             magicalArtEmitters.Clear();
             arcaneDucts.Clear();
             aetherConduits.Clear();
+            visibleAetherConduits.Clear();
             aetherGrates.Clear();
             aetherPumps.Clear();
             aetherOutlets.Clear();
@@ -2262,22 +2314,49 @@ namespace TorannMagic.AetherFlow
             bool hasTerr = terrBuf != null && terrBuf.Length == solver.CellCount;
             float[] resBuf = solver.NaturalResonance;
 
+            float halfW = w * 0.5f;
+            float halfH = h * 0.5f;
+            float vdx = cachedVeinDir.x;
+            float vdy = cachedVeinDir.y;
+            float pdx = -vdy;
+            float pdy = vdx;
+
+            float hours = ticksGame / 2500f;
+            float p1 = ((cachedMapSalt & 0xFF) / 255f) * Mathf.PI * 2f;
+            float p2 = (((cachedMapSalt >> 8) & 0xFF) / 255f) * Mathf.PI * 2f;
+            float dynAlongPhase1 = p1 + hours * 0.42f;
+            float dynAlongPhase2 = p2 - hours * 0.27f;
+            float dynLateralDrift = p2 + hours * 0.22f + AetherStreamlineRenderer.FastSin(hours * 0.31f + p1) * 0.65f;
+            float eddyTime = p1 + hours * 0.35f;
+
             for (int z = 0; z < h; z++)
             {
                 int row = z * w;
+                float cz = z - halfH;
+                float alongZ = cz * vdy;
+                float perpZ = cz * pdy;
+                float eddyZ = eddyTime - z * 0.08f;
                 for (int x = 0; x < w; x++)
                 {
                     int idx = row + x;
-                    float terrOff = hasTerr ? terrBuf[idx] : 0f;
-                    resBuf[idx] = EvaluateCellNaturalResonance(x, z, terrOff, ticksGame);
+                    float cx = x - halfW;
+                    float along = cx * vdx + alongZ;
+                    float perp = cx * pdx + perpZ;
+                    float meander = 9.5f * AetherStreamlineRenderer.FastSin(along * 0.055f + dynAlongPhase1)
+                                  + 4.8f * AetherStreamlineRenderer.FastCos(along * 0.115f + dynAlongPhase2);
+                    float streamBand = AetherStreamlineRenderer.FastSin((perp + meander) * 0.125f + dynLateralDrift);
+                    float ridge = streamBand > 0f
+                        ? streamBand * streamBand * 0.36f
+                        : streamBand * 0.20f;
+                    float crossEddy = 0.08f * AetherStreamlineRenderer.FastSin(x * 0.09f + eddyZ);
+                    float res = 1.00f + ridge + crossEddy + (hasTerr ? terrBuf[idx] : 0f);
+                    resBuf[idx] = res < 0.62f ? 0.62f : (res > 1.52f ? 1.52f : res);
                 }
             }
         }
 
         private float EvaluateCellNaturalResonance(int cellX, int cellZ, float terrainOffset, int ticksGame)
         {
-            // Sinuous local micro-leyline streams crossing the colony map along the current drift axis,
-            // slowly snaking and migrating laterally over in-game hours!
             float cx = cellX - solver.Width * 0.5f;
             float cz = cellZ - solver.Height * 0.5f;
             float along = cx * cachedVeinDir.x + cz * cachedVeinDir.y;
@@ -2288,20 +2367,18 @@ namespace TorannMagic.AetherFlow
             float p2 = (((cachedMapSalt >> 8) & 0xFF) / 255f) * Mathf.PI * 2f;
             float dynAlongPhase1 = p1 + hours * 0.42f;
             float dynAlongPhase2 = p2 - hours * 0.27f;
-            float dynLateralDrift = p2 + hours * 0.22f + Mathf.Sin(hours * 0.31f + p1) * 0.65f;
+            float dynLateralDrift = p2 + hours * 0.22f + AetherStreamlineRenderer.FastSin(hours * 0.31f + p1) * 0.65f;
 
-            float meander = 9.5f * Mathf.Sin(along * 0.055f + dynAlongPhase1)
-                          + 4.8f * Mathf.Cos(along * 0.115f + dynAlongPhase2);
+            float meander = 9.5f * AetherStreamlineRenderer.FastSin(along * 0.055f + dynAlongPhase1)
+                          + 4.8f * AetherStreamlineRenderer.FastCos(along * 0.115f + dynAlongPhase2);
 
-            // Primary & secondary micro-leyline channels + subtle hollows between veins
-            float streamBand = Mathf.Sin((perp + meander) * 0.125f + dynLateralDrift);
+            float streamBand = AetherStreamlineRenderer.FastSin((perp + meander) * 0.125f + dynLateralDrift);
             float ridge = streamBand > 0f
-                ? streamBand * streamBand * 0.36f          // +0..+36% glowing micro-leyline river
-                : -(-streamBand) * 0.20f;                  // -0..-20% calmer trough between rivers
-            float crossEddy = 0.08f * Mathf.Sin(cellX * 0.09f - cellZ * 0.08f + p1 + hours * 0.35f);
+                ? streamBand * streamBand * 0.36f
+                : streamBand * 0.20f;
+            float crossEddy = 0.08f * AetherStreamlineRenderer.FastSin(cellX * 0.09f - cellZ * 0.08f + p1 + hours * 0.35f);
             float res = 1.00f + ridge + crossEddy + terrainOffset;
-
-            return Mathf.Clamp(res, 0.62f, 1.52f);
+            return res < 0.62f ? 0.62f : (res > 1.52f ? 1.52f : res);
         }
 
         public static bool IsAnomalyVoidEmitterDef(string defName)
@@ -2518,6 +2595,27 @@ namespace TorannMagic.AetherFlow
             "TM_InfernalRift"
         };
 
+        private static bool emitterDefsCached;
+        private static int cachedEmitterDefCount = -1;
+        private static ThingDef cachedAnimaTreeDef;
+        private static ThingDef cachedPomanaDef;
+        private static ThingDef cachedMagicyteOreDef;
+        private static ThingDef[] cachedVoidEmitterDefs;
+
+        private static void EnsureEmitterDefsCached()
+        {
+            int defCount = DefDatabase<ThingDef>.DefCount;
+            if (emitterDefsCached && cachedEmitterDefCount == defCount) return;
+            cachedAnimaTreeDef = DefDatabase<ThingDef>.GetNamedSilentFail("Plant_TreeAnima");
+            cachedPomanaDef = DefDatabase<ThingDef>.GetNamedSilentFail("TM_Plant_Pomanasyrrium");
+            cachedMagicyteOreDef = DefDatabase<ThingDef>.GetNamedSilentFail("TM_MineableMagicyte");
+            cachedVoidEmitterDefs = new ThingDef[AnomalyVoidEmitterDefNames.Length];
+            for (int d = 0; d < AnomalyVoidEmitterDefNames.Length; d++)
+                cachedVoidEmitterDefs[d] = DefDatabase<ThingDef>.GetNamedSilentFail(AnomalyVoidEmitterDefNames[d]);
+            cachedEmitterDefCount = defCount;
+            emitterDefsCached = true;
+        }
+
         private void ScanNaturalEmitters()
         {
             cachedAnimaCells.Clear();
@@ -2527,9 +2625,10 @@ namespace TorannMagic.AetherFlow
             cachedVoidCoreCells.Clear();
             cachedVoidPerimeterCells.Clear();
             if (map?.listerThings == null || solver == null) return;
+            EnsureEmitterDefsCached();
 
             // Anima Trees (unique map-wide emitters)
-            ThingDef animaTreeDef = DefDatabase<ThingDef>.GetNamedSilentFail("Plant_TreeAnima");
+            ThingDef animaTreeDef = cachedAnimaTreeDef;
             if (animaTreeDef != null)
             {
                 var trees = map.listerThings.ThingsOfDef(animaTreeDef);
@@ -2541,7 +2640,7 @@ namespace TorannMagic.AetherFlow
             }
 
             // Pomana bushes (farmable; modest growth-scaled emission so fields cannot replace Anima Trees)
-            ThingDef pomanaDef = DefDatabase<ThingDef>.GetNamedSilentFail("TM_Plant_Pomanasyrrium");
+            ThingDef pomanaDef = cachedPomanaDef;
             if (pomanaDef != null)
             {
                 var bushes = map.listerThings.ThingsOfDef(pomanaDef);
@@ -2556,7 +2655,7 @@ namespace TorannMagic.AetherFlow
             }
 
             // Magicyte ore veins
-            ThingDef magOre = DefDatabase<ThingDef>.GetNamedSilentFail("TM_MineableMagicyte");
+            ThingDef magOre = cachedMagicyteOreDef;
             if (magOre != null)
             {
                 var ores = map.listerThings.ThingsOfDef(magOre);
@@ -2581,9 +2680,9 @@ namespace TorannMagic.AetherFlow
             // Anomaly Void structures (e.g. 3x3 VoidMonolith) & Demon portals -> Void Haze across occupied footprint + surrounding air!
             HashSet<int> seenCore = null;
             HashSet<int> seenPerim = null;
-            for (int d = 0; d < AnomalyVoidEmitterDefNames.Length; d++)
+            for (int d = 0; d < cachedVoidEmitterDefs.Length; d++)
             {
-                ThingDef vd = DefDatabase<ThingDef>.GetNamedSilentFail(AnomalyVoidEmitterDefNames[d]);
+                ThingDef vd = cachedVoidEmitterDefs[d];
                 if (vd == null) continue;
                 var vlist = map.listerThings.ThingsOfDef(vd);
                 if (vlist == null || vlist.Count == 0) continue;
@@ -2652,6 +2751,8 @@ namespace TorannMagic.AetherFlow
             HediffDef animaGraceHd = cachedAnimaGraceHd;
             HediffDef voidDreadHd = cachedVoidDreadHd;
 
+            Faction playerFac = Verse.Current.Game?.World != null ? Find.FactionManager?.OfPlayer : null;
+
             for (int i = 0; i < pawns.Count; i++)
             {
                 Pawn p = pawns[i];
@@ -2662,7 +2763,6 @@ namespace TorannMagic.AetherFlow
 
                 LocalAetherCellSample s = solver.SampleIndex(solver.CellToIndex(p.Position.x, p.Position.z));
 
-                Faction playerFac = Verse.Current.Game?.World != null ? Find.FactionManager?.OfPlayer : null;
                 if ((playerFac != null && (p.Faction == playerFac || p.HostFaction == playerFac)) || isUndead)
                 {
                     AmbientAetherInfluenceUtility.EnsureOnPawn(p);

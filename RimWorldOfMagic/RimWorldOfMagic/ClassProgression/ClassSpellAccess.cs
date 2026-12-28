@@ -238,16 +238,29 @@ namespace TorannMagic.ClassProgression
 
         // Recall owns TimeMark, while the Recall control itself belongs solely
         // to a real marker. Restoration must not create or refresh that marker.
+        private static MagicPower FindPowerContainingDef(List<MagicPower> list, AbilityUser.AbilityDef def)
+        {
+            if (list == null || def == null) return null;
+            for (int i = 0; i < list.Count; i++)
+            {
+                var p = list[i];
+                var defs = p?.TMabilityDefs;
+                if (defs != null && defs.Contains(def)) return p;
+            }
+            return null;
+        }
+
         public static void RestoreChronomancerChildren(CompAbilityUserMagic comp)
         {
             if (comp == null || !ClassIdentity.TryGetRole(comp.Pawn, Vocation.Mage, out bool mage) || !mage) return;
             var data = comp.MagicData;
-            var recall = data.MagicPowersC.FirstOrDefault(p => p.TMabilityDefs.Contains(TorannMagicDefOf.TM_Recall));
+            var recall = FindPowerContainingDef(data.MagicPowersC, TorannMagicDefOf.TM_Recall);
             if (comp.spell_Recall && recall != null) recall.learned = true;
-            var mark = data.MagicPowersStandalone.FirstOrDefault(p => p.TMabilityDefs.Contains(TorannMagicDefOf.TM_TimeMark));
-            bool native = ClassIdentity.IsChronomancer(comp.Pawn)
+            var mark = FindPowerContainingDef(data.MagicPowersStandalone, TorannMagicDefOf.TM_TimeMark);
+            bool native = mark != null && (recall?.learned == true)
+                && ClassIdentity.IsChronomancer(comp.Pawn)
                 && ClassIdentity.Profile("rwom.chronomancer")?.domain == DisciplineDomain.Magic;
-            if (mark != null && (mark.learned || comp.spell_Recall || (native && recall?.learned == true)))
+            if (mark != null && (mark.learned || comp.spell_Recall || native))
             {
                 mark.learned = true;
                 TM_ClassState.AddRuntimeAbility(comp, mark.abilityDef);

@@ -29,7 +29,34 @@ namespace TorannMagic.Compatibility
         private sealed class SelfLoadState { public bool waiting; }
         private static readonly ConditionalWeakTable<Verse.AI.JobDriver,SelfLoadState> SelfLoads = new ConditionalWeakTable<Verse.AI.JobDriver,SelfLoadState>();
         private static volatile int pendingSelfLoadsCount;
+        private static readonly object CurrentToilPatchLock = new object();
+        private static Harmony currentToilHarmony;
+        private static bool currentToilPatched;
         internal static bool HasAnyPendingLoadDeferral => pendingSelfLoadsCount > 0 || TMJobDriver_CastAbilityVerb.WaitingForLoadedToilsCount > 0;
+
+        // Dynamically attach/detach the JobDriver.CurToil guard so normal gameplay pays zero Harmony/JIT-deopt cost.
+        internal static void SyncCurrentToilPatch()
+        {
+            bool needed = HasAnyPendingLoadDeferral;
+            if (needed == currentToilPatched) return;
+            lock (CurrentToilPatchLock)
+            {
+                needed = HasAnyPendingLoadDeferral;
+                if (needed == currentToilPatched) return;
+                if (needed)
+                {
+                    currentToilHarmony ??= new Harmony("rimworld.torann.tmagic.dynamic.curtoil");
+                    currentToilHarmony.CreateClassProcessor(typeof(LoadingAbilityCurrentToilPatch)).Patch();
+                    currentToilPatched = true;
+                }
+                else if (currentToilHarmony != null)
+                {
+                    currentToilHarmony.UnpatchAll(currentToilHarmony.Id);
+                    currentToilPatched = false;
+                }
+            }
+        }
+
         internal static bool WaitingSelf(Verse.AI.JobDriver driver)
             => pendingSelfLoadsCount > 0 && driver != null && SelfLoads.TryGetValue(driver,out var state) && state.waiting;
 
@@ -47,6 +74,7 @@ namespace TorannMagic.Compatibility
             {
                 state.waiting = true;
                 System.Threading.Interlocked.Increment(ref pendingSelfLoadsCount);
+                SyncCurrentToilPatch();
             }
             return true;
         }
@@ -60,6 +88,7 @@ namespace TorannMagic.Compatibility
                 state.waiting = false;
                 int dec = System.Threading.Interlocked.Decrement(ref pendingSelfLoadsCount);
                 if (dec < 0) pendingSelfLoadsCount = 0;
+                SyncCurrentToilPatch();
             }
             var pawn=driver.pawn;
             if (pawn?.jobs?.curDriver!=driver || pawn.CurJob!=driver.job) return;

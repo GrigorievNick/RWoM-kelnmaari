@@ -125,7 +125,7 @@ namespace TorannMagic.ClassProgression
         {
             if (ability == null) return;
             if (active) TM_ClassState.AddRuntimeAbility(comp, ability);
-            else comp.RemovePawnAbility(ability);
+            else CompAbilityUserMagic.RemovePawnAbilityIfPresent(comp, ability);
         }
     }
 }

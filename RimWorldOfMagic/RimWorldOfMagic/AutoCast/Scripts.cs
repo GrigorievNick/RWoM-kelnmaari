@@ -212,18 +212,40 @@ namespace TorannMagic.AutoCast
         // together so a family is attempted once in each dedicated evaluator.
         public static IEnumerable<MagicPower> LegacyMagicPowers(MagicData data)
         {
-            return data.AllMagicPowers.Where(power => power != null && power.abilityDef is TMAbilityDef)
-                .GroupBy(power => TM_Calc.BaseAbilityDefName(power.abilityDef.defName))
-                .Select(group => group.OrderByDescending(power => power.learned)
-                    .ThenByDescending(power => power.autocast).First());
+            var all = data.AllMagicPowers;
+            var best = new Dictionary<string, MagicPower>(all.Count);
+            for (int i = 0; i < all.Count; i++)
+            {
+                var power = all[i];
+                if (power == null || !(power.abilityDef is TMAbilityDef)) continue;
+                string key = TM_Calc.BaseAbilityDefName(power.abilityDef.defName);
+                if (!best.TryGetValue(key, out var cur)
+                    || (power.learned && !cur.learned)
+                    || (power.learned == cur.learned && power.autocast && !cur.autocast))
+                {
+                    best[key] = power;
+                }
+            }
+            return best.Values;
         }
 
         public static IEnumerable<MightPower> LegacyMightPowers(MightData data)
         {
-            return data.AllMightPowers.Where(power => power != null && power.abilityDef is TMAbilityDef)
-                .GroupBy(power => TM_Calc.BaseAbilityDefName(power.abilityDef.defName))
-                .Select(group => group.OrderByDescending(power => power.learned)
-                    .ThenByDescending(power => power.autocast).First());
+            var all = data.AllMightPowers;
+            var best = new Dictionary<string, MightPower>(all.Count);
+            for (int i = 0; i < all.Count; i++)
+            {
+                var power = all[i];
+                if (power == null || !(power.abilityDef is TMAbilityDef)) continue;
+                string key = TM_Calc.BaseAbilityDefName(power.abilityDef.defName);
+                if (!best.TryGetValue(key, out var cur)
+                    || (power.learned && !cur.learned)
+                    || (power.learned == cur.learned && power.autocast && !cur.autocast))
+                {
+                    best[key] = power;
+                }
+            }
+            return best.Values;
         }
 
         public static IEnumerable<MagicPower> LegacyMagicGroup(IEnumerable<MagicPower> owners, IEnumerable<MagicPower> templates)

@@ -101,6 +101,7 @@ namespace TorannMagic
                                 {
                                     var trial = ClassProgression.EmpathTrials.CaptureSuppression(this, p);
                                     HealthUtility.AdjustSeverity(p, TorannMagicDefOf.TM_EmotionSuppressionHD, .5f + (.1f * pwrVal));
+                                    TorannMagicMod.ThoughtSuppression_Patch.EnsurePatched();
                                     ClassProgression.EmpathTrials.CompleteSuppression(trial);
                                     if(p.needs != null)
                                     {
@@ -126,6 +127,7 @@ namespace TorannMagic
                             foreach (Pawn p in car.pawns)
                             {
                                 HealthUtility.AdjustSeverity(p, TorannMagicDefOf.TM_EmotionSuppressionHD, .5f + (.1f * pwrVal));
+                                TorannMagicMod.ThoughtSuppression_Patch.EnsurePatched();
                             }
                         }
                     }

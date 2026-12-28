@@ -277,37 +277,88 @@ namespace TorannMagic.Visuals
             return hasAura;
         }
 
-        private static readonly List<Vector3> BatchVerts = new List<Vector3>(1024);
-        private static readonly List<Vector2> BatchUvs = new List<Vector2>(1024);
-        private static readonly List<Color32> BatchColors = new List<Color32>(1024);
-        private static readonly List<int> BatchTris = new List<int>(1536);
+        private static Vector4[] AuraDataArr = new Vector4[256]; // 2 vec4s per pawn (capacity = 128 pawns, grows dynamically)
+        private static ComputeBuffer AuraDataBuffer;
+        private static readonly uint[] AuraArgs = { 6u, 0u, 0u, 0u, 0u };
+        private static ComputeBuffer AuraArgsBuffer;
+        private static readonly List<TM_PosColorUvVertex> BatchFallbackVerts = new List<TM_PosColorUvVertex>(256);
         private static Map BatchMap;
         private static int BatchCount;
+        private static float BatchMinX = float.PositiveInfinity;
+        private static float BatchMinZ = float.PositiveInfinity;
+        private static float BatchMaxX = float.NegativeInfinity;
+        private static float BatchMaxZ = float.NegativeInfinity;
+        private static float BatchY;
+
+        private static void ResetBatchCounters()
+        {
+            BatchFallbackVerts.Clear();
+            BatchCount = 0;
+            BatchMinX = float.PositiveInfinity;
+            BatchMinZ = float.PositiveInfinity;
+            BatchMaxX = float.NegativeInfinity;
+            BatchMaxZ = float.NegativeInfinity;
+        }
+
+        private static void EnsureAuraCapacity(int pawnCount)
+        {
+            int neededVecs = pawnCount * 2;
+            if (neededVecs > AuraDataArr.Length)
+            {
+                int newLen = AuraDataArr.Length;
+                while (newLen < neededVecs) newLen *= 2;
+                Array.Resize(ref AuraDataArr, newLen);
+                AuraDataBuffer?.Dispose();
+                AuraDataBuffer = null;
+            }
+            if (AuraDataBuffer == null)
+                AuraDataBuffer = new ComputeBuffer(AuraDataArr.Length, 16);
+            if (AuraArgsBuffer == null)
+                AuraArgsBuffer = new ComputeBuffer(5, sizeof(uint), ComputeBufferType.IndirectArguments);
+        }
 
         public static void FlushBatch(Map map)
         {
             if (BatchCount <= 0 || BatchMap != map)
             {
                 if (BatchMap == map)
-                {
-                    BatchVerts.Clear();
-                    BatchUvs.Clear();
-                    BatchColors.Clear();
-                    BatchTris.Clear();
-                    BatchCount = 0;
-                }
+                    ResetBatchCounters();
                 return;
             }
+
+            Bounds bounds = new Bounds(
+                new Vector3((BatchMinX + BatchMaxX) * 0.5f, BatchY, (BatchMinZ + BatchMaxZ) * 0.5f),
+                new Vector3(Mathf.Max(2f, BatchMaxX - BatchMinX + 2f), 1f, Mathf.Max(2f, BatchMaxZ - BatchMinZ + 2f)));
+
+            Material instancedMat = TM_WaylithShaderEngine.ClassAuraInstancedMat;
+            if (instancedMat != null)
+            {
+                // Waylith-native path: 1 indirect instanced draw call on immutable UnitUvQuad
+                // using per-frame StorageBuffer ring — ZERO mesh rebuild, ZERO VMA churn, ZERO GC alloc.
+                EnsureAuraCapacity(BatchCount);
+                AuraDataBuffer.SetData(AuraDataArr, 0, 0, BatchCount * 2);
+                AuraArgs[0] = 6u;
+                AuraArgs[1] = (uint)BatchCount;
+                AuraArgs[2] = 0u;
+                AuraArgs[3] = 0u;
+                AuraArgs[4] = 0u;
+                AuraArgsBuffer.SetData(AuraArgs);
+
+                var block = TM_WaylithShaderEngine.SharedBlock;
+                block.Clear();
+                block.SetBuffer(TM_WaylithShaderEngine.PropAuraData, AuraDataBuffer);
+                block.SetVector(TM_WaylithShaderEngine.PropAuraParams,
+                    new Vector4(Time.realtimeSinceStartup, TM_WaylithShaderEngine.TierShaderValue, 0.72f, 0f));
+                Graphics.DrawMeshInstancedIndirect(TM_WaylithShaderEngine.UnitUvQuad, 0, instancedMat, bounds, AuraArgsBuffer, 0, block);
+                ResetBatchCounters();
+                return;
+            }
+
             Material batchMat = TM_WaylithShaderEngine.ClassAuraBatchMat;
-            if (batchMat != null && BatchVerts.Count > 0)
+            if (batchMat != null && BatchFallbackVerts.Count > 0)
             {
                 if (AuraAssets.BatchMesh == null) AuraAssets.BatchMesh = new Mesh { name = "TM_ClassAuraBatch" };
-                else AuraAssets.BatchMesh.Clear();
-                AuraAssets.BatchMesh.SetVertices(BatchVerts);
-                AuraAssets.BatchMesh.SetUVs(0, BatchUvs);
-                AuraAssets.BatchMesh.SetColors(BatchColors);
-                AuraAssets.BatchMesh.SetTriangles(BatchTris, 0);
-                AuraAssets.BatchMesh.RecalculateBounds();
+                TM_DynamicMeshWriter.ApplyPosColorUvQuads(AuraAssets.BatchMesh, BatchFallbackVerts, BatchCount, bounds);
 
                 var block = TM_WaylithShaderEngine.SharedBlock;
                 block.Clear();
@@ -315,11 +366,7 @@ namespace TorannMagic.Visuals
                     new Vector4(Time.realtimeSinceStartup, TM_WaylithShaderEngine.TierShaderValue, 0.72f, 0f));
                 Graphics.DrawMesh(AuraAssets.BatchMesh, Matrix4x4.identity, batchMat, 0, null, 0, block);
             }
-            BatchVerts.Clear();
-            BatchUvs.Clear();
-            BatchColors.Clear();
-            BatchTris.Clear();
-            BatchCount = 0;
+            ResetBatchCounters();
         }
 
         public static void DrawFor(Pawn pawn)
@@ -330,44 +377,50 @@ namespace TorannMagic.Visuals
             Vector3 pos = pawn.DrawPos;
             pos.y = AltitudeLayer.MoteLow.AltitudeFor();
 
-            if (TM_WaylithShaderEngine.UseGpuBuildingAndPipeVfx && TM_WaylithShaderEngine.ClassAuraBatchMat != null)
+            if (TM_WaylithShaderEngine.UseGpuBuildingAndPipeVfx &&
+                (TM_WaylithShaderEngine.ClassAuraInstancedMat != null || TM_WaylithShaderEngine.ClassAuraBatchMat != null))
             {
                 if (BatchMap != pawn.Map)
                 {
-                    BatchVerts.Clear();
-                    BatchUvs.Clear();
-                    BatchColors.Clear();
-                    BatchTris.Clear();
-                    BatchCount = 0;
+                    ResetBatchCounters();
                     BatchMap = pawn.Map;
                 }
                 float y = AltitudeLayer.Terrain.AltitudeFor() + 0.014f;
                 const float half = 0.92f;
-                int v = BatchVerts.Count;
-                BatchVerts.Add(new Vector3(pos.x - half, y, pos.z - half));
-                BatchVerts.Add(new Vector3(pos.x - half, y, pos.z + half));
-                BatchVerts.Add(new Vector3(pos.x + half, y, pos.z + half));
-                BatchVerts.Add(new Vector3(pos.x + half, y, pos.z - half));
-                BatchUvs.Add(new Vector2(0f, 0f));
-                BatchUvs.Add(new Vector2(0f, 1f));
-                BatchUvs.Add(new Vector2(1f, 1f));
-                BatchUvs.Add(new Vector2(1f, 0f));
-                byte phaseByte = (byte)(((pawn.thingIDNumber % 97) * 255) / 97);
-                var c32 = new Color32(
-                    (byte)Mathf.Clamp(Mathf.RoundToInt(baseColor.r * 255f), 0, 255),
-                    (byte)Mathf.Clamp(Mathf.RoundToInt(baseColor.g * 255f), 0, 255),
-                    (byte)Mathf.Clamp(Mathf.RoundToInt(baseColor.b * 255f), 0, 255),
-                    phaseByte);
-                BatchColors.Add(c32);
-                BatchColors.Add(c32);
-                BatchColors.Add(c32);
-                BatchColors.Add(c32);
-                BatchTris.Add(v);
-                BatchTris.Add(v + 1);
-                BatchTris.Add(v + 2);
-                BatchTris.Add(v);
-                BatchTris.Add(v + 2);
-                BatchTris.Add(v + 3);
+                BatchY = y;
+                if (pos.x < BatchMinX) BatchMinX = pos.x;
+                if (pos.x > BatchMaxX) BatchMaxX = pos.x;
+                if (pos.z < BatchMinZ) BatchMinZ = pos.z;
+                if (pos.z > BatchMaxZ) BatchMaxZ = pos.z;
+
+                float phase01 = (pawn.thingIDNumber % 97) / 97f;
+                if (TM_WaylithShaderEngine.ClassAuraInstancedMat != null)
+                {
+                    int needed = (BatchCount + 1) * 2;
+                    if (needed > AuraDataArr.Length)
+                    {
+                        int newLen = AuraDataArr.Length * 2;
+                        Array.Resize(ref AuraDataArr, newLen);
+                        AuraDataBuffer?.Dispose();
+                        AuraDataBuffer = null;
+                    }
+                    int idx = BatchCount * 2;
+                    AuraDataArr[idx] = new Vector4(pos.x, y, pos.z, half);
+                    AuraDataArr[idx + 1] = new Vector4(baseColor.r, baseColor.g, baseColor.b, phase01);
+                }
+                else
+                {
+                    byte phaseByte = (byte)(((pawn.thingIDNumber % 97) * 255) / 97);
+                    var c32 = new Color32(
+                        (byte)Mathf.Clamp(Mathf.RoundToInt(baseColor.r * 255f), 0, 255),
+                        (byte)Mathf.Clamp(Mathf.RoundToInt(baseColor.g * 255f), 0, 255),
+                        (byte)Mathf.Clamp(Mathf.RoundToInt(baseColor.b * 255f), 0, 255),
+                        phaseByte);
+                    BatchFallbackVerts.Add(new TM_PosColorUvVertex(new Vector3(pos.x - half, y, pos.z - half), c32, new Vector2(0f, 0f)));
+                    BatchFallbackVerts.Add(new TM_PosColorUvVertex(new Vector3(pos.x - half, y, pos.z + half), c32, new Vector2(0f, 1f)));
+                    BatchFallbackVerts.Add(new TM_PosColorUvVertex(new Vector3(pos.x + half, y, pos.z + half), c32, new Vector2(1f, 1f)));
+                    BatchFallbackVerts.Add(new TM_PosColorUvVertex(new Vector3(pos.x + half, y, pos.z - half), c32, new Vector2(1f, 0f)));
+                }
                 BatchCount++;
                 return;
             }

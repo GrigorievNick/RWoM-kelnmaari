@@ -10,11 +10,13 @@ layout(set = 2, binding = 0) uniform MaterialUniforms {
     vec4 _SubParams; // @default = vec4(0.0, 0.48, 0.0, 0.0)
 } u;
 
-// _FieldTex: R = density/2.55, G = velX*0.5+0.5, B = velZ*0.5+0.5, A = visibility/sealed mask (0 = fogged/hidden)
-layout(set = 2, binding = 1) uniform sampler2D _FieldTex;    // @default = black
-// _ImpurityTex: R = slot encoded (0=none, (slot+1)*32/255 for slots 0..7), G = impStr, B = engMask (pipe/duct/filter/perm), A = resonance
-layout(set = 2, binding = 2) uniform sampler2D _ImpurityTex; // @default = black
-layout(set = 2, binding = 3) uniform sampler2D _FlowAtlas;   // @default = black
+// _AetherCells: 2 packed RGBA8 uints per cell (zero-copy persistent VRAM SSBO, row-major z*w + x, NO row flip):
+//   [base + 0] = R:density/2.55, G:velX*0.5+0.5, B:velZ*0.5+0.5, A:visible
+//   [base + 1] = R:slot ((slot+1)*32/255 for 0..7), G:impStr, B:engMask, A:255
+layout(set = 2, binding = 1) uniform sampler2D _FlowAtlas;   // @default = black
+layout(std430, set = 2, binding = 2) readonly buffer _AetherCells {
+    uint aetherCells[];
+};
 
 float bell(float x, float w) { float q = x / max(w, 0.001); return exp(-q * q); }
 
@@ -142,16 +144,42 @@ void main() {
 
     if (vGround.x < 0.0 || vGround.y < 0.0 || vGround.x > mapW || vGround.y > mapH) discard;
 
-    // Texture2D.SetPixels32 row 0 (z=0) is stored at Vulkan V=1.0 when flipTextureST=false
-    vec2 mapUv = vec2(clamp(vGround.x / mapW, 0.0005, 0.9995), clamp(1.0 - vGround.y / mapH, 0.0005, 0.9995));
+    int w = int(mapW);
+    int h = int(mapH);
+    // Exact cell center lookup (matches solver.CellToIndex(x, z) directly, zero CPU row reversal)
+    int cx = clamp(int(floor(vGround.x)), 0, w - 1);
+    int cz = clamp(int(floor(vGround.y)), 0, h - 1);
+    vec4 impNearest = unpackUnorm4x8(aetherCells[(cz * w + cx) * 2 + 1]);
 
-    vec4 fld = texture(_FieldTex, mapUv);
+    // Bilinear sampling over cell centers (x + 0.5, z + 0.5) matching Texture2D FilterMode.Bilinear
+    float fx = clamp(vGround.x - 0.5, 0.0, float(w - 1));
+    float fz = clamp(vGround.y - 0.5, 0.0, float(h - 1));
+    int x0 = int(floor(fx));
+    int z0 = int(floor(fz));
+    int x1 = min(w - 1, x0 + 1);
+    int z1 = min(h - 1, z0 + 1);
+    float tx = fx - float(x0);
+    float tz = fz - float(z0);
+    int i00 = (z0 * w + x0) * 2;
+    int i10 = (z0 * w + x1) * 2;
+    int i01 = (z1 * w + x0) * 2;
+    int i11 = (z1 * w + x1) * 2;
+
+    vec4 f00 = unpackUnorm4x8(aetherCells[i00]);
+    vec4 f10 = unpackUnorm4x8(aetherCells[i10]);
+    vec4 f01 = unpackUnorm4x8(aetherCells[i01]);
+    vec4 f11 = unpackUnorm4x8(aetherCells[i11]);
+    vec4 fld = mix(mix(f00, f10, tx), mix(f01, f11, tx), tz);
     if (fld.a <= 0.02) discard;
 
-    // Nearest-texel center lookup for discrete cell states (impurity slot & engineering flags)
-    vec2 cellUv = vec2((floor(vGround.x) + 0.5) / mapW, 1.0 - (floor(vGround.y) + 0.5) / mapH);
-    vec4 impNearest = texture(_ImpurityTex, cellUv);
-    vec4 impSmooth = texture(_ImpurityTex, mapUv);
+    float impSmoothG = 0.0;
+    if (subMode <= 1.5) {
+        float ig00 = unpackUnorm4x8(aetherCells[i00 + 1]).g;
+        float ig10 = unpackUnorm4x8(aetherCells[i10 + 1]).g;
+        float ig01 = unpackUnorm4x8(aetherCells[i01 + 1]).g;
+        float ig11 = unpackUnorm4x8(aetherCells[i11 + 1]).g;
+        impSmoothG = mix(mix(ig00, ig10, tx), mix(ig01, ig11, tx), tz);
+    }
 
     float density = fld.r * 2.55;
     vec2 vel = (fld.gb - vec2(0.5)) * 2.0; // -1..+1 cells/step
@@ -173,7 +201,7 @@ void main() {
         }
     } else if (subMode > 0.5) {
         // Impurities sub-mode
-        float impStr = impSmooth.g;
+        float impStr = impSmoothG;
         if (impStr < 0.022) discard;
         vec3 impHue = evalImpurityHue(impNearest.r, cb);
         col = mix(vec3(0.14, 0.18, 0.25), impHue, clamp(impStr * 1.55, 0.0, 1.0));
@@ -191,7 +219,7 @@ void main() {
     } else {
         // Default: Flow & Density topography + dissolved impurity tinting
         col = evalDensityColor(density, cb);
-        float impStr = impSmooth.g;
+        float impStr = impSmoothG;
         if (impNearest.r > 0.12 && impStr >= 0.065) {
             vec3 impHue = evalImpurityHue(impNearest.r, cb);
             col = mix(col, impHue, clamp(impStr * 0.62, 0.0, 0.54));

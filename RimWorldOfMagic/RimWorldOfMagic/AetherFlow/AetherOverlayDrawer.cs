@@ -15,18 +15,24 @@ namespace TorannMagic.AetherFlow
     {
         private const int OverlayRenderQueue = 3610;
         private const float OverlayOpacity = 0.48f;
+        // Cap live solver-driven SSBO uploads to ~12.5 Hz real-time; mode/colorblind/topology changes remain immediate.
+        private const float MinLiveUploadIntervalSeconds = 0.08f;
 
         private readonly Map map;
         private readonly MapComponent_AetherFlow component;
         private CellBoolDrawer drawer;
 
-        // GPU Shader Field resources (lazily allocated only when Enhanced/Ultra overlay is opened)
-        private Texture2D gpuFieldTex;
-        private Texture2D gpuImpurityTex;
-        private Color32[] fieldPixels;
-        private Color32[] impurityPixels;
+        // Persistent VRAM SSBO field resources (zero Texture2D staging buffers, zero ReverseRows, zero per-frame alloc)
+        private uint[] packedCells;
+        private ComputeBuffer cellBuffer;
         private Material gpuFieldMat;
+        private readonly float[][] impChBuf = new float[8][];
         private bool gpuDirty = true;
+        private bool forceImmediateUpload = true;
+        private float lastUploadRealtime = -10f;
+        private AetherOverlaySubMode lastUploadedSubMode;
+        private int lastCellWidth;
+        private int lastCellHeight;
         private bool markedThisFrame;
         private bool lastColorblindState;
 
@@ -73,6 +79,13 @@ namespace TorannMagic.AetherFlow
         public void SetDirty()
         {
             gpuDirty = true;
+            forceImmediateUpload = true;
+            drawer?.SetDirty();
+        }
+
+        public void MarkSolverStepDirty()
+        {
+            gpuDirty = true;
             drawer?.SetDirty();
         }
 
@@ -86,52 +99,61 @@ namespace TorannMagic.AetherFlow
         private void EnsureGpuResources(int w, int h)
         {
             int count = w * h;
-            if (gpuFieldTex == null || gpuFieldTex.width != w || gpuFieldTex.height != h)
+            if (packedCells == null || lastCellWidth != w || lastCellHeight != h)
             {
-                if (gpuFieldTex != null) Object.Destroy(gpuFieldTex);
-                if (gpuImpurityTex != null) Object.Destroy(gpuImpurityTex);
+                cellBuffer?.Dispose();
+                cellBuffer = null;
                 if (gpuFieldMat != null) Object.Destroy(gpuFieldMat);
 
-                gpuFieldTex = new Texture2D(w, h, TextureFormat.RGBA32, mipChain: false)
-                {
-                    name = "TM_AetherGpuFieldTex",
-                    wrapMode = TextureWrapMode.Clamp,
-                    filterMode = FilterMode.Bilinear
-                };
-                gpuImpurityTex = new Texture2D(w, h, TextureFormat.RGBA32, mipChain: false)
-                {
-                    name = "TM_AetherGpuImpurityTex",
-                    wrapMode = TextureWrapMode.Clamp,
-                    filterMode = FilterMode.Bilinear
-                };
-                fieldPixels = new Color32[count];
-                impurityPixels = new Color32[count];
-                gpuFieldMat = TM_WaylithShaderEngine.CreateAetherFieldMaterial(gpuFieldTex, gpuImpurityTex);
+                lastCellWidth = w;
+                lastCellHeight = h;
+                packedCells = new uint[count * 2];
+                cellBuffer = new ComputeBuffer(count * 2, sizeof(uint));
+                gpuFieldMat = TM_WaylithShaderEngine.CreateAetherFieldMaterial();
                 gpuDirty = true;
+                forceImmediateUpload = true;
             }
             else if (gpuFieldMat == null)
             {
-                gpuFieldMat = TM_WaylithShaderEngine.CreateAetherFieldMaterial(gpuFieldTex, gpuImpurityTex);
+                cellBuffer ??= new ComputeBuffer(count * 2, sizeof(uint));
+                gpuFieldMat = TM_WaylithShaderEngine.CreateAetherFieldMaterial();
                 gpuDirty = true;
+                forceImmediateUpload = true;
             }
         }
 
-        private void UploadGpuTexturesIfDirty(ViscousAetherSolver solver)
+        private static uint FloatToByteFast(float v)
         {
-            if (!gpuDirty) return;
+            if (v <= 0f) return 0u;
+            if (v >= 255f) return 255u;
+            return (uint)(v + 0.5f);
+        }
+
+        private void UploadGpuTexturesIfDirty(ViscousAetherSolver solver, AetherOverlaySubMode sub)
+        {
+            bool subChanged = sub != lastUploadedSubMode;
+            if (!gpuDirty && !subChanged) return;
+
+            float now = Time.realtimeSinceStartup;
+            if (!forceImmediateUpload && !subChanged && now >= lastUploadRealtime && (now - lastUploadRealtime) < MinLiveUploadIntervalSeconds)
+                return;
+
             gpuDirty = false;
+            forceImmediateUpload = false;
+            lastUploadRealtime = now;
+            lastUploadedSubMode = sub;
 
             int total = solver.CellCount;
-            if (fieldPixels == null || fieldPixels.Length != total)
+            if (packedCells == null || packedCells.Length != total * 2)
             {
-                fieldPixels = new Color32[total];
-                impurityPixels = new Color32[total];
+                packedCells = new uint[total * 2];
+                cellBuffer?.Dispose();
+                cellBuffer = new ComputeBuffer(total * 2, sizeof(uint));
             }
 
             FogGrid fog = map.fogGrid;
-            AetherOverlaySubMode sub = MapComponent_AetherFlow.OverlaySubMode;
 
-            // Fast direct array reads (avoids 62,500x SampleIndex struct copies per upload on 250x250 maps)
+            // Fast direct array reads (zero allocations, zero SampleIndex struct copies)
             float[] rhoArr = solver.ReadDensity;
             float[] vxArr = solver.ReadVelX;
             float[] vzArr = solver.ReadVelZ;
@@ -139,52 +161,66 @@ namespace TorannMagic.AetherFlow
             byte[] ductArr = solver.DuctMask;
             byte[] fgArr = solver.FilterGrateMask;
             byte[] pipeArr = solver.PipeConduitMask;
-            int activeCh = System.Math.Min(TMAetherImpurityRegistry.ChannelCount, solver.AllocatedChannelCount);
-            float[][] impCh = new float[activeCh][];
-            for (int c = 0; c < activeCh; c++)
-                impCh[c] = solver.ReadImpurity(c);
-            bool isPermMode = sub == AetherOverlaySubMode.PermeabilityAndDucts;
 
+            bool isPermMode = sub == AetherOverlaySubMode.PermeabilityAndDucts;
+            int activeCh = 0;
+            if (!isPermMode)
+            {
+                activeCh = System.Math.Min(System.Math.Min(TMAetherImpurityRegistry.ChannelCount, solver.AllocatedChannelCount), impChBuf.Length);
+                for (int c = 0; c < activeCh; c++)
+                    impChBuf[c] = solver.ReadImpurity(c);
+            }
+
+            uint[] dst = packedCells;
             for (int i = 0; i < total; i++)
             {
+                int o = i << 1;
                 if (fog != null && fog.IsFogged(i))
                 {
-                    fieldPixels[i] = new Color32(0, 128, 128, 0);
-                    impurityPixels[i] = new Color32(0, 0, 0, 0);
+                    dst[o] = 0x00808000u; // R=0, G=128, B=128, A=0
+                    dst[o + 1] = 0u;
                     continue;
                 }
 
                 float perm = permArr[i];
                 bool hasDuct = ductArr[i] != 0;
                 bool hasPipe = pipeArr[i] != 0;
-                bool visible = isPermMode || perm > 0.001f || hasDuct || hasPipe;
+                uint visible = (isPermMode || perm > 0.001f || hasDuct || hasPipe) ? 255u : 0u;
 
-                byte rRho = (byte)Mathf.Clamp(Mathf.RoundToInt((rhoArr[i] / 2.55f) * 255f), 0, 255);
-                byte gVx = (byte)Mathf.Clamp(Mathf.RoundToInt((Mathf.Clamp(vxArr[i], -1f, 1f) * 0.5f + 0.5f) * 255f), 0, 255);
-                byte bVz = (byte)Mathf.Clamp(Mathf.RoundToInt((Mathf.Clamp(vzArr[i], -1f, 1f) * 0.5f + 0.5f) * 255f), 0, 255);
-                fieldPixels[i] = new Color32(rRho, gVx, bVz, visible ? (byte)255 : (byte)0);
+                uint rRho = FloatToByteFast(rhoArr[i] * 100f);
+                uint gVx = FloatToByteFast((vxArr[i] * 0.5f + 0.5f) * 255f);
+                uint bVz = FloatToByteFast((vzArr[i] * 0.5f + 0.5f) * 255f);
+                dst[o] = rRho | (gVx << 8) | (bVz << 16) | (visible << 24);
 
-                int slot = -1;
-                float impStr = 0.02f;
-                for (int c = 0; c < activeCh; c++)
+                uint rSlot = 0u;
+                uint gImp = 0u;
+                if (!isPermMode)
                 {
-                    float v = impCh[c][i];
-                    if (v > impStr) { impStr = v; slot = c; }
+                    int slot = -1;
+                    float impStr = 0.02f;
+                    for (int c = 0; c < activeCh; c++)
+                    {
+                        float[] ch = impChBuf[c];
+                        if (ch == null) continue;
+                        float v = ch[i];
+                        if (v > impStr) { impStr = v; slot = c; }
+                    }
+                    if (slot >= 0)
+                    {
+                        int sCode = (slot + 1) * 32;
+                        rSlot = (uint)(sCode > 255 ? 255 : sCode);
+                        gImp = FloatToByteFast(impStr * 255f);
+                    }
                 }
-                if (slot < 0) impStr = 0f;
 
-                // 8 buckets synchronized with TM_AetherField.frag.glsl: slot 0..7 -> 32,64,96,128,160,192,224,255
-                byte rSlot = slot < 0 ? (byte)0 : (byte)System.Math.Min(255, (slot + 1) * 32);
-                byte gImp = (byte)Mathf.Clamp(Mathf.RoundToInt(Mathf.Clamp01(impStr) * 255f), 0, 255);
-                byte bEng = EncodeEngineeringMaskFast(hasPipe, hasDuct, fgArr[i] != 0, perm);
-                impurityPixels[i] = new Color32(rSlot, gImp, bEng, 255);
+                uint bEng = EncodeEngineeringMaskFast(hasPipe, hasDuct, fgArr[i] != 0, perm);
+                dst[o + 1] = rSlot | (gImp << 8) | (bEng << 16) | 0xFF000000u;
             }
 
-            gpuFieldTex.SetPixels32(fieldPixels);
-            gpuFieldTex.Apply(updateMipmaps: false, makeNoLongerReadable: false);
-
-            gpuImpurityTex.SetPixels32(impurityPixels);
-            gpuImpurityTex.Apply(updateMipmaps: false, makeNoLongerReadable: false);
+            // Persistent Material storage buffer upload: Waylith maps it once into PersistentBufferCache VRAM
+            // and reuses the exact VkBuffer on all intermediate frames with zero staging/fence/ReverseRows overhead.
+            cellBuffer.SetData(dst);
+            gpuFieldMat.SetBuffer(TM_WaylithShaderEngine.PropAetherCells, cellBuffer);
         }
 
         private static byte EncodeEngineeringMaskFast(bool hasPipe, bool hasDuct, bool hasGrate, float perm)
@@ -224,10 +260,11 @@ namespace TorannMagic.AetherFlow
                 return;
             }
 
-            UploadGpuTexturesIfDirty(solver);
+            AetherOverlaySubMode sub = MapComponent_AetherFlow.OverlaySubMode;
+            UploadGpuTexturesIfDirty(solver, sub);
 
             float tierVal = TM_WaylithShaderEngine.TierShaderValue;
-            float subVal = MapComponent_AetherFlow.OverlaySubMode switch
+            float subVal = sub switch
             {
                 AetherOverlaySubMode.Impurities => 1.0f,
                 AetherOverlaySubMode.PermeabilityAndDucts => 2.0f,

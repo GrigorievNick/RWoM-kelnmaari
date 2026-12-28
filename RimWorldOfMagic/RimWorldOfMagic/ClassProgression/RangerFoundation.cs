@@ -7,9 +7,14 @@ namespace TorannMagic.ClassProgression
 {
     internal static class RangerFoundation
     {
-        private static int Training(Pawn pawn) =>
-            pawn.GetCompAbilityUserMight()?.ExistingMightData?.MightPowerSkill_RangerTraining
-                .FirstOrDefault(s => s.label == "TM_RangerTraining_pwr")?.level ?? 0;
+        private static int Training(Pawn pawn)
+        {
+            var skills = pawn.GetCompAbilityUserMight()?.ExistingMightData?.MightPowerSkill_RangerTraining;
+            if (skills == null) return 0;
+            for (int i = 0; i < skills.Count; i++)
+                if (skills[i]?.label == "TM_RangerTraining_pwr") return skills[i].level;
+            return 0;
+        }
 
         internal static float Offset(Pawn pawn, StatDef stat)
         {
@@ -22,8 +27,7 @@ namespace TorannMagic.ClassProgression
                 owner = pawn;
             }
             int rank=DisciplineTraitEffects.TrainingDegree(owner,TorannMagicDefOf.Ranger,Training(owner));
-            var degree = TorannMagicDefOf.Ranger?.degreeDatas?.Find(d => d.degree == rank);
-            return degree?.statOffsets?.FirstOrDefault(s => s.stat == stat)?.value ?? 0f;
+            return ClassPassiveEffects.DegreeStatOffset(TorannMagicDefOf.Ranger, rank, stat);
         }
 
         internal static float Factor(Pawn pawn, StatDef stat)

@@ -19,12 +19,7 @@ namespace TorannMagic.Golems.Extended
 
             // One block per feature. New features add their own block below.
 
-            TryPatch(harmony, "sleeping golems don't run AI (tick)",
-                AccessTools.Method(typeof(Pawn_JobTracker), "JobTrackerTick"),
-                prefix: M(typeof(DormantGolemAI), nameof(DormantGolemAI.JobTick_Prefix)));
-            TryPatch(harmony, "sleeping golems don't run AI (interval)",
-                AccessTools.Method(typeof(Pawn_JobTracker), "JobTrackerTickInterval"),
-                prefix: M(typeof(DormantGolemAI), nameof(DormantGolemAI.JobTick_Prefix)));
+            // DormantGolemAI patches Pawn_JobTracker dynamically when a golem workstation holds a golem.
 
             TryPatch(harmony, "golem parry",
                 AccessTools.Method(typeof(Pawn), "PreApplyDamage"),
@@ -81,10 +76,7 @@ namespace TorannMagic.Golems.Extended
                 AccessTools.Method(typeof(MassUtility), "Capacity"),
                 postfix: M(typeof(CarrierCapacity), nameof(CarrierCapacity.Capacity_Postfix)));
 
-            // Crab carrier
-            TryPatch(harmony, "crab carrier holds its docked spheres",
-                AccessTools.Method(typeof(Pawn), nameof(Pawn.GetChildHolders)),
-                postfix: M(typeof(CarrierHolderPatch), nameof(CarrierHolderPatch.ChildHolders_Postfix)));
+            // Crab carrier (patched lazily when the first CompCrabCarrier registers)
 
             // Ward sphere
             TryPatch(harmony, "ward sphere intercepts projectiles",

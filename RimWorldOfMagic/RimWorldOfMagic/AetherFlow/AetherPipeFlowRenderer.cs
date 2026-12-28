@@ -1,4 +1,3 @@
-using System;
 using System.Collections.Generic;
 using TorannMagic.Visuals;
 using UnityEngine;
@@ -9,23 +8,27 @@ namespace TorannMagic.AetherFlow
     /// <summary>
     /// Batched GPU conduit flow renderer ("conveyor-style" fluid animation):
     /// packs all visible TM_AetherConduit segments on the map into ONE static Mesh
-    /// rebuilt only when the pipe topology or network activity changes, then animates
-    /// directional chevrons/pulses entirely on the GPU in TM_AetherConduit.frag.glsl
-    /// (1 draw call for 1,000-5,000+ pipes, near-zero TPS/CPU impact).
+    /// via Waylith WritableMeshData (single upload, zero Array.Clone), rebuilt ONLY
+    /// when the event-maintained pipe topology, fog reveal state, or pump/crystallizer
+    /// activity signature actually changes. Directional chevrons animate 100% on the GPU
+    /// in TM_AetherConduit.frag.glsl (1 draw call for 1,000-5,000+ pipes, near-zero CPU).
     /// Hidden conduits (*_Hidden) are intentionally skipped.
     /// </summary>
     public sealed class AetherPipeFlowRenderer
     {
+        private const int FogRecheckIntervalTicks = 240;
+
         private readonly Map map;
         private Mesh conduitMesh;
-        private readonly List<Vector3> verts = new List<Vector3>(256);
-        private readonly List<Vector2> uvs = new List<Vector2>(256);
-        private readonly List<Color32> colors = new List<Color32>(256);
-        private readonly List<int> tris = new List<int>(384);
+        private readonly List<TM_PosColorUvVertex> verts = new List<TM_PosColorUvVertex>(256);
         private readonly HashSet<IntVec3> visibleCells = new HashSet<IntVec3>();
-        private int lastRebuildTick = -9999;
+        private readonly List<IntVec3> foggedConduitCells = new List<IntVec3>();
         private bool dirty = true;
+        private bool hasBuiltOnce;
+        private int lastStateSignature;
+        private int lastFogCheckTick = -9999;
         private int segmentCount;
+        private Bounds meshBounds;
 
         public int SegmentCount => segmentCount;
 
@@ -46,12 +49,43 @@ namespace TorannMagic.AetherFlow
             Material mat = TM_WaylithShaderEngine.AetherConduitMat;
             if (mat == null) return;
 
-            int now = Find.TickManager?.TicksGame ?? 0;
-            if (dirty || now - lastRebuildTick >= 120 || now < lastRebuildTick)
+            bool needsRebuild = dirty || !hasBuiltOnce;
+            if (!needsRebuild)
+            {
+                int sig = ComputeStateSignature(flow);
+                if (sig != lastStateSignature)
+                {
+                    needsRebuild = true;
+                }
+                else if (foggedConduitCells.Count > 0)
+                {
+                    int now = Find.TickManager?.TicksGame ?? 0;
+                    if (now - lastFogCheckTick >= FogRecheckIntervalTicks || now < lastFogCheckTick)
+                    {
+                        lastFogCheckTick = now;
+                        FogGrid fog = map.fogGrid;
+                        if (fog != null)
+                        {
+                            for (int i = 0; i < foggedConduitCells.Count; i++)
+                            {
+                                if (!fog.IsFogged(foggedConduitCells[i]))
+                                {
+                                    needsRebuild = true;
+                                    break;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            if (needsRebuild)
             {
                 RebuildMesh(flow);
-                lastRebuildTick = now;
+                lastStateSignature = ComputeStateSignature(flow);
+                lastFogCheckTick = Find.TickManager?.TicksGame ?? 0;
                 dirty = false;
+                hasBuiltOnce = true;
             }
 
             if (conduitMesh == null || segmentCount <= 0) return;
@@ -63,49 +97,89 @@ namespace TorannMagic.AetherFlow
             Graphics.DrawMesh(conduitMesh, Matrix4x4.identity, mat, 0, null, 0, block);
         }
 
+        private static int ComputeStateSignature(MapComponent_AetherFlow flow)
+        {
+            unchecked
+            {
+                int hash = 17;
+                hash = hash * 31 + flow.PipeNetworksVersion;
+                hash = hash * 31 + flow.VisibleAetherConduits.Count;
+
+                foreach (CompAetherPump pump in flow.AetherPumps)
+                {
+                    if (pump == null) continue;
+                    bool flowing = pump.IsActive && !pump.IsStandbyIdle && pump.LastStepTransferred > 0.001f;
+                    hash = hash * 31 + (flowing ? 1 : 0);
+                    if (flowing)
+                    {
+                        hash = hash * 31 + (int)pump.SelectedFluid;
+                        hash = hash * 31 + (pump.SelectedFluidDefName != null ? pump.SelectedFluidDefName.GetHashCode() : 0);
+                    }
+                }
+
+                foreach (CompAetherCrystallizer cr in flow.AetherCrystallizers)
+                {
+                    if (cr == null) continue;
+                    bool active = cr.IsActive && cr.ActiveBatchSlot >= 0;
+                    hash = hash * 31 + (active ? cr.ActiveBatchSlot + 2 : 0);
+                }
+
+                return hash;
+            }
+        }
+
         private void RebuildMesh(MapComponent_AetherFlow flow)
         {
             verts.Clear();
-            uvs.Clear();
-            colors.Clear();
-            tris.Clear();
             visibleCells.Clear();
+            foggedConduitCells.Clear();
             segmentCount = 0;
 
-            var conduits = map.listerBuildings?.allBuildingsColonist;
-            if (conduits == null || conduits.Count == 0) return;
-
-            // Collect ONLY non-hidden visible Aether conduits
-            for (int i = 0; i < conduits.Count; i++)
+            HashSet<Thing> visibleConduits = flow.VisibleAetherConduits;
+            if (visibleConduits == null || visibleConduits.Count == 0)
             {
-                Building b = conduits[i];
-                if (b == null || !b.Spawned || b.def == null) continue;
-                string dn = b.def.defName;
-                if (dn == null || dn.IndexOf("AetherConduit", StringComparison.Ordinal) < 0) continue;
-                if (dn.IndexOf("Hidden", StringComparison.OrdinalIgnoreCase) >= 0) continue;
-                visibleCells.Add(b.Position);
+                if (conduitMesh != null) conduitMesh.Clear();
+                return;
             }
 
-            if (visibleCells.Count == 0) return;
+            foreach (Thing t in visibleConduits)
+            {
+                if (t == null || !t.Spawned || t.Destroyed || t.Map != map) continue;
+                visibleCells.Add(t.Position);
+            }
+
+            if (visibleCells.Count == 0)
+            {
+                if (conduitMesh != null) conduitMesh.Clear();
+                return;
+            }
 
             float y = AltitudeLayer.FloorEmplacement.AltitudeFor() + 0.015f;
             const float halfW = 0.11f;
-            var fog = map.fogGrid;
+            FogGrid fog = map.fogGrid;
+            float minX = float.PositiveInfinity;
+            float minZ = float.PositiveInfinity;
+            float maxX = float.NegativeInfinity;
+            float maxZ = float.NegativeInfinity;
 
             foreach (IntVec3 c in visibleCells)
             {
-                if (fog != null && fog.IsFogged(c)) continue;
+                if (fog != null && fog.IsFogged(c))
+                {
+                    foggedConduitCells.Add(c);
+                    continue;
+                }
 
-                // Resolve fluid tint & activity from connected pipe network (lightweight, runs only on rebuild)
+                // O(1) dictionary lookup into cached pipe network map
                 float activity = 0.20f;
                 Color fluidCol = new Color(0.28f, 0.88f, 1.00f);
-                var net = flow.GetPipeNetworkAt(c);
+                AetherPipeNetwork net = flow.GetPipeNetworkAt(c);
                 if (net != null)
                 {
                     bool anyActive = false;
                     for (int p = 0; p < net.Pumps.Count; p++)
                     {
-                        var pump = net.Pumps[p];
+                        CompAetherPump pump = net.Pumps[p];
                         if (pump != null && pump.IsActive && !pump.IsStandbyIdle && pump.LastStepTransferred > 0.001f)
                         {
                             anyActive = true;
@@ -126,7 +200,7 @@ namespace TorannMagic.AetherFlow
                     {
                         for (int k = 0; k < net.Crystallizers.Count; k++)
                         {
-                            var cr = net.Crystallizers[k];
+                            CompAetherCrystallizer cr = net.Crystallizers[k];
                             if (cr != null && cr.IsActive && cr.ActiveBatchSlot >= 0)
                             {
                                 fluidCol = AetherFluidUtility.GetFluidColor(cr.ActiveBatchSlot);
@@ -153,28 +227,32 @@ namespace TorannMagic.AetherFlow
 
                 // Emit one segment per East/North pair so shared links are never doubled
                 if (hasE)
-                    AddSegment(cx, cz, cx + 1.0f, cz, y, halfW, (c.x & 7) * 0.5f, c32);
+                    AddSegment(cx, cz, cx + 1.0f, cz, y, halfW, (c.x & 7) * 0.5f, c32, ref minX, ref minZ, ref maxX, ref maxZ);
                 if (hasN)
-                    AddSegment(cx, cz, cx, cz + 1.0f, y, halfW, (c.z & 7) * 0.5f, c32);
+                    AddSegment(cx, cz, cx, cz + 1.0f, y, halfW, (c.z & 7) * 0.5f, c32, ref minX, ref minZ, ref maxX, ref maxZ);
                 if (!hasE && !hasN && !hasW && !hasS)
-                    AddSegment(cx - 0.25f, cz, cx + 0.25f, cz, y, halfW, 0f, c32);
+                    AddSegment(cx - 0.25f, cz, cx + 0.25f, cz, y, halfW, 0f, c32, ref minX, ref minZ, ref maxX, ref maxZ);
             }
 
-            if (segmentCount == 0) return;
+            if (segmentCount == 0)
+            {
+                if (conduitMesh != null) conduitMesh.Clear();
+                return;
+            }
 
             if (conduitMesh == null)
                 conduitMesh = new Mesh { name = "TM_AetherConduitFlowBatch" };
-            else
-                conduitMesh.Clear();
 
-            conduitMesh.SetVertices(verts);
-            conduitMesh.SetUVs(0, uvs);
-            conduitMesh.SetColors(colors);
-            conduitMesh.SetTriangles(tris, 0);
-            conduitMesh.RecalculateBounds();
+            meshBounds = new Bounds(
+                new Vector3((minX + maxX) * 0.5f, y, (minZ + maxZ) * 0.5f),
+                new Vector3(Mathf.Max(0.5f, maxX - minX), 0.2f, Mathf.Max(0.5f, maxZ - minZ)));
+
+            TM_DynamicMeshWriter.ApplyPosColorUvQuads(conduitMesh, verts, segmentCount, meshBounds);
         }
 
-        private void AddSegment(float x0, float z0, float x1, float z1, float y, float halfW, float uBase, Color32 col)
+        private void AddSegment(
+            float x0, float z0, float x1, float z1, float y, float halfW, float uBase, Color32 col,
+            ref float minX, ref float minZ, ref float maxX, ref float maxZ)
         {
             float dx = x1 - x0;
             float dz = z1 - z0;
@@ -183,28 +261,24 @@ namespace TorannMagic.AetherFlow
             float nx = (-dz / len) * halfW;
             float nz = (dx / len) * halfW;
 
-            int v = verts.Count;
-            verts.Add(new Vector3(x0 - nx, y, z0 - nz));
-            verts.Add(new Vector3(x0 + nx, y, z0 + nz));
-            verts.Add(new Vector3(x1 + nx, y, z1 + nz));
-            verts.Add(new Vector3(x1 - nx, y, z1 - nz));
+            float ax = x0 - nx, az = z0 - nz;
+            float bx = x0 + nx, bz = z0 + nz;
+            float cx = x1 + nx, cz = z1 + nz;
+            float dxp = x1 - nx, dzp = z1 - nz;
 
-            uvs.Add(new Vector2(uBase, 0f));
-            uvs.Add(new Vector2(uBase, 1f));
-            uvs.Add(new Vector2(uBase + len, 1f));
-            uvs.Add(new Vector2(uBase + len, 0f));
+            if (ax < minX) minX = ax; if (ax > maxX) maxX = ax;
+            if (bx < minX) minX = bx; if (bx > maxX) maxX = bx;
+            if (cx < minX) minX = cx; if (cx > maxX) maxX = cx;
+            if (dxp < minX) minX = dxp; if (dxp > maxX) maxX = dxp;
+            if (az < minZ) minZ = az; if (az > maxZ) maxZ = az;
+            if (bz < minZ) minZ = bz; if (bz > maxZ) maxZ = bz;
+            if (cz < minZ) minZ = cz; if (cz > maxZ) maxZ = cz;
+            if (dzp < minZ) minZ = dzp; if (dzp > maxZ) maxZ = dzp;
 
-            colors.Add(col);
-            colors.Add(col);
-            colors.Add(col);
-            colors.Add(col);
-
-            tris.Add(v);
-            tris.Add(v + 1);
-            tris.Add(v + 2);
-            tris.Add(v);
-            tris.Add(v + 2);
-            tris.Add(v + 3);
+            verts.Add(new TM_PosColorUvVertex(new Vector3(ax, y, az), col, new Vector2(uBase, 0f)));
+            verts.Add(new TM_PosColorUvVertex(new Vector3(bx, y, bz), col, new Vector2(uBase, 1f)));
+            verts.Add(new TM_PosColorUvVertex(new Vector3(cx, y, cz), col, new Vector2(uBase + len, 1f)));
+            verts.Add(new TM_PosColorUvVertex(new Vector3(dxp, y, dzp), col, new Vector2(uBase + len, 0f)));
             segmentCount++;
         }
     }

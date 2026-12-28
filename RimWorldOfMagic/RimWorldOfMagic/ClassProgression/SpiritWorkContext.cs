@@ -49,7 +49,11 @@ namespace TorannMagic.ClassProgression
             return previous;
         }
 
-        internal static void Exit(Work previous) => SetCurrent(previous);
+        internal static void Exit(Work previous)
+        {
+            if (previous.Pawn == null && Current.Pawn == null) return;
+            SetCurrent(previous);
+        }
 
         internal static IEnumerable<MethodBase> GiverMethods(bool returnsJob)
         {
@@ -121,6 +125,17 @@ namespace TorannMagic.ClassProgression
         static void Prefix(JobDriver __instance, out SpiritWorkContext.Work __state)
         {
             var pawn = __instance.pawn;
+            if (!SpiritRebirthIndex.IsMaybeMarked(pawn))
+            {
+                if (SpiritWorkContext.ActiveWorkCount == 0)
+                {
+                    __state = default;
+                    return;
+                }
+                __state = SpiritWorkContext.Current;
+                SpiritWorkContext.Exit(default);
+                return;
+            }
             if (!SpiritRebirthActionPolicy.Marked(pawn) || !SpiritRebirthFormPolicy.IsSpawnedEthereal(pawn))
             {
                 __state = SpiritWorkContext.Current;
@@ -131,7 +146,11 @@ namespace TorannMagic.ClassProgression
             __state = SpiritWorkContext.Enter(pawn, SpiritProgression.WorkName(job),
                 job?.workGiverDef?.workType, SpiritProgression.Branch(job));
         }
-        static void Finalizer(SpiritWorkContext.Work __state) => SpiritWorkContext.Exit(__state);
+        static void Finalizer(SpiritWorkContext.Work __state)
+        {
+            if (__state.Pawn == null && SpiritWorkContext.ActiveWorkCount == 0) return;
+            SpiritWorkContext.Exit(__state);
+        }
     }
 
     [HarmonyPatch(typeof(SkillRecord), nameof(SkillRecord.GetLevel))]

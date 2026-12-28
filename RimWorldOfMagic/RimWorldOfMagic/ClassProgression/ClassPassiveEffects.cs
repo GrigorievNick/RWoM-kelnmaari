@@ -36,18 +36,63 @@ namespace TorannMagic.ClassProgression
             if (weather != null) target.Add(weather);
         }
 
+        private static bool HasTrait(Pawn pawn, TraitDef def)
+        {
+            if (def == null) return false;
+            var traits = pawn?.story?.traits?.allTraits;
+            if (traits == null) return false;
+            for (int i = 0; i < traits.Count; i++)
+            {
+                if (traits[i].def == def) return true;
+            }
+            return false;
+        }
+
+        private static TraitDef ResolveMageDisciplineTrait(Pawn pawn, DisciplineProgress path, string classId, TraitDef expectedTrait)
+        {
+            if (path == null || expectedTrait == null || path.Domain != DisciplineDomain.Magic
+                || path.Stage < InitiationStage.Foundation || path.Stage > InitiationStage.Ascended)
+                return null;
+            var profile = ClassIdentity.Profile(classId);
+            if (profile?.domain != DisciplineDomain.Magic || profile.legacyTrait != expectedTrait)
+                return null;
+            // Even a suppressed legacy trait must not acquire a second owner here.
+            if (HasTrait(pawn, expectedTrait))
+                return null;
+            return expectedTrait;
+        }
+
         private static TraitDef Priest(Pawn pawn)
         {
             if (!ClassIdentity.TryGetState(pawn, out var state)
                 || (state.Vocation & Vocation.Mage) == 0) return null;
-            var path = state.Find("rwom.priest");
-            var profile = ClassIdentity.Profile("rwom.priest");
+            return Priest(pawn, state.Find("rwom.priest"));
+        }
+
+        private static TraitDef Priest(Pawn pawn, DisciplineProgress path)
+        {
             if (path == null || path.Domain != DisciplineDomain.Magic
-                || path.Stage < InitiationStage.Foundation || path.Stage > InitiationStage.Ascended
-                || profile?.domain != DisciplineDomain.Magic || profile.legacyTrait?.defName != "Priest") return null;
+                || path.Stage < InitiationStage.Foundation || path.Stage > InitiationStage.Ascended)
+                return null;
+            var profile = ClassIdentity.Profile("rwom.priest");
+            if (profile?.domain != DisciplineDomain.Magic || profile.legacyTrait?.defName != "Priest")
+                return null;
             // Even a suppressed legacy trait must not acquire a second owner here.
-            if (pawn.story?.traits?.allTraits.Any(t => t.def == profile.legacyTrait) == true) return null;
+            if (HasTrait(pawn, profile.legacyTrait)) return null;
             return profile.legacyTrait;
+        }
+
+        private static TraitDef Weather(Pawn pawn, DisciplineProgress path)
+        {
+            if (path == null || path.Domain != DisciplineDomain.Magic
+                || path.Stage < InitiationStage.Foundation || path.Stage > InitiationStage.Ascended)
+                return null;
+            var profile = ClassIdentity.Profile(WeatherMageProgression.Id);
+            var weatherTrait = profile?.legacyTrait;
+            if (weatherTrait == null || weatherTrait.defName != "TM_WeatherMage" || profile.domain != DisciplineDomain.Magic)
+                return null;
+            if (HasTrait(pawn, weatherTrait)) return null;
+            return weatherTrait;
         }
 
         public static float StatOffset(Pawn pawn, StatDef stat)
@@ -63,9 +108,7 @@ namespace TorannMagic.ClassProgression
                 return RangerFoundation.Offset(pawn, stat) + BladeFoundation.Offset(pawn, stat);
             }
 
-            float total = 0f;
-            foreach (var trait in DisciplineTraitEffects.AdditionalSources(pawn))
-                total += Offset(trait, stat);
+            float total = DisciplineTraitEffects.AdditionalStatOffset(pawn, state, stat);
 
             total += RangerFoundation.Offset(pawn, stat) + BladeFoundation.Offset(pawn, stat) + SniperFoundation.Offset(pawn, stat);
 
@@ -79,30 +122,30 @@ namespace TorannMagic.ClassProgression
                     if (d == null || d.Domain != DisciplineDomain.Magic) continue;
                     switch (d.ClassId)
                     {
-                        case "rwom.priest": total += Offset(Priest(pawn), stat); break;
+                        case "rwom.priest": total += Offset(Priest(pawn, d), stat); break;
                         case "rwom.necromancer":
-                            total += Offset(Necromancer(pawn), stat) + Offset(Lich(pawn), stat);
+                            total += Offset(Necromancer(pawn, d), stat) + Offset(Lich(pawn), stat);
                             break;
-                        case "rwom.fire": total += Offset(Fire(pawn), stat); break;
-                        case "rwom.ice": total += Offset(Ice(pawn), stat); break;
-                        case "rwom.lightning": total += Offset(Lightning(pawn), stat); break;
-                        case "rwom.arcanist": total += Offset(Arcanist(pawn), stat); break;
-                        case "rwom.paladin": total += Offset(Paladin(pawn), stat); break;
-                        case "rwom.summoner": total += Offset(Summoner(pawn), stat); break;
-                        case "rwom.druid": total += Offset(Druid(pawn), stat); break;
-                        case "rwom.technomancer": total += Offset(Technomancer(pawn), stat); break;
-                        case "rwom.geomancer": total += Offset(Geomancer(pawn), stat); break;
-                        case "rwom.bloodmage": total += Offset(BloodMage(pawn), stat); break;
-                        case "rwom.enchanter": total += Offset(Enchanter(pawn), stat); break;
-                        case "rwom.chronomancer": total += Offset(Chronomancer(pawn), stat); break;
-                        case "rwom.brightmage": total += Offset(Brightmage(pawn), stat); break;
-                        case "rwom.chaos": total += Offset(Chaos(pawn), stat); break;
-                        case "rwom.golemancer": total += Offset(Golemancer(pawn), stat); break;
-                        case "rwom.empath": total += Offset(Empath(pawn), stat); break;
-                        case "rwom.shaman": total += Offset(Shaman(pawn), stat); break;
-                        case "rwom.weather": total += Offset(Weather(pawn), stat); break;
+                        case "rwom.fire": total += Offset(ResolveMageDisciplineTrait(pawn, d, "rwom.fire", TorannMagicDefOf.InnerFire), stat); break;
+                        case "rwom.ice": total += Offset(ResolveMageDisciplineTrait(pawn, d, "rwom.ice", TorannMagicDefOf.HeartOfFrost), stat); break;
+                        case "rwom.lightning": total += Offset(ResolveMageDisciplineTrait(pawn, d, "rwom.lightning", TorannMagicDefOf.StormBorn), stat); break;
+                        case "rwom.arcanist": total += Offset(ResolveMageDisciplineTrait(pawn, d, "rwom.arcanist", TorannMagicDefOf.Arcanist), stat); break;
+                        case "rwom.paladin": total += Offset(ResolveMageDisciplineTrait(pawn, d, "rwom.paladin", TorannMagicDefOf.Paladin), stat); break;
+                        case "rwom.summoner": total += Offset(ResolveMageDisciplineTrait(pawn, d, "rwom.summoner", TorannMagicDefOf.Summoner), stat); break;
+                        case "rwom.druid": total += Offset(ResolveMageDisciplineTrait(pawn, d, "rwom.druid", TorannMagicDefOf.Druid), stat); break;
+                        case "rwom.technomancer": total += Offset(ResolveMageDisciplineTrait(pawn, d, "rwom.technomancer", TorannMagicDefOf.Technomancer), stat); break;
+                        case "rwom.geomancer": total += Offset(ResolveMageDisciplineTrait(pawn, d, "rwom.geomancer", TorannMagicDefOf.Geomancer), stat); break;
+                        case "rwom.bloodmage": total += Offset(ResolveMageDisciplineTrait(pawn, d, "rwom.bloodmage", TorannMagicDefOf.BloodMage), stat); break;
+                        case "rwom.enchanter": total += Offset(ResolveMageDisciplineTrait(pawn, d, "rwom.enchanter", TorannMagicDefOf.Enchanter), stat); break;
+                        case "rwom.chronomancer": total += Offset(ResolveMageDisciplineTrait(pawn, d, "rwom.chronomancer", TorannMagicDefOf.Chronomancer), stat); break;
+                        case "rwom.brightmage": total += Offset(ResolveMageDisciplineTrait(pawn, d, "rwom.brightmage", TorannMagicDefOf.TM_Brightmage), stat); break;
+                        case "rwom.chaos": total += Offset(ResolveMageDisciplineTrait(pawn, d, "rwom.chaos", TorannMagicDefOf.ChaosMage), stat); break;
+                        case "rwom.golemancer": total += Offset(ResolveMageDisciplineTrait(pawn, d, "rwom.golemancer", TorannMagicDefOf.TM_Golemancer), stat); break;
+                        case "rwom.empath": total += Offset(ResolveMageDisciplineTrait(pawn, d, "rwom.empath", TorannMagicDefOf.TM_Empath), stat); break;
+                        case "rwom.shaman": total += Offset(ResolveMageDisciplineTrait(pawn, d, "rwom.shaman", TorannMagicDefOf.TM_Shaman), stat); break;
+                        case "rwom.weather": total += Offset(Weather(pawn, d), stat); break;
                         case "rwom.bard":
-                            var bardOffsets = DisciplineTraitEffects.SafeDegreeData(Bard(pawn), BardDegree(pawn))?.statOffsets;
+                            var bardOffsets = DisciplineTraitEffects.SafeDegreeData(ResolveMageDisciplineTrait(pawn, d, "rwom.bard", TorannMagicDefOf.TM_Bard), BardDegree(pawn))?.statOffsets;
                             if (bardOffsets != null)
                             {
                                 for (int k = 0; k < bardOffsets.Count; k++)
@@ -332,7 +375,7 @@ namespace TorannMagic.ClassProgression
             if (!ClassIdentity.TryGetDemonBranch(pawn, out bool warlock)) return null;
             var trait = warlock ? TorannMagicDefOf.Warlock : TorannMagicDefOf.Succubus;
             var profile = ClassIdentity.Profile(warlock ? "rwom.warlock" : "rwom.succubus");
-            return profile?.legacyTrait == trait && pawn.story?.traits?.allTraits.Any(t => t.def == trait) != true ? trait : null;
+            return profile?.legacyTrait == trait && !HasTrait(pawn, trait) ? trait : null;
         }
 
         public static int BardDegree(Pawn pawn)
@@ -352,16 +395,20 @@ namespace TorannMagic.ClassProgression
             return sum;
         }
 
-        private static TraitDef Necromancer(Pawn pawn)
+        private static TraitDef Necromancer(Pawn pawn, DisciplineProgress path)
         {
-            if (!ClassIdentity.TryGetState(pawn, out _) || !ClassIdentity.IsNecromancer(pawn)
-                || ClassIdentity.IsLich(pawn)) return null;
+            if (path == null || !ClassIdentity.IsNecromancer(pawn) || ClassIdentity.IsLich(pawn)) return null;
             var profile = ClassIdentity.Profile("rwom.necromancer");
             if (profile?.domain != DisciplineDomain.Magic || profile.legacyTrait?.defName != "Necromancer") return null;
             // Existing Necromancer or transformed Lich traits remain the native stat owner.
-            if (pawn.story?.traits?.allTraits.Any(t => t.def == profile.legacyTrait
-                || t.def == TorannMagicDefOf.Lich) == true) return null;
+            if (HasTrait(pawn, profile.legacyTrait) || HasTrait(pawn, TorannMagicDefOf.Lich)) return null;
             return profile.legacyTrait;
+        }
+
+        private static TraitDef Necromancer(Pawn pawn)
+        {
+            if (!ClassIdentity.TryGetState(pawn, out var state)) return null;
+            return Necromancer(pawn, state.Find("rwom.necromancer"));
         }
 
         public static WorkTags DisabledWork(Pawn pawn)
@@ -381,12 +428,46 @@ namespace TorannMagic.ClassProgression
                 | (Bard(pawn)?.disabledWorkTags ?? WorkTags.None);
         }
 
+        internal static float DegreeStatOffset(TraitDef trait, int degree, StatDef stat)
+        {
+            var degrees = trait?.degreeDatas;
+            if (degrees == null || stat == null) return 0f;
+            for (int i = 0; i < degrees.Count; i++)
+            {
+                var d = degrees[i];
+                if (d == null || d.degree != degree) continue;
+                var offsets = d.statOffsets;
+                if (offsets == null) return 0f;
+                for (int k = 0; k < offsets.Count; k++)
+                    if (offsets[k]?.stat == stat) return offsets[k].value;
+                return 0f;
+            }
+            return 0f;
+        }
+
+        private static bool HasTraitDef(Pawn pawn, TraitDef def)
+        {
+            var allTraits = pawn?.story?.traits?.allTraits;
+            if (allTraits == null || def == null) return false;
+            for (int i = 0; i < allTraits.Count; i++)
+                if (allTraits[i].def == def) return true;
+            return false;
+        }
+
+        private static float GetStatFactor(List<StatModifier> list, StatDef stat)
+        {
+            if (list == null || stat == null) return 1f;
+            for (int i = 0; i < list.Count; i++)
+                if (list[i]?.stat == stat) return list[i].value;
+            return 1f;
+        }
+
         public static TraitDef Lich(Pawn pawn)
         {
             if (SpiritRebirthBodyEffects.SuppressFormerBodyEffects(pawn)) return null;
             if (!ClassIdentity.TryGetState(pawn, out _) || !ClassIdentity.IsLich(pawn)) return null;
             // Suppressed native traits still own their effects; never revive or double them.
-            if (pawn.story?.traits?.allTraits.Any(t => t.def == TorannMagicDefOf.Lich) == true) return null;
+            if (HasTraitDef(pawn, TorannMagicDefOf.Lich)) return null;
             return TorannMagicDefOf.Lich;
         }
 
@@ -395,7 +476,7 @@ namespace TorannMagic.ClassProgression
                 : (stat == StatDefOf.MoveSpeed ? RangerSafeTrails.Speed(pawn) : 1f) * (stat == StatDefOf.MoveSpeed && JobDriver_BladeSevenSteps.Exhausted(pawn) ? .8f
                 : stat == StatDefOf.MoveSpeed && pawn?.jobs?.curDriver is JobDriver_RangerBreakthrough hunt && hunt.Active ? .8f
                 : RangerFoundation.Factor(pawn,stat)
-                    * (DisciplineTraitEffects.SafeDegreeData(Lich(pawn))?.statFactors?.FirstOrDefault(s => s.stat == stat)?.value ?? 1f)
+                    * GetStatFactor(DisciplineTraitEffects.SafeDegreeData(Lich(pawn))?.statFactors, stat)
                     * DisciplineTraitEffects.CustomDisciplineFactor(pawn, stat));
     }
 

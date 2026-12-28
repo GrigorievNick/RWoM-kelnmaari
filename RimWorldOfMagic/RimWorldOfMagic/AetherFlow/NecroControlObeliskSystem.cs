@@ -279,11 +279,27 @@ namespace TorannMagic.AetherFlow
             return total;
         }
 
+        private static List<ThingDef> cachedObeliskDefsRef;
+        private static int cachedObeliskDefCount = -1;
+        private static ThingDef cachedObeliskDef;
+
+        private static ThingDef GetObeliskDef()
+        {
+            var all = DefDatabase<ThingDef>.AllDefsListForReading;
+            if (!ReferenceEquals(all, cachedObeliskDefsRef) || all.Count != cachedObeliskDefCount)
+            {
+                cachedObeliskDefsRef = all;
+                cachedObeliskDefCount = all.Count;
+                cachedObeliskDef = DefDatabase<ThingDef>.GetNamedSilentFail(CompNecroControlObelisk.DefName);
+            }
+            return cachedObeliskDef;
+        }
+
         public static int CountBoundObelisksOnMap(Pawn necro, Map map, CompNecroControlObelisk exclude = null)
         {
             if (necro == null || map?.listerThings == null)
                 return 0;
-            ThingDef obDef = DefDatabase<ThingDef>.GetNamedSilentFail(CompNecroControlObelisk.DefName);
+            ThingDef obDef = GetObeliskDef();
             if (obDef == null)
                 return 0;
             var list = map.listerThings.ThingsOfDef(obDef);
@@ -309,7 +325,7 @@ namespace TorannMagic.AetherFlow
             if (necro == null || !necro.Spawned || necro.Map == null)
                 return 0;
 
-            ThingDef obDef = DefDatabase<ThingDef>.GetNamedSilentFail(CompNecroControlObelisk.DefName);
+            ThingDef obDef = GetObeliskDef();
             if (obDef == null)
                 return 0;
             var list = necro.Map.listerThings?.ThingsOfDef(obDef);

@@ -240,6 +240,109 @@ namespace TorannMagic.ClassProgression
             }
         }
 
+        // Zero-alloc hot-path helper for StatWorker.GetValueUnfinalized (avoids yield state machine + HashSet alloc).
+        internal static float AdditionalStatOffset(Pawn pawn, ClassProgressionState state, StatDef stat)
+        {
+            if (state == null || pawn?.story?.traits == null || stat == null
+                || SpiritRebirthBodyEffects.SuppressFormerBodyEffects(pawn)) return 0f;
+            var disciplines = state.Disciplines;
+            if (disciplines == null || disciplines.Count == 0) return 0f;
+
+            var allTraits = pawn.story.traits.allTraits;
+            float total = 0f;
+            // Inline dedup for up to 8 distinct trait defs (typical pawn has 0-2); zero heap allocation.
+            TraitDef s0 = null, s1 = null, s2 = null, s3 = null, s4 = null, s5 = null, s6 = null, s7 = null;
+            int seenCount = 0;
+            HashSet<TraitDef> overflow = null;
+
+            bool TryClaimMissing(TraitDef def)
+            {
+                if (def == null) return false;
+                if (seenCount > 0 && def == s0) return false;
+                if (seenCount > 1 && def == s1) return false;
+                if (seenCount > 2 && def == s2) return false;
+                if (seenCount > 3 && def == s3) return false;
+                if (seenCount > 4 && def == s4) return false;
+                if (seenCount > 5 && def == s5) return false;
+                if (seenCount > 6 && def == s6) return false;
+                if (seenCount > 7 && def == s7) return false;
+                if (overflow != null && overflow.Contains(def)) return false;
+
+                switch (seenCount)
+                {
+                    case 0: s0 = def; break;
+                    case 1: s1 = def; break;
+                    case 2: s2 = def; break;
+                    case 3: s3 = def; break;
+                    case 4: s4 = def; break;
+                    case 5: s5 = def; break;
+                    case 6: s6 = def; break;
+                    case 7: s7 = def; break;
+                    default:
+                        overflow ??= new HashSet<TraitDef>();
+                        overflow.Add(def);
+                        break;
+                }
+                seenCount++;
+
+                for (int t = 0; t < allTraits.Count; t++)
+                    if (allTraits[t].def == def) return false;
+                return true;
+            }
+
+            void AddOffsets(TraitDef def)
+            {
+                var offsets = SafeDegreeData(def)?.statOffsets;
+                if (offsets == null) return;
+                for (int k = 0; k < offsets.Count; k++)
+                {
+                    if (offsets[k]?.stat == stat)
+                        total += offsets[k].value;
+                }
+            }
+
+            for (int i = 0; i < disciplines.Count; i++)
+            {
+                var path = disciplines[i];
+                if (path == null || path.Stage < InitiationStage.Foundation || path.Stage > InitiationStage.Ascended) continue;
+                string name;
+                if (path.ClassId == "rwom.wanderer")
+                {
+                    if ((state.Vocation & Vocation.Mage) != 0 && path.Domain != DisciplineDomain.Might)
+                    {
+                        var mageDef = LookupTraitDef("TM_Wanderer");
+                        if (TryClaimMissing(mageDef)) AddOffsets(mageDef);
+                    }
+                    if ((state.Vocation & Vocation.Warrior) != 0 && path.Domain != DisciplineDomain.Magic)
+                    {
+                        var fighterDef = LookupTraitDef("TM_Wayfarer");
+                        if (TryClaimMissing(fighterDef)) AddOffsets(fighterDef);
+                    }
+                    continue;
+                }
+                if (path.ClassId == "rwom.shadow" && path.Domain == DisciplineDomain.Magic && (state.Vocation & Vocation.Mage) != 0)
+                    name = "TM_TheShadow";
+                else if (CustomClassProgression.IsCustomProfileId(path.ClassId))
+                {
+                    var customCls = CustomClassProgression.FindClassByProfileId(path.ClassId);
+                    name = CustomDomainMatchesVocation(path.Domain, state.Vocation) ? customCls?.classTrait?.defName : null;
+                }
+                else if (path.Domain == DisciplineDomain.Might && (state.Vocation & Vocation.Warrior) != 0)
+                {
+                    name = LegacyMartialConversion.LegacyTraitName(path.ClassId);
+                    if (name == "Bladedancer" || name == "TM_Sniper" || name == "Ranger") continue;
+                }
+                else continue;
+
+                if (name != null)
+                {
+                    var def = LookupTraitDef(name);
+                    if (TryClaimMissing(def)) AddOffsets(def);
+                }
+            }
+            return total;
+        }
+
         // Ranked blade, rifle and ranger paths compute their degree from training.
         // Ordinary martial paths use the same degree-zero definitions as classic pawns.
         internal static IEnumerable<TraitDef> AdditionalSources(Pawn pawn)

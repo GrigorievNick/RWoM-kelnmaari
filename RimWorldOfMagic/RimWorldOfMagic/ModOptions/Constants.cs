@@ -36,12 +36,14 @@ namespace TorannMagic.ModOptions
         public static List<IntVec3> SetGrowthCells(List<IntVec3> cells)
         {
             growthCells.AddRange(cells);
+            TorannMagicMod.FertilityGrid_Patch.SyncPatch(growthCells.Count > 0);
             return growthCells;
         }
 
         public static void RemoveGrowthCell(IntVec3 cell)
         {
             growthCells.Remove(cell);
+            TorannMagicMod.FertilityGrid_Patch.SyncPatch(growthCells.Count > 0);
         }
 
         private static int lastGrowthMoteTick;

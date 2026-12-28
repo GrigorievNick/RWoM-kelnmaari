@@ -58,6 +58,7 @@ namespace TorannMagic.ClassProgression
         {
             var comp = ClassIdentity.Component(selectedOriginal);
             if (comp == null || !inFlight.Add(selectedOriginal)) return SpiritRitualResult.Rejected;
+            SpiritRebirthIndex.EnsurePendingAccountingPatches();
             try
             {
                 var existing = comp.SpiritRitual;

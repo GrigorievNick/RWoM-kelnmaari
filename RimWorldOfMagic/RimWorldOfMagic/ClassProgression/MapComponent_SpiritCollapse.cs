@@ -61,6 +61,7 @@ namespace TorannMagic.ClassProgression
         internal bool TryBeginHostLoss(Pawn original, Pawn deadHost, bool forced)
         {
             if (!Registered || original == null || deadHost == null || !SpiritRebirthState.TryGetStored(original, out var state)) return false;
+            SpiritRebirthIndex.EnsurePendingAccountingPatches();
             var existing = Find(original);
             if (existing != null)
             {

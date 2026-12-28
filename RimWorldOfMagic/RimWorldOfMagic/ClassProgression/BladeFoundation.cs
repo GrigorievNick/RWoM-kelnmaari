@@ -9,8 +9,13 @@ namespace TorannMagic.ClassProgression
     internal static class BladeFoundation
     {
         private static int Training(Pawn pawn)
-            => pawn.GetCompAbilityUserMight()?.ExistingMightData?.MightPowerSkill_BladeFocus
-                .FirstOrDefault(s => s.label == "TM_BladeFocus_pwr")?.level ?? 0;
+        {
+            var skills = pawn.GetCompAbilityUserMight()?.ExistingMightData?.MightPowerSkill_BladeFocus;
+            if (skills == null) return 0;
+            for (int i = 0; i < skills.Count; i++)
+                if (skills[i]?.label == "TM_BladeFocus_pwr") return skills[i].level;
+            return 0;
+        }
 
         internal static float Offset(Pawn pawn, StatDef stat)
         {
@@ -19,8 +24,7 @@ namespace TorannMagic.ClassProgression
             if (path == null || DisciplineTraitEffects.HasNativeSource(pawn,TorannMagicDefOf.Bladedancer))
                 return 0f;
             int rank=DisciplineTraitEffects.TrainingDegree(owner,TorannMagicDefOf.Bladedancer,Training(owner));
-            var degree = TorannMagicDefOf.Bladedancer?.degreeDatas?.Find(d => d.degree == rank);
-            return degree?.statOffsets?.FirstOrDefault(offset => offset.stat == stat)?.value ?? 0f;
+            return ClassPassiveEffects.DegreeStatOffset(TorannMagicDefOf.Bladedancer, rank, stat);
         }
 
         internal static float MemoryMultiplier(Pawn pawn, Pawn owner, Pawn victim)

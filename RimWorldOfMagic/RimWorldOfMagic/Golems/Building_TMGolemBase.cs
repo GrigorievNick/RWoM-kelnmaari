@@ -106,6 +106,8 @@ namespace TorannMagic.Golems
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {
                 GolemRecipeIngredientHarmonizer.RepairExistingWorkstationBills(this.BillStack);
+                if (innerContainer != null && innerContainer.Any)
+                    Extended.DormantGolemAI.EnsurePatched();
             }
         }
 
@@ -471,6 +473,7 @@ namespace TorannMagic.Golems
             }
             if (innerContainer.Any)
             {
+                Extended.DormantGolemAI.EnsurePatched();
                 if (this.IsHashIntervalTick(305))
                 {
                     foreach (TM_GolemUpgrade gu in Upgrades)

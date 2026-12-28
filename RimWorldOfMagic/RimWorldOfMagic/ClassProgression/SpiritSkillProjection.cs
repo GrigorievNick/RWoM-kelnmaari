@@ -28,6 +28,31 @@ namespace TorannMagic
 
         private static Game trackedGame;
         private static readonly System.Collections.Generic.HashSet<int> knownPossessionHostIds = new System.Collections.Generic.HashSet<int>();
+        private static readonly object TraitPatchLock = new object();
+        private static Harmony dynamicTraitHarmony;
+        private static bool traitPatchesApplied;
+
+        internal static void SyncTraitPatches(bool needed)
+        {
+            if (needed == traitPatchesApplied) return;
+            lock (TraitPatchLock)
+            {
+                if (needed == traitPatchesApplied) return;
+                if (needed)
+                {
+                    dynamicTraitHarmony ??= new Harmony("rimworld.torann.tmagic.dynamic.spirittrait");
+                    dynamicTraitHarmony.CreateClassProcessor(typeof(SpiritTraitSuppressedPatch)).Patch();
+                    dynamicTraitHarmony.CreateClassProcessor(typeof(SpiritTraitLabelCapPatch)).Patch();
+                    dynamicTraitHarmony.CreateClassProcessor(typeof(SpiritTraitLabelPatch)).Patch();
+                    traitPatchesApplied = true;
+                }
+                else if (dynamicTraitHarmony != null)
+                {
+                    dynamicTraitHarmony.UnpatchAll(dynamicTraitHarmony.Id);
+                    traitPatchesApplied = false;
+                }
+            }
+        }
 
         private static void SyncGame()
         {
@@ -36,6 +61,7 @@ namespace TorannMagic
             {
                 trackedGame = current;
                 knownPossessionHostIds.Clear();
+                SyncTraitPatches(false);
             }
         }
 
@@ -54,6 +80,7 @@ namespace TorannMagic
             SyncGame();
             knownPossessionHostIds.Add(body.thingIDNumber);
             HostLookupCache.Remove(body);
+            SyncTraitPatches(knownPossessionHostIds.Count > 0);
         }
 
         internal static void UnregisterPossessionHost(Pawn body)
@@ -76,6 +103,7 @@ namespace TorannMagic
             }
             knownPossessionHostIds.Remove(body.thingIDNumber);
             HostLookupCache.Remove(body);
+            SyncTraitPatches(knownPossessionHostIds.Count > 0);
         }
 
         internal static void InvalidateHost(Pawn body)

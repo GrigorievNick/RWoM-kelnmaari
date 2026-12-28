@@ -156,7 +156,11 @@ namespace TorannMagic.Odyssey
             return level;
         }
         public static float Envelope(int now, int started, int duration) => started < 0 || now < started || (long)now - started >= duration ? 0f : 1f - (now - started) / (float)duration;
-        public override void CompTick() { Sample(Find.TickManager.TicksGame); }
+        public override void CompTick()
+        {
+            if (parent == null || !parent.IsHashIntervalTick(30)) return;
+            Sample(Find.TickManager.TicksGame);
+        }
         public override void CompTickInterval(int delta) { Sample(Find.TickManager.TicksGame); }
         public override void PostDraw()
         {

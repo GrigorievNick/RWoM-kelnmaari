@@ -1152,7 +1152,7 @@ internal static class VfxAndElementalSynergyTests
             Check.Equal(true, File.ReadAllText(vertPath).TrimStart().StartsWith("#version 450", StringComparison.Ordinal), $"{vertName} declares #version 450");
             Check.Equal(true, File.ReadAllText(fragPath).TrimStart().StartsWith("#version 450", StringComparison.Ordinal), $"{fragName} declares #version 450");
         }
-        Check.Equal(14, seenShaders.Count, "All 14 Waylith GPU ShaderDefs are registered");
+        Check.Equal(16, seenShaders.Count, "All 16 Waylith GPU ShaderDefs are registered");
 
         // 2. Validate pre-baked 1024x1024 Navier-Stokes fluid & vorticity PNG atlases
         foreach (string atlasName in new[] { "TM_FluidJetsAtlas.png", "TM_VortexPlumeAtlas.png" })

@@ -60,18 +60,68 @@ namespace TorannMagic.Ideology
             "DemonLordCloak"
         };
 
-        public static bool IsMagicHood(ThingDef def) =>
-            def?.defName != null && MagicHoodDefNames.Contains(def.defName);
+        private static int cachedDefCount = -1;
+        private static readonly HashSet<ThingDef> CachedHoodDefs = new HashSet<ThingDef>();
+        private static readonly HashSet<ThingDef> CachedRobeDefs = new HashSet<ThingDef>();
+        private static readonly HashSet<ThingDef> CachedCloakDefs = new HashSet<ThingDef>();
+        private static readonly HashSet<ThingDef> CachedAllDefs = new HashSet<ThingDef>();
 
-        public static bool IsMagicRobe(ThingDef def) =>
-            def?.defName != null && MagicRobeDefNames.Contains(def.defName);
+        private static void EnsureDefsCached()
+        {
+            int count = DefDatabase<ThingDef>.DefCount;
+            if (count == cachedDefCount) return;
+            CachedHoodDefs.Clear();
+            CachedRobeDefs.Clear();
+            CachedCloakDefs.Clear();
+            CachedAllDefs.Clear();
+            foreach (string name in MagicHoodDefNames)
+            {
+                var d = DefDatabase<ThingDef>.GetNamedSilentFail(name);
+                if (d != null) { CachedHoodDefs.Add(d); CachedAllDefs.Add(d); }
+            }
+            foreach (string name in MagicRobeDefNames)
+            {
+                var d = DefDatabase<ThingDef>.GetNamedSilentFail(name);
+                if (d != null) { CachedRobeDefs.Add(d); CachedAllDefs.Add(d); }
+            }
+            foreach (string name in MagicCloakDefNames)
+            {
+                var d = DefDatabase<ThingDef>.GetNamedSilentFail(name);
+                if (d != null) { CachedCloakDefs.Add(d); CachedAllDefs.Add(d); }
+            }
+            cachedDefCount = count;
+        }
 
-        public static bool IsMagicCloak(ThingDef def) =>
-            def?.defName != null && MagicCloakDefNames.Contains(def.defName);
+        public static bool IsMagicHood(ThingDef def)
+        {
+            if (def == null) return false;
+            EnsureDefsCached();
+            if (def.shortHash != 0) return CachedHoodDefs.Contains(def);
+            return def.defName != null && MagicHoodDefNames.Contains(def.defName);
+        }
+
+        public static bool IsMagicRobe(ThingDef def)
+        {
+            if (def == null) return false;
+            EnsureDefsCached();
+            if (def.shortHash != 0) return CachedRobeDefs.Contains(def);
+            return def.defName != null && MagicRobeDefNames.Contains(def.defName);
+        }
+
+        public static bool IsMagicCloak(ThingDef def)
+        {
+            if (def == null) return false;
+            EnsureDefsCached();
+            if (def.shortHash != 0) return CachedCloakDefs.Contains(def);
+            return def.defName != null && MagicCloakDefNames.Contains(def.defName);
+        }
 
         public static bool IsAnyEquivalentMagicApparel(ThingDef def)
         {
-            string name = def?.defName;
+            if (def == null) return false;
+            EnsureDefsCached();
+            if (def.shortHash != 0) return CachedAllDefs.Contains(def);
+            string name = def.defName;
             if (name == null || name.Length < 8 || name.Length > 23)
                 return false;
             char first = name[0];

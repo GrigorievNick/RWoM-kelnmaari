@@ -21,6 +21,75 @@ namespace TorannMagic.Odyssey
         List<Placement> placements = new List<Placement>();
         int lastPulse = -1;
         bool pulsing;
+
+        // Zero-retention per-game tracker driving dynamic Harmony patching on GenTemperature.TryGetTemperatureForCell.
+        private static Game trackedGame;
+        private static readonly HashSet<int> activeMapIds = new HashSet<int>();
+        private static readonly object patchLock = new object();
+        private static Harmony dynamicThermalHarmony;
+        private static bool thermalPatched;
+        internal static bool HasAnyActiveThermalEffects
+        {
+            get
+            {
+                SyncGame();
+                return activeMapIds.Count > 0;
+            }
+        }
+
+        private static void SyncGame()
+        {
+            Game current = Verse.Current.Game;
+            if (!ReferenceEquals(current, trackedGame))
+            {
+                trackedGame = current;
+                activeMapIds.Clear();
+                SyncThermalPatch(false);
+            }
+        }
+
+        private static void SyncThermalPatch(bool needed)
+        {
+            if (needed == thermalPatched) return;
+            lock (patchLock)
+            {
+                if (needed == thermalPatched) return;
+                if (needed)
+                {
+                    var target = AccessTools.Method(typeof(GenTemperature), nameof(GenTemperature.TryGetTemperatureForCell));
+                    var postfix = AccessTools.Method(typeof(MagicalThermalTemperaturePatch), nameof(MagicalThermalTemperaturePatch.Postfix));
+                    var info = target != null ? Harmony.GetPatchInfo(target) : null;
+                    if (info != null && info.Postfixes != null)
+                    {
+                        for (int i = 0; i < info.Postfixes.Count; i++)
+                        {
+                            if (info.Postfixes[i].PatchMethod == postfix)
+                                return; // Already patched by a caller/test Harmony instance; never stack twice.
+                        }
+                    }
+                    dynamicThermalHarmony ??= new Harmony("rimworld.torann.tmagic.dynamic.thermal");
+                    dynamicThermalHarmony.CreateClassProcessor(typeof(MagicalThermalTemperaturePatch)).Patch();
+                    thermalPatched = true;
+                }
+                else if (dynamicThermalHarmony != null)
+                {
+                    dynamicThermalHarmony.UnpatchAll(dynamicThermalHarmony.Id);
+                    thermalPatched = false;
+                }
+            }
+        }
+
+        private void SyncActiveMapState()
+        {
+            if (map == null) return;
+            SyncGame();
+            if (effects.Count > 0)
+                activeMapIds.Add(map.uniqueID);
+            else
+                activeMapIds.Remove(map.uniqueID);
+            SyncThermalPatch(activeMapIds.Count > 0);
+        }
+
         public MapComponent_MagicalThermal(Map map) : base(map)
         {
         }
@@ -39,6 +108,7 @@ namespace TorannMagic.Odyssey
         {
             effects.Clear();
             strengths.Clear();
+            SyncActiveMapState();
         }
 
         bool Live(CompMagicalThermal source) => source?.parent != null && source.parent.Map == map && source.CanOperate;
@@ -92,6 +162,7 @@ namespace TorannMagic.Odyssey
                     if (effects[cell].Count == 0) effects.Remove(cell);
                 }
                 foreach (var effect in invalid) strengths.Remove(effect.Source);
+                SyncActiveMapState();
                 CaptureSnapshot();
             }
             return true;
@@ -208,7 +279,16 @@ namespace TorannMagic.Odyssey
             finally
             {
                 pulsing = false;
+                SyncActiveMapState();
             }
+        }
+
+        public override void MapRemoved()
+        {
+            base.MapRemoved();
+            effects.Clear();
+            strengths.Clear();
+            SyncActiveMapState();
         }
 
         void AddCircle(HashSet<IntVec3> cells, IntVec3 center)
@@ -280,7 +360,7 @@ namespace TorannMagic.Odyssey
     {
         public static void Postfix(IntVec3 c, Map map, ref float tempResult, bool __result)
         {
-            if (!__result || map == null || !ModsConfig.OdysseyActive)
+            if (!__result || map == null || !ModsConfig.OdysseyActive || !MapComponent_MagicalThermal.HasAnyActiveThermalEffects)
                 return;
             var thermal = MagicalFieldMapComponents.For(map)?.Thermal;
             if (thermal != null && thermal.HasActiveEffects)

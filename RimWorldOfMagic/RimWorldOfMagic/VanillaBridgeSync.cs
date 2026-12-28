@@ -58,6 +58,7 @@ namespace TorannMagic
                 }
             }
             ClassProgression.SpiritRebirthIndex.EnsureTopLevelPawns(game);
+            TorannMagicMod.ThoughtSuppression_Patch.SyncFromGame(game);
         }
 
         public static void Sync(Pawn pawn)

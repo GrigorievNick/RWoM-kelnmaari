@@ -59,8 +59,12 @@ namespace TorannMagic.ClassProgression
         // changes the returned value immediately without changing shared race defs.
         public static void Postfix(Thing thing, StatDef stat, ref float __result)
         {
-            if (!SpiritRebirthIndex.HasAny()) return;
-            if (thing is Pawn pawn && SpiritRebirthBody.TryStat(pawn, stat, out float value)) __result = value;
+            if (stat == null || (stat != StatDefOf.Mass && stat != StatDefOf.Flammability && stat != StatDefOf.ToxicResistance
+                && stat != StatDefOf.ComfyTemperatureMin && stat != StatDefOf.ComfyTemperatureMax
+                && stat != StatDefOf.MoveSpeed)) return;
+            if (thing is Pawn pawn && SpiritRebirthIndex.IsMaybeMarked(pawn)
+                && SpiritRebirthBody.TryStat(pawn, stat, out float value))
+                __result = value;
         }
     }
 }

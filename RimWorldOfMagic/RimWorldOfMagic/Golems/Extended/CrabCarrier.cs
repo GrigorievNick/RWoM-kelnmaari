@@ -93,6 +93,7 @@ namespace TorannMagic.Golems.Extended
             EnsureGameScope();
             if (!all.Contains(this)) all.Add(this);
             if (parent?.def != null) carrierPawnDefs.Add(parent.def);
+            CarrierHolderPatch.EnsurePatched();
             IndexWing();
         }
 
@@ -1024,6 +1025,42 @@ namespace TorannMagic.Golems.Extended
 
     public static class CarrierHolderPatch
     {
+        private static readonly object PatchLock = new object();
+        private static HarmonyLib.Harmony dynamicHarmony;
+        private static bool patched;
+
+        internal static void EnsurePatched()
+        {
+            if (patched) return;
+            lock (PatchLock)
+            {
+                if (patched) return;
+                try
+                {
+                    dynamicHarmony ??= new HarmonyLib.Harmony("rimworld.torann.tmagic.golems.carrierholder");
+                    var target = HarmonyLib.AccessTools.Method(typeof(Pawn), nameof(Pawn.GetChildHolders));
+                    var postfix = HarmonyLib.AccessTools.Method(typeof(CarrierHolderPatch), nameof(ChildHolders_Postfix));
+                    if (target != null && postfix != null)
+                    {
+                        var info = HarmonyLib.Harmony.GetPatchInfo(target);
+                        bool already = false;
+                        if (info?.Postfixes != null)
+                        {
+                            for (int i = 0; i < info.Postfixes.Count; i++)
+                                if (info.Postfixes[i].PatchMethod == postfix) { already = true; break; }
+                        }
+                        if (!already)
+                            dynamicHarmony.Patch(target, postfix: new HarmonyLib.HarmonyMethod(postfix));
+                    }
+                    patched = true;
+                }
+                catch (Exception e)
+                {
+                    GolemLog.ErrorOnce("patch-carrier-holder", "Could not apply crab carrier holder patch.", e);
+                }
+            }
+        }
+
         // postfix on Pawn.GetChildHolders: docked spheres are part of the crab (saving, caravans, map lookups)
         public static void ChildHolders_Postfix(Pawn __instance, List<IThingHolder> __0)
         {

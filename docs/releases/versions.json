@@ -6,7 +6,7 @@
       "id": "content",
       "packageId": "Torann.ARimworldOfMagic",
       "about": "About/About.xml",
-      "version": "1.7.2.130"
+      "version": "1.7.2.131"
     },
     {
       "id": "core",
@@ -1512,6 +1512,14 @@
         "content"
       ],
       "note": "Extensible dynamic TMAetherImpurityDef channels (slots 4+) in ViscousAetherSolver, unified fluid filter dropdowns with defName persistence across pumps/outlets/crystallizers/reservoirs, strict PureManaOnly blocking for addon impurities, dynamic impurity % readouts in Automation Thresholds & Crucible sensors, and sparse save persistence for addon channels."
+    },
+    {
+      "date": "2026-12-28",
+      "version": "1.7.2.131",
+      "components": [
+        "content"
+      ],
+      "note": "Major Waylith-native GPU VFX & performance overhaul (Waves 1-8 + live deepscan fixes): instanced GPU shaders for Aether streamlines and class auras, persistent VRAM SSBO for Aether field overlay (-64.7% MapComponentUpdate), dynamic on-demand Harmony patches (thermal, spirit, academy, fertility grid, dormant golem AI, crab carrier, ThoughtSuppression, loading ability toil), cached ThingDef lookup in TM_IdeologyApparelEquivalence, non-blocking Aether flow consumption, background resonance drift + FastSin LUT (-80.6% MapComponentTick), cached Aether overlay HUD texture/strings (-41.3% Overlay OnGUI, -94.3% GC alloc), and zero-alloc CompTick/autocast/passive paths (-44.6% RWoM Self Time, -45.7% calls, -42.1% Gen0 GC). Also includes PRs #52-#55 (battle branding settings & targets), gizmo right-click fix (Incite Passion/autocast), GPU VFX batch, crystallizer 2-stage UI, manhunter targeting fix, and initiation messages."
     }
   ]
 }

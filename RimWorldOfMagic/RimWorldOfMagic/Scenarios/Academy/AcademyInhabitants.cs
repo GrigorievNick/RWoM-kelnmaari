@@ -135,6 +135,37 @@ namespace TorannMagic.Scenarios.Academy
     {
         private static Game trackedGame;
         private static readonly HashSet<Map> dormantMaps = new HashSet<Map>();
+        private static readonly object PatchLock = new object();
+        private static HarmonyLib.Harmony dynamicDormantHarmony;
+        private static bool dormantPatched;
+
+        private static void SyncDormantPatch(bool needed)
+        {
+            if (needed == dormantPatched) return;
+            lock (PatchLock)
+            {
+                if (needed == dormantPatched) return;
+                if (needed)
+                {
+                    var target = HarmonyLib.AccessTools.Method(typeof(Pawn), "Tick");
+                    var prefix = HarmonyLib.AccessTools.Method(typeof(AcademyDormantPawnTick), nameof(AcademyDormantPawnTick.Prefix));
+                    var info = target != null ? HarmonyLib.Harmony.GetPatchInfo(target) : null;
+                    if (info?.Prefixes != null)
+                    {
+                        for (int i = 0; i < info.Prefixes.Count; i++)
+                            if (info.Prefixes[i].PatchMethod == prefix) return;
+                    }
+                    dynamicDormantHarmony ??= new HarmonyLib.Harmony("rimworld.torann.tmagic.dynamic.academydormant");
+                    dynamicDormantHarmony.CreateClassProcessor(typeof(AcademyDormantPawnTick)).Patch();
+                    dormantPatched = true;
+                }
+                else if (dynamicDormantHarmony != null)
+                {
+                    dynamicDormantHarmony.UnpatchAll(dynamicDormantHarmony.Id);
+                    dormantPatched = false;
+                }
+            }
+        }
 
         private static void SyncGame()
         {
@@ -143,6 +174,7 @@ namespace TorannMagic.Scenarios.Academy
             {
                 trackedGame = current;
                 dormantMaps.Clear();
+                SyncDormantPatch(false);
             }
         }
 
@@ -154,6 +186,7 @@ namespace TorannMagic.Scenarios.Academy
                 && (record.Awakened == null || record.Awakened.Count < record.Pawns.Count);
             if (hasDormant) dormantMaps.Add(record.map);
             else dormantMaps.Remove(record.map);
+            SyncDormantPatch(dormantMaps.Count > 0);
         }
 
         internal static bool HasAnyDormant(Map map)

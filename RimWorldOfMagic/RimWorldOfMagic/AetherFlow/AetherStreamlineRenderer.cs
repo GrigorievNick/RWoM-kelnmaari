@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using TorannMagic.Visuals;
 using UnityEngine;
 using Verse;
 
@@ -66,22 +67,29 @@ namespace TorannMagic.AetherFlow
         private static Texture2D sharedRibbonTexStandard;
         private static Texture2D sharedRibbonTexColorblind;
 
-        private readonly List<Vector3> verts = new List<Vector3>(MaxParticles * (TrailNodes - 1) * 4);
-        private readonly List<Vector4> uvs4 = new List<Vector4>(MaxParticles * (TrailNodes - 1) * 4);
-        private readonly List<Color32> cols32 = new List<Color32>(MaxParticles * (TrailNodes - 1) * 4);
+        private const int MaxSegments = MaxParticles * (TrailNodes - 1);
+
+        private readonly List<TM_PosColorUvVertex> fallbackVerts = new List<TM_PosColorUvVertex>(MaxSegments * 4);
         private readonly Vector2[] ptsBuf = new Vector2[TrailNodes];
         private readonly Vector2[] normalsBuf = new Vector2[TrailNodes];
+        private readonly float[][] impChBuf = new float[8][];
 
-        private int builtTriQuadCount;
+        // Waylith-native indirect instancing buffers (ZERO mesh rebuild, ZERO VMA churn, ZERO GC alloc/frame)
+        private readonly Vector4[] segDataArr = new Vector4[MaxSegments * 3];
+        private ComputeBuffer segDataBuffer;
+        private Material instancedRibbonMat;
+        private readonly uint[] segArgs = { 6u, 0u, 0u, 0u, 0u };
+        private ComputeBuffer segArgsBuffer;
+        private int activeSegCount;
+        private Bounds segBounds;
+        private float segAltitudeY;
+        private bool builtForInstanced;
+
         private bool hasBuiltMesh;
         private AetherOverlaySubMode lastBuiltSubMode;
         private float lastBuiltCamSize = -1f;
         private int lastBuiltSolverStep = -1;
         private bool lastBuiltColorblind;
-        private Vector3[] vertArrCache;
-        private Vector4[] uvArrCache;
-        private Color32[] colArrCache;
-        private int[] triArrCache;
 
         private float lastRealtime = -1f;
         private float accum;
@@ -287,8 +295,17 @@ namespace TorannMagic.AetherFlow
             return slotTex;
         }
 
-        private void EnsureResources()
+        private void EnsureResources(bool useInstanced)
         {
+            if (useInstanced)
+            {
+                if (segDataBuffer == null)
+                    segDataBuffer = new ComputeBuffer(segDataArr.Length, 16);
+                if (segArgsBuffer == null)
+                    segArgsBuffer = new ComputeBuffer(5, sizeof(uint), ComputeBufferType.IndirectArguments);
+                return;
+            }
+
             if (ribbonMesh == null)
             {
                 ribbonMesh = new Mesh { name = "TM_AetherStreamlinesMesh" };
@@ -319,7 +336,9 @@ namespace TorannMagic.AetherFlow
             var solver = comp?.Solver;
             if (solver == null) return;
 
-            EnsureResources();
+            bool useInstanced = TM_WaylithShaderEngine.UseGpuShaders
+                && TM_WaylithShaderEngine.GetAetherStreamInstancedMaterial(GetOrBuildRibbonTexture()) != null;
+            EnsureResources(useInstanced);
             CellRect clamped = viewRect;
             clamped.minX = Mathf.Clamp(clamped.minX - 3, 0, width - 1);
             clamped.maxX = Mathf.Clamp(clamped.maxX + 3, 0, width - 1);
@@ -363,14 +382,15 @@ namespace TorannMagic.AetherFlow
             bool cbNow = TMAetherImpurityRegistry.UseColorblindPalette;
             bool needRebuild = !hasBuiltMesh
                 || stepped
+                || useInstanced != builtForInstanced
                 || subNow != lastBuiltSubMode
                 || cbNow != lastBuiltColorblind
-                || solver.CompletedSteps != lastBuiltSolverStep
                 || Mathf.Abs(camSizeNow - lastBuiltCamSize) > 0.25f;
 
             if (needRebuild)
             {
-                BuildMesh(comp.map, solver, targetCount, camSizeNow, subNow);
+                BuildMesh(comp.map, solver, targetCount, camSizeNow, subNow, useInstanced);
+                builtForInstanced = useInstanced;
                 lastBuiltSubMode = subNow;
                 lastBuiltCamSize = camSizeNow;
                 lastBuiltSolverStep = solver.CompletedSteps;
@@ -378,7 +398,7 @@ namespace TorannMagic.AetherFlow
                 hasBuiltMesh = true;
             }
 
-            DrawCachedMesh();
+            DrawCachedMesh(useInstanced);
         }
 
         private static Vector2 FollowNodeAtArcSpacing(Vector2 leader, Vector2 follower, float spacing)
@@ -517,6 +537,22 @@ namespace TorannMagic.AetherFlow
             return cur;
         }
 
+        private const int SinLutSize = 1024;
+        private const int SinLutMask = SinLutSize - 1;
+        private const float RadToLutIndex = SinLutSize / (2f * Mathf.PI);
+        private static readonly float[] SinLut = BuildSinLut();
+
+        private static float[] BuildSinLut()
+        {
+            var lut = new float[SinLutSize];
+            for (int i = 0; i < SinLutSize; i++)
+                lut[i] = Mathf.Sin((i / (float)SinLutSize) * (2f * Mathf.PI));
+            return lut;
+        }
+
+        internal static float FastSin(float rad) => SinLut[((int)(rad * RadToLutIndex)) & SinLutMask];
+        internal static float FastCos(float rad) => SinLut[((int)(rad * RadToLutIndex) + (SinLutSize >> 2)) & SinLutMask];
+
         private Vector2 SampleEffectiveVelocity(Vector2 pos, float[] vxArr, float[] vzArr, float[] rhoArr)
         {
             Vector2 v = SampleBilinearVelocity(pos, vxArr, vzArr);
@@ -528,23 +564,69 @@ namespace TorannMagic.AetherFlow
             float rho = rhoArr[iz * width + ix];
             if (rho < 0.10f) return v;
 
-            float angle = Mathf.Sin(pos.x * 0.34f) * 1.5f + Mathf.Cos(pos.y * 0.34f) * 1.5f;
-            Vector2 swirl = new Vector2(Mathf.Cos(angle), Mathf.Sin(angle)) * (0.055f * Mathf.Clamp(rho, 0.35f, 1.6f));
-            return v + swirl;
+            float angle = FastSin(pos.x * 0.34f) * 1.5f + FastCos(pos.y * 0.34f) * 1.5f;
+            float scale = 0.055f * (rho < 0.35f ? 0.35f : (rho > 1.6f ? 1.6f : rho));
+            return new Vector2(v.x + FastCos(angle) * scale, v.y + FastSin(angle) * scale);
         }
 
-        private void BuildMesh(Map map, ViscousAetherSolver solver, int count, float camSize, AetherOverlaySubMode subMode)
+        private static int EvaluateLocalStreamBandFast(
+            float density,
+            int domImp,
+            float impStr,
+            bool hasDuctOrPipe,
+            AetherOverlaySubMode subMode)
         {
-            verts.Clear();
-            uvs4.Clear();
-            cols32.Clear();
+            if (subMode == AetherOverlaySubMode.Impurities)
+            {
+                if (domImp < 0 || impStr < 0.025f) return -1;
+                return MapImpuritySlotToBand(domImp);
+            }
+
+            if (hasDuctOrPipe)
+            {
+                if (domImp >= 0 && impStr >= 0.07f)
+                    return MapImpuritySlotToBand(domImp);
+                return BandDuctAmber;
+            }
+
+            if (domImp >= 0 && impStr >= 0.075f)
+                return MapImpuritySlotToBand(domImp);
+
+            if (density >= 1.58f) return BandSurgeSolarGold;
+            if (density >= 1.18f) return BandLeylineViolet;
+            if (density < 0.45f) return BandVacuumIndigo;
+            if (density < 0.80f) return BandLowSapphire;
+            return BandPureCyan;
+        }
+
+        private void BuildMesh(Map map, ViscousAetherSolver solver, int count, float camSize, AetherOverlaySubMode subMode, bool useInstanced)
+        {
+            fallbackVerts.Clear();
+            activeSegCount = 0;
 
             float y = AltitudeLayer.MetaOverlays.AltitudeFor() + 0.05f;
+            segAltitudeY = y;
             float baseHalfWidth = Mathf.Clamp(0.098f * Mathf.Sqrt(camSize / 14f), 0.072f, 0.185f);
 
             FogGrid fog = map?.fogGrid;
             Vector2[] pts = ptsBuf;
             Vector2[] normals = normalsBuf;
+
+            // Fast direct array reads (eliminates ~3,500 LocalAetherCellSample struct copies per step)
+            float[] rhoArr = solver.ReadDensity;
+            float[] vxArr = solver.ReadVelX;
+            float[] vzArr = solver.ReadVelZ;
+            byte[] ductArr = solver.DuctMask;
+            byte[] pipeArr = solver.PipeConduitMask;
+            int activeCh = System.Math.Min(System.Math.Min(TMAetherImpurityRegistry.ChannelCount, solver.AllocatedChannelCount), impChBuf.Length);
+            for (int c = 0; c < activeCh; c++)
+                impChBuf[c] = solver.ReadImpurity(c);
+
+            float minX = float.PositiveInfinity;
+            float minZ = float.PositiveInfinity;
+            float maxX = float.NegativeInfinity;
+            float maxZ = float.NegativeInfinity;
+            const float invSegs = 1f / (TrailNodes - 1);
 
             for (int i = 0; i < count; i++)
             {
@@ -558,11 +640,13 @@ namespace TorannMagic.AetherFlow
                 if ((p.Head - p.P6).sqrMagnitude < 0.08f) continue;
 
                 float life01 = Mathf.Clamp01(p.Age / Mathf.Max(0.1f, p.MaxAge));
-                float fade = Mathf.Sin(life01 * Mathf.PI);
+                float fade = FastSin(life01 * Mathf.PI);
                 if (fade <= 0.08f) continue;
 
-                LocalAetherCellSample headSample = solver.SampleIndex(hIdx);
-                float speedBoost = Mathf.Lerp(0.88f, 1.28f, Mathf.Clamp01(headSample.Speed * 2.5f));
+                float hvx = vxArr[hIdx];
+                float hvz = vzArr[hIdx];
+                float headSpeed = Mathf.Sqrt(hvx * hvx + hvz * hvz);
+                float speedBoost = Mathf.Lerp(0.88f, 1.28f, Mathf.Clamp01(headSpeed * 2.5f));
                 float hwBase = baseHalfWidth * Mathf.Lerp(0.58f, 1.08f, fade) * speedBoost;
 
                 pts[0] = p.P6;
@@ -587,133 +671,126 @@ namespace TorannMagic.AetherFlow
                     normals[n] = new Vector2(-tangent.y, tangent.x) * hw;
                 }
 
-                // Per-segment color band sampling: each segment reflects the exact local mana density & impurity at that point!
                 byte phaseByte = (byte)((i * 37) & 255);
+                float phase01 = phaseByte / 255f;
                 byte fadeByte = (byte)Mathf.Clamp(Mathf.RoundToInt(fade * 255f), 0, 255);
                 Color32 c0 = new Color32(255, 0, phaseByte, fadeByte);
                 Color32 c1 = new Color32(255, 255, phaseByte, fadeByte);
 
                 for (int n = 0; n < TrailNodes - 1; n++)
                 {
+                    if (activeSegCount >= MaxSegments) break;
+
                     Vector2 mid = (pts[n] + pts[n + 1]) * 0.5f;
                     int mx = Mathf.Clamp((int)mid.x, 0, width - 1);
                     int mz = Mathf.Clamp((int)mid.y, 0, height - 1);
                     int mIdx = mz * width + mx;
                     if (fog != null && fog.IsFogged(mIdx)) continue;
 
-                    LocalAetherCellSample segSample = solver.SampleIndex(mIdx);
-                    int band = EvaluateLocalStreamBand(segSample, subMode);
+                    int domImp = -1;
+                    float impStr = 0.02f;
+                    for (int c = 0; c < activeCh; c++)
+                    {
+                        float[] ch = impChBuf[c];
+                        if (ch == null) continue;
+                        float v = ch[mIdx];
+                        if (v > impStr) { impStr = v; domImp = c; }
+                    }
+                    bool hasDuctOrPipe = ductArr[mIdx] != 0 || pipeArr[mIdx] != 0;
+                    int band = EvaluateLocalStreamBandFast(rhoArr[mIdx], domImp, impStr, hasDuctOrPipe, subMode);
                     if (band < 0) continue;
 
-                    GetBandVRange(band, out float v0Uv, out float v1Uv);
-                    float u0 = n / (float)(TrailNodes - 1);
-                    float u1 = (n + 1) / (float)(TrailNodes - 1);
+                    float p0x = pts[n].x, p0z = pts[n].y;
+                    float p1x = pts[n + 1].x, p1z = pts[n + 1].y;
+                    if (p0x < minX) minX = p0x; if (p0x > maxX) maxX = p0x;
+                    if (p1x < minX) minX = p1x; if (p1x > maxX) maxX = p1x;
+                    if (p0z < minZ) minZ = p0z; if (p0z > maxZ) maxZ = p0z;
+                    if (p1z < minZ) minZ = p1z; if (p1z > maxZ) maxZ = p1z;
 
-                    verts.Add(new Vector3(pts[n].x - normals[n].x, y, pts[n].y - normals[n].y));
-                    verts.Add(new Vector3(pts[n].x + normals[n].x, y, pts[n].y + normals[n].y));
-                    verts.Add(new Vector3(pts[n + 1].x - normals[n + 1].x, y, pts[n + 1].y - normals[n + 1].y));
-                    verts.Add(new Vector3(pts[n + 1].x + normals[n + 1].x, y, pts[n + 1].y + normals[n + 1].y));
-
-                    uvs4.Add(new Vector4(u0, v0Uv, 0f, 0f));
-                    uvs4.Add(new Vector4(u0, v1Uv, 0f, 0f));
-                    uvs4.Add(new Vector4(u1, v0Uv, 0f, 0f));
-                    uvs4.Add(new Vector4(u1, v1Uv, 0f, 0f));
-
-                    cols32.Add(c0);
-                    cols32.Add(c1);
-                    cols32.Add(c0);
-                    cols32.Add(c1);
+                    float u0 = n * invSegs;
+                    if (useInstanced)
+                    {
+                        int dst = activeSegCount * 3;
+                        segDataArr[dst] = new Vector4(p0x, p0z, p1x, p1z);
+                        segDataArr[dst + 1] = new Vector4(normals[n].x, normals[n].y, normals[n + 1].x, normals[n + 1].y);
+                        segDataArr[dst + 2] = new Vector4(u0, band, phase01, fade);
+                    }
+                    else
+                    {
+                        GetBandVRange(band, out float v0Uv, out float v1Uv);
+                        float u1 = (n + 1) * invSegs;
+                        fallbackVerts.Add(new TM_PosColorUvVertex(new Vector3(p0x - normals[n].x, y, p0z - normals[n].y), c0, new Vector2(u0, v0Uv)));
+                        fallbackVerts.Add(new TM_PosColorUvVertex(new Vector3(p0x + normals[n].x, y, p0z + normals[n].y), c1, new Vector2(u0, v1Uv)));
+                        fallbackVerts.Add(new TM_PosColorUvVertex(new Vector3(p1x + normals[n + 1].x, y, p1z + normals[n + 1].y), c1, new Vector2(u1, v1Uv)));
+                        fallbackVerts.Add(new TM_PosColorUvVertex(new Vector3(p1x - normals[n + 1].x, y, p1z - normals[n + 1].y), c0, new Vector2(u1, v0Uv)));
+                    }
+                    activeSegCount++;
                 }
             }
 
-            int activeVerts = verts.Count;
-            if (activeVerts == 0)
+            if (activeSegCount == 0)
             {
-                if (builtTriQuadCount > 0)
-                {
-                    builtTriQuadCount = 0;
+                if (!useInstanced && ribbonMesh != null)
                     ribbonMesh.Clear();
-                }
                 return;
             }
 
-            // Pad to cached fixed high-water mark so index buffer (SetTriangles) is uploaded ONCE instead of every frame.
-            int activeQuads = activeVerts >> 2;
-            int targetQuads = builtTriQuadCount;
-            if (activeQuads > targetQuads)
+            segBounds = new Bounds(
+                new Vector3((minX + maxX) * 0.5f, y, (minZ + maxZ) * 0.5f),
+                new Vector3(Mathf.Max(2f, maxX - minX + 2f), 1f, Mathf.Max(2f, maxZ - minZ + 2f)));
+
+            if (useInstanced)
             {
-                // Grow in coarse buckets (512 quads) to minimize SetTriangles rebuilds while zooming.
-                targetQuads = ((activeQuads + 511) & ~511);
-            }
-            else if (targetQuads > activeQuads + 1024)
-            {
-                targetQuads = ((activeQuads + 511) & ~511);
+                // Always upload the full fixed-size buffer so Waylith Material.SetStorageBuffer reuses
+                // its byte[] in place instead of reallocating bytes.ToArray() whenever activeSegCount varies.
+                segDataBuffer.SetData(segDataArr);
+                segArgs[0] = 6u;
+                segArgs[1] = (uint)activeSegCount;
+                segArgs[2] = 0u;
+                segArgs[3] = 0u;
+                segArgs[4] = 0u;
+                segArgsBuffer.SetData(segArgs);
+                return;
             }
 
-            int targetVerts = targetQuads << 2;
-            bool triDirty = targetQuads != builtTriQuadCount;
-            if (targetVerts > activeVerts)
-            {
-                int pad = targetVerts - activeVerts;
-                for (int k = 0; k < pad; k++)
-                {
-                    verts.Add(default);
-                    uvs4.Add(default);
-                    cols32.Add(default);
-                }
-            }
-
-            if (vertArrCache == null || vertArrCache.Length != targetVerts)
-            {
-                vertArrCache = new Vector3[targetVerts];
-                uvArrCache = new Vector4[targetVerts];
-                colArrCache = new Color32[targetVerts];
-            }
-            verts.CopyTo(0, vertArrCache, 0, targetVerts);
-            uvs4.CopyTo(0, uvArrCache, 0, targetVerts);
-            cols32.CopyTo(0, colArrCache, 0, targetVerts);
-
-            ribbonMesh.SetVertices(vertArrCache);
-            ribbonMesh.SetUVs(0, uvArrCache);
-            ribbonMesh.SetColors(colArrCache);
-
-            if (triDirty)
-            {
-                builtTriQuadCount = targetQuads;
-                int triCount = targetQuads * 6;
-                if (triArrCache == null || triArrCache.Length != triCount)
-                {
-                    triArrCache = new int[triCount];
-                    for (int q = 0; q < targetQuads; q++)
-                    {
-                        int vIdx = q << 2;
-                        int tIdx = q * 6;
-                        // Single-sided +Y facing winding for flat top-down map camera
-                        triArrCache[tIdx] = vIdx;
-                        triArrCache[tIdx + 1] = vIdx + 1;
-                        triArrCache[tIdx + 2] = vIdx + 2;
-                        triArrCache[tIdx + 3] = vIdx + 1;
-                        triArrCache[tIdx + 4] = vIdx + 3;
-                        triArrCache[tIdx + 5] = vIdx + 2;
-                    }
-                }
-                ribbonMesh.SetTriangles(triArrCache, 0, calculateBounds: true);
-            }
+            TM_DynamicMeshWriter.ApplyPosColorUvQuads(ribbonMesh, fallbackVerts, activeSegCount, segBounds);
         }
 
-        private void DrawCachedMesh()
+        private void DrawCachedMesh(bool useInstanced)
         {
-            if (builtTriQuadCount <= 0 || ribbonMesh == null) return;
+            if (activeSegCount <= 0) return;
 
-            if (Visuals.TM_WaylithShaderEngine.UseGpuShaders)
+            if (useInstanced)
             {
-                Material gpuMat = Visuals.TM_WaylithShaderEngine.GetAetherStreamMaterial(GetOrBuildRibbonTexture(), worldLayer: false);
+                Texture2D ribbonTex = GetOrBuildRibbonTexture();
+                if (instancedRibbonMat == null)
+                    instancedRibbonMat = TM_WaylithShaderEngine.CreateAetherStreamInstancedMaterial(ribbonTex);
+                else if (ribbonTex != null && instancedRibbonMat.GetTexture("_RibbonTex") != ribbonTex)
+                    instancedRibbonMat.SetTexture("_RibbonTex", ribbonTex);
+
+                if (instancedRibbonMat != null && segDataBuffer != null && segArgsBuffer != null)
+                {
+                    // Bind via Material.SetBuffer (not MaterialPropertyBlock) so Waylith caches it in PersistentBufferCache VRAM.
+                    instancedRibbonMat.SetBuffer(TM_WaylithShaderEngine.PropStreamSegs, segDataBuffer);
+                    var block = TM_WaylithShaderEngine.SharedBlock;
+                    block.Clear();
+                    block.SetVector(TM_WaylithShaderEngine.PropStreamParams,
+                        new Vector4(Time.realtimeSinceStartup, TM_WaylithShaderEngine.TierShaderValue, 0.94f, segAltitudeY));
+                    Graphics.DrawMeshInstancedIndirect(TM_WaylithShaderEngine.UnitUvQuad, 0, instancedRibbonMat, segBounds, segArgsBuffer, 0, block);
+                    return;
+                }
+            }
+
+            if (ribbonMesh == null) return;
+            if (TM_WaylithShaderEngine.UseGpuShaders)
+            {
+                Material gpuMat = TM_WaylithShaderEngine.GetAetherStreamMaterial(GetOrBuildRibbonTexture(), worldLayer: false);
                 if (gpuMat != null)
                 {
-                    var block = Visuals.TM_WaylithShaderEngine.SharedBlock;
+                    var block = TM_WaylithShaderEngine.SharedBlock;
                     block.Clear();
-                    block.SetVector(Visuals.TM_WaylithShaderEngine.PropStreamParams,
-                        new Vector4(Time.realtimeSinceStartup, Visuals.TM_WaylithShaderEngine.TierShaderValue, 0.94f, 0f));
+                    block.SetVector(TM_WaylithShaderEngine.PropStreamParams,
+                        new Vector4(Time.realtimeSinceStartup, TM_WaylithShaderEngine.TierShaderValue, 0.94f, 0f));
                     Graphics.DrawMesh(ribbonMesh, Matrix4x4.identity, gpuMat, 0, null, 0, block);
                     return;
                 }

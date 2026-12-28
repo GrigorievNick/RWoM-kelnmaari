@@ -1023,6 +1023,79 @@ namespace TorannMagic.AetherFlow
             }
         }
 
+        private static Texture2D cachedLegendBarTex;
+        private static bool cachedLegendBarColorblind;
+        private static LoadedLanguage cachedHudLang;
+        private static int cachedHudMapId = -1;
+        private static int cachedHudTick = -1;
+        private static string cachedHudHeaderText = "";
+        private static string cachedHudSubFlow = "";
+        private static string cachedHudSubImp = "";
+        private static string cachedHudSubDucts = "";
+        private static string cachedHudHideFlow = "";
+        private static string cachedHudLegendVacuum = "";
+        private static string cachedHudLegendNormal = "";
+        private static string cachedHudLegendSurge = "";
+
+        private static Texture2D GetOrBuildLegendBarTexture()
+        {
+            bool cb = TMAetherImpurityRegistry.UseColorblindPalette;
+            if (cachedLegendBarTex != null && cachedLegendBarColorblind == cb)
+                return cachedLegendBarTex;
+            if (cachedLegendBarTex != null)
+                UnityEngine.Object.Destroy(cachedLegendBarTex);
+            const int stops = 24;
+            var tex = new Texture2D(stops, 1, TextureFormat.RGBA32, mipChain: false)
+            {
+                name = "TM_AetherLegendBar",
+                wrapMode = TextureWrapMode.Clamp,
+                filterMode = FilterMode.Bilinear
+            };
+            var px = new Color32[stops];
+            for (int i = 0; i < stops; i++)
+            {
+                float rho = (i / (float)(stops - 1)) * 2.35f;
+                px[i] = AetherOverlayDrawer.EvaluateDensityColor(rho);
+            }
+            tex.SetPixels32(px);
+            tex.Apply(updateMipmaps: false, makeNoLongerReadable: true);
+            cachedLegendBarTex = tex;
+            cachedLegendBarColorblind = cb;
+            return tex;
+        }
+
+        private static void EnsureHudStringsCached(Map map)
+        {
+            LoadedLanguage lang = LanguageDatabase.activeLanguage;
+            int tickNow = Find.TickManager?.TicksGame ?? 0;
+            int mapId = map != null ? map.uniqueID : -1;
+            bool langChanged = !ReferenceEquals(lang, cachedHudLang);
+            if (langChanged)
+            {
+                cachedHudLang = lang;
+                cachedHudSubFlow = "TM_AetherSubMode_Flow".TranslateSimple();
+                cachedHudSubImp = "TM_AetherSubMode_Impurities".TranslateSimple();
+                cachedHudSubDucts = "TM_AetherSubMode_Ducts".TranslateSimple();
+                cachedHudHideFlow = "TM_AetherBuild_HideFlow".TranslateSimple();
+                cachedHudLegendVacuum = "TM_AetherLegend_Vacuum".TranslateSimple();
+                cachedHudLegendNormal = "TM_AetherLegend_Normal".TranslateSimple();
+                cachedHudLegendSurge = "TM_AetherLegend_Surge".TranslateSimple();
+            }
+            if (langChanged || mapId != cachedHudMapId || tickNow < cachedHudTick || (tickNow - cachedHudTick) >= 30)
+            {
+                cachedHudMapId = mapId;
+                cachedHudTick = tickNow;
+                PlanetTile hudTile = Compatibility.TrueLevelsCompat.ResolveColonyGroundTile(map, out _);
+                WorldAetherSample ws = WorldComponent_AetherCurrents.Current != null && hudTile.Valid
+                    ? WorldComponent_AetherCurrents.Current.SampleTile(hudTile, 0)
+                    : new WorldAetherSample { EffectiveDensity = 1f, BaseLeylineStrength = 0.65f };
+                string tileTag = ws.IsConfluence
+                    ? "TM_AetherTile_Confluence".TranslateSimple()
+                    : (ws.IsDeadZone ? "TM_AetherTile_DeadZone".TranslateSimple() : "TM_AetherTile_Standard".TranslateSimple());
+                cachedHudHeaderText = "TM_AetherOverlay_Header".Translate(tileTag, Mathf.RoundToInt(ws.EffectiveDensity * 100f));
+            }
+        }
+
         private static void DrawLocalLegendAndSubModeCard(Map map, MapComponent_AetherFlow comp, bool isPlacing)
         {
             const float w = 328f;
@@ -1037,20 +1110,12 @@ namespace TorannMagic.AetherFlow
 
             Text.Font = GameFont.Tiny;
             Text.Anchor = TextAnchor.MiddleLeft;
-            PlanetTile hudTile = Compatibility.TrueLevelsCompat.ResolveColonyGroundTile(map, out _);
-            WorldAetherSample ws = WorldComponent_AetherCurrents.Current != null && hudTile.Valid
-                ? WorldComponent_AetherCurrents.Current.SampleTile(hudTile, 0)
-                : new WorldAetherSample { EffectiveDensity = 1f, BaseLeylineStrength = 0.65f };
-
-            string tileTag = ws.IsConfluence
-                ? "TM_AetherTile_Confluence".TranslateSimple()
-                : (ws.IsDeadZone ? "TM_AetherTile_DeadZone".TranslateSimple() : "TM_AetherTile_Standard".TranslateSimple());
+            EnsureHudStringsCached(map);
 
             float rightBtnsW = isPlacing ? 114f : 38f;
             float headerW = inner.width - rightBtnsW - 4f;
             GUI.color = new Color(0.82f, 0.92f, 1.00f);
-            Widgets.Label(new Rect(inner.x, inner.y, headerW, 18f),
-                "TM_AetherOverlay_Header".Translate(tileTag, Mathf.RoundToInt(ws.EffectiveDensity * 100f)));
+            Widgets.Label(new Rect(inner.x, inner.y, headerW, 18f), cachedHudHeaderText);
             GUI.color = Color.white;
 
             Rect cbRect = new Rect(inner.xMax - 36f, inner.y - 1f, 36f, 19f);
@@ -1062,7 +1127,7 @@ namespace TorannMagic.AetherFlow
                 Widgets.DrawBoxSolidWithOutline(hideBtn, new Color(0.16f, 0.22f, 0.28f, 0.92f), new Color(0.48f, 0.80f, 0.95f, 0.85f));
                 Text.Anchor = TextAnchor.MiddleCenter;
                 GUI.color = new Color(0.90f, 0.98f, 1.00f);
-                Widgets.Label(hideBtn, "TM_AetherBuild_HideFlow".TranslateSimple());
+                Widgets.Label(hideBtn, cachedHudHideFlow);
                 GUI.color = Color.white;
                 Text.Anchor = TextAnchor.MiddleLeft;
                 if (Widgets.ButtonInvisible(hideBtn))
@@ -1074,29 +1139,22 @@ namespace TorannMagic.AetherFlow
             // 3 Sub-mode pills: [Flow & Density] [Impurities] [Ducts & Shielding]
             float btnW = (inner.width - 8f) / 3f;
             float btnY = inner.y + 22f;
-            DrawSubModeButton(new Rect(inner.x, btnY, btnW, 24f), AetherOverlaySubMode.FlowAndDensity, "TM_AetherSubMode_Flow".TranslateSimple());
-            DrawSubModeButton(new Rect(inner.x + btnW + 4f, btnY, btnW, 24f), AetherOverlaySubMode.Impurities, "TM_AetherSubMode_Impurities".TranslateSimple());
-            DrawSubModeButton(new Rect(inner.x + (btnW + 4f) * 2f, btnY, btnW, 24f), AetherOverlaySubMode.PermeabilityAndDucts, "TM_AetherSubMode_Ducts".TranslateSimple());
+            DrawSubModeButton(new Rect(inner.x, btnY, btnW, 24f), AetherOverlaySubMode.FlowAndDensity, cachedHudSubFlow);
+            DrawSubModeButton(new Rect(inner.x + btnW + 4f, btnY, btnW, 24f), AetherOverlaySubMode.Impurities, cachedHudSubImp);
+            DrawSubModeButton(new Rect(inner.x + (btnW + 4f) * 2f, btnY, btnW, 24f), AetherOverlaySubMode.PermeabilityAndDucts, cachedHudSubDucts);
 
-            // 5-stop color legend bar
+            // Gradient color legend bar (1 draw call via cached 24x1 texture)
             float barY = btnY + 30f;
-            const int stops = 24;
-            float segW = inner.width / stops;
-            for (int i = 0; i < stops; i++)
-            {
-                float rho = (i / (float)(stops - 1)) * 2.35f;
-                Color c = AetherOverlayDrawer.EvaluateDensityColor(rho);
-                Widgets.DrawBoxSolid(new Rect(inner.x + i * segW, barY, segW + 1f, 9f), c);
-            }
+            GUI.DrawTexture(new Rect(inner.x, barY, inner.width, 9f), GetOrBuildLegendBarTexture(), ScaleMode.StretchToFill);
 
             Text.Font = GameFont.Tiny;
             GUI.color = new Color(0.80f, 0.84f, 0.90f);
             Text.Anchor = TextAnchor.UpperLeft;
-            Widgets.Label(new Rect(inner.x, barY + 11f, 100f, 18f), "TM_AetherLegend_Vacuum".TranslateSimple());
+            Widgets.Label(new Rect(inner.x, barY + 11f, 100f, 18f), cachedHudLegendVacuum);
             Text.Anchor = TextAnchor.UpperCenter;
-            Widgets.Label(new Rect(inner.x + inner.width * 0.5f - 55f, barY + 11f, 110f, 18f), "TM_AetherLegend_Normal".TranslateSimple());
+            Widgets.Label(new Rect(inner.x + inner.width * 0.5f - 55f, barY + 11f, 110f, 18f), cachedHudLegendNormal);
             Text.Anchor = TextAnchor.UpperRight;
-            Widgets.Label(new Rect(inner.xMax - 110f, barY + 11f, 110f, 18f), "TM_AetherLegend_Surge".TranslateSimple());
+            Widgets.Label(new Rect(inner.xMax - 110f, barY + 11f, 110f, 18f), cachedHudLegendSurge);
 
             GUI.color = Color.white;
             Text.Font = prevFont;
@@ -1123,52 +1181,84 @@ namespace TorannMagic.AetherFlow
             }
         }
 
+        private static LoadedLanguage cachedHoverLang;
+        private static int cachedHoverPct = -1;
+        private static int cachedHoverSpeedQ = -1;
+        private static string cachedHoverDir;
+        private static int cachedHoverPermFlag = -1;
+        private static int cachedHoverImpSlot = -99;
+        private static int cachedHoverImpPct = -1;
+        private static int cachedHoverStructFlag = -1;
+        private static string cachedHoverLine1;
+        private static string cachedHoverLine2;
+        private static float cachedHoverBoxW;
+        private static float cachedHoverBoxH;
+
         private static void DrawHoveredCellReadout(IntVec3 cell, LocalAetherCellSample s)
         {
             Vector2 mouse = Event.current.mousePosition;
             int pct = Mathf.RoundToInt(s.Density * 100f);
             float stepsPerSec = 60f / MapComponent_AetherFlow.FluidStepIntervalTicks;
             float cellsPerSec = s.Speed * stepsPerSec;
+            int speedQ = Mathf.RoundToInt(cellsPerSec * 100f);
             string dir = FormatCompassDirection(s.VelocityX, s.VelocityZ);
+            int permFlag = (s.Permeability <= 0.001f && !s.HasDuct) ? 1 : 0;
 
-            string line1;
-            if (s.Permeability <= 0.001f && !s.HasDuct)
-                line1 = "TM_AetherCursor_SealedBarrier".TranslateSimple();
-            else if (pct <= 8)
-                line1 = "TM_AetherCursor_Vacuum".Translate(pct);
-            else
-                line1 = "TM_AetherCursor_DensityFlow".Translate(pct, cellsPerSec.ToString("F2"), dir);
-
-            string line2 = null;
             int domSlot = s.DominantImpurity(out float impStr);
-            if (domSlot >= 0 && impStr >= 0.03f)
-            {
-                string impName = TMAetherImpurityRegistry.GetSlot(domSlot)?.LabelCap ?? "Miasma";
-                line2 = "TM_AetherCursor_Impurity".Translate(impName, Mathf.RoundToInt(impStr * 100f))
-                    + " [" + FormatImpurityNatureTag(domSlot) + "]";
-            }
-            else if (s.HasDuct)
-            {
-                line2 = "TM_AetherCursor_DuctActive".TranslateSimple();
-            }
-            else if (s.FilterGrateLevel >= 2)
-            {
-                line2 = "TM_AetherCursor_FilterWall".TranslateSimple();
-            }
-            else if (s.HasFilterGrate)
-            {
-                line2 = "TM_AetherCursor_FilterGrate".TranslateSimple();
-            }
+            int impKey = (domSlot >= 0 && impStr >= 0.03f) ? domSlot : -1;
+            int impPct = impKey >= 0 ? Mathf.RoundToInt(impStr * 100f) : 0;
+            int structFlag = s.HasDuct ? 1 : (s.FilterGrateLevel >= 2 ? 2 : (s.HasFilterGrate ? 3 : 0));
 
             GameFont prevFont = Text.Font;
             TextAnchor prevAnchor = Text.Anchor;
             Text.Font = GameFont.Tiny;
             Text.Anchor = TextAnchor.MiddleLeft;
 
-            float w1 = Text.CalcSize(line1).x;
-            float w2 = line2 != null ? Text.CalcSize(line2).x : 0f;
-            float boxW = Mathf.Max(w1, w2) + 18f;
-            float boxH = line2 != null ? 40f : 24f;
+            LoadedLanguage lang = LanguageDatabase.activeLanguage;
+            if (!ReferenceEquals(lang, cachedHoverLang)
+                || pct != cachedHoverPct
+                || speedQ != cachedHoverSpeedQ
+                || !string.Equals(dir, cachedHoverDir, StringComparison.Ordinal)
+                || permFlag != cachedHoverPermFlag
+                || impKey != cachedHoverImpSlot
+                || impPct != cachedHoverImpPct
+                || structFlag != cachedHoverStructFlag)
+            {
+                cachedHoverLang = lang;
+                cachedHoverPct = pct;
+                cachedHoverSpeedQ = speedQ;
+                cachedHoverDir = dir;
+                cachedHoverPermFlag = permFlag;
+                cachedHoverImpSlot = impKey;
+                cachedHoverImpPct = impPct;
+                cachedHoverStructFlag = structFlag;
+
+                if (permFlag == 1)
+                    cachedHoverLine1 = "TM_AetherCursor_SealedBarrier".TranslateSimple();
+                else if (pct <= 8)
+                    cachedHoverLine1 = "TM_AetherCursor_Vacuum".Translate(pct);
+                else
+                    cachedHoverLine1 = "TM_AetherCursor_DensityFlow".Translate(pct, (speedQ * 0.01f).ToString("F2"), dir);
+
+                if (impKey >= 0)
+                {
+                    string impName = TMAetherImpurityRegistry.GetSlot(impKey)?.LabelCap ?? "Miasma";
+                    cachedHoverLine2 = "TM_AetherCursor_Impurity".Translate(impName, impPct)
+                        + " [" + FormatImpurityNatureTag(impKey) + "]";
+                }
+                else if (structFlag == 1) cachedHoverLine2 = "TM_AetherCursor_DuctActive".TranslateSimple();
+                else if (structFlag == 2) cachedHoverLine2 = "TM_AetherCursor_FilterWall".TranslateSimple();
+                else if (structFlag == 3) cachedHoverLine2 = "TM_AetherCursor_FilterGrate".TranslateSimple();
+                else cachedHoverLine2 = null;
+
+                float w1 = Text.CalcSize(cachedHoverLine1).x;
+                float w2 = cachedHoverLine2 != null ? Text.CalcSize(cachedHoverLine2).x : 0f;
+                cachedHoverBoxW = Mathf.Max(w1, w2) + 18f;
+                cachedHoverBoxH = cachedHoverLine2 != null ? 40f : 24f;
+            }
+
+            float boxW = cachedHoverBoxW;
+            float boxH = cachedHoverBoxH;
 
             float bx = Mathf.Min(mouse.x + 18f, UI.screenWidth - boxW - 8f);
             float by = Mathf.Max(8f, mouse.y - boxH - 8f);
@@ -1176,14 +1266,14 @@ namespace TorannMagic.AetherFlow
 
             Widgets.DrawBoxSolidWithOutline(box, new Color(0.07f, 0.10f, 0.14f, 0.90f), new Color(0.42f, 0.78f, 0.92f, 0.75f));
             GUI.color = Color.Lerp(AetherOverlayDrawer.EvaluateDensityColor(s.Density), Color.white, 0.45f);
-            Widgets.Label(new Rect(box.x + 8f, box.y + 3f, box.width - 14f, 18f), line1);
+            Widgets.Label(new Rect(box.x + 8f, box.y + 3f, box.width - 14f, 18f), cachedHoverLine1);
 
-            if (line2 != null)
+            if (cachedHoverLine2 != null)
             {
                 GUI.color = domSlot >= 0
                     ? TMAetherImpurityRegistry.GetEffectiveStreamlineColor(domSlot)
                     : new Color(0.96f, 0.82f, 0.38f);
-                Widgets.Label(new Rect(box.x + 8f, box.y + 20f, box.width - 14f, 18f), line2);
+                Widgets.Label(new Rect(box.x + 8f, box.y + 20f, box.width - 14f, 18f), cachedHoverLine2);
             }
 
             GUI.color = Color.white;
@@ -1575,6 +1665,8 @@ namespace TorannMagic.AetherFlow
         private static KeyBindingDef cachedToggleKey;
         private static KeyBindingDef cachedCycleKey;
         private static bool keysResolved;
+        private static int lastEnsuredPawnId = -1;
+        private static int lastEnsuredTick = -1;
 
         public static void Postfix()
         {
@@ -1583,11 +1675,19 @@ namespace TorannMagic.AetherFlow
                 MapComponent_AetherFlow.ShowManaFlowOverlay = false;
                 return;
             }
-            if (Find.CurrentMap == null || WorldRendererUtility.CurrentWorldRenderMode == WorldRenderMode.Planet) return;
+            Map currentMap = Find.CurrentMap;
+            if (currentMap == null || WorldRendererUtility.CurrentWorldRenderMode == WorldRenderMode.Planet) return;
 
-            if (Find.Selector?.SingleSelectedThing is Pawn selectedPawn)
+            if (Event.current?.type == EventType.Repaint && Find.Selector?.SingleSelectedThing is Pawn selectedPawn)
             {
-                AmbientAetherInfluenceUtility.EnsureOnPawn(selectedPawn);
+                int tickNow = Find.TickManager?.TicksGame ?? -1;
+                int pid = selectedPawn.thingIDNumber;
+                if (pid != lastEnsuredPawnId || tickNow < lastEnsuredTick || (tickNow - lastEnsuredTick) >= 30)
+                {
+                    lastEnsuredPawnId = pid;
+                    lastEnsuredTick = tickNow;
+                    AmbientAetherInfluenceUtility.EnsureOnPawn(selectedPawn);
+                }
             }
 
             AetherOverlayUI.EnsureDefaultAetherHotkeysInitialized();
@@ -1601,20 +1701,20 @@ namespace TorannMagic.AetherFlow
 
             if (cachedToggleKey != null && cachedToggleKey.MainKey != KeyCode.None && cachedToggleKey.KeyDownEvent)
             {
-                MapComponent_AetherFlow.ToggleLocalOverlayOrPlacementPreview(Find.CurrentMap);
+                MapComponent_AetherFlow.ToggleLocalOverlayOrPlacementPreview(currentMap);
                 Event.current?.Use();
             }
 
             if (cachedCycleKey != null && cachedCycleKey.MainKey != KeyCode.None && cachedCycleKey.KeyDownEvent)
             {
-                AetherOverlayUI.CycleLocalOverlaySubMode(Find.CurrentMap);
+                AetherOverlayUI.CycleLocalOverlaySubMode(currentMap);
                 Event.current?.Use();
             }
 
-            var comp = MapComponent_AetherFlow.For(Find.CurrentMap);
+            var comp = MapComponent_AetherFlow.For(currentMap);
             if (comp != null && (comp.IsOverlayEffectivelyVisible || comp.IsPlacementPreviewRequestedNow))
             {
-                AetherOverlayUI.DrawLocalMapOverlayHUD(Find.CurrentMap);
+                AetherOverlayUI.DrawLocalMapOverlayHUD(currentMap);
             }
         }
     }

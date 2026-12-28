@@ -17,8 +17,23 @@ namespace TorannMagic.ClassProgression
         private int version = CurrentVersion;
         private Vocation vocation;
         private List<string> noviceSpells = new List<string>();
-        public IReadOnlyList<string> NoviceSpells => noviceSpells.AsReadOnly();
+        private List<string> noviceSpellsViewSource;
+        private IReadOnlyList<string> noviceSpellsView;
+        public IReadOnlyList<string> NoviceSpells
+        {
+            get
+            {
+                if (!ReferenceEquals(noviceSpellsViewSource, noviceSpells))
+                {
+                    noviceSpellsViewSource = noviceSpells;
+                    noviceSpellsView = noviceSpells?.AsReadOnly();
+                }
+                return noviceSpellsView;
+            }
+        }
         private List<DisciplineProgress> disciplines = new List<DisciplineProgress>();
+        private List<DisciplineProgress> disciplinesViewSource;
+        private IReadOnlyList<DisciplineProgress> disciplinesView;
         private Dictionary<string, string> spellMasteries;
         internal void NotifyFinitePurchase() => revision++;
         internal InfiniteProgressionState LegacyInfinite;
@@ -37,7 +52,18 @@ namespace TorannMagic.ClassProgression
         public int Revision => revision;
         public int Version => version;
         public Vocation Vocation => vocation;
-        public IReadOnlyList<DisciplineProgress> Disciplines => disciplines.AsReadOnly();
+        public IReadOnlyList<DisciplineProgress> Disciplines
+        {
+            get
+            {
+                if (!ReferenceEquals(disciplinesViewSource, disciplines))
+                {
+                    disciplinesViewSource = disciplines;
+                    disciplinesView = disciplines?.AsReadOnly();
+                }
+                return disciplinesView;
+            }
+        }
 
         public ClassProgressionState() { } // Scribe only: no implicit enrollment.
         public ClassProgressionState(Vocation vocation)

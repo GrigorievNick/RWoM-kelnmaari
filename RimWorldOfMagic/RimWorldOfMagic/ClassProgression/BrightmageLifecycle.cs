@@ -60,7 +60,7 @@ namespace TorannMagic.ClassProgression
             }
             else
             {
-                comp.RemovePawnAbility(TorannMagicDefOf.TM_SoL_Equalize);
+                CompAbilityUserMagic.RemovePawnAbilityIfPresent(comp, TorannMagicDefOf.TM_SoL_Equalize);
                 comp.spell_EqualizeLight = false;
             }
         }
