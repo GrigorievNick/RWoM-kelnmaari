@@ -935,6 +935,11 @@ namespace TorannMagic
                 {
                     new WikiLink("TM_WikiMech_AetherEng_Title".Translate(), WikiSection.Mechanics, "mech:aether_engineering"),
                     new WikiLink("TM_WikiMech_ArcaneProsthetics_Title".Translate(), WikiSection.Mechanics, "mech:arcane_prosthetics")
+                },
+                CollapsibleSections = new List<WikiCollapsibleSection>
+                {
+                    new WikiCollapsibleSection("aether_flow:formulas", "TM_WikiSection_Formulas".Translate().ToString(), "TM_WikiMech_AetherFlow_Formulas".Translate().ToString(), defaultCollapsed: false),
+                    new WikiCollapsibleSection("aether_flow:faq", "TM_WikiSection_FAQ".Translate().ToString(), "TM_WikiMech_AetherFlow_FAQ".Translate().ToString(), defaultCollapsed: true)
                 }
             });
 
@@ -1099,7 +1104,11 @@ namespace TorannMagic
                 Id = "mech:class_progression",
                 Subtitle = "TM_WikiMechCat_Core".Translate(),
                 Category = "Core",
-                Tags = new List<string> { "Core" }
+                Tags = new List<string> { "Core" },
+                CollapsibleSections = new List<WikiCollapsibleSection>
+                {
+                    new WikiCollapsibleSection("prog:faq", "TM_WikiSection_FAQ".Translate().ToString(), "TM_WikiMech_Progression_FAQ".Translate().ToString(), defaultCollapsed: false)
+                }
             });
 
             result.Add(new WikiEntry("TM_WikiMech_FleshDev_Title".Translate(), "TM_WikiMech_FleshDev_Body".Translate())
@@ -1137,6 +1146,10 @@ namespace TorannMagic
                     new WikiLink("TM_WikiMech_FleshDev_Title".Translate(), WikiSection.Mechanics, "mech:flesh_development"),
                     new WikiLink("TM_WikiMech_AetherEng_Title".Translate(), WikiSection.Mechanics, "mech:aether_engineering"),
                     new WikiLink("TM_WikiMech_ColonyAtlas_Title".Translate(), WikiSection.Mechanics, "mech:colony_atlas")
+                },
+                CollapsibleSections = new List<WikiCollapsibleSection>
+                {
+                    new WikiCollapsibleSection("necro:formulas", "TM_WikiSection_Formulas".Translate().ToString(), "TM_WikiMech_Necro_Formulas".Translate().ToString(), defaultCollapsed: false)
                 }
             });
             }

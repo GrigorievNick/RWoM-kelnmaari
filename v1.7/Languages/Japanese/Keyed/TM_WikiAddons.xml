@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WikiTab_Addons>アドオン (14)</TM_WikiTab_Addons>
+  <TM_WikiFilter_Installed>導入済</TM_WikiFilter_Installed>
+  <TM_WikiFilter_NotInstalled>未導入</TM_WikiFilter_NotInstalled>
+  <TM_WikiOpenWeb>Web Wiki</TM_WikiOpenWeb>
+  <TM_WikiOpenFullPage>ブラウザで開く</TM_WikiOpenFullPage>
+  <TM_WikiSection_Formulas>計算式と詳細</TM_WikiSection_Formulas>
+  <TM_WikiSection_FAQ>FAQ・注意点</TM_WikiSection_FAQ>
+  <TM_WikiAddon_Installed>導入済</TM_WikiAddon_Installed>
+  <TM_WikiAddon_NotInstalled>未導入</TM_WikiAddon_NotInstalled>
+  <TM_WikiMech_AetherFlow_Formulas>正確なスロットID：-1 Pure、0 Necrotic Miasma、1 Wild Surge、2 Anima Grace、3 Void Haze。\n配管換算：環境1.0 = 配管2.5。対消滅：Anima/Necrotic 0.42、Anima/Void 0.22。\n結晶器：工業500u/9h(250W)、中世600u/24h(0W)、新石器700u/24h(0W)。</TM_WikiMech_AetherFlow_Formulas>
+  <TM_WikiMech_AetherFlow_FAQ>Q: Gale Aetherとは？ A: RWOM-Elemental-Aether由来（屋外風速&gt;=1.15）。消火・瘴気拡散に使用。\nQ: 魔導炉に優先が出ない？ A: 仕事タブでTM_Magic有効化、非Faceless/非霊体、マナ&gt;=50を確認。</TM_WikiMech_AetherFlow_FAQ>
+  <TM_WikiMech_Progression_FAQ>Q: 2クラス昇華できる？ A: 不可。1ポーンにつきAscendedは1つのみ（Fire+Iceの他方はMaster上限）。\nQ: Spirit Rebirthエラー？ A: 許可リスト外のhediffが死体に存在します。</TM_WikiMech_Progression_FAQ>
+  <TM_WikiMech_Necro_Formulas>枠：基本5 + オベリスク4×5 = 25（体格&gt;=1.5は2枠）。\n超過税：1..5=2.0x、6..10=2.5x、11..15=3.0x。\n内部バッファ：0.012×重み（50%で補充、環境下限0.50/0.58）。</TM_WikiMech_Necro_Formulas>
+  <TM_WikiAddon_Appliance_Title>RWoM：エーテル家電</TM_WikiAddon_Appliance_Title>
+  <TM_WikiAddon_Appliance_Body>作業台・照明・空調・スキャナー・掘削機・1,200W発電機を置き換える配管エーテル設備21種（EMP/太陽フレア耐性）。</TM_WikiAddon_Appliance_Body>
+  <TM_WikiAddon_Appliance_Details>Pure 1.00x | Necrotic 0.85x (火葬炉1.40x) | Wild 1.35x (8%火傷) | Anima 1.10x/消費0.85x | Void 1.15x。</TM_WikiAddon_Appliance_Details>
+  <TM_WikiAddon_Bastion_Title>RWoM：エーテル砦</TM_WikiAddon_Bastion_Title>
+  <TM_WikiAddon_Bastion_Body>水門銃眼・障壁パイロン・3種の不純物地雷を含む防衛建築5種。</TM_WikiAddon_Bastion_Body>
+  <TM_WikiAddon_Bastion_Details>安定r=5.9 / 隔離r=4.5 (0.25 Mag/250t)。NecroticMineは味方の生者にも冷気。</TM_WikiAddon_Bastion_Details>
+  <TM_WikiAddon_Crystalloid_Title>RWoM：エーテル晶霊</TM_WikiAddon_Crystalloid_Title>
+  <TM_WikiAddon_Crystalloid_Body>Biotech必須。3ゼノタイプ、3種族クラス(18呪文)、結晶産業、構築体。</TM_WikiAddon_Crystalloid_Body>
+  <TM_WikiAddon_Crystalloid_Details>安全密度上限+80%。PanelWallは銃弾0x。SynthesisTubesはVoidで12% Ekrian Shard。</TM_WikiAddon_Crystalloid_Details>
+  <TM_WikiAddon_Ecology_Title>RWoM：エーテル生態</TM_WikiAddon_Ecology_Title>
+  <TM_WikiAddon_Ecology_Body>魔石・Necrotic/Void結晶・医療素材6種を生むエーテル作物9種。</TM_WikiAddon_Ecology_Body>
+  <TM_WikiAddon_Ecology_Details>baseGrowthMultは減速ペナルティなし。共鳴プランターは5x5に+0.25x。</TM_WikiAddon_Ecology_Details>
+  <TM_WikiAddon_Medicine_Title>RWoM：エーテル医療</TM_WikiAddon_Medicine_Title>
+  <TM_WikiAddon_Medicine_Body>5種の魔法病・5種の特効薬・予防飲料8種(VBrewE対応)・安定ポッド・反魔ダンパー。</TM_WikiAddon_Medicine_Body>
+  <TM_WikiAddon_Medicine_Details>予防40-80%(12-48h)。安定ポッドは全10種軽減するが15日寄生虫免疫は付与しない。</TM_WikiAddon_Medicine_Details>
+  <TM_WikiAddon_Realms_Title>RWoM：エーテル領域</TM_WikiAddon_Realms_Title>
+  <TM_WikiAddon_Realms_Body>3x3の裂け目の門から開く5つの200x200エンドゲーム秘境。</TM_WikiAddon_Realms_Body>
+  <TM_WikiAddon_Realms_Details>2,000u充電(375u/結晶)、安定24h、5%双ボス、85%討伐で出現、安全区r=5.0、自動回収。</TM_WikiAddon_Realms_Details>
+  <TM_WikiAddon_Relics_Title>RWoM：エーテル遺物</TM_WikiAddon_Relics_Title>
+  <TM_WikiAddon_Relics_Body>封印遺物(Voyages 20%)を4種のオーラ遺物と鉛の棺で運用。</TM_WikiAddon_Relics_Body>
+  <TM_WikiAddon_Relics_Details>500t周期。BlightIdolは敵対アンデッドも回復。LeadCasketはd^2&lt;=4のみ抑制。</TM_WikiAddon_Relics_Details>
+  <TM_WikiAddon_Trade_Title>RWoM：エーテル交易とギルド</TM_WikiAddon_Trade_Title>
+  <TM_WikiAddon_Trade_Body>携帯キャニスター5種、自動ボトリング機、前線連動のギルド依頼板。</TM_WikiAddon_Trade_Body>
+  <TM_WikiAddon_Trade_Details>充填15,000t(6.0h)。報酬：数×(Pure 130/不純物165)シルバー＋25%超魔。</TM_WikiAddon_Trade_Details>
+  <TM_WikiAddon_Voyages_Title>RWoM：エーテル航海</TM_WikiAddon_Voyages_Title>
+  <TM_WikiAddon_Voyages_Body>携帯マナビーコン(r=6.5)と星界探知儀。</TM_WikiAddon_Voyages_Body>
+  <TM_WikiAddon_Voyages_Details>CD1日（初回即時）。結晶＋20%遺物（排他20%未知のアスペクト、実効16%）。</TM_WikiAddon_Voyages_Details>
+  <TM_WikiAddon_Bestiary_Title>RWoM：エーテル魔獣図鑑</TM_WikiAddon_Bestiary_Title>
+  <TM_WikiAddon_Bestiary_Body>バニラ風50種(E/N/Sスプライト)、図鑑台、MODバイオーム補完、交易連携。</TM_WikiAddon_Bestiary_Body>
+  <TM_WikiAddon_Bestiary_Details>繁殖：胎生22/卵生18/寄生5/分裂4/胞子1。Tradeの45%が素材依頼。</TM_WikiAddon_Bestiary_Details>
+  <TM_WikiAddon_Academy_Title>RWoM：魔導学院</TM_WikiAddon_Academy_Title>
+  <TM_WikiAddon_Academy_Body>導師の講壇・書庫・家宝魔導書(+1,800 XP)・昇華魔導士の無料伝授。</TM_WikiAddon_Academy_Body>
+  <TM_WikiAddon_Academy_Details>750t周期(r=5.5、本棚最大2)：+0.16..0.30、22..38 XP。魔導書は研究台作成。</TM_WikiAddon_Academy_Details>
+  <TM_WikiAddon_Elemental_Title>RWoM：エレメンタルエーテル</TM_WikiAddon_Elemental_Title>
+  <TM_WikiAddon_Elemental_Body>火・氷・雷・疾風(Gale)の4元素場。純粋結晶器を元素結晶へ変化。</TM_WikiAddon_Elemental_Body>
+  <TM_WikiAddon_Elemental_Details>C#既定値：高温&gt;=40C、低温&lt;=-5C、風速&gt;=1.15。氷&gt;=0.35保存、避雷針65%(r=22)。</TM_WikiAddon_Elemental_Details>
+  <TM_WikiAddon_Metamagic_Title>RWoM：メタマジック</TM_WikiAddon_Metamagic_Title>
+  <TM_WikiAddon_Metamagic_Body>祭壇で18種の恒久修飾を解読し3枠(Element/Impact/Aether)へ装着。</TM_WikiAddon_Metamagic_Body>
+  <TM_WikiAddon_Metamagic_Details>レア度55/28/11/4.5/1.5%(1.00..1.75x)。減少系は指数max(floor, base^scale)。</TM_WikiAddon_Metamagic_Details>
+  <TM_WikiAddon_RaceSupport_Title>RWoM：ゼノタイプ・種族サポート</TM_WikiAddon_RaceSupport_Title>
+  <TM_WikiAddon_RaceSupport_Body>全BiotechゼノタイプとHAR種族を自動検出する汎用フレームワーク。</TM_WikiAddon_RaceSupport_Body>
+  <TM_WikiAddon_RaceSupport_Details>11原型、ポイントバイ、21倍率、RWOM-RS1:共有、FantasyCE連携。</TM_WikiAddon_RaceSupport_Details>
+</LanguageData>

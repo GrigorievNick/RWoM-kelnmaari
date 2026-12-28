@@ -12,7 +12,24 @@ namespace TorannMagic
         Spells,
         Martial,
         Bestiary,
-        Mechanics
+        Mechanics,
+        Addons
+    }
+
+    internal sealed class WikiCollapsibleSection
+    {
+        public readonly string Key;
+        public readonly string Title;
+        public readonly string Body;
+        public readonly bool DefaultCollapsed;
+
+        public WikiCollapsibleSection(string key, string title, string body, bool defaultCollapsed = false)
+        {
+            Key = key ?? title ?? "";
+            Title = title ?? "";
+            Body = body ?? "";
+            DefaultCollapsed = defaultCollapsed;
+        }
     }
 
     internal sealed class WikiLink
@@ -69,6 +86,8 @@ namespace TorannMagic
         public List<string> Tags;
         public string InteractiveWidgetId;
         public string[] RequiredResearch;
+        public string WebRoute;
+        public List<WikiCollapsibleSection> CollapsibleSections;
 
         public WikiEntry(string title, string body, ThingDef icon = null)
         {

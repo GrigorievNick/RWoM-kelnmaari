@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WikiTab_Addons>Addons (14)</TM_WikiTab_Addons>
+  <TM_WikiFilter_Installed>Instalados</TM_WikiFilter_Installed>
+  <TM_WikiFilter_NotInstalled>Não instalados</TM_WikiFilter_NotInstalled>
+  <TM_WikiOpenWeb>Wiki Web</TM_WikiOpenWeb>
+  <TM_WikiOpenFullPage>Abrir no navegador</TM_WikiOpenFullPage>
+  <TM_WikiSection_Formulas>Fórmulas e detalhes</TM_WikiSection_Formulas>
+  <TM_WikiSection_FAQ>FAQ e dicas</TM_WikiSection_FAQ>
+  <TM_WikiAddon_Installed>Instalado</TM_WikiAddon_Installed>
+  <TM_WikiAddon_NotInstalled>Não instalado</TM_WikiAddon_NotInstalled>
+  <TM_WikiMech_AetherFlow_Formulas>IDs corretos: -1 Pure, 0 Necrotic Miasma, 1 Wild Surge, 2 Anima Grace, 3 Void Haze.\nRácio de tubagem: 2.5 u por 1.0 impureza. Aniquilação: Anima/Necrotic 0.42, Anima/Void 0.22.\nCristalizadores: Industrial 500u/9h (250W), Medieval 600u/24h, Neolítico 700u/24h.</TM_WikiMech_AetherFlow_Formulas>
+  <TM_WikiMech_AetherFlow_FAQ>P: O que é Gale Aether? R: Vem de RWOM-Elemental-Aether (vento &gt;= 1.15); dispersa miasma.\nP: Sem Priorizar na Forja Arcana? R: Ative TM_Magic, não-Faceless/Espírito e &gt;= 50 mana.</TM_WikiMech_AetherFlow_FAQ>
+  <TM_WikiMech_Progression_FAQ>P: Multiclasse ascende duas vezes? R: Não, limite de 1 Ascended por colono.\nP: Erro no Spirit Rebirth? R: Existe um hediff fora da lista branca no cadáver.</TM_WikiMech_Progression_FAQ>
+  <TM_WikiMech_Necro_Formulas>Slots: 5 base + 4 obeliscos x 5 = 25 (BodySize &gt;= 1.5 custa 2).\nImposto extra: 1..5 = 2.0x, 6..10 = 2.5x, 11..15 = 3.0x.</TM_WikiMech_Necro_Formulas>
+  <TM_WikiAddon_Appliance_Title>RWoM: Aparelhos de Éter</TM_WikiAddon_Appliance_Title>
+  <TM_WikiAddon_Appliance_Body>21 substitutos a Éter canalizado imunes a EMP e erupções solares.</TM_WikiAddon_Appliance_Body>
+  <TM_WikiAddon_Appliance_Details>Pure 1.00x | Necrotic 0.85x (Crematório 1.40x) | Wild 1.35x (8% queimadura) | Anima 1.10x/0.85x.</TM_WikiAddon_Appliance_Details>
+  <TM_WikiAddon_Bastion_Title>RWoM: Bastião de Éter</TM_WikiAddon_Bastion_Title>
+  <TM_WikiAddon_Bastion_Body>5 estruturas defensivas: Comporta, Pilão de Barreira e 3 minas.</TM_WikiAddon_Bastion_Body>
+  <TM_WikiAddon_Bastion_Details>Estabilizar r=5.9 vs Quarentena r=4.5. NecroticMine afeta aliados vivos.</TM_WikiAddon_Bastion_Details>
+  <TM_WikiAddon_Crystalloid_Title>RWoM: Cristaloides Etéreos</TM_WikiAddon_Crystalloid_Title>
+  <TM_WikiAddon_Crystalloid_Body>Requer Biotech. 3 xenotipos, 3 classes raciais (18 magias) e construtos.</TM_WikiAddon_Crystalloid_Body>
+  <TM_WikiAddon_Crystalloid_Details>+80% limite de densidade. PanelWall 0x balas. Void 12% Ekrian Shard.</TM_WikiAddon_Crystalloid_Details>
+  <TM_WikiAddon_Ecology_Title>RWoM: Ecologia de Éter</TM_WikiAddon_Ecology_Title>
+  <TM_WikiAddon_Ecology_Body>9 culturas etéreas que fornecem RawMagicyte, cristais e 6 reagentes médicos.</TM_WikiAddon_Ecology_Body>
+  <TM_WikiAddon_Ecology_Details>baseGrowthMult nunca penaliza. Floreira dá +0.25x em 5x5.</TM_WikiAddon_Ecology_Details>
+  <TM_WikiAddon_Medicine_Title>RWoM: Medicina de Éter</TM_WikiAddon_Medicine_Title>
+  <TM_WikiAddon_Medicine_Body>5 doenças mágicas, 5 poções, bebidas VBrewE, cápsula e amortecedor.</TM_WikiAddon_Medicine_Body>
+  <TM_WikiAddon_Medicine_Details>Profilaxia 40-80%. A cápsula não dá imunidade de 15d a parasitas.</TM_WikiAddon_Medicine_Details>
+  <TM_WikiAddon_Realms_Title>RWoM: Reinos de Éter</TM_WikiAddon_Realms_Title>
+  <TM_WikiAddon_Realms_Body>5 masmorras 200x200 abertas pelo Portal da Fenda 3x3.</TM_WikiAddon_Realms_Body>
+  <TM_WikiAddon_Realms_Details>2.000u, 24h, 5% chefe duplo, 85% limpeza, zona segura r=5.0, extração automática.</TM_WikiAddon_Realms_Details>
+  <TM_WikiAddon_Relics_Title>RWoM: Relíquias de Éter</TM_WikiAddon_Relics_Title>
+  <TM_WikiAddon_Relics_Body>Relíquias seladas (20% em Voyages), 4 auras e Caixão de Chumbo.</TM_WikiAddon_Relics_Body>
+  <TM_WikiAddon_Relics_Details>BlightIdol cura todos os mortos-vivos, até inimigos. LeadCasket: d^2 &lt;= 4.</TM_WikiAddon_Relics_Details>
+  <TM_WikiAddon_Trade_Title>RWoM: Comércio de Éter</TM_WikiAddon_Trade_Title>
+  <TM_WikiAddon_Trade_Body>5 recipientes, prensa de 6.0h e quadro de contratos da guilda.</TM_WikiAddon_Trade_Body>
+  <TM_WikiAddon_Trade_Details>Pagamento: qtd x (130 Pure / 165 impureza) prata + 25% Metamagia.</TM_WikiAddon_Trade_Details>
+  <TM_WikiAddon_Voyages_Title>RWoM: Viagens de Éter</TM_WikiAddon_Voyages_Title>
+  <TM_WikiAddon_Voyages_Body>Baliza portátil (r=6.5) e Localizador Astral.</TM_WikiAddon_Voyages_Body>
+  <TM_WikiAddon_Voyages_Details>1d recarga (1.º imediato), 20% relíquia / 16% efetivo aspeto.</TM_WikiAddon_Voyages_Details>
+  <TM_WikiAddon_Bestiary_Title>RWoM: Bestiário Etéreo</TM_WikiAddon_Bestiary_Title>
+  <TM_WikiAddon_Bestiary_Body>50 criaturas estilo vanilla (E/N/S), bancada e contratos Trade.</TM_WikiAddon_Bestiary_Body>
+  <TM_WikiAddon_Bestiary_Details>Reprodução 22/18/5/4/1. 45% dos contratos Trade pedem partes.</TM_WikiAddon_Bestiary_Details>
+  <TM_WikiAddon_Academy_Title>RWoM: Academia Arcana</TM_WikiAddon_Academy_Title>
+  <TM_WikiAddon_Academy_Body>Púlpito, estantes, Grimório (+1.800 XP) e iniciação de mentor.</TM_WikiAddon_Academy_Body>
+  <TM_WikiAddon_Academy_Details>750t (r=5.5, máx 2 estantes): +0.16..0.30, 22..38 XP.</TM_WikiAddon_Academy_Details>
+  <TM_WikiAddon_Elemental_Title>RWoM: Éter Elemental</TM_WikiAddon_Elemental_Title>
+  <TM_WikiAddon_Elemental_Body>Campos de Fogo, Gelo, Raio e Gale para cristalizadores.</TM_WikiAddon_Elemental_Body>
+  <TM_WikiAddon_Elemental_Details>Padrões C#: &gt;=40C, &lt;=-5C, vento &gt;=1.15. Para-raios 65%.</TM_WikiAddon_Elemental_Details>
+  <TM_WikiAddon_Metamagic_Title>RWoM: Metamagia</TM_WikiAddon_Metamagic_Title>
+  <TM_WikiAddon_Metamagic_Body>Altar decifra 18 modificadores em 3 slots (Element/Impact/Aether).</TM_WikiAddon_Metamagic_Body>
+  <TM_WikiAddon_Metamagic_Details>Raridades 55/28/11/4.5/1.5% (1.00..1.75x). Reduções: max(floor, base^scale).</TM_WikiAddon_Metamagic_Details>
+  <TM_WikiAddon_RaceSupport_Title>RWoM: Suporte a Xenotipos e Raças</TM_WikiAddon_RaceSupport_Title>
+  <TM_WikiAddon_RaceSupport_Body>Framework universal Biotech e HAR sem patches fixos.</TM_WikiAddon_RaceSupport_Body>
+  <TM_WikiAddon_RaceSupport_Details>11 arquétipos, point-buy, 21 multiplicadores, presets RWOM-RS1:.</TM_WikiAddon_RaceSupport_Details>
+</LanguageData>

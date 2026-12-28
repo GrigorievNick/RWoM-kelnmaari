@@ -113,7 +113,8 @@ namespace TorannMagic.Implants
             if (pr.arcaneWeaknessClearPerDay > 0f && p.health?.hediffSet != null)
             {
                 float step = pr.arcaneWeaknessClearPerDay * mult * (250f / 60000f);
-                ReduceHediffByName(p, "TM_ArcaneWeakness", step);
+                float floor = HediffComp_Cursed.IsCurseStabilized(p) ? HediffComp_Cursed.LeylineStabilizedWeaknessFloor : 0f;
+                ReduceHediffByName(p, "TM_ArcaneWeakness", step, floor);
             }
 
             if (pr.chemicalToleranceClearPerDay > 0f && p.health?.hediffSet != null)
@@ -129,13 +130,19 @@ namespace TorannMagic.Implants
             }
         }
 
-        private static void ReduceHediffByName(Pawn p, string defName, float delta)
+        private static void ReduceHediffByName(Pawn p, string defName, float delta, float floor = 0f)
         {
             HediffDef def = DefDatabase<HediffDef>.GetNamedSilentFail(defName);
             if (def == null) return;
             Hediff h = p.health.hediffSet.GetFirstHediffOfDef(def);
             if (h != null)
             {
+                if (floor > 0f)
+                {
+                    if (h.Severity > floor)
+                        h.Severity = Mathf.Max(floor, h.Severity - delta);
+                    return;
+                }
                 h.Severity = Mathf.Max(0f, h.Severity - delta);
                 if (h.Severity <= 0.001f)
                     p.health.RemoveHediff(h);

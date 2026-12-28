@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WikiTab_Addons>Аддоны (14)</TM_WikiTab_Addons>
+  <TM_WikiFilter_Installed>Установлены</TM_WikiFilter_Installed>
+  <TM_WikiFilter_NotInstalled>Не установлены</TM_WikiFilter_NotInstalled>
+  <TM_WikiOpenWeb>Веб-вики</TM_WikiOpenWeb>
+  <TM_WikiOpenFullPage>Открыть в браузере</TM_WikiOpenFullPage>
+  <TM_WikiSection_Formulas>Формулы и детали</TM_WikiSection_Formulas>
+  <TM_WikiSection_FAQ>FAQ и частые ошибки</TM_WikiSection_FAQ>
+  <TM_WikiAddon_Installed>Установлен</TM_WikiAddon_Installed>
+  <TM_WikiAddon_NotInstalled>Не установлен</TM_WikiAddon_NotInstalled>
+  <TM_WikiMech_AetherFlow_Formulas>Точные ID слотов: -1 Pure, 0 Necrotic Miasma, 1 Wild Surge, 2 Anima Grace, 3 Void Haze.\nСоотношение труб: 2.5 ед. на 1.0 внешней примеси. Аннигиляция: Anima/Necrotic 0.42 (1:1), Anima/Void 0.22.\nКристаллизаторы: Индустр. 500 ед. / 9ч (250 Вт), Средневек. 600 ед. / 24ч, Неолит. 700 ед. / 24ч.</TM_WikiMech_AetherFlow_Formulas>
+  <TM_WikiMech_AetherFlow_FAQ>В: Что такое Gale Aether? О: Это ресурс из RWOM-Elemental-Aether (ветер &gt;= 1.15), разгоняет миазмы и нужен для Gale Burst.\nВ: Почему нет «Приоритет» на Тайной кузнице? О: Включите TM_Magic в «Работе», нужен не-Faceless и не-Дух, мана &gt;= 50.</TM_WikiMech_AetherFlow_FAQ>
+  <TM_WikiMech_Progression_FAQ>В: Можно ли возвысить два класса? О: Нет, лимит — 1 Ascended на пешку (для Fire+Ice второй ограничен Master).\nВ: Почему Spirit Rebirth пишет 'cannot separate &lt;X&gt; from the body'? О: На трупе есть hediff вне белого списка.</TM_WikiMech_Progression_FAQ>
+  <TM_WikiMech_Necro_Formulas>Слоты: 5 база + 4 обелиска x 5 = 25 (BodySize &gt;= 1.5 занимает 2 слота).\nНалог за превышение: 1..5 = 2.0x, 6..10 = 2.5x, 11..15 = 3.0x.\nБуфер: 0.012 x вес (пополнение с 50%, пол эфира 0.50/0.58).</TM_WikiMech_Necro_Formulas>
+  <TM_WikiAddon_Appliance_Title>RWoM: Эфирные приборы</TM_WikiAddon_Appliance_Title>
+  <TM_WikiAddon_Appliance_Body>21 замена ванильных станков, ламп, климата, сканеров, бура и генератора (1 200 Вт) на трубном эфире. Иммунитет к вспышкам и EMP.</TM_WikiAddon_Appliance_Body>
+  <TM_WikiAddon_Appliance_Details>Pure 1.00x | Necrotic 0.85x (крематорий 1.40x) | Wild 1.35x (8% ожог) | Anima 1.10x / 0.85x расход | Void 1.15x.</TM_WikiAddon_Appliance_Details>
+  <TM_WikiAddon_Bastion_Title>RWoM: Эфирный бастион</TM_WikiAddon_Bastion_Title>
+  <TM_WikiAddon_Bastion_Body>5 оборонительных построек: шлюз-амбразура, пилон барьера и 3 эфирные мины.</TM_WikiAddon_Bastion_Body>
+  <TM_WikiAddon_Bastion_Details>Стабилизация r=5.9 vs Карантин r=4.5 (0.25 Mag/250t). NecroticMine бьёт ознобом и своих живых не-некромантов.</TM_WikiAddon_Bastion_Details>
+  <TM_WikiAddon_Crystalloid_Title>RWoM: Эфирные кристаллоиды</TM_WikiAddon_Crystalloid_Title>
+  <TM_WikiAddon_Crystalloid_Body>Нужен Biotech. 3 ксенотипа, 3 расовых класса (18 заклинаний), кристаллическая промышленность и конструкты.</TM_WikiAddon_Crystalloid_Body>
+  <TM_WikiAddon_Crystalloid_Details>+80% порог плотности. PanelWall: 0x урона от пуль. SynthesisTubes: 12% Ekrian Shard в Void. AnimaIncubator опасен в Void/Necrotic.</TM_WikiAddon_Crystalloid_Details>
+  <TM_WikiAddon_Ecology_Title>RWoM: Эфирная экология</TM_WikiAddon_Ecology_Title>
+  <TM_WikiAddon_Ecology_Body>9 эфирных растений, дающих RawMagicyte, кристаллы Necrotic/Void и 6 реагентов для Aether Medicine.</TM_WikiAddon_Ecology_Body>
+  <TM_WikiAddon_Ecology_Details>baseGrowthMult не штрафует рост. Резонансная клумба даёт +0.25x в квадрате 5x5 (не стакается).</TM_WikiAddon_Ecology_Details>
+  <TM_WikiAddon_Medicine_Title>RWoM: Эфирная медицина</TM_WikiAddon_Medicine_Title>
+  <TM_WikiAddon_Medicine_Body>5 магических болезней, 5 зелий, 4 релаксанта + 4 напитка VBrewE, самолечение, капсула стабилизации и демпфер.</TM_WikiAddon_Medicine_Body>
+  <TM_WikiAddon_Medicine_Details>Профилактика: 40-80% на 12-48ч. Капсула лечит все 10 состояний, но НЕ даёт 15д иммунитета от паразитов.</TM_WikiAddon_Medicine_Details>
+  <TM_WikiAddon_Realms_Title>RWoM: Эфирные миры</TM_WikiAddon_Realms_Title>
+  <TM_WikiAddon_Realms_Body>5 эндгейм-измерений 200x200 (Pure/Anima/Wild/Necrotic/Void) через Врата Разлома 3x3.</TM_WikiAddon_Realms_Body>
+  <TM_WikiAddon_Realms_Details>Заряд 2 000 ед. (375 ед./кристалл), стабилизация 24ч, 5% двойной босс, порог 85%, безопасная зона r=5.0, авто-эвакуация лута.</TM_WikiAddon_Realms_Details>
+  <TM_WikiAddon_Relics_Title>RWoM: Эфирные реликвии</TM_WikiAddon_Relics_Title>
+  <TM_WikiAddon_Relics_Body>Запечатанные реликвии (20% с Voyages), 4 ауры и свинцовый саркофаг.</TM_WikiAddon_Relics_Body>
+  <TM_WikiAddon_Relics_Details>Импульс каждые 500t. BlightIdol лечит и враждебную нежить. LeadCasket подавляет строго при d^2 &lt;= 4.</TM_WikiAddon_Relics_Details>
+  <TM_WikiAddon_Trade_Title>RWoM: Торговля эфиром и гильдии</TM_WikiAddon_Trade_Title>
+  <TM_WikiAddon_Trade_Body>5 переносных канистр эфира, пассивный пресс розлива и доска контрактов гильдий.</TM_WikiAddon_Trade_Body>
+  <TM_WikiAddon_Trade_Details>Цикл розлива: 15 000t (6.0ч). Награда: count x (130 Pure / 165 примесь) серебра + 25% Metamagic.</TM_WikiAddon_Trade_Details>
+  <TM_WikiAddon_Voyages_Title>RWoM: Эфирные странствия</TM_WikiAddon_Voyages_Title>
+  <TM_WikiAddon_Voyages_Body>Полевой маяк маны (r=6.5) и Астральный пеленгатор для разведки планетарных фронтов.</TM_WikiAddon_Voyages_Body>
+  <TM_WikiAddon_Voyages_Details>КД 1д (первый скан мгновенный). Кристалл фронта + 20% SealedRelic (иначе 20% UnknownAspect; 16% эфф.).</TM_WikiAddon_Voyages_Details>
+  <TM_WikiAddon_Bestiary_Title>RWoM: Эфирный бестиарий</TM_WikiAddon_Bestiary_Title>
+  <TM_WikiAddon_Bestiary_Body>50 существ в стиле Vanilla RimWorld (спрайты E/N/S), стенд, фолбэк биомов и контракты Trade.</TM_WikiAddon_Bestiary_Body>
+  <TM_WikiAddon_Bestiary_Details>Размножение: 22/18/5/4/1. Trade: 45% контрактов запрашивают части существ.</TM_WikiAddon_Bestiary_Details>
+  <TM_WikiAddon_Academy_Title>RWoM: Арканная академия</TM_WikiAddon_Academy_Title>
+  <TM_WikiAddon_Academy_Body>Кафедра наставника, книжные шкафы, Фамильный гримуар (+1 800 XP) и бесплатное наставничество.</TM_WikiAddon_Academy_Body>
+  <TM_WikiAddon_Academy_Details>Импульс 750t в r=5.5 (макс. 2 шкафа). Гримуар создаётся на исследовательском столе.</TM_WikiAddon_Academy_Details>
+  <TM_WikiAddon_Elemental_Title>RWoM: Стихийный эфир</TM_WikiAddon_Elemental_Title>
+  <TM_WikiAddon_Elemental_Body>Поля Огня, Мороза, Молнии и Gale, заряжающие чистые партии кристаллизатора.</TM_WikiAddon_Elemental_Body>
+  <TM_WikiAddon_Elemental_Details>Пороги C#: жар &gt;= 40C, холод &lt;= -5C, ветер &gt;= 1.15. Мороз &gt;= 0.35 хранит еду. Громоотвод: 65% (r=22).</TM_WikiAddon_Elemental_Details>
+  <TM_WikiAddon_Metamagic_Title>RWoM: Метамагия</TM_WikiAddon_Metamagic_Title>
+  <TM_WikiAddon_Metamagic_Body>Алтарь аспектов расшифровывает 18 модификаторов в 3 слота (Element, Impact, Aether).</TM_WikiAddon_Metamagic_Body>
+  <TM_WikiAddon_Metamagic_Details>Редкости: 55/28/11/4.5/1.5% (1.00x..1.75x). Снижения экспоненциальны: max(floor, base^scale).</TM_WikiAddon_Metamagic_Details>
+  <TM_WikiAddon_RaceSupport_Title>RWoM: Поддержка ксенотипов и рас</TM_WikiAddon_RaceSupport_Title>
+  <TM_WikiAddon_RaceSupport_Body>Универсальный фреймворк для Biotech и HAR без жёстких патчей.</TM_WikiAddon_RaceSupport_Body>
+  <TM_WikiAddon_RaceSupport_Details>11 архетипов, point-buy баланс, 21 множитель, обмен пресетами RWOM-RS1: и мост FantasyCE.</TM_WikiAddon_RaceSupport_Details>
+</LanguageData>

@@ -89,14 +89,16 @@ namespace TorannMagic.ModOptions
 
                 float y = canvas.y + 4f;
 
-                // Top Row: Search Box + Presets + Guide Button
+                // Top Row: Search Box + Presets + Guide Button + Web Wiki Button
                 string guideLabel = Tr("TM_OpenModGuide", "Mod Guide");
+                string webLabel = "↗ " + Tr("TM_WikiOpenWeb", "Web Wiki");
                 Text.Font = GameFont.Small;
-                float guideW = Mathf.Clamp(Text.CalcSize(guideLabel).x + 24f, 120f, 215f);
-                float presetW = 84f;
-                float rightControlsW = guideW + presetW * 3f + 18f;
+                float webW = Mathf.Clamp(Text.CalcSize(webLabel).x + 20f, 96f, 150f);
+                float guideW = Mathf.Clamp(Text.CalcSize(guideLabel).x + 24f, 112f, 195f);
+                float presetW = 80f;
+                float rightControlsW = webW + guideW + presetW * 3f + 24f;
                 float searchLabelW = Text.CalcSize(Tr("TM_Settings_Search", "Search:")).x + 8f;
-                float searchFieldW = Mathf.Max(120f, canvas.width - rightControlsW - searchLabelW - 34f);
+                float searchFieldW = Mathf.Max(100f, canvas.width - rightControlsW - searchLabelW - 34f);
 
                 Text.Anchor = TextAnchor.MiddleLeft;
                 Widgets.Label(new Rect(canvas.x, y, searchLabelW, 28f), Tr("TM_Settings_Search", "Search:"));
@@ -115,7 +117,14 @@ namespace TorannMagic.ModOptions
                     scrollPos = Vector2.zero;
                 }
 
-                float rx = canvas.xMax - guideW;
+                float rx = canvas.xMax - webW;
+                Rect webRect = new Rect(rx, y, webW, 28f);
+                string webUrl = GrimoireWikiWeb.BuildUrl("home");
+                if (Widgets.ButtonText(webRect, webLabel))
+                    Application.OpenURL(webUrl);
+                TooltipHandler.TipRegion(webRect, webUrl);
+
+                rx -= guideW + 5f;
                 Rect guideRect = new Rect(rx, y, guideW, 28f);
                 if (Widgets.ButtonText(guideRect, guideLabel))
                     Window_TMGrimoire.OpenModGuide();

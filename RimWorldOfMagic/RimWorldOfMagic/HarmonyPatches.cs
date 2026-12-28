@@ -2283,7 +2283,15 @@ namespace TorannMagic
                     Hediff hd = ___pawn.health.hediffSet.GetFirstHediffOfDef(TorannMagicDefOf.TM_ArcaneWeakness);
                     if (hd != null)
                     {
-                        hd.Severity -= .01f;
+                        if (HediffComp_Cursed.IsCurseStabilized(___pawn))
+                        {
+                            if (hd.Severity > HediffComp_Cursed.LeylineStabilizedWeaknessFloor)
+                                hd.Severity = Mathf.Max(HediffComp_Cursed.LeylineStabilizedWeaknessFloor, hd.Severity - .01f);
+                        }
+                        else
+                        {
+                            hd.Severity -= .01f;
+                        }
                     }
                 }
             }

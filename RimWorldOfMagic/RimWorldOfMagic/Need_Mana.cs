@@ -884,7 +884,18 @@ namespace TorannMagic
                 }
                 if (relief > 0f)
                 {
-                    HealthUtility.AdjustSeverity(pawn, TorannMagicDefOf.TM_ArcaneWeakness, -relief);
+                    if (HediffComp_Cursed.HasLeylineHeartStabilization(pawn))
+                    {
+                        Hediff existing = pawn.health.hediffSet.GetFirstHediffOfDef(TorannMagicDefOf.TM_ArcaneWeakness);
+                        if (existing != null && existing.Severity > HediffComp_Cursed.LeylineStabilizedWeaknessFloor)
+                        {
+                            existing.Severity = UnityEngine.Mathf.Max(HediffComp_Cursed.LeylineStabilizedWeaknessFloor, existing.Severity - relief);
+                        }
+                    }
+                    else
+                    {
+                        HealthUtility.AdjustSeverity(pawn, TorannMagicDefOf.TM_ArcaneWeakness, -relief);
+                    }
                 }
                 return;
             }

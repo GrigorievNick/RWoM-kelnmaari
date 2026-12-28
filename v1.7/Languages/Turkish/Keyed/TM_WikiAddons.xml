@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WikiTab_Addons>Eklentiler (14)</TM_WikiTab_Addons>
+  <TM_WikiFilter_Installed>Yüklü</TM_WikiFilter_Installed>
+  <TM_WikiFilter_NotInstalled>Yüklü değil</TM_WikiFilter_NotInstalled>
+  <TM_WikiOpenWeb>Web Wiki</TM_WikiOpenWeb>
+  <TM_WikiOpenFullPage>Tarayıcıda aç</TM_WikiOpenFullPage>
+  <TM_WikiSection_Formulas>Formüller ve detaylar</TM_WikiSection_Formulas>
+  <TM_WikiSection_FAQ>SSS ve ipuçları</TM_WikiSection_FAQ>
+  <TM_WikiAddon_Installed>Yüklü</TM_WikiAddon_Installed>
+  <TM_WikiAddon_NotInstalled>Yüklü değil</TM_WikiAddon_NotInstalled>
+  <TM_WikiMech_AetherFlow_Formulas>Doğru slot ID: -1 Pure, 0 Necrotic Miasma, 1 Wild Surge, 2 Anima Grace, 3 Void Haze.\nBoru oranı: 1.0 safsızlık = 2.5 birim. Yok etme: Anima/Necrotic 0.42, Anima/Void 0.22.\nKristalleştirici: Endüstriyel 500u/9s (250W), Ortaçağ 600u/24s, Neolitik 700u/24s.</TM_WikiMech_AetherFlow_Formulas>
+  <TM_WikiMech_AetherFlow_FAQ>S: Gale Aether nedir? C: RWOM-Elemental-Aether'den gelir (rüzgar &gt;= 1.15).\nS: Büyü Ocağında Öncelik yok? C: TM_Magic açın, Faceless/Ruh olmasın ve &gt;= 50 mana.</TM_WikiMech_AetherFlow_FAQ>
+  <TM_WikiMech_Progression_FAQ>S: Çift yükselme olur mu? C: Hayır, piyon başına en fazla 1 Ascended.\nS: Spirit Rebirth hatası? C: Cesette beyaz liste dışı bir hediff var.</TM_WikiMech_Progression_FAQ>
+  <TM_WikiMech_Necro_Formulas>Yuva: 5 temel + 4 dikilitaş x 5 = 25 (BodySize &gt;= 1.5 iki yuva).\nAşım vergisi: 1..5 = 2.0x, 6..10 = 2.5x, 11..15 = 3.0x.</TM_WikiMech_Necro_Formulas>
+  <TM_WikiAddon_Appliance_Title>RWoM: Eter Cihazları</TM_WikiAddon_Appliance_Title>
+  <TM_WikiAddon_Appliance_Body>EMP ve güneş patlamasına bağışık 21 borulu Eter yapısı.</TM_WikiAddon_Appliance_Body>
+  <TM_WikiAddon_Appliance_Details>Pure 1.00x | Necrotic 0.85x (Krematoryum 1.40x) | Wild 1.35x (%8 yanık) | Anima 1.10x/0.85x.</TM_WikiAddon_Appliance_Details>
+  <TM_WikiAddon_Bastion_Title>RWoM: Eter Kalesi</TM_WikiAddon_Bastion_Title>
+  <TM_WikiAddon_Bastion_Body>5 savunma yapısı: Savak Kapısı, Bariyer Pilonu ve 3 mayın.</TM_WikiAddon_Bastion_Body>
+  <TM_WikiAddon_Bastion_Details>Stabilize r=5.9 / Karantina r=4.5. NecroticMine dost canlıları da üşütür.</TM_WikiAddon_Bastion_Details>
+  <TM_WikiAddon_Crystalloid_Title>RWoM: Eterik Kristaloitler</TM_WikiAddon_Crystalloid_Title>
+  <TM_WikiAddon_Crystalloid_Body>Biotech gerekir. 3 ksenotip, 3 ırk sınıfı (18 büyü) ve yapılar.</TM_WikiAddon_Crystalloid_Body>
+  <TM_WikiAddon_Crystalloid_Details>+%80 yoğunluk sınırı. PanelWall 0x mermi. Void %12 Ekrian Shard.</TM_WikiAddon_Crystalloid_Details>
+  <TM_WikiAddon_Ecology_Title>RWoM: Eter Ekolojisi</TM_WikiAddon_Ecology_Title>
+  <TM_WikiAddon_Ecology_Body>RawMagicyte, kristaller ve 6 tıbbi malzeme veren 9 bitki.</TM_WikiAddon_Ecology_Body>
+  <TM_WikiAddon_Ecology_Details>baseGrowthMult ceza vermez. Saksı 5x5 alanda +0.25x verir.</TM_WikiAddon_Ecology_Details>
+  <TM_WikiAddon_Medicine_Title>RWoM: Eter Tıbbı</TM_WikiAddon_Medicine_Title>
+  <TM_WikiAddon_Medicine_Body>5 büyülü hastalık, 5 iksir, VBrewE içecekleri, kapsül ve sönümleyici.</TM_WikiAddon_Medicine_Body>
+  <TM_WikiAddon_Medicine_Details>Koruma %40-80. Kapsül 15g parazit bağışıklığı vermez.</TM_WikiAddon_Medicine_Details>
+  <TM_WikiAddon_Realms_Title>RWoM: Eter Diyarları</TM_WikiAddon_Realms_Title>
+  <TM_WikiAddon_Realms_Body>3x3 Yarık Kapısından açılan 5 adet 200x200 zindan.</TM_WikiAddon_Realms_Body>
+  <TM_WikiAddon_Realms_Details>2.000u, 24s, %5 ikiz boss, %85 temizlik, güvenli alan r=5.0, otomatik çekim.</TM_WikiAddon_Realms_Details>
+  <TM_WikiAddon_Relics_Title>RWoM: Eter Kalıntıları</TM_WikiAddon_Relics_Title>
+  <TM_WikiAddon_Relics_Body>Mühürlü kalıntılar (Voyages %20), 4 aura ve Kurşun Tabut.</TM_WikiAddon_Relics_Body>
+  <TM_WikiAddon_Relics_Details>BlightIdol düşman ölümsüzleri de iyileştirir. LeadCasket: d^2 &lt;= 4.</TM_WikiAddon_Relics_Details>
+  <TM_WikiAddon_Trade_Title>RWoM: Eter Ticareti</TM_WikiAddon_Trade_Title>
+  <TM_WikiAddon_Trade_Body>5 kanister, 6.0sa dolum presi ve lonca sözleşme panosu.</TM_WikiAddon_Trade_Body>
+  <TM_WikiAddon_Trade_Details>Ödeme: adet x (130 Pure / 165 safsızlık) gümüş + %25 Metamaji.</TM_WikiAddon_Trade_Details>
+  <TM_WikiAddon_Voyages_Title>RWoM: Eter Yolculukları</TM_WikiAddon_Voyages_Title>
+  <TM_WikiAddon_Voyages_Body>Taşınabilir işaret (r=6.5) ve Yıldız Bulucu.</TM_WikiAddon_Voyages_Body>
+  <TM_WikiAddon_Voyages_Details>1g bekleme (ilki anında), %20 kalıntı / %16 etkin görünüm.</TM_WikiAddon_Voyages_Details>
+  <TM_WikiAddon_Bestiary_Title>RWoM: Eterik Yaratık Külliyatı</TM_WikiAddon_Bestiary_Title>
+  <TM_WikiAddon_Bestiary_Body>50 vanilla tarzı yaratık (E/N/S), stand ve Trade sözleşmeleri.</TM_WikiAddon_Bestiary_Body>
+  <TM_WikiAddon_Bestiary_Details>Üreme 22/18/5/4/1. Trade sözleşmelerinin %45'i parça ister.</TM_WikiAddon_Bestiary_Details>
+  <TM_WikiAddon_Academy_Title>RWoM: Gizem Akademisi</TM_WikiAddon_Academy_Title>
+  <TM_WikiAddon_Academy_Body>Kürsü, kitaplık, Grimoire (+1.800 XP) ve eğitmen inisiyasyonu.</TM_WikiAddon_Academy_Body>
+  <TM_WikiAddon_Academy_Details>750t (r=5.5, maks 2 kitaplık): +0.16..0.30, 22..38 XP.</TM_WikiAddon_Academy_Details>
+  <TM_WikiAddon_Elemental_Title>RWoM: Elementsel Eter</TM_WikiAddon_Elemental_Title>
+  <TM_WikiAddon_Elemental_Body>Ateş, Don, Yıldırım ve Gale alanları.</TM_WikiAddon_Elemental_Body>
+  <TM_WikiAddon_Elemental_Details>C#: &gt;=40C, &lt;=-5C, rüzgar &gt;=1.15. Paratoner %65.</TM_WikiAddon_Elemental_Details>
+  <TM_WikiAddon_Metamagic_Title>RWoM: Metamaji</TM_WikiAddon_Metamagic_Title>
+  <TM_WikiAddon_Metamagic_Body>Sunak 18 değiştiriciyi 3 yuvaya (Element/Impact/Aether) çözer.</TM_WikiAddon_Metamagic_Body>
+  <TM_WikiAddon_Metamagic_Details>Nadirlik 55/28/11/4.5/1.5% (1.00..1.75x). Azaltma: max(floor, base^scale).</TM_WikiAddon_Metamagic_Details>
+  <TM_WikiAddon_RaceSupport_Title>RWoM: Ksenotip ve Irk Desteği</TM_WikiAddon_RaceSupport_Title>
+  <TM_WikiAddon_RaceSupport_Body>Sabit yama olmayan evrensel Biotech/HAR çerçevesi.</TM_WikiAddon_RaceSupport_Body>
+  <TM_WikiAddon_RaceSupport_Details>11 arketip, puan dengesi, 21 çarpan, RWOM-RS1: paylaşım.</TM_WikiAddon_RaceSupport_Details>
+</LanguageData>

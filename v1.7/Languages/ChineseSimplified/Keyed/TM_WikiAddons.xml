@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WikiTab_Addons>扩展 (14)</TM_WikiTab_Addons>
+  <TM_WikiFilter_Installed>已安装</TM_WikiFilter_Installed>
+  <TM_WikiFilter_NotInstalled>未安装</TM_WikiFilter_NotInstalled>
+  <TM_WikiOpenWeb>网页维基</TM_WikiOpenWeb>
+  <TM_WikiOpenFullPage>在浏览器中打开</TM_WikiOpenFullPage>
+  <TM_WikiSection_Formulas>公式与细节</TM_WikiSection_Formulas>
+  <TM_WikiSection_FAQ>常见问题</TM_WikiSection_FAQ>
+  <TM_WikiAddon_Installed>已安装</TM_WikiAddon_Installed>
+  <TM_WikiAddon_NotInstalled>未安装</TM_WikiAddon_NotInstalled>
+  <TM_WikiMech_AetherFlow_Formulas>正确槽位 ID：-1 Pure，0 Necrotic Miasma，1 Wild Surge，2 Anima Grace，3 Void Haze。\n管道换算：1.0 环境杂质 = 2.5 管道单位。湮灭：Anima/Necrotic 0.42 (1:1)，Anima/Void 0.22。\n结晶器：工业 500u/9h (250W)，中世纪 600u/24h (0W)，新石器 700u/24h (0W)。</TM_WikiMech_AetherFlow_Formulas>
+  <TM_WikiMech_AetherFlow_FAQ>问：Gale Aether 是什么？答：来自 RWOM-Elemental-Aether（户外风速 &gt;= 1.15），驱散瘴气并用于制作 Gale Burst。\n问：奥术锻炉无“优先”？答：启用 TM_Magic 工作，确认非 Faceless/灵体且法力 &gt;= 50。</TM_WikiMech_AetherFlow_FAQ>
+  <TM_WikiMech_Progression_FAQ>问：多职业能飞升两个职业吗？答：不能，每名角色上限 1 个 Ascended（Fire+Ice 另一方封顶 Master）。\n问：Spirit Rebirth 提示无法分离？答：尸体上存在不在白名单内的 hediff。</TM_WikiMech_Progression_FAQ>
+  <TM_WikiMech_Necro_Formulas>槽位：5 基础 + 4 方尖碑×5 = 25（体型 &gt;= 1.5 占 2 槽）。\n超额税：1..5 = 2.0x，6..10 = 2.5x，11..15 = 3.0x。\n缓冲：0.012×权重（50% 触发补充，环境底线 0.50/0.58）。</TM_WikiMech_Necro_Formulas>
+  <TM_WikiAddon_Appliance_Title>RWoM：以太电器</TM_WikiAddon_Appliance_Title>
+  <TM_WikiAddon_Appliance_Body>21 种管道以太设备（工作台、灯具、温控、扫描仪、深钻与 1,200W 发电机），免疫太阳耀斑与 EMP。</TM_WikiAddon_Appliance_Body>
+  <TM_WikiAddon_Appliance_Details>Pure 1.00x | Necrotic 0.85x (火化炉 1.40x) | Wild 1.35x (8% 灼伤) | Anima 1.10x / 0.85x 耗能 | Void 1.15x。</TM_WikiAddon_Appliance_Details>
+  <TM_WikiAddon_Bastion_Title>RWoM：以太堡垒</TM_WikiAddon_Bastion_Title>
+  <TM_WikiAddon_Bastion_Body>5 种防御与流量控制建筑：闸门射击孔、屏障塔与 3 种杂质陷阱。</TM_WikiAddon_Bastion_Body>
+  <TM_WikiAddon_Bastion_Details>稳定半径 5.9 / 隔离半径 4.5 (0.25 Mag/250t)。NecroticMine 会冻伤己方非死灵活人。</TM_WikiAddon_Bastion_Details>
+  <TM_WikiAddon_Crystalloid_Title>RWoM：以太晶灵</TM_WikiAddon_Crystalloid_Title>
+  <TM_WikiAddon_Crystalloid_Body>需 Biotech。3 种异种、3 个种族职业（18 法术）、晶体工业与构装体。</TM_WikiAddon_Crystalloid_Body>
+  <TM_WikiAddon_Crystalloid_Details>+80% 安全密度上限。PanelWall 免疫子弹(0x)。SynthesisTubes 虚空 12% Ekrian Shard。</TM_WikiAddon_Crystalloid_Details>
+  <TM_WikiAddon_Ecology_Title>RWoM：以太生态</TM_WikiAddon_Ecology_Title>
+  <TM_WikiAddon_Ecology_Body>9 种以太作物，产出魔石、Necrotic/Void 结晶与 6 种医疗药材。</TM_WikiAddon_Ecology_Body>
+  <TM_WikiAddon_Ecology_Details>baseGrowthMult 不会减速。共振花槽在 5x5 范围内提供 +0.25x（不叠加）。</TM_WikiAddon_Ecology_Details>
+  <TM_WikiAddon_Medicine_Title>RWoM：以太医疗</TM_WikiAddon_Medicine_Title>
+  <TM_WikiAddon_Medicine_Body>5 种魔法疾病、5 种解药、4 种放松饮品 + 4 种 VBrewE 酒类、自愈、稳定舱与反魔阻尼器。</TM_WikiAddon_Medicine_Body>
+  <TM_WikiAddon_Medicine_Details>预防：40–80% / 12–48h。稳定舱治疗全部 10 种状态，但不赋予 15 天寄生虫免疫。</TM_WikiAddon_Medicine_Details>
+  <TM_WikiAddon_Realms_Title>RWoM：以太领域</TM_WikiAddon_Realms_Title>
+  <TM_WikiAddon_Realms_Body>通过 3x3 裂隙门开启 5 座 200x200 终局秘境。</TM_WikiAddon_Realms_Body>
+  <TM_WikiAddon_Realms_Details>充能 2,000u (375u/晶)，稳定 24h，5% 双首领，85% 清理触发首领，安全区 r=5.0，自动撤离战利品。</TM_WikiAddon_Realms_Details>
+  <TM_WikiAddon_Relics_Title>RWoM：以太遗物</TM_WikiAddon_Relics_Title>
+  <TM_WikiAddon_Relics_Body>封印遗物（Voyages 20% 掉落）可解封为 4 件光环遗物与铅棺。</TM_WikiAddon_Relics_Body>
+  <TM_WikiAddon_Relics_Details>每 500t 脉冲。BlightIdol 治疗所有亡灵（含敌对）。LeadCasket 仅在 d^2 &lt;= 4 压制。</TM_WikiAddon_Relics_Details>
+  <TM_WikiAddon_Trade_Title>RWoM：以太贸易与公会</TM_WikiAddon_Trade_Title>
+  <TM_WikiAddon_Trade_Body>5 种以太罐、被动灌装机与联动行星锋面的公会合同板。</TM_WikiAddon_Trade_Body>
+  <TM_WikiAddon_Trade_Details>灌装周期：15,000t (6.0h)。报酬：数量×(Pure 130 / 杂质 165) 银币 + 25% 超魔掉落。</TM_WikiAddon_Trade_Details>
+  <TM_WikiAddon_Voyages_Title>RWoM：以太远航</TM_WikiAddon_Voyages_Title>
+  <TM_WikiAddon_Voyages_Body>便携魔力信标 (r=6.5) 与用于锋面勘测的星界寻向仪。</TM_WikiAddon_Voyages_Body>
+  <TM_WikiAddon_Voyages_Details>冷却 1 天（首次立即可用）。掉落水晶 + 20% 遗物（否则 20% 未知方面，共装有效 16%）。</TM_WikiAddon_Voyages_Details>
+  <TM_WikiAddon_Bestiary_Title>RWoM：以太兽典</TM_WikiAddon_Bestiary_Title>
+  <TM_WikiAddon_Bestiary_Body>50 种原版风格奇幻生物（E/N/S 三向贴图）、兽典展台、模组群系回退与贸易联动。</TM_WikiAddon_Bestiary_Body>
+  <TM_WikiAddon_Bestiary_Details>繁殖：22 胎生 / 18 卵生 / 5 寄生 / 4 分裂 / 1 孢子。Trade：45% 合同收购素材。</TM_WikiAddon_Bestiary_Details>
+  <TM_WikiAddon_Academy_Title>RWoM：奥术学院</TM_WikiAddon_Academy_Title>
+  <TM_WikiAddon_Academy_Body>导师讲坛、档案书柜、传承魔导书 (+1,800 XP) 与飞升导师免费传授。</TM_WikiAddon_Academy_Body>
+  <TM_WikiAddon_Academy_Details>每 750t（r=5.5，上限 2 书柜）：+0.16..0.30 LessonBuffHD、22..38 XP。魔导书在研究台制作。</TM_WikiAddon_Academy_Details>
+  <TM_WikiAddon_Elemental_Title>RWoM：元素以太</TM_WikiAddon_Elemental_Title>
+  <TM_WikiAddon_Elemental_Body>火/霜/雷/烈风（Gale）元素场，将纯净结晶器注入为元素结晶与法器。</TM_WikiAddon_Elemental_Body>
+  <TM_WikiAddon_Elemental_Details>默认阈值：高温 &gt;= 40C，低温 &lt;= -5C，风速 &gt;= 1.15。霜 &gt;= 0.35 保鲜。避雷针 65% (r=22)。</TM_WikiAddon_Elemental_Details>
+  <TM_WikiAddon_Metamagic_Title>RWoM：超魔</TM_WikiAddon_Metamagic_Title>
+  <TM_WikiAddon_Metamagic_Body>方面祭坛破译 18 种永久修饰符，填入技能的 3 个槽位 (Element/Impact/Aether)。</TM_WikiAddon_Metamagic_Body>
+  <TM_WikiAddon_Metamagic_Details>稀有度 55/28/11/4.5/1.5% (1.00x..1.75x)。缩减指数计算：max(floor, base^scale)。</TM_WikiAddon_Metamagic_Details>
+  <TM_WikiAddon_RaceSupport_Title>RWoM：异种与种族支持</TM_WikiAddon_RaceSupport_Title>
+  <TM_WikiAddon_RaceSupport_Body>通用运行时框架，自动识别所有 Biotech 异种与 HAR 种族，无硬编码补丁。</TM_WikiAddon_RaceSupport_Body>
+  <TM_WikiAddon_RaceSupport_Details>11 种原型、点数平衡、21 项倍率、每档一次性随机种子、RWOM-RS1: 预设分享与 FantasyCE 桥接。</TM_WikiAddon_RaceSupport_Details>
+</LanguageData>

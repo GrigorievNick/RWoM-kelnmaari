@@ -25,7 +25,16 @@ namespace TorannMagic.Enchantment
             Hediff weakness = this.Pawn.health.hediffSet.GetFirstHediffOfDef(TorannMagicDefOf.TM_ArcaneWeakness, false);
             if(weakness != null)
             {
-                weakness.Severity -= Rand.Range(.01f, .04f);
+                float drop = Rand.Range(.01f, .04f);
+                if (HediffComp_Cursed.IsCurseStabilized(this.Pawn))
+                {
+                    if (weakness.Severity > HediffComp_Cursed.LeylineStabilizedWeaknessFloor)
+                        weakness.Severity = Mathf.Max(HediffComp_Cursed.LeylineStabilizedWeaknessFloor, weakness.Severity - drop);
+                }
+                else
+                {
+                    weakness.Severity -= drop;
+                }
             }
         }
     }

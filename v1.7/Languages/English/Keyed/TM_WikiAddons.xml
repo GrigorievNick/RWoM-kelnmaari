@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WikiTab_Addons>Addons (14)</TM_WikiTab_Addons>
+  <TM_WikiFilter_Installed>Installed</TM_WikiFilter_Installed>
+  <TM_WikiFilter_NotInstalled>Not installed</TM_WikiFilter_NotInstalled>
+  <TM_WikiOpenWeb>Web Wiki</TM_WikiOpenWeb>
+  <TM_WikiOpenFullPage>Open in browser</TM_WikiOpenFullPage>
+  <TM_WikiSection_Formulas>Formulas &amp; Key Details</TM_WikiSection_Formulas>
+  <TM_WikiSection_FAQ>FAQ &amp; Common Pitfalls</TM_WikiSection_FAQ>
+  <TM_WikiAddon_Installed>Installed</TM_WikiAddon_Installed>
+  <TM_WikiAddon_NotInstalled>Not installed</TM_WikiAddon_NotInstalled>
+  <TM_WikiMech_AetherFlow_Formulas>Verified impurity slot IDs: -1 Pure, 0 Necrotic Miasma, 1 Wild Surge, 2 Anima Grace, 3 Void Haze.\nPipe ratio: 2.5 pipe units per 1.0 ambient impurity. Annihilation: Anima vs Necrotic 0.42 (1:1), Anima vs Void 0.22.\nCrystallizers: Industrial 500u / 9h (250 W), Medieval 600u / 24h (0 W), Neolithic 700u / 24h (0 W).</TM_WikiMech_AetherFlow_Formulas>
+  <TM_WikiMech_AetherFlow_FAQ>Q: What is Gale Aether? A: It comes from RWOM-Elemental-Aether (outdoor wind &gt;= 1.15); disperses miasma and crafts Gale Burst scrolls/staves.\nQ: Why won't Arcane Forge show Prioritize? A: Enable TM_Magic in Work tab, ensure MagicManipulation &gt; 0 (not Faceless/Spirit), and &gt;= 50 mana.</TM_WikiMech_AetherFlow_FAQ>
+  <TM_WikiMech_Progression_FAQ>Q: Can a multiclass mage ascend two classes? A: No. Hard cap is 1 Ascended discipline per pawn (Fire+Ice caps the second at Master).\nQ: Why does Spirit Rebirth say 'cannot separate &lt;X&gt; from the body'? A: A hediff outside SpiritRebirthHealthPlan's strict whitelist is on the corpse.</TM_WikiMech_Progression_FAQ>
+  <TM_WikiMech_Necro_Formulas>Slots: 5 base + 4 obelisks x 5 = 25 safe max (BodySize &gt;= 1.5 costs 2 slots).\nExcess tax: 1..5 over = 2.0x, 6..10 = 2.5x, 11..15 = 3.0x (+0.5x per 5).\nInternal buffer: 0.012 x weight (refills at 50%, ambient floor 0.50/0.58).</TM_WikiMech_Necro_Formulas>
+  <TM_WikiAddon_Appliance_Title>RWoM: Aether Appliances</TM_WikiAddon_Appliance_Title>
+  <TM_WikiAddon_Appliance_Body>21 piped-Aether replacements for vanilla workbenches, lamps, climate control, scanners, deep drill, and a 1,200 W generator. Immune to Solar Flares &amp; EMP.</TM_WikiAddon_Appliance_Body>
+  <TM_WikiAddon_Appliance_Details>Pure 1.00x | Necrotic 0.85x (Crematorium 1.40x) | Wild 1.35x (8% burn overload) | Anima 1.10x / 0.85x drain | Void 1.15x.</TM_WikiAddon_Appliance_Details>
+  <TM_WikiAddon_Bastion_Title>RWoM: Aether Bastion</TM_WikiAddon_Bastion_Title>
+  <TM_WikiAddon_Bastion_Body>5 defensive and flow-control structures: Sluice Gate valve, Barrier Pylon, and 3 impurity mines.</TM_WikiAddon_Bastion_Body>
+  <TM_WikiAddon_Bastion_Details>Stabilize radius 5.9 vs Quarantine radius 4.5 (0.25 Mag/250t). TrapNecroticMine chills all non-Necromancers in 2.6 tiles.</TM_WikiAddon_Bastion_Details>
+  <TM_WikiAddon_Crystalloid_Title>RWoM: Aetheric Crystalloid</TM_WikiAddon_Crystalloid_Title>
+  <TM_WikiAddon_Crystalloid_Body>Requires Biotech. 3 xenotypes (Crystalloid, Biolithic, female-only Valkyrie), 3 racial magic classes (18 spells), crystalline industry, and constructs.</TM_WikiAddon_Crystalloid_Body>
+  <TM_WikiAddon_Crystalloid_Details>+80% SafeDensityLimitPct. PanelWall takes 0x bullet damage. SynthesisTubes: 12% Ekrian Shard in Void. AnimaIncubator: 1.5x Anima, hostile Prisms in Void/Necrotic.</TM_WikiAddon_Crystalloid_Details>
+  <TM_WikiAddon_Ecology_Title>RWoM: Aether Ecology</TM_WikiAddon_Ecology_Title>
+  <TM_WikiAddon_Ecology_Body>9 Aether-reactive crops yielding RawMagicyte, Necrotic/Void crystals, and 6 reagents for Aether Medicine.</TM_WikiAddon_Ecology_Body>
+  <TM_WikiAddon_Ecology_Details>baseGrowthMult never slows growth below vanilla. ResonancePlanter adds +0.25x in a 5x5 square (non-stacking).</TM_WikiAddon_Ecology_Details>
+  <TM_WikiAddon_Medicine_Title>RWoM: Aether Medicine</TM_WikiAddon_Medicine_Title>
+  <TM_WikiAddon_Medicine_Body>5 magical diseases, 5 targeted potions (Ecology crops or Luciferium fallback), 4 relaxants + 4 optional VBrewE drinks, self-treatment, Stabilization Pod, and Antimagic Damper.</TM_WikiAddon_Medicine_Body>
+  <TM_WikiAddon_Medicine_Details>Prophylaxis: 40-80% for 12-48h. Stabilization Pod heals all 10 conditions (-0.14/500t) but does NOT grant 15d parasite immunity.</TM_WikiAddon_Medicine_Details>
+  <TM_WikiAddon_Realms_Title>RWoM: Aether Realms</TM_WikiAddon_Realms_Title>
+  <TM_WikiAddon_Realms_Body>5 endgame 200x200 pocket-map dungeons (Pure/Anima/Wild/Necrotic/Void) opened through the 3x3 Rift Gate.</TM_WikiAddon_Realms_Body>
+  <TM_WikiAddon_Realms_Details>Charge: 2,000u (375u/crystal), 24h stabilize, 5% Twin-Boss, 85% clear threshold, r=5.0 safe zone, auto-extraction on exit.</TM_WikiAddon_Realms_Details>
+  <TM_WikiAddon_Relics_Title>RWoM: Aether Relics</TM_WikiAddon_Relics_Title>
+  <TM_WikiAddon_Relics_Body>Sealed Relics (20% from Voyages) unsealed into 4 aura relics (Ash Seal, Silence Heart, Anima Lantern, Blight Idol) + Lead Casket.</TM_WikiAddon_Relics_Body>
+  <TM_WikiAddon_Relics_Details>Pulses every 500t. BlightIdol heals ALL necrotic undead including hostiles. LeadCasket suppresses strictly within d^2 &lt;= 4.</TM_WikiAddon_Relics_Details>
+  <TM_WikiAddon_Trade_Title>RWoM: Aether Trade &amp; Guilds</TM_WikiAddon_Trade_Title>
+  <TM_WikiAddon_Trade_Body>5 portable Aether canisters, passive Bottling Press, and guild Contract Board tied to planetary fronts.</TM_WikiAddon_Trade_Body>
+  <TM_WikiAddon_Trade_Details>Bottling cycle: 15,000t (6.0h). Payout: count x (Pure 130 / Impurity 165) Silver + 25% Metamagic drop.</TM_WikiAddon_Trade_Details>
+  <TM_WikiAddon_Voyages_Title>RWoM: Aether Voyages</TM_WikiAddon_Voyages_Title>
+  <TM_WikiAddon_Voyages_Body>Portable Field Mana Beacon (r=6.5) and Astral Direction Finder for planetary-front crystal surveys.</TM_WikiAddon_Voyages_Body>
+  <TM_WikiAddon_Voyages_Details>Survey CD: 1d (first scan immediate). Drops front crystal + 20% SealedRelic (else 20% UnknownAspect; 16% eff. if both).</TM_WikiAddon_Voyages_Details>
+  <TM_WikiAddon_Bestiary_Title>RWoM: Aetheric Bestiary</TM_WikiAddon_Bestiary_Title>
+  <TM_WikiAddon_Bestiary_Body>50 Vanilla-style fantasy creatures across 5 Aether affinities (E/N/S sprites), Bestiary Stand, modded biome fallback, and Trade synergy.</TM_WikiAddon_Bestiary_Body>
+  <TM_WikiAddon_Bestiary_Details>Reproduction: 22 Viviparous, 18 Oviparous, 5 CorpseParasite, 4 Budding, 1 SporeBloom. Trade: 45% part contracts.</TM_WikiAddon_Bestiary_Details>
+  <TM_WikiAddon_Academy_Title>RWoM: Arcane Academy</TM_WikiAddon_Academy_Title>
+  <TM_WikiAddon_Academy_Body>Mentor Lectern, Archive Bookcases, Heirloom Grimoires (+1,800 XP), and zero-cost Mentor Initiation by Ascended mages.</TM_WikiAddon_Academy_Body>
+  <TM_WikiAddon_Academy_Details>750t pulse in r=5.5 (max 2 bookcases): +0.16..0.30 LessonBuffHD, 22..38 XP. Grimoire is crafted at Research Bench.</TM_WikiAddon_Academy_Details>
+  <TM_WikiAddon_Elemental_Title>RWoM: Elemental Aether</TM_WikiAddon_Elemental_Title>
+  <TM_WikiAddon_Elemental_Body>Fire, Frost, Lightning, and Gale elemental fields that infuse Pure Crystallizer batches into elemental crystals and spell items.</TM_WikiAddon_Elemental_Body>
+  <TM_WikiAddon_Elemental_Details>C# defaults: hot &gt;= 40C, cold &lt;= -5C, wind &gt;= 1.15. Frost &gt;= 0.35 preserves food. LightningRod redirects 65% (r=22).</TM_WikiAddon_Elemental_Details>
+  <TM_WikiAddon_Metamagic_Title>RWoM: Metamagic</TM_WikiAddon_Metamagic_Title>
+  <TM_WikiAddon_Metamagic_Body>Altar of Aspects deciphers Unknown Aspects into 18 permanent modifiers across 3 slots (Element, Impact, Aether).</TM_WikiAddon_Metamagic_Body>
+  <TM_WikiAddon_Metamagic_Details>Rarities: 55/28/11/4.5/1.5% (1.00x..1.75x). Reductions scale exponentially: max(floor, base^scale). Drawbacks never scale.</TM_WikiAddon_Metamagic_Details>
+  <TM_WikiAddon_RaceSupport_Title>RWoM: Xenotype &amp; Race Support</TM_WikiAddon_RaceSupport_Title>
+  <TM_WikiAddon_RaceSupport_Body>Universal runtime framework discovering every Biotech xenotype and HAR humanlike race — zero hardcoded patches.</TM_WikiAddon_RaceSupport_Body>
+  <TM_WikiAddon_RaceSupport_Details>11 archetypes, point-buy balance, 21 multipliers, once-per-colony seed, RWOM-RS1: preset sharing, and FantasyCE bridge.</TM_WikiAddon_RaceSupport_Details>
+</LanguageData>

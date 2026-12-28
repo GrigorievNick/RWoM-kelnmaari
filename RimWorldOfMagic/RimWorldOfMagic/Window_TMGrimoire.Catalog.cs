@@ -32,6 +32,7 @@ namespace TorannMagic
             private readonly Stack<NavState> backStack = new Stack<NavState>();
             private readonly Stack<NavState> forwardStack = new Stack<NavState>();
             private readonly Hud.TM_SpellRehearsalState wikiRehearsal = new Hud.TM_SpellRehearsalState();
+            private readonly Dictionary<string, bool> sectionExpanded = new Dictionary<string, bool>();
 
             // Interactive simulator states (Mechanics articles)
             private float simBaseHeal = 20f;
@@ -139,6 +140,7 @@ namespace TorannMagic
                 tabs.Add((WikiSection.Martial, "TM_WikiTab_Martial"));
                 tabs.Add((WikiSection.Bestiary, "TM_WikiTab_Bestiary"));
                 tabs.Add((WikiSection.Mechanics, "TM_WikiTab_Mechanics"));
+                tabs.Add((WikiSection.Addons, "TM_WikiTab_Addons"));
 
                 float width = (area.width + 4f) / tabs.Count;
                 for (int i = 0; i < tabs.Count; i++)
@@ -161,6 +163,7 @@ namespace TorannMagic
                     case WikiSection.Martial: return new[] { "All", "Learned", "Stamina", "Passive" };
                     case WikiSection.Bestiary: return new[] { "All", "Golems", "Summons", "Hostile" };
                     case WikiSection.Mechanics: return new[] { "All", "Core", "Aether", "Crafting", "Odyssey", "DLC", "Interactive" };
+                    case WikiSection.Addons: return new[] { "All", "Installed", "NotInstalled" };
                     default: return new[] { "All" };
                 }
             }
@@ -175,6 +178,7 @@ namespace TorannMagic
                     WikiSection.Martial => GrimoireWikiBuilder.BuildMartial(Pawn),
                     WikiSection.Bestiary => GrimoireWikiBuilder.BuildBestiary(Pawn),
                     WikiSection.Mechanics => GrimoireWikiBuilder.BuildMechanics(Pawn),
+                    WikiSection.Addons => GrimoireWikiWeb.BuildAddons(),
                     _ => new List<WikiEntry>()
                 };
                 RebuildMatches();
@@ -272,7 +276,7 @@ namespace TorannMagic
                 }
 
                 // Left list panel
-                float leftW = Mathf.Floor(area.width * 0.33f);
+                float leftW = Mathf.Floor(area.width * 0.29f);
                 var leftOuter = new Rect(area.x, area.y, leftW, area.height);
                 Utils.TMIsekaiUI.Panel(leftOuter);
                 var left = leftOuter.ContractedBy(6f);
@@ -358,19 +362,28 @@ namespace TorannMagic
                         tx += 58f;
                     }
 
-                    float rightBtnW = entry.Icon != null ? 114f : 0f;
+                    string webArticleLbl = "↗ " + "TM_WikiOpenFullPage".Translate().ToString();
+                    float webBtnW = Mathf.Clamp(Text.CalcSize(webArticleLbl).x + 20f, 132f, 220f);
+                    float infoBtnW = entry.Icon != null ? 106f : 0f;
+                    float totalBtnsW = webBtnW + (infoBtnW > 0f ? infoBtnW + 6f : 0f);
                     Text.Font = GameFont.Medium;
                     GUI.color = Utils.TMIsekaiUI.HeaderGold;
-                    Widgets.Label(new Rect(tx, r.y, r.xMax - tx - rightBtnW - 6f, 30f), entry.Title);
+                    Widgets.Label(new Rect(tx, r.y, Mathf.Max(80f, r.xMax - tx - totalBtnsW - 8f), 30f), entry.Title);
                     Text.Font = GameFont.Small;
                     GUI.color = entry.LearnedByPawn ? new Color(0.55f, 0.90f, 0.60f) : TextGray;
                     if (!string.IsNullOrEmpty(entry.Subtitle))
-                        Widgets.Label(new Rect(tx, r.y + 30f, r.xMax - tx - rightBtnW - 6f, 22f), entry.Subtitle);
+                        Widgets.Label(new Rect(tx, r.y + 30f, Mathf.Max(80f, r.xMax - tx - totalBtnsW - 8f), 22f), entry.Subtitle);
                     GUI.color = Color.white;
 
+                    float bx = r.xMax - webBtnW;
+                    var openWebRect = new Rect(bx, r.y + 10f, webBtnW, 28f);
+                    string targetUrl = GrimoireWikiWeb.ResolveEntryUrl(section, entry);
+                    if (Widgets.ButtonText(openWebRect, webArticleLbl))
+                        Application.OpenURL(targetUrl);
+                    TooltipHandler.TipRegion(openWebRect, targetUrl);
                     if (entry.Icon != null)
                     {
-                        if (Widgets.ButtonText(new Rect(r.xMax - rightBtnW, r.y + 10f, rightBtnW, 28f), "ⓘ " + "TM_WikiInfoCard".Translate()))
+                        if (Widgets.ButtonText(new Rect(bx - infoBtnW - 6f, r.y + 10f, infoBtnW, 28f), "ⓘ " + "TM_WikiInfoCard".Translate()))
                             Find.WindowStack.Add(new Dialog_InfoCard(entry.Icon));
                     }
                 });
@@ -672,6 +685,40 @@ namespace TorannMagic
                         GUI.color = Color.white;
                         Widgets.Label(r, entry.Body);
                     });
+                }
+
+                // 7a. Collapsible Deep-Dive Sections (How it works / Formulas / FAQ)
+                if (entry.CollapsibleSections != null && entry.CollapsibleSections.Count > 0)
+                {
+                    foreach (var sec in entry.CollapsibleSections)
+                    {
+                        if (sec == null || string.IsNullOrWhiteSpace(sec.Body)) continue;
+                        var capturedSec = sec;
+                        string stateKey = (entry.Id ?? entry.Title) + "::" + capturedSec.Key;
+                        if (!sectionExpanded.TryGetValue(stateKey, out bool isOpen))
+                            isOpen = !capturedSec.DefaultCollapsed;
+                        float secBodyH = isOpen ? Text.CalcHeight(capturedSec.Body, w - 20f) + 10f : 0f;
+                        float blockH = 28f + secBodyH;
+                        AddBlock(blockH, r =>
+                        {
+                            Widgets.DrawBoxSolid(r, new Color(0.08f, 0.11f, 0.16f, 0.85f));
+                            var hdr = new Rect(r.x, r.y, r.width, 28f);
+                            Widgets.DrawBoxSolid(hdr, new Color(0.14f, 0.20f, 0.28f, 0.90f));
+                            Widgets.DrawHighlightIfMouseover(hdr);
+                            Text.Font = GameFont.Small;
+                            Text.Anchor = TextAnchor.MiddleLeft;
+                            GUI.color = Utils.TMIsekaiUI.LabelGold;
+                            Widgets.Label(new Rect(hdr.x + 8f, hdr.y, hdr.width - 16f, hdr.height), (isOpen ? "▾ " : "▸ ") + capturedSec.Title);
+                            GUI.color = Color.white;
+                            Text.Anchor = TextAnchor.UpperLeft;
+                            if (Widgets.ButtonInvisible(hdr))
+                                sectionExpanded[stateKey] = !isOpen;
+                            if (isOpen)
+                            {
+                                Widgets.Label(new Rect(r.x + 10f, r.y + 32f, r.width - 20f, secBodyH - 4f), capturedSec.Body);
+                            }
+                        });
+                    }
                 }
 
                 // 7b. Full Class Spells & Abilities Roster Card (Classes tab)

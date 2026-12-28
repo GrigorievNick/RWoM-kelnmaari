@@ -44,7 +44,7 @@ namespace TorannMagic
                 closeOnCancel = true;
             }
 
-            public override Vector2 InitialSize => FitGrimoireDialog(1040f, 740f);
+            public override Vector2 InitialSize => FitGrimoireDialog(1280f, 820f);
 
             private void DrawPathDashboard(Rect area)
             {
@@ -72,15 +72,17 @@ namespace TorannMagic
                 // Quick navigation jump bar at the top of My Path
                 AddCard(34f, inner =>
                 {
-                    float bw = (inner.width - 12f) / 4f;
+                    float bw = (inner.width - 16f) / 5f;
                     if (Widgets.ButtonText(new Rect(inner.x, inner.y, bw, 30f), "TM_WikiTab_Classes".Translate()))
                         NavigateTo(WikiSection.Classes, null);
-                    if (Widgets.ButtonText(new Rect(inner.x + bw + 4f, inner.y, bw, 30f), "TM_WikiTab_Spells".Translate()))
+                    if (Widgets.ButtonText(new Rect(inner.x + (bw + 4f), inner.y, bw, 30f), "TM_WikiTab_Spells".Translate()))
                         NavigateTo(WikiSection.Spells, null);
                     if (Widgets.ButtonText(new Rect(inner.x + (bw + 4f) * 2f, inner.y, bw, 30f), "TM_WikiTab_Martial".Translate()))
                         NavigateTo(WikiSection.Martial, null);
                     if (Widgets.ButtonText(new Rect(inner.x + (bw + 4f) * 3f, inner.y, bw, 30f), "TM_WikiTab_Mechanics".Translate()))
                         NavigateTo(WikiSection.Mechanics, "mech:aether_flow");
+                    if (Widgets.ButtonText(new Rect(inner.x + (bw + 4f) * 4f, inner.y, bw, 30f), "TM_WikiTab_Addons".Translate()))
+                        NavigateTo(WikiSection.Addons, null);
                 });
 
                 if (!enrolled || state.Disciplines.Count == 0)
@@ -293,12 +295,19 @@ namespace TorannMagic
                     GUI.enabled = true;
                     x += 40f;
 
+                    string webLbl = "↗ " + "TM_WikiOpenWeb".Translate().ToString();
+                    float webW = Mathf.Clamp(Text.CalcSize(webLbl).x + 22f, 150f, 250f);
+                    var webBtnRect = new Rect(rect.width - webW - 34f, 2f, webW, 28f);
+                    if (Widgets.ButtonText(webBtnRect, webLbl))
+                        Application.OpenURL(GrimoireWikiWeb.ResolveEntryUrl(section, selected));
+                    TooltipHandler.TipRegion(webBtnRect, GrimoireWikiWeb.ResolveEntryUrl(section, selected));
+
                     Text.Font = GameFont.Medium;
                     GUI.color = Utils.TMIsekaiUI.HeaderGold;
                     string headerTitle = pawn != null
                         ? "TM_WikiTitle".Translate() + " — " + pawn.LabelShortCap
                         : "TM_WikiTitle".Translate().ToString();
-                    Widgets.Label(new Rect(x, 0f, rect.width - x - 36f, 34f), headerTitle);
+                    Widgets.Label(new Rect(x, 0f, Mathf.Max(80f, webBtnRect.x - x - 8f), 34f), headerTitle);
                     GUI.color = Color.white;
                     Text.Font = GameFont.Small;
 

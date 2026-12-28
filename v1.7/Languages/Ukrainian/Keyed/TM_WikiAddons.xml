@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_WikiTab_Addons>Адони (14)</TM_WikiTab_Addons>
+  <TM_WikiFilter_Installed>Встановлено</TM_WikiFilter_Installed>
+  <TM_WikiFilter_NotInstalled>Не встановлено</TM_WikiFilter_NotInstalled>
+  <TM_WikiOpenWeb>Веб-вікі</TM_WikiOpenWeb>
+  <TM_WikiOpenFullPage>Відкрити в браузері</TM_WikiOpenFullPage>
+  <TM_WikiSection_Formulas>Формули та деталі</TM_WikiSection_Formulas>
+  <TM_WikiSection_FAQ>FAQ і поради</TM_WikiSection_FAQ>
+  <TM_WikiAddon_Installed>Встановлено</TM_WikiAddon_Installed>
+  <TM_WikiAddon_NotInstalled>Не встановлено</TM_WikiAddon_NotInstalled>
+  <TM_WikiMech_AetherFlow_Formulas>Точні ID слотів: -1 Pure, 0 Necrotic Miasma, 1 Wild Surge, 2 Anima Grace, 3 Void Haze.\nСпіввідношення труб: 2.5 од. на 1.0 домішки. Анігіляція: Anima/Necrotic 0.42, Anima/Void 0.22.\nКристалізатори: Індустр. 500u/9г (250 Вт), Середньовіч. 600u/24г, Неоліт. 700u/24г.</TM_WikiMech_AetherFlow_Formulas>
+  <TM_WikiMech_AetherFlow_FAQ>П: Що таке Gale Aether? В: Це ресурс RWOM-Elemental-Aether (вітер &gt;= 1.15).\nП: Немає «Пріоритет» на Таємній кузні? В: Увімкніть TM_Magic, не-Faceless/не-Дух, мана &gt;= 50.</TM_WikiMech_AetherFlow_FAQ>
+  <TM_WikiMech_Progression_FAQ>П: Чи можна вознести два класи? В: Ні, ліміт — 1 Ascended на пішака.\nП: Помилка Spirit Rebirth? В: На трупі є hediff поза білим списком.</TM_WikiMech_Progression_FAQ>
+  <TM_WikiMech_Necro_Formulas>Слоти: 5 база + 4 обеліски x 5 = 25 (BodySize &gt;= 1.5 коштує 2).\nПодаток за перевищення: 1..5 = 2.0x, 6..10 = 2.5x, 11..15 = 3.0x.</TM_WikiMech_Necro_Formulas>
+  <TM_WikiAddon_Appliance_Title>RWoM: Ефірні прилади</TM_WikiAddon_Appliance_Title>
+  <TM_WikiAddon_Appliance_Body>21 споруда на трубному ефірі з імунітетом до спалахів та EMP.</TM_WikiAddon_Appliance_Body>
+  <TM_WikiAddon_Appliance_Details>Pure 1.00x | Necrotic 0.85x (крематорий 1.40x) | Wild 1.35x (8% опік) | Anima 1.10x/0.85x.</TM_WikiAddon_Appliance_Details>
+  <TM_WikiAddon_Bastion_Title>RWoM: Ефірний бастіон</TM_WikiAddon_Bastion_Title>
+  <TM_WikiAddon_Bastion_Body>5 оборонних споруд: шлюз, пілон бар'єру і 3 міни.</TM_WikiAddon_Bastion_Body>
+  <TM_WikiAddon_Bastion_Details>Стабілізація r=5.9 vs Карантин r=4.5. NecroticMine зачіпає й своїх живих.</TM_WikiAddon_Bastion_Details>
+  <TM_WikiAddon_Crystalloid_Title>RWoM: Ефірні кристалоїди</TM_WikiAddon_Crystalloid_Title>
+  <TM_WikiAddon_Crystalloid_Body>Потрібен Biotech. 3 ксенотипи, 3 расові класи (18 заклинань) і конструкти.</TM_WikiAddon_Crystalloid_Body>
+  <TM_WikiAddon_Crystalloid_Details>+80% межа щільності. PanelWall 0x кулі. Void 12% Ekrian Shard.</TM_WikiAddon_Crystalloid_Details>
+  <TM_WikiAddon_Ecology_Title>RWoM: Ефірна екологія</TM_WikiAddon_Ecology_Title>
+  <TM_WikiAddon_Ecology_Body>9 ефірних культур із RawMagicyte, кристалами та 6 реагентами.</TM_WikiAddon_Ecology_Body>
+  <TM_WikiAddon_Ecology_Details>baseGrowthMult не штрафує ріст. Клумба дає +0.25x у квадраті 5x5.</TM_WikiAddon_Ecology_Details>
+  <TM_WikiAddon_Medicine_Title>RWoM: Ефірна медицина</TM_WikiAddon_Medicine_Title>
+  <TM_WikiAddon_Medicine_Body>5 магічних хвороб, 5 зілль, напої VBrewE, капсула та демпфер.</TM_WikiAddon_Medicine_Body>
+  <TM_WikiAddon_Medicine_Details>Профілактика 40-80%. Капсула не дає 15д імунітету від паразитів.</TM_WikiAddon_Medicine_Details>
+  <TM_WikiAddon_Realms_Title>RWoM: Ефірні світи</TM_WikiAddon_Realms_Title>
+  <TM_WikiAddon_Realms_Body>5 вимірів 200x200 через Браму Розлому 3x3.</TM_WikiAddon_Realms_Body>
+  <TM_WikiAddon_Realms_Details>2 000u, 24г, 5% подвійний бос, 85% зачистки, зона r=5.0, авто-евакуація.</TM_WikiAddon_Realms_Details>
+  <TM_WikiAddon_Relics_Title>RWoM: Ефірні реліквії</TM_WikiAddon_Relics_Title>
+  <TM_WikiAddon_Relics_Body>Запечатані реліквії (20% з Voyages), 4 аури та Свинцевий саркофаг.</TM_WikiAddon_Relics_Body>
+  <TM_WikiAddon_Relics_Details>BlightIdol лікує й ворожу нежить. LeadCasket: d^2 &lt;= 4.</TM_WikiAddon_Relics_Details>
+  <TM_WikiAddon_Trade_Title>RWoM: Торгівля ефіром і гільдії</TM_WikiAddon_Trade_Title>
+  <TM_WikiAddon_Trade_Body>5 каністр, прес 6.0г і дошка контрактів.</TM_WikiAddon_Trade_Body>
+  <TM_WikiAddon_Trade_Details>Оплата: count x (130 Pure / 165 домішка) срібла + 25% Метамагія.</TM_WikiAddon_Trade_Details>
+  <TM_WikiAddon_Voyages_Title>RWoM: Ефірні мандри</TM_WikiAddon_Voyages_Title>
+  <TM_WikiAddon_Voyages_Body>Польовий маяк (r=6.5) та Астральний пеленгатор.</TM_WikiAddon_Voyages_Body>
+  <TM_WikiAddon_Voyages_Details>1д КД (перший одразу), 20% реліквія / 16% еф. аспект.</TM_WikiAddon_Voyages_Details>
+  <TM_WikiAddon_Bestiary_Title>RWoM: Ефірний бестіарій</TM_WikiAddon_Bestiary_Title>
+  <TM_WikiAddon_Bestiary_Body>50 істот (E/N/S), стенд і контракти Trade.</TM_WikiAddon_Bestiary_Body>
+  <TM_WikiAddon_Bestiary_Details>Розмноження 22/18/5/4/1. 45% контрактів Trade просять частини.</TM_WikiAddon_Bestiary_Details>
+  <TM_WikiAddon_Academy_Title>RWoM: Арканна академія</TM_WikiAddon_Academy_Title>
+  <TM_WikiAddon_Academy_Body>Кафедра, шафи, Гримуар (+1 800 XP) та наставництво.</TM_WikiAddon_Academy_Body>
+  <TM_WikiAddon_Academy_Details>750t (r=5.5, макс 2 шафи): +0.16..0.30, 22..38 XP.</TM_WikiAddon_Academy_Details>
+  <TM_WikiAddon_Elemental_Title>RWoM: Стихійний ефір</TM_WikiAddon_Elemental_Title>
+  <TM_WikiAddon_Elemental_Body>Поля Вогню, Морозу, Блискавки та Gale.</TM_WikiAddon_Elemental_Body>
+  <TM_WikiAddon_Elemental_Details>C#: &gt;=40C, &lt;=-5C, вітер &gt;=1.15. Громовідвід 65%.</TM_WikiAddon_Elemental_Details>
+  <TM_WikiAddon_Metamagic_Title>RWoM: Метамагія</TM_WikiAddon_Metamagic_Title>
+  <TM_WikiAddon_Metamagic_Body>Вівтар розшифровує 18 модифікаторів у 3 слоти (Element/Impact/Aether).</TM_WikiAddon_Metamagic_Body>
+  <TM_WikiAddon_Metamagic_Details>Рідкості 55/28/11/4.5/1.5% (1.00..1.75x). Зменшення: max(floor, base^scale).</TM_WikiAddon_Metamagic_Details>
+  <TM_WikiAddon_RaceSupport_Title>RWoM: Підтримка ксенотипів і рас</TM_WikiAddon_RaceSupport_Title>
+  <TM_WikiAddon_RaceSupport_Body>Універсальний фреймворк Biotech/HAR без жорстких патчів.</TM_WikiAddon_RaceSupport_Body>
+  <TM_WikiAddon_RaceSupport_Details>11 архетипів, point-buy, 21 множник, RWOM-RS1: пресети.</TM_WikiAddon_RaceSupport_Details>
+</LanguageData>

@@ -468,8 +468,15 @@ namespace TorannMagic
         private void DrawInitiationControls(float width, float y)
         {
             var guideLabel = ClassProgressionFeature.Enabled ? "TM_PathGuide" : "TM_WikiTitle";
-            if (Widgets.ButtonText(new Rect(0f, y, width, 32f), guideLabel.Translate()))
+            float webBtnW = Mathf.Clamp(width * 0.34f, 64f, 96f);
+            float guideBtnW = Mathf.Max(60f, width - webBtnW - 4f);
+            if (Widgets.ButtonText(new Rect(0f, y, guideBtnW, 32f), guideLabel.Translate()))
                 Find.WindowStack.Add(new PathGuide(this));
+            var webRect = new Rect(guideBtnW + 4f, y, webBtnW, 32f);
+            string webUrl = GrimoireWikiWeb.BuildUrl("home");
+            if (Widgets.ButtonText(webRect, "↗ " + "TM_WikiOpenWeb".Translate().ToString()))
+                Application.OpenURL(webUrl);
+            TooltipHandler.TipRegion(webRect, webUrl);
             y += 40f;
             if (Widgets.ButtonText(new Rect(0f,y,width,32f),"TM_ClassEffectsTitle".Translate()))
                 Find.WindowStack.Add(new ClassEffectsWindow(pawn));
