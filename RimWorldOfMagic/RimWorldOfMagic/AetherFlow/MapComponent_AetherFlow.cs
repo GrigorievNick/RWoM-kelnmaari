@@ -168,6 +168,9 @@ namespace TorannMagic.AetherFlow
 
         // Scribe buffer
         private byte[] savedQuantizedDensity;
+        private List<string> savedExtraImpDefs;
+        private List<int> savedExtraImpIndices;
+        private List<float> savedExtraImpValues;
         private bool loadedFromQuantizedSave;
         private bool migratedSovereignImplantStockpiles;
         private Vector2 cachedVeinDir = new Vector2(0.86f, 0.50f);
@@ -311,6 +314,13 @@ namespace TorannMagic.AetherFlow
                 solver.ImportQuantizedDensityBytes(savedQuantizedDensity, stride: 2);
                 savedQuantizedDensity = null;
                 loadedFromQuantizedSave = true;
+            }
+            if (savedExtraImpDefs != null && savedExtraImpIndices != null && savedExtraImpValues != null)
+            {
+                solver.ImportSparseExtraImpurities(savedExtraImpDefs, savedExtraImpIndices, savedExtraImpValues);
+                savedExtraImpDefs = null;
+                savedExtraImpIndices = null;
+                savedExtraImpValues = null;
             }
         }
 
@@ -2888,8 +2898,15 @@ namespace TorannMagic.AetherFlow
                 if (activeStepTask != null && !activeStepTask.IsCompleted)
                     activeStepTask.Wait(100);
                 savedQuantizedDensity = solver.ExportQuantizedDensityBytes(stride: 2);
+                savedExtraImpDefs ??= new List<string>();
+                savedExtraImpIndices ??= new List<int>();
+                savedExtraImpValues ??= new List<float>();
+                solver.ExportSparseExtraImpurities(savedExtraImpDefs, savedExtraImpIndices, savedExtraImpValues);
             }
             DataExposeUtility.LookByteArray(ref savedQuantizedDensity, "TM_aetherDensityGridQ2");
+            Scribe_Collections.Look(ref savedExtraImpDefs, "TM_aetherExtraImpDefs", LookMode.Value);
+            Scribe_Collections.Look(ref savedExtraImpIndices, "TM_aetherExtraImpIdx", LookMode.Value);
+            Scribe_Collections.Look(ref savedExtraImpValues, "TM_aetherExtraImpVal", LookMode.Value);
             Scribe_Values.Look(ref migratedSovereignImplantStockpiles, "TM_migratedSovereignImplantStockpiles", false);
         }
     }

@@ -19,19 +19,64 @@ namespace TorannMagic.AetherFlow
         public float Impurity1;        // Wild Surge
         public float Impurity2;        // Anima Grace
         public float Impurity3;        // Void Haze
+        internal float[][] ExtraSource;
+        internal int ExtraCellIndex;
+        internal int ExtraChannelCount;
 
         public float Speed => Mathf.Sqrt(VelocityX * VelocityX + VelocityZ * VelocityZ);
 
         public float GetImpurity(int slot)
         {
-            return slot switch
+            switch (slot)
             {
-                0 => Impurity0,
-                1 => Impurity1,
-                2 => Impurity2,
-                3 => Impurity3,
-                _ => 0f
-            };
+                case 0: return Impurity0;
+                case 1: return Impurity1;
+                case 2: return Impurity2;
+                case 3: return Impurity3;
+                default:
+                    if (slot >= 4 && ExtraSource != null && slot < ExtraChannelCount && slot < ExtraSource.Length)
+                    {
+                        float[] ch = ExtraSource[slot];
+                        if (ch != null && (uint)ExtraCellIndex < (uint)ch.Length)
+                            return ch[ExtraCellIndex];
+                    }
+                    return 0f;
+            }
+        }
+
+        public float MaxImpurity()
+        {
+            float peak = Mathf.Max(Mathf.Max(Impurity0, Impurity1), Mathf.Max(Impurity2, Impurity3));
+            if (ExtraSource != null)
+            {
+                int limit = Math.Min(ExtraChannelCount, ExtraSource.Length);
+                for (int c = 4; c < limit; c++)
+                {
+                    float[] ch = ExtraSource[c];
+                    if (ch != null && (uint)ExtraCellIndex < (uint)ch.Length)
+                    {
+                        float v = ch[ExtraCellIndex];
+                        if (v > peak) peak = v;
+                    }
+                }
+            }
+            return peak;
+        }
+
+        public float TotalImpurity()
+        {
+            float sum = Impurity0 + Impurity1 + Impurity2 + Impurity3;
+            if (ExtraSource != null)
+            {
+                int limit = Math.Min(ExtraChannelCount, ExtraSource.Length);
+                for (int c = 4; c < limit; c++)
+                {
+                    float[] ch = ExtraSource[c];
+                    if (ch != null && (uint)ExtraCellIndex < (uint)ch.Length)
+                        sum += ch[ExtraCellIndex];
+                }
+            }
+            return sum;
         }
 
         public int DominantImpurity(out float strength)
@@ -42,6 +87,19 @@ namespace TorannMagic.AetherFlow
             if (Impurity1 > strength) { strength = Impurity1; best = 1; }
             if (Impurity2 > strength) { strength = Impurity2; best = 2; }
             if (Impurity3 > strength) { strength = Impurity3; best = 3; }
+            if (ExtraSource != null)
+            {
+                int limit = Math.Min(ExtraChannelCount, ExtraSource.Length);
+                for (int c = 4; c < limit; c++)
+                {
+                    float[] ch = ExtraSource[c];
+                    if (ch != null && (uint)ExtraCellIndex < (uint)ch.Length)
+                    {
+                        float v = ch[ExtraCellIndex];
+                        if (v > strength) { strength = v; best = c; }
+                    }
+                }
+            }
             if (best < 0) strength = 0f;
             return best;
         }
@@ -89,7 +147,37 @@ namespace TorannMagic.AetherFlow
         public float[] ReadDensity => densityBuf[activeReadIndex];
         public float[] ReadVelX => velXBuf[activeReadIndex];
         public float[] ReadVelZ => velZBuf[activeReadIndex];
-        public float[] ReadImpurity(int slot) => impBuf[activeReadIndex][slot];
+        public int AllocatedChannelCount => impBuf[activeReadIndex].Length;
+        public float[] ReadImpurity(int slot)
+        {
+            EnsureChannelCapacity(slot + 1);
+            return impBuf[activeReadIndex][slot];
+        }
+
+        private readonly object channelResizeLock = new object();
+
+        public void EnsureChannelCapacity(int requiredChannels = -1)
+        {
+            int want = requiredChannels > 0 ? requiredChannels : TMAetherImpurityRegistry.ChannelCount;
+            if (want < TMAetherImpurityRegistry.CoreChannelCount)
+                want = TMAetherImpurityRegistry.CoreChannelCount;
+            if (impBuf[0] != null && impBuf[0].Length >= want) return;
+            lock (channelResizeLock)
+            {
+                if (impBuf[0] != null && impBuf[0].Length >= want) return;
+                for (int b = 0; b < 2; b++)
+                {
+                    float[][] oldArr = impBuf[b];
+                    int oldLen = oldArr != null ? oldArr.Length : 0;
+                    float[][] newArr = new float[want][];
+                    for (int c = 0; c < oldLen; c++)
+                        newArr[c] = oldArr[c];
+                    for (int c = oldLen; c < want; c++)
+                        newArr[c] = new float[CellCount];
+                    impBuf[b] = newArr;
+                }
+            }
+        }
 
         public ViscousAetherSolver(int width, int height, float initialDensity = 1.0f)
         {
@@ -97,13 +185,14 @@ namespace TorannMagic.AetherFlow
             Height = Mathf.Max(1, height);
             CellCount = Width * Height;
 
+            int initChannels = Math.Max(TMAetherImpurityRegistry.CoreChannelCount, TMAetherImpurityRegistry.ChannelCount);
             for (int b = 0; b < 2; b++)
             {
                 densityBuf[b] = new float[CellCount];
                 velXBuf[b] = new float[CellCount];
                 velZBuf[b] = new float[CellCount];
-                impBuf[b] = new float[TMAetherImpurityRegistry.ChannelCount][];
-                for (int c = 0; c < TMAetherImpurityRegistry.ChannelCount; c++)
+                impBuf[b] = new float[initChannels][];
+                for (int c = 0; c < initChannels; c++)
                     impBuf[b][c] = new float[CellCount];
             }
 
@@ -132,6 +221,7 @@ namespace TorannMagic.AetherFlow
         {
             if ((uint)idx >= (uint)CellCount) return default;
             int r = activeReadIndex;
+            float[][] impR = impBuf[r];
             return new LocalAetherCellSample
             {
                 Density = densityBuf[r][idx],
@@ -142,10 +232,13 @@ namespace TorannMagic.AetherFlow
                 HasFilterGrate = FilterGrateMask[idx] != 0,
                 FilterGrateLevel = FilterGrateMask[idx],
                 HasPipeConduit = PipeConduitMask[idx] != 0,
-                Impurity0 = impBuf[r][0][idx],
-                Impurity1 = impBuf[r][1][idx],
-                Impurity2 = impBuf[r][2][idx],
-                Impurity3 = impBuf[r][3][idx]
+                Impurity0 = impR[0][idx],
+                Impurity1 = impR[1][idx],
+                Impurity2 = impR[2][idx],
+                Impurity3 = impR[3][idx],
+                ExtraSource = impR.Length > TMAetherImpurityRegistry.CoreChannelCount ? impR : null,
+                ExtraCellIndex = idx,
+                ExtraChannelCount = impR.Length
             };
         }
 
@@ -179,16 +272,19 @@ namespace TorannMagic.AetherFlow
 
         public void AddImpurityImmediate(int idx, int slot, float delta)
         {
-            if ((uint)idx >= (uint)CellCount || (uint)slot >= TMAetherImpurityRegistry.ChannelCount) return;
+            if ((uint)idx >= (uint)CellCount || slot < 0) return;
+            if (slot >= TMAetherImpurityRegistry.ChannelCount) return;
             if (Permeability[idx] <= 0.001f && DuctMask[idx] == 0) return;
+            EnsureChannelCapacity(slot + 1);
             int r = activeReadIndex;
             impBuf[r][slot][idx] = Mathf.Clamp01(impBuf[r][slot][idx] + delta);
         }
 
         public float ConsumeImpurityImmediate(int idx, int slot, float requested)
         {
-            if ((uint)idx >= (uint)CellCount || (uint)slot >= TMAetherImpurityRegistry.ChannelCount || requested <= 0f)
+            if ((uint)idx >= (uint)CellCount || slot < 0 || slot >= TMAetherImpurityRegistry.ChannelCount || requested <= 0f)
                 return 0f;
+            EnsureChannelCapacity(slot + 1);
             int r = activeReadIndex;
             float avail = impBuf[r][slot][idx];
             float taken = Mathf.Min(avail, requested);
@@ -242,6 +338,9 @@ namespace TorannMagic.AetherFlow
             float globalImpurityStrength,
             float viscositySetting = 1.0f)
         {
+            int activeCh = TMAetherImpurityRegistry.ChannelCount;
+            EnsureChannelCapacity(activeCh);
+
             int r = activeReadIndex;
             int w = 1 - r;
 
@@ -254,6 +353,7 @@ namespace TorannMagic.AetherFlow
             float[] vxW = velXBuf[w];
             float[] vzW = velZBuf[w];
             float[][] impW = impBuf[w];
+            if (activeCh > impR.Length) activeCh = impR.Length;
 
             float[] permArr = Permeability;
             float[] resArr = NaturalResonance;
@@ -302,6 +402,28 @@ namespace TorannMagic.AetherFlow
             float dec3 = TMAetherImpurityRegistry.GetSlot(3)?.decayPerStep ?? 0.00048f;
             float anRate0 = TMAetherImpurityRegistry.GetSlot(0)?.annihilationRate ?? 0.42f;
             float anRate3 = 0.22f;
+
+            int extraCount = activeCh > TMAetherImpurityRegistry.CoreChannelCount
+                ? activeCh - TMAetherImpurityRegistry.CoreChannelCount
+                : 0;
+            float[] extraDec = extraCount > 0 ? new float[extraCount] : null;
+            float[] extraIndoorDec = extraCount > 0 ? new float[extraCount] : null;
+            bool[] extraHarmful = extraCount > 0 ? new bool[extraCount] : null;
+            int[] extraOppSlot = extraCount > 0 ? new int[extraCount] : null;
+            float[] extraAnRate = extraCount > 0 ? new float[extraCount] : null;
+            if (extraCount > 0)
+            {
+                for (int e = 0; e < extraCount; e++)
+                {
+                    int slot = TMAetherImpurityRegistry.CoreChannelCount + e;
+                    var def = TMAetherImpurityRegistry.GetSlot(slot);
+                    extraDec[e] = def?.decayPerStep ?? 0.004f;
+                    extraIndoorDec[e] = def?.indoorDecayScale ?? 0.35f;
+                    extraHarmful[e] = def?.harmfulFilterable ?? true;
+                    extraOppSlot[e] = TMAetherImpurityRegistry.GetAnnihilationPartner(slot, out float ar);
+                    extraAnRate[e] = ar;
+                }
+            }
 
             // 1. Momentum & Velocity Field Update with Tangential Obstacle Deflection & Leyline Channeling
             for (int z = 0; z < height; z++)
@@ -508,6 +630,11 @@ namespace TorannMagic.AetherFlow
                         i1W[idx] = 0f;
                         i2W[idx] = 0f;
                         i3W[idx] = 0f;
+                        if (extraCount > 0)
+                        {
+                            for (int c = TMAetherImpurityRegistry.CoreChannelCount; c < activeCh; c++)
+                                impW[c][idx] = 0f;
+                        }
                         continue;
                     }
 
@@ -528,6 +655,11 @@ namespace TorannMagic.AetherFlow
                             i1W[idx] = i1R[idx] + (i1R[inIdx] - i1R[idx]) * 0.45f;
                             i2W[idx] = i2R[idx] + (i2R[inIdx] - i2R[idx]) * 0.45f;
                             i3W[idx] = i3R[idx] + (i3R[inIdx] - i3R[idx]) * 0.45f;
+                            if (extraCount > 0)
+                            {
+                                for (int c = TMAetherImpurityRegistry.CoreChannelCount; c < activeCh; c++)
+                                    impW[c][idx] = impR[c][idx] + (impR[c][inIdx] - impR[c][idx]) * 0.45f;
+                            }
                         }
                         else
                         {
@@ -544,6 +676,14 @@ namespace TorannMagic.AetherFlow
                             i1W[idx] = i1R[idx] + (gImp1 - i1R[idx]) * 0.25f;
                             i2W[idx] = i2R[idx] + (gImp2 - i2R[idx]) * 0.25f;
                             i3W[idx] = i3R[idx] + (gImp3 - i3R[idx]) * 0.25f;
+                            if (extraCount > 0)
+                            {
+                                for (int c = TMAetherImpurityRegistry.CoreChannelCount; c < activeCh; c++)
+                                {
+                                    float gImpC = globalImpuritySlot == c ? globalImpurityStrength : 0f;
+                                    impW[c][idx] = impR[c][idx] + (gImpC - impR[c][idx]) * 0.25f;
+                                }
+                            }
                         }
                         continue;
                     }
@@ -662,12 +802,27 @@ namespace TorannMagic.AetherFlow
                     float anyImp1 = i1R[idx] + i1R[idxL] + i1R[idxR] + i1R[idxD] + i1R[idxU];
                     float anyImp2 = i2R[idx] + i2R[idxL] + i2R[idxR] + i2R[idxD] + i2R[idxU];
                     float anyImp3 = i3R[idx] + i3R[idxL] + i3R[idxR] + i3R[idxD] + i3R[idxU];
-                    if (anyImp0 + anyImp1 + anyImp2 + anyImp3 <= 0f)
+                    float anyExtra = 0f;
+                    if (extraCount > 0)
+                    {
+                        for (int c = TMAetherImpurityRegistry.CoreChannelCount; c < activeCh; c++)
+                        {
+                            float[] icR = impR[c];
+                            float sC = icR[idx] + icR[idxL] + icR[idxR] + icR[idxD] + icR[idxU];
+                            if (sC > 0f) { anyExtra += sC; break; }
+                        }
+                    }
+                    if (anyImp0 + anyImp1 + anyImp2 + anyImp3 + anyExtra <= 0f)
                     {
                         i0W[idx] = 0f;
                         i1W[idx] = 0f;
                         i2W[idx] = 0f;
                         i3W[idx] = 0f;
+                        if (extraCount > 0)
+                        {
+                            for (int c = TMAetherImpurityRegistry.CoreChannelCount; c < activeCh; c++)
+                                impW[c][idx] = 0f;
+                        }
                         continue;
                     }
 
@@ -677,7 +832,7 @@ namespace TorannMagic.AetherFlow
                     float roofDecayScale = roofArr[idx] != 0 ? 0.35f : 1.0f;
 
                     float hiL = 0f, hiR = 0f, hiD = 0f, hiU = 0f;
-                    if (anyImp0 + anyImp1 + anyImp3 > 0f)
+                    if (anyImp0 + anyImp1 + anyImp3 + anyExtra > 0f)
                     {
                         hiL = (blockHarmfulSelf || fgArr[idxL] != 0) ? 0f : cL;
                         hiR = (blockHarmfulSelf || fgArr[idxR] != 0) ? 0f : cR;
@@ -730,6 +885,58 @@ namespace TorannMagic.AetherFlow
                     i1W[idx] = n1 < 0f ? 0f : (n1 > 1f ? 1f : n1);
                     i2W[idx] = n2 < 0f ? 0f : (n2 > 1f ? 1f : n2);
                     i3W[idx] = n3 < 0f ? 0f : (n3 > 1f ? 1f : n3);
+
+                    if (extraCount > 0)
+                    {
+                        bool isRoofed = roofArr[idx] != 0;
+                        for (int e = 0; e < extraCount; e++)
+                        {
+                            int c = TMAetherImpurityRegistry.CoreChannelCount + e;
+                            float[] icR = impR[c];
+                            float sC = icR[idx] + icR[idxL] + icR[idxR] + icR[idxD] + icR[idxU];
+                            if (sC <= 0f)
+                            {
+                                impW[c][idx] = 0f;
+                                continue;
+                            }
+                            float decC = extraDec[e] * (isRoofed ? extraIndoorDec[e] : 1.0f);
+                            float nC;
+                            if (extraHarmful[e])
+                            {
+                                nC = StepImpurityConservative(icR, idx, idxL, idxR, idxD, idxU, hiL, hiR, hiD, hiU, rawUL, rawUR, rawVD, rawVU, conservativeAdvScale, impDiff, decC);
+                                if (blockHarmfulSelf) nC *= 0.15f;
+                            }
+                            else
+                            {
+                                float anL = (blockAllImpSelf || fgArr[idxL] >= 2) ? 0f : cL;
+                                float anR = (blockAllImpSelf || fgArr[idxR] >= 2) ? 0f : cR;
+                                float anD = (blockAllImpSelf || fgArr[idxD] >= 2) ? 0f : cD;
+                                float anU = (blockAllImpSelf || fgArr[idxU] >= 2) ? 0f : cU;
+                                nC = StepImpurityConservative(icR, idx, idxL, idxR, idxD, idxU, anL, anR, anD, anU, rawUL, rawUR, rawVD, rawVU, conservativeAdvScale, impDiff, decC);
+                                if (blockAllImpSelf) nC *= 0.15f;
+                            }
+                            impW[c][idx] = nC < 0f ? 0f : (nC > 1f ? 1f : nC);
+                        }
+
+                        // Mutual annihilation for dynamic addon pairs (e.g. Pyro <-> Cryo)
+                        for (int e = 0; e < extraCount; e++)
+                        {
+                            int opp = extraOppSlot[e];
+                            if (opp < 0 || opp >= activeCh) continue;
+                            int c = TMAetherImpurityRegistry.CoreChannelCount + e;
+                            if (opp > c || opp < TMAetherImpurityRegistry.CoreChannelCount)
+                            {
+                                float a = impW[c][idx];
+                                float b = impW[opp][idx];
+                                if (a > 0.001f && b > 0.001f)
+                                {
+                                    float cancel = (a < b ? a : b) * extraAnRate[e];
+                                    impW[c][idx] = a > cancel ? a - cancel : 0f;
+                                    impW[opp][idx] = b > cancel ? b - cancel : 0f;
+                                }
+                            }
+                        }
+                    }
                 }
             }
 
@@ -870,6 +1077,59 @@ namespace TorannMagic.AetherFlow
                     densityBuf[0][idx] = rho;
                     densityBuf[1][idx] = rho;
                 }
+            }
+        }
+
+        public void ExportSparseExtraImpurities(
+            System.Collections.Generic.List<string> outDefs,
+            System.Collections.Generic.List<int> outIndices,
+            System.Collections.Generic.List<float> outValues,
+            float threshold = 0.02f)
+        {
+            outDefs.Clear();
+            outIndices.Clear();
+            outValues.Clear();
+            int activeCh = TMAetherImpurityRegistry.ChannelCount;
+            if (activeCh <= TMAetherImpurityRegistry.CoreChannelCount) return;
+            float[][] impR = impBuf[activeReadIndex];
+            int limit = Math.Min(activeCh, impR.Length);
+            for (int c = TMAetherImpurityRegistry.CoreChannelCount; c < limit; c++)
+            {
+                string defName = TMAetherImpurityRegistry.GetDefName(c);
+                if (string.IsNullOrEmpty(defName)) continue;
+                float[] ch = impR[c];
+                for (int i = 0; i < CellCount; i++)
+                {
+                    float v = ch[i];
+                    if (v >= threshold)
+                    {
+                        outDefs.Add(defName);
+                        outIndices.Add(i);
+                        outValues.Add(v);
+                    }
+                }
+            }
+        }
+
+        public void ImportSparseExtraImpurities(
+            System.Collections.Generic.List<string> defs,
+            System.Collections.Generic.List<int> indices,
+            System.Collections.Generic.List<float> values)
+        {
+            if (defs == null || indices == null || values == null) return;
+            int n = Math.Min(defs.Count, Math.Min(indices.Count, values.Count));
+            if (n == 0) return;
+            EnsureChannelCapacity();
+            for (int i = 0; i < n; i++)
+            {
+                int slot = TMAetherImpurityRegistry.GetSlotIndex(defs[i]);
+                int idx = indices[i];
+                if (slot < TMAetherImpurityRegistry.CoreChannelCount || (uint)idx >= (uint)CellCount) continue;
+                float v = Mathf.Clamp01(values[i]);
+                if (v <= 0.001f) continue;
+                EnsureChannelCapacity(slot + 1);
+                impBuf[0][slot][idx] = v;
+                impBuf[1][slot][idx] = v;
             }
         }
     }

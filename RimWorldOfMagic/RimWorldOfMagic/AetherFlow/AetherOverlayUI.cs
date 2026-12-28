@@ -741,18 +741,47 @@ namespace TorannMagic.AetherFlow
 
         public static string FormatImpurityNatureTag(int slot)
         {
-            string key = slot switch
+            string key;
+            string fallback;
+            if (slot == TMAetherImpurityRegistry.SlotAnimaGrace)
             {
-                TMAetherImpurityRegistry.SlotAnimaGrace => "TM_AetherNature_Beneficial",
-                TMAetherImpurityRegistry.SlotWildSurge => "TM_AetherNature_Volatile",
-                _ => "TM_AetherNature_Harmful"
-            };
-            string fallback = slot switch
+                key = "TM_AetherNature_Beneficial";
+                fallback = "Beneficial";
+            }
+            else if (slot == TMAetherImpurityRegistry.SlotWildSurge)
             {
-                TMAetherImpurityRegistry.SlotAnimaGrace => "Beneficial",
-                TMAetherImpurityRegistry.SlotWildSurge => "Volatile",
-                _ => "Harmful · Filterable"
-            };
+                key = "TM_AetherNature_Volatile";
+                fallback = "Volatile";
+            }
+            else if (slot >= TMAetherImpurityRegistry.CoreChannelCount)
+            {
+                var d = TMAetherImpurityRegistry.GetSlot(slot);
+                if (d != null && d.blessesNatureAndHealing)
+                {
+                    key = "TM_AetherNature_Beneficial";
+                    fallback = "Beneficial";
+                }
+                else if (d != null && d.volatileOverload)
+                {
+                    key = "TM_AetherNature_Volatile";
+                    fallback = "Volatile";
+                }
+                else if (d != null && !d.harmfulFilterable)
+                {
+                    key = "TM_AetherNature_Beneficial";
+                    fallback = "Beneficial";
+                }
+                else
+                {
+                    key = "TM_AetherNature_Harmful";
+                    fallback = "Harmful · Filterable";
+                }
+            }
+            else
+            {
+                key = "TM_AetherNature_Harmful";
+                fallback = "Harmful · Filterable";
+            }
             return LanguageDatabase.activeLanguage != null && key.CanTranslate()
                 ? key.TranslateSimple()
                 : fallback;

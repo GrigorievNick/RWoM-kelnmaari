@@ -1025,7 +1025,7 @@ namespace TorannMagic.AetherFlow
             if (solver == null || !solver.InBounds(victim.Position.x, victim.Position.z)) return;
 
             LocalAetherCellSample s = flow.SampleCell(victim.Position);
-            float totalMiasma = s.Impurity0 + s.Impurity1 + s.Impurity2 + s.Impurity3;
+            float totalMiasma = s.TotalImpurity();
             if (s.Density < 1.20f && totalMiasma < 0.25f)
                 return;
 

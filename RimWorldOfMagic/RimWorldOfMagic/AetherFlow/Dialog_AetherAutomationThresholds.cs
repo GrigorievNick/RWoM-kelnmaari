@@ -16,6 +16,7 @@ namespace TorannMagic.AetherFlow
         // Pump clipboard
         private static bool hasPump;
         private static AetherFluidSelection pumpFluid;
+        private static string pumpFluidDefName;
         private static bool pumpEnableImp;
         private static float pumpImpStart;
         private static float pumpImpStop;
@@ -26,6 +27,7 @@ namespace TorannMagic.AetherFlow
         // Outlet clipboard
         private static bool hasOutlet;
         private static AetherFluidSelection outletFluid;
+        private static string outletFluidDefName;
         private static bool outletEnableRho;
         private static float outletMaxRho;
         private static bool outletEnableImp;
@@ -87,6 +89,7 @@ namespace TorannMagic.AetherFlow
             if (pump == null) return;
             hasPump = true;
             pumpFluid = pump.SelectedFluid;
+            pumpFluidDefName = pump.SelectedFluidDefName;
             pumpEnableImp = pump.EnableImpurityThreshold;
             pumpImpStart = pump.ImpurityStartThreshold;
             pumpImpStop = pump.ImpurityStopThreshold;
@@ -100,7 +103,7 @@ namespace TorannMagic.AetherFlow
         public static void PasteInto(CompAetherPump pump)
         {
             if (pump == null || !hasPump) return;
-            pump.SelectedFluid = pumpFluid;
+            pump.SetFilter(pumpFluid, pumpFluidDefName);
             pump.EnableImpurityThreshold = pumpEnableImp;
             pump.ImpurityStartThreshold = pumpImpStart;
             pump.ImpurityStopThreshold = pumpImpStop;
@@ -116,6 +119,7 @@ namespace TorannMagic.AetherFlow
             if (outlet == null) return;
             hasOutlet = true;
             outletFluid = outlet.TargetFilter;
+            outletFluidDefName = outlet.TargetFilterDefName;
             outletEnableRho = outlet.EnableDensityLimit;
             outletMaxRho = outlet.MaxTargetDensity;
             outletEnableImp = outlet.EnableImpurityLimit;
@@ -127,7 +131,7 @@ namespace TorannMagic.AetherFlow
         public static void PasteInto(CompAetherOutlet outlet)
         {
             if (outlet == null || !hasOutlet) return;
-            outlet.TargetFilter = outletFluid;
+            outlet.SetFilter(outletFluid, outletFluidDefName);
             outlet.EnableDensityLimit = outletEnableRho;
             outlet.MaxTargetDensity = outletMaxRho;
             outlet.EnableImpurityLimit = outletEnableImp;
@@ -296,7 +300,7 @@ namespace TorannMagic.AetherFlow
                         rhoPct = Mathf.RoundToInt(s.Density * 100f);
                         float peakImp = crucible != null
                             ? CompManaCrucible.SampleHarmfulImpurity(s)
-                            : Mathf.Max(Mathf.Max(s.Impurity0, s.Impurity1), Mathf.Max(s.Impurity2, s.Impurity3));
+                            : s.MaxImpurity();
                         impPct = Mathf.RoundToInt(peakImp * 100f);
                     }
                 }

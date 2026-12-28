@@ -121,6 +121,7 @@ namespace TorannMagic.AetherFlow
 
         private AetherPumpMode mode = AetherPumpMode.PressurizeForward;
         private AetherFluidSelection selectedFluid = AetherFluidSelection.Any;
+        private string selectedFluidDefName;
         private float lastStepTransferred;
 
         // Threshold automation (safe presets enabled by default)
@@ -146,7 +147,28 @@ namespace TorannMagic.AetherFlow
         public AetherFluidSelection SelectedFluid
         {
             get => selectedFluid;
-            set => selectedFluid = value;
+            set
+            {
+                selectedFluid = value;
+                selectedFluidDefName = null;
+            }
+        }
+
+        public string SelectedFluidDefName
+        {
+            get => selectedFluidDefName;
+            set
+            {
+                selectedFluidDefName = string.IsNullOrEmpty(value) ? null : value;
+                if (selectedFluidDefName != null)
+                    selectedFluid = AetherFluidSelection.AllImpurities;
+            }
+        }
+
+        public void SetFilter(AetherFluidSelection sel, string defName)
+        {
+            selectedFluid = sel;
+            selectedFluidDefName = string.IsNullOrEmpty(defName) ? null : defName;
         }
 
         public bool EnableImpurityThreshold
@@ -374,14 +396,14 @@ namespace TorannMagic.AetherFlow
                 intakeReservePaused = false;
                 outputPressurePaused = false;
                 float movedTotal = 0f;
-                bool impurityOnly = selectedFluid != AetherFluidSelection.Any && selectedFluid != AetherFluidSelection.PureManaOnly;
+                bool impurityOnly = AetherFluidUtility.IsImpurityOnlyFilter(selectedFluid, selectedFluidDefName);
                 if (impurityOnly)
                 {
                     if (solver.FilterGrateMask[outIdx] == 0)
                     {
                         for (int c = 0; c < TMAetherImpurityRegistry.ChannelCount; c++)
                         {
-                            if (!AetherFluidUtility.MatchesSlot(selectedFluid, c)) continue;
+                            if (!AetherFluidUtility.MatchesFilter(selectedFluid, selectedFluidDefName, c)) continue;
                             float takenImp = solver.ConsumeImpurityImmediate(inIdx, c, Props.transferRatePerStep * 1.45f);
                             if (takenImp > 0f)
                             {
@@ -430,14 +452,14 @@ namespace TorannMagic.AetherFlow
             else
             {
                 // Selective impurity-only threshold pumping if an impurity filter is selected
-                if (selectedFluid != AetherFluidSelection.Any && selectedFluid != AetherFluidSelection.PureManaOnly)
+                if (AetherFluidUtility.IsImpurityOnlyFilter(selectedFluid, selectedFluidDefName))
                 {
                     intakeReservePaused = false;
                     outputPressurePaused = false;
                     float peakImp = 0f;
                     for (int c = 0; c < TMAetherImpurityRegistry.ChannelCount; c++)
                     {
-                        if (!AetherFluidUtility.MatchesSlot(selectedFluid, c)) continue;
+                        if (!AetherFluidUtility.MatchesFilter(selectedFluid, selectedFluidDefName, c)) continue;
                         peakImp = Mathf.Max(peakImp, inS.GetImpurity(c));
                     }
 
@@ -445,7 +467,7 @@ namespace TorannMagic.AetherFlow
                     {
                         for (int c = 0; c < TMAetherImpurityRegistry.ChannelCount; c++)
                         {
-                            if (!AetherFluidUtility.MatchesSlot(selectedFluid, c)) continue;
+                            if (!AetherFluidUtility.MatchesFilter(selectedFluid, selectedFluidDefName, c)) continue;
                             float takenImp = solver.ConsumeImpurityImmediate(inIdx, c, Props.transferRatePerStep);
                             if (takenImp > 0f)
                             {
@@ -480,7 +502,7 @@ namespace TorannMagic.AetherFlow
                         {
                             solver.AddDensityImmediate(outIdx, taken);
                             lastStepTransferred = taken;
-                            if (selectedFluid == AetherFluidSelection.Any && solver.FilterGrateMask[outIdx] == 0 && inS.Density > 0.02f)
+                            if (selectedFluid == AetherFluidSelection.Any && string.IsNullOrEmpty(selectedFluidDefName) && solver.FilterGrateMask[outIdx] == 0 && inS.Density > 0.02f)
                             {
                                 float frac = Mathf.Clamp01(taken / Mathf.Max(0.1f, inS.Density)) * 0.6f;
                                 for (int c = 0; c < TMAetherImpurityRegistry.ChannelCount; c++)
@@ -563,7 +585,7 @@ namespace TorannMagic.AetherFlow
                 LocalAetherCellSample s = solver.SampleIndex(idx);
                 for (int slot = 0; slot < TMAetherImpurityRegistry.ChannelCount; slot++)
                 {
-                    if (selectedFluid != AetherFluidSelection.PureManaOnly && AetherFluidUtility.MatchesSlot(selectedFluid, slot))
+                    if (AetherFluidUtility.MatchesFilter(selectedFluid, selectedFluidDefName, slot))
                         peak = Mathf.Max(peak, s.GetImpurity(slot));
                 }
             }
@@ -592,14 +614,14 @@ namespace TorannMagic.AetherFlow
             float pipeBudget = Props.transferRatePerStep * 1.25f;
 
             // A. Extract selected impurities first if filter permits impurities
-            if (selectedFluid != AetherFluidSelection.PureManaOnly)
+            if (!string.IsNullOrEmpty(selectedFluidDefName) || selectedFluid != AetherFluidSelection.PureManaOnly)
             {
                 float peakImp = SampleLocalMatchingImpurity(solver);
                 if (EvaluateImpurityLatch(peakImp))
                 {
                     for (int slot = 0; slot < TMAetherImpurityRegistry.ChannelCount && pipeBudget > 0.001f; slot++)
                     {
-                        if (!AetherFluidUtility.MatchesSlot(selectedFluid, slot)) continue;
+                        if (!AetherFluidUtility.MatchesFilter(selectedFluid, selectedFluidDefName, slot)) continue;
 
                         for (int k = 0; k < IntakeOffsets.Length && pipeBudget > 0.001f; k++)
                         {
@@ -630,7 +652,7 @@ namespace TorannMagic.AetherFlow
             }
 
             // B. Extract pure mana if filter is PureManaOnly or Any
-            if ((selectedFluid == AetherFluidSelection.PureManaOnly || selectedFluid == AetherFluidSelection.Any) && pipeBudget > 0.001f)
+            if (AetherFluidUtility.IsPureManaAllowed(selectedFluid, selectedFluidDefName) && pipeBudget > 0.001f)
             {
                 float peakRho = SampleLocalIntakeDensity(solver);
                 if (!EvaluateIntakeReservePaused(peakRho))
@@ -673,18 +695,12 @@ namespace TorannMagic.AetherFlow
 
             yield return new Command_Action
             {
-                defaultLabel = "TM_AetherPump_FilterBtn".Translate(AetherFluidUtility.GetSelectionLabel(selectedFluid)),
+                defaultLabel = "TM_AetherPump_FilterBtn".Translate(AetherFluidUtility.GetFilterLabel(selectedFluid, selectedFluidDefName)),
                 defaultDesc = "TM_AetherPump_FilterDesc".Translate(),
                 icon = AetherOverlayUI.OverlayIcon,
                 action = () =>
                 {
-                    var opts = new List<FloatMenuOption>();
-                    foreach (AetherFluidSelection sel in Enum.GetValues(typeof(AetherFluidSelection)))
-                    {
-                        AetherFluidSelection localSel = sel;
-                        opts.Add(new FloatMenuOption(AetherFluidUtility.GetSelectionLabel(localSel), () => selectedFluid = localSel));
-                    }
-                    Find.WindowStack?.Add(new FloatMenu(opts));
+                    Find.WindowStack?.Add(new FloatMenu(AetherFluidUtility.BuildFilterMenuOptions(SetFilter)));
                 }
             };
 
@@ -738,7 +754,7 @@ namespace TorannMagic.AetherFlow
 
         public string BuildAutomationStatusLine(MapComponent_AetherFlow flow)
         {
-            bool impurityOnly = selectedFluid != AetherFluidSelection.Any && selectedFluid != AetherFluidSelection.PureManaOnly;
+            bool impurityOnly = AetherFluidUtility.IsImpurityOnlyFilter(selectedFluid, selectedFluidDefName);
             if (impurityOnly && enableImpurityThreshold && !impurityLatchActive)
             {
                 int curPct = flow?.Solver != null ? Mathf.RoundToInt(SampleLocalMatchingImpurity(flow.Solver) * 100f) : 0;
@@ -771,7 +787,7 @@ namespace TorannMagic.AetherFlow
 
         public override string CompInspectStringExtra()
         {
-            string filt = AetherFluidUtility.GetSelectionLabel(selectedFluid);
+            string filt = AetherFluidUtility.GetFilterLabel(selectedFluid, selectedFluidDefName);
             if (parent?.Map != null)
             {
                 var flow = MapComponent_AetherFlow.For(parent.Map);
@@ -805,6 +821,7 @@ namespace TorannMagic.AetherFlow
             base.PostExposeData();
             Scribe_Values.Look(ref mode, "TM_aetherPumpMode", AetherPumpMode.PressurizeForward);
             Scribe_Values.Look(ref selectedFluid, "TM_pumpFluidSelection", AetherFluidSelection.Any);
+            Scribe_Values.Look(ref selectedFluidDefName, "TM_pumpFluidSelectionDef", null);
             Scribe_Values.Look(ref enableImpurityThreshold, "TM_pumpEnableImpThresh", true);
             Scribe_Values.Look(ref impurityStartThreshold, "TM_pumpImpStartThresh", DefaultImpurityStart);
             Scribe_Values.Look(ref impurityStopThreshold, "TM_pumpImpStopThresh", DefaultImpurityStop);
@@ -843,8 +860,10 @@ namespace TorannMagic.AetherFlow
         private float storedAether;
         private int storedImpuritySlot = -1;
         private float storedImpurityUnits;
+        private string storedImpurityDefName;
         private AetherReservoirMode mode = AetherReservoirMode.AutoBuffer;
         private AetherFluidSelection targetFilter = AetherFluidSelection.Any;
+        private string targetFilterDefName;
 
         public CompProperties_AetherReservoir Props => (CompProperties_AetherReservoir)props;
         public float StoredAether => storedAether;
@@ -862,7 +881,28 @@ namespace TorannMagic.AetherFlow
         public AetherFluidSelection TargetFilter
         {
             get => targetFilter;
-            set => targetFilter = value;
+            set
+            {
+                targetFilter = value;
+                targetFilterDefName = null;
+            }
+        }
+
+        public string TargetFilterDefName
+        {
+            get => targetFilterDefName;
+            set
+            {
+                targetFilterDefName = string.IsNullOrEmpty(value) ? null : value;
+                if (targetFilterDefName != null)
+                    targetFilter = AetherFluidSelection.AllImpurities;
+            }
+        }
+
+        public void SetFilter(AetherFluidSelection sel, string defName)
+        {
+            targetFilter = sel;
+            targetFilterDefName = string.IsNullOrEmpty(defName) ? null : defName;
         }
 
         public bool CanAcceptFromPipe =>
@@ -876,7 +916,7 @@ namespace TorannMagic.AetherFlow
         public float AcceptFluidFromPipe(int impuritySlot, float offeredPipeUnits)
         {
             if (!CanAcceptFromPipe || offeredPipeUnits <= 0.0001f) return 0f;
-            if (!AetherFluidUtility.MatchesSlot(targetFilter, impuritySlot)) return 0f;
+            if (!AetherFluidUtility.MatchesFilter(targetFilter, targetFilterDefName, impuritySlot)) return 0f;
 
             if (impuritySlot < 0)
             {
@@ -946,11 +986,11 @@ namespace TorannMagic.AetherFlow
 
             if (mode == AetherReservoirMode.SiphonIn)
             {
-                bool wantsPure = AetherFluidUtility.MatchesSlot(targetFilter, -1);
+                bool wantsPure = AetherFluidUtility.MatchesFilter(targetFilter, targetFilterDefName, -1);
                 bool hasMatchImp = false;
                 for (int c = 0; c < TMAetherImpurityRegistry.ChannelCount; c++)
                 {
-                    if (AetherFluidUtility.MatchesSlot(targetFilter, c) && s.GetImpurity(c) > 0.04f)
+                    if (AetherFluidUtility.MatchesFilter(targetFilter, targetFilterDefName, c) && s.GetImpurity(c) > 0.04f)
                     {
                         hasMatchImp = true;
                         break;
@@ -976,7 +1016,7 @@ namespace TorannMagic.AetherFlow
 
             if (doAbsorb)
             {
-                bool allowPure = mode != AetherReservoirMode.SiphonIn || AetherFluidUtility.MatchesSlot(targetFilter, -1);
+                bool allowPure = mode != AetherReservoirMode.SiphonIn || AetherFluidUtility.MatchesFilter(targetFilter, targetFilterDefName, -1);
                 if (allowPure && storedAether < Props.maxStoredAether)
                 {
                     float space = Props.maxStoredAether - storedAether;
@@ -994,7 +1034,7 @@ namespace TorannMagic.AetherFlow
                     float bestStr = 0f;
                     for (int c = 0; c < TMAetherImpurityRegistry.ChannelCount; c++)
                     {
-                        if (!AetherFluidUtility.MatchesSlot(targetFilter, c)) continue;
+                        if (!AetherFluidUtility.MatchesFilter(targetFilter, targetFilterDefName, c)) continue;
                         float val = s.GetImpurity(c);
                         if (val > bestStr)
                         {
@@ -1117,18 +1157,12 @@ namespace TorannMagic.AetherFlow
 
             yield return new Command_Action
             {
-                defaultLabel = "TM_AetherCrystallizer_FilterBtn".Translate(AetherFluidUtility.GetSelectionLabel(targetFilter)),
+                defaultLabel = "TM_AetherCrystallizer_FilterBtn".Translate(AetherFluidUtility.GetFilterLabel(targetFilter, targetFilterDefName)),
                 defaultDesc = "TM_AetherReservoir_FilterDesc".Translate(),
                 icon = AetherOverlayUI.OverlayIcon,
                 action = () =>
                 {
-                    var opts = new List<FloatMenuOption>();
-                    foreach (AetherFluidSelection sel in Enum.GetValues(typeof(AetherFluidSelection)))
-                    {
-                        AetherFluidSelection localSel = sel;
-                        opts.Add(new FloatMenuOption(AetherFluidUtility.GetSelectionLabel(localSel), () => targetFilter = localSel));
-                    }
-                    Find.WindowStack?.Add(new FloatMenu(opts));
+                    Find.WindowStack?.Add(new FloatMenu(AetherFluidUtility.BuildFilterMenuOptions(SetFilter)));
                 }
             };
 
@@ -1176,11 +1210,25 @@ namespace TorannMagic.AetherFlow
         public override void PostExposeData()
         {
             base.PostExposeData();
+            if (Scribe.mode == LoadSaveMode.Saving)
+            {
+                storedImpurityDefName = storedImpuritySlot >= TMAetherImpurityRegistry.CoreChannelCount
+                    ? TMAetherImpurityRegistry.GetDefName(storedImpuritySlot)
+                    : null;
+            }
             Scribe_Values.Look(ref storedAether, "TM_storedAether", 0f);
             Scribe_Values.Look(ref storedImpuritySlot, "TM_storedImpSlot", -1);
+            Scribe_Values.Look(ref storedImpurityDefName, "TM_storedImpDef", null);
             Scribe_Values.Look(ref storedImpurityUnits, "TM_storedImpUnits", 0f);
             Scribe_Values.Look(ref mode, "TM_reservoirMode", AetherReservoirMode.AutoBuffer);
             Scribe_Values.Look(ref targetFilter, "TM_reservoirFilter", AetherFluidSelection.Any);
+            Scribe_Values.Look(ref targetFilterDefName, "TM_reservoirFilterDef", null);
+            if ((Scribe.mode == LoadSaveMode.LoadingVars || Scribe.mode == LoadSaveMode.PostLoadInit) && !string.IsNullOrEmpty(storedImpurityDefName))
+            {
+                int resolved = TMAetherImpurityRegistry.GetSlotIndex(storedImpurityDefName);
+                if (resolved >= 0) storedImpuritySlot = resolved;
+                else if (Scribe.mode == LoadSaveMode.PostLoadInit) { storedImpuritySlot = -1; storedImpurityUnits = 0f; }
+            }
         }
     }
 

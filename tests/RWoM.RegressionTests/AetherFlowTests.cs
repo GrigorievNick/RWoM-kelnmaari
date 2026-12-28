@@ -49,6 +49,7 @@ internal static class AetherFlowTests
         yield return new("AetherFlow.ModdedWalkableWallsEmbrasuresAndPermeabilityExtension", ModdedWalkableWallsEmbrasuresAndPermeabilityExtension);
         yield return new("AetherFlow.ShamblersAndOneWithDeathNecroticAetherMending", ShamblersAndOneWithDeathNecroticAetherMending);
         yield return new("AetherFlow.PumpOutletAndReservoirFluidFilters", PumpOutletAndReservoirFluidFilters);
+        yield return new("AetherFlow.DynamicAddonImpurityChannelsAndUnifiedFilters", DynamicAddonImpurityChannelsAndUnifiedFilters);
     }
 
     private sealed class AetherSandbox : IDisposable
@@ -5034,5 +5035,125 @@ internal static class AetherFlowTests
         Check.Equal(TMAetherImpurityRegistry.SlotWildSurge, resComp.StoredImpuritySlot, "Reservoir SiphonIn selects WildSurge matching filter even when Necrotic is stronger");
         Check.Equal(0f, resComp.StoredAether, "Reservoir SiphonIn with WildSurge filter stores zero pure mana");
         Check.Equal(0.80f, sb.Flow.Solver.SampleIndex(rIdx).GetImpurity(TMAetherImpurityRegistry.SlotNecrotic), "Reservoir SiphonIn with WildSurge filter leaves Necrotic untouched");
+    }
+
+    private static void DynamicAddonImpurityChannelsAndUnifiedFilters(RuntimeFixture f)
+    {
+        try
+        {
+            TMAetherImpurityRegistry.ClearManualDynamicDefsForTesting();
+            int fireSlot = TMAetherImpurityRegistry.RegisterDynamicDef(new TMAetherImpurityDef
+            {
+                defName = "TM_Test_DynFire",
+                label = "pyro aether",
+                slotIndex = 4,
+                crystalDefName = "TM_Test_Crystal_Fire",
+                annihilatesWithDefName = "TM_Test_DynFrost",
+                annihilationRate = 0.50f,
+                decayPerStep = 0.01f,
+                indoorDecayScale = 1.0f,
+                harmfulFilterable = true
+            });
+            int frostSlot = TMAetherImpurityRegistry.RegisterDynamicDef(new TMAetherImpurityDef
+            {
+                defName = "TM_Test_DynFrost",
+                label = "cryo aether",
+                slotIndex = 5,
+                crystalDefName = "TM_Test_Crystal_Frost",
+                annihilatesWithDefName = "TM_Test_DynFire",
+                annihilationRate = 0.50f,
+                decayPerStep = 0.01f,
+                indoorDecayScale = 1.0f,
+                harmfulFilterable = true
+            });
+
+            Check.Equal(4, fireSlot, "First dynamic addon impurity gets slot 4");
+            Check.Equal(5, frostSlot, "Second dynamic addon impurity gets slot 5");
+            Check.Equal(6, TMAetherImpurityRegistry.ChannelCount, "ChannelCount reflects dynamic addon channels");
+            Check.Equal("TM_Test_Crystal_Frost", AetherFluidUtility.GetCrystalDefNameForSlot(frostSlot), "Crystal def resolved from TMAetherImpurityDef");
+            Check.Equal(false, AetherFluidUtility.MatchesFilter(AetherFluidSelection.PureManaOnly, null, frostSlot), "PureManaOnly strictly blocks dynamic cryo slot");
+            Check.Equal(true, AetherFluidUtility.MatchesFilter(AetherFluidSelection.AllImpurities, null, frostSlot), "AllImpurities matches dynamic cryo slot");
+            Check.Equal(true, AetherFluidUtility.MatchesFilter(AetherFluidSelection.AllImpurities, "TM_Test_DynFrost", frostSlot), "Specific defName filter matches exact dynamic slot");
+            Check.Equal(false, AetherFluidUtility.MatchesFilter(AetherFluidSelection.AllImpurities, "TM_Test_DynFrost", fireSlot), "Specific defName filter rejects other dynamic slot");
+
+            using var sb = new AetherSandbox(22, 22);
+            sb.Flow.Solver.EnableNaturalStreamFilaments = false;
+            int cIdx = sb.Flow.Solver.CellToIndex(11, 11);
+            sb.Flow.Solver.AddImpurityImmediate(cIdx, fireSlot, 0.80f);
+            sb.Flow.Solver.AddImpurityImmediate(cIdx, frostSlot, 0.80f);
+            LocalAetherCellSample before = sb.Flow.Solver.SampleIndex(cIdx);
+            Check.Equal(true, before.MaxImpurity() >= 0.79f, "LocalAetherCellSample.MaxImpurity includes dynamic slots");
+            Check.Equal(true, CompManaCrucible.SampleHarmfulImpurity(before) >= 0.79f, "Crucible harmful sensor includes dynamic harmful slots");
+            Check.Equal(true, before.DominantImpurity(out float domStr) == fireSlot && domStr >= 0.79f, "DominantImpurity detects dynamic slot");
+
+            // Mutual annihilation + diffusion step
+            sb.Flow.Solver.StepSimulation(1.0f, Vector2.zero, -1, 0f, 1.0f);
+            LocalAetherCellSample after = sb.Flow.Solver.SampleIndex(cIdx);
+            Check.Equal(true, after.GetImpurity(fireSlot) < 0.50f && after.GetImpurity(frostSlot) < 0.50f, "Pyro and Cryo mutually annihilate in core solver");
+
+            // Filter grate blocks dynamic harmful channel
+            int fEast = sb.Flow.Solver.CellToIndex(12, 11);
+            sb.Flow.Solver.FilterGrateMask[fEast] = 1;
+            int fWest = sb.Flow.Solver.CellToIndex(10, 11);
+            sb.Flow.Solver.AddImpurityImmediate(fWest, frostSlot, 0.90f);
+            sb.Flow.Solver.StepSimulation(1.0f, new Vector2(0.3f, 0f), -1, 0f, 1.0f);
+            Check.Equal(true, sb.Flow.Solver.SampleIndex(fEast).GetImpurity(frostSlot) < 0.05f, "Aether Grate blocks dynamic harmful channel");
+
+            // Unified outlet blocks dynamic cryo under PureManaOnly and allows it under matching defName
+            var outletDef = MakeHeadlessThingDef("TM_AetherOutlet", typeof(Building));
+            var outletBldg = SpawnSandboxBuilding(sb, outletDef, new IntVec3(6, 0, 6), [new CompAetherOutlet { props = new CompProperties_AetherOutlet { maxDischargePerStep = 1.60f } }]);
+            var outletComp = outletBldg.GetComp<CompAetherOutlet>();
+            outletComp.TargetFilter = AetherFluidSelection.PureManaOnly;
+            Check.Equal(false, outletComp.AcceptsSlot(frostSlot), "Outlet PureManaOnly strictly rejects dynamic cryo");
+            Check.Equal(0f, outletComp.DischargeFluidToAir(sb.Flow.Solver, frostSlot, 1.0f), "Outlet PureManaOnly discharges 0 cryo");
+            outletComp.TargetFilterDefName = "TM_Test_DynFrost";
+            Check.Equal(true, outletComp.AcceptsSlot(frostSlot), "Outlet pinned to TM_Test_DynFrost accepts cryo");
+            Check.Equal(false, outletComp.AcceptsSlot(fireSlot), "Outlet pinned to TM_Test_DynFrost rejects pyro");
+            Check.Equal(false, outletComp.AcceptsSlot(-1), "Outlet pinned to TM_Test_DynFrost rejects pure mana");
+
+            // Sparse extra impurity save/load roundtrip
+            var dList = new List<string>();
+            var iList = new List<int>();
+            var vList = new List<float>();
+            int saveIdx = sb.Flow.Solver.CellToIndex(4, 4);
+            sb.Flow.Solver.AddImpurityImmediate(saveIdx, frostSlot, 0.73f);
+            sb.Flow.Solver.ExportSparseExtraImpurities(dList, iList, vList);
+            var solver2 = new ViscousAetherSolver(22, 22, 1.0f);
+            solver2.ImportSparseExtraImpurities(dList, iList, vList);
+            Check.Equal(true, Mathf.Abs(solver2.SampleIndex(saveIdx).GetImpurity(frostSlot) - 0.73f) < 0.001f, "Sparse dynamic impurity export/import preserves exact concentration");
+
+            // Crystallizer Scribe roundtrip preserves dynamic filterDefName and batchDefName
+            var prevCulture = System.Globalization.CultureInfo.CurrentCulture;
+            System.Globalization.CultureInfo.CurrentCulture = System.Globalization.CultureInfo.InvariantCulture;
+            try
+            {
+                string xmlPath = Path.Combine(f.WorkingDirectory, "dyn_cryst_scribe.xml");
+                var crystSave = new CompAetherCrystallizer { props = new CompProperties_AetherCrystallizer { unitsPerCrystal = 500f, maxAcceptPerStep = 50f, formationTicks = 1000 } };
+                crystSave.parent = SpawnSandboxBuilding(sb, MakeHeadlessThingDef("TM_AetherCrystallizer", typeof(Building)), new IntVec3(16, 0, 16), [crystSave]);
+                crystSave.TargetFilterDefName = "TM_Test_DynFrost";
+                crystSave.AcceptFluidFromPipe(frostSlot, 25f);
+                Scribe.saver.InitSaving(xmlPath, "Comp");
+                crystSave.PostExposeData();
+                Scribe.saver.FinalizeSaving();
+                Scribe.ForceStop();
+
+                var crystLoad = new CompAetherCrystallizer { props = new CompProperties_AetherCrystallizer { unitsPerCrystal = 500f, maxAcceptPerStep = 50f, formationTicks = 1000 } };
+                Scribe.loader.InitLoading(xmlPath);
+                crystLoad.PostExposeData();
+                Scribe.loader.FinalizeLoading();
+                Scribe.ForceStop();
+                Check.Equal("TM_Test_DynFrost", crystLoad.TargetFilterDefName, "Crystallizer TargetFilterDefName persists via Scribe");
+                Check.Equal(frostSlot, crystLoad.ActiveBatchSlot, "Crystallizer dynamic ActiveBatchSlot resolves via defName on load");
+            }
+            finally
+            {
+                Scribe.ForceStop();
+                System.Globalization.CultureInfo.CurrentCulture = prevCulture;
+            }
+        }
+        finally
+        {
+            TMAetherImpurityRegistry.ClearManualDynamicDefsForTesting();
+        }
     }
 }
