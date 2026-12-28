@@ -289,13 +289,15 @@ namespace TorannMagic
                 if (Golems.Extended.GolemFeatureToggles.BrandOff(b.hediff)) continue;
                 Rect cell = new Rect(x + 12f + (shown % 2) * colW, y + (shown / 2) * RowH, colW - 8f, RowH);
                 shown++;
+                bool learned = known.Contains(b);
+                if (!learned) GUI.color = Color.gray;
                 GUI.DrawTexture(new Rect(cell.x, cell.y + 2f, 20f, 20f), BattleBranding.IconOf(b));
                 Rect check = new Rect(cell.x + 24f, cell.y, cell.width - 24f, RowH);
-                bool learned = known.Contains(b);
                 string defName = b.ability.defName;
                 bool chosen = state.IsChosen(brander, defName);
                 bool was = chosen;
                 Widgets.CheckboxLabeled(check, b.ability.label.CapitalizeFirst(), ref chosen, !learned);
+                GUI.color = Color.white;
                 TooltipHandler.TipRegion(check, learned ? b.ability.description ?? string.Empty : "TM_BattleBrandPageNotLearned".Translate().ToString());
                 if (learned && chosen != was) state.SetChosen(brander, defName, chosen);
             }
