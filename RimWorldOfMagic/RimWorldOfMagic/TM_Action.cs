@@ -2976,6 +2976,9 @@ namespace TorannMagic
                 bool hasClickableAutoBadge = (earlyAutoMagic != null && !Hud.TMAbilityBarOverlay.IsSustainedToggleAbility(tmAbilityDef, earlyAutoMagic.autocasting))
                     || (earlyAutoMight != null && !Hud.TMAbilityBarOverlay.IsSustainedToggleAbility(tmAbilityDef, earlyAutoMight.autocasting));
                 Rect autoBadgeRect = Hud.TMAbilityBarOverlay.GetAutocastBadgeRect(rect, shrink);
+                Event currentEvent = Event.current;
+                bool isRightMouseEvent = currentEvent != null && currentEvent.button == 1 && (currentEvent.type == EventType.MouseDown || currentEvent.type == EventType.MouseUp || currentEvent.type == EventType.ContextClick);
+                bool isRightClickDown = currentEvent != null && currentEvent.type == EventType.MouseDown && currentEvent.button == 1;
 
                 Text.Font = GameFont.Tiny;
                 bool flag = false;
@@ -3013,7 +3016,7 @@ namespace TorannMagic
                     }
                 }
                 bool toggledViaBadgeClick = false;
-                if (hasClickableAutoBadge && Widgets.ButtonInvisible(autoBadgeRect))
+                if (hasClickableAutoBadge && !isRightMouseEvent && Widgets.ButtonInvisible(autoBadgeRect))
                 {
                     if (earlyAutoMagic != null && !Hud.TMAbilityBarOverlay.IsSustainedToggleAbility(tmAbilityDef, earlyAutoMagic.autocasting))
                     {
@@ -3037,7 +3040,7 @@ namespace TorannMagic
                     }
                     toggledViaBadgeClick = true;
                 }
-                if (!toggledViaBadgeClick && Widgets.ButtonInvisible(rect))
+                if (!toggledViaBadgeClick && !isRightMouseEvent && Widgets.ButtonInvisible(rect))
                 {
                     flag2 = true;
                 }
@@ -3093,42 +3096,46 @@ namespace TorannMagic
                 {
                     UIHighlighter.HighlightOpportunity(rect, com.HighlightTag);
                 }
-                if (comp != null && comp.MagicData != null && TMDefs.TM_AutocastDefaults.CanConfigureAutocast(tmAbilityDef))
+                if (comp != null && com.pawnAbility.Def == TorannMagicDefOf.TM_IncitePassion && isRightClickDown && Mouse.IsOver(rect))
                 {
-                    if(com.pawnAbility.Def == TorannMagicDefOf.TM_IncitePassion)
+                    if (com.pawnAbility.Pawn?.skills?.skills != null)
                     {
-                        if (Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        List<FloatMenuOption> pOpts = new List<FloatMenuOption>();
+                        foreach (SkillRecord sr in com.pawnAbility.Pawn.skills.skills)
                         {
-                            List<FloatMenuOption> pOpts = new List<FloatMenuOption>();
-                            foreach (SkillRecord sr in com.pawnAbility.Pawn.skills.skills)
+                            if (sr.passion != Passion.None)
                             {
-                                if (sr.passion != Passion.None)
+                                SkillRecord chosen = sr;
+                                Action action = delegate
                                 {
-                                    Action action = delegate
-                                    {
-                                        comp.incitePassionSkill = sr;
-                                        Messages.Message("TM_IncitePassionSelection".Translate(sr.def.label), MessageTypeDefOf.NeutralEvent);                                        
-                                    };
-                                    FloatMenuOption fmo = new FloatMenuOption(sr.def.LabelCap + " (" + sr.passion.ToString() + ")", action, MenuOptionPriority.Low, null, null);
-                                    fmo.orderInPriority = 991; //required (with extra patch over "StillValid" to maintain the option menu
-                                    pOpts.Add(fmo);
-                                }
-                            }
-                            if (pOpts.Count != 0)
-                            {
-                                FloatMenuMap fmp = new FloatMenuMap(pOpts, "TM_SelectPassion".Translate(), UI.MouseMapPosition());
-                                Find.WindowStack.Add(fmp);
+                                    comp.incitePassionSkill = chosen;
+                                    Messages.Message("TM_IncitePassionSelection".Translate(chosen.def.label), MessageTypeDefOf.NeutralEvent);
+                                };
+                                FloatMenuOption fmo = new FloatMenuOption(sr.def.LabelCap + " (" + sr.passion.ToString() + ")", action, MenuOptionPriority.Low, null, null);
+                                fmo.orderInPriority = 991; //required (with extra patch over "StillValid" to maintain the option menu
+                                pOpts.Add(fmo);
                             }
                         }
+                        if (pOpts.Count != 0)
+                        {
+                            FloatMenuMap fmp = new FloatMenuMap(pOpts, "TM_SelectPassion".Translate(), UI.MouseMapPosition());
+                            Find.WindowStack.Add(fmp);
+                        }
                     }
+                    currentEvent.Use();
+                    return new GizmoResult(GizmoState.Mouseover, null);
+                }
+                if (comp != null && comp.MagicData != null && TMDefs.TM_AutocastDefaults.CanConfigureAutocast(tmAbilityDef))
+                {
                     if (com.pawnAbility.Def == TorannMagicDefOf.TM_Blink || com.pawnAbility.Def == TorannMagicDefOf.TM_Blink_I || com.pawnAbility.Def == TorannMagicDefOf.TM_Blink_II || com.pawnAbility.Def == TorannMagicDefOf.TM_Blink_III)
                     {
                         magicPower = GetAutocastMagicPower(comp.MagicData, tmAbilityDef) ??
                             comp.MagicData.MagicPowersA.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == tmAbilityDef);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect)) //__result.State == GizmoState.Mouseover)
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect)) //__result.State == GizmoState.Mouseover)
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                         }
                     }
@@ -3136,9 +3143,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersA.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == tmAbilityDef);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);                            
                         }
                     }
@@ -3146,9 +3154,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersIF.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == tmAbilityDef);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);                            
                         }
                     }
@@ -3156,9 +3165,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersHoF.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == tmAbilityDef);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3167,9 +3177,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersSB.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == tmAbilityDef);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3178,9 +3189,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersHoF.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == tmAbilityDef);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3189,9 +3201,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersA.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == tmAbilityDef);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3232,9 +3245,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersD.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == TorannMagicDefOf.TM_Poison);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3243,9 +3257,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersD.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == TorannMagicDefOf.TM_Regenerate);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3254,9 +3269,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersD.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == TorannMagicDefOf.TM_CureDisease);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3265,9 +3281,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersP.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == TorannMagicDefOf.TM_Heal);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3276,9 +3293,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersP.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == tmAbilityDef);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3287,9 +3305,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersPR.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == TorannMagicDefOf.TM_AdvancedHeal);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3298,9 +3317,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersStandalone.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == TorannMagicDefOf.TM_TransferMana);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3309,9 +3329,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersStandalone.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == TorannMagicDefOf.TM_SiphonMana);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3320,9 +3341,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersStandalone.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == TorannMagicDefOf.TM_CauterizeWound);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3331,9 +3353,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersStandalone.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == TorannMagicDefOf.TM_SpellMending);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3342,9 +3365,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersStandalone.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == TorannMagicDefOf.TM_TeachMagic);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3360,9 +3384,10 @@ namespace TorannMagic
                             magicPower = comp.MagicData.MagicPowersSD.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == tmAbilityDef);
                         }
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3371,9 +3396,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersPR.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == TorannMagicDefOf.TM_Purify);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3382,9 +3408,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersS.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == TorannMagicDefOf.TM_SummonMinion);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3393,9 +3420,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersStandalone.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == TorannMagicDefOf.TM_MechaniteReprogramming);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3404,9 +3432,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersStandalone.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == TorannMagicDefOf.TM_DirtDevil);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3415,9 +3444,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersStandalone.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == TorannMagicDefOf.TM_ArcaneBolt);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3426,9 +3456,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersStandalone.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == TorannMagicDefOf.TM_TimeMark);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3437,9 +3468,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersE.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == TorannMagicDefOf.TM_Transmutate);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3448,9 +3480,10 @@ namespace TorannMagic
                     {
                         magicPower = comp.MagicData.MagicPowersD.FirstOrDefault<MagicPower>((MagicPower x) => x.abilityDef == TorannMagicDefOf.TM_RegrowLimb);
 
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3463,9 +3496,10 @@ namespace TorannMagic
                     if (genericPower != null)
                     {
                         magicPower = genericPower;
-                        if (magicPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (magicPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(comp, magicPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                         }
                     }
@@ -3477,9 +3511,10 @@ namespace TorannMagic
                     if (genericPower != null)
                     {
                         mightPower = genericPower;
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                         }
                     }
@@ -3487,9 +3522,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersG.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == tmAbilityDef);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3498,9 +3534,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersB.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == TorannMagicDefOf.TM_BladeSpin);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3509,9 +3546,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersB.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == tmAbilityDef);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3520,9 +3558,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersR.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == tmAbilityDef);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3531,9 +3570,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersS.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == tmAbilityDef);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3542,9 +3582,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersDK.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == tmAbilityDef);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3553,9 +3594,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersS.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == TorannMagicDefOf.TM_Headshot);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3564,9 +3606,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersS.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == TorannMagicDefOf.TM_AntiArmor);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3575,9 +3618,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersStandalone.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == TorannMagicDefOf.TM_ThrowingKnife);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3586,9 +3630,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersStandalone.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == TorannMagicDefOf.TM_PommelStrike);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3597,9 +3642,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersStandalone.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == TorannMagicDefOf.TM_TempestStrike);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3608,9 +3654,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersM.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == TorannMagicDefOf.TM_TigerStrike);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3619,9 +3666,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersM.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == TorannMagicDefOf.TM_ThunderStrike);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3642,9 +3690,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersSS.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == TorannMagicDefOf.TM_PistolWhip);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3653,9 +3702,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersSS.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == TorannMagicDefOf.TM_SuppressingFire);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3664,9 +3714,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersSS.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == TorannMagicDefOf.TM_Buckshot);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3675,9 +3726,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersSS.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == TorannMagicDefOf.TM_FirstAid);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3686,9 +3738,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersM.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == TorannMagicDefOf.TM_Meditate);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3700,9 +3753,10 @@ namespace TorannMagic
                     if (com.pawnAbility.Def == TorannMagicDefOf.TM_Elixir)
                     {
                         mightPower = mightComp.MightData.MightPowersApothecary.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == TorannMagicDefOf.TM_Elixir);
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
 
                         }
@@ -3711,9 +3765,10 @@ namespace TorannMagic
                     {
                         mightPower = mightComp.MightData.MightPowersStandalone.FirstOrDefault<MightPower>((MightPower x) => x.abilityDef == TorannMagicDefOf.TM_TeachMight);
 
-                        if (mightPower != null && Input.GetMouseButtonDown(1) && Mouse.IsOver(rect))
+                        if (mightPower != null && isRightClickDown && Mouse.IsOver(rect))
                         {
                             AutoCast.AutocastPolicy.ToggleAutocast(mightComp, mightPower);
+                            currentEvent.Use();
                             return new GizmoResult(GizmoState.Mouseover, null);
                             
                         }
@@ -3726,7 +3781,7 @@ namespace TorannMagic
                 {
                     return new GizmoResult(GizmoState.Mouseover, null);
                 }
-                if (flag2 && !Input.GetMouseButtonDown(1) && !Input.GetMouseButtonUp(1))
+                if (flag2 && !isRightMouseEvent)
                 {
                     if (com.Disabled)
                     {

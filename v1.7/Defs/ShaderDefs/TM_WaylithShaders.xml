@@ -176,4 +176,68 @@
     </shaderProgram>
   </ShaderDef>
 
+  <ShaderDef>
+    <defName>TM_Shader_BuildingFx</defName>
+    <shaderProgram>
+      <vertexShaderFileName>TM_WorldSpace.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>TM_BuildingFx.frag.glsl</fragmentShaderFileName>
+      <useTexture>false</useTexture>
+      <flipTextureST>false</flipTextureST>
+      <transparent>true</transparent>
+      <depthTest>true</depthTest>
+      <depthWrite>false</depthWrite>
+      <cullMode>None</cullMode>
+      <blendMode>Alpha</blendMode>
+      <renderQueue>3112</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+
+  <ShaderDef>
+    <defName>TM_Shader_PortalRift</defName>
+    <shaderProgram>
+      <vertexShaderFileName>TM_WorldSpace.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>TM_PortalRift.frag.glsl</fragmentShaderFileName>
+      <useTexture>false</useTexture>
+      <flipTextureST>false</flipTextureST>
+      <transparent>true</transparent>
+      <depthTest>true</depthTest>
+      <depthWrite>false</depthWrite>
+      <cullMode>None</cullMode>
+      <blendMode>Alpha</blendMode>
+      <renderQueue>3140</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+
+  <ShaderDef>
+    <defName>TM_Shader_AetherConduit</defName>
+    <shaderProgram>
+      <vertexShaderFileName>TM_WorldSpace.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>TM_AetherConduit.frag.glsl</fragmentShaderFileName>
+      <useTexture>false</useTexture>
+      <flipTextureST>false</flipTextureST>
+      <transparent>true</transparent>
+      <depthTest>true</depthTest>
+      <depthWrite>false</depthWrite>
+      <cullMode>None</cullMode>
+      <blendMode>Alpha</blendMode>
+      <renderQueue>2012</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+
+  <ShaderDef>
+    <defName>TM_Shader_ClassAuraBatch</defName>
+    <shaderProgram>
+      <vertexShaderFileName>TM_WorldSpace.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>TM_ClassAuraBatch.frag.glsl</fragmentShaderFileName>
+      <useTexture>false</useTexture>
+      <flipTextureST>false</flipTextureST>
+      <transparent>true</transparent>
+      <depthTest>true</depthTest>
+      <depthWrite>false</depthWrite>
+      <cullMode>None</cullMode>
+      <blendMode>Alpha</blendMode>
+      <renderQueue>2904</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+
 </Defs>

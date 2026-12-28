@@ -131,6 +131,20 @@ namespace TorannMagic.AetherFlow
             FogGrid fog = map.fogGrid;
             AetherOverlaySubMode sub = MapComponent_AetherFlow.OverlaySubMode;
 
+            // Fast direct array reads (avoids 62,500x SampleIndex struct copies per upload on 250x250 maps)
+            float[] rhoArr = solver.ReadDensity;
+            float[] vxArr = solver.ReadVelX;
+            float[] vzArr = solver.ReadVelZ;
+            float[] permArr = solver.Permeability;
+            byte[] ductArr = solver.DuctMask;
+            byte[] fgArr = solver.FilterGrateMask;
+            byte[] pipeArr = solver.PipeConduitMask;
+            int activeCh = System.Math.Min(TMAetherImpurityRegistry.ChannelCount, solver.AllocatedChannelCount);
+            float[][] impCh = new float[activeCh][];
+            for (int c = 0; c < activeCh; c++)
+                impCh[c] = solver.ReadImpurity(c);
+            bool isPermMode = sub == AetherOverlaySubMode.PermeabilityAndDucts;
+
             for (int i = 0; i < total; i++)
             {
                 if (fog != null && fog.IsFogged(i))
@@ -140,28 +154,29 @@ namespace TorannMagic.AetherFlow
                     continue;
                 }
 
-                LocalAetherCellSample s = solver.SampleIndex(i);
-                bool visible = sub == AetherOverlaySubMode.PermeabilityAndDucts
-                    || s.Permeability > 0.001f
-                    || s.HasDuct
-                    || s.HasPipeConduit;
+                float perm = permArr[i];
+                bool hasDuct = ductArr[i] != 0;
+                bool hasPipe = pipeArr[i] != 0;
+                bool visible = isPermMode || perm > 0.001f || hasDuct || hasPipe;
 
-                byte rRho = (byte)Mathf.Clamp(Mathf.RoundToInt((s.Density / 2.55f) * 255f), 0, 255);
-                byte gVx = (byte)Mathf.Clamp(Mathf.RoundToInt((Mathf.Clamp(s.VelocityX, -1f, 1f) * 0.5f + 0.5f) * 255f), 0, 255);
-                byte bVz = (byte)Mathf.Clamp(Mathf.RoundToInt((Mathf.Clamp(s.VelocityZ, -1f, 1f) * 0.5f + 0.5f) * 255f), 0, 255);
+                byte rRho = (byte)Mathf.Clamp(Mathf.RoundToInt((rhoArr[i] / 2.55f) * 255f), 0, 255);
+                byte gVx = (byte)Mathf.Clamp(Mathf.RoundToInt((Mathf.Clamp(vxArr[i], -1f, 1f) * 0.5f + 0.5f) * 255f), 0, 255);
+                byte bVz = (byte)Mathf.Clamp(Mathf.RoundToInt((Mathf.Clamp(vzArr[i], -1f, 1f) * 0.5f + 0.5f) * 255f), 0, 255);
                 fieldPixels[i] = new Color32(rRho, gVx, bVz, visible ? (byte)255 : (byte)0);
 
-                int slot = s.DominantImpurity(out float impStr);
-                byte rSlot = slot switch
+                int slot = -1;
+                float impStr = 0.02f;
+                for (int c = 0; c < activeCh; c++)
                 {
-                    0 => 64,
-                    1 => 128,
-                    2 => 191,
-                    3 => 255,
-                    _ => 0
-                };
+                    float v = impCh[c][i];
+                    if (v > impStr) { impStr = v; slot = c; }
+                }
+                if (slot < 0) impStr = 0f;
+
+                // 8 buckets synchronized with TM_AetherField.frag.glsl: slot 0..7 -> 32,64,96,128,160,192,224,255
+                byte rSlot = slot < 0 ? (byte)0 : (byte)System.Math.Min(255, (slot + 1) * 32);
                 byte gImp = (byte)Mathf.Clamp(Mathf.RoundToInt(Mathf.Clamp01(impStr) * 255f), 0, 255);
-                byte bEng = EncodeEngineeringMask(s);
+                byte bEng = EncodeEngineeringMaskFast(hasPipe, hasDuct, fgArr[i] != 0, perm);
                 impurityPixels[i] = new Color32(rSlot, gImp, bEng, 255);
             }
 
@@ -170,6 +185,17 @@ namespace TorannMagic.AetherFlow
 
             gpuImpurityTex.SetPixels32(impurityPixels);
             gpuImpurityTex.Apply(updateMipmaps: false, makeNoLongerReadable: false);
+        }
+
+        private static byte EncodeEngineeringMaskFast(bool hasPipe, bool hasDuct, bool hasGrate, float perm)
+        {
+            if (hasPipe) return 242;
+            if (hasDuct) return 204;
+            if (hasGrate) return 166;
+            if (perm <= 0.001f) return 115;
+            if (perm < 0.15f) return 77;
+            if (perm < 0.60f) return 38;
+            return 0;
         }
 
         private static byte EncodeEngineeringMask(LocalAetherCellSample s)

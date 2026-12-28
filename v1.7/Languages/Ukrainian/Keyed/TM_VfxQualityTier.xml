@@ -8,6 +8,8 @@
   <TM_VfxQualityTier_Classic>Стандартні (як раніше)</TM_VfxQualityTier_Classic>
   <TM_VfxQualityTier_Enhanced>Покращені (плавні шейдери)</TM_VfxQualityTier_Enhanced>
   <TM_VfxQualityTier_Ultra>Ультра (топ GPU-ефекти)</TM_VfxQualityTier_Ultra>
+  <TM_GpuBuildingAndPipeVfx>GPU-анімації будівель, труб і аур (вимк = CPU)</TM_GpuBuildingAndPipeVfx>
+  <TM_GpuBuildingAndPipeVfxDesc>Розраховує рунічні кола, анімації верстаків, портали/розломи, потік у трубах ефіру та батчені аури класів на відеокарті (різко менше draw calls і мінімальний вплив на TPS). Вимкніть для переходу на CPU/спрайти на слабких відеокартах.</TM_GpuBuildingAndPipeVfxDesc>
 
   <TM_VfxStartup_Title>Оновлення графіки ефектів RWoM (Waylith 1.7 GPU VFX)</TM_VfxStartup_Title>
   <TM_VfxStartup_Intro>До A RimWorld of Magic додано новий 3-рівневий GPU-рушій візуальних ефектів заклинань та потоків мани (Aether Flow). Оберіть бажаний рівень графіки — перемикання працює миттєво без перезапуску гри:</TM_VfxStartup_Intro>

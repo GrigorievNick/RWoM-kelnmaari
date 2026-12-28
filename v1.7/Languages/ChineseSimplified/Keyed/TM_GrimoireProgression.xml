@@ -226,6 +226,8 @@
   <TM_SpiritRebirthCastUnavailable>灵魂当前形态无法使用此能力。</TM_SpiritRebirthCastUnavailable>
   <TM_ProgressionBookTrialIncomplete>请先完成{0}的基础试炼（请查看魔导书 -> 进阶，或在大型魔法阵进行调谐）。</TM_ProgressionBookTrialIncomplete>
   <TM_ProgressionBookMasterTrialIncomplete>请先完成{0}的精通试炼（请查看魔导书 -> 进阶，或在大型魔法阵进行调谐）。</TM_ProgressionBookMasterTrialIncomplete>
+  <TM_ProgressionBookTrialIncompleteNoAttune>请先完成{0}的基础试炼（请查看魔导书 -> 进阶）。</TM_ProgressionBookTrialIncompleteNoAttune>
+  <TM_ProgressionBookMasterTrialIncompleteNoAttune>请先完成{0}的精通试炼（请查看魔导书 -> 进阶）。</TM_ProgressionBookMasterTrialIncompleteNoAttune>
   <TM_ProgressionBookNeedsAdeptFirst>需要先在{0}达到进阶阶段，才能研读其大师典籍。</TM_ProgressionBookNeedsAdeptFirst>
   <TM_ProgressionBookStageAlreadyCompleted>{0}已经完成了{2}的{1}阶段入门。</TM_ProgressionBookStageAlreadyCompleted>
   <TM_ProgressionBookChooseBranchMenu>请从右键菜单中选择具体的学派分支进行入门。</TM_ProgressionBookChooseBranchMenu>

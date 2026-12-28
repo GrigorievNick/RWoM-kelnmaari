@@ -106,6 +106,11 @@ namespace TorannMagic.ModOptions
             Rect rowRectVfxTier = UIHelper.GetRowRect(rect1, rowHeight, num);
             DrawVfxQualityTierSelector(rowRectVfxTier);
             num++;
+            Rect rowRectGpuPipes = UIHelper.GetRowRect(rect1, rowHeight, num);
+            Widgets.CheckboxLabeled(rowRectGpuPipes, "TM_GpuBuildingAndPipeVfx".CanTranslate() ? "TM_GpuBuildingAndPipeVfx".Translate().ToString() : "GPU animations for buildings, pipes & auras (off = CPU)", ref Settings.Instance.enableGpuBuildingAndPipeVfx, false);
+            if ("TM_GpuBuildingAndPipeVfxDesc".CanTranslate())
+                TooltipHandler.TipRegion(rowRectGpuPipes, "TM_GpuBuildingAndPipeVfxDesc".Translate());
+            num++;
             Rect rowRectVfxI = UIHelper.GetRowRect(rect1, rowHeight, num);
             string vfxLbl = ("TM_VfxIntensity".CanTranslate() ? "TM_VfxIntensity".Translate().ToString() : "Spell VFX intensity:") + " " + Settings.ClampVfxIntensity(Settings.Instance.vfxIntensity).ToString("P0");
             Settings.Instance.vfxIntensity = Settings.ClampVfxIntensity(Widgets.HorizontalSlider(rowRectVfxI, Settings.ClampVfxIntensity(Settings.Instance.vfxIntensity), 0.20f, 1.35f, false, vfxLbl, "20%", "135%", 0.05f));
@@ -230,6 +235,7 @@ namespace TorannMagic.ModOptions
                 Settings.Instance.showClassAura = true;
                 Settings.Instance.animaMeditationMotes = AnimaMeditationMoteMode.Everyone;
                 Settings.Instance.vfxQualityTier = VfxQualityTier.Ultra;
+                Settings.Instance.enableGpuBuildingAndPipeVfx = true;
                 Settings.Instance.grimoireOnAbilityBar = true;
                 Settings.Instance.enableCollapsibleSpellBar = true;
                 Settings.Instance.classIconSize = 1f;

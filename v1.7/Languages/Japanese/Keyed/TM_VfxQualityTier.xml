@@ -8,6 +8,8 @@
   <TM_VfxQualityTier_Classic>クラシック（標準スプライト）</TM_VfxQualityTier_Classic>
   <TM_VfxQualityTier_Enhanced>エンハンスド（滑らかシェーダー）</TM_VfxQualityTier_Enhanced>
   <TM_VfxQualityTier_Ultra>ウルトラ（Waylith流体シェーダー）</TM_VfxQualityTier_Ultra>
+  <TM_GpuBuildingAndPipeVfx>建築・配管・オーラのGPUアニメーション（オフ＝CPU）</TM_GpuBuildingAndPipeVfx>
+  <TM_GpuBuildingAndPipeVfxDesc>ルーン陣、作業台アニメ、ポータル/裂け目、流れるエーテル配管、バッチ化されたクラスオーラをGPUで描画します（描画負荷とTPS影響を大幅に削減）。低スペックGPUではオフにしてCPU描画へ切り替えられます。</TM_GpuBuildingAndPipeVfxDesc>
 
   <TM_VfxStartup_Title>RWoM ビジュアル演出アップデート（Waylith 1.7 GPU VFX）</TM_VfxStartup_Title>
   <TM_VfxStartup_Intro>A RimWorld of Magic に全スキル演出とエーテル流（Aether Flow）向けの3段階GPUシェーダーエンジンが追加されました。ご希望の描画プリセットを選択してください（再起動なしで即時反映されます）：</TM_VfxStartup_Intro>

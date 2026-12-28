@@ -26,6 +26,14 @@ internal static class BrandEffectTests
         yield return new("BrandEffect.Fitness.RefreshDoesNotStackEffectOrUpkeep", Refresh);
         yield return new("BrandEffect.Fitness.NativePaymentSeparateFromMaintenance", Payment);
         yield return new("BrandEffect.Fitness.InvalidTargetsReportFailureWithoutEffectOrPayment", InvalidTargets);
+        yield return new("BrandEffect.BattleBranding.RegenGuardBoundaryIgnoresFloatNoise", RegenBoundary);
+        yield return new("BrandEffect.BattleBranding.SteadyStatePulseStateDoesNotAllocate", SteadyStateNoAlloc);
+        yield return new("BrandEffect.BattleBranding.LiveOwnBrandIsNotRecast", BattleLiveOwn);
+        yield return new("BrandEffect.BattleBranding.LostLinkOwnBrandIsRelinked", BattleLostLink);
+        yield return new("BrandEffect.BattleBranding.OtherCasterBrandIsKept", BattleOtherCaster);
+        yield return new("BrandEffect.BattleBranding.BranderlessBrandIsRebranded", BattleBranderless);
+        yield return new("BrandEffect.BattleBranding.RangeUsesVerbRangeCappedAtRadius", BattleRange);
+        yield return new("BrandEffect.BattleBranding.GolemFollowOnlyOption", BattleGolemOption);
         foreach (string name in new[] { "Awareness", "Emotion", "Fitness", "Protection", "Vitality", "Siphon" })
         {
             string brand = name;
@@ -306,6 +314,109 @@ internal static class BrandEffectTests
         w.Tick(422, 1263); FitnessActive(marker);
         Check.Equal(1, w.Target.health.hediffSet.hediffs.Count(h => h.def == w.Fitness), "refresh cannot duplicate capacity bonus");
         Check.Equal(1, w.Magic.BrandPawns.Count, "refresh cannot duplicate upkeep");
+    }
+    static void RegenBoundary(RuntimeFixture _)
+    {
+        var old = TorannMagic.ModOptions.Settings.Instance;
+        try
+        {
+            TorannMagic.ModOptions.Settings.Instance = new TorannMagic.ModOptions.Settings { extended = new TorannMagic.ModOptions.ExtendedSettings { brandMinRegen = 0.6f } };
+            Check.Equal(false, BattleBranding.BelowMinRegen(0.7f - 0.1f), "regen landing exactly on the 60% limit is allowed despite float noise");
+            Check.Equal(true, BattleBranding.BelowMinRegen(0.59f), "regen below the limit is refused");
+            TorannMagic.ModOptions.Settings.Instance.extended.brandMinRegen = 0.2f;
+            Check.Equal(false, BattleBranding.BelowMinRegen(0.3f - 0.1f), "regen landing exactly on the 20% limit is allowed");
+        }
+        finally
+        {
+            TorannMagic.ModOptions.Settings.Instance = old;
+        }
+    }
+    static void SteadyStateNoAlloc(RuntimeFixture _)
+    {
+        var state = new GameComponent_BattleBranding(null);
+        var def = (ThingDef)RuntimeHelpers.GetUninitializedObject(typeof(ThingDef));
+        def.defName = "BattleBrandAllocPawn";
+        var pawn = (Pawn)RuntimeHelpers.GetUninitializedObject(typeof(Pawn));
+        pawn.def = def;
+        pawn.thingIDNumber = 4242;
+        state.SetEnabled(pawn, true);
+        state.SetChosen(pawn, "TM_FitnessBrand", true);
+        void Pulse()
+        {
+            state.IsEnabled(pawn);
+            state.IsChosen(pawn, "TM_FitnessBrand");
+            state.GetBlock(pawn);
+            state.IsWarned(pawn);
+            state.GetBlockRegenNow(pawn);
+            state.GolemsFollowOnly(pawn);
+            state.SetBlock(pawn, BattleBranding.Block.NoTarget);
+        }
+        Pulse();
+        long before = GC.GetAllocatedBytesForCurrentThread();
+        for (int i = 0; i < 100; i++) Pulse();
+        long allocated = GC.GetAllocatedBytesForCurrentThread() - before;
+        Check.Equal(0L, allocated, "repeated pulses with an unchanged block allocate nothing");
+        Check.Equal(BattleBranding.Block.NoTarget, state.GetBlock(pawn), "the no-target block is recorded");
+        state.SetEnabled(pawn, false);
+        Check.Equal(false, state.IsEnabled(pawn), "disabling updates the cached flag");
+    }
+    static void BattleLiveOwn(RuntimeFixture f)
+    {
+        using var w = new World(f);
+        Check.Equal(true, BattleBranding.NeedsBrand(w.Caster, w.Magic, w.Target, w.Fitness), "unbranded target needs the brand");
+        w.Cast();
+        Check.Equal(true, BattleBranding.IsLinked(w.Magic, w.Target, w.Fitness), "cast records the link");
+        Check.Equal(false, BattleBranding.NeedsBrand(w.Caster, w.Magic, w.Target, w.Fitness), "live linked own brand does not decay, so it is not recast");
+    }
+    static void BattleLostLink(RuntimeFixture f)
+    {
+        using var w = new World(f);
+        var (marker, _) = w.Cast();
+        w.Magic.BrandPawns.Clear(); w.Magic.BrandDefs.Clear();
+        Check.Equal(false, BattleBranding.IsLinked(w.Magic, w.Target, w.Fitness), "link removed");
+        Check.Equal(true, BattleBranding.NeedsBrand(w.Caster, w.Magic, w.Target, w.Fitness), "own brand without its link would expire, so it is relinked");
+        marker.TryGetComp<HediffComp_BrandingBase>().ShouldRemove = true;
+        w.Magic.BrandPawns.Add(w.Target); w.Magic.BrandDefs.Add(w.Fitness);
+        Check.Equal(true, BattleBranding.NeedsBrand(w.Caster, w.Magic, w.Target, w.Fitness), "own brand already marked for removal is recast");
+    }
+    static void BattleOtherCaster(RuntimeFixture f)
+    {
+        using var w = new World(f);
+        var (marker, _) = w.Cast();
+        marker.TryGetComp<HediffComp_BrandingBase>().BranderPawn = w.Target;
+        Check.Equal(false, BattleBranding.NeedsBrand(w.Caster, w.Magic, w.Target, w.Fitness), "another live caster's brand is never overwritten");
+    }
+    static void BattleBranderless(RuntimeFixture f)
+    {
+        using var w = new World(f);
+        var (marker, _) = w.Cast();
+        marker.TryGetComp<HediffComp_BrandingBase>().BranderPawn = null;
+        Check.Equal(true, BattleBranding.NeedsBrand(w.Caster, w.Magic, w.Target, w.Fitness), "a fading source-less brand may be rebranded");
+    }
+    static void BattleRange(RuntimeFixture f)
+    {
+        static BattleBranding.BrandSpell Brand(float range)
+        {
+            // AbilityDef's constructor loads textures; only the verb range matters here.
+            var def = (TMAbilityDef)RuntimeHelpers.GetUninitializedObject(typeof(TMAbilityDef));
+            def.MainVerb = new AbilityUser.VerbProperties_Ability { range = range };
+            return new BattleBranding.BrandSpell { ability = def };
+        }
+        Check.Equal(10f, BattleBranding.RangeOf(Brand(10f)), "verb range used");
+        Check.Equal(BattleBranding.Radius, BattleBranding.RangeOf(Brand(100f)), "verb range capped at radius");
+        Check.Equal(BattleBranding.Radius, BattleBranding.RangeOf(Brand(0f)), "missing verb range falls back to radius");
+        Check.Equal(12f, BattleBranding.MaxRange(new List<BattleBranding.BrandSpell> { Brand(12f), Brand(8f) }), "largest brand reach shown");
+    }
+    static void BattleGolemOption(RuntimeFixture f)
+    {
+        using var w = new World(f);
+        var state = new GameComponent_BattleBranding(null!);
+        Check.Equal(true, state.GolemsFollowOnly(w.Caster), "default (and old saves): only following golems");
+        state.SetGolemsFollowOnly(w.Caster, false);
+        Check.Equal(false, state.GolemsFollowOnly(w.Caster), "per-caster opt-out");
+        state.SetGolemsFollowOnly(w.Caster, true);
+        Check.Equal(true, state.GolemsFollowOnly(w.Caster), "opt back in");
+        Check.Equal(false, BattleBranding.GolemQualifies(w.Target, w.Caster, true), "non-golem never qualifies as a golem target");
     }
     static void Payment(RuntimeFixture f)
     {

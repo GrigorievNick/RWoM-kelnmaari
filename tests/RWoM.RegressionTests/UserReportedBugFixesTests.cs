@@ -4964,6 +4964,56 @@ internal static class UserReportedBugFixesTests
             Check.Equal(null, TM_Calc.FindNearbyEnemy(new IntVec3(5, 0, 5), map, pirateFac, 30f, 0f),
                 "FindNearbyEnemy skips Shadow-cloaked pawn");
 
+            // Wild manhunter animal (Faction == null, MentalStateDefOf.Manhunter) IS targeted; calm wild animal is skipped
+            var prevManhunter = MentalStateDefOf.Manhunter;
+            var prevManhunterPerm = MentalStateDefOf.ManhunterPermanent;
+            try
+            {
+                var aggroDef = new MentalStateDef { defName = "Test_Manhunter", stateClass = typeof(Verse.AI.MentalState_Manhunter), category = MentalStateCategory.Aggro };
+                MentalStateDefOf.Manhunter = aggroDef;
+                MentalStateDefOf.ManhunterPermanent = new MentalStateDef { defName = "Test_ManhunterPerm", stateClass = typeof(Verse.AI.MentalState_Manhunter), category = MentalStateCategory.Aggro };
+
+                var (calmAnimal, _, _) = GrimoireProgressionTests.PawnWithComps(false, false);
+                calmAnimal.thingIDNumber = 77409;
+                calmAnimal.def.race ??= new RaceProperties();
+                calmAnimal.kindDef ??= new PawnKindDef { defName = "Test_CalmAnimal" };
+                calmAnimal.guest ??= new Pawn_GuestTracker(calmAnimal);
+                calmAnimal.mindState = new Verse.AI.Pawn_MindState(calmAnimal);
+                GrimoireProgressionTests.Set(calmAnimal, "factionInt", (Faction?)null);
+                GrimoireProgressionTests.Set(calmAnimal, "mapIndexOrState", (sbyte)0);
+                GrimoireProgressionTests.Set(calmAnimal, "positionInt", new IntVec3(9, 0, 5));
+                ((IList<Pawn>)map.mapPawns.AllPawnsSpawned).Add(calmAnimal);
+                Check.Equal(null, TM_Calc.FindNearbyEnemy(new IntVec3(5, 0, 5), map, playerFac, 30f, 0f),
+                    "FindNearbyEnemy skips calm wild animal with null faction");
+                Check.Equal(null, TM_Calc.FindNearestEnemy(map, new IntVec3(5, 0, 5), playerFac),
+                    "FindNearestEnemy skips calm wild animal with null faction without throwing");
+
+                var (manhunter, _, _) = GrimoireProgressionTests.PawnWithComps(false, false);
+                manhunter.thingIDNumber = 77410;
+                manhunter.def.race ??= new RaceProperties();
+                manhunter.kindDef ??= new PawnKindDef { defName = "Test_ManhunterAnimal" };
+                manhunter.guest ??= new Pawn_GuestTracker(manhunter);
+                manhunter.mindState = new Verse.AI.Pawn_MindState(manhunter);
+                GrimoireProgressionTests.Set(manhunter, "factionInt", (Faction?)null);
+                GrimoireProgressionTests.Set(manhunter, "mapIndexOrState", (sbyte)0);
+                GrimoireProgressionTests.Set(manhunter, "positionInt", new IntVec3(10, 0, 5));
+                GrimoireProgressionTests.Set(manhunter.mindState.mentalStateHandler, "curStateInt",
+                    new Verse.AI.MentalState_Manhunter { pawn = manhunter, def = aggroDef });
+                ((IList<Pawn>)map.mapPawns.AllPawnsSpawned).Add(manhunter);
+                Check.Equal(manhunter, TM_Calc.FindNearbyEnemy(new IntVec3(5, 0, 5), map, playerFac, 30f, 0f),
+                    "FindNearbyEnemy targets wild manhunter animal with null faction");
+                Check.Equal(manhunter, TM_Calc.FindNearestEnemy(map, new IntVec3(5, 0, 5), playerFac),
+                    "FindNearestEnemy targets wild manhunter animal with null faction");
+
+                ((IList<Pawn>)map.mapPawns.AllPawnsSpawned).Remove(calmAnimal);
+                ((IList<Pawn>)map.mapPawns.AllPawnsSpawned).Remove(manhunter);
+            }
+            finally
+            {
+                MentalStateDefOf.Manhunter = prevManhunter;
+                MentalStateDefOf.ManhunterPermanent = prevManhunterPerm;
+            }
+
             curTarget = new LocalTargetInfo(shadowPawn);
             warmupLeft = 45;
             TorannMagicMod.TurretGunTick_StealthAndSmoke_Prefix(turret, ref curTarget, ref warmupLeft);

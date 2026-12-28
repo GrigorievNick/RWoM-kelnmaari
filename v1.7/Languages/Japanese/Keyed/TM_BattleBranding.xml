@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <TM_BattleBranding>戦闘刻印</TM_BattleBranding>
-  <TM_BattleBrandingDesc>徴兵中、{0}マス以内の徴兵された味方に2秒ごとに選択した刻印を付与します。マナ20%未満やマナ回復が低すぎる場合は停止します。\n\n右クリックで刻印を選択。\n\n選択中：{1}</TM_BattleBrandingDesc>
+  <TM_BattleBrandingDesc>徴兵中、視線内の {0} マス以内（各刻印の射程内）にいる徴兵された味方に、2秒ごとに選択した刻印を付与します。マナが {2}% 未満で停止し、マナ回復が低下しすぎる刻印はスキップします（刻印は休眠中でも回復を消費し、マナ0で回復が負になるとマナ病を引き起こします）。\n\n右クリックで刻印を選択。\n\n選択中：{1}</TM_BattleBrandingDesc>
   <TM_BattleBrandingNone>なし（右クリックで選択）</TM_BattleBrandingNone>
   <TM_BattleBrandingPaused>戦闘刻印（一時停止）</TM_BattleBrandingPaused>
   <TM_BattleBrandingRegen>マナ回復：{0}%。追加ごとの消費：{1}%。下限：{2}%。</TM_BattleBrandingRegen>
@@ -12,4 +12,29 @@
   <TM_BattleBrandMoteRegen>刻印不可：回復低下</TM_BattleBrandMoteRegen>
   <TM_BattleBrandMoteMana>刻印不可：マナ不足</TM_BattleBrandMoteMana>
   <TM_BrandBlockedRegen>{0} はこれ以上刻印を維持できません：マナ回復が {1}% から {2}% に下がります（下限 {3}%）。</TM_BrandBlockedRegen>
+  <TM_BattleBrandingGolemsFollowOnly>戦闘刻印：徴兵時に主人に追従するゴーレムのみ刻印</TM_BattleBrandingGolemsFollowOnly>
+  <TM_BattleBrandingGolemsFollowOnlyDesc>オン：徴兵時に主人に追従するよう設定されたこの術者のゴーレムのみに刻印します。オフ：射程内のすべての自分のゴーレムに刻印します。</TM_BattleBrandingGolemsFollowOnlyDesc>
+  <TM_BattleBrandBlockedDailyShort>一時停止：次の刻印は1日のマナ上限を超えます。</TM_BattleBrandBlockedDailyShort>
+  <TM_BattleBrandBlockedDaily>{0} は戦闘刻印を一時停止しました：次の刻印は1日のマナ上限を超えます。</TM_BattleBrandBlockedDaily>
+  <TM_BattleBrandMoteDaily>刻印不可：1日のマナ上限</TM_BattleBrandMoteDaily>
+  <TM_BattleBrandWarnOnlySuffix>警告のみ：刻印を継続します（MOD設定）。</TM_BattleBrandWarnOnlySuffix>
+  <TM_BattleBrandWarnedMana>{0} はマナ予備 {1}% を下回って戦闘刻印を付与しました。</TM_BattleBrandWarnedMana>
+  <TM_BattleBrandWarnedRegen>{0} は回復制限を超えて戦闘刻印を付与しました：マナ回復 {1}% → {2}%（下限 {3}%）。刻印は休眠中でも回復を消費します。</TM_BattleBrandWarnedRegen>
+  <TM_BattleBrandWhyTitle>なぜ刻印しないのか？</TM_BattleBrandWhyTitle>
+  <TM_BattleBrandWhyOff>このポーンでは戦闘刻印がオフです。</TM_BattleBrandWhyOff>
+  <TM_BattleBrandWhyUndrafted>未徴兵：戦闘刻印は徴兵中のみ機能します。</TM_BattleBrandWhyUndrafted>
+  <TM_BattleBrandWhyNone>阻害している要因はありません。</TM_BattleBrandWhyNone>
+  <TM_BattleBrandWhyMana>マナ予備：刻印すると残りのマナが {0}% 未満になります。</TM_BattleBrandWhyMana>
+  <TM_BattleBrandWhyRegen>回復制限：もう1つ刻印するとマナ回復が {0}% から {1}% に下がります（下限 {2}%）。</TM_BattleBrandWhyRegen>
+  <TM_BattleBrandWhyDaily>1日のマナ上限：本日すでに {0}/{1} を消費しており、次の刻印で上限を超えます。</TM_BattleBrandWhyDaily>
+  <TM_BattleBrandWhyNoTarget>有効な対象なし：{0} マス以内に選択した刻印が必要な徴兵中の味方または自分のゴーレムがいません。</TM_BattleBrandWhyNoTarget>
+  <TM_BattleBrandWhyWarnOnly>警告のみがオンです：マナ予備と回復制限を超えても刻印を続けます。</TM_BattleBrandWhyWarnOnly>
+  <TM_BattleBrandPageStatus>戦闘刻印：{0}</TM_BattleBrandPageStatus>
+  <TM_BattleBrandStatusOff>オフ</TM_BattleBrandStatusOff>
+  <TM_BattleBrandStatusIdle>オン（徴兵待ち）</TM_BattleBrandStatusIdle>
+  <TM_BattleBrandStatusOn>オン</TM_BattleBrandStatusOn>
+  <TM_BattleBrandStatusPaused>一時停止</TM_BattleBrandStatusPaused>
+  <TM_BattleBrandStatusWarning>オン（制限超過）</TM_BattleBrandStatusWarning>
+  <TM_BattleBrandRegenPreview>現在の回復：{0}% → 次の刻印後：{1}%（下限 {2}%）</TM_BattleBrandRegenPreview>
+
 </LanguageData>

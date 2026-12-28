@@ -639,6 +639,8 @@ namespace TorannMagic.ModOptions
                     cy += 32f;
                 }
 
+                DrawCheckbox("TM_GpuBuildingAndPipeVfx", "GPU animations for buildings, pipes & auras (off = CPU)", "TM_GpuBuildingAndPipeVfxDesc", ref s.enableGpuBuildingAndPipeVfx, x, iw, ref cy, q);
+
                 s.vfxIntensity = Settings.ClampVfxIntensity(DrawSlider("TM_VfxIntensity", "Spell VFX & glow intensity:",
                     Settings.ClampVfxIntensity(s.vfxIntensity).ToString("P0"), "TM_VfxIntensityDesc",
                     Settings.ClampVfxIntensity(s.vfxIntensity), 0.20f, 1.35f, "20%", "135%", 0.05f, x, iw, ref cy, q,
@@ -1292,6 +1294,7 @@ namespace TorannMagic.ModOptions
             s.atlasWidthFactor = 1f;
             s.animaMeditationMotes = AnimaMeditationMoteMode.Everyone;
             s.vfxQualityTier = VfxQualityTier.Ultra;
+            s.enableGpuBuildingAndPipeVfx = true;
             s.vfxIntensity = 0.85f;
             s.showWarmupTelegraph = true;
             s.showAvatarAndGroundVfx = true;

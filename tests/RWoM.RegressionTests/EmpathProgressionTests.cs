@@ -347,13 +347,15 @@ internal static class EmpathProgressionTests
         {
             "TM_ProgressionBookTrialIncomplete",
             "TM_ProgressionBookMasterTrialIncomplete",
+            "TM_ProgressionBookTrialIncompleteNoAttune",
+            "TM_ProgressionBookMasterTrialIncompleteNoAttune",
             "TM_ProgressionBookNeedsAdeptFirst",
             "TM_ProgressionBookStageAlreadyCompleted",
             "TM_ProgressionBookChooseBranchMenu",
             "TM_ProgressionBookRequiresDiscipline",
             "TM_ProgressionBookConvertClassicFirst"
         };
-        foreach(var lang in new[]{"English","Russian","Ukrainian","Spanish","Portuguese","PortugueseBrazilian","ChineseSimplified","Japanese"}) {
+        foreach(var lang in new[]{"English","Russian","Ukrainian","Spanish","Portuguese","PortugueseBrazilian","ChineseSimplified","Japanese","Turkish"}) {
             var keyed=XDocument.Load(System.IO.Path.Combine(f.Repository,"v1.7/Languages",lang,"Keyed/TM_GrimoireProgression.xml"));
             foreach(var suffix in new[]{"","FoundationTrial","MasteryTrial","AttunementHint","AscensionAction","AscensionNeedsOffering","AscensionRequirements","AttunementAction","AttunementNeedsOffering"})
                 Check.Equal(1,keyed.Root!.Elements("TM_ProgressionEmpath"+suffix).Count(),"one translated UI key "+lang+suffix);

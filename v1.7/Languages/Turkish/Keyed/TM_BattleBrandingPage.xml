@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Grimoire > Brands: battle branding settings -->
+  <TM_BattleBrandPageHeader>Savaş damgalama ayarları</TM_BattleBrandPageHeader>
+  <TM_BattleBrandPageEnabled>Silah altındayken savaş damgalama</TM_BattleBrandPageEnabled>
+  <TM_BattleBrandPageEnabledDesc>Silah altındayken bu piyon, menzildeki izin verilen hedeflere seçili damgaları 2 saniyede bir, anında ve büyü yapma işi olmadan uygular. Savaş damgalama düğmesiyle aynıdır. Normal otomatik büyüden ayrı çalışır.</TM_BattleBrandPageEnabledDesc>
+  <TM_BattleBrandPageBrands>Uygulanacak damgalar:</TM_BattleBrandPageBrands>
+  <TM_BattleBrandPageNotLearned>Henüz öğrenilmedi.</TM_BattleBrandPageNotLearned>
+  <TM_BattleBrandPageReserve>Kullanım sonrası saklanacak mana: %{0}</TM_BattleBrandPageReserve>
+  <TM_BattleBrandPageReserveDesc>Savaş damgalama bu miktardan az mana bırakacak bir damga uygulamaz. Tüm damgalayıcılar için ortaktır; ayrıca Mod ayarları &gt; Golem Ustası Damgaları bölümündedir.</TM_BattleBrandPageReserveDesc>
+  <TM_BattleBrandPageMinRegen>Yeni damganın bırakabileceği en düşük mana yenilenmesi: %{0}</TM_BattleBrandPageMinRegen>
+  <TM_BattleBrandPageMinRegenDesc>Mana yenilenmesi bu değerin altına düşecekse yeni bir damga bağı uyarıyla reddedilir. 0 korumayı kapatır. Tüm damgalayıcılar için ortaktır; ayrıca Mod ayarları &gt; Golem Ustası Damgaları bölümündedir.</TM_BattleBrandPageMinRegenDesc>
+  <TM_BattleBrandPageTargets>Hedefler (üstteki önce damgalanır):</TM_BattleBrandPageTargets>
+  <TM_BattleBrandPageTargetsDesc>İzin vermek için işaretleyin, engellemek için işareti kaldırın. Sırayı ayarlamak için okları kullanın: üstteki gruplar önce, grup içinde ise en yakın olan önce damgalanır.</TM_BattleBrandPageTargetsDesc>
+  <TM_BattleBrandTarget_Pawns>Piyonlar</TM_BattleBrandTarget_Pawns>
+  <TM_BattleBrandTarget_PawnsDesc>Silah altındaki koloniciler ve diğer silah altındaki müttefikler.</TM_BattleBrandTarget_PawnsDesc>
+  <TM_BattleBrandTarget_Golems>Golemler</TM_BattleBrandTarget_Golems>
+  <TM_BattleBrandTarget_GolemsDesc>Bu damgalayıcının kendi golemleri.</TM_BattleBrandTarget_GolemsDesc>
+  <TM_BattleBrandTarget_Automatons>Otomatonlar</TM_BattleBrandTarget_Automatons>
+  <TM_BattleBrandTarget_AutomatonsDesc>Silah altındaki otomatonlar (Büyü Aristokrasisi): mekanoidler ve diğer golemler. RoM golemleri ve hayvanların kendi grupları vardır.</TM_BattleBrandTarget_AutomatonsDesc>
+  <TM_BattleBrandTarget_Animals>Hayvanlar</TM_BattleBrandTarget_Animals>
+  <TM_BattleBrandTarget_AnimalsDesc>Silah altındaki hayvanlar ve silah altındayken bu damgalayıcıyı izleyen hayvanlar. Bazı damgalar hayvanlara uygulanamaz.</TM_BattleBrandTarget_AnimalsDesc>
+
+</LanguageData>

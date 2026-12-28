@@ -8,6 +8,8 @@
   <TM_VfxQualityTier_Classic>经典（标准贴图）</TM_VfxQualityTier_Classic>
   <TM_VfxQualityTier_Enhanced>增强（平滑着色器）</TM_VfxQualityTier_Enhanced>
   <TM_VfxQualityTier_Ultra>极致（Waylith 流体着色器）</TM_VfxQualityTier_Ultra>
+  <TM_GpuBuildingAndPipeVfx>建筑、管道与光环 GPU 动画（关闭 = CPU）</TM_GpuBuildingAndPipeVfx>
+  <TM_GpuBuildingAndPipeVfxDesc>在 GPU 上运行符文阵、工作台动画、传送门/裂隙、流动的以太管道以及合批的职业光环（大幅减少 draw calls 并几乎不占 TPS）。老旧显卡可关闭以回退至 CPU/贴图渲染。</TM_GpuBuildingAndPipeVfxDesc>
 
   <TM_VfxStartup_Title>RWoM 视觉特效升级（Waylith 1.7 GPU 特效引擎）</TM_VfxStartup_Title>
   <TM_VfxStartup_Intro>A RimWorld of Magic 现已推出三档 GPU 着色器法术与以太流（Aether Flow）特效系统。请选择您偏好的画质档位（无需重启游戏，随时实时生效）：</TM_VfxStartup_Intro>

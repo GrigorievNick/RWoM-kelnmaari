@@ -101,8 +101,8 @@ Muestra ríos ley, nodos de confluencia y frentes móviles de oleada, drenaje y 
   <TM_AetherCrystallizer_PurgeBtn>Vaciar cámara</TM_AetherCrystallizer_PurgeBtn>
   <TM_AetherCrystallizer_PurgeDesc>Limpia el lote parcial para admitir otro fluido.</TM_AetherCrystallizer_PurgeDesc>
   <TM_AetherCrystallizer_InspectEmpty>Esperando fluido de tubería · Filtro: {0}</TM_AetherCrystallizer_InspectEmpty>
-  <TM_AetherCrystallizer_InspectProgress>Condensando {0}: {1}% ({2}/{3}) · Filtro: {4}</TM_AetherCrystallizer_InspectProgress>
-  <TM_AetherCrystallizer_InspectForming>Formando cristal de {0}: {1}% (faltan {2}h) · Filtro: {3}</TM_AetherCrystallizer_InspectForming>
+  <TM_AetherCrystallizer_InspectProgress>Etapa 1/2 — Condensando {0}: {1}% ({2}/{3}) · Filtro: {4}</TM_AetherCrystallizer_InspectProgress>
+  <TM_AetherCrystallizer_InspectForming>Etapa 2/2 — Formando cristal de {0}: {1}% (faltan {2}h) · Filtro: {3}</TM_AetherCrystallizer_InspectForming>
   <TM_CrucibleFuel_Pure>Cristal puro (+300% vel.)</TM_CrucibleFuel_Pure>
   <TM_CrucibleFuel_Anima>Cristal de Ánima (+180% y confort)</TM_CrucibleFuel_Anima>
   <TM_CrucibleFuel_Wild>Cristal salvaje (+400% sobrecarga)</TM_CrucibleFuel_Wild>

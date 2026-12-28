@@ -101,8 +101,8 @@ Gezegensel Ley Hattı nehirlerini, Yakınsama düğümlerini ve hareketli Mana D
   <TM_AetherCrystallizer_PurgeBtn>Hazneyi sıfırla</TM_AetherCrystallizer_PurgeBtn>
   <TM_AetherCrystallizer_PurgeDesc>Başka bir sıvı türünün girebilmesi için kısmi yoğunlaştırma partisini temizle.</TM_AetherCrystallizer_PurgeDesc>
   <TM_AetherCrystallizer_InspectEmpty>Borudan sıvı bekleniyor · Filtre: {0}</TM_AetherCrystallizer_InspectEmpty>
-  <TM_AetherCrystallizer_InspectProgress>{0} yoğunlaştırılıyor: %{1} ({2}/{3}) · Filtre: {4}</TM_AetherCrystallizer_InspectProgress>
-  <TM_AetherCrystallizer_InspectForming>{0} kristali oluşuyor: %{1} ({2} sa kaldı) · Filtre: {3}</TM_AetherCrystallizer_InspectForming>
+  <TM_AetherCrystallizer_InspectProgress>Aşama 1/2 — {0} yoğunlaştırılıyor: %{1} ({2}/{3}) · Filtre: {4}</TM_AetherCrystallizer_InspectProgress>
+  <TM_AetherCrystallizer_InspectForming>Aşama 2/2 — {0} kristali oluşuyor: %{1} ({2} sa kaldı) · Filtre: {3}</TM_AetherCrystallizer_InspectForming>
   <TM_CrucibleFuel_Pure>Saf Kristal (+%300 hız)</TM_CrucibleFuel_Pure>
   <TM_CrucibleFuel_Anima>Anima Kristali (+%180 ve konfor)</TM_CrucibleFuel_Anima>
   <TM_CrucibleFuel_Wild>Vahşi Kristal (+%400 hız aşırtma)</TM_CrucibleFuel_Wild>

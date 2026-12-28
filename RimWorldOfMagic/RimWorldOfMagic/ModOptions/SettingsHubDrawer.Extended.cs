@@ -159,6 +159,8 @@ namespace TorannMagic.ModOptions
                 }
                 e.brandMinRegen = XSlider("TM_Ext_BrandMinRegen", "Lowest mana regen a new brand may leave:", "A new brand link is refused if the brander's mana regen would drop below this. 0 turns the guard off.",
                     Pct(e.brandMinRegen), e.brandMinRegen, 0f, 0.5f, "0%", "50%", 0.01f, x, iw, ref cy, q);
+                if (e.battleBranding)
+                    XCheck("TM_Ext_BrandGuardWarnOnly", "Battle branding: warn only, don't block", "On: battle branding still casts past the mana reserve and the regen guard and only shows a warning. Off: it stops casting. The daily mana limit always blocks.", ref e.brandGuardWarnOnly, x, iw, ref cy, q);
                 XCheck("TM_Ext_BrandRegenGuardManual", "Also apply the mana regen guard to manual brand casts", "Off: the guard only stops battle branding.", ref e.brandRegenGuardManual, x, iw, ref cy, q, e.brandMinRegen <= 0f);
                 XCheck("TM_Ext_BrandAutoDispel", "Dispel brands when brander and target are apart", "Off: brands stay when brander and target are on different maps.", ref e.brandAutoDispel, x, iw, ref cy, q);
                 if (e.brandAutoDispel)

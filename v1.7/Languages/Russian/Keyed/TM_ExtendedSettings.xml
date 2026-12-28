@@ -75,6 +75,8 @@
   <TM_Ext_BrandMinRegenDesc>Новая связь метки отклоняется, если реген маны наложившего упадёт ниже этого значения. 0 отключает защиту.</TM_Ext_BrandMinRegenDesc>
   <TM_Ext_BrandRegenGuardManual>Применять защиту регена маны и к ручному наложению меток</TM_Ext_BrandRegenGuardManual>
   <TM_Ext_BrandRegenGuardManualDesc>Выкл.: защита ограничивает только боевое клеймение.</TM_Ext_BrandRegenGuardManualDesc>
+  <TM_Ext_BrandGuardWarnOnly>Боевое клеймение: только предупреждать, не блокировать</TM_Ext_BrandGuardWarnOnly>
+  <TM_Ext_BrandGuardWarnOnlyDesc>Вкл.: боевое клеймение продолжает накладывать метки сверх резерва маны и защиты регена и только предупреждает. Выкл.: оно останавливается. Дневной лимит маны блокирует всегда.</TM_Ext_BrandGuardWarnOnlyDesc>
   <TM_Ext_BrandManaReserve>Резерв маны для боевого клеймения:</TM_Ext_BrandManaReserve>
   <TM_Ext_BrandManaReserveDesc>Боевое клеймение прекращает накладывать метки ниже этого уровня маны.</TM_Ext_BrandManaReserveDesc>
   <TM_Ext_BrandAutoDispel>Снимать метки при разлуке наложившего и цели</TM_Ext_BrandAutoDispel>

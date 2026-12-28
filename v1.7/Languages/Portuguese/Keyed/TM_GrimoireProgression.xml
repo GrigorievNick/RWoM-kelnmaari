@@ -226,6 +226,8 @@
   <TM_SpiritRebirthCastUnavailable>Esta habilidade não está disponível na forma atual do espírito.</TM_SpiritRebirthCastUnavailable>
   <TM_ProgressionBookTrialIncomplete>Conclui primeiro a prova básica de {0} (consulta Grimório -> Progressão ou sintoniza num círculo mágico grande).</TM_ProgressionBookTrialIncomplete>
   <TM_ProgressionBookMasterTrialIncomplete>Conclui primeiro a prova de mestria de {0} (consulta Grimório -> Progressão ou sintoniza num círculo mágico grande).</TM_ProgressionBookMasterTrialIncomplete>
+  <TM_ProgressionBookTrialIncompleteNoAttune>Conclui primeiro a prova básica de {0} (consulta Grimório -> Progressão).</TM_ProgressionBookTrialIncompleteNoAttune>
+  <TM_ProgressionBookMasterTrialIncompleteNoAttune>Conclui primeiro a prova de mestria de {0} (consulta Grimório -> Progressão).</TM_ProgressionBookMasterTrialIncompleteNoAttune>
   <TM_ProgressionBookNeedsAdeptFirst>Requer alcançar a etapa de Adepto em {0} antes de estudar o seu tomo de Mestre.</TM_ProgressionBookNeedsAdeptFirst>
   <TM_ProgressionBookStageAlreadyCompleted>{0} já concluiu a iniciação de {1} para {2}.</TM_ProgressionBookStageAlreadyCompleted>
   <TM_ProgressionBookChooseBranchMenu>Escolhe uma disciplina específica no menu contextual para iniciar.</TM_ProgressionBookChooseBranchMenu>

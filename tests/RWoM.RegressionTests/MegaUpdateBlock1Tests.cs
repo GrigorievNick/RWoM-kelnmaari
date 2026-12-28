@@ -1722,6 +1722,12 @@ internal static class MegaUpdateBlock1Tests
             manaAuto.UseMagicPower(0.60f); // 290 spent so far
             Check.Equal(false, Need_Mana.AllowsAutocastManaSpend(mageAuto, blinkDef, draftedOverride: true),
                 "At 290/300 spent, even drafted combat autocast stops before exceeding 300 and causing Arcane Weakness");
+            Check.Equal(true, BattleBranding.DailyBlocked(mageAuto, blinkDef),
+                "Battle branding respects the daily mana limit: blocked at 290/300 when the brand costs 20");
+            Check.Equal(false, BattleBranding.DailyBlocked(mageAuto, cantripDef),
+                "Battle branding with a free brand is not blocked by the daily mana limit");
+            Check.Equal(true, BattleBranding.DailyBlocked(mageAuto, blinkDef, mageAuto.GetCompAbilityUserMagic().ActualManaCost(blinkDef)),
+                "Battle branding daily check with a precomputed cost gives the same answer");
 
             // Cursed mage is never blocked by overexertion reserve
             manaCur.CurLevel = 3f;

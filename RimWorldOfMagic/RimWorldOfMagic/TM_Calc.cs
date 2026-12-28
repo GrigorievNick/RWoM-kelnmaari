@@ -1611,6 +1611,12 @@ namespace TorannMagic
             return FindNearbyEnemy(pawn.Position, pawn.Map, pawn.Faction, radius, 0);
         }
 
+        private static bool IsHostileEnemyPawn(Pawn targetPawn, Faction faction)
+        {
+            return (targetPawn.Faction != null && targetPawn.Faction.HostileTo(faction))
+                || (targetPawn.Faction == null && targetPawn.HostileTo(faction));
+        }
+
         public static Pawn FindNearbyEnemy(IntVec3 position, Map map, Faction faction, float radius, float minRange)
         {
             if (map == null || faction == null || radius < 0f) return null;
@@ -1630,7 +1636,7 @@ namespace TorannMagic
                         Pawn targetPawn = target?.Thing as Pawn;
                         if (targetPawn != null && !targetPawn.Dead && !targetPawn.Destroyed && !targetPawn.Downed
                             && targetPawn.Position != position && !targetPawn.IsPrisoner
-                            && targetPawn.Faction != null && targetPawn.Faction.HostileTo(faction)
+                            && IsHostileEnemyPawn(targetPawn, faction)
                             && !TorannMagicMod.IsHiddenFromTargeting(targetPawn)
                             && !targetPawn.IsPsychologicallyInvisible())
                         {
@@ -1655,7 +1661,7 @@ namespace TorannMagic
                 Pawn targetPawn = mapPawns[i];
                 if (targetPawn != null && !targetPawn.Dead && !targetPawn.Destroyed && !targetPawn.Downed
                     && targetPawn.Position != position && !targetPawn.IsPrisoner
-                    && targetPawn.Faction != null && targetPawn.Faction.HostileTo(faction)
+                    && IsHostileEnemyPawn(targetPawn, faction)
                     && !TorannMagicMod.IsHiddenFromTargeting(targetPawn)
                     && !targetPawn.IsPsychologicallyInvisible())
                 {
@@ -1847,7 +1853,7 @@ namespace TorannMagic
                 {
                     if (p.Dead && !dead) continue;
                     if (p.Downed && !downed) continue;
-                    if (!p.Faction.HostileTo(faction)) continue;
+                    if (!IsHostileEnemyPawn(p, faction)) continue;
                     float dist = (p.Position - position).LengthHorizontal;
                     if (dist > closestDistance) continue;
                     closest = p;

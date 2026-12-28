@@ -154,6 +154,9 @@ namespace TorannMagic.ClassProgression
             {
                 var path = state.Find(ownedProfile.profileId);
                 string school = ClassIdentity.DisciplineLabel(ownedProfile.profileId);
+                bool canAttune = IceAttunement.SupportsAttunement(ownedProfile.profileId)
+                    && (state.Vocation & Vocation.Mage) != 0
+                    && !HasLegacyClass(pawn);
                 if (bookDef == ownedProfile.adeptBook)
                 {
                     if (path.Stage >= InitiationStage.Adept)
@@ -161,7 +164,7 @@ namespace TorannMagic.ClassProgression
                     if (path.Stage == InitiationStage.Foundation
                         && !string.IsNullOrEmpty(ownedProfile.adeptTrialId)
                         && !path.CompletedTrials.Contains(ownedProfile.adeptTrialId))
-                        return TranslateBookReason("TM_ProgressionBookTrialIncomplete", school);
+                        return TranslateBookReason(canAttune ? "TM_ProgressionBookTrialIncomplete" : "TM_ProgressionBookTrialIncompleteNoAttune", school);
                 }
                 else if (bookDef == ownedProfile.masterBook)
                 {
@@ -172,7 +175,7 @@ namespace TorannMagic.ClassProgression
                     if (path.Stage == InitiationStage.Adept
                         && !string.IsNullOrEmpty(ownedProfile.masterTrialId)
                         && !path.CompletedTrials.Contains(ownedProfile.masterTrialId))
-                        return TranslateBookReason("TM_ProgressionBookMasterTrialIncomplete", school);
+                        return TranslateBookReason(canAttune ? "TM_ProgressionBookMasterTrialIncomplete" : "TM_ProgressionBookMasterTrialIncompleteNoAttune", school);
                 }
                 else if (bookDef == ownedProfile.foundationBook)
                 {

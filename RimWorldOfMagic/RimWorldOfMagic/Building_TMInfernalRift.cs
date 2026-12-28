@@ -34,6 +34,20 @@ namespace TorannMagic
         protected override void DrawAt(Vector3 drawLoc, bool flip = false)
         {
             base.DrawAt(drawLoc, flip);
+            if (Visuals.TM_WaylithShaderEngine.UseGpuBuildingAndPipeVfx)
+            {
+                Material gpuMat = Visuals.TM_WaylithShaderEngine.PortalRiftMat;
+                if (gpuMat != null)
+                {
+                    var block = Visuals.TM_WaylithShaderEngine.SharedBlock;
+                    block.Clear();
+                    block.SetVector(Visuals.TM_WaylithShaderEngine.PropRiftParams, new Vector4(Time.realtimeSinceStartup, 3f, 1.15f, Visuals.TM_WaylithShaderEngine.TierShaderValue));
+                    block.SetVector(Visuals.TM_WaylithShaderEngine.PropRiftColor, new Vector4(0.95f, 0.24f, 0.14f, 0.92f));
+                    block.SetVector(Visuals.TM_WaylithShaderEngine.PropRiftGlow, new Vector4(1.00f, 0.80f, 0.34f, (this.thingIDNumber % 37) * 0.35f));
+                    Graphics.DrawMesh(Visuals.TM_WaylithShaderEngine.UnitUvQuad, Matrix4x4.TRS(drawLoc + Altitudes.AltIncVect, Quaternion.identity, new Vector3(2.85f, 1f, 2.85f)), gpuMat, 0, null, 0, block);
+                    return;
+                }
+            }
             if (SwirlMat == null) return;
             float angle = (Find.TickManager?.TicksGame ?? 0) * 1.4f;
             Matrix4x4 matrix = Matrix4x4.TRS(drawLoc + Altitudes.AltIncVect, Quaternion.AngleAxis(angle, Vector3.up), new Vector3(2.8f, 1f, 2.8f));

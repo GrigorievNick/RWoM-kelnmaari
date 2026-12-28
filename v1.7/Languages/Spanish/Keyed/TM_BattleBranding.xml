@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <TM_BattleBranding>Marcado de combate</TM_BattleBranding>
-  <TM_BattleBrandingDesc>Al estar reclutado, marca cada 2 s a los aliados reclutados a {0} celdas con las marcas elegidas. Se detiene por debajo del 20% de maná o si la regeneración bajaría demasiado.\n\nClic derecho para elegir marcas.\n\nElegidas: {1}</TM_BattleBrandingDesc>
+  <TM_BattleBrandingDesc>Al estar reclutado, marca a los aliados reclutados a la vista en {0} celdas (cada marca dentro de su propio alcance) con las marcas elegidas, una cada 2 s. Se detiene por debajo del {2}% de maná y omite las marcas que bajarían demasiado la regeneración (las marcas consumen regeneración incluso latentes; la regeneración negativa con 0 de maná causa enfermedad de maná).\n\nClic derecho para elegir marcas.\n\nElegidas: {1}</TM_BattleBrandingDesc>
   <TM_BattleBrandingNone>ninguna (clic derecho)</TM_BattleBrandingNone>
   <TM_BattleBrandingPaused>Marcado de combate (pausa)</TM_BattleBrandingPaused>
   <TM_BattleBrandingRegen>Regen. de maná: {0}%. Coste por marca: {1}%. Límite: {2}%.</TM_BattleBrandingRegen>
@@ -12,4 +12,29 @@
   <TM_BattleBrandMoteRegen>Sin marca: regen. baja</TM_BattleBrandMoteRegen>
   <TM_BattleBrandMoteMana>Sin marca: poco maná</TM_BattleBrandMoteMana>
   <TM_BrandBlockedRegen>{0} no puede sostener otra marca: la regen. caería de {1}% a {2}% (límite {3}%).</TM_BrandBlockedRegen>
+  <TM_BattleBrandingGolemsFollowOnly>Marcado de combate: solo marcar gólems que siguen al amo al reclutar</TM_BattleBrandingGolemsFollowOnly>
+  <TM_BattleBrandingGolemsFollowOnlyDesc>Activado: solo marca a los gólems de este marcador configurados para seguir al amo al reclutar. Desactivado: marca a todos sus gólems al alcance.</TM_BattleBrandingGolemsFollowOnlyDesc>
+  <TM_BattleBrandBlockedDailyShort>Pausa: la siguiente marca superaría el límite diario de maná.</TM_BattleBrandBlockedDailyShort>
+  <TM_BattleBrandBlockedDaily>{0} pausó el marcado de combate: la siguiente marca superaría el límite diario de maná.</TM_BattleBrandBlockedDaily>
+  <TM_BattleBrandMoteDaily>Sin marca: límite diario de maná</TM_BattleBrandMoteDaily>
+  <TM_BattleBrandWarnOnlySuffix>Solo aviso: sigue marcando (opción del mod).</TM_BattleBrandWarnOnlySuffix>
+  <TM_BattleBrandWarnedMana>{0} lanzó una marca de combate por debajo de la reserva de maná del {1}%.</TM_BattleBrandWarnedMana>
+  <TM_BattleBrandWarnedRegen>{0} lanzó una marca de combate superando la protección de regeneración: regen. de maná {1}% → {2}% (límite {3}%). Las marcas consumen regeneración incluso latentes.</TM_BattleBrandWarnedRegen>
+  <TM_BattleBrandWhyTitle>¿Por qué no está marcando?</TM_BattleBrandWhyTitle>
+  <TM_BattleBrandWhyOff>El marcado de combate está desactivado para este peón.</TM_BattleBrandWhyOff>
+  <TM_BattleBrandWhyUndrafted>Sin reclutar: el marcado de combate solo funciona estando reclutado.</TM_BattleBrandWhyUndrafted>
+  <TM_BattleBrandWhyNone>Nada lo está bloqueando.</TM_BattleBrandWhyNone>
+  <TM_BattleBrandWhyMana>Reserva de maná: una marca dejaría menos del {0}% de maná.</TM_BattleBrandWhyMana>
+  <TM_BattleBrandWhyRegen>Protección de regeneración: otra marca bajaría la regeneración de maná de {0}% a {1}% (límite {2}%).</TM_BattleBrandWhyRegen>
+  <TM_BattleBrandWhyDaily>Límite diario de maná: {0} de {1} gastados hoy; la siguiente marca lo superaría.</TM_BattleBrandWhyDaily>
+  <TM_BattleBrandWhyNoTarget>Sin objetivo válido: ningún aliado reclutado ni gólem propio en {0} celdas necesita una marca elegida.</TM_BattleBrandWhyNoTarget>
+  <TM_BattleBrandWhyWarnOnly>Solo aviso activado: sigue marcando superando la reserva de maná y la protección de regeneración.</TM_BattleBrandWhyWarnOnly>
+  <TM_BattleBrandPageStatus>Marcado de combate: {0}</TM_BattleBrandPageStatus>
+  <TM_BattleBrandStatusOff>apagado</TM_BattleBrandStatusOff>
+  <TM_BattleBrandStatusIdle>activo (espera reclutamiento)</TM_BattleBrandStatusIdle>
+  <TM_BattleBrandStatusOn>activo</TM_BattleBrandStatusOn>
+  <TM_BattleBrandStatusPaused>en pausa</TM_BattleBrandStatusPaused>
+  <TM_BattleBrandStatusWarning>activo, sobre límite</TM_BattleBrandStatusWarning>
+  <TM_BattleBrandRegenPreview>Regen. actual: {0}% → tras la siguiente marca: {1}% (límite {2}%)</TM_BattleBrandRegenPreview>
+
 </LanguageData>

@@ -8,6 +8,8 @@
   <TM_VfxQualityTier_Classic>Classic (Standard Sprites)</TM_VfxQualityTier_Classic>
   <TM_VfxQualityTier_Enhanced>Enhanced (Smooth Shaders)</TM_VfxQualityTier_Enhanced>
   <TM_VfxQualityTier_Ultra>Ultra (Waylith Fluid Shaders)</TM_VfxQualityTier_Ultra>
+  <TM_GpuBuildingAndPipeVfx>GPU animations: buildings, pipes &amp; auras (off = CPU)</TM_GpuBuildingAndPipeVfx>
+  <TM_GpuBuildingAndPipeVfxDesc>Runs rune circles, workbench animations, portals/rifts, flowing Aether conduit pipes, and batched class auras on the GPU (dramatically fewer draw calls and near-zero TPS cost). Disable to switch back to CPU/sprite rendering on weak GPUs.</TM_GpuBuildingAndPipeVfxDesc>
 
   <TM_VfxStartup_Title>RWoM Visual Effects Upgrade (Waylith 1.7 GPU VFX)</TM_VfxStartup_Title>
   <TM_VfxStartup_Intro>A RimWorld of Magic now includes a 3-tier GPU shader engine for spell effects and Aether Flow. Choose your preferred visual preset below (switches live without restarting):</TM_VfxStartup_Intro>

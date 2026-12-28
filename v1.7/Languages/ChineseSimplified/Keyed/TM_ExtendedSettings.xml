@@ -75,6 +75,8 @@
   <TM_Ext_BrandMinRegenDesc>若新增烙印连接会使施术者的法力回复低于此值，则拒绝建立连接。设为 0 可关闭此保护。</TM_Ext_BrandMinRegenDesc>
   <TM_Ext_BrandRegenGuardManual>手动施放烙印时也应用法力回复保护</TM_Ext_BrandRegenGuardManual>
   <TM_Ext_BrandRegenGuardManualDesc>关闭：此保护仅限制战斗烙印。</TM_Ext_BrandRegenGuardManualDesc>
+  <TM_Ext_BrandGuardWarnOnly>战斗烙印：仅警告，不阻止</TM_Ext_BrandGuardWarnOnly>
+  <TM_Ext_BrandGuardWarnOnlyDesc>开启：越过法力保留线和回复保护时仍会施放战斗烙印，仅显示警告。关闭：停止施放。每日法力上限始终阻止。</TM_Ext_BrandGuardWarnOnlyDesc>
   <TM_Ext_BrandManaReserve>战斗烙印保留的法力：</TM_Ext_BrandManaReserve>
   <TM_Ext_BrandManaReserveDesc>法力低于此数值时，战斗烙印会停止施放。</TM_Ext_BrandManaReserveDesc>
   <TM_Ext_BrandAutoDispel>施术者与目标分离时自动解除烙印</TM_Ext_BrandAutoDispel>

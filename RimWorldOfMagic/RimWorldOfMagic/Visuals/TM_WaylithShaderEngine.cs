@@ -28,6 +28,14 @@ namespace TorannMagic.Visuals
         public static readonly int PropMapParams = Shader.PropertyToID("_MapParams");
         public static readonly int PropSubParams = Shader.PropertyToID("_SubParams");
         public static readonly int PropStreamParams = Shader.PropertyToID("_StreamParams");
+        public static readonly int PropFxParams = Shader.PropertyToID("_FxParams");
+        public static readonly int PropFxColor = Shader.PropertyToID("_FxColor");
+        public static readonly int PropFxSize = Shader.PropertyToID("_FxSize");
+        public static readonly int PropRiftParams = Shader.PropertyToID("_RiftParams");
+        public static readonly int PropRiftColor = Shader.PropertyToID("_RiftColor");
+        public static readonly int PropRiftGlow = Shader.PropertyToID("_RiftGlow");
+        public static readonly int PropConduitParams = Shader.PropertyToID("_ConduitParams");
+        public static readonly int PropAuraParams = Shader.PropertyToID("_AuraParams");
 
         public static readonly MaterialPropertyBlock SharedBlock = new MaterialPropertyBlock();
 
@@ -44,6 +52,10 @@ namespace TorannMagic.Visuals
         private static Material matEjecta;
         private static Material matAetherStream;
         private static Material matWorldAetherStream;
+        private static Material matBuildingFx;
+        private static Material matPortalRift;
+        private static Material matAetherConduit;
+        private static Material matClassAuraBatch;
 
         private static Mesh unitUvQuad;
         private static Mesh[] ejectaMeshes;
@@ -51,7 +63,23 @@ namespace TorannMagic.Visuals
 
         public static VfxQualityTier ActiveTier => Settings.EffectiveVfxQualityTier();
         public static bool UseGpuShaders => ActiveTier != VfxQualityTier.Classic;
+        public static bool UseGpuBuildingAndPipeVfx => UseGpuShaders && (Settings.Instance?.enableGpuBuildingAndPipeVfx ?? true);
         public static float TierShaderValue => ActiveTier == VfxQualityTier.Ultra ? 2.0f : 1.0f;
+
+        private static Material GetOrBuildSimpleMat(ref Material cache, string shaderDefName, int renderQueue)
+        {
+            if (cache != null) return cache;
+            if (!UnityData.IsInMainThread) return null;
+            Shader sh = TryGetShader(shaderDefName);
+            if (sh == null) return null;
+            cache = new Material(sh) { renderQueue = renderQueue };
+            return cache;
+        }
+
+        public static Material BuildingFxMat => GetOrBuildSimpleMat(ref matBuildingFx, "TM_Shader_BuildingFx", 3112);
+        public static Material PortalRiftMat => GetOrBuildSimpleMat(ref matPortalRift, "TM_Shader_PortalRift", 3140);
+        public static Material AetherConduitMat => GetOrBuildSimpleMat(ref matAetherConduit, "TM_Shader_AetherConduit", 2012);
+        public static Material ClassAuraBatchMat => GetOrBuildSimpleMat(ref matClassAuraBatch, "TM_Shader_ClassAuraBatch", 2904);
 
         public static Shader TryGetShader(string shaderDefName)
         {

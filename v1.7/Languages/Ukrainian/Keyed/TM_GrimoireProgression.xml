@@ -226,6 +226,8 @@
   <TM_SpiritRebirthCastUnavailable>Ця здібність недоступна в поточній формі Духа.</TM_SpiritRebirthCastUnavailable>
   <TM_ProgressionBookTrialIncomplete>Спочатку завершіть початкове випробування школи «{0}» (див. Гримуар -> Прогресія або пройдіть налаштування на великому магічному колі).</TM_ProgressionBookTrialIncomplete>
   <TM_ProgressionBookMasterTrialIncomplete>Спочатку завершіть випробування майстерності школи «{0}» (див. Гримуар -> Прогресія або пройдіть налаштування на великому магічному колі).</TM_ProgressionBookMasterTrialIncomplete>
+  <TM_ProgressionBookTrialIncompleteNoAttune>Спочатку завершіть початкове випробування школи «{0}» (див. Гримуар -> Прогресія).</TM_ProgressionBookTrialIncompleteNoAttune>
+  <TM_ProgressionBookMasterTrialIncompleteNoAttune>Спочатку завершіть випробування майстерності школи «{0}» (див. Гримуар -> Прогресія).</TM_ProgressionBookMasterTrialIncompleteNoAttune>
   <TM_ProgressionBookNeedsAdeptFirst>Спочатку досягніть ступеня Адепта у школі «{0}», перш ніж вивчати фоліант Майстра.</TM_ProgressionBookNeedsAdeptFirst>
   <TM_ProgressionBookStageAlreadyCompleted>{0} вже завершив(ла) посвяту ступеня «{1}» для школи «{2}».</TM_ProgressionBookStageAlreadyCompleted>
   <TM_ProgressionBookChooseBranchMenu>Оберіть конкретну гілку посвяти в контекстному меню.</TM_ProgressionBookChooseBranchMenu>

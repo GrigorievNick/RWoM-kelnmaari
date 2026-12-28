@@ -78,7 +78,7 @@ namespace TorannMagic.ClassProgression
         internal static string GetBoundJobClass(Job job)
             => job != null && BoundJobClasses.TryGetValue(job, out string id) ? id : null;
 
-        private static bool IsAttunementDiscipline(string id)
+        internal static bool SupportsAttunement(string id)
             => id == "rwom.ice" || id == "rwom.lightning" || id == "rwom.arcanist" || id == "rwom.paladin"
             || id == "rwom.summoner" || id == "rwom.druid" || id == "rwom.bard" || id == "rwom.warlock"
             || id == "rwom.succubus" || id == "rwom.geomancer" || id == "rwom.technomancer" || id == "rwom.bloodmage"
@@ -87,7 +87,7 @@ namespace TorannMagic.ClassProgression
 
         private static string PendingTrialForPath(DisciplineProgress path)
         {
-            if (path == null || path.Domain != DisciplineDomain.Magic || !IsAttunementDiscipline(path.ClassId)) return null;
+            if (path == null || path.Domain != DisciplineDomain.Magic || !SupportsAttunement(path.ClassId)) return null;
             string trial = path.Stage == InitiationStage.Foundation ? path.ClassId + ".foundation"
                 : path.Stage == InitiationStage.Adept ? path.ClassId + ".mastery" : null;
             return trial != null && !path.CompletedTrials.Contains(trial) ? trial : null;
@@ -121,7 +121,7 @@ namespace TorannMagic.ClassProgression
                 || ClassInitiation.HasLegacyClass(pawn)) return null;
             if (state.ElementalPair && state.Find("rwom.ice")?.Domain == DisciplineDomain.Magic)
                 return "rwom.ice";
-            var any = state.Disciplines.FirstOrDefault(p => p?.Domain == DisciplineDomain.Magic && IsAttunementDiscipline(p.ClassId));
+            var any = state.Disciplines.FirstOrDefault(p => p?.Domain == DisciplineDomain.Magic && SupportsAttunement(p.ClassId));
             return any?.ClassId;
         }
 

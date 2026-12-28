@@ -13,6 +13,8 @@ namespace TorannMagic.Brands
     {
         // Extra section drawn under the header (e.g. battle branding); returns the height it used
         public static Func<Rect, Pawn, float> DrawExtraSection;
+        // Called when the window closes (e.g. to save settings changed in the extra section)
+        public static Action<Pawn> ExtraSectionClosed;
 
         private static readonly Color DormantColor = new Color(1f, 0.8f, 0.3f);
         private static readonly Color ActiveColor = new Color(0.6f, 1f, 0.6f);
@@ -29,7 +31,20 @@ namespace TorannMagic.Brands
             preventCameraMotion = false;
         }
 
-        public override Vector2 InitialSize => new Vector2(560f, 520f);
+        public override Vector2 InitialSize => new Vector2(600f, Mathf.Min(860f, UI.screenHeight - 40f));
+
+        public override void PostClose()
+        {
+            base.PostClose();
+            try
+            {
+                ExtraSectionClosed?.Invoke(brander);
+            }
+            catch (Exception e)
+            {
+                BrandOps.ErrorOnce("brands-window-close", "Brands window close hook failed; skipped.", e);
+            }
+        }
 
         // Grimoire header button, left of the pawn switcher; returns the width it used
         public static float HeaderButton(Rect row, float rightWidth, Pawn pawn)

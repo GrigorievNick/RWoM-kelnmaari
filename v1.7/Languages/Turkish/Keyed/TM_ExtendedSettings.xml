@@ -75,6 +75,8 @@
   <TM_Ext_BrandMinRegenDesc>Damgalayanın mana yenilenmesi bu değerin altına düşecekse yeni bir damga bağı reddedilir. 0 korumayı kapatır.</TM_Ext_BrandMinRegenDesc>
   <TM_Ext_BrandRegenGuardManual>Mana yenilenme korumasını elle yapılan damgalara da uygula</TM_Ext_BrandRegenGuardManual>
   <TM_Ext_BrandRegenGuardManualDesc>Kapalı: koruma yalnızca savaş damgalamayı durdurur.</TM_Ext_BrandRegenGuardManualDesc>
+  <TM_Ext_BrandGuardWarnOnly>Savaş damgalama: yalnızca uyar, engelleme</TM_Ext_BrandGuardWarnOnly>
+  <TM_Ext_BrandGuardWarnOnlyDesc>Açık: mana rezervi ve yenilenme korumasını aşsa da yalnızca uyarı göstererek damgalamaya devam eder. Kapalı: durur. Günlük mana sınırı her zaman engeller.</TM_Ext_BrandGuardWarnOnlyDesc>
   <TM_Ext_BrandManaReserve>Savaş damgalamanın sakladığı mana rezervi:</TM_Ext_BrandManaReserve>
   <TM_Ext_BrandManaReserveDesc>Savaş damgalama bu mana miktarının altında damga yapmayı durdurur.</TM_Ext_BrandManaReserveDesc>
   <TM_Ext_BrandAutoDispel>Damgalayan ve hedef ayrıldığında damgaları kaldır</TM_Ext_BrandAutoDispel>

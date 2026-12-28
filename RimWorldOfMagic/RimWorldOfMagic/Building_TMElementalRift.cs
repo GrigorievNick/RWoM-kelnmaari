@@ -633,6 +633,20 @@ namespace TorannMagic
 
             Vector3 vector = base.DrawPos;
             vector.y = Altitudes.AltitudeFor(AltitudeLayer.MoteOverhead);
+            if (Visuals.TM_WaylithShaderEngine.UseGpuBuildingAndPipeVfx)
+            {
+                Material gpuMat = Visuals.TM_WaylithShaderEngine.PortalRiftMat;
+                if (gpuMat != null)
+                {
+                    var block = Visuals.TM_WaylithShaderEngine.SharedBlock;
+                    block.Clear();
+                    block.SetVector(Visuals.TM_WaylithShaderEngine.PropRiftParams, new Vector4(Time.realtimeSinceStartup, 0f, 1.05f, Visuals.TM_WaylithShaderEngine.TierShaderValue));
+                    block.SetVector(Visuals.TM_WaylithShaderEngine.PropRiftColor, new Vector4(0.32f, 0.72f, 1.00f, 0.90f));
+                    block.SetVector(Visuals.TM_WaylithShaderEngine.PropRiftGlow, new Vector4(0.86f, 0.96f, 1.00f, (this.thingIDNumber % 31) * 0.4f));
+                    Graphics.DrawMesh(Visuals.TM_WaylithShaderEngine.UnitUvQuad, Matrix4x4.TRS(vector, Quaternion.identity, new Vector3(matMagnitude, 1f, matMagnitude)), gpuMat, 0, null, 0, block);
+                    return;
+                }
+            }
             Vector3 s = new Vector3(matMagnitude, matMagnitude, matMagnitude);
             Matrix4x4 matrix = default(Matrix4x4);
             float angle = 0f;

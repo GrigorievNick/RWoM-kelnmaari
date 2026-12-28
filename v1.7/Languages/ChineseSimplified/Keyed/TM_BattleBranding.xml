@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <TM_BattleBranding>战斗烙印</TM_BattleBranding>
-  <TM_BattleBrandingDesc>征召时每隔 2 秒为 {0} 格内的征召盟友施加所选烙印。法力低于 20% 时停止，并在法力回复过低时跳过。\n\n右键选择烙印。\n\n已选：{1}</TM_BattleBrandingDesc>
+  <TM_BattleBrandingDesc>征召时每隔 2 秒为视线内 {0} 格（每枚烙印各自射程内）的征召盟友施加所选烙印。法力低于 {2}% 时停止，并跳过会使法力回复过低的烙印（烙印即使在休眠时也会消耗回复；法力为 0 且回复为负会导致法力病）。\n\n右键选择烙印。\n\n已选：{1}</TM_BattleBrandingDesc>
   <TM_BattleBrandingNone>无（右键选择）</TM_BattleBrandingNone>
   <TM_BattleBrandingPaused>战斗烙印（已暂停）</TM_BattleBrandingPaused>
   <TM_BattleBrandingRegen>法力回复：{0}%。每新增一个烙印消耗：{1}%。下限：{2}%。</TM_BattleBrandingRegen>
@@ -12,4 +12,29 @@
   <TM_BattleBrandMoteRegen>无烙印：回复过低</TM_BattleBrandMoteRegen>
   <TM_BattleBrandMoteMana>无烙印：法力不足</TM_BattleBrandMoteMana>
   <TM_BrandBlockedRegen>{0} 无法再维持更多烙印：法力回复将从 {1}% 降至 {2}%（下限 {3}%）。请先解除部分烙印。</TM_BrandBlockedRegen>
+  <TM_BattleBrandingGolemsFollowOnly>战斗烙印：仅烙印征召时跟随主人的魔像</TM_BattleBrandingGolemsFollowOnly>
+  <TM_BattleBrandingGolemsFollowOnlyDesc>开启：战斗烙印仅烙印该施术者设置为征召时跟随主人的魔像。关闭：烙印射程内其所有魔像。</TM_BattleBrandingGolemsFollowOnlyDesc>
+  <TM_BattleBrandBlockedDailyShort>已暂停：下一个烙印将超过每日法力上限。</TM_BattleBrandBlockedDailyShort>
+  <TM_BattleBrandBlockedDaily>{0} 已暂停战斗烙印：下一个烙印将超过每日法力上限。</TM_BattleBrandBlockedDaily>
+  <TM_BattleBrandMoteDaily>无烙印：每日法力上限</TM_BattleBrandMoteDaily>
+  <TM_BattleBrandWarnOnlySuffix>仅警告：仍继续烙印（模组设置）。</TM_BattleBrandWarnOnlySuffix>
+  <TM_BattleBrandWarnedMana>{0} 在低于 {1}% 法力保留线时施放了战斗烙印。</TM_BattleBrandWarnedMana>
+  <TM_BattleBrandWarnedRegen>{0} 越过回复保护施放了战斗烙印：法力回复 {1}% → {2}%（下限 {3}%）。烙印即使在休眠时也会消耗回复。</TM_BattleBrandWarnedRegen>
+  <TM_BattleBrandWhyTitle>为什么没有施放烙印？</TM_BattleBrandWhyTitle>
+  <TM_BattleBrandWhyOff>此角色的战斗烙印已关闭。</TM_BattleBrandWhyOff>
+  <TM_BattleBrandWhyUndrafted>未征召：战斗烙印仅在征召时生效。</TM_BattleBrandWhyUndrafted>
+  <TM_BattleBrandWhyNone>目前没有任何限制。</TM_BattleBrandWhyNone>
+  <TM_BattleBrandWhyMana>法力保留：施放后剩余法力将低于 {0}%。</TM_BattleBrandWhyMana>
+  <TM_BattleBrandWhyRegen>回复保护：再增加一个烙印会将法力回复从 {0}% 降至 {1}%（下限 {2}%）。</TM_BattleBrandWhyRegen>
+  <TM_BattleBrandWhyDaily>每日法力上限：今日已消耗 {0}/{1}；下一个烙印将超出上限。</TM_BattleBrandWhyDaily>
+  <TM_BattleBrandWhyNoTarget>无有效目标：{0} 格内没有需要所选烙印的征召盟友或自有魔像。</TM_BattleBrandWhyNoTarget>
+  <TM_BattleBrandWhyWarnOnly>已开启“仅警告”：仍会越过法力保留与回复保护施放烙印。</TM_BattleBrandWhyWarnOnly>
+  <TM_BattleBrandPageStatus>战斗烙印：{0}</TM_BattleBrandPageStatus>
+  <TM_BattleBrandStatusOff>关闭</TM_BattleBrandStatusOff>
+  <TM_BattleBrandStatusIdle>开启（等待征召）</TM_BattleBrandStatusIdle>
+  <TM_BattleBrandStatusOn>开启</TM_BattleBrandStatusOn>
+  <TM_BattleBrandStatusPaused>已暂停</TM_BattleBrandStatusPaused>
+  <TM_BattleBrandStatusWarning>开启，已越过保护</TM_BattleBrandStatusWarning>
+  <TM_BattleBrandRegenPreview>当前回复：{0}% → 下一个烙印后：{1}%（下限 {2}%）</TM_BattleBrandRegenPreview>
+
 </LanguageData>

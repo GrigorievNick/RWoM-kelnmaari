@@ -57,6 +57,7 @@ namespace TorannMagic.ModOptions
         public float brandMinRegen = 0.2f;
         public bool brandRegenGuardManual = true;
         public float brandManaReserve = 0.2f;
+        public bool brandGuardWarnOnly = false;      // battle branding casts past the mana reserve and regen guard, only warns
         public bool brandAutoDispel = true;
         public float brandAutoDispelHours = 1f;
         public bool brandMagicUse = true;
@@ -111,6 +112,7 @@ namespace TorannMagic.ModOptions
             Scribe_Values.Look(ref brandMinRegen, "brandMinRegen", 0.2f);
             Scribe_Values.Look(ref brandRegenGuardManual, "brandRegenGuardManual", true);
             Scribe_Values.Look(ref brandManaReserve, "brandManaReserve", 0.2f);
+            Scribe_Values.Look(ref brandGuardWarnOnly, "brandGuardWarnOnly", false);
             Scribe_Values.Look(ref brandAutoDispel, "brandAutoDispel", true);
             Scribe_Values.Look(ref brandAutoDispelHours, "brandAutoDispelHours", 1f);
             Scribe_Values.Look(ref brandMagicUse, "brandMagicUse", true);

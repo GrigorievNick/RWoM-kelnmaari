@@ -872,14 +872,32 @@ namespace TorannMagic.AetherFlow
 
             int colorSlot = isFormingCrystal ? formationFluidSlot : activeBatchSlot;
             Color barCol = AetherFluidUtility.GetFluidColor(colorSlot == -2 ? -1 : colorSlot);
-            GenDraw.FillableBarRequest r = default;
-            r.center = parent.DrawPos + Vector3.up * 0.1f + new Vector3(0f, 0f, -0.55f);
-            r.size = new Vector2(1.10f, 0.14f);
-            r.fillPercent = isFormingCrystal ? FormationProgress01 : Progress01;
-            r.filledMat = SolidColorMaterials.SimpleSolidColorMaterial(barCol);
-            r.unfilledMat = SolidColorMaterials.SimpleSolidColorMaterial(new Color(0.12f, 0.14f, 0.18f));
-            r.margin = 0.03f;
-            GenDraw.DrawFillableBar(r);
+            Material unfilled = SolidColorMaterials.SimpleSolidColorMaterial(new Color(0.12f, 0.14f, 0.18f));
+
+            // Stage 1 bar (bottom): fluid fill 0..100%. Stays visually full (dimmed) during Stage 2
+            // so players never mistake the Stage 1 -> Stage 2 handoff for a reset/lost crystal.
+            GenDraw.FillableBarRequest fillReq = default;
+            fillReq.center = parent.DrawPos + Vector3.up * 0.1f + new Vector3(0f, 0f, -0.58f);
+            fillReq.size = new Vector2(1.10f, 0.12f);
+            fillReq.fillPercent = isFormingCrystal ? 1f : Progress01;
+            fillReq.filledMat = SolidColorMaterials.SimpleSolidColorMaterial(
+                isFormingCrystal ? new Color(barCol.r * 0.65f, barCol.g * 0.65f, barCol.b * 0.65f, 1f) : barCol);
+            fillReq.unfilledMat = unfilled;
+            fillReq.margin = 0.025f;
+            GenDraw.DrawFillableBar(fillReq);
+
+            // Stage 2 bar (top): bright amber crystal-solidification progress 0..100%
+            if (isFormingCrystal)
+            {
+                GenDraw.FillableBarRequest formReq = default;
+                formReq.center = parent.DrawPos + Vector3.up * 0.11f + new Vector3(0f, 0f, -0.43f);
+                formReq.size = new Vector2(1.10f, 0.11f);
+                formReq.fillPercent = FormationProgress01;
+                formReq.filledMat = SolidColorMaterials.SimpleSolidColorMaterial(new Color(1.00f, 0.84f, 0.28f));
+                formReq.unfilledMat = unfilled;
+                formReq.margin = 0.025f;
+                GenDraw.DrawFillableBar(formReq);
+            }
         }
 
         public override IEnumerable<Gizmo> CompGetGizmosExtra()

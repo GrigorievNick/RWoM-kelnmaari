@@ -8,6 +8,8 @@
   <TM_VfxQualityTier_Classic>Clásico (Sprites estándar)</TM_VfxQualityTier_Classic>
   <TM_VfxQualityTier_Enhanced>Mejorado (Shaders suaves)</TM_VfxQualityTier_Enhanced>
   <TM_VfxQualityTier_Ultra>Ultra (Shaders de fluidos Waylith)</TM_VfxQualityTier_Ultra>
+  <TM_GpuBuildingAndPipeVfx>Animaciones GPU: edificios, tuberías y auras (off = CPU)</TM_GpuBuildingAndPipeVfx>
+  <TM_GpuBuildingAndPipeVfxDesc>Ejecuta círculos rúnicos, animaciones de bancos, portales/grietas, flujo en conductos de Éter y auras de clase agrupadas en la GPU (muchas menos llamadas de dibujo y casi sin impacto en TPS). Desactívalo para volver a CPU en GPU débiles.</TM_GpuBuildingAndPipeVfxDesc>
 
   <TM_VfxStartup_Title>Mejora de efectos visuales de RWoM (Waylith 1.7 GPU VFX)</TM_VfxStartup_Title>
   <TM_VfxStartup_Intro>A RimWorld of Magic ahora incluye un motor de shaders GPU de 3 niveles para los hechizos y el flujo de Éter. Elige tu ajuste visual preferido (cambia al instante sin reiniciar):</TM_VfxStartup_Intro>

@@ -181,6 +181,7 @@ namespace TorannMagic.AetherFlow
         // Lazy per-map overlay renderers
         private AetherOverlayDrawer overlayDrawer;
         private AetherStreamlineRenderer streamlineRenderer;
+        private AetherPipeFlowRenderer pipeFlowRenderer;
         private int lastOverlayVersion = -1;
         private AetherOverlaySubMode lastRenderedSubMode = AetherOverlaySubMode.FlowAndDensity;
         private int lastPlacementPreviewFrame = -999;
@@ -475,6 +476,17 @@ namespace TorannMagic.AetherFlow
             if (thing == null) return null;
             EnsurePipeNetworksBuilt();
             return thingPipeNetwork.TryGetValue(thing, out AetherPipeNetwork net) ? net : null;
+        }
+
+        public AetherPipeNetwork GetPipeNetworkAt(IntVec3 cell)
+        {
+            EnsurePipeNetworksBuilt();
+            for (int i = 0; i < pipeNetworks.Count; i++)
+            {
+                if (pipeNetworks[i].ConduitCells.Contains(cell))
+                    return pipeNetworks[i];
+            }
+            return null;
         }
 
         public void DrawPipeConduitHighlights()
@@ -1545,10 +1557,25 @@ namespace TorannMagic.AetherFlow
 
         public override void MapComponentUpdate()
         {
-            bool showNow = IsOverlayEffectivelyVisible;
-            if (!showNow || Find.CurrentMap != map || WorldRendererUtility_IsWorldRendered())
+            if (Find.CurrentMap != map || WorldRendererUtility_IsWorldRendered())
                 return;
+
+            // Always flush batched GPU class auras for active map (1 draw call for all pawns)
+            Visuals.ClassAuraRenderer.FlushBatch(map);
+
             if (ModOptions.Settings.Instance != null && !ModOptions.Settings.Instance.enableAetherFlow)
+                return;
+
+            // Always render conveyor-style batched GPU pipe flow for visible TM_AetherConduit pipes (1 draw call/map)
+            if (Visuals.TM_WaylithShaderEngine.UseGpuBuildingAndPipeVfx)
+            {
+                pipeFlowRenderer ??= new AetherPipeFlowRenderer(map);
+                if (pipeNetworksDirty) pipeFlowRenderer.MarkDirty();
+                pipeFlowRenderer.Draw(this);
+            }
+
+            bool showNow = IsOverlayEffectivelyVisible;
+            if (!showNow)
                 return;
 
             EnsureSolverInitialized();

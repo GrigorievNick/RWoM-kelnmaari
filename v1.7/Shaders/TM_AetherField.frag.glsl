@@ -12,7 +12,7 @@ layout(set = 2, binding = 0) uniform MaterialUniforms {
 
 // _FieldTex: R = density/2.55, G = velX*0.5+0.5, B = velZ*0.5+0.5, A = visibility/sealed mask (0 = fogged/hidden)
 layout(set = 2, binding = 1) uniform sampler2D _FieldTex;    // @default = black
-// _ImpurityTex: R = slot encoded (0=none, 0.25=Necro, 0.50=Wild, 0.75=Anima, 1.0=Void), G = impStr, B = engMask (pipe/duct/filter/perm), A = resonance
+// _ImpurityTex: R = slot encoded (0=none, (slot+1)*32/255 for slots 0..7), G = impStr, B = engMask (pipe/duct/filter/perm), A = resonance
 layout(set = 2, binding = 2) uniform sampler2D _ImpurityTex; // @default = black
 layout(set = 2, binding = 3) uniform sampler2D _FlowAtlas;   // @default = black
 
@@ -50,37 +50,51 @@ vec3 evalDensityColor(float density, float cb) {
 }
 
 vec3 evalImpurityHue(float slotNorm, float cb) {
+    // 8 buckets: slot = floor(slotNorm * 255.0 / 32.0 + 0.5) - 1  (0..3 core, 4..7 elemental)
+    int s = int(floor(slotNorm * 255.0 / 32.0 + 0.5)) - 1;
+    if (s < 0) return cb > 0.5 ? vec3(0.56, 0.74, 0.88) : vec3(0.16, 0.86, 0.72);
     if (cb > 0.5) {
-        if (slotNorm < 0.12) return vec3(0.56, 0.74, 0.88);
-        if (slotNorm < 0.37) return vec3(0.92, 0.42, 0.02); // Slot 0: Necrotic Miasma (Okabe-Ito Vermilion-Orange)
-        if (slotNorm < 0.62) return vec3(0.72, 0.44, 0.98); // Slot 1: Wild Surge (High-Blue Periwinkle-Violet)
-        if (slotNorm < 0.87) return vec3(0.52, 0.92, 1.00); // Slot 2: Anima Grace (Brilliant Ice-White Sky)
-        return vec3(0.18, 0.14, 0.32);                      // Slot 3: Void Haze (Deep Obsidian-Slate Void + silver cross-hatch)
+        if (s == 0) return vec3(0.92, 0.42, 0.02); // Necrotic (Okabe-Ito Vermilion-Orange)
+        if (s == 1) return vec3(0.72, 0.44, 0.98); // Wild Surge (Periwinkle-Violet)
+        if (s == 2) return vec3(0.52, 0.92, 1.00); // Anima Grace (Ice-White Sky)
+        if (s == 3) return vec3(0.18, 0.14, 0.32); // Void Haze (Obsidian-Slate)
+        if (s == 4) return vec3(0.96, 0.50, 0.08); // Elemental Fire (CB amber-orange)
+        if (s == 5) return vec3(0.34, 0.74, 0.96); // Elemental Frost (CB bright sky-blue)
+        if (s == 6) return vec3(0.92, 0.84, 0.22); // Elemental Storm (CB high-vis yellow)
+        return vec3(0.76, 0.92, 0.96);             // Elemental Gale (CB pale cyan)
     }
-
-    if (slotNorm < 0.12) return vec3(0.16, 0.86, 0.72);
-    if (slotNorm < 0.37) return vec3(0.18, 0.94, 0.28); // Slot 0: Necrotic Miasma (toxic emerald-lime)
-    if (slotNorm < 0.62) return vec3(0.98, 0.16, 0.86); // Slot 1: Wild Surge (electric magenta)
-    if (slotNorm < 0.87) return vec3(0.24, 0.96, 0.74); // Slot 2: Anima Grace (mint-gold)
-    return vec3(0.95, 0.12, 0.24);                      // Slot 3: Void Haze (deep crimson)
+    if (s == 0) return vec3(0.18, 0.94, 0.28); // Necrotic (toxic emerald-lime)
+    if (s == 1) return vec3(0.98, 0.16, 0.86); // Wild Surge (electric magenta)
+    if (s == 2) return vec3(0.24, 0.96, 0.74); // Anima Grace (mint-gold)
+    if (s == 3) return vec3(0.95, 0.12, 0.24); // Void Haze (deep crimson)
+    if (s == 4) return vec3(1.00, 0.42, 0.14); // Elemental Fire (pyro orange)
+    if (s == 5) return vec3(0.32, 0.85, 1.00); // Elemental Frost (cryo cyan)
+    if (s == 6) return vec3(0.72, 0.56, 1.00); // Elemental Storm (electric violet)
+    return vec3(0.58, 0.96, 0.84);             // Elemental Gale (wind mint)
 }
 
 // Geometric hazard hatching in Colorblind Mode so impurities remain unmistakable even in grayscale!
 float evalImpurityPattern(vec2 groundPos, float slotNorm, float time) {
-    if (slotNorm < 0.12) return 0.0;
-    if (slotNorm < 0.37) {
+    int s = int(floor(slotNorm * 255.0 / 32.0 + 0.5)) - 1;
+    if (s < 0) return 0.0;
+    if (s == 0) {
         // Slot 0 (Necrotic): Diagonal /// hazard stripes
         float stripe = abs(fract((groundPos.x + groundPos.y) * 0.45) - 0.5);
         return smoothstep(0.16, 0.06, stripe) * 0.34 - 0.10;
     }
-    if (slotNorm < 0.62) {
-        // Slot 1 (Wild Surge): Ripple wave rings
+    if (s == 1 || s == 6) {
+        // Slot 1 (Wild Surge) / Slot 6 (Storm): Ripple wave rings
         float wave = sin(groundPos.x * 1.9) * cos(groundPos.y * 1.9 - time * 2.2);
         return wave * 0.20;
     }
-    if (slotNorm < 0.87) {
-        // Slot 2 (Anima Grace): Beneficial smooth soft halo (no hazard stripes)
+    if (s == 2 || s == 7) {
+        // Slot 2 (Anima Grace) / Slot 7 (Gale): Smooth soft halo
         return 0.08;
+    }
+    if (s == 4 || s == 5) {
+        // Elemental Fire / Frost: clean thermal wave bands
+        float band = sin((groundPos.x - groundPos.y) * 1.4 - time * 1.8);
+        return band * 0.14;
     }
     // Slot 3 (Void Haze): Crisp XXX diamond cross-hatch with dark obsidian wells
     float dA = abs(fract((groundPos.x + groundPos.y) * 0.50) - 0.5);

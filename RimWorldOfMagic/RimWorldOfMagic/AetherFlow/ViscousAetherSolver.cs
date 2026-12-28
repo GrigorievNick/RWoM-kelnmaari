@@ -127,6 +127,11 @@ namespace TorannMagic.AetherFlow
 
         private volatile int activeReadIndex;
         private int completedSteps;
+        private float[] extraDecCache;
+        private float[] extraIndoorDecCache;
+        private bool[] extraHarmfulCache;
+        private int[] extraOppSlotCache;
+        private float[] extraAnRateCache;
 
         // Topology & terrain resonance masks updated on main thread before a step starts
         public readonly float[] Permeability;
@@ -406,13 +411,26 @@ namespace TorannMagic.AetherFlow
             int extraCount = activeCh > TMAetherImpurityRegistry.CoreChannelCount
                 ? activeCh - TMAetherImpurityRegistry.CoreChannelCount
                 : 0;
-            float[] extraDec = extraCount > 0 ? new float[extraCount] : null;
-            float[] extraIndoorDec = extraCount > 0 ? new float[extraCount] : null;
-            bool[] extraHarmful = extraCount > 0 ? new bool[extraCount] : null;
-            int[] extraOppSlot = extraCount > 0 ? new int[extraCount] : null;
-            float[] extraAnRate = extraCount > 0 ? new float[extraCount] : null;
+            float[] extraDec = null;
+            float[] extraIndoorDec = null;
+            bool[] extraHarmful = null;
+            int[] extraOppSlot = null;
+            float[] extraAnRate = null;
             if (extraCount > 0)
             {
+                if (extraDecCache == null || extraDecCache.Length < extraCount)
+                {
+                    extraDecCache = new float[extraCount];
+                    extraIndoorDecCache = new float[extraCount];
+                    extraHarmfulCache = new bool[extraCount];
+                    extraOppSlotCache = new int[extraCount];
+                    extraAnRateCache = new float[extraCount];
+                }
+                extraDec = extraDecCache;
+                extraIndoorDec = extraIndoorDecCache;
+                extraHarmful = extraHarmfulCache;
+                extraOppSlot = extraOppSlotCache;
+                extraAnRate = extraAnRateCache;
                 for (int e = 0; e < extraCount; e++)
                 {
                     int slot = TMAetherImpurityRegistry.CoreChannelCount + e;

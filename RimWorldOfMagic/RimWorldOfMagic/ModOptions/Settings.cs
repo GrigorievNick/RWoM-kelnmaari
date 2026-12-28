@@ -70,6 +70,7 @@ namespace TorannMagic.ModOptions
         public AnimaMeditationMoteMode animaMeditationMotes = AnimaMeditationMoteMode.Everyone;
         public VfxQualityTier vfxQualityTier = VfxQualityTier.Ultra;
         public bool vfxQualityStartupChoiceDone = false;
+        public bool enableGpuBuildingAndPipeVfx = true;
         public float vfxIntensity = 0.85f;
         public bool showWarmupTelegraph = true;
         public bool showAvatarAndGroundVfx = true;
@@ -381,6 +382,7 @@ namespace TorannMagic.ModOptions
             if ((int)this.vfxQualityTier < 0 || (int)this.vfxQualityTier > 2)
                 this.vfxQualityTier = VfxQualityTier.Ultra;
             Scribe_Values.Look<bool>(ref this.vfxQualityStartupChoiceDone, "vfxQualityStartupChoiceDone", false, true);
+            Scribe_Values.Look<bool>(ref this.enableGpuBuildingAndPipeVfx, "enableGpuBuildingAndPipeVfx", true, false);
             Scribe_Values.Look<float>(ref this.vfxIntensity, "vfxIntensity", 0.85f, false);
             Scribe_Values.Look<bool>(ref this.showWarmupTelegraph, "showWarmupTelegraph", true, false);
             Scribe_Values.Look<bool>(ref this.showAvatarAndGroundVfx, "showAvatarAndGroundVfx", true, false);

@@ -226,6 +226,8 @@
   <TM_SpiritRebirthCastUnavailable>Эта способность недоступна в текущей форме Духа.</TM_SpiritRebirthCastUnavailable>
   <TM_ProgressionBookTrialIncomplete>Сначала завершите начальное испытание школы «{0}» (см. Гримуар -> Прогрессия или пройдите настройку на большом магическом круге).</TM_ProgressionBookTrialIncomplete>
   <TM_ProgressionBookMasterTrialIncomplete>Сначала завершите испытание мастерства школы «{0}» (см. Гримуар -> Прогрессия или пройдите настройку на большом магическом круге).</TM_ProgressionBookMasterTrialIncomplete>
+  <TM_ProgressionBookTrialIncompleteNoAttune>Сначала завершите начальное испытание школы «{0}» (см. Гримуар -> Прогрессия).</TM_ProgressionBookTrialIncompleteNoAttune>
+  <TM_ProgressionBookMasterTrialIncompleteNoAttune>Сначала завершите испытание мастерства школы «{0}» (см. Гримуар -> Прогрессия).</TM_ProgressionBookMasterTrialIncompleteNoAttune>
   <TM_ProgressionBookNeedsAdeptFirst>Сначала достигните ступени Адепта в школе «{0}», прежде чем изучать фолиант Мастера.</TM_ProgressionBookNeedsAdeptFirst>
   <TM_ProgressionBookStageAlreadyCompleted>{0} уже завершил(а) посвящение ступени «{1}» для школы «{2}».</TM_ProgressionBookStageAlreadyCompleted>
   <TM_ProgressionBookChooseBranchMenu>Выберите конкретную ветку посвящения в контекстном меню.</TM_ProgressionBookChooseBranchMenu>

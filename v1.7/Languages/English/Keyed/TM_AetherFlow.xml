@@ -101,8 +101,8 @@ Displays planetary Leyline rivers, Confluence nodes, and moving Mana Surge, Drai
   <TM_AetherCrystallizer_PurgeBtn>Reset chamber</TM_AetherCrystallizer_PurgeBtn>
   <TM_AetherCrystallizer_PurgeDesc>Clear the partial condensation batch so another fluid type can enter.</TM_AetherCrystallizer_PurgeDesc>
   <TM_AetherCrystallizer_InspectEmpty>Awaiting fluid from conduit · Filter: {0}</TM_AetherCrystallizer_InspectEmpty>
-  <TM_AetherCrystallizer_InspectProgress>Condensing {0}: {1}% ({2}/{3}) · Filter: {4}</TM_AetherCrystallizer_InspectProgress>
-  <TM_AetherCrystallizer_InspectForming>Forming {0} crystal: {1}% ({2}h left) · Filter: {3}</TM_AetherCrystallizer_InspectForming>
+  <TM_AetherCrystallizer_InspectProgress>Stage 1/2 — Condensing {0}: {1}% ({2}/{3}) · Filter: {4}</TM_AetherCrystallizer_InspectProgress>
+  <TM_AetherCrystallizer_InspectForming>Stage 2/2 — Forming {0} crystal: {1}% ({2}h left) · Filter: {3}</TM_AetherCrystallizer_InspectForming>
   <TM_CrucibleFuel_Pure>Pure Crystal (+300% speed)</TM_CrucibleFuel_Pure>
   <TM_CrucibleFuel_Anima>Anima Crystal (+180% &amp; comfort)</TM_CrucibleFuel_Anima>
   <TM_CrucibleFuel_Wild>Wild Crystal (+400% overclock)</TM_CrucibleFuel_Wild>

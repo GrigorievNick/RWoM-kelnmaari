@@ -226,6 +226,8 @@
   <TM_SpiritRebirthCastUnavailable>スピリットの現在の形態ではこのアビリティを使用できません。</TM_SpiritRebirthCastUnavailable>
   <TM_ProgressionBookTrialIncomplete>先に{0}の基礎の試練を達成してください（グリモワール -> 進行を確認するか、大魔法陣で同調修練を行ってください）。</TM_ProgressionBookTrialIncomplete>
   <TM_ProgressionBookMasterTrialIncomplete>先に{0}の熟達の試練を達成してください（グリモワール -> 進行を確認するか、大魔法陣で同調修練を行ってください）。</TM_ProgressionBookMasterTrialIncomplete>
+  <TM_ProgressionBookTrialIncompleteNoAttune>先に{0}の基礎の試練を達成してください（グリモワール -> 進行を確認してください）。</TM_ProgressionBookTrialIncompleteNoAttune>
+  <TM_ProgressionBookMasterTrialIncompleteNoAttune>先に{0}の熟達の試練を達成してください（グリモワール -> 進行を確認してください）。</TM_ProgressionBookMasterTrialIncompleteNoAttune>
   <TM_ProgressionBookNeedsAdeptFirst>達人の典籍を学ぶには、先に{0}の熟練段階に到達する必要があります。</TM_ProgressionBookNeedsAdeptFirst>
   <TM_ProgressionBookStageAlreadyCompleted>{0}は既に{2}の{1}段階の入門を完了しています。</TM_ProgressionBookStageAlreadyCompleted>
   <TM_ProgressionBookChooseBranchMenu>右クリックメニューから入門する学派の分岐を選択してください。</TM_ProgressionBookChooseBranchMenu>

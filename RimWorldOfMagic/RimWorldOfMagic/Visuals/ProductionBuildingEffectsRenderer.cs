@@ -31,6 +31,28 @@ namespace TorannMagic.Visuals
         static void Rune(Vector3 p, float radius, float angle, float alpha) => LegacyBuildingEffectsRenderer.Mesh(LegacyBuildingEffectsRenderer.rune, p, Quaternion.AngleAxis(angle, Vector3.up), radius * .75f, radius, alpha);
         public static void Draw(ProductionBuildingEffect effect, Vector3 position, Vector2 size, Rot4 direction, float seconds, float strength)
         {
+            if (TM_WaylithShaderEngine.UseGpuBuildingAndPipeVfx)
+            {
+                Material gpuMat = TM_WaylithShaderEngine.BuildingFxMat;
+                if (gpuMat != null)
+                {
+                    float fxId = effect == ProductionBuildingEffect.Gemcutting ? 3f
+                        : (effect == ProductionBuildingEffect.Scribing ? 4f
+                        : (effect == ProductionBuildingEffect.Forge ? 5f
+                        : (effect == ProductionBuildingEffect.SmallMagicCircle ? 6f : 7f)));
+                    float w = direction.IsHorizontal ? size.y : size.x;
+                    float h = direction.IsHorizontal ? size.x : size.y;
+                    Quaternion rot = effect == ProductionBuildingEffect.Forge ? Quaternion.AngleAxis(direction.AsAngle, Vector3.up) : Quaternion.identity;
+                    float scale = effect == ProductionBuildingEffect.SmallMagicCircle ? 0.85f : 1.18f;
+                    var block = TM_WaylithShaderEngine.SharedBlock;
+                    block.Clear();
+                    block.SetVector(TM_WaylithShaderEngine.PropFxParams, new Vector4(seconds, fxId, strength, 0f));
+                    block.SetVector(TM_WaylithShaderEngine.PropFxColor, new Vector4(0.80f, 0.55f, 1.00f, 1.0f));
+                    block.SetVector(TM_WaylithShaderEngine.PropFxSize, new Vector4(w, h, 1f, TM_WaylithShaderEngine.TierShaderValue));
+                    Graphics.DrawMesh(TM_WaylithShaderEngine.UnitUvQuad, Matrix4x4.TRS(position, rot, new Vector3(w * scale, 1f, h * scale)), gpuMat, 0, null, 0, block);
+                    return;
+                }
+            }
             // Pixel-to-world scale follows the preview's aspect-fitted source rectangle.
             float pixel = Mathf.Max(size.x / 260f, size.y / 245f);
             if (effect == ProductionBuildingEffect.Gemcutting)

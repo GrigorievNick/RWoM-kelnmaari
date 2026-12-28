@@ -136,6 +136,11 @@ internal static class SpiritRebirthRitualTransactionTests
     }
     internal static void Run(RuntimeFixture r, Action<Context> test)
     {
+        // Vanilla GuestUtility loads UI/Icons/Ransom in its static constructor, which the ContentFinder patch below
+        // does not always intercept; whichever case first touches it would fail on the off-main-thread warning.
+        RuntimeLog.AssertClean();
+        RuntimeHelpers.RunClassConstructor(typeof(GuestUtility).TypeHandle);
+        RuntimeLog.AcceptHeadlessResourceLoadWarnings();
         using var textures = new Patch(typeof(ContentFinder<UnityEngine.Texture2D>).GetMethod("Get", [typeof(string), typeof(bool)])!, nameof(SkipGraphics));
         using var textureCreation = new Patch(typeof(SolidColorMaterials).GetMethod("NewSolidColorTexture", [typeof(UnityEngine.Color)])!, nameof(SkipGraphics));
         using var eligibility = new SpiritRebirthRitualEligibilityTests.Fixture(r);

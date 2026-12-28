@@ -379,35 +379,44 @@ internal static class SpiritRebirthReleaseTests
         readonly object? oldThread;
         public ReleaseFixture(RuntimeFixture r, SpiritRebirthRitualTransactionTests.Context c)
         {
-            oldThread = mainThread.GetValue(null); mainThread.SetValue(null, Environment.CurrentManagedThreadId);
-            powers = (IDisposable)Activator.CreateInstance(typeof(SpiritRebirthFormTests).GetNestedType("Definitions", BindingFlags.NonPublic)!, [r])!;
-            health = (IDisposable)Activator.CreateInstance(typeof(SpiritRebirthHealthFormTests).GetNestedType("Definitions", BindingFlags.NonPublic)!, [r, false])!;
-            RuntimeLog.EnsureHeadlessDefOfInitialized(typeof(NeedDefOf));
-            DefDatabase<NeedDef>.Clear();
-            NeedDef Need(string name, Type type) { var d = new NeedDef { defName = name, needClass = type, colonistsOnly = true }; DefDatabase<NeedDef>.Add(d); return d; }
-            TorannMagicDefOf.TM_SpiritND = Need("ReleaseSpirit", typeof(Need_Spirit));
-            TorannMagicDefOf.TM_Mana = Need("ReleaseMana", typeof(Need_Mana));
-            patches.Add(typeof(TorannMagicMod.Pawn_NeedsTracker_Patch));
-            var pawn = c.Original; var map = c.Map;
-            pawn.def.category = ThingCategory.Pawn; pawn.def.thingClass = typeof(Pawn); pawn.def.size = new IntVec2(1, 1);
-            pawn.def.comps ??= []; pawn.def.passability = Traversability.Standable; pawn.def.drawerType = DrawerType.RealtimeOnly;
-            pawn.jobs = new Pawn_JobTracker(pawn);
-            c.Creator.stances = new Pawn_StanceTracker(c.Creator);
-            pawn.rotationTracker = new Pawn_RotationTracker(pawn);
-            Set(Current.Game, "gameEnder", new GameEnder());
-            Find.World.worldObjects = new RimWorld.Planet.WorldObjectsHolder();
-            Find.World.storyState = new StoryState(Find.World);
-            map.pawnDestinationReservationManager = new PawnDestinationReservationManager();
-            map.enrouteManager = new EnrouteManager(map); map.attackTargetReservationManager = new AttackTargetReservationManager(map);
-            map.mapPawns = new MapPawns(map); map.autoSlaughterManager = new AutoSlaughterManager(map);
-            map.fogGrid = new FogGrid(map);
+            try
+            {
+                oldThread = mainThread.GetValue(null); mainThread.SetValue(null, Environment.CurrentManagedThreadId);
+                powers = (IDisposable)Activator.CreateInstance(typeof(SpiritRebirthFormTests).GetNestedType("Definitions", BindingFlags.NonPublic)!, [r])!;
+                health = (IDisposable)Activator.CreateInstance(typeof(SpiritRebirthHealthFormTests).GetNestedType("Definitions", BindingFlags.NonPublic)!, [r, false])!;
+                RuntimeLog.EnsureHeadlessDefOfInitialized(typeof(NeedDefOf));
+                DefDatabase<NeedDef>.Clear();
+                NeedDef Need(string name, Type type) { var d = new NeedDef { defName = name, needClass = type, colonistsOnly = true }; DefDatabase<NeedDef>.Add(d); return d; }
+                TorannMagicDefOf.TM_SpiritND = Need("ReleaseSpirit", typeof(Need_Spirit));
+                TorannMagicDefOf.TM_Mana = Need("ReleaseMana", typeof(Need_Mana));
+                patches.Add(typeof(TorannMagicMod.Pawn_NeedsTracker_Patch));
+                var pawn = c.Original; var map = c.Map;
+                pawn.def.category = ThingCategory.Pawn; pawn.def.thingClass = typeof(Pawn); pawn.def.size = new IntVec2(1, 1);
+                pawn.def.comps ??= []; pawn.def.passability = Traversability.Standable; pawn.def.drawerType = DrawerType.RealtimeOnly;
+                pawn.jobs = new Pawn_JobTracker(pawn);
+                c.Creator.stances = new Pawn_StanceTracker(c.Creator);
+                pawn.rotationTracker = new Pawn_RotationTracker(pawn);
+                Set(Current.Game, "gameEnder", new GameEnder());
+                Find.World.worldObjects = new RimWorld.Planet.WorldObjectsHolder();
+                Find.World.storyState = new StoryState(Find.World);
+                map.pawnDestinationReservationManager = new PawnDestinationReservationManager();
+                map.enrouteManager = new EnrouteManager(map); map.attackTargetReservationManager = new AttackTargetReservationManager(map);
+                map.mapPawns = new MapPawns(map); map.autoSlaughterManager = new AutoSlaughterManager(map);
+                map.fogGrid = new FogGrid(map);
+            }
+            catch
+            {
+                // a failed setup must not leave its test defs behind for every later case
+                Dispose();
+                throw;
+            }
         }
         public void Dispose()
         {
-            patches.Dispose(); health.Dispose(); powers.Dispose();
+            patches.Dispose(); health?.Dispose(); powers?.Dispose();
             TorannMagicDefOf.TM_Mana = oldMana; TorannMagicDefOf.TM_SpiritND = oldSpirit;
             DefDatabase<NeedDef>.Clear(); foreach (var d in oldNeeds) DefDatabase<NeedDef>.Add(d);
-            mainThread.SetValue(null, oldThread);
+            if (oldThread != null) mainThread.SetValue(null, oldThread);
         }
     }
 }

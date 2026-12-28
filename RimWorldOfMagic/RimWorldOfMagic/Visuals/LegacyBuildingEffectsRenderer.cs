@@ -66,6 +66,22 @@ namespace TorannMagic.Visuals
         public static void Draw(CompProperties_LegacyBuildingEffects props, Vector3 position, Quaternion rotation,
             Vector2 size, bool mirrored, float seconds, float charge, float pulse)
         {
+            if (TM_WaylithShaderEngine.UseGpuBuildingAndPipeVfx)
+            {
+                Material gpuMat = TM_WaylithShaderEngine.BuildingFxMat;
+                if (gpuMat != null)
+                {
+                    float fxId = props.effect == LegacyBuildingEffect.Capacitor ? 0f
+                        : (props.effect == LegacyBuildingEffect.Pocket ? 1f : 2f);
+                    var block = TM_WaylithShaderEngine.SharedBlock;
+                    block.Clear();
+                    block.SetVector(TM_WaylithShaderEngine.PropFxParams, new Vector4(seconds, fxId, charge, pulse));
+                    block.SetVector(TM_WaylithShaderEngine.PropFxColor, new Vector4(0.80f, 0.55f, 1.00f, 1.0f));
+                    block.SetVector(TM_WaylithShaderEngine.PropFxSize, new Vector4(size.x, size.y, mirrored ? -1f : 1f, TM_WaylithShaderEngine.TierShaderValue));
+                    Graphics.DrawMesh(TM_WaylithShaderEngine.UnitUvQuad, Matrix4x4.TRS(position, rotation, new Vector3(size.x * 1.15f, 1f, size.y * 1.15f)), gpuMat, 0, null, 0, block);
+                    return;
+                }
+            }
             if (props.effect == LegacyBuildingEffect.Capacitor)
             {
                 for (int i = 0; i < 5; i++)

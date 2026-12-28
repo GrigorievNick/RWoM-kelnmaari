@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Grimoire > Brands: battle branding settings -->
+  <TM_BattleBrandPageHeader>戦闘刻印の設定</TM_BattleBrandPageHeader>
+  <TM_BattleBrandPageEnabled>徴兵中の戦闘刻印</TM_BattleBrandPageEnabled>
+  <TM_BattleBrandPageEnabledDesc>徴兵中、このポーンは射程内の許可された対象に、2秒ごとに選択した刻印を詠唱タスクなしで即座に付与します。戦闘刻印ボタンと同じ動作で、通常の自動詠唱とは別枠です。</TM_BattleBrandPageEnabledDesc>
+  <TM_BattleBrandPageBrands>付与する刻印：</TM_BattleBrandPageBrands>
+  <TM_BattleBrandPageNotLearned>未習得。</TM_BattleBrandPageNotLearned>
+  <TM_BattleBrandPageReserve>詠唱後に残すマナ：{0}%</TM_BattleBrandPageReserve>
+  <TM_BattleBrandPageReserveDesc>残りのマナがこれを下回る場合、戦闘刻印は発動しません。全術者共通で、MOD設定 &gt; ゴーレマンサーの刻印 にもあります。</TM_BattleBrandPageReserveDesc>
+  <TM_BattleBrandPageMinRegen>新しい刻印後の最低マナ回復：{0}%</TM_BattleBrandPageMinRegen>
+  <TM_BattleBrandPageMinRegenDesc>新しい刻印リンクでマナ回復がこれを下回る場合、警告付きで拒否します。0 で制限解除。全術者共通で、MOD設定 &gt; ゴーレマンサーの刻印 にもあります。</TM_BattleBrandPageMinRegenDesc>
+  <TM_BattleBrandPageTargets>対象（上ほど優先）：</TM_BattleBrandPageTargets>
+  <TM_BattleBrandPageTargetsDesc>チェックで許可、外すと除外。矢印で順序を設定します：上のグループが優先され、同じグループ内では近い対象が優先されます。</TM_BattleBrandPageTargetsDesc>
+  <TM_BattleBrandTarget_Pawns>ポーン</TM_BattleBrandTarget_Pawns>
+  <TM_BattleBrandTarget_PawnsDesc>徴兵中の入植者およびその他の徴兵された味方。</TM_BattleBrandTarget_PawnsDesc>
+  <TM_BattleBrandTarget_Golems>ゴーレム</TM_BattleBrandTarget_Golems>
+  <TM_BattleBrandTarget_GolemsDesc>この術者自身のゴーレム。</TM_BattleBrandTarget_GolemsDesc>
+  <TM_BattleBrandTarget_Automatons>オートマトン</TM_BattleBrandTarget_Automatons>
+  <TM_BattleBrandTarget_AutomatonsDesc>徴兵中のオートマトン（秘術貴族）：メカノイドや他MODのゴーレム。RoMゴーレムと動物は別グループです。</TM_BattleBrandTarget_AutomatonsDesc>
+  <TM_BattleBrandTarget_Animals>動物</TM_BattleBrandTarget_Animals>
+  <TM_BattleBrandTarget_AnimalsDesc>徴兵中の動物および徴兵時にこの術者に追従する動物。一部の刻印は動物に付与できません。</TM_BattleBrandTarget_AnimalsDesc>
+
+</LanguageData>

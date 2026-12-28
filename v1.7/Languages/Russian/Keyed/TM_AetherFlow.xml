@@ -101,8 +101,8 @@
   <TM_AetherCrystallizer_PurgeBtn>Сбросить камеру</TM_AetherCrystallizer_PurgeBtn>
   <TM_AetherCrystallizer_PurgeDesc>Очистить незаконченный цикл кристаллизации для приёма другой фракции.</TM_AetherCrystallizer_PurgeDesc>
   <TM_AetherCrystallizer_InspectEmpty>Ожидание подачи из трубы · Фильтр: {0}</TM_AetherCrystallizer_InspectEmpty>
-  <TM_AetherCrystallizer_InspectProgress>Кристаллизация ({0}): {1}% ({2}/{3}) · Фильтр: {4}</TM_AetherCrystallizer_InspectProgress>
-  <TM_AetherCrystallizer_InspectForming>Формирование кристалла ({0}): {1}% (осталось {2} ч) · Фильтр: {3}</TM_AetherCrystallizer_InspectForming>
+  <TM_AetherCrystallizer_InspectProgress>Этап 1/2 — Накопление ({0}): {1}% ({2}/{3}) · Фильтр: {4}</TM_AetherCrystallizer_InspectProgress>
+  <TM_AetherCrystallizer_InspectForming>Этап 2/2 — Формирование кристалла ({0}): {1}% (осталось {2} ч) · Фильтр: {3}</TM_AetherCrystallizer_InspectForming>
   <TM_CrucibleFuel_Pure>Чистый манакристалл (+300%)</TM_CrucibleFuel_Pure>
   <TM_CrucibleFuel_Anima>Кристалл Анимы (+180% и уют)</TM_CrucibleFuel_Anima>
   <TM_CrucibleFuel_Wild>Дикий кристалл (+400% форсаж)</TM_CrucibleFuel_Wild>

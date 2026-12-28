@@ -226,6 +226,8 @@
   <TM_SpiritRebirthCastUnavailable>Bu yetenek ruhun mevcut biçiminde kullanılamıyor.</TM_SpiritRebirthCastUnavailable>
   <TM_ProgressionBookTrialIncomplete>Önce {0} Temel sınavını tamamla (Büyü Kitabı -&gt; İlerleyiş bölümünü kontrol et veya büyük bir büyü çemberinde uyumla).</TM_ProgressionBookTrialIncomplete>
   <TM_ProgressionBookMasterTrialIncomplete>Önce {0} Ustalık sınavını tamamla (Büyü Kitabı -&gt; İlerleyiş bölümünü kontrol et veya büyük bir büyü çemberinde uyumla).</TM_ProgressionBookMasterTrialIncomplete>
+  <TM_ProgressionBookTrialIncompleteNoAttune>Önce {0} Temel sınavını tamamla (Büyü Kitabı -&gt; İlerleyiş bölümünü kontrol et).</TM_ProgressionBookTrialIncompleteNoAttune>
+  <TM_ProgressionBookMasterTrialIncompleteNoAttune>Önce {0} Ustalık sınavını tamamla (Büyü Kitabı -&gt; İlerleyiş bölümünü kontrol et).</TM_ProgressionBookMasterTrialIncompleteNoAttune>
   <TM_ProgressionBookNeedsAdeptFirst>Usta kitabını çalışmadan önce {0} alanında Kıdemli aşamasına ulaşmak gerekir.</TM_ProgressionBookNeedsAdeptFirst>
   <TM_ProgressionBookStageAlreadyCompleted>{0}, {2} için {1} başlangıcını zaten tamamladı.</TM_ProgressionBookStageAlreadyCompleted>
   <TM_ProgressionBookChooseBranchMenu>Başlamak için sağ tık menüsünden belirli bir disiplin seçeneği seç.</TM_ProgressionBookChooseBranchMenu>

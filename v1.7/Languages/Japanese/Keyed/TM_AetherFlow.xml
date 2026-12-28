@@ -101,8 +101,8 @@
   <TM_AetherCrystallizer_PurgeBtn>チャンバー初期化</TM_AetherCrystallizer_PurgeBtn>
   <TM_AetherCrystallizer_PurgeDesc>途中の凝縮バッチを破棄し、別の流体を受け入れられるようにします。</TM_AetherCrystallizer_PurgeDesc>
   <TM_AetherCrystallizer_InspectEmpty>導管からの供給待機中 · フィルター: {0}</TM_AetherCrystallizer_InspectEmpty>
-  <TM_AetherCrystallizer_InspectProgress>{0} を結晶化中: {1}%（{2}/{3}）· フィルター: {4}</TM_AetherCrystallizer_InspectProgress>
-  <TM_AetherCrystallizer_InspectForming>{0}結晶を形成中: {1}%（残り {2}時間）· フィルター: {3}</TM_AetherCrystallizer_InspectForming>
+  <TM_AetherCrystallizer_InspectProgress>段階 1/2 — {0} を凝縮中: {1}%（{2}/{3}）· フィルター: {4}</TM_AetherCrystallizer_InspectProgress>
+  <TM_AetherCrystallizer_InspectForming>段階 2/2 — {0}結晶を形成中: {1}%（残り {2}時間）· フィルター: {3}</TM_AetherCrystallizer_InspectForming>
   <TM_CrucibleFuel_Pure>純粋マナ結晶（速度+300%）</TM_CrucibleFuel_Pure>
   <TM_CrucibleFuel_Anima>アニマ結晶（+180%・快適）</TM_CrucibleFuel_Anima>
   <TM_CrucibleFuel_Wild>野生エーテル結晶（+400%過負荷）</TM_CrucibleFuel_Wild>

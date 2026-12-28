@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Grimoire > Brands: battle branding settings -->
+  <TM_BattleBrandPageHeader>战斗烙印设置</TM_BattleBrandPageHeader>
+  <TM_BattleBrandPageEnabled>征召时启用战斗烙印</TM_BattleBrandPageEnabled>
+  <TM_BattleBrandPageEnabledDesc>征召时，该角色每 2 秒为射程内允许的目标瞬发施加一次所选烙印，无需施法任务。与战斗烙印按钮相同，且与常规自动施法独立。</TM_BattleBrandPageEnabledDesc>
+  <TM_BattleBrandPageBrands>要施放的烙印：</TM_BattleBrandPageBrands>
+  <TM_BattleBrandPageNotLearned>尚未学习。</TM_BattleBrandPageNotLearned>
+  <TM_BattleBrandPageReserve>施法后保留法力：{0}%</TM_BattleBrandPageReserve>
+  <TM_BattleBrandPageReserveDesc>若施放后法力低于此值，战斗烙印不会施放。所有烙印师共用；也可在模组设置 &gt; 魔像师烙印中调整。</TM_BattleBrandPageReserveDesc>
+  <TM_BattleBrandPageMinRegen>新增烙印后的最低法力回复：{0}%</TM_BattleBrandPageMinRegen>
+  <TM_BattleBrandPageMinRegenDesc>若新增烙印连接会使法力回复低于此值，则拒绝并给出警告。设为 0 关闭保护。所有烙印师共用；也可在模组设置 &gt; 魔像师烙印中调整。</TM_BattleBrandPageMinRegenDesc>
+  <TM_BattleBrandPageTargets>目标（上方优先烙印）：</TM_BattleBrandPageTargets>
+  <TM_BattleBrandPageTargetsDesc>勾选以允许，取消勾选以禁止。用箭头调整顺序：上方分组优先烙印，组内优先最近的目标。</TM_BattleBrandPageTargetsDesc>
+  <TM_BattleBrandTarget_Pawns>角色</TM_BattleBrandTarget_Pawns>
+  <TM_BattleBrandTarget_PawnsDesc>征召的殖民者及其他征召盟友。</TM_BattleBrandTarget_PawnsDesc>
+  <TM_BattleBrandTarget_Golems>魔像</TM_BattleBrandTarget_Golems>
+  <TM_BattleBrandTarget_GolemsDesc>该烙印师自己的魔像。</TM_BattleBrandTarget_GolemsDesc>
+  <TM_BattleBrandTarget_Automatons>自动机</TM_BattleBrandTarget_Automatons>
+  <TM_BattleBrandTarget_AutomatonsDesc>征召的自动机（奥术贵族）：机械族和其他魔像。RoM 魔像和动物有各自的分组。</TM_BattleBrandTarget_AutomatonsDesc>
+  <TM_BattleBrandTarget_Animals>动物</TM_BattleBrandTarget_Animals>
+  <TM_BattleBrandTarget_AnimalsDesc>征召的动物以及征召时跟随该烙印师的动物。部分烙印无法施加于动物。</TM_BattleBrandTarget_AnimalsDesc>
+
+</LanguageData>

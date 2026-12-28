@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Grimoire > Brands: battle branding settings -->
+  <TM_BattleBrandPageHeader>Definições da marcação de combate</TM_BattleBrandPageHeader>
+  <TM_BattleBrandPageEnabled>Marcação de combate ao recrutar</TM_BattleBrandPageEnabled>
+  <TM_BattleBrandPageEnabledDesc>Quando recrutado, este peão marca os alvos permitidos ao alcance com as marcas escolhidas, uma a cada 2 segundos, instantaneamente e sem tarefa de lançamento. Igual ao botão de marcação de combate. Mantém-se separado do autolançamento normal.</TM_BattleBrandPageEnabledDesc>
+  <TM_BattleBrandPageBrands>Marcas a lançar:</TM_BattleBrandPageBrands>
+  <TM_BattleBrandPageNotLearned>Ainda não aprendido.</TM_BattleBrandPageNotLearned>
+  <TM_BattleBrandPageReserve>Manter mana após lançar: {0}%</TM_BattleBrandPageReserve>
+  <TM_BattleBrandPageReserveDesc>A marcação de combate nunca lança uma marca que deixe menos mana do que isto. Partilhado por todos os marcadores; também em Definições do mod &gt; Marcas de Golemancer.</TM_BattleBrandPageReserveDesc>
+  <TM_BattleBrandPageMinRegen>Regeneração mínima de mana após nova marca: {0}%</TM_BattleBrandPageMinRegen>
+  <TM_BattleBrandPageMinRegenDesc>Uma nova ligação de marca é recusada com aviso se a regeneração cair abaixo disto. 0 desativa a proteção. Partilhado por todos os marcadores; também em Definições do mod &gt; Marcas de Golemancer.</TM_BattleBrandPageMinRegenDesc>
+  <TM_BattleBrandPageTargets>Alvos (o topo é marcado primeiro):</TM_BattleBrandPageTargets>
+  <TM_BattleBrandPageTargetsDesc>Marque um grupo para o permitir ou desmarque para o negar. Use as setas para definir a ordem: grupos superiores são marcados primeiro; dentro do grupo, os mais próximos.</TM_BattleBrandPageTargetsDesc>
+  <TM_BattleBrandTarget_Pawns>Peões</TM_BattleBrandTarget_Pawns>
+  <TM_BattleBrandTarget_PawnsDesc>Colonos recrutados e outros aliados recrutados.</TM_BattleBrandTarget_PawnsDesc>
+  <TM_BattleBrandTarget_Golems>Golens</TM_BattleBrandTarget_Golems>
+  <TM_BattleBrandTarget_GolemsDesc>Os próprios golens deste marcador.</TM_BattleBrandTarget_GolemsDesc>
+  <TM_BattleBrandTarget_Automatons>Autómatos</TM_BattleBrandTarget_Automatons>
+  <TM_BattleBrandTarget_AutomatonsDesc>Autómatos recrutados (Aristocracia Arcana): mecanoides e outros golens. Golens RoM e animais têm os seus próprios grupos.</TM_BattleBrandTarget_AutomatonsDesc>
+  <TM_BattleBrandTarget_Animals>Animais</TM_BattleBrandTarget_Animals>
+  <TM_BattleBrandTarget_AnimalsDesc>Animais recrutados e animais que seguem este marcador quando recrutado. Algumas marcas não podem ser colocadas em animais.</TM_BattleBrandTarget_AnimalsDesc>
+
+</LanguageData>

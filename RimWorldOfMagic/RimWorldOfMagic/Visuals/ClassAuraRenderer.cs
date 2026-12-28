@@ -22,6 +22,7 @@ namespace TorannMagic.Visuals
             internal static readonly Texture2D AuraTex;
             internal static readonly Material AuraMat;
             internal static readonly MaterialPropertyBlock PropBlock;
+            internal static Mesh BatchMesh;
 
             static AuraAssets()
             {
@@ -276,18 +277,105 @@ namespace TorannMagic.Visuals
             return hasAura;
         }
 
+        private static readonly List<Vector3> BatchVerts = new List<Vector3>(1024);
+        private static readonly List<Vector2> BatchUvs = new List<Vector2>(1024);
+        private static readonly List<Color32> BatchColors = new List<Color32>(1024);
+        private static readonly List<int> BatchTris = new List<int>(1536);
+        private static Map BatchMap;
+        private static int BatchCount;
+
+        public static void FlushBatch(Map map)
+        {
+            if (BatchCount <= 0 || BatchMap != map)
+            {
+                if (BatchMap == map)
+                {
+                    BatchVerts.Clear();
+                    BatchUvs.Clear();
+                    BatchColors.Clear();
+                    BatchTris.Clear();
+                    BatchCount = 0;
+                }
+                return;
+            }
+            Material batchMat = TM_WaylithShaderEngine.ClassAuraBatchMat;
+            if (batchMat != null && BatchVerts.Count > 0)
+            {
+                if (AuraAssets.BatchMesh == null) AuraAssets.BatchMesh = new Mesh { name = "TM_ClassAuraBatch" };
+                else AuraAssets.BatchMesh.Clear();
+                AuraAssets.BatchMesh.SetVertices(BatchVerts);
+                AuraAssets.BatchMesh.SetUVs(0, BatchUvs);
+                AuraAssets.BatchMesh.SetColors(BatchColors);
+                AuraAssets.BatchMesh.SetTriangles(BatchTris, 0);
+                AuraAssets.BatchMesh.RecalculateBounds();
+
+                var block = TM_WaylithShaderEngine.SharedBlock;
+                block.Clear();
+                block.SetVector(TM_WaylithShaderEngine.PropAuraParams,
+                    new Vector4(Time.realtimeSinceStartup, TM_WaylithShaderEngine.TierShaderValue, 0.72f, 0f));
+                Graphics.DrawMesh(AuraAssets.BatchMesh, Matrix4x4.identity, batchMat, 0, null, 0, block);
+            }
+            BatchVerts.Clear();
+            BatchUvs.Clear();
+            BatchColors.Clear();
+            BatchTris.Clear();
+            BatchCount = 0;
+        }
+
         public static void DrawFor(Pawn pawn)
         {
             if (!ShouldDraw(pawn)) return;
             if (!TryGetCachedAuraColor(pawn, out Color baseColor)) return;
 
+            Vector3 pos = pawn.DrawPos;
+            pos.y = AltitudeLayer.MoteLow.AltitudeFor();
+
+            if (TM_WaylithShaderEngine.UseGpuBuildingAndPipeVfx && TM_WaylithShaderEngine.ClassAuraBatchMat != null)
+            {
+                if (BatchMap != pawn.Map)
+                {
+                    BatchVerts.Clear();
+                    BatchUvs.Clear();
+                    BatchColors.Clear();
+                    BatchTris.Clear();
+                    BatchCount = 0;
+                    BatchMap = pawn.Map;
+                }
+                float y = AltitudeLayer.Terrain.AltitudeFor() + 0.014f;
+                const float half = 0.92f;
+                int v = BatchVerts.Count;
+                BatchVerts.Add(new Vector3(pos.x - half, y, pos.z - half));
+                BatchVerts.Add(new Vector3(pos.x - half, y, pos.z + half));
+                BatchVerts.Add(new Vector3(pos.x + half, y, pos.z + half));
+                BatchVerts.Add(new Vector3(pos.x + half, y, pos.z - half));
+                BatchUvs.Add(new Vector2(0f, 0f));
+                BatchUvs.Add(new Vector2(0f, 1f));
+                BatchUvs.Add(new Vector2(1f, 1f));
+                BatchUvs.Add(new Vector2(1f, 0f));
+                byte phaseByte = (byte)(((pawn.thingIDNumber % 97) * 255) / 97);
+                var c32 = new Color32(
+                    (byte)Mathf.Clamp(Mathf.RoundToInt(baseColor.r * 255f), 0, 255),
+                    (byte)Mathf.Clamp(Mathf.RoundToInt(baseColor.g * 255f), 0, 255),
+                    (byte)Mathf.Clamp(Mathf.RoundToInt(baseColor.b * 255f), 0, 255),
+                    phaseByte);
+                BatchColors.Add(c32);
+                BatchColors.Add(c32);
+                BatchColors.Add(c32);
+                BatchColors.Add(c32);
+                BatchTris.Add(v);
+                BatchTris.Add(v + 1);
+                BatchTris.Add(v + 2);
+                BatchTris.Add(v);
+                BatchTris.Add(v + 2);
+                BatchTris.Add(v + 3);
+                BatchCount++;
+                return;
+            }
+
             float phase = Time.realtimeSinceStartup * 2.1f + (pawn.thingIDNumber % 97) * 0.37f;
             float pulse = 0.5f + 0.5f * Mathf.Sin(phase);
             float alpha = 0.42f + 0.10f * pulse; // Subtle, noticeable on dark & light terrain, never glaring
             float diameter = 1.48f + 0.06f * pulse;
-
-            Vector3 pos = pawn.DrawPos;
-            pos.y = AltitudeLayer.MoteLow.AltitudeFor();
 
             if (TM_WaylithShaderEngine.UseGpuShaders)
             {

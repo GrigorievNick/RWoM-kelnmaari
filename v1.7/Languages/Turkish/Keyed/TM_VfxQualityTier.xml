@@ -8,6 +8,8 @@
   <TM_VfxQualityTier_Classic>Klasik (Standart Sprite'lar)</TM_VfxQualityTier_Classic>
   <TM_VfxQualityTier_Enhanced>Gelişmiş (Pürüzsüz Gölgelendiriciler)</TM_VfxQualityTier_Enhanced>
   <TM_VfxQualityTier_Ultra>Ultra (Waylith Akışkan Gölgelendiriciler)</TM_VfxQualityTier_Ultra>
+  <TM_GpuBuildingAndPipeVfx>GPU animasyonları: yapılar, borular ve auralar (kapalı = CPU)</TM_GpuBuildingAndPipeVfx>
+  <TM_GpuBuildingAndPipeVfxDesc>Rün çemberlerini, tezgâh animasyonlarını, portalları/yarıkları, akan Eter borularını ve toplu sınıf auralarını GPU üzerinde çalıştırır (çok daha az draw call ve neredeyse sıfır TPS etkisi). Zayıf GPU'larda CPU'ya dönmek için kapatın.</TM_GpuBuildingAndPipeVfxDesc>
 
   <TM_VfxStartup_Title>RWoM Görsel Efekt Yükseltmesi (Waylith 1.7 GPU VFX)</TM_VfxStartup_Title>
   <TM_VfxStartup_Intro>A RimWorld of Magic artık büyü efektleri ve Eter Akışı için 3 kademeli bir GPU gölgelendirici motoru içeriyor. Aşağıdan tercih ettiğin görsel ön ayarı seç (yeniden başlatmadan anında değişir):</TM_VfxStartup_Intro>

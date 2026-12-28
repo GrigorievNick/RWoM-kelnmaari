@@ -101,8 +101,8 @@
   <TM_AetherCrystallizer_PurgeBtn>清空结晶室</TM_AetherCrystallizer_PurgeBtn>
   <TM_AetherCrystallizer_PurgeDesc>清除当前未完成的凝结批次，以便换用其他流体。</TM_AetherCrystallizer_PurgeDesc>
   <TM_AetherCrystallizer_InspectEmpty>等待管道输入 · 筛选：{0}</TM_AetherCrystallizer_InspectEmpty>
-  <TM_AetherCrystallizer_InspectProgress>正在凝结 {0}：{1}%（{2}/{3}）· 筛选：{4}</TM_AetherCrystallizer_InspectProgress>
-  <TM_AetherCrystallizer_InspectForming>正在结晶（{0}）：{1}%（剩余 {2} 小时）· 筛选：{3}</TM_AetherCrystallizer_InspectForming>
+  <TM_AetherCrystallizer_InspectProgress>阶段 1/2 — 正在凝结 {0}：{1}%（{2}/{3}）· 筛选：{4}</TM_AetherCrystallizer_InspectProgress>
+  <TM_AetherCrystallizer_InspectForming>阶段 2/2 — 正在结晶（{0}）：{1}%（剩余 {2} 小时）· 筛选：{3}</TM_AetherCrystallizer_InspectForming>
   <TM_CrucibleFuel_Pure>纯净魔晶（+300%速度）</TM_CrucibleFuel_Pure>
   <TM_CrucibleFuel_Anima>仙灵水晶（+180%与安宁）</TM_CrucibleFuel_Anima>
   <TM_CrucibleFuel_Wild>狂野水晶（+400%超频）</TM_CrucibleFuel_Wild>
