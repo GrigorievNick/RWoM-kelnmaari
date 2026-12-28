@@ -622,6 +622,7 @@ namespace TorannMagic
         private readonly Dictionary<int, int> lastMote = new Dictionary<int, int>();
         private readonly Dictionary<int, int> lastMessageTick = new Dictionary<int, int>();
         private readonly Dictionary<int, BattleBranding.Block> lastMessageBlock = new Dictionary<int, BattleBranding.Block>();
+        private readonly HashSet<int> lastMessageWarned = new HashSet<int>();
 
         public GameComponent_BattleBranding(Game game)
         {
@@ -668,6 +669,7 @@ namespace TorannMagic
             if (changed)
             {
                 bool sameAsLast = lastMessageBlock.TryGetValue(id, out BattleBranding.Block lb) && lb == block
+                    && lastMessageWarned.Contains(id) == warnedCast
                     && lastMessageTick.TryGetValue(id, out int lt) && now - lt < SameMessageEvery;
                 string text = regen
                     ? (warnedCast ? "TM_BattleBrandWarnedRegen" : "TM_BattleBrandBlockedRegen").Translate(p.LabelShort, BattleBranding.Pct(regenNow), BattleBranding.Pct(regenAfter), BattleBranding.Pct(BattleBranding.MinRegen)).ToString()
@@ -679,6 +681,8 @@ namespace TorannMagic
                 {
                     Messages.Message(text, p, regen && !warnedCast ? MessageTypeDefOf.NegativeEvent : MessageTypeDefOf.CautionInput, false);
                     lastMessageBlock[id] = block;
+                    if (warnedCast) lastMessageWarned.Add(id);
+                    else lastMessageWarned.Remove(id);
                     lastMessageTick[id] = now;
                 }
                 if (!warnedCast)
