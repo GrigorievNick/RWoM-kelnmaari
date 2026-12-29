@@ -29,6 +29,9 @@ internal static class PlayerReportsBatchTests
         yield return new("PlayerReports.VoidseekerArcanePathwayInspiration", VoidseekerArcanePathwayInspiration);
         yield return new("PlayerReports.ManaweaveExcludedFromNonMagicDefaultBillFilters", ManaweaveExcludedFromNonMagicDefaultBillFilters);
         yield return new("PlayerReports.AxlabenFeedbackBatch", AxlabenFeedbackBatch);
+        yield return new("PlayerReports.BookReadingLoopGuard", BookReadingLoopGuard);
+        yield return new("PlayerReports.AltarMageManaBarGizmo", AltarMageManaBarGizmo);
+        yield return new("PlayerReports.CommanderPerAllyAndWandererGizmo", CommanderPerAllyAndWandererGizmo);
         yield return new("PlayerReports.EightLanguageParity", EightLanguageParity);
     }
 
@@ -452,6 +455,109 @@ internal static class PlayerReportsBatchTests
             var keys = XDocument.Load(Path.Combine(dir, "Keyed/TM_MegaUpdateUX.xml")).Root!.Elements().Select(e => e.Name.LocalName).ToList();
             Check.Equal(true, keys.SequenceEqual(enKeys), $"{Path.GetFileName(dir)} TM_MegaUpdateUX.xml key parity");
         }
+    }
+
+    private static void BookReadingLoopGuard(RuntimeFixture f)
+    {
+        var tmAsm = typeof(CompClassProgression).Assembly;
+        var patchType = tmAsm.GetType("TorannMagic.Patch_BookUtility_TryGetRandomBookToRead", true)!;
+        var attr = patchType.GetCustomAttributesData()
+            .FirstOrDefault(a => a.AttributeType.FullName == "HarmonyLib.HarmonyPatch");
+        Check.NotNull(attr, "Patch_BookUtility_TryGetRandomBookToRead carries HarmonyPatch attribute");
+        Check.Equal(typeof(BookUtility), (Type?)attr!.ConstructorArguments[0].Value, "Patch targets Verse.BookUtility");
+        Check.Equal(nameof(BookUtility.TryGetRandomBookToRead), (string?)attr.ConstructorArguments[1].Value, "Patch targets TryGetRandomBookToRead");
+        Check.Equal("TorannMagic", patchType.Namespace, "Patch lives in TorannMagic namespace (active in both Classic and Progression modes)");
+
+        // Verify Harmony actually binds the prefix to BookUtility.TryGetRandomBookToRead cleanly.
+        var target = typeof(BookUtility).GetMethod(nameof(BookUtility.TryGetRandomBookToRead), BindingFlags.Static | BindingFlags.Public)!;
+        Check.NotNull(target, "Target BookUtility.TryGetRandomBookToRead resolves");
+        var harmonyType = AppDomain.CurrentDomain.GetAssemblies()
+            .Select(a => a.GetType("HarmonyLib.Harmony", false))
+            .First(t => t != null)!;
+        var harmony = Activator.CreateInstance(harmonyType, "rwom.test.bookreadingloopguard")!;
+        try
+        {
+            var processor = harmonyType.GetMethod("CreateClassProcessor", [typeof(Type)])!.Invoke(harmony, [patchType])!;
+            var patched = (System.Collections.IList)processor.GetType().GetMethod("Patch")!.Invoke(processor, null)!;
+            Check.Equal(1, patched.Count, "Harmony binds prefix cleanly");
+            var info = harmonyType.GetMethod("GetPatchInfo")!.Invoke(null, [target])!;
+            var prefixes = (System.Collections.IEnumerable)info.GetType().GetField("Prefixes")!.GetValue(info)!;
+            bool registered = prefixes.Cast<object>().Any(p => (string?)p.GetType().GetField("owner")!.GetValue(p) == "rwom.test.bookreadingloopguard");
+            Check.Equal(true, registered, "Prefix registered on BookUtility.TryGetRandomBookToRead");
+
+            // Null-map pawn safely returns false with book == null and __result == false.
+            var pawn = Uninit<Pawn>();
+            object?[] args = [pawn, null, true];
+            bool runOriginal = (bool)patchType.GetMethod("Prefix", BindingFlags.Static | BindingFlags.Public)!.Invoke(null, args)!;
+            Check.Equal(false, runOriginal, "Null-map pawn skips original method");
+            Check.Equal(true, args[1] == null, "Null-map pawn leaves out book null");
+            Check.Equal(false, (bool)args[2]!, "Null-map pawn sets __result false");
+        }
+        finally
+        {
+            harmonyType.GetMethod("UnpatchAll", [typeof(string)])!.Invoke(harmony, ["rwom.test.bookreadingloopguard"]);
+        }
+
+        // Verify IsRWoMClassBook classification.
+        var isClassBook = patchType.GetMethod("IsRWoMClassBook", BindingFlags.Static | BindingFlags.NonPublic)!;
+        var grimoire = Uninit<Book>(); grimoire.def = Uninit<ThingDef>(); grimoire.def.defName = "TM_Grimoire";
+        var manual = Uninit<Book>(); manual.def = Uninit<ThingDef>(); manual.def.defName = "TM_CombatManual";
+        var plain = Uninit<Book>(); plain.def = Uninit<ThingDef>(); plain.def.defName = "TextBook";
+        Check.Equal(true, (bool)isClassBook.Invoke(null, [grimoire])!, "TM_Grimoire identified as RWoM class book");
+        Check.Equal(true, (bool)isClassBook.Invoke(null, [manual])!, "TM_CombatManual identified as RWoM class book");
+        Check.Equal(false, (bool)isClassBook.Invoke(null, [plain])!, "Vanilla textbook is not an RWoM class book");
+
+        var doersField = typeof(CompReadable).GetField("doers", BindingFlags.Instance | BindingFlags.NonPublic)!;
+        var magicDoerBook = Uninit<Book>(); magicDoerBook.def = Uninit<ThingDef>(); magicDoerBook.def.defName = "CustomMagicBook";
+        var magicComp = Uninit<CompBook>();
+        doersField.SetValue(magicComp, new List<ReadingOutcomeDoer> { Uninit<ReadingOutcomeDoerGainMagicExp>() });
+        typeof(ThingWithComps).GetField("comps", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(magicDoerBook, new List<ThingComp> { magicComp });
+        Check.Equal(true, (bool)isClassBook.Invoke(null, [magicDoerBook])!, "Book with ReadingOutcomeDoerGainMagicExp identified as RWoM class book");
+        var mightComp = Uninit<CompBook>();
+        var mightDoerBook = Uninit<Book>(); mightDoerBook.def = Uninit<ThingDef>(); mightDoerBook.def.defName = "CustomMightBook";
+        doersField.SetValue(mightComp, new List<ReadingOutcomeDoer> { Uninit<ReadingOutcomeDoerGainMightExp>() });
+        typeof(ThingWithComps).GetField("comps", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(mightDoerBook, new List<ThingComp> { mightComp });
+        Check.Equal(true, (bool)isClassBook.Invoke(null, [mightDoerBook])!, "Book with ReadingOutcomeDoerGainMightExp identified as RWoM class book");
+
+        // Verify source guards both CanReadBook and class-book ProvidesOutcome.
+        string src = File.ReadAllText(Path.Combine(f.Repository, "RimWorldOfMagic/RimWorldOfMagic/ReadingOutcomeDoerGainMagicExp.cs"));
+        Check.Equal(true, src.Contains("if (!BookUtility.CanReadBook(book, pawn, out _)) return false;"), "Autonomous picker rejects books failing CanReadBook");
+        Check.Equal(true, src.Contains("if (IsRWoMClassBook(book) && !book.ProvidesOutcome(pawn)) return false;"), "Autonomous picker rejects RWoM class books without outcome for pawn");
+    }
+
+    private static void AltarMageManaBarGizmo(RuntimeFixture f)
+    {
+        string harmonySrc = File.ReadAllText(Path.Combine(f.Repository, "RimWorldOfMagic/RimWorldOfMagic/HarmonyPatches.cs"));
+        int wIdx = harmonySrc.IndexOf("bool canPromoteWanderer =", StringComparison.Ordinal);
+        int fIdx = harmonySrc.IndexOf("bool canPromoteWayfarer =", StringComparison.Ordinal);
+        int gIdx = harmonySrc.IndexOf("bool hasActiveClassResource =", StringComparison.Ordinal);
+        Check.Equal(true, wIdx > 0 && fIdx > wIdx && gIdx > fIdx, "Located Wanderer/Wayfarer/Gizmo_EnergyStatus blocks");
+
+        string wandererBlock = harmonySrc.Substring(wIdx, fIdx - wIdx);
+        string wayfarerBlock = harmonySrc.Substring(fIdx, gIdx - fIdx);
+        string gizmoBlock = harmonySrc.Substring(gIdx, Math.Min(400, harmonySrc.Length - gIdx));
+
+        Check.Equal(true, wandererBlock.Contains("betaGizmoState.Vocation == ClassProgression.Vocation.None &&"),
+            "canPromoteWanderer first branch requires Vocation.None (already-enrolled Mage is not offered Wanderer)");
+        Check.Equal(true, wayfarerBlock.Contains("betaGizmoState.Vocation == ClassProgression.Vocation.None &&"),
+            "canPromoteWayfarer first branch requires Vocation.None (already-enrolled Warrior is not offered Wayfarer)");
+        Check.Equal(true, gizmoBlock.Contains("if (!canBecomeClassless || hasActiveClassResource)"),
+            "Active class resource (magic/might/item) always renders Gizmo_EnergyStatus even when Wanderer/Wayfarer promotion is also available");
+    }
+
+    private static void CommanderPerAllyAndWandererGizmo(RuntimeFixture f)
+    {
+        string ordersSrc = File.ReadAllText(Path.Combine(f.Repository, "RimWorldOfMagic/RimWorldOfMagic/ClassProgression/CommanderOrders.cs"));
+        Check.Equal(true, ordersSrc.Contains("if(order==CommanderOrder.Crew && accepted>0)"), "Work Crew assigns a distinct receipt serial per accepted ally");
+        Check.Equal(true, ordersSrc.Contains("assignmentSerial=System.Math.Max(serial,data.Serial)+1;"), "Distinct receipt serials avoid collision with caller serial");
+
+        string receiptsSrc = File.ReadAllText(Path.Combine(f.Repository, "RimWorldOfMagic/RimWorldOfMagic/ClassProgression/CommanderWorkReceipts.cs"));
+        Check.Equal(true, receiptsSrc.Contains("TM_CommanderSupplyCredited"), "Credited haul displays positive feedback");
+        Check.Equal(true, receiptsSrc.Contains("TM_CommanderHaulNotCredited"), "Uncredited Work Crew haul explains why it did not count");
+
+        string harmonySrc = File.ReadAllText(Path.Combine(f.Repository, "RimWorldOfMagic/RimWorldOfMagic/HarmonyPatches.cs"));
+        Check.Equal(true, harmonySrc.Contains("ClassProgression.JobDriver_WandererSurvey.Eligible(__instance)"), "Direct Wanderer survey gizmo gated by Eligible");
+        Check.Equal(true, harmonySrc.Contains("ClassProgression.JobDriver_WandererSurvey.SelectSite(surveyPawn)"), "Direct Wanderer survey gizmo opens site targeter");
     }
 
     private static void EightLanguageParity(RuntimeFixture f)

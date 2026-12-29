@@ -28,6 +28,8 @@ internal static class SpiritRebirthHealthPlanTests
         yield return new("SpiritRebirthHealthPlan.NativePhysicalRemovalKeepsExactClassMarker", PhysicalRemoval);
         yield return new("SpiritRebirthHealthPlan.StaleSnapshotCannotApply", Stale);
         yield return new("SpiritRebirthHealthPlan.AmbientAetherHediffsRemovedSafely", AmbientAetherHediffs);
+        yield return new("SpiritRebirthHealthPlan.RaceSupportHediffRemovedSafely", RaceSupportHediff);
+        yield return new("SpiritRebirthHealthPlan.ConfirmedNonTransferableStrip", ConfirmedStrip);
         yield return new("SpiritRebirthHealthPlan.UnknownCompAndIdentityImplantRejected", UnsafePhysical);
     }
 
@@ -68,6 +70,125 @@ internal static class SpiritRebirthHealthPlanTests
         DefDatabase<HediffDef>.Add(badDef);
         f.Original.health.hediffSet.hediffs.Add(new TorannMagic.AetherFlow.Hediff_AmbientAether { def = badDef, pawn = f.Original });
         Check.Equal(false, Prepare(f.Original, out _, out _), "ambient hediff with unexpected comp rejected");
+    }
+
+    static void RaceSupportHediff(RuntimeFixture r)
+    {
+        using var f = new SpiritRebirthStateTests.Fixture(r); Dead(f.Original);
+        using var defs = new HealthDefinitions();
+        using var capacities = (IDisposable)Activator.CreateInstance(typeof(SpiritNativeResurrectionTests)
+            .GetNestedType("CapacityDefinitions", BindingFlags.NonPublic)!, true)!;
+        var world = (RimWorld.Planet.World)RuntimeHelpers.GetUninitializedObject(typeof(RimWorld.Planet.World));
+        world.factionManager = new FactionManager();
+        Set(Current.Game, "worldInt", world); Set(Current.Game, "tickManager", new TickManager());
+        var part = Part();
+        part.def.hitPoints = 100; part.coverage = 1f;
+        f.Original.def.race.body = new BodyDef { defName = "SpiritRaceSupportFixtureBody", corePart = part };
+        f.Original.def.race.body.ResolveReferences();
+
+        var raceType = CreateRaceSupportHediffType();
+        var raceDef = new HediffDef { defName = "TM_RS_RacialBonus", hediffClass = raceType };
+        DefDatabase<HediffDef>.Add(raceDef);
+        var raceHediff = (HediffWithComps)Activator.CreateInstance(raceType)!;
+        raceHediff.def = raceDef; raceHediff.pawn = f.Original;
+        f.Original.health.hediffSet.hediffs.Add(raceHediff);
+
+        raceHediff.Part = part;
+        Check.Equal(false, Prepare(f.Original, out _, out _), "body-part-attached TM_RS_RacialBonus rejected");
+        raceHediff.Part = null;
+
+        raceDef.forceRemoveOnResurrection = true;
+        Check.Equal(false, Prepare(f.Original, out _, out _), "forceRemoveOnResurrection TM_RS_RacialBonus rejected");
+        raceDef.forceRemoveOnResurrection = false;
+
+        raceDef.lethalSeverity = 1f;
+        Check.Equal(false, Prepare(f.Original, out _, out _), "lethal TM_RS_RacialBonus rejected");
+        raceDef.lethalSeverity = 0f;
+
+        raceDef.comps = [new HediffCompProperties { compClass = typeof(HediffComp_SeverityPerDay) }];
+        Check.Equal(false, Prepare(f.Original, out _, out _), "TM_RS_RacialBonus with unexpected comp rejected");
+        raceDef.comps = null;
+
+        Check.Equal(true, Prepare(f.Original, out var plan, out var unsupported), $"benign TM_RS_RacialBonus allowed (unsupported={unsupported?.def?.defName})");
+        Check.Equal(true, Apply(plan!), "TM_RS_RacialBonus cleanly removed on spirit rebirth");
+        SameGraph(f.Original, [], "TM_RS_RacialBonus removed");
+
+        // Wrong runtime type sharing the defName must still be rejected.
+        var spoofDef = new HediffDef { defName = "TM_RS_RacialBonus", hediffClass = typeof(HediffWithComps) };
+        DefDatabase<HediffDef>.Clear();
+        DefDatabase<HediffDef>.Add(spoofDef);
+        f.Original.health.hediffSet.hediffs.Add(new HediffWithComps { def = spoofDef, pawn = f.Original });
+        Check.Equal(false, Prepare(f.Original, out _, out _), "spoofed runtime type with TM_RS_RacialBonus defName rejected");
+    }
+
+    static void ConfirmedStrip(RuntimeFixture r)
+    {
+        using var f = new SpiritRebirthStateTests.Fixture(r); Dead(f.Original);
+        using var defs = new HealthDefinitions();
+        using var capacities = (IDisposable)Activator.CreateInstance(typeof(SpiritNativeResurrectionTests)
+            .GetNestedType("CapacityDefinitions", BindingFlags.NonPublic)!, true)!;
+        var world = (RimWorld.Planet.World)RuntimeHelpers.GetUninitializedObject(typeof(RimWorld.Planet.World));
+        world.factionManager = new FactionManager();
+        Set(Current.Game, "worldInt", world); Set(Current.Game, "tickManager", new TickManager());
+        var part = Part();
+        part.def.hitPoints = 100; part.coverage = 1f;
+        f.Original.def.race.body = new BodyDef { defName = "SpiritStripFixtureBody", corePart = part };
+        f.Original.def.race.body.ResolveReferences();
+
+        var psyDef = new HediffDef { defName = "PsychicAmplifier", hediffClass = typeof(Hediff_Implant) };
+        var foreignDef = new HediffDef { defName = "ForeignModHediff", hediffClass = typeof(Hediff) };
+        DefDatabase<HediffDef>.Add(psyDef);
+        DefDatabase<HediffDef>.Add(foreignDef);
+        var marker = Marker(f.Original, part);
+        var psy = new Hediff_Implant { def = psyDef, pawn = f.Original, Part = part };
+        var foreign = new Hediff { def = foreignDef, pawn = f.Original };
+        f.Original.health.hediffSet.hediffs.AddRange([marker, psy, foreign]);
+
+        // Unconfirmed strict Prepare must STILL reject PsychicAmplifier.
+        Check.Equal(false, Prepare(f.Original, out _, out var firstUnsupported), "strict Prepare still rejects PsychicAmplifier");
+        Check.Same(psy, firstUnsupported!, "first unsupported hediff reported");
+
+        // TryInspect collects ALL non-transferable hediffs without fatal error.
+        object?[] inspectArgs = [f.Original, null, null, null];
+        bool ok = (bool)PlanType.GetMethod("TryInspect", Hidden)!.Invoke(null, inspectArgs)!;
+        Check.Equal(true, ok, "TryInspect succeeds with no fatal error");
+        var nonTransferable = (List<Hediff>)inspectArgs[2]!;
+        Check.Equal(2, nonTransferable.Count, "TryInspect lists both PsychicAmplifier and ForeignModHediff");
+        Check.Equal(true, inspectArgs[1] == null && inspectArgs[3] == null, "no strict plan and no fatal entry");
+
+        // Partial confirmation (only PsychicAmplifier) must reject ForeignModHediff.
+        var prepareConfirmed = PlanType.GetMethod("TryPrepareConfirmed", Hidden)!;
+        object?[] partialArgs = [f.Original, new[] { "PsychicAmplifier" }, null, null];
+        Check.Equal(false, (bool)prepareConfirmed.Invoke(null, partialArgs)!, "partial confirmation rejects newly added/unconfirmed hediff");
+        Check.Equal(1, ((List<Hediff>)partialArgs[3]!).Count, "only unconfirmed ForeignModHediff reported");
+
+        // Full confirmation succeeds and removes ONLY confirmed hediffs, keeping TM_ClassDiscipline.
+        object?[] fullArgs = [f.Original, new[] { "PsychicAmplifier", "ForeignModHediff" }, null, null];
+        Check.Equal(true, (bool)prepareConfirmed.Invoke(null, fullArgs)!, "full confirmation creates plan");
+        Check.Equal(true, Apply(fullArgs[2]!), "confirmed Apply removes stripped hediffs cleanly");
+        SameGraph(f.Original, [marker], "class marker preserved while confirmed non-transferable hediffs stripped");
+
+        // Broken class discipline marker remains fatal even with confirmation.
+        marker.def.forceRemoveOnResurrection = true;
+        object?[] fatalInspectArgs = [f.Original, null, null, null];
+        Check.Equal(false, (bool)PlanType.GetMethod("TryInspect", Hidden)!.Invoke(null, fatalInspectArgs)!, "broken class marker is fatal");
+        object?[] fatalArgs = [f.Original, new[] { "TM_ClassDiscipline" }, null, null];
+        Check.Equal(false, (bool)prepareConfirmed.Invoke(null, fatalArgs)!, "confirmation cannot override broken class marker");
+
+        // Consent helper binds strictly to job.loadID + corpse.InnerPawn.
+        var consentType = typeof(SpiritRebirthState).Assembly.GetType("TorannMagic.ClassProgression.SpiritRebirthHediffConsent", true)!;
+        var corpse = new Corpse { InnerPawn = f.Original };
+        var job = new Verse.AI.Job { loadID = 777, targetB = corpse };
+        var otherJob = new Verse.AI.Job { loadID = 778, targetB = corpse };
+        consentType.GetMethod("Confirm", Hidden)!.Invoke(null, [job, f.Original, new[] { "PsychicAmplifier" }]);
+        object?[] allowArgs = [job, f.Original, null];
+        Check.Equal(true, (bool)consentType.GetMethod("Allowed", Hidden)!.Invoke(null, allowArgs)!, "consent allowed for matching job");
+        Check.Equal("PsychicAmplifier", ((IReadOnlyCollection<string>)allowArgs[2]!).Single(), "consent records exact defName");
+        object?[] wrongArgs = [otherJob, f.Original, null];
+        Check.Equal(false, (bool)consentType.GetMethod("Allowed", Hidden)!.Invoke(null, wrongArgs)!, "consent rejected for different job");
+        consentType.GetMethod("Clear", Hidden)!.Invoke(null, [f.Original]);
+        object?[] clearedArgs = [job, f.Original, null];
+        Check.Equal(false, (bool)consentType.GetMethod("Allowed", Hidden)!.Invoke(null, clearedArgs)!, "consent cleared cleanly");
     }
 
     static void ApothecaryStock(RuntimeFixture r)
@@ -320,6 +441,21 @@ internal static class SpiritRebirthHealthPlanTests
         f.Original.health.hediffSet.hediffs.Clear(); f.Original.health.hediffSet.hediffs.Add(marker);
         Check.Equal(false, Prepare(f.Original, out _, out _), "class marker configured for native resurrection removal cannot be promised preserved");
         Check.Same(marker, f.Original.health.hediffSet.hediffs.Single(), "unsafe marker remains untouched on rejection");
+    }
+
+    static Type? raceSupportHediffType;
+    static Type CreateRaceSupportHediffType()
+    {
+        if (raceSupportHediffType != null) return raceSupportHediffType;
+        var asm = System.Reflection.Emit.AssemblyBuilder.DefineDynamicAssembly(
+            new AssemblyName("TorannMagic.RaceSupport.Fixture"),
+            System.Reflection.Emit.AssemblyBuilderAccess.Run);
+        var mod = asm.DefineDynamicModule("Main");
+        var tb = mod.DefineType("TorannMagic.RaceSupport.Hediff_RacialBonus",
+            TypeAttributes.Public | TypeAttributes.Sealed | TypeAttributes.Class,
+            typeof(HediffWithComps));
+        raceSupportHediffType = tb.CreateType()!;
+        return raceSupportHediffType;
     }
 
 }

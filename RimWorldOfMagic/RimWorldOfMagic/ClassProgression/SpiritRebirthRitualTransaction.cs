@@ -70,6 +70,10 @@ namespace TorannMagic.ClassProgression
                             || !ReferenceEquals(existing.expectedJob, job)))) return SpiritRitualResult.Rejected;
                     return existing.Resume();
                 }
+                SpiritRebirthHealthPlan healthPlan = null;
+                bool healthReady = SpiritRebirthHediffConsent.Allowed(job, selectedOriginal, out var confirmedDefs)
+                    ? SpiritRebirthHealthPlan.TryPrepareConfirmed(selectedOriginal, confirmedDefs, out healthPlan, out _)
+                    : SpiritRebirthHealthPlan.TryPrepare(selectedOriginal, out healthPlan, out _);
                 if (workTicks < SpiritRebirthRitualEligibility.RitualTicks || job == null || caster?.CurJob != job
                     || job.targetA.Thing != selectedCircle || caster.Position != selectedCircle?.InteractionCell
                     || SpiritRebirthRitualEligibility.Rejection(caster, selectedCircle, selectedCorpse, selectedOriginal) != SpiritRebirthRitualRejection.None
@@ -78,7 +82,7 @@ namespace TorannMagic.ClassProgression
                     || (caster.carryTracker.CarriedThing != null && caster.carryTracker.CarriedThing != selectedCorpse)
                     || !Reserved(caster, job, selectedCircle, 1) || !Reserved(caster, job, selectedCorpse, 1)
                     || !ValidStaging(caster, selectedCircle, job, staged)
-                    || !SpiritRebirthHealthPlan.TryPrepare(selectedOriginal, out var healthPlan, out _)) return SpiritRitualResult.Rejected;
+                    || !healthReady) return SpiritRitualResult.Rejected;
 
                 var receipt = new SpiritRebirthRitualTransaction {
                     original = selectedOriginal, creator = caster, circle = selectedCircle,
@@ -147,6 +151,7 @@ namespace TorannMagic.ClassProgression
                     || !Reserved(creator, expectedJob, circle, 1) || !Reserved(creator, expectedJob, corpse, 1))
                 { refundPending = true; return; }
                 attempted = true; // Native removal callbacks are already irreversible.
+                SpiritRebirthHediffConsent.Clear(original);
                 if (!healthPlan.Apply()) { recoveryRequired = true; return; }
                 bool revived = ResurrectionUtility.TryResurrect(original, new ResurrectionParams {
                     dontSpawn = true, noLord = true, removeDiedThoughts = false,

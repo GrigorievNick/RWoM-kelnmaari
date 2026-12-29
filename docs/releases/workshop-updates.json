@@ -1,15 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "mods": [
     {
       "id": "content",
       "packageId": "Torann.ARimworldOfMagic",
       "workshopId": 3823345404,
       "name": "A RimWorld of Magic",
-      "version": "1.7.2.132",
-      "updatedDate": "2026-12-29",
+      "version": "1.7.2.133",
+      "updatedDate": "2026-12-30",
       "changelog": [
+        {
+          "version": "1.7.2.133",
+          "date": "2026-12-30",
+          "note": "Bugfix & UX batch: fix Biotech child reading loop with TM_Grimoire/TM_CombatManual (Patch_BookUtility_TryGetRandomBookToRead); fix missing mana bar gizmo when a Mage also gains TM_Gifted; allow RWOM-Race-Support TM_RS_RacialBonus informational hediff during Spirit Rebirth; replace dead-end Spirit Rebirth block on non-transferable hediffs (e.g. Psylink) with a confirmation dialog listing all effects that will be removed (persisted per-job consent); count Commander Work Crew hauls/repairs/emergencies per accepted ally with credited/uncredited feedback and add missing TM_CommanderNoTakers key; add direct Wanderer Survey a waypoint gizmo button on the pawn bar; 9-language Keyed parity; update SpiritRitualJob and IntegrationPackage regression expectations."
+        },
         {
           "version": "1.7.2.132",
           "date": "2026-12-29",
@@ -64,11 +69,6 @@
           "version": "1.7.2.122",
           "date": "2026-12-25",
           "note": "Fix Memory Crystal Node crafting bills not being worked (add DoBillsMemoryCrystalNode WorkGiverDef under Crafting, using Intellectual skill); optimize hot paths (SpiritTraitSuppressedPatch -35.5%/call, SpiritWorkSpeedPatch -30.0%/call, Ideology apparel equivalence -17.9%/call, ThoughtSuppression_Patch -15.3%/call, FiniteHediffStages TM_ filter & MemberwiseClone delegate, AbilityVerbPersistence CurToil fast-path, Vacuum/SpiritRebirth stat early exits); RWoM overall avg ms/tick -8.8% on 295-mod save; full regression 3402/3402 passed."
-        },
-        {
-          "version": "1.7.2.121",
-          "date": "2026-12-25",
-          "note": "Add Output fluid filter gizmo/persistence/clipboard to Aether Pump Outlets and route PushFluid only across matching outlets; enforce fluid filters in Pump VacuumBehind and Reservoir SiphonIn modes (9 languages); fix missing ITab_Bills crafting tab on Memory Crystal Node (TM_MemoryCrystalNode)."
         }
       ]
     },

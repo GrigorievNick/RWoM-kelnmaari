@@ -4595,10 +4595,27 @@ namespace TorannMagic
                         gizmoList.Add(grimoire);
                     }
 
+                    if (ClassProgression.JobDriver_WandererSurvey.Eligible(__instance))
+                    {
+                        Pawn surveyPawn = __instance;
+                        Command_Action survey = new Command_Action
+                        {
+                            action = delegate
+                            {
+                                ClassProgression.JobDriver_WandererSurvey.SelectSite(surveyPawn);
+                            },
+                            Order = 66,
+                            defaultLabel = "TM_WandererSurvey".Translate(),
+                            defaultDesc = "TM_WandererSurveyInfo".Translate(),
+                            icon = TMAbilityIconTheme.GetUiTexture("UI/wanderer", true)
+                        };
+                        gizmoList.Add(survey);
+                    }
+
                     bool canBecomeClassless = false;
                     bool hasBetaState = ClassProgression.ClassIdentity.TryGetState(__instance, out var betaGizmoState);
                     bool canPromoteWanderer = !hasBetaState
-                        || (betaGizmoState.Disciplines.Count == 0 && !ClassProgression.ClassInitiation.HasLegacyClass(__instance))
+                        || (betaGizmoState.Vocation == ClassProgression.Vocation.None && betaGizmoState.Disciplines.Count == 0 && !ClassProgression.ClassInitiation.HasLegacyClass(__instance))
                         || ((betaGizmoState.Vocation & ClassProgression.Vocation.Mage) == 0
                             && (betaGizmoState.Find("rwom.wanderer") != null || ClassProgression.MulticlassSystem.CountOwnedClasses(__instance) < ClassProgression.MulticlassSystem.MaxClassesAllowed));
                     if (ModOptions.Settings.Instance.Wanderer && canPromoteWanderer && __instance.story.traits.HasTrait(TorannMagicDefOf.TM_Gifted) && __instance.ageTracker.AgeBiologicalYears >= 4)
@@ -4612,7 +4629,7 @@ namespace TorannMagic
                     }
 
                     bool canPromoteWayfarer = !hasBetaState
-                        || (betaGizmoState.Disciplines.Count == 0 && !ClassProgression.ClassInitiation.HasLegacyClass(__instance))
+                        || (betaGizmoState.Vocation == ClassProgression.Vocation.None && betaGizmoState.Disciplines.Count == 0 && !ClassProgression.ClassInitiation.HasLegacyClass(__instance))
                         || ((betaGizmoState.Vocation & ClassProgression.Vocation.Warrior) == 0
                             && (betaGizmoState.Find("rwom.wanderer") != null || ClassProgression.MulticlassSystem.CountOwnedClasses(__instance) < ClassProgression.MulticlassSystem.MaxClassesAllowed));
                     if (ModOptions.Settings.Instance.Wayfarer && canPromoteWayfarer && __instance.story.traits.HasTrait(TorannMagicDefOf.PhysicalProdigy) && __instance.ageTracker.AgeBiologicalYears >= 4)
@@ -4667,7 +4684,10 @@ namespace TorannMagic
                             return;
                         }
 
-                        if (!canBecomeClassless)
+                        bool hasActiveClassResource = (compMagic != null && compMagic.IsMagicUser)
+                            || (compMight != null && compMight.IsMightUser)
+                            || itemComp != null;
+                        if (!canBecomeClassless || hasActiveClassResource)
                         {
                             Gizmo_EnergyStatus energyGizmo = new Gizmo_EnergyStatus
                             {

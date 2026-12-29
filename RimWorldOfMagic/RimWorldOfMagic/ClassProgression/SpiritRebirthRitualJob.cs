@@ -29,28 +29,49 @@ namespace TorannMagic.ClassProgression
             {
                 if (Create(creator,circle,corpse) == null) continue;
                 var label = "TM_SpiritBeginRitual".Translate(corpse.InnerPawn.LabelShortCap);
-                if (!SpiritRebirthHealthPlan.TryPrepare(corpse.InnerPawn, out _, out var unsupported))
+                if (!SpiritRebirthHealthPlan.TryInspect(corpse.InnerPawn, out _, out var nonTransferable, out var fatal))
                 {
-                    yield return new FloatMenuOption(unsupported?.def != null
-                        ? "TM_SpiritRitualUnsafeEffect".Translate(label, unsupported.def.LabelCap).ToString() : label.ToString(), null);
+                    yield return new FloatMenuOption(fatal?.def != null
+                        ? "TM_SpiritRitualUnsafeEffect".Translate(label, fatal.def.LabelCap).ToString() : label.ToString(), null);
                     continue;
                 }
                 var original = corpse.InnerPawn;
-                void Order(bool confirmed)
+                var stripDefs = nonTransferable.Select(h => h.def.defName).Distinct().ToList();
+                var stripLabels = nonTransferable
+                    .Select(h => h.LabelCap.NullOrEmpty() ? h.def.LabelCap.ToString() : h.LabelCap.ToString())
+                    .Distinct()
+                    .ToList();
+                void Order(bool confirmedNecromancy, bool confirmedStrip)
                 {
                     if (corpse.InnerPawn != original) return;
                     var job = Create(creator,circle,corpse);
-                    if (job != null && confirmed) SpiritNecromancyRenunciation.Confirm(job, original);
-                    if (job != null && SpiritRebirthHealthPlan.TryPrepare(original,out _,out _) &&
-                        SpiritRebirthStaging.Discover(creator,job,circle,corpse) != null)
+                    if (job == null) return;
+                    if (confirmedNecromancy) SpiritNecromancyRenunciation.Confirm(job, original);
+                    if (confirmedStrip) SpiritRebirthHediffConsent.Confirm(job, original, stripDefs);
+                    else SpiritRebirthHediffConsent.Clear(original);
+                    bool planOk = confirmedStrip
+                        ? SpiritRebirthHealthPlan.TryPrepareConfirmed(original, stripDefs, out _, out _)
+                        : SpiritRebirthHealthPlan.TryPrepare(original, out _, out _);
+                    if (planOk && SpiritRebirthStaging.Discover(creator,job,circle,corpse) != null)
                         creator.jobs.TryTakeOrderedJob(job,JobTag.Misc);
                     else Messages.Message("TM_SpiritRitualUnreachable".Translate(), MessageTypeDefOf.RejectInput, false);
                 }
-                yield return new FloatMenuOption(label, () => {
+                void ConfirmNecromancyThenOrder(bool confirmedStrip)
+                {
                     if (SpiritNecromancyRenunciation.Required(original))
                         Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation(
-                            "TM_SpiritRitualRenounceNecromancy".Translate(original.LabelShortCap), () => Order(true)));
-                    else Order(false);
+                            "TM_SpiritRitualRenounceNecromancy".Translate(original.LabelShortCap), () => Order(true, confirmedStrip)));
+                    else Order(false, confirmedStrip);
+                }
+                yield return new FloatMenuOption(label, () => {
+                    if (stripDefs.Count > 0)
+                    {
+                        string listText = string.Join(", ", stripLabels);
+                        Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation(
+                            "TM_SpiritRitualConfirmStripHediffs".Translate(original.LabelShortCap, listText),
+                            () => ConfirmNecromancyThenOrder(true)));
+                    }
+                    else ConfirmNecromancyThenOrder(false);
                 });
             }
         }

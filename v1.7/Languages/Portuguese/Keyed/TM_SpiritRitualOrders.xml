@@ -8,4 +8,5 @@
   <TM_GrimoireSpiritBodyNote>Tornar-se um Espírito é permanente — o cadáver mortal original é consumido no renascimento e não pode ser restaurado como corpo mortal. Para agir em carne e osso, possui um hospedeiro vivo ou um cadáver fresco intacto (incluindo um clone ou duplicado) através de Possessão Espiritual ou da tua pedra da alma.</TM_GrimoireSpiritBodyNote>
   <TM_GrimoireSpiritStone>Quando o espírito se esgota, a pedra da alma guarda o colono original. Usa a pedra num hospedeiro vivo. O espírito pode sair voluntariamente após {0} nesse corpo. A perda do hospedeiro reinicia a recuperação.</TM_GrimoireSpiritStone>
   <TM_SpiritRitualRenounceNecromancy>{0} renascerá como Espírito e perderá permanentemente a classe de Necromante ou Lich e os seus feitiços. O nível geral, a experiência, os pontos por gastar e as perícias normais serão preservados. Iniciar o ritual?</TM_SpiritRitualRenounceNecromancy>
+  <TM_SpiritRitualConfirmStripHediffs>As seguintes propriedades não serão mantidas pelo Espírito de {0} e serão removidas durante o renascimento:\n\n{1}\n\nContinuar o ritual?</TM_SpiritRitualConfirmStripHediffs>
 </LanguageData>

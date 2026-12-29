@@ -2,7 +2,7 @@
 <LanguageData>
   <TM_ReadCommanderProvisioner>Посвящение: снабженец</TM_ReadCommanderProvisioner>
   <TM_ReadCommanderSignals>Посвящение: ясные сигналы</TM_ReadCommanderSignals>
-  <TM_CommanderSupplyTrial>Поставки под руководством: {0}/12. Отдайте «Рабочую команду» союзнику, который закончит перенос груза до конца приказа.</TM_CommanderSupplyTrial>
+  <TM_CommanderSupplyTrial>Поставки под руководством: {0}/12. Примените «Рабочую команду», пока союзник уже несёт груз, чтобы он завершил доставку в подходящий склад или контейнер до конца приказа.</TM_CommanderSupplyTrial>
   <TM_CommanderEvacTrial>Выведено из опасности союзников: {0}/8, завершено ремонтов под приказом: {1}/16. Используйте «Выдвигаемся» рядом с угрозой или «Рабочую команду» по ремонтнику. «Рабочая команда» должна быть отдана во время ремонта постройки, повреждённой врагом или пожаром, возникшим не по вине колонии.</TM_CommanderEvacTrial>
   <TM_CommanderServiceTrial>Дни службы: {0}/10 или полезные экстренные команды: {1}/10. Завершайте работы под приказом. Уровень воина: {2}/30.</TM_CommanderServiceTrial>
   <TM_CommanderAdvance>Повысить ступень командира</TM_CommanderAdvance>
@@ -12,4 +12,7 @@
   <TM_CommanderOperationUnavailable>Нужны операция Вознесения, 60% выносливости и завершённая перезарядка.</TM_CommanderOperationUnavailable>
   <TM_CommanderDoctrineSupply>Снабженец получает штатную ауру снабжения. Усиление «Рабочей команды» действует только на назначенную работу.</TM_CommanderDoctrineSupply>
   <TM_CommanderDoctrineSignals>Ясные сигналы повышают шанс принятия приказа на 2/4/6/8/10 процентных пунктов, максимум до 95%.</TM_CommanderDoctrineSignals>
+  <TM_CommanderNoTakers>В радиусе и зоне видимости нет подходящих союзников, принявших «{0}».</TM_CommanderNoTakers>
+  <TM_CommanderSupplyCredited>Согласованная доставка засчитана ({0}/12).</TM_CommanderSupplyCredited>
+  <TM_CommanderHaulNotCredited>Доставка «Рабочей команды» не засчитана: груз должен быть доставлен на клетку склада или в контейнер, принимающий предмет, до истечения приказа.</TM_CommanderHaulNotCredited>
 </LanguageData>

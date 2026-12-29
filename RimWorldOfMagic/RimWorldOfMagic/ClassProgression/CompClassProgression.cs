@@ -295,6 +295,8 @@ namespace TorannMagic.ClassProgression
         }
 
         internal int NecromancyConsentJob = -1;
+        internal int StrippedHediffsConsentJob = -1;
+        internal List<string> StrippedHediffsConsentDefs;
         internal string SelectedAuraClassId;
 
         public override void PostExposeData()
@@ -309,6 +311,10 @@ namespace TorannMagic.ClassProgression
                 Scribe_Deep.Look(ref Infinite, "TM_infiniteProgression");
             Scribe_Deep.Look(ref EditorCredit, "TM_editorClassExperience");
             Scribe_Values.Look(ref NecromancyConsentJob, "TM_necromancyConsentJob", -1);
+            if (Scribe.mode != LoadSaveMode.Saving || StrippedHediffsConsentJob >= 0)
+                Scribe_Values.Look(ref StrippedHediffsConsentJob, "TM_strippedHediffsConsentJob", -1);
+            if (Scribe.mode != LoadSaveMode.Saving || (StrippedHediffsConsentDefs != null && StrippedHediffsConsentDefs.Count > 0))
+                Scribe_Collections.Look(ref StrippedHediffsConsentDefs, "TM_strippedHediffsConsentDefs", LookMode.Value);
             if (Scribe.mode != LoadSaveMode.Saving || Circle != null) Scribe_Deep.Look(ref Circle,"TM_gladiatorCircle");
             if (Scribe.mode != LoadSaveMode.Saving || Ward != null) Scribe_Deep.Look(ref Ward,"TM_gladiatorWard");
             if (Scribe.mode != LoadSaveMode.Saving || Cover != null) Scribe_Deep.Look(ref Cover, "TM_gladiatorCover");

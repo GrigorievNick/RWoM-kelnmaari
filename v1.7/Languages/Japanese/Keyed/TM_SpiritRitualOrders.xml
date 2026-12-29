@@ -8,4 +8,5 @@
   <TM_GrimoireSpiritBodyNote>スピリットへの転生は不可逆です。元の定命の遺体は転生時に消費されるため、元の生身の肉体に戻ることはできません。肉体を得て活動するには、「スピリット憑依」またはソウルストーンを使って生きた宿主や無傷の新鮮な遺体（クローンや複製体を含む）に憑依してください。</TM_GrimoireSpiritBodyNote>
   <TM_GrimoireSpiritStone>スピリットが力尽きると、ソウルストーンに元のポーンの魂が収められます。生きた宿主に対してソウルストーンを使用してください。その肉体で{0}過ごすと自発的な離脱が可能になります（宿主を失うと回復期間はリセットされます）。</TM_GrimoireSpiritStone>
   <TM_SpiritRitualRenounceNecromancy>{0}はスピリットとして蘇りますが、ネクロマンサーまたはリッチのクラスと呪文を永久に放棄することになります。総合レベル、経験値、未使用ポイント、および一般スキルは維持されます。儀式を続行しますか？</TM_SpiritRitualRenounceNecromancy>
+  <TM_SpiritRitualConfirmStripHediffs>次の状態は{0}の霊体には引き継がれず、転生時に削除されます：\n\n{1}\n\n儀式を続行しますか？</TM_SpiritRitualConfirmStripHediffs>
 </LanguageData>

@@ -77,6 +77,16 @@ namespace TorannMagic.ClassProgression
                     if(!crew)return;
                     effect.Credited=true;
                     CommanderMartialPath.WorkDone(effect.Source,effect.Serial,true,false,false);
+                    var path=CommanderMartialPath.Path(effect.Source);
+                    if(path?.Stage==InitiationStage.Foundation && effect.Source?.Faction?.IsPlayer==true && Current.ProgramState==ProgramState.Playing && LanguageDatabase.activeLanguage!=null)
+                        Messages.Message("TM_CommanderSupplyCredited".Translate(CommanderMartialPath.Existing(path)?.Supplies.Count??0),
+                            effect.Source,MessageTypeDefOf.PositiveEvent,false);
+                }
+                else if(crew && effect.Source?.Faction?.IsPlayer==true && Current.ProgramState==ProgramState.Playing && LanguageDatabase.activeLanguage!=null &&
+                    CommanderMartialPath.Path(effect.Source)?.Stage==InitiationStage.Foundation)
+                {
+                    Messages.Message("TM_CommanderHaulNotCredited".Translate(),
+                        effect.Source,MessageTypeDefOf.RejectInput,false);
                 }
             };
         }

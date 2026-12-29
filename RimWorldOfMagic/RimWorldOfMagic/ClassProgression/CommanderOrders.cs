@@ -191,7 +191,13 @@ namespace TorannMagic.ClassProgression
             {
                 if(order!=CommanderOrder.Crew && !Accept(commander,ally)) continue;
                 var effect=(CommanderOrderEffect)HediffMaker.MakeHediff(def,ally);
-                effect.Commander=commander; effect.Order=order; effect.Serial=serial; effect.Center=center; effect.Start=effect.LastCell=ally.Position;
+                int assignmentSerial=serial;
+                if(order==CommanderOrder.Crew && accepted>0)
+                {
+                    assignmentSerial=System.Math.Max(serial,data.Serial)+1;
+                    data.Serial=assignmentSerial;
+                }
+                effect.Commander=commander; effect.Order=order; effect.Serial=assignmentSerial; effect.Center=center; effect.Start=effect.LastCell=ally.Position;
                 effect.DisciplineOwner=source;
                 effect.JobId=ally.CurJob?.loadID??-1;
                 effect.InitialHP=ally.CurJob?.targetA.Thing?.HitPoints??0;

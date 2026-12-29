@@ -12,6 +12,7 @@ namespace TorannMagic.ClassProgression
         private readonly Pawn pawn;
         private readonly Hediff[] original;
         private readonly Hediff[] physical;
+        private readonly HashSet<string> confirmedStripDefs;
         private bool attempted;
 
         private static readonly HashSet<string> PhysicalDefs = new HashSet<string> {
@@ -34,8 +35,8 @@ namespace TorannMagic.ClassProgression
             "CochlearImplant", "PowerClaw", "Joywire", "Painstopper"
         };
 
-        private SpiritRebirthHealthPlan(Pawn pawn, Hediff[] original, Hediff[] physical)
-        { this.pawn = pawn; this.original = original; this.physical = physical; }
+        private SpiritRebirthHealthPlan(Pawn pawn, Hediff[] original, Hediff[] physical, HashSet<string> confirmedStripDefs = null)
+        { this.pawn = pawn; this.original = original; this.physical = physical; this.confirmedStripDefs = confirmedStripDefs; }
 
         private static bool CanPrepareBody(Pawn pawn) => pawn?.Dead == true && !pawn.Discarded &&
             (!pawn.Destroyed || pawn.ParentHolder is Corpse corpse && !corpse.Destroyed && corpse.InnerPawn == pawn);
@@ -44,23 +45,88 @@ namespace TorannMagic.ClassProgression
         {
             plan = null;
             unsupported = null;
+            if (!TryInspect(pawn, out var strictPlan, out var nonTransferable, out var fatal))
+            {
+                unsupported = fatal;
+                return false;
+            }
+            if (nonTransferable.Count > 0)
+            {
+                unsupported = nonTransferable[0];
+                return false;
+            }
+            plan = strictPlan;
+            return true;
+        }
+
+        private static bool IsValidClassDisciplineMarker(Hediff effect)
+            => effect.GetType() == typeof(Hediff_ClassDiscipline)
+                && ReferenceEquals(effect.def, DefDatabase<HediffDef>.GetNamedSilentFail("TM_ClassDiscipline"))
+                && effect.def.hediffClass == typeof(Hediff_ClassDiscipline)
+                && (effect.def.stages == null || effect.def.stages.Count == 0)
+                && !effect.def.forceRemoveOnResurrection
+                && effect.def.lethalSeverity <= 0f;
+
+        internal static bool TryInspect(Pawn pawn, out SpiritRebirthHealthPlan strictPlan, out List<Hediff> nonTransferable, out Hediff fatal)
+        {
+            strictPlan = null;
+            nonTransferable = new List<Hediff>();
+            fatal = null;
             if (!CanPrepareBody(pawn) || pawn.health?.hediffSet?.hediffs == null) return false;
             var snapshot = pawn.health.hediffSet.hediffs.ToArray();
             var removals = new List<Hediff>();
             foreach (var effect in snapshot)
             {
-                if (effect == null || effect.pawn != pawn || effect.def == null) { unsupported = effect; return false; }
+                if (effect == null || effect.pawn != pawn || effect.def == null) { fatal = effect; return false; }
                 if (IsClassResourceMarker(effect)) continue;
-                if (effect.GetType() == typeof(Hediff_ClassDiscipline)
-                    && ReferenceEquals(effect.def, DefDatabase<HediffDef>.GetNamedSilentFail("TM_ClassDiscipline"))
-                    && effect.def.hediffClass == typeof(Hediff_ClassDiscipline)
-                    && (effect.def.stages == null || effect.def.stages.Count == 0)
-                    && !effect.def.forceRemoveOnResurrection
-                    && effect.def.lethalSeverity <= 0f) continue;
-                if (!IsKnownPhysical(effect)) { unsupported = effect; return false; }
-                removals.Add(effect);
+                if (effect.GetType() == typeof(Hediff_ClassDiscipline))
+                {
+                    if (!IsValidClassDisciplineMarker(effect)) { fatal = effect; return false; }
+                    continue;
+                }
+                if (IsKnownPhysical(effect))
+                {
+                    removals.Add(effect);
+                    continue;
+                }
+                nonTransferable.Add(effect);
             }
-            plan = new SpiritRebirthHealthPlan(pawn, snapshot, removals.ToArray());
+            if (nonTransferable.Count == 0)
+                strictPlan = new SpiritRebirthHealthPlan(pawn, snapshot, removals.ToArray());
+            return true;
+        }
+
+        internal static bool TryPrepareConfirmed(Pawn pawn, IReadOnlyCollection<string> confirmedDefs, out SpiritRebirthHealthPlan plan, out List<Hediff> unconfirmed)
+        {
+            plan = null;
+            unconfirmed = new List<Hediff>();
+            if (!CanPrepareBody(pawn) || pawn.health?.hediffSet?.hediffs == null) return false;
+            var snapshot = pawn.health.hediffSet.hediffs.ToArray();
+            var removals = new List<Hediff>();
+            foreach (var effect in snapshot)
+            {
+                if (effect == null || effect.pawn != pawn || effect.def == null) { unconfirmed.Add(effect); return false; }
+                if (IsClassResourceMarker(effect)) continue;
+                if (effect.GetType() == typeof(Hediff_ClassDiscipline))
+                {
+                    if (!IsValidClassDisciplineMarker(effect)) { unconfirmed.Add(effect); return false; }
+                    continue;
+                }
+                if (IsKnownPhysical(effect))
+                {
+                    removals.Add(effect);
+                    continue;
+                }
+                if (confirmedDefs != null && confirmedDefs.Contains(effect.def.defName))
+                {
+                    removals.Add(effect);
+                    continue;
+                }
+                unconfirmed.Add(effect);
+            }
+            if (unconfirmed.Count > 0) return false;
+            var allowed = confirmedDefs == null ? null : new HashSet<string>(confirmedDefs, StringComparer.Ordinal);
+            plan = new SpiritRebirthHealthPlan(pawn, snapshot, removals.ToArray(), allowed);
             return true;
         }
 
@@ -139,6 +205,16 @@ namespace TorannMagic.ClassProgression
                     && effect.Part == null && effect.def.lethalSeverity <= 0f
                     && (effect.def.comps == null || effect.def.comps.Count == 0)
                     && (((HediffWithComps)effect).comps == null || ((HediffWithComps)effect).comps.Count == 0);
+            // RWOM-Race-Support racial affinity readout is a recomputed informational hediff with no identity or links;
+            // RaceSupportHediffUtility.SyncPawn re-attaches it when the reborn spirit spawns.
+            if (effect.def.defName == "TM_RS_RacialBonus")
+                return effect.GetType().FullName == "TorannMagic.RaceSupport.Hediff_RacialBonus"
+                    && effect.def.hediffClass == effect.GetType()
+                    && ReferenceEquals(DefDatabase<HediffDef>.GetNamedSilentFail(effect.def.defName), effect.def)
+                    && effect.Part == null && effect.def.lethalSeverity <= 0f
+                    && !effect.def.forceRemoveOnResurrection
+                    && (effect.def.comps == null || effect.def.comps.Count == 0)
+                    && (!(effect is HediffWithComps raceHwc) || raceHwc.comps == null || raceHwc.comps.Count == 0);
             var type = effect.GetType();
             bool structural = type == typeof(Hediff_Injury) || type == typeof(Hediff_MissingPart)
                 || ((type == typeof(Hediff_AddedPart) || type == typeof(Hediff_Implant))
@@ -158,7 +234,7 @@ namespace TorannMagic.ClassProgression
         {
             if (attempted || !CanPrepareBody(pawn) || pawn.health?.hediffSet?.hediffs == null
                 || !pawn.health.hediffSet.hediffs.SequenceEqual(original)
-                || physical.Any(h => h.pawn != pawn || !IsKnownPhysical(h))) return false;
+                || physical.Any(h => h.pawn != pawn || (!IsKnownPhysical(h) && !(confirmedStripDefs != null && h.def != null && confirmedStripDefs.Contains(h.def.defName))))) return false;
             attempted = true;
             foreach (var effect in physical)
             {
@@ -172,6 +248,44 @@ namespace TorannMagic.ClassProgression
             }
             return original.Except(physical).All(h => pawn.health.hediffSet.hediffs.Contains(h))
                 && physical.All(h => !pawn.health.hediffSet.hediffs.Contains(h));
+        }
+    }
+
+    internal static class SpiritRebirthHediffConsent
+    {
+        internal static void Confirm(Verse.AI.Job job, Pawn pawn, IEnumerable<string> defNames)
+        {
+            var comp = ClassIdentity.Component(pawn);
+            if (comp == null || job == null || job.loadID < 0 || job.targetB.Thing is not Corpse corpse || corpse.InnerPawn != pawn)
+                return;
+            var list = defNames?.Where(n => !string.IsNullOrEmpty(n)).Distinct().ToList() ?? new List<string>();
+            if (list.Count == 0)
+            {
+                Clear(pawn);
+                return;
+            }
+            comp.StrippedHediffsConsentJob = job.loadID;
+            comp.StrippedHediffsConsentDefs = list;
+        }
+
+        internal static bool Allowed(Verse.AI.Job job, Pawn pawn, out IReadOnlyCollection<string> confirmedDefs)
+        {
+            confirmedDefs = null;
+            var comp = ClassIdentity.Component(pawn);
+            if (comp == null || job == null || job.loadID < 0
+                || comp.StrippedHediffsConsentJob != job.loadID
+                || comp.StrippedHediffsConsentDefs == null || comp.StrippedHediffsConsentDefs.Count == 0)
+                return false;
+            confirmedDefs = comp.StrippedHediffsConsentDefs;
+            return true;
+        }
+
+        internal static void Clear(Pawn pawn)
+        {
+            var comp = ClassIdentity.Component(pawn);
+            if (comp == null) return;
+            comp.StrippedHediffsConsentJob = -1;
+            comp.StrippedHediffsConsentDefs = null;
         }
     }
 }

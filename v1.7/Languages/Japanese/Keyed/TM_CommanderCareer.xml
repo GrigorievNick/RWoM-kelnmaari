@@ -2,7 +2,7 @@
 <LanguageData>
   <TM_ReadCommanderProvisioner>任官専攻: 兵站担当官</TM_ReadCommanderProvisioner>
   <TM_ReadCommanderSignals>任官専攻: 明瞭な号令</TM_ReadCommanderSignals>
-  <TM_CommanderSupplyTrial>連携運搬 {0}/12。「作業班指揮」を味方に付与し、命令の効果時間中に実際の運搬作業を完了させてください。</TM_CommanderSupplyTrial>
+  <TM_CommanderSupplyTrial>連携運搬：{0}/12。味方が運搬作業中に「作業班」を使用し、命令が切れる前に受け入れ可能な備蓄ゾーンまたはコンテナへ運ばせてください。</TM_CommanderSupplyTrial>
   <TM_CommanderEvacTrial>危機から退避させた異なる味方 {0}/8、または担当させた修理完了 {1}/16。敵の近くで「移動命令」を発令するか、損傷した建造物を修理中の味方に「作業班指揮」を使用してください（敵の攻撃または制御不能な火災で損傷したコロニー建造物の修理中に付与する必要があります）。</TM_CommanderEvacTrial>
   <TM_CommanderServiceTrial>勤務日数 {0}/10、または緊急作業指示の完遂 {1}/10。実際の作業班任務を完了してください。戦士レベル {2}/30。</TM_CommanderServiceTrial>
   <TM_CommanderAdvance>指揮課程を進める</TM_CommanderAdvance>
@@ -12,4 +12,7 @@
   <TM_CommanderOperationUnavailable>昇華指揮作戦の習得、使用可能なスタミナ60%、およびクールダウン完了が必要です。</TM_CommanderOperationUnavailable>
   <TM_CommanderDoctrineSupply>「兵站担当官」は本来の支援オーラを供給します。「作業班指揮」のボーナスは割り当てられた作業にのみ適用されます。</TM_CommanderDoctrineSupply>
   <TM_CommanderDoctrineSignals>「明瞭な号令」は命令受諾率を2/4/6/8/10%ポイント上昇させます（上限95%）。</TM_CommanderDoctrineSignals>
+  <TM_CommanderNoTakers>射程と視線内に「{0}」を受け入れ可能な味方がいません。</TM_CommanderNoTakers>
+  <TM_CommanderSupplyCredited>連携運搬がカウントされました（{0}/12）。</TM_CommanderSupplyCredited>
+  <TM_CommanderHaulNotCredited>「作業班」の運搬はカウントされませんでした：命令が切れる前にそのアイテムを受け入れる備蓄マスまたはコンテナへ運び終える必要があります。</TM_CommanderHaulNotCredited>
 </LanguageData>

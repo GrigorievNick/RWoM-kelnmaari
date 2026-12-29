@@ -94,4 +94,80 @@ namespace TorannMagic
             return stringBuilder.ToString();
         }
     }
+
+    [HarmonyLib.HarmonyPatch(typeof(BookUtility), nameof(BookUtility.TryGetRandomBookToRead))]
+    internal static class Patch_BookUtility_TryGetRandomBookToRead
+    {
+        private static bool IsRWoMClassBook(Book book)
+        {
+            if (book?.def == null) return false;
+            if (book.def.defName == "TM_Grimoire" || book.def.defName == "TM_CombatManual") return true;
+            var doers = book.BookComp?.Doers;
+            if (doers == null) return false;
+            foreach (var doer in doers)
+            {
+                if (doer is ReadingOutcomeDoerGainMagicExp || doer is ReadingOutcomeDoerGainMightExp)
+                    return true;
+            }
+            return false;
+        }
+
+        private static bool IsAutoReadable(Thing thing, Pawn pawn)
+        {
+            if (thing is not Book book || pawn?.reading?.CurrentPolicy == null) return false;
+            if (thing.IsForbiddenHeld(pawn)) return false;
+            if (!pawn.reading.CurrentPolicy.defFilter.Allows(thing)) return false;
+            if (!pawn.reading.CurrentPolicy.effectFilter.Allows(thing)) return false;
+            if (!Verse.AI.ReservationUtility.CanReserveAndReach(pawn, thing, Verse.AI.PathEndMode.Touch, Danger.None)) return false;
+            if (thing.Fogged() || !thing.IsPoliticallyProper(pawn) || thing.VacuumConcernTo(pawn)) return false;
+            // Prevent JobGiver_Learn / autonomous reading loops when a book fails CanReadBook
+            // (JobDriver_Reading immediately aborts on CanReadBook == false -> started 10 jobs in one tick),
+            // and never auto-pick RWoM class books for pawns who cannot benefit from them.
+            if (!BookUtility.CanReadBook(book, pawn, out _)) return false;
+            if (IsRWoMClassBook(book) && !book.ProvidesOutcome(pawn)) return false;
+            return true;
+        }
+
+        public static bool Prefix(Pawn pawn, out Book book, ref bool __result)
+        {
+            book = null;
+            if (pawn?.Map?.listerThings == null)
+            {
+                __result = false;
+                return false;
+            }
+            var candidates = new List<Book>();
+            var outcomeCandidates = new List<Book>();
+            var looseBooks = pawn.Map.listerThings.ThingsInGroup(ThingRequestGroup.Book);
+            for (int i = 0; i < looseBooks.Count; i++)
+            {
+                if (IsAutoReadable(looseBooks[i], pawn))
+                    candidates.Add((Book)looseBooks[i]);
+            }
+            var bookcases = pawn.Map.listerThings.GetThingsOfType<Building_Bookcase>();
+            foreach (var shelf in bookcases)
+            {
+                var held = shelf?.HeldBooks;
+                if (held == null) continue;
+                for (int i = 0; i < held.Count; i++)
+                {
+                    if (IsAutoReadable(held[i], pawn))
+                        candidates.Add(held[i]);
+                }
+            }
+            if (candidates.Count == 0)
+            {
+                __result = false;
+                return false;
+            }
+            for (int i = 0; i < candidates.Count; i++)
+            {
+                if (candidates[i].ProvidesOutcome(pawn))
+                    outcomeCandidates.Add(candidates[i]);
+            }
+            book = (outcomeCandidates.Count > 0 ? outcomeCandidates : candidates).RandomElement();
+            __result = true;
+            return false;
+        }
+    }
 }

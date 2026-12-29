@@ -8,4 +8,5 @@
   <TM_GrimoireSpiritBodyNote>Convertirse en espíritu es permanente: el cadáver mortal original se consume durante el renacimiento y no puede restaurarse como cuerpo mortal. Para caminar en carne y hueso, posee a un huésped vivo o un cadáver fresco intacto (incluido un clon o duplicado) mediante Posesión espiritual o tu piedra del alma.</TM_GrimoireSpiritBodyNote>
   <TM_GrimoireSpiritStone>Cuando el espíritu se agota, su piedra del alma conserva al colono original. Usa la piedra en un huésped vivo. El espíritu podrá salir voluntariamente tras pasar {0} en ese cuerpo. Perder al huésped reinicia la recuperación.</TM_GrimoireSpiritStone>
   <TM_SpiritRitualRenounceNecromancy>{0} renacerá como espíritu y renunciará para siempre a la clase de nigromante o liche y a sus hechizos. Conservará su nivel general, experiencia, puntos disponibles y habilidades normales. ¿Iniciar el ritual?</TM_SpiritRitualRenounceNecromancy>
+  <TM_SpiritRitualConfirmStripHediffs>Las siguientes propiedades no se conservarán en el Espíritu de {0} y se eliminarán durante el renacimiento:\n\n{1}\n\n¿Continuar con el ritual?</TM_SpiritRitualConfirmStripHediffs>
 </LanguageData>

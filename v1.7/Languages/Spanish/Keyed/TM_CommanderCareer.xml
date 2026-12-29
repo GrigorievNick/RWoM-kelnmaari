@@ -2,7 +2,7 @@
 <LanguageData>
   <TM_ReadCommanderProvisioner>Iniciación: intendencia</TM_ReadCommanderProvisioner>
   <TM_ReadCommanderSignals>Iniciación: señales claras</TM_ReadCommanderSignals>
-  <TM_CommanderSupplyTrial>Entregas coordinadas: {0}/12. Ordena a un aliado que termine un transporte antes de que expire la orden.</TM_CommanderSupplyTrial>
+  <TM_CommanderSupplyTrial>Entregas coordinadas {0}/12. Usa Equipo de trabajo mientras un aliado ya esté acarreando para que deposite la carga en un almacén o contenedor válido antes de que expire la orden.</TM_CommanderSupplyTrial>
   <TM_CommanderEvacTrial>Aliados retirados del peligro: {0}/8, o reparaciones coordinadas: {1}/16. Asigna la cuadrilla mientras se repara un edificio dañado por un enemigo o un incendio no iniciado por la colonia.</TM_CommanderEvacTrial>
   <TM_CommanderServiceTrial>Días de servicio: {0}/10 u órdenes de emergencia útiles: {1}/10. Nivel de guerrero: {2}/30.</TM_CommanderServiceTrial>
   <TM_CommanderAdvance>Ascender de grado</TM_CommanderAdvance>
@@ -12,4 +12,7 @@
   <TM_CommanderOperationUnavailable>Requiere la operación, 60% de aguante y la recarga completa.</TM_CommanderOperationUnavailable>
   <TM_CommanderDoctrineSupply>Intendencia concede el aura de suministros original. La cuadrilla solo acelera el trabajo asignado.</TM_CommanderDoctrineSupply>
   <TM_CommanderDoctrineSignals>Señales claras aumenta la aceptación de órdenes en 2/4/6/8/10 puntos porcentuales, hasta el 95%.</TM_CommanderDoctrineSignals>
+  <TM_CommanderNoTakers>Ningún aliado elegible aceptó {0} dentro del alcance y línea de visión.</TM_CommanderNoTakers>
+  <TM_CommanderSupplyCredited>Entrega coordinada contabilizada ({0}/12).</TM_CommanderSupplyCredited>
+  <TM_CommanderHaulNotCredited>El acarreo de Equipo de trabajo no contó: la entrega debe completarse en una celda de almacén o contenedor que acepte el objeto antes de que expire la orden.</TM_CommanderHaulNotCredited>
 </LanguageData>

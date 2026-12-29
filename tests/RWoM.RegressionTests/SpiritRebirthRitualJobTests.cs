@@ -38,9 +38,20 @@ internal static class SpiritRebirthRitualJobTests
                 Check.Equal(true,c.Original.Dead,"opening menu does not revive the original");
                 var bond=new Hediff_PsychicBond{def=new HediffDef{defName="PsychicBond",label="psychic bond"},pawn=c.Original,target=c.Creator};
                 c.Original.health.hediffSet.hediffs.Add(bond);
-                var refused=c.Circle.GetFloatMenuOptions(c.Creator).Single(x=>x.Label.Contains(c.Original.LabelShort) && x.Label.Contains("300"));
-                Check.Equal(true,refused.Disabled && refused.Label.Contains("psychic bond",StringComparison.OrdinalIgnoreCase),"unsupported link explained before hauling or ritual work");
+                var stripOption=c.Circle.GetFloatMenuOptions(c.Creator).Single(x=>x.Label.Contains(c.Original.LabelShort) && x.Label.Contains("300"));
+                Check.Equal(false,stripOption.Disabled,"non-transferable hediff offers confirmation dialog instead of hard dead-end");
                 Check.Equal(350,c.Magicyte.stackCount+c.Silver.stackCount,"viewing menu spends nothing");
+                object?[] inspect = [c.Original, null, null, null];
+                Check.Equal(true, (bool)Production("SpiritRebirthHealthPlan").GetMethod("TryInspect", BindingFlags.Static | BindingFlags.NonPublic)!.Invoke(null, inspect)!, "psychic bond is non-fatal (confirmable strip)");
+                Check.Equal(true, ((List<Hediff>)inspect[2]!).Any(h => h.def.defName == "PsychicBond"), "psychic bond listed for confirmation dialog");
+                Check.Equal(true, c.Original.Dead && c.Magicyte.stackCount+c.Silver.stackCount == 350, "opening/inspecting spends nothing and does not revive");
+                // Fatal corrupted class marker still produces a disabled float menu option.
+                c.Original.health.hediffSet.hediffs.Remove(bond);
+                var brokenDef = new HediffDef { defName = "TM_ClassDiscipline", label = "broken discipline", hediffClass = typeof(Hediff_ClassDiscipline), forceRemoveOnResurrection = true };
+                var broken = new Hediff_ClassDiscipline { def = brokenDef, pawn = c.Original, profileId = "rwom.necromancer" };
+                c.Original.health.hediffSet.hediffs.Add(broken);
+                var refused = c.Circle.GetFloatMenuOptions(c.Creator).Single(x => x.Label.Contains(c.Original.LabelShort) && x.Label.Contains("300"));
+                Check.Equal(true, refused.Disabled && refused.Label.Contains("broken discipline", StringComparison.OrdinalIgnoreCase), "fatal corrupted class marker stays disabled and explained");
             }
             finally {harmonyType.GetMethod("UnpatchAll")!.Invoke(harmony,[id]);}
         }));

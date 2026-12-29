@@ -2,7 +2,7 @@
 <LanguageData>
   <TM_ReadCommanderProvisioner>就职：军需官</TM_ReadCommanderProvisioner>
   <TM_ReadCommanderSignals>就职：清晰号令</TM_ReadCommanderSignals>
-  <TM_CommanderSupplyTrial>已协调物资运输 {0}/12。向盟友发布工作命令，让其在命令结束前完成搬运。</TM_CommanderSupplyTrial>
+  <TM_CommanderSupplyTrial>协同搬运：{0}/12。在盟友正在执行搬运任务时施放「工作小队」，让其在指令结束前将物品送入可接收的储存区或容器。</TM_CommanderSupplyTrial>
   <TM_CommanderEvacTrial>从危险中撤出的不同盟友 {0}/8，或已完成的指挥维修 {1}/16。 盟友维修遭敌袭或非殖民者引发的火灾破坏的建筑时，下达工作队命令。</TM_CommanderEvacTrial>
   <TM_CommanderServiceTrial>服役天数 {0}/10，或有效紧急命令 {1}/10。战士等级 {2}/30。</TM_CommanderServiceTrial>
   <TM_CommanderAdvance>晋升指挥等级</TM_CommanderAdvance>
@@ -12,4 +12,7 @@
   <TM_CommanderOperationUnavailable>需要飞升行动、60%耐力且冷却完毕。</TM_CommanderOperationUnavailable>
   <TM_CommanderDoctrineSupply>军需官获得原版补给光环。工作队仅加快当前指派的工作。</TM_CommanderDoctrineSupply>
   <TM_CommanderDoctrineSignals>清晰号令提高2/4/6/8/10个百分点的命令接受率，最高95%。</TM_CommanderDoctrineSignals>
+  <TM_CommanderNoTakers>范围和视线内没有符合条件且接受「{0}」的盟友。</TM_CommanderNoTakers>
+  <TM_CommanderSupplyCredited>已计入一次协同搬运（{0}/12）。</TM_CommanderSupplyCredited>
+  <TM_CommanderHaulNotCredited>「工作小队」搬运未计入：必须在指令过期前将物品送入允许接收该物品的储存格或容器。</TM_CommanderHaulNotCredited>
 </LanguageData>

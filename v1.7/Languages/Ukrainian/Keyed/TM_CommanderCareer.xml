@@ -2,7 +2,7 @@
 <LanguageData>
   <TM_ReadCommanderProvisioner>Посвята: постачальник</TM_ReadCommanderProvisioner>
   <TM_ReadCommanderSignals>Посвята: чіткі сигнали</TM_ReadCommanderSignals>
-  <TM_CommanderSupplyTrial>Доставки під керівництвом: {0}/12. Дайте «Робочу команду» союзнику, який завершить перенесення до закінчення наказу.</TM_CommanderSupplyTrial>
+  <TM_CommanderSupplyTrial>Поставки під керівництвом: {0}/12. Застосуйте «Робочу команду», поки союзник уже несе вантаж, щоб він завершив доставку у відповідний склад або контейнер до кінця наказу.</TM_CommanderSupplyTrial>
   <TM_CommanderEvacTrial>Виведено союзників із небезпеки: {0}/8 або завершено ремонтів під наказом: {1}/16. Робочу команду слід дати під час ремонту споруди, пошкодженої ворогом або пожежею не з вини колонії.</TM_CommanderEvacTrial>
   <TM_CommanderServiceTrial>Дні служби: {0}/10 або екстрені роботи: {1}/10. Рівень воїна: {2}/30.</TM_CommanderServiceTrial>
   <TM_CommanderAdvance>Підвищити ступінь командира</TM_CommanderAdvance>
@@ -12,4 +12,7 @@
   <TM_CommanderOperationUnavailable>Потрібна операція Вознесіння, 60% витривалості й завершена перезарядка.</TM_CommanderOperationUnavailable>
   <TM_CommanderDoctrineSupply>Постачальник отримує звичайну ауру постачання. Робоча команда посилює лише призначену роботу.</TM_CommanderDoctrineSupply>
   <TM_CommanderDoctrineSignals>Чіткі сигнали підвищують імовірність прийняття наказу на 2/4/6/8/10 відсоткових пунктів, максимум до 95%.</TM_CommanderDoctrineSignals>
+  <TM_CommanderNoTakers>У радіусі та полі зору немає відповідних союзників, які прийняли «{0}».</TM_CommanderNoTakers>
+  <TM_CommanderSupplyCredited>Узгоджену доставку зараховано ({0}/12).</TM_CommanderSupplyCredited>
+  <TM_CommanderHaulNotCredited>Доставку «Робочої команди» не зараховано: вантаж має бути доставлений у клітинку складу або контейнер, що приймає предмет, до завершення наказу.</TM_CommanderHaulNotCredited>
 </LanguageData>
