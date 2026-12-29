@@ -64,6 +64,11 @@ namespace TorannMagic.Golems
             if (BoneGolem.Is(pawn) && BoneGolem.UpgradeLevel(pawn, pawn.TryGetComp<CompBoneGolem>()?.Props.skullUpgrade) > 0)
                 return true;
 
+            if (pawn.RaceProps?.body?.defName == "TM_CrabBody" &&
+                (SphereUtil.UpgradeLevel(pawn, "TM_Crab_JointRunes") > 0 ||
+                 SphereUtil.UpgradeLevel(pawn, "TM_Crab_WingRunes") > 0))
+                return true;
+
             var hediffs = pawn.health.hediffSet?.hediffs;
             if (hediffs == null || hediffs.Count == 0)
                 return false;

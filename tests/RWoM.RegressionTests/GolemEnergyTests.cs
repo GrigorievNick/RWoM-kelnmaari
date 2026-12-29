@@ -27,6 +27,7 @@ internal static class GolemEnergyTests
         foreach (TestCase test in GolemRechargeWakeTests.Cases()) yield return test;
         yield return new("GolemRuneVisuals.OnlyGlowsWhileARuneRemains", CarvedRuneGlow);
         yield return new("GolemRuneVisuals.CarvedBoneSkullGlows", CarvedBoneSkullGlow);
+        yield return new("GolemRuneVisuals.CrabGlowsWithEitherRuneUpgrade", CrabRuneGlow);
     }
 
     private static void CarvedBoneSkullGlow(RuntimeFixture _)
@@ -94,6 +95,31 @@ internal static class GolemEnergyTests
             defs.Remove(first.def);
             defs.Remove(second.def);
         }
+    }
+
+    private static void CrabRuneGlow(RuntimeFixture _)
+    {
+        var hasRunes = typeof(TMPawnGolem).Assembly.GetType("TorannMagic.Golems.GolemRuneVisuals")!
+            .GetMethod("HasCarvedRunes", BindingFlags.Static | BindingFlags.NonPublic)!
+            .CreateDelegate<Func<Pawn, bool>>();
+        var crab = (TMPawnGolem)RuntimeHelpers.GetUninitializedObject(typeof(TMPawnGolem));
+        crab.def = (ThingDef)RuntimeHelpers.GetUninitializedObject(typeof(ThingDef));
+        crab.def.race = new RaceProperties { body = new BodyDef { defName = "TM_CrabBody" } };
+        crab.health = new Pawn_HealthTracker(crab);
+        var comp = new CompGolem { parent = crab, Golem = new TM_Golem() };
+        FleshStatTests.Set(crab, "comps", new List<ThingComp> { comp });
+        var joint = new TM_GolemUpgrade(new TM_GolemUpgradeDef { defName = "TM_Crab_JointRunes" });
+        var wing = new TM_GolemUpgrade(new TM_GolemUpgradeDef { defName = "TM_Crab_WingRunes" });
+        comp.Upgrades.AddRange([joint, wing]);
+
+        Check.Equal(false, hasRunes(crab), "uninstalled crab runes are not visible");
+        joint.currentLevel = 1;
+        Check.Equal(true, hasRunes(crab), "joint runes alone switch on the overlay");
+        joint.currentLevel = 0;
+        wing.currentLevel = 1;
+        Check.Equal(true, hasRunes(crab), "wing runes alone switch on the overlay without a hediff");
+        wing.currentLevel = 0;
+        Check.Equal(false, hasRunes(crab), "the overlay turns off when neither upgrade remains");
     }
 
     // --- workshop #44: an out-of-energy golem must walk home, never collapse on
