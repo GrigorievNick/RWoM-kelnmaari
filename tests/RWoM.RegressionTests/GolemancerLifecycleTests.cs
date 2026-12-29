@@ -94,6 +94,20 @@ internal static class GolemancerLifecycleTests
                     Check.Equal(true, files.Contains($"Golems/{graphics}_{facing}.png"), $"mecha overlay art {graphics}_{facing}");
             }
         });
+        yield return new("GolemRuneVisuals.CrabCarapaceUpgradesHaveOverlayArt", r =>
+        {
+            var upgrades = System.Xml.Linq.XDocument.Load(Path.Combine(r.Repository, "v1.7", "Defs", "GolemsExtended", "TM_CrabHauler.xml"));
+            var textures = Path.Combine(r.Repository, "v1.7", "Textures");
+            foreach (var part in new[] { "Carrier", "ManaWell" })
+            {
+                var def = upgrades.Root!.Elements("TorannMagic.TMDefs.TM_GolemUpgradeDef").Single(e => e.Element("defName")?.Value == "TM_Crab_" + part);
+                var graphics = def.Element("graphicsPath")?.Value;
+                Check.Equal("CrabHauler/Aetheric/" + part, graphics, $"crab {part} carapace has an overlay");
+                Check.Equal("true", def.Element("drawUndrafted")?.Value, $"crab {part} carapace is always visible");
+                foreach (var facing in new[] { "south", "north", "east", "west" })
+                    Check.Equal(true, File.Exists(Path.Combine(textures, "Golems", $"{graphics}_{facing}.png")), $"crab overlay art {graphics}_{facing}");
+            }
+        });
         yield return new("GolemRuneVisuals.MaharalUsesDirectionalActiveAndDormantArt", r =>
         {
             var defs = Path.Combine(r.Repository, "v1.7", "Defs");
