@@ -11,4 +11,7 @@
   <TM_ReservoirFuelReserveLabel>Захищене магопаливо: {0}</TM_ReservoirFuelReserveLabel>
   <TM_ReservoirFuelReserveDesc>Захистити вказану кількість палива від звичайних споживачів, перетворення та ритуалів. Політ і життєзабезпечення можуть його витрачати. Життєзабезпечення може вичерпати резерв: паливо для повернення не гарантоване. Мана, отримана під час дозволеного перетворення для життєзабезпечення, розподіляється за звичайними правилами.</TM_ReservoirFuelReserveDesc>
   <TM_ReservoirFuelReserveInspect>Захищене магопаливо: {0}; доступно звичайним споживачам: {1}\nПоліт і життєзабезпечення можуть витрачати резерв; паливо для повернення не гарантоване.</TM_ReservoirFuelReserveInspect>
+  <TM_SynthInspectPureAether>Суто ефірний синтез: {0} заряду -&gt; 1 магопаливо (без хімпалива)</TM_SynthInspectPureAether>
+  <TM_SynthPureAetherLabel>Суто ефірний синтез</TM_SynthPureAetherLabel>
+  <TM_SynthPureAetherDesc>Синтезувати магопаливо лише з накопиченого ефіру/заряду ({0} заряду за одиницю, без хімпалива). Коли вимкнено, використовується хімпаливо ({1} заряду + 1 хімпаливо).</TM_SynthPureAetherDesc>
 </LanguageData>

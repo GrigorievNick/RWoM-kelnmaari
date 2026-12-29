@@ -11,4 +11,7 @@
   <TM_ReservoirFuelReserveLabel>Protected magofuel: {0}</TM_ReservoirFuelReserveLabel>
   <TM_ReservoirFuelReserveDesc>Protect a fixed quantity of fuel from ordinary consumers, conversion and rituals. Flight and life support may spend it. Life support can empty this reserve, so it does not guarantee a return trip. Mana produced by permitted life-support conversion is shared normally.</TM_ReservoirFuelReserveDesc>
   <TM_ReservoirFuelReserveInspect>Protected magofuel: {0}; ordinary spending: {1}\nFlight and life support can use the reserve; return fuel is not guaranteed.</TM_ReservoirFuelReserveInspect>
+  <TM_SynthInspectPureAether>Pure Aether synthesis: {0} charge -&gt; 1 magofuel (no chemfuel)</TM_SynthInspectPureAether>
+  <TM_SynthPureAetherLabel>Pure Aether synthesis</TM_SynthPureAetherLabel>
+  <TM_SynthPureAetherDesc>Synthesize magofuel from stored Aether/mana charge only ({0} charge per fuel, no chemfuel required). When disabled, uses chemfuel ({1} charge + 1 chemfuel per fuel).</TM_SynthPureAetherDesc>
 </LanguageData>

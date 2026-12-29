@@ -12,7 +12,7 @@ namespace TorannMagic.Odyssey
     public class MapComponent_MagicalThermal : MapComponent
     {
         public const int Interval = 60;
-        public const float Radius = 5f, ManaPerCellSecond = .001f;
+        public const float Radius = 10f, ManaPerCellSecond = .001f;
         readonly HashSet<CompMagicalThermal> generators = new HashSet<CompMagicalThermal>();
         readonly Dictionary<IntVec3, List<Effect>> effects = new Dictionary<IntVec3, List<Effect>>();
         readonly Dictionary<CompMagicalThermal, float> strengths = new Dictionary<CompMagicalThermal, float>();
@@ -293,9 +293,11 @@ namespace TorannMagic.Odyssey
 
         void AddCircle(HashSet<IntVec3> cells, IntVec3 center)
         {
-            for (int x = -5; x <= 5; x++)
-                for (int z = -5; z <= 5; z++)
-                    if (x * x + z * z <= 25)
+            int r = (int)Radius;
+            float rSq = Radius * Radius;
+            for (int x = -r; x <= r; x++)
+                for (int z = -r; z <= r; z++)
+                    if (x * x + z * z <= rSq)
                     {
                         var c = center + new IntVec3(x, 0, z);
                         if (c.InBounds(map))

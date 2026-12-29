@@ -51,10 +51,10 @@
     <comps>
       <li Class="TorannMagic.Odyssey.CompProperties_AnimatedBuildingLayer">
         <texPath>Buildings/MagofuelReservoir_Core</texPath>
-        <drawSize>(0.94,0.94)</drawSize>
-        <offset>(0,0,0.44)</offset>
+        <drawSize>(2.5,2.5)</drawSize>
+        <offset>(0,0,0)</offset>
         <altitudeOffset>0.06</altitudeOffset>
-        <bobAmplitude>0.06</bobAmplitude>
+        <bobAmplitude>0.03</bobAmplitude>
         <bobSpeed>2.1</bobSpeed>
         <pulseScale>0.03</pulseScale>
         <idleBobScale>0.15</idleBobScale>
@@ -62,7 +62,7 @@
         <dimWhenIdle>true</dimWhenIdle>
         <idleBrightness>0.70</idleBrightness>
       </li>
-      <li Class="TorannMagic.Odyssey.CompProperties_CrystalGlow"><state>Reservoir</state><diameter>0.48</diameter><north>(0.4996,0.3369)</north><east>(0.4996,0.3369)</east><south>(0.4996,0.3369)</south><west>(0.4996,0.3369)</west></li>
+      <li Class="TorannMagic.Odyssey.CompProperties_CrystalGlow"><state>Reservoir</state><diameter>0.48</diameter><north>(0.499,0.349)</north><east>(0.499,0.349)</east><south>(0.499,0.349)</south><west>(0.499,0.349)</west></li>
       <li Class="CompProperties_Refuelable">
         <fuelCapacity>500</fuelCapacity>
         <initialFuelPercent>0</initialFuelPercent>

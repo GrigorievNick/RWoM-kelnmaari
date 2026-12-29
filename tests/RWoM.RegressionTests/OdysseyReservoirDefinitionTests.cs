@@ -91,7 +91,7 @@ internal static class OdysseyReservoirDefinitionTests
         Check.Equal("Graphic_Single",graphic.Element("graphicClass")!.Value,"approved single sprite with animated core layer"); Check.Equal("false",graphic.Element("allowFlip")!.Value,"no mirrored fallback");
         string[] langs=["English","Russian","Ukrainian","Spanish","ChineseSimplified","Portuguese","PortugueseBrazilian"];
         Dictionary<string,string> Keys(string language)=>XDocument.Load(Path.Combine(f.Repository,"v1.7/Odyssey/Languages",language,"Keyed/TM_MagofuelReservoir.xml")).Root!.Elements().ToDictionary(x=>x.Name.LocalName,x=>x.Value);
-        var english=Keys("English"); Check.Equal(11,english.Count,"all UI keys present");
+        var english=Keys("English"); Check.Equal(14,english.Count,"all UI keys present");
         string Tokens(string value)=>string.Join("|",Regex.Matches(value,@"\{[^{}]+\}").Select(m=>m.Value).OrderBy(x=>x));
         foreach(var lang in langs)
         {

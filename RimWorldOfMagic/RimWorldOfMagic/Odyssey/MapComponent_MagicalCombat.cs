@@ -10,7 +10,7 @@ namespace TorannMagic.Odyssey
     public class MapComponent_MagicalCombat : MapComponent
     {
         public const int Interval = 60;
-        public const float Radius = 5f;
+        public const float Radius = 10f;
         public const int PeaceDelayTicks = 3600;
         readonly HashSet<CompMagicalCombatSource> sources = new HashSet<CompMagicalCombatSource>();
         readonly List<Group> groups = new List<Group>();
@@ -593,10 +593,12 @@ namespace TorannMagic.Odyssey
             public HashSet<IntVec3> Cells(Map map)
             {
                 var cells = new HashSet<IntVec3>();
+                int r = (int)Radius;
+                float rSq = Radius * Radius;
                 foreach (var emitter in Emitters)
-                    for (int x = -5; x <= 5; x++)
-                        for (int z = -5; z <= 5; z++)
-                            if (x * x + z * z <= 25)
+                    for (int x = -r; x <= r; x++)
+                        for (int z = -r; z <= r; z++)
+                            if (x * x + z * z <= rSq)
                             {
                                 var c = emitter.Position + new IntVec3(x, 0, z);
                                 if (c.InBounds(map))

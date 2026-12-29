@@ -101,7 +101,7 @@ internal static class OdysseyGrandDomeDefinitionTests
         var graphic=DirectXmlToObject.ObjectFromXml<GraphicData>(node.SelectSingleNode("graphicData")!,false);
         Check.Equal(typeof(Graphic_Single),graphic.graphicClass,"single approved graphic");
         Check.Equal("Buildings/GrandAtmosphereDome",graphic.texPath,"dedicated dome texture");
-        Check.Equal(new UnityEngine.Vector2(4.5f,4.6f),graphic.drawSize,"approved draw size");
+        Check.Equal(new UnityEngine.Vector2(4.5f,4.5f),graphic.drawSize,"approved draw size");
         Check.Equal(false,graphic.allowFlip,"no mirrored fallback");
         var path=Path.Combine(f.Repository,"v1.7/Odyssey/Textures",graphic.texPath+".png");
         Check.Equal(true,File.Exists(path),"approved texture exists");

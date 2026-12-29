@@ -11,7 +11,7 @@ namespace TorannMagic.Odyssey
     // Topology is refreshed once per pulse; no map-wide thing scan occurs in a tick.
     public class MapComponent_ManaNetwork : MapComponent
     {
-        public const float Range = 5f, ManaBudget = 10f;
+        public const float Range = 10f, ManaBudget = 10f;
         public const int FuelBudget = 5, PulseInterval = 60;
         readonly HashSet<CompManaBeacon> beacons = new HashSet<CompManaBeacon>();
         readonly HashSet<CompManaNetworkEndpoint> endpoints = new HashSet<CompManaNetworkEndpoint>();

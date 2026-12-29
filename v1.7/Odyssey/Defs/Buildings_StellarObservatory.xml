@@ -8,7 +8,7 @@
     <graphicData>
       <texPath>Things/Building/StellarObservatory/StellarObservatory</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(2.5,2.6)</drawSize>
+      <drawSize>(2.5,2.5)</drawSize>
       <allowFlip>false</allowFlip>
           <addTopAltitudeBias>true</addTopAltitudeBias>
           <drawRotated>false</drawRotated>
@@ -36,10 +36,10 @@
     <comps>
       <li Class="TorannMagic.Odyssey.CompProperties_AnimatedBuildingLayer">
         <texPath>Things/Building/StellarObservatory/StellarObservatory_Core</texPath>
-        <drawSize>(1.88,1.88)</drawSize>
-        <offset>(0,0,0.24)</offset>
+        <drawSize>(2.5,2.5)</drawSize>
+        <offset>(0,0,0)</offset>
         <altitudeOffset>0.06</altitudeOffset>
-        <bobAmplitude>0.08</bobAmplitude>
+        <bobAmplitude>0.03</bobAmplitude>
         <bobSpeed>1.8</bobSpeed>
         <idleHeightOffset>0</idleHeightOffset>
         <alwaysActive>true</alwaysActive>

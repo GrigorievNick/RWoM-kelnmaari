@@ -7,4 +7,11 @@
   <TM_SiphonNoTanks>没有已连接的储罐能够接收法力。</TM_SiphonNoTanks>
   <TM_SiphonDonationLabel>每次捐献上限</TM_SiphonDonationLabel>
   <TM_SiphonInspect>个人保留：{0}；每次捐献上限：{1}</TM_SiphonInspect>
+  <TM_SiphonSourceModeLabel>来源：{0}</TM_SiphonSourceModeLabel>
+  <TM_SiphonSourceModeDesc>选择此虹吸器是吸收周围以太、接受法师注入法力，还是同时使用两者。</TM_SiphonSourceModeDesc>
+  <TM_SiphonSourceModeBoth>以太 + 法师</TM_SiphonSourceModeBoth>
+  <TM_SiphonSourceModeAetherOnly>仅以太</TM_SiphonSourceModeAetherOnly>
+  <TM_SiphonSourceModeMagesOnly>仅法师</TM_SiphonSourceModeMagesOnly>
+  <TM_SiphonAetherInspect>以太密度：{0}；采集：{1}/秒</TM_SiphonAetherInspect>
+  <TM_SiphonPipeInspect>管道输入：{0}</TM_SiphonPipeInspect>
 </LanguageData>

@@ -10,7 +10,7 @@
   <TM_ManaNetworkTargetDesc>将所需法力储备设为容量的10%至100%。</TM_ManaNetworkTargetDesc>
   <TM_ManaNetworkConnected>信标网络：已连接</TM_ManaNetworkConnected>
   <TM_ManaNetworkDisconnected>信标网络：未连接</TM_ManaNetworkDisconnected>
-  <TM_ManaBeaconInspect>已连接信标：{0}\n范围：5格\n网络传输：每秒10法力和5魔法燃料</TM_ManaBeaconInspect>
+  <TM_ManaBeaconInspect>已连接信标：{0}\n范围：10格\n网络传输：每秒10法力和5魔法燃料</TM_ManaBeaconInspect>
   <TM_ManaNetworkUnsupportedFuel>无法传输魔法燃料：燃料设置不兼容。</TM_ManaNetworkUnsupportedFuel>
   <TM_ManaNetworkManaPriority>法力优先级：{0}</TM_ManaNetworkManaPriority>
   <TM_ManaNetworkFuelPriority>魔法燃料优先级：{0}</TM_ManaNetworkFuelPriority>

@@ -11,4 +11,7 @@
   <TM_ReservoirFuelReserveLabel>受保护魔法燃料：{0}</TM_ReservoirFuelReserveLabel>
   <TM_ReservoirFuelReserveDesc>保护固定数量的燃料，使普通设备、转化和仪式无法消耗。飞行与生命维持可以使用这些燃料。生命维持可能耗尽储备，因此不能保证返航所需燃料。 获准用于生命维持的转化所产生的法力将按通常规则共享。</TM_ReservoirFuelReserveDesc>
   <TM_ReservoirFuelReserveInspect>受保护魔法燃料：{0}；普通用途可用：{1}\n飞行与生命维持可使用储备；不保证返航燃料。</TM_ReservoirFuelReserveInspect>
+  <TM_SynthInspectPureAether>纯以太合成：{0}充能 -&gt; 1魔法燃料（无需化合燃料）</TM_SynthInspectPureAether>
+  <TM_SynthPureAetherLabel>纯以太合成</TM_SynthPureAetherLabel>
+  <TM_SynthPureAetherDesc>仅消耗储存的以太/法力充能合成魔法燃料（每单位{0}充能，无需化合燃料）。关闭时使用化合燃料配方（每单位{1}充能 + 1化合燃料）。</TM_SynthPureAetherDesc>
 </LanguageData>

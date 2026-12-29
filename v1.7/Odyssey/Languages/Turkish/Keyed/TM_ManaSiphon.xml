@@ -7,4 +7,11 @@
   <TM_SiphonNoTanks>Mana kabul edebilecek bağlı depo yok.</TM_SiphonNoTanks>
   <TM_SiphonDonationLabel>Ziyaret başına maksimum bağış</TM_SiphonDonationLabel>
   <TM_SiphonInspect>Kişisel rezerv: {0}; ziyaret başına maksimum bağış: {1}</TM_SiphonInspect>
+  <TM_SiphonSourceModeLabel>Kaynak: {0}</TM_SiphonSourceModeLabel>
+  <TM_SiphonSourceModeDesc>Bu sifonun ortam eteri çekeceğini, büyücülerden mana kabul edeceğini veya her ikisini birden kullanacağını seçin.</TM_SiphonSourceModeDesc>
+  <TM_SiphonSourceModeBoth>Eter + büyücüler</TM_SiphonSourceModeBoth>
+  <TM_SiphonSourceModeAetherOnly>Yalnızca eter</TM_SiphonSourceModeAetherOnly>
+  <TM_SiphonSourceModeMagesOnly>Yalnızca büyücüler</TM_SiphonSourceModeMagesOnly>
+  <TM_SiphonAetherInspect>Eter yoğunluğu: {0}; toplama: {1}/sn</TM_SiphonAetherInspect>
+  <TM_SiphonPipeInspect>Boru girişi: {0}</TM_SiphonPipeInspect>
 </LanguageData>

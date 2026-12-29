@@ -105,6 +105,7 @@ internal static class OdysseyVgeOxygenTests
             P("CompResource").GetProperty("PipeNet")!.SetValue(storage,net);
             ((System.Collections.IList)P("PipeNet").GetField("storages")!.GetValue(net)!).Add(storage);
             double Stored() => (float)P("CompResourceStorage").GetProperty("AmountStored")!.GetValue(storage)!;
+            ((TorannMagic.Odyssey.CompProperties_MagicalOxygen)p.Oxygen.props).manaPerSecond = .1f;
             Tick(p,60); Near(1,Stored(),"paid oxygen enters real VEF storage"); Near(9.9,p.Charge,"one oxygen costs .1 mana");
             Tick(p,60); Near(1,Stored(),"same tick no replay");
             Tick(p,120); Near(2,Stored(),"second paid pulse");
@@ -128,7 +129,9 @@ internal static class OdysseyVgeOxygenTests
             try { Scribe.saver.InitSaving(path,"regression"); Scribe_Deep.Look(ref saved,"pump"); Scribe.saver.FinalizeSaving(); } finally { Scribe.ForceStop(); }
             OdysseyOxygenTests.PumpSave loaded=null!;
             try { Scribe.loader.InitLoading(path); Scribe_Deep.Look(ref loaded,"pump"); Scribe.loader.FinalizeLoading(); } finally { Scribe.ForceStop(); }
-            p=loaded.Value; Near(1,(double)p.Oxygen.GetType().GetProperty("PendingPipeOxygen")!.GetValue(p.Oxygen)!,"real Scribe preserves pending output");
+            p=loaded.Value;
+            ((TorannMagic.Odyssey.CompProperties_MagicalOxygen)p.Oxygen.props).manaPerSecond = .1f;
+            Near(1,(double)p.Oxygen.GetType().GetProperty("PendingPipeOxygen")!.GetValue(p.Oxygen)!,"real Scribe preserves pending output");
             Check.Equal("PipeNetwork",p.Oxygen.GetType().GetProperty("OutputMode")!.GetValue(p.Oxygen)!.ToString()!,"output mode saved independently of fuel mode");
             connector.parent=p.Oxygen.parent; p.Oxygen.parent.AllComps.Add(connector); P("CompResource").GetProperty("PipeNet")!.SetValue(connector,net);
             Check.Equal(false, (bool)p.Oxygen.GetType().GetProperty("PipeNetworkAvailable")!.GetValue(p.Oxygen)!, "native connector alone cannot activate a missing integration");

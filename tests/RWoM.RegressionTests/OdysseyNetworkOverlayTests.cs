@@ -25,19 +25,19 @@ internal static class OdysseyNetworkOverlayTests
         var center = new IntVec3(20, 0, 20);
         var size = new IntVec3(50, 1, 50);
         var cells = Cells(def, center, Rot4.North, size);
-        Check.Equal(81, cells.Count, "five-cell disk includes every interior tile, not just ring");
-        Check.Equal(true, cells.Contains(center + new IntVec3(3, 0, 4)), "3-4-5 boundary included");
-        Check.Equal(false, cells.Contains(center + new IntVec3(4, 0, 4)), "diagonal outside real radius excluded");
-        Check.Equal(false, cells.Contains(center + new IntVec3(6, 0, 0)), "six-cell range excluded");
+        Check.Equal(317, cells.Count, "ten-cell disk includes every interior tile, not just ring");
+        Check.Equal(true, cells.Contains(center + new IntVec3(6, 0, 8)), "6-8-10 boundary included");
+        Check.Equal(false, cells.Contains(center + new IntVec3(8, 0, 8)), "diagonal outside real radius excluded");
+        Check.Equal(false, cells.Contains(center + new IntVec3(11, 0, 0)), "eleven-cell range excluded");
         foreach (var rot in new[] { Rot4.North, Rot4.East, Rot4.South, Rot4.West })
             Check.Equal(true, cells.SetEquals(Cells(def, center, rot, size)), "symmetric beacon rotations");
 
         def.size = new IntVec2(5, 1);
         var north = Cells(def, center, Rot4.North, size);
         var east = Cells(def, center, Rot4.East, size);
-        Check.Equal(true, north.Contains(center + new IntVec3(7, 0, 0)), "endpoint radius starts at footprint edge");
-        Check.Equal(false, east.Contains(center + new IntVec3(7, 0, 0)), "rotated footprint changes attachment zone");
-        Check.Equal(true, east.Contains(center + new IntVec3(0, 0, 7)), "rotated long edge included");
+        Check.Equal(true, north.Contains(center + new IntVec3(12, 0, 0)), "endpoint radius starts at footprint edge");
+        Check.Equal(false, east.Contains(center + new IntVec3(12, 0, 0)), "rotated footprint changes attachment zone");
+        Check.Equal(true, east.Contains(center + new IntVec3(0, 0, 12)), "rotated long edge included");
         var clipped = Cells(def, IntVec3.Zero, Rot4.East, new IntVec3(8, 1, 8));
         Check.Equal(true, clipped.All(c => c.x >= 0 && c.z >= 0 && c.x < 8 && c.z < 8), "map-edge clipping");
         Check.Equal(0, Cells(def, center, Rot4.North, IntVec3.Zero).Count, "empty map has no overlays");

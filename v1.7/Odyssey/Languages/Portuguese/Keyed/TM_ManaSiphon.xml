@@ -7,4 +7,11 @@
   <TM_SiphonNoTanks>Nenhum depósito ligado pode aceitar mana.</TM_SiphonNoTanks>
   <TM_SiphonDonationLabel>Doação máxima por visita</TM_SiphonDonationLabel>
   <TM_SiphonInspect>Reserva pessoal: {0}; doação máxima por visita: {1}</TM_SiphonInspect>
+  <TM_SiphonSourceModeLabel>Fonte: {0}</TM_SiphonSourceModeLabel>
+  <TM_SiphonSourceModeDesc>Escolha se este sifão absorve éter ambiente, aceita doações de mana de magos ou usa ambas as fontes.</TM_SiphonSourceModeDesc>
+  <TM_SiphonSourceModeBoth>Éter + magos</TM_SiphonSourceModeBoth>
+  <TM_SiphonSourceModeAetherOnly>Apenas éter</TM_SiphonSourceModeAetherOnly>
+  <TM_SiphonSourceModeMagesOnly>Apenas magos</TM_SiphonSourceModeMagesOnly>
+  <TM_SiphonAetherInspect>Densidade de éter: {0}; recolha: {1}/s</TM_SiphonAetherInspect>
+  <TM_SiphonPipeInspect>Entrada por conduta: {0}</TM_SiphonPipeInspect>
 </LanguageData>

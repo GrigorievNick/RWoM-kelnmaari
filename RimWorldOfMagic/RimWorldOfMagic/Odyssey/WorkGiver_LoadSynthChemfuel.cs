@@ -73,7 +73,7 @@ namespace TorannMagic.Odyssey
         {
             if (thing.IsForbidden(pawn) || !pawn.CanReserve(thing, 1, -1, null, forced)) return false;
             var bank = (thing as ThingWithComps)?.GetComp<CompMagofuelReservoir>();
-            if (bank == null || !MagofuelReserve.IsStorage(bank) || bank.ChemfuelHopper >= HopperCapacity) return false;
+            if (bank == null || !MagofuelReserve.IsStorage(bank) || bank.UsePureAetherSynthesis || bank.ChemfuelHopper >= HopperCapacity) return false;
             if (bank.ChemfuelHopper > HopperLowThreshold && !forced) return false;
             return FindNearbyChemfuelStack(pawn, thing.Position) != null
                 && pawn.CanReserveAndReach(thing, PathEndMode.ClosestTouch, Danger.Deadly);

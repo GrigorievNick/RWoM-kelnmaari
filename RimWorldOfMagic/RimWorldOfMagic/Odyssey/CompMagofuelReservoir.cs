@@ -30,7 +30,7 @@ namespace TorannMagic.Odyssey
 
     // No automatic ticking: consumers request a bounded transfer, and pay before use.
     // Physical fuel remains owned, refilled and saved by the game's CompRefuelable.
-    public class CompMagofuelReservoir : ThingComp
+    public class CompMagofuelReservoir : ThingComp, AetherFlow.IAetherPipeConsumer
     {
         private float storedMana;
         private bool transferring;
@@ -38,10 +38,34 @@ namespace TorannMagic.Odyssey
         private float fuelReserve;
         private float chemfuelHopper;
         private bool synthesisOn = true;
+        private bool pureAetherSynthesis;
         private const float SynthManaPerFuel = 10f;
+        private const float SynthPureAetherPerFuel = 30f;
         private const float SynthChemfuelPerFuel = 1f;
         private const float SynthHopperCapacity = 100f;
         private float synthesisTicks;
+        public bool PureAetherSynthesis { get => pureAetherSynthesis; set => pureAetherSynthesis = value; }
+        public bool UsePureAetherSynthesis => AetherFlow.AetherFlowToggleUtility.IsEnabled && pureAetherSynthesis;
+        public bool CanAcceptFromPipe =>
+            AetherFlow.AetherFlowToggleUtility.IsEnabled
+            && MagofuelReserve.IsStorage(this)
+            && Usable
+            && parent.Spawned
+            && parent.Faction?.IsPlayer == true
+            && parent.GetComp<CompFlickable>()?.SwitchIsOn != false
+            && FreeCapacity > .001f;
+
+        public float AcceptFluidFromPipe(int impuritySlot, float offeredPipeUnits)
+        {
+            if (impuritySlot >= 0 || !CanAcceptFromPipe || !PositiveFinite(offeredPipeUnits))
+                return 0f;
+            float take = Math.Min(offeredPipeUnits, FreeCapacity);
+            if (take <= .0001f || !(storedMana + take > storedMana))
+                return 0f;
+            storedMana += take;
+            parent.GetComp<CompCrystalGlow>()?.NotifyTransfer(take, Find.TickManager?.TicksGame ?? 0);
+            return take;
+        }
         private float FuelReserveCapacity => parent?.GetComp<CompRefuelable>() is CompRefuelable fuel
             && PositiveFinite(fuel.Props.fuelCapacity) ? (float)Math.Floor(fuel.Props.fuelCapacity) : 0f;
         public float FuelReserve
@@ -72,6 +96,7 @@ namespace TorannMagic.Odyssey
             Scribe_Values.Look(ref fuelReserve, "TM_reservoirFuelReserve", 0f);
             Scribe_Values.Look(ref chemfuelHopper, "TM_synthChemfuelHopper", 0f);
             Scribe_Values.Look(ref synthesisOn, "TM_synthOn", true);
+            Scribe_Values.Look(ref pureAetherSynthesis, "TM_synthPureAether", false);
             // Retain a valid fixed quantity if a later balance patch temporarily reduces capacity.
             if (Scribe.mode == LoadSaveMode.PostLoadInit && (fuelReserve < 0f || float.IsNaN(fuelReserve) || float.IsInfinity(fuelReserve))) fuelReserve = 0f;
             if (Scribe.mode == LoadSaveMode.PostLoadInit) PersonalReserve = personalReserve;
@@ -133,8 +158,18 @@ namespace TorannMagic.Odyssey
 
         private bool TrySynthesizeOne(CompRefuelable fuel)
         {
-            if (chemfuelHopper < SynthChemfuelPerFuel ||
-                Math.Min(fuel.TargetFuelLevel, fuel.Props.fuelCapacity) - fuel.Fuel < 1f) return false;
+            if (Math.Min(fuel.TargetFuelLevel, fuel.Props.fuelCapacity) - fuel.Fuel < 1f) return false;
+            if (UsePureAetherSynthesis)
+            {
+                if (storedMana < SynthPureAetherPerFuel)
+                    MagofuelPool.DrawMana(this, SynthPureAetherPerFuel - storedMana);
+                if (storedMana < SynthPureAetherPerFuel) return false;
+                storedMana -= SynthPureAetherPerFuel;
+                fuel.Refuel(1f);
+                parent.GetComp<CompCrystalGlow>()?.NotifyTransfer(1f, Find.TickManager.TicksGame);
+                return true;
+            }
+            if (chemfuelHopper < SynthChemfuelPerFuel) return false;
             // Synthesis feeds from the shared pool when the local mana is short.
             if (storedMana < SynthManaPerFuel)
                 MagofuelPool.DrawMana(this, SynthManaPerFuel - storedMana);
@@ -183,7 +218,11 @@ namespace TorannMagic.Odyssey
             "TM_ReservoirCharge".Translate(storedMana.ToString("0.##"), Props.manaCapacity.ToString("0.##")) + "\n" +
             "TM_ReservoirReserve".Translate(PersonalReserve.ToString("P0")) +
             (MagofuelReserve.IsStorage(this) ? "\n" + "TM_ReservoirFuelReserveInspect".Translate(FuelReserve.ToString("0"), MagofuelReserve.Available(parent.GetComp<CompRefuelable>()).ToString("0.##")).ToString() : "") +
-            (MagofuelReserve.IsStorage(this) && synthesisOn ? "\n" + "TM_SynthInspect".Translate(chemfuelHopper.ToString("0")).ToString() : "") +
+            (MagofuelReserve.IsStorage(this) && synthesisOn
+                ? "\n" + (UsePureAetherSynthesis
+                    ? "TM_SynthInspectPureAether".Translate(SynthPureAetherPerFuel.ToString("0")).ToString()
+                    : "TM_SynthInspect".Translate(chemfuelHopper.ToString("0")).ToString())
+                : "") +
             (MagofuelPool.InspectLine(parent) is string pool ? "\n" + pool : "");
 
         public override IEnumerable<Gizmo> CompGetGizmosExtra()
@@ -241,15 +280,29 @@ namespace TorannMagic.Odyssey
                     toggleAction = () => synthesisOn = !synthesisOn
                 };
                 yield return synth;
-                var load = new Command_Action
+                if (AetherFlow.AetherFlowToggleUtility.IsEnabled)
                 {
-                    defaultLabel = "TM_SynthLoad".Translate(chemfuelHopper.ToString("0")),
-                    defaultDesc = "TM_SynthLoadDesc".Translate(),
-                    icon = ContentFinder<Texture2D>.Get("UI/transfermana"),
-                    action = () => LoadNearbyChemfuel()
-                };
-                if (chemfuelHopper >= SynthHopperCapacity) load.Disable();
-                yield return load;
+                    yield return new Command_Toggle
+                    {
+                        defaultLabel = "TM_SynthPureAetherLabel".Translate(),
+                        defaultDesc = "TM_SynthPureAetherDesc".Translate(SynthPureAetherPerFuel.ToString("0"), SynthManaPerFuel.ToString("0")),
+                        icon = ContentFinder<Texture2D>.Get("UI/transfermana"),
+                        isActive = () => pureAetherSynthesis,
+                        toggleAction = () => pureAetherSynthesis = !pureAetherSynthesis
+                    };
+                }
+                if (!UsePureAetherSynthesis)
+                {
+                    var load = new Command_Action
+                    {
+                        defaultLabel = "TM_SynthLoad".Translate(chemfuelHopper.ToString("0")),
+                        defaultDesc = "TM_SynthLoadDesc".Translate(),
+                        icon = ContentFinder<Texture2D>.Get("UI/transfermana"),
+                        action = () => LoadNearbyChemfuel()
+                    };
+                    if (chemfuelHopper >= SynthHopperCapacity) load.Disable();
+                    yield return load;
+                }
             }
         }
 

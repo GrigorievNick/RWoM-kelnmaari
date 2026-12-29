@@ -8,7 +8,7 @@
     <graphicData>
       <texPath>Buildings/GrandAtmosphereDome</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(4.5,4.6)</drawSize>
+      <drawSize>(4.5,4.5)</drawSize>
       <allowFlip>false</allowFlip>
           <addTopAltitudeBias>true</addTopAltitudeBias>
           <drawRotated>false</drawRotated>
@@ -36,10 +36,10 @@
     <comps>
       <li Class="TorannMagic.Odyssey.CompProperties_AnimatedBuildingLayer">
         <texPath>Buildings/GrandAtmosphereDome_Core</texPath>
-        <drawSize>(3.05,3.05)</drawSize>
+        <drawSize>(4.5,4.5)</drawSize>
         <offset>(0,0,0)</offset>
         <altitudeOffset>0.06</altitudeOffset>
-        <bobAmplitude>0.07</bobAmplitude>
+        <bobAmplitude>0.03</bobAmplitude>
         <bobSpeed>1.6</bobSpeed>
         <pulseScale>0.03</pulseScale>
         <idleBobScale>0.15</idleBobScale>
@@ -47,7 +47,7 @@
         <dimWhenIdle>true</dimWhenIdle>
         <idleBrightness>0.70</idleBrightness>
       </li>
-      <li Class="TorannMagic.Odyssey.CompProperties_CrystalGlow"><state>Dome</state><diameter>1.4</diameter><north>(0.5,0.46)</north><east>(0.5,0.46)</east><south>(0.5,0.46)</south><west>(0.5,0.46)</west></li>
+      <li Class="TorannMagic.Odyssey.CompProperties_CrystalGlow"><state>Dome</state><diameter>1.4</diameter><north>(0.5,0.468)</north><east>(0.5,0.468)</east><south>(0.5,0.468)</south><west>(0.5,0.468)</west></li>
       <li Class="CompProperties_Refuelable">
         <fuelCapacity>200</fuelCapacity><initialFuelPercent>0</initialFuelPercent><fuelConsumptionRate>0</fuelConsumptionRate>
         <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed><functionsInVacuum>true</functionsInVacuum><fuelMultiplier>1</fuelMultiplier>

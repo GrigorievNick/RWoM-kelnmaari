@@ -25,7 +25,7 @@ internal static partial class OdysseyBeaconTests
     static void GraphReuse()
     {
         var a = Make("ManaBeacon", 10, 10);
-        var b = Make("ManaBeacon", 15, 10);
+        var b = Make("ManaBeacon", 20, 10);
         var endpoint = Tank(10, 9);
         var field = network.GetType().GetField("componentGroups", BindingFlags.Instance | BindingFlags.NonPublic)!;
         System.Collections.IList Connected() => (System.Collections.IList)Call(network, "GetConnectedBeacons", endpoint)!;
@@ -40,10 +40,10 @@ internal static partial class OdysseyBeaconTests
         Check.Equal(2, Connected().Count, "public snapshot cannot corrupt live registry cache");
         Connected().Clear();
         Check.Equal(2, Connected().Count, "caller cannot corrupt cached graph");
-        Set(b.parent, "positionInt", new IntVec3(16, 0, 10));
+        Set(b.parent, "positionInt", new IntVec3(21, 0, 10));
         Check.Equal(1, Connected().Count, "same-tick movement splits graph immediately");
         Check.Equal(false, ReferenceEquals(original, field.GetValue(network)), "movement rebuilds graph");
-        Set(b.parent, "positionInt", new IntVec3(15, 0, 10));
+        Set(b.parent, "positionInt", new IntVec3(20, 0, 10));
         Check.Equal(2, Connected().Count, "restoration reconnects immediately");
         Set(b.parent, "factionInt", new Faction {def = new FactionDef()});
         Check.Equal(1, Connected().Count, "ownership change removes node immediately");
@@ -313,16 +313,16 @@ internal static partial class OdysseyBeaconTests
     static void Footprint()
     {
         var a = Make("ManaBeacon", 10, 10);
-        var b = Make("ManaBeacon", 18, 10);
+        var b = Make("ManaBeacon", 28, 10);
         var s = Tank(9, 10);
-        var r = Tank(14, 10, true);
+        var r = Tank(19, 10, true);
         Check.Equal(a, Call(network, "AttachedBeacon", r)!, "equal distance picks lower ID beacon");
         Tick(60);
         Check.Equal(10f, Mana(r), "endpoint chooses only one disconnected component");
-        Set(r.parent, "positionInt", new IntVec3(15, 0, 10));
+        Set(r.parent, "positionInt", new IntVec3(20, 0, 10));
         Tick(120);
         Check.Equal(10f, Mana(r), "moving nearest attachment splits resource route");
-        var bridge = Make("ManaBeacon", 14, 10);
+        var bridge = Make("ManaBeacon", 19, 10);
         Tick(180);
         Check.Equal(20f, Mana(r), "branch merge restores single budget");
         bridge.PostDeSpawn(map);
@@ -330,8 +330,8 @@ internal static partial class OdysseyBeaconTests
         Tick(240);
         Check.Equal(20f, Mana(r), "branch despawn splits topology");
         r.parent.def.size = new IntVec2(5, 1);
-        Set(r.parent, "positionInt", new IntVec3(3, 0, 10));
-        Check.Equal(a, Call(network, "AttachedBeacon", r)!, "occupied rectangle edge within five attaches");
+        Set(r.parent, "positionInt", new IntVec3(-2, 0, 10));
+        Check.Equal(a, Call(network, "AttachedBeacon", r)!, "occupied rectangle edge within ten attaches");
         Set(r.parent, "rotationInt", Rot4.East);
         Check.Equal(true, Call(network, "AttachedBeacon", r) == null, "rotation updates occupied rectangle distance");
     }
@@ -466,14 +466,14 @@ internal static partial class OdysseyBeaconTests
     static void Topology()
     {
         var first = Make("ManaBeacon", 10, 10);
-        var last = Make("ManaBeacon", 16, 10);
+        var last = Make("ManaBeacon", 21, 10);
         var s = Tank(9, 10);
-        var r = Tank(17, 10, true);
+        var r = Tank(22, 10, true);
         Tick(60);
-        Check.Equal(0f, Mana(r), "six cell gap disconnected despite overlap");
-        Set(last.parent, "positionInt", new IntVec3(15, 0, 10));
+        Check.Equal(0f, Mana(r), "eleven cell gap disconnected despite overlap");
+        Set(last.parent, "positionInt", new IntVec3(20, 0, 10));
         Tick(120);
-        Check.Equal(10f, Mana(r), "five cell gap joins");
+        Check.Equal(10f, Mana(r), "ten cell gap joins");
         Set(last.parent, "factionInt", new Faction { def = new FactionDef() });
         Tick(180);
         Check.Equal(10f, Mana(r), "ownership change breaks route");

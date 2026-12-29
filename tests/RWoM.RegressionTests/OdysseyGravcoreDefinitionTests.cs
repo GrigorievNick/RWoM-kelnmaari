@@ -40,7 +40,7 @@ internal static class OdysseyGravcoreDefinitionTests
                 Check.Equal("TM_RWoM_Odyssey",resolved.SelectSingleNode("designationCategory")!.InnerText,"magic build tab");
                 Check.Equal("Graphic_Single",resolved.SelectSingleNode("graphicData/graphicClass")!.InnerText,"symmetric single sprite");
                 var props=resolved.SelectNodes("comps/li")!.Cast<XmlNode>().Select(n=>DirectXmlToObject.ObjectFromXml<CompProperties>(n,false)).ToList();
-                Check.Equal(engine?18.9f:16.9f,props.OfType<CompProperties_SubstructureFootprint>().Single().radius,"native footprint coverage");
+                Check.Equal(engine?30f:16.9f,props.OfType<CompProperties_SubstructureFootprint>().Single().radius,"native footprint coverage");
                 Check.Equal(0,props.OfType<CompProperties_Power>().Count(),"native mode requires no electricity");
                 var config=(ThingDef)System.Runtime.CompilerServices.RuntimeHelpers.GetUninitializedObject(typeof(ThingDef));
                 config.defName=node.SelectSingleNode("defName")!.InnerText; config.comps=props;
@@ -71,7 +71,7 @@ internal static class OdysseyGravcoreDefinitionTests
                 {
                     var facility=props.OfType<CompProperties_GravshipFacility>().Single();
                     Check.Equal(6,facility.maxSimultaneous,"native extender count");
-                    Check.Equal(18.9f,facility.maxDistance,"native extender link distance");
+                    Check.Equal(30f,facility.maxDistance,"magical extender link distance");
                     Check.Equal(true,facility.onlyRequiresLooseConnection,"extender may support itself");
                     Check.Equal("250",resolved.SelectSingleNode("comps/li[@Class='CompProperties_GravshipFacility']/statOffsets/SubstructureSupport")!.InnerText,"native extender support");
                 }

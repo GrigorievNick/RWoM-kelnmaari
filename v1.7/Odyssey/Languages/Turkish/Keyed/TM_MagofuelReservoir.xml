@@ -11,4 +11,7 @@
   <TM_ReservoirFuelReserveLabel>Korunan majoyakıt: {0}</TM_ReservoirFuelReserveLabel>
   <TM_ReservoirFuelReserveDesc>Sabit miktarda yakıtı sıradan tüketicilerden, dönüşümden ve ritüellerden koruyun. Uçuş ve yaşam desteği bunu harcayabilir. Yaşam desteği bu rezervi boşaltabileceğinden dönüş yolculuğunu garanti etmez. İzin verilen yaşam desteği dönüşümünden üretilen mana normal şekilde paylaşılır.</TM_ReservoirFuelReserveDesc>
   <TM_ReservoirFuelReserveInspect>Korunan majoyakıt: {0}; sıradan harcama: {1}\nUçuş ve yaşam desteği rezervi kullanabilir; dönüş yakıtı garanti edilmez.</TM_ReservoirFuelReserveInspect>
+  <TM_SynthInspectPureAether>Saf eter sentezi: {0} yük -&gt; 1 majoyakıt (kimyasal yakıt yok)</TM_SynthInspectPureAether>
+  <TM_SynthPureAetherLabel>Saf eter sentezi</TM_SynthPureAetherLabel>
+  <TM_SynthPureAetherDesc>Majoyakıtı yalnızca depolanmış eter/mana yükünden sentezler (yakıt başına {0} yük, kimyasal yakıt gerekmez). Kapalıyken kimyasal yakıt kullanır (yakıt başına {1} yük + 1 kimyasal yakıt).</TM_SynthPureAetherDesc>
 </LanguageData>

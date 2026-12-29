@@ -12,7 +12,7 @@ namespace TorannMagic.Odyssey
         public CompProperties_MagicalCombatInterceptor()
         {
             compClass = typeof(CompMagicalCombatInterceptor);
-            radius = 5f;
+            radius = MapComponent_MagicalCombat.Radius;
             interceptGroundProjectiles = true;
             interceptAirProjectiles = true;
             hitPoints = -1;
@@ -54,7 +54,8 @@ namespace TorannMagic.Odyssey
             color.a = .28f;
             ringProperties.SetColor(ShaderPropertyIDs.Color, color);
             Matrix4x4 matrix = default;
-            matrix.SetTRS(center, Quaternion.identity, new Vector3(5f * 2f * 1.1601562f, 1f, 5f * 2f * 1.1601562f));
+            float ringScale = MapComponent_MagicalCombat.Radius * 2f * 1.1601562f;
+            matrix.SetTRS(center, Quaternion.identity, new Vector3(ringScale, 1f, ringScale));
             Graphics.DrawMesh(MeshPool.plane10, matrix, ringMaterial, 0, null, 0, ringProperties);
         }
 

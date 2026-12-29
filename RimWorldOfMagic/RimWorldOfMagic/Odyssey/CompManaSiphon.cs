@@ -7,23 +7,84 @@ using Verse;
 
 namespace TorannMagic.Odyssey
 {
+    public enum SiphonSourceMode
+    {
+        Both,
+        AetherOnly,
+        MagesOnly
+    }
+
     public class CompProperties_ManaSiphon : CompProperties
     {
         public CompProperties_ManaSiphon() { compClass = typeof(CompManaSiphon); }
     }
 
     // Hidden overflow holds only the paid remainder of an already-started donation.
-    public class CompManaSiphon : ThingComp
+    public class CompManaSiphon : ThingComp, AetherFlow.IAetherPipeConsumer
     {
         public const float BufferCapacity = 100f;
+        public const float AetherHarvestThreshold = 0.15f;
+        public const float AetherMinDensityAfterDrain = 0.05f;
+        public const int AetherHarvestInterval = 60;
         private float personalReserve = .2f, maximumDonation = .8f;
         private float bufferedMana;
         private int nextDonationTick = -1;
         private int nextDrainTick = -1;
         private bool donating;
+        private SiphonSourceMode sourceMode = SiphonSourceMode.Both;
+        private float lastAetherDensity;
+        private float lastAetherHarvested;
+        private float lastPipeAetherReceived;
+        private int lastPipeAetherTick = -9999;
         public float BufferedMana => bufferedMana;
         public float PersonalReserve { get => personalReserve; set => personalReserve = Fraction(value, 0f, 1f, .2f); }
         public float MaximumDonation { get => maximumDonation; set => maximumDonation = Fraction(value, 0f, 1f, .8f); }
+        public SiphonSourceMode SourceMode { get => sourceMode; set => sourceMode = Enum.IsDefined(typeof(SiphonSourceMode), value) ? value : SiphonSourceMode.Both; }
+        public bool AetherModeAvailable => AetherFlow.AetherFlowToggleUtility.IsEnabled;
+        public bool AetherHarvestAllowed => AetherModeAvailable && SourceMode != SiphonSourceMode.MagesOnly;
+        public bool MageDonationAllowed => !AetherModeAvailable || SourceMode != SiphonSourceMode.AetherOnly;
+        public bool CanAcceptFromPipe =>
+            AetherHarvestAllowed
+            && !donating
+            && parent != null
+            && parent.Spawned
+            && !parent.Destroyed
+            && parent.Faction?.IsPlayer == true
+            && parent.GetComp<CompFlickable>()?.SwitchIsOn != false
+            && parent.Map?.GetComponent<MapComponent_ManaNetwork>() != null
+            && Tanks.Any(t => Room(t) > .0001f);
+
+        public float AcceptFluidFromPipe(int impuritySlot, float offeredPipeUnits)
+        {
+            if (impuritySlot >= 0 || !AetherHarvestAllowed || donating || !CompMagofuelReservoir.PositiveFinite(offeredPipeUnits))
+                return 0f;
+            if (parent == null || !parent.Spawned || parent.Destroyed || parent.Faction?.IsPlayer != true ||
+                parent.GetComp<CompFlickable>()?.SwitchIsOn == false || parent.Map?.GetComponent<MapComponent_ManaNetwork>() == null)
+                return 0f;
+            var tanks = Tanks;
+            if (tanks == null || tanks.Count == 0) return 0f;
+            float remaining = offeredPipeUnits;
+            float stored = 0f;
+            for (int i = 0; i < tanks.Count && remaining > .0001f; i++)
+            {
+                var tank = tanks[i].parent.GetComp<CompMagofuelReservoir>();
+                if (tank == null) continue;
+                float amt = Math.Min(remaining, Room(tanks[i]));
+                if (amt <= .0001f || !tank.CanReceiveSiphonMana(amt)) continue;
+                tank.ReceiveSiphonMana(amt);
+                stored += amt;
+                remaining -= amt;
+            }
+            if (stored > .0001f)
+            {
+                int now = Find.TickManager?.TicksGame ?? 0;
+                lastPipeAetherReceived = stored;
+                lastPipeAetherTick = now;
+                parent.GetComp<CompCrystalGlow>()?.NotifyTransfer(stored, now);
+                NotifyRelayTransfer(stored, now);
+            }
+            return stored;
+        }
         static float Fraction(float value, float min, float max, float fallback) => float.IsNaN(value) || float.IsInfinity(value) ? fallback : Math.Max(min, Math.Min(max, value));
         CompManaNetworkEndpoint Endpoint => parent.GetComp<CompManaNetworkEndpoint>();
         List<CompManaNetworkEndpoint> Tanks => parent.Map.GetComponent<MapComponent_ManaNetwork>().SiphonTanks(Endpoint);
@@ -35,7 +96,8 @@ namespace TorannMagic.Odyssey
         }
         public Need_Mana DonationNeed(Pawn pawn, bool requirePosition = false)
         {
-            if (parent == null || !parent.Spawned || parent.Destroyed || parent.Faction == null || !parent.Faction.IsPlayer ||
+            if (!MageDonationAllowed ||
+                parent == null || !parent.Spawned || parent.Destroyed || parent.Faction == null || !parent.Faction.IsPlayer ||
                 parent.GetComp<CompFlickable>()?.SwitchIsOn == false || pawn == null || !pawn.Spawned || pawn.Map != parent.Map ||
                 pawn.Faction != parent.Faction || pawn.Dead || pawn.Downed || pawn.Drafted || pawn.InMentalState || !pawn.Awake() ||
                 pawn.GetPosture() != PawnPosture.Standing || pawn.needs == null ||
@@ -104,7 +166,7 @@ namespace TorannMagic.Odyssey
         {
             base.CompTick();
             if (bufferedMana > 0f) DrainBuffer();
-            if (AetherFlow.AetherFlowToggleUtility.IsEnabled && parent != null && parent.Spawned && parent.IsHashIntervalTick(250))
+            if (AetherHarvestAllowed && parent != null && parent.Spawned && parent.IsHashIntervalTick(AetherHarvestInterval))
             {
                 TryHarvestAmbientAether();
             }
@@ -114,20 +176,36 @@ namespace TorannMagic.Odyssey
         {
             if (donating || parent.Destroyed || parent.Faction?.IsPlayer != true ||
                 parent.GetComp<CompFlickable>()?.SwitchIsOn == false || parent.Map == null)
+            {
+                lastAetherHarvested = 0f;
                 return;
+            }
             var flow = AetherFlow.MapComponent_AetherFlow.For(parent.Map);
             var solver = flow?.Solver;
             if (solver == null || !solver.InBounds(parent.Position.x, parent.Position.z))
+            {
+                lastAetherDensity = 0f;
+                lastAetherHarvested = 0f;
                 return;
-            float density = solver.SampleIndex(solver.CellToIndex(parent.Position.x, parent.Position.z)).Density;
-            if (density < 0.80f)
+            }
+            int idx = solver.CellToIndex(parent.Position.x, parent.Position.z);
+            float density = solver.SampleIndex(idx).Density;
+            lastAetherDensity = density;
+            if (density < AetherHarvestThreshold)
+            {
+                lastAetherHarvested = 0f;
                 return;
+            }
             var net = parent.Map.GetComponent<MapComponent_ManaNetwork>();
             if (net == null) return;
             var tanks = net.SiphonTanks(Endpoint);
-            if (tanks == null || tanks.Count == 0) return;
+            if (tanks == null || tanks.Count == 0)
+            {
+                lastAetherHarvested = 0f;
+                return;
+            }
 
-            float want = 0.50f;
+            float want = Mathf.Clamp(density * 2.0f, 0.25f, 3.0f);
             float stored = 0f;
             for (int i = 0; i < tanks.Count && want > 0.001f; i++)
             {
@@ -139,10 +217,12 @@ namespace TorannMagic.Odyssey
                 stored += amt;
                 want -= amt;
             }
+            lastAetherHarvested = stored;
             if (stored > 0.001f)
             {
-                int idx = solver.CellToIndex(parent.Position.x, parent.Position.z);
-                solver.ConsumeDensityImmediate(idx, 0.05f * (stored / 0.50f));
+                float drain = Math.Min(Math.Max(0f, density - AetherMinDensityAfterDrain), 0.02f * stored);
+                if (drain > 0.0001f)
+                    solver.ConsumeDensityImmediate(idx, drain);
                 int now = Find.TickManager?.TicksGame ?? 0;
                 parent.GetComp<CompCrystalGlow>()?.NotifyTransfer(stored, now);
                 NotifyRelayTransfer(stored, now);
@@ -195,25 +275,67 @@ namespace TorannMagic.Odyssey
             Scribe_Values.Look(ref nextDonationTick, "TM_siphonNextDonationTick", -1);
             Scribe_Values.Look(ref bufferedMana, "TM_siphonBufferedMana", 0f);
             Scribe_Values.Look(ref nextDrainTick, "TM_siphonNextDrainTick", -1);
+            Scribe_Values.Look(ref sourceMode, "TM_siphonSourceMode", SiphonSourceMode.Both);
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {
-                PersonalReserve = personalReserve; MaximumDonation = maximumDonation; donating = false;
+                PersonalReserve = personalReserve; MaximumDonation = maximumDonation; SourceMode = sourceMode; donating = false;
                 // Preserve legitimate paid overflow if a future balance patch lowers capacity.
                 if (bufferedMana < 0f || float.IsNaN(bufferedMana) || float.IsInfinity(bufferedMana)) bufferedMana = 0f;
             }
         }
+        static string SourceModeLabel(SiphonSourceMode mode) => ("TM_SiphonSourceMode" + mode).Translate();
         public override string CompInspectStringExtra()
         {
-            string text = "TM_SiphonInspect".Translate(PersonalReserve.ToString("P0"), MaximumDonation.ToString("P0"));
-            text += "\n" + "TM_SiphonNeedsFullMana".Translate();
+            if (!AetherModeAvailable)
+            {
+                string legacy = "TM_SiphonInspect".Translate(PersonalReserve.ToString("P0"), MaximumDonation.ToString("P0"));
+                legacy += "\n" + "TM_SiphonNeedsFullMana".Translate();
+                if (parent.Spawned && !Tanks.Any(t => Room(t) > .0001f)) legacy += "\n" + "TM_SiphonNoTanks".Translate();
+                return legacy;
+            }
+
+            string text = "TM_SiphonSourceModeLabel".Translate(SourceModeLabel(SourceMode));
+            if (AetherHarvestAllowed)
+            {
+                text += "\n" + "TM_SiphonAetherInspect".Translate(lastAetherDensity.ToString("0.00"), lastAetherHarvested.ToString("0.##"));
+                if (Find.TickManager != null && Find.TickManager.TicksGame - lastPipeAetherTick <= 300)
+                    text += "\n" + "TM_SiphonPipeInspect".Translate(lastPipeAetherReceived.ToString("0.##"));
+            }
+            if (MageDonationAllowed)
+            {
+                text += "\n" + "TM_SiphonInspect".Translate(PersonalReserve.ToString("P0"), MaximumDonation.ToString("P0"));
+                text += "\n" + "TM_SiphonNeedsFullMana".Translate();
+            }
             if (parent.Spawned && !Tanks.Any(t => Room(t) > .0001f)) text += "\n" + "TM_SiphonNoTanks".Translate();
             return text;
         }
         public override IEnumerable<Gizmo> CompGetGizmosExtra()
         {
             if (parent.Faction?.IsPlayer != true) yield break;
-            yield return Setting("TM_SiphonReserve", PersonalReserve, 0, 10, value => PersonalReserve = value);
-            yield return Setting("TM_SiphonDonation", MaximumDonation, 0, 10, value => MaximumDonation = value);
+            if (AetherModeAvailable)
+            {
+                yield return new Command_Action
+                {
+                    defaultLabel = "TM_SiphonSourceModeLabel".Translate(SourceModeLabel(SourceMode)),
+                    defaultDesc = "TM_SiphonSourceModeDesc".Translate(),
+                    icon = ContentFinder<Texture2D>.Get("UI/transfermana"),
+                    action = () =>
+                    {
+                        var options = new List<FloatMenuOption>();
+                        foreach (SiphonSourceMode mode in Enum.GetValues(typeof(SiphonSourceMode)))
+                        {
+                            var selected = mode;
+                            options.Add(new FloatMenuOption(SourceModeLabel(mode), () => SourceMode = selected));
+                        }
+                        Find.WindowStack.Add(new FloatMenu(options));
+                    }
+                };
+            }
+            if (MageDonationAllowed)
+            {
+                yield return Setting("TM_SiphonReserve", PersonalReserve, 0, 10, value => PersonalReserve = value);
+                yield return Setting("TM_SiphonDonation", MaximumDonation, 0, 10, value => MaximumDonation = value);
+            }
         }
         static Command_Action Setting(string key, float current, int min, int max, Action<float> set) => new Command_Action
         {

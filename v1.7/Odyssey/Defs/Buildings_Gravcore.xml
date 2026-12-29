@@ -10,7 +10,7 @@
     <graphicData>
       <graphicClass>Graphic_Single</graphicClass>
       <texPath>Buildings/MagicalGravEngine</texPath>
-      <drawSize>(3.6,3.8)</drawSize>
+      <drawSize>(3.6,3.6)</drawSize>
       <!-- The engine art has a single valid view; keep the sprite unrotated while
            the building itself still rotates so the interaction cell follows
            placement rotation (4 approach spots). -->
@@ -45,21 +45,22 @@
     <comps>
       <li Class="TorannMagic.Odyssey.CompProperties_AnimatedBuildingLayer">
         <texPath>Buildings/MagicalGravEngine_Core</texPath>
-        <drawSize>(2.75,2.75)</drawSize>
-        <offset>(0,0,0.22)</offset>
+        <drawSize>(1.28,1.28)</drawSize>
+        <offset>(0,0,0.328)</offset>
         <altitudeOffset>0.07</altitudeOffset>
-        <bobAmplitude>0.12</bobAmplitude>
-        <bobSpeed>2.0</bobSpeed>
-        <pulseScale>0.025</pulseScale>
-        <idleBobScale>0.2</idleBobScale>
+        <bobAmplitude>0.10</bobAmplitude>
+        <bobSpeed>1.9</bobSpeed>
+        <spinSpeed>18</spinSpeed>
+        <pulseScale>0.03</pulseScale>
+        <idleBobScale>0.55</idleBobScale>
         <idleHeightOffset>0</idleHeightOffset>
         <dimWhenIdle>true</dimWhenIdle>
         <idleBrightness>0.72</idleBrightness>
       </li>
       <li Class="TorannMagic.Odyssey.CompProperties_CoreReturn" />
-      <li Class="TorannMagic.Odyssey.CompProperties_CrystalGlow"><state>Reservoir</state><diameter>1.25</diameter><north>(0.499,0.3496)</north><east>(0.499,0.3496)</east><south>(0.499,0.3496)</south><west>(0.499,0.3496)</west></li>
+      <li Class="TorannMagic.Odyssey.CompProperties_CrystalGlow"><state>Reservoir</state><diameter>1.25</diameter><north>(0.499,0.409)</north><east>(0.499,0.409)</east><south>(0.499,0.409)</south><west>(0.499,0.409)</west></li>
       <li Class="CompProperties_SubstructureFootprint">
-        <radius>18.9</radius>
+        <radius>30</radius>
       </li>
       <li Class="CompProperties_Glower">
         <glowRadius>8</glowRadius>
@@ -136,7 +137,7 @@
     <graphicData>
       <graphicClass>Graphic_Single</graphicClass>
       <texPath>Buildings/MagicalGravExtender</texPath>
-      <drawSize>(1.85,1.95)</drawSize>
+      <drawSize>(1.85,1.85)</drawSize>
           <addTopAltitudeBias>true</addTopAltitudeBias>
           <drawRotated>false</drawRotated>
     </graphicData>
@@ -175,10 +176,10 @@
     <comps>
       <li Class="TorannMagic.Odyssey.CompProperties_AnimatedBuildingLayer">
         <texPath>Buildings/MagicalGravExtender_Core</texPath>
-        <drawSize>(1.05,1.05)</drawSize>
-        <offset>(0,0,0.28)</offset>
+        <drawSize>(1.85,1.85)</drawSize>
+        <offset>(0,0,0)</offset>
         <altitudeOffset>0.06</altitudeOffset>
-        <bobAmplitude>0.08</bobAmplitude>
+        <bobAmplitude>0.03</bobAmplitude>
         <bobSpeed>2.4</bobSpeed>
         <pulseScale>0.03</pulseScale>
         <idleBobScale>0.2</idleBobScale>
@@ -201,7 +202,7 @@
         </statOffsets>
         <requiresLOS>false</requiresLOS>
         <maxSimultaneous>6</maxSimultaneous>
-        <maxDistance>18.9</maxDistance>
+        <maxDistance>30</maxDistance>
         <onlyRequiresLooseConnection>true</onlyRequiresLooseConnection>
         <!-- Extends the support so may support itself -->
       </li>

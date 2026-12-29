@@ -42,7 +42,7 @@ internal static partial class OdysseyBeaconTests
             Check.Equal("MapMeshAndRealTime",extender.SelectSingleNode("drawerType")!.InnerText,"orbit dynamic draw survives VGE");
             Check.Equal(1,extender.SelectNodes("comps/li[@Class='TorannMagic.Odyssey.CompProperties_ExtenderOrbit']")!.Count,"one orbit after VGE patch");
             Check.Equal("500",engine.SelectSingleNode("statBases/SubstructureSupport")!.InnerText,"approved magical engine lift retained with VGE");
-            Check.Equal("18.9",engine.SelectSingleNode("comps/li[@Class='CompProperties_SubstructureFootprint']/radius")!.InnerText,"engine radius");
+            Check.Equal("30",engine.SelectSingleNode("comps/li[@Class='CompProperties_SubstructureFootprint']/radius")!.InnerText,"engine radius");
             Check.Equal("100",extender.SelectSingleNode("comps/li/statOffsets/SubstructureSupport")!.InnerText,"VGE extender lift");
             Check.Equal("10",extender.SelectSingleNode("comps/li/maxSimultaneous")!.InnerText,"VGE extender cap");
             Check.Equal("500",extender.SelectSingleNode("comps/li/maxDistance")!.InnerText,"VGE extender distance");

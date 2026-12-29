@@ -10,7 +10,7 @@
   <TM_ManaNetworkTargetDesc>Defina a reserva de mana pretendida entre 10% e 100% da capacidade.</TM_ManaNetworkTargetDesc>
   <TM_ManaNetworkConnected>Rede de sinalizadores: ligada</TM_ManaNetworkConnected>
   <TM_ManaNetworkDisconnected>Rede de sinalizadores: desligada</TM_ManaNetworkDisconnected>
-  <TM_ManaBeaconInspect>Sinalizadores ligados: {0}\nAlcance: 5 células\nTransferência da rede: 10 de mana e 5 de magocombustível por segundo</TM_ManaBeaconInspect>
+  <TM_ManaBeaconInspect>Sinalizadores ligados: {0}\nAlcance: 10 células\nTransferência da rede: 10 de mana e 5 de magocombustível por segundo</TM_ManaBeaconInspect>
   <TM_ManaNetworkUnsupportedFuel>Transferência de magocombustível indisponível: definições de combustível incompatíveis.</TM_ManaNetworkUnsupportedFuel>
   <TM_ManaNetworkManaPriority>Prioridade de mana: {0}</TM_ManaNetworkManaPriority>
   <TM_ManaNetworkFuelPriority>Prioridade de magocombustível: {0}</TM_ManaNetworkFuelPriority>

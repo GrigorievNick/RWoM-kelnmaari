@@ -191,7 +191,7 @@ internal static partial class OdysseyCombatTests
         Check.Equal(false, Hit(main, 1), "unpaid no interception");
         Tick(60);
         Near(25, HP(main), "paid 25 HP per network per second");
-        Near(100 - .25f - .0405f, Mana(main), "union upkeep and exact recharge paid");
+        Near(100 - .25f - .1585f, Mana(main), "union upkeep and exact recharge paid");
         Check.Equal(true, Hit(main, 10), "paid interception");
         Near(15, HP(main), "hit deducted");
         var mana = Mana(main);
@@ -218,16 +218,16 @@ internal static partial class OdysseyCombatTests
         var main = Source();
         Set(main, "currentHitPoints", 1000f);
         Tick(60);
-        Near(100f - .00405f, Mana(main), "empty map pays ten percent upkeep");
+        Near(100f - .01585f, Mana(main), "empty map pays ten percent upkeep");
         var before = Mana(main);
         Tick(60);
         Near(before, Mana(main), "peace mode cannot double bill same pulse");
         Check.Equal(true, Hit(main, 1), "peace shield still intercepts remote attacks");
         Tick(120);
-        Near(before - .0405f, Mana(main), "recent hit restores combat upkeep without a local hostile pawn");
+        Near(before - .1585f, Mana(main), "recent hit restores combat upkeep without a local hostile pawn");
         before = Mana(main);
         Tick(3660);
-        Near(before - .00405f - .01f, Mana(main), "after one minute peace upkeep resumes but HP repair stays full price");
+        Near(before - .01585f - .01f, Mana(main), "after one minute peace upkeep resumes but HP repair stays full price");
         Near(1000f, HP(main), "repair restores only lost HP");
 
         var pawnDef = (ThingDef)RuntimeHelpers.GetUninitializedObject(typeof(ThingDef));
@@ -240,10 +240,10 @@ internal static partial class OdysseyCombatTests
         Set(enemy, "factionInt", hostile); Set(enemy, "mapIndexOrState", (sbyte)0);
         ((List<Pawn>)map.mapPawns.AllPawnsSpawned).Add(enemy);
         before = Mana(main); Tick(3720);
-        Near(before - .0405f, Mana(main), "hostile pawn restores full upkeep");
+        Near(before - .1585f, Mana(main), "hostile pawn restores full upkeep");
         Set(enemy, "factionInt", faction);
         before = Mana(main); Tick(3780);
-        Near(before - .0405f, Mana(main), "last hostile disappearing starts one-minute combat hold");
+        Near(before - .1585f, Mana(main), "last hostile disappearing starts one-minute combat hold");
         string path = Path.Combine(fixture.WorkingDirectory, "peace-timer.xml");
         try { Scribe.saver.InitSaving(path, "regression"); field.ExposeData(); Scribe.saver.FinalizeSaving(); }
         finally { Scribe.ForceStop(); }
@@ -253,22 +253,22 @@ internal static partial class OdysseyCombatTests
         map.components.Remove(field); field = loaded; map.components.Add(field);
         main.PostSpawnSetup(true);
         before = Mana(main); Tick(7320);
-        Near(before - .0405f, Mana(main), "saved combat hold remains full at 59 seconds");
+        Near(before - .1585f, Mana(main), "saved combat hold remains full at 59 seconds");
         before = Mana(main); Tick(7380);
-        Near(before - .00405f, Mana(main), "nonhostile pawn allows discount after full minute");
+        Near(before - .01585f, Mana(main), "nonhostile pawn allows discount after full minute");
         Check.Equal(true, Hit(main, 1), "remote hit before generator switch");
         var flick = new CompFlickable { parent = main.parent, props = new CompProperties_Flickable() };
         main.parent.AllComps.Add(flick); Set(flick, "switchOnInt", false);
         var replacement = Source(40, 40); Set(replacement, "currentHitPoints", 1000f);
         before = Mana(replacement); Tick(7440);
-        Near(before - .0405f, Mana(replacement), "switching off hit source must not bypass combat cooldown for another generator");
+        Near(before - .1585f, Mana(replacement), "switching off hit source must not bypass combat cooldown for another generator");
         main.PostDeSpawn(map); replacement.PostDeSpawn(map);
         Set(main.parent, "mapIndexOrState", (sbyte)-1); Set(replacement.parent, "mapIndexOrState", (sbyte)-1);
         Set(enemy, "factionInt", hostile); Tick(12000);
         Set(enemy, "factionInt", faction); Tick(12060);
         var rebuilt = Source(55, 55); Set(rebuilt, "currentHitPoints", 1000f);
         before = Mana(rebuilt); Tick(12120);
-        Near(before - .0405f, Mana(rebuilt), "enemy departure tracked even while all generators were removed");
+        Near(before - .1585f, Mana(rebuilt), "enemy departure tracked even while all generators were removed");
     }
 
     static void Boosters()
@@ -305,7 +305,7 @@ internal static partial class OdysseyCombatTests
         var node = Beacon(20, 15);
         var main = Source();
         Tick(60);
-        Check.Equal(true, (bool)Call(field, "CrossesBoundary", main, new Vector3(30.5f, 0, 15.5f), new Vector3(20.5f, 0, 15.5f), new Vector3(30.5f, 0, 15.5f)), "incoming segment enters");
+        Check.Equal(true, (bool)Call(field, "CrossesBoundary", main, new Vector3(35.5f, 0, 15.5f), new Vector3(20.5f, 0, 15.5f), new Vector3(35.5f, 0, 15.5f)), "incoming segment enters");
         Check.Equal(false, (bool)Call(field, "CrossesBoundary", main, new Vector3(15.5f, 0, 15.5f), new Vector3(20.5f, 0, 15.5f), new Vector3(15.5f, 0, 15.5f)), "inside-origin union passes seams");
         Set(node.parent, "positionInt", new IntVec3(50, 0, 50));
         Check.Equal(false, Hit(main, 1), "moved beacon invalidates prepaid field");

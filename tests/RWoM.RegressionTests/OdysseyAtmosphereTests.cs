@@ -19,23 +19,23 @@ internal static class OdysseyAtmosphereTests
         yield return new("Odyssey.Atmosphere.LargeNetworkOnePumpAtLeastHalfTwoFull", f => Run(() =>
         {
             var cells = new HashSet<IntVec3>();
-            for (int x = 10; x <= 50; x += 5)
+            foreach (int x in new[] { 15, 25 })
             {
                 Beacon(x, 15);
-                for (int dx = -5; dx <= 5; dx++)
-                    for (int dz = -5; dz <= 5; dz++)
-                        if (dx * dx + dz * dz <= 25) cells.Add(new IntVec3(x + dx, 0, 15 + dz));
+                for (int dx = -10; dx <= 10; dx++)
+                    for (int dz = -10; dz <= 10; dz++)
+                        if (dx * dx + dz * dz <= 100) cells.Add(new IntVec3(x + dx, 0, 15 + dz));
             }
-            Check.Equal(true, cells.Count > 400 && cells.Count < 500, "representative former roughly22percent network");
-            var first = Pump(10, 15);
+            Check.Equal(true, cells.Count > 500 && cells.Count < 600, "representative two-beacon radius-10 network");
+            var first = Pump(15, 15);
             Tick(60);
-            Check.Equal(true, 1f - V(50, 15) >= .5f, "one generator provides at least half pressure in this network");
-            Near(1f - 250f / cells.Count, V(50, 15), "250cell atmospheric capacity");
-            Near(.9f, Charge(first), "maximum personal supply rate remains .1mana per second");
-            var second = Pump(15, 15);
+            Check.Equal(true, 1f - V(35, 15) >= .5f, "one generator provides at least half pressure in this network");
+            Near(1f - 325f / cells.Count, V(35, 15), "325cell atmospheric capacity");
+            Near(.87f, Charge(first), "maximum personal supply rate is .13 mana per second");
+            var second = Pump(25, 15);
             Tick(120);
-            Near(0f, V(50, 15), "two generators fully fund this network");
-            Near(1.9f - cells.Count * .0004f, Charge(first) + Charge(second), "union paid once at reduced cell cost");
+            Near(0f, V(35, 15), "two generators fully fund this network");
+            Near(1.87f - cells.Count * .0004f, Charge(first) + Charge(second), "union paid once at reduced cell cost");
         }));
         yield return new("Odyssey.Atmosphere.NativePlantAndFireQueries", f => Run(Native));
         yield return new("Odyssey.Atmosphere.PartialOverlapGroundAndReload", f => Run(() => Persistence(f)));
@@ -182,7 +182,7 @@ internal static class OdysseyAtmosphereTests
     static void Retention()
     {
         var p = Pump(mana: .016f);
-        float partialVacuum = 1f - .016f / .0324f;
+        float partialVacuum = 1f - .016f / (317f * .0004f);
         Tick(60);
         Near(partialVacuum, V(15, 15), "partial paid pressure established");
         Tick(120);
@@ -230,20 +230,21 @@ internal static class OdysseyAtmosphereTests
     static void Boundary()
     {
         var p = Pump();
+        ((dynamic)p.props).GetType().GetField("manaPerSecond")!.SetValue(p.props, .2f);
         Near(1, V(15, 15), "unpaid open vacuum");
         Tick(60);
-        Near(0, V(20, 15), "five cell edge oxygenated without room roof or walls");
-        Near(1, V(21, 15), "six cell edge native vacuum");
-        Near(.9676f, Charge(p), "81 unique circle cells paid once");
+        Near(0, V(25, 15), "ten cell edge oxygenated without room roof or walls");
+        Near(1, V(26, 15), "eleven cell edge native vacuum");
+        Near(1f - 317f * .0004f, Charge(p), "317 unique circle cells paid once");
         Tick(60);
-        Near(.9676f, Charge(p), "repeated field tick cannot double pay");
+        Near(1f - 317f * .0004f, Charge(p), "repeated field tick cannot double pay");
         Set(Find.TickManager, "ticksGameInt", 120);
         Near(0, V(15, 15), "first scheduled miss retains paid air before tick");
         Tick(120);
         Near(0, V(15, 15), "new payment resumes field");
         Set(p.parent, "positionInt", new IntVec3(16, 0, 15));
-        Near(0, V(10, 15), "old location retains previously paid air after movement");
-        Near(1, V(21, 15), "movement creates no unpaid new cells");
+        Near(0, V(5, 15), "old location retains previously paid air after movement");
+        Near(1, V(26, 15), "movement creates no unpaid new cells");
         var flick = new CompFlickable
         {
             parent = p.parent,
@@ -260,11 +261,11 @@ internal static class OdysseyAtmosphereTests
         Near(0, V(16, 15), "moved pump can fund new geometry");
         Set(flick, "switchOnInt", false);
         Near(0, V(16, 15), "switch off preserves previously paid air");
-        Near(0, V(10, 15), "old location survives first missed check");
+        Near(0, V(5, 15), "old location survives first missed check");
         Set(flick, "switchOnInt", true);
         Tick(240);
         Near(0, V(16, 15), "switched on pump pays again");
-        Near(1, V(10, 15), "old location clears after second missed check");
+        Near(1, V(5, 15), "old location clears after second missed check");
         Set(breakdown, "brokenDownInt", true);
         Near(0, V(16, 15), "breakdown preserves existing air");
         Set(breakdown, "brokenDownInt", false);
@@ -284,6 +285,7 @@ internal static class OdysseyAtmosphereTests
         var a = Beacon(15, 15);
         var b = Beacon(20, 15);
         var p = Pump();
+        p.props.GetType().GetField("manaPerSecond")!.SetValue(p.props, .25f);
         Tick(60);
         var cells = new HashSet<IntVec3>();
         foreach (var center in new[]
@@ -293,25 +295,25 @@ internal static class OdysseyAtmosphereTests
         }
 
         )
-            for (int x = -5; x <= 5; x++)
-                for (int z = -5; z <= 5; z++)
-                    if (x * x + z * z <= 25)
+            for (int x = -10; x <= 10; x++)
+                for (int z = -10; z <= 10; z++)
+                    if (x * x + z * z <= 100)
                         cells.Add(new IntVec3(center.x + x, 0, center.z + z));
-        Near(0, V(25, 15), "one pump supports union below 250 cells");
+        Near(0, V(30, 15), "one pump supports union below boosted rate");
         Near(1f - cells.Count * .0004f, Charge(p), "one pump pays actual union demand");
         var second = Pump(20, 15);
         Tick(120);
-        Near(0, V(25, 15), "two pumps share demand across deduplicated network");
+        Near(0, V(30, 15), "two pumps share demand across deduplicated network");
         Near(2f - 2f * cells.Count * .0004f, Charge(p) + Charge(second), "second pulse union billed exactly once");
         b.PostDeSpawn(map);
         Set(b.parent, "mapIndexOrState", (sbyte)-1);
-        Near(0, V(25, 15), "beacon removal preserves existing atmosphere");
+        Near(0, V(30, 15), "beacon removal preserves existing atmosphere");
         field.GetType().GetMethod("Unregister")!.Invoke(field, new object[] { second });
         Set(second.parent, "mapIndexOrState", (sbyte)-1);
         Tick(180);
-        Near(0, V(25, 15), "disconnected edge retains one missed check");
+        Near(0, V(30, 15), "disconnected edge retains one missed check");
         Tick(240);
-        Near(1, V(25, 15), "disconnected edge expires after two misses");
+        Near(1, V(30, 15), "disconnected edge expires after two misses");
         Near(0, V(15, 15), "remaining paid pump stays oxygenated");
     }
 
@@ -364,7 +366,7 @@ internal static class OdysseyAtmosphereTests
         Check.Equal(false, plant.DyingBecauseExposedToVacuum, "native plant oxygenated inside paid bubble");
         Check.Equal(true, plant.NativeGrowth > 0, "native oxygen growth gate opens");
         Near(0, FireUtility.GetEffectiveVacuumForFire(plant.Position, map), "native floor fire gets atmosphere");
-        Set(plant, "positionInt", new IntVec3(21, 0, 15));
+        Set(plant, "positionInt", new IntVec3(26, 0, 15));
         Check.Equal(true, plant.DyingBecauseExposedToVacuum, "native plant outside bubble remains exposed");
         Near(0, plant.NativeGrowth, "native outside growth remains blocked");
     }
@@ -436,7 +438,7 @@ internal static class OdysseyAtmosphereTests
             Near(0, FireUtility.GetEffectiveVacuumForFire(wall.Position, map), "paid oxygen applies even to native unroofed wall branch");
             effect.CompPostTickInterval(ref adjustment, 60);
             Near(-.01f, adjustment, "native exposure recovery resumes in bubble");
-            Set(pawn, "positionInt", new IntVec3(21, 0, 15));
+            Set(pawn, "positionInt", new IntVec3(26, 0, 15));
             adjustment = 0;
             effect.CompPostTickInterval(ref adjustment, 60);
             Near(0, adjustment, "recovery stops again outside field");
@@ -452,9 +454,9 @@ internal static class OdysseyAtmosphereTests
         var a = Pump(15, 15, .016f);
         var b = Pump(19, 15, .016f);
         Tick(60);
-        Near(1f - .016f / .0324f, V(17, 15), "independent overlapping groups use maximum, never added strength");
+        Near(1f - .016f / (317f * .0004f), V(17, 15), "independent overlapping groups use maximum, never added strength");
         Tick(120);
-        Near(1f - .016f / .0324f, V(17, 15), "first miss is retained before saving");
+        Near(1f - .016f / (317f * .0004f), V(17, 15), "first miss is retained before saving");
         var save = new FieldSave();
         string path = Path.Combine(f.WorkingDirectory, "field.xml");
         try
@@ -485,10 +487,10 @@ internal static class OdysseyAtmosphereTests
 
         field.GetType().GetMethod("Register")!.Invoke(field, new object[] { a });
         field.GetType().GetMethod("Register")!.Invoke(field, new object[] { b });
-        Near(1f - .016f / .0324f, V(17, 15), "load preserves paid partial air and first miss");
+        Near(1f - .016f / (317f * .0004f), V(17, 15), "load preserves paid partial air and first miss");
         Tick(120);
         Near(0, Charge(a), "loaded map deadline prohibits payment replay");
-        Near(1f - .016f / .0324f, V(17, 15), "same-tick reload does not advance miss");
+        Near(1f - .016f / (317f * .0004f), V(17, 15), "same-tick reload does not advance miss");
         Tick(180);
         Near(1, V(17, 15), "loaded first miss expires on next missed check");
         var bank = a.parent.AllComps.Single(c => c.GetType().Name == "CompOxygenManaBuffer");
@@ -562,14 +564,14 @@ internal static class OdysseyAtmosphereTests
         Near(0, Result(), "idle pawn uses its current oxygenated cell");
         var job = new Job
         {
-            targetA = new IntVec3(21, 0, 15)
+            targetA = new IntVec3(26, 0, 15)
         };
         Set(pawn.jobs, "curJob", job);
         Near(1, Result(), "unsafe destination overrides currently safe position");
-        Set(pawn, "positionInt", new IntVec3(21, 0, 15));
+        Set(pawn, "positionInt", new IntVec3(26, 0, 15));
         job.targetA = new IntVec3(15, 0, 15);
         Near(0, Result(), "safe destination overrides currently unsafe position");
-        job.targetA = BuildingAt(21, 15);
+        job.targetA = BuildingAt(26, 15);
         job.targetB = new IntVec3(15, 0, 15);
         Near(0, Result(), "native priority prefers plain cell targets before thing targets");
         job.targetB = LocalTargetInfo.Invalid;

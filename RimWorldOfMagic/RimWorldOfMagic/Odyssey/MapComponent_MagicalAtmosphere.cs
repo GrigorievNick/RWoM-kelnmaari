@@ -10,7 +10,7 @@ namespace TorannMagic.Odyssey
     // A prepaid cell field with one missed-check grace period. Native room pressure is never modified.
     public class MapComponent_MagicalAtmosphere : MapComponent
     {
-        public const float Radius = 5f;
+        public const float Radius = 10f;
         public const float ManaPerCellSecond = CompMagicalOxygen.ManaPerCellSecond;
         public const int Interval = 60;
         readonly HashSet<CompMagicalOxygen> generators = new HashSet<CompMagicalOxygen>();
@@ -202,10 +202,12 @@ namespace TorannMagic.Odyssey
 
         void AddCircle(HashSet<IntVec3> cells, IntVec3 center)
         {
-            for (int x = -5; x <= 5; x++)
-                for (int z = -5; z <= 5; z++)
+            int r = (int)Radius;
+            float rSq = Radius * Radius;
+            for (int x = -r; x <= r; x++)
+                for (int z = -r; z <= r; z++)
                 {
-                    if (x * x + z * z > Radius * Radius)
+                    if (x * x + z * z > rSq)
                         continue;
                     var cell = new IntVec3(center.x + x, 0, center.z + z);
                     if (cell.InBounds(map))

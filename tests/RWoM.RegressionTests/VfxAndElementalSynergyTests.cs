@@ -1119,7 +1119,7 @@ internal static class VfxAndElementalSynergyTests
                 combatField.TryInterceptIncomingSegment(raider, new Vector3(80f, 0f, 40.5f), new Vector3(80f, 0f, 40.5f), new Vector3(59f, 0f, 40.5f), 5f, "east_hit", out var crossing, out var interceptor),
                 "Hostile shot crossing east 80-beacon perimeter is intercepted");
             Check.Same(genBuilding, interceptor, "Main shield generator absorbs intercepted perimeter shot");
-            Check.Equal(true, crossing.x > 60f && crossing.x <= 66f, "Crossing point sits cleanly on outer 5-cell beacon radius");
+            Check.Equal(true, crossing.x > 69.5f && crossing.x <= 71f, "Crossing point sits cleanly on outer 10-cell beacon radius");
         }
         finally
         {

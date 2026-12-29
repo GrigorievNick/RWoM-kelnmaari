@@ -37,8 +37,8 @@
     <comps>
       <li Class="TorannMagic.Odyssey.CompProperties_AnimatedBuildingLayer">
         <texPath>Buildings/ManaSiphon_Vortex</texPath>
-        <drawSize>(1.24,1.24)</drawSize>
-        <offset>(0,0,0.08)</offset>
+        <drawSize>(1.06,1.06)</drawSize>
+        <offset>(0,0,0)</offset>
         <altitudeOffset>0.05</altitudeOffset>
         <spinSpeed>-42</spinSpeed>
         <pulseScale>0.03</pulseScale>

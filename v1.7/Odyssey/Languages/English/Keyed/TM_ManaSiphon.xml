@@ -7,4 +7,11 @@
   <TM_SiphonNoTanks>No connected reservoir can accept mana.</TM_SiphonNoTanks>
   <TM_SiphonDonationLabel>Maximum donation per visit</TM_SiphonDonationLabel>
   <TM_SiphonInspect>Personal reserve: {0}; maximum donation per visit: {1}</TM_SiphonInspect>
+  <TM_SiphonSourceModeLabel>Source: {0}</TM_SiphonSourceModeLabel>
+  <TM_SiphonSourceModeDesc>Choose whether this siphon draws ambient Aether, accepts mage mana donations, or uses both sources.</TM_SiphonSourceModeDesc>
+  <TM_SiphonSourceModeBoth>Aether + mages</TM_SiphonSourceModeBoth>
+  <TM_SiphonSourceModeAetherOnly>Aether only</TM_SiphonSourceModeAetherOnly>
+  <TM_SiphonSourceModeMagesOnly>Mages only</TM_SiphonSourceModeMagesOnly>
+  <TM_SiphonAetherInspect>Aether density: {0}; harvested: {1}/s</TM_SiphonAetherInspect>
+  <TM_SiphonPipeInspect>Pipe intake: {0}</TM_SiphonPipeInspect>
 </LanguageData>

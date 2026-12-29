@@ -11,4 +11,7 @@
   <TM_ReservoirFuelReserveLabel>Magocombustible protegido: {0}</TM_ReservoirFuelReserveLabel>
   <TM_ReservoirFuelReserveDesc>Protege una cantidad fija de combustible del consumo ordinario, la conversión y los rituales. El vuelo y el soporte vital pueden gastarla. El soporte vital puede agotar la reserva, por lo que no garantiza el viaje de regreso. El maná producido por una conversión permitida para el soporte vital se comparte normalmente.</TM_ReservoirFuelReserveDesc>
   <TM_ReservoirFuelReserveInspect>Magocombustible protegido: {0}; consumo ordinario disponible: {1}\nEl vuelo y el soporte vital pueden usar la reserva; el combustible de regreso no está garantizado.</TM_ReservoirFuelReserveInspect>
+  <TM_SynthInspectPureAether>Síntesis de éter puro: {0} de carga -&gt; 1 magocombustible (sin quimicombustible)</TM_SynthInspectPureAether>
+  <TM_SynthPureAetherLabel>Síntesis de éter puro</TM_SynthPureAetherLabel>
+  <TM_SynthPureAetherDesc>Sintetiza magocombustible solo con carga de éter/maná almacenada ({0} de carga por unidad, sin quimicombustible). Cuando está desactivado, usa quimicombustible ({1} de carga + 1 quimicombustible).</TM_SynthPureAetherDesc>
 </LanguageData>

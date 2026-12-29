@@ -11,4 +11,7 @@
   <TM_ReservoirFuelReserveLabel>保護マゴ燃料: {0}</TM_ReservoirFuelReserveLabel>
   <TM_ReservoirFuelReserveDesc>一定量の燃料を通常の消費設備・変換・儀式から保護します。航行および生命維持装置はこの予備分を使用できます。生命維持によって予備燃料が使い果たされる場合があるため、帰還用の燃料を保証するものではありません。許可された生命維持用の変換で生成されたマナは通常どおり共有されます。</TM_ReservoirFuelReserveDesc>
   <TM_ReservoirFuelReserveInspect>保護マゴ燃料: {0} / 通常消費可能分: {1}\n航行と生命維持は保護分を使用可能（帰還用燃料は保証されません）。</TM_ReservoirFuelReserveInspect>
+  <TM_SynthInspectPureAether>純エーテル合成: チャージ{0} -&gt; マゴ燃料1（化学燃料不要）</TM_SynthInspectPureAether>
+  <TM_SynthPureAetherLabel>純エーテル合成</TM_SynthPureAetherLabel>
+  <TM_SynthPureAetherDesc>蓄積したエーテル/マナのみからマゴ燃料を合成します（燃料1あたりチャージ{0}、化学燃料不要）。オフ時は化学燃料を使用します（チャージ{1} + 化学燃料1）。</TM_SynthPureAetherDesc>
 </LanguageData>

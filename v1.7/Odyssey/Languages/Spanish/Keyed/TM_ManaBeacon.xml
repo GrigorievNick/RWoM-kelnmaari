@@ -10,7 +10,7 @@
   <TM_ManaNetworkTargetDesc>Establece la reserva deseada de maná entre el 10% y el 100% de la capacidad.</TM_ManaNetworkTargetDesc>
   <TM_ManaNetworkConnected>Red de balizas: conectada</TM_ManaNetworkConnected>
   <TM_ManaNetworkDisconnected>Red de balizas: desconectada</TM_ManaNetworkDisconnected>
-  <TM_ManaBeaconInspect>Balizas conectadas: {0}\nAlcance: 5 casillas\nTransferencia de red: 10 de maná y 5 de magocombustible por segundo</TM_ManaBeaconInspect>
+  <TM_ManaBeaconInspect>Balizas conectadas: {0}\nAlcance: 10 casillas\nTransferencia de red: 10 de maná y 5 de magocombustible por segundo</TM_ManaBeaconInspect>
   <TM_ManaNetworkUnsupportedFuel>Transferencia de magocombustible no disponible: ajustes de combustible incompatibles.</TM_ManaNetworkUnsupportedFuel>
   <TM_ManaNetworkManaPriority>Prioridad de maná: {0}</TM_ManaNetworkManaPriority>
   <TM_ManaNetworkFuelPriority>Prioridad de magocombustible: {0}</TM_ManaNetworkFuelPriority>

@@ -10,7 +10,7 @@
   <TM_ManaNetworkTargetDesc>Задайте бажаний запас мани від 10% до 100% місткості.</TM_ManaNetworkTargetDesc>
   <TM_ManaNetworkConnected>Мережа маяків: підключено</TM_ManaNetworkConnected>
   <TM_ManaNetworkDisconnected>Мережа маяків: немає підключення</TM_ManaNetworkDisconnected>
-  <TM_ManaBeaconInspect>Поєднаних маяків: {0}\nРадіус: 5 клітин\nПередача мережі: 10 мани та 5 магопалива за секунду</TM_ManaBeaconInspect>
+  <TM_ManaBeaconInspect>Поєднаних маяків: {0}\nРадіус: 10 клітин\nПередача мережі: 10 мани та 5 магопалива за секунду</TM_ManaBeaconInspect>
   <TM_ManaNetworkUnsupportedFuel>Передача магопалива недоступна: несумісні налаштування палива.</TM_ManaNetworkUnsupportedFuel>
   <TM_ManaNetworkManaPriority>Пріоритет мани: {0}</TM_ManaNetworkManaPriority>
   <TM_ManaNetworkFuelPriority>Пріоритет магопалива: {0}</TM_ManaNetworkFuelPriority>

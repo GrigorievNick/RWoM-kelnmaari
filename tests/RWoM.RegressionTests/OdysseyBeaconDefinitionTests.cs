@@ -80,7 +80,7 @@ internal static class OdysseyBeaconDefinitionTests
             var beacon=DirectXmlToObject.ObjectFromXml<CompProperties>(comps.Single(n=>n.Attributes?["Class"]?.Value=="TorannMagic.Odyssey.CompProperties_ManaBeacon"),false);
             Check.Equal("TorannMagic.Odyssey.CompManaBeacon",beacon.compClass.FullName!,"beacon production comp");
             var network=beacon.compClass.Assembly.GetType("TorannMagic.Odyssey.MapComponent_ManaNetwork")!;
-            Check.Equal(5f,(float)network.GetField("Range")!.GetRawConstantValue()!,"five cell range");
+            Check.Equal(10f,(float)network.GetField("Range")!.GetRawConstantValue()!,"ten cell range");
             Check.Equal(60,(int)network.GetField("PulseInterval")!.GetRawConstantValue()!,"one second interval");
             Check.Equal(10f,(float)network.GetField("ManaBudget")!.GetRawConstantValue()!,"finite network mana budget");
             Check.Equal(5,(int)network.GetField("FuelBudget")!.GetRawConstantValue()!,"whole item network fuel budget");

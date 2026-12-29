@@ -43,7 +43,7 @@ namespace TorannMagic.Odyssey
 
     public class CompProperties_MagicalOxygen : CompProperties
     {
-        public float manaPerSecond = .1f;
+        public float manaPerSecond = .13f;
         public float manaPerMagicyte = 10f;
         public int pulseInterval = 60;
         public CompProperties_MagicalOxygen()

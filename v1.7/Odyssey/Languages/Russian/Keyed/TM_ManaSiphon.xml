@@ -7,4 +7,11 @@
   <TM_SiphonNoTanks>Нет подключённого резервуара, способного принять ману.</TM_SiphonNoTanks>
   <TM_SiphonDonationLabel>Максимальная передача за посещение</TM_SiphonDonationLabel>
   <TM_SiphonInspect>Личный резерв: {0}; передача за посещение: до {1}</TM_SiphonInspect>
+  <TM_SiphonSourceModeLabel>Источник: {0}</TM_SiphonSourceModeLabel>
+  <TM_SiphonSourceModeDesc>Выберите, втягивает ли сифон окружающий эфир, принимает ли ману от магов или использует оба источника.</TM_SiphonSourceModeDesc>
+  <TM_SiphonSourceModeBoth>Эфир + маги</TM_SiphonSourceModeBoth>
+  <TM_SiphonSourceModeAetherOnly>Только эфир</TM_SiphonSourceModeAetherOnly>
+  <TM_SiphonSourceModeMagesOnly>Только маги</TM_SiphonSourceModeMagesOnly>
+  <TM_SiphonAetherInspect>Плотность эфира: {0}; сбор: {1}/с</TM_SiphonAetherInspect>
+  <TM_SiphonPipeInspect>Приток по трубе: {0}</TM_SiphonPipeInspect>
 </LanguageData>

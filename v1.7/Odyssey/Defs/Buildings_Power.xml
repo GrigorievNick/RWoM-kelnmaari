@@ -50,15 +50,16 @@
     <comps>
       <li Class="TorannMagic.Odyssey.CompProperties_AnimatedBuildingLayer">
         <texPath>Buildings/MagofuelGenerator_Core</texPath>
-        <drawSize>(1.28,1.28)</drawSize>
-        <offset>(0,0,0.18)</offset>
+        <drawSize>(2.4,2.4)</drawSize>
+        <offset>(0,0,0)</offset>
         <altitudeOffset>0.06</altitudeOffset>
-        <spinSpeed>55</spinSpeed>
+        <spinSpeed>0</spinSpeed>
+        <pulseScale>0.02</pulseScale>
         <idleHeightOffset>0</idleHeightOffset>
         <dimWhenIdle>true</dimWhenIdle>
         <idleBrightness>0.70</idleBrightness>
       </li>
-      <li Class="TorannMagic.Odyssey.CompProperties_CrystalGlow"><state>Power</state><diameter>0.7</diameter><north>(0.4992,0.4011)</north><east>(0.4992,0.4011)</east><south>(0.4992,0.4011)</south><west>(0.4992,0.4011)</west></li>
+      <li Class="TorannMagic.Odyssey.CompProperties_CrystalGlow"><state>Power</state><diameter>0.7</diameter><north>(0.5,0.411)</north><east>(0.5,0.411)</east><south>(0.5,0.411)</south><west>(0.5,0.411)</west></li>
       <li Class="CompProperties_Refuelable">
         <fuelCapacity>50</fuelCapacity>
         <initialFuelPercent>0</initialFuelPercent>

@@ -58,9 +58,9 @@ internal static class OdysseyOxygenDefinitionTests
             Check.Equal("TorannMagic.Odyssey.CompMagicalOxygen",oxygen.compClass.FullName!,"production oxygen comp");
             Check.Equal("TorannMagic.Odyssey.CompOxygenManaBuffer",buffer.compClass.FullName!,"dedicated non-converting buffer");
             Check.Equal(null,resolved.SelectSingleNode("comps/li/airPerSecondPerHundredCells"),"no room-wide oxygen pump");
-            Check.Equal(.1f,(float)Field(oxygen,"manaPerSecond"),"paid mana rate");
+            Check.Equal(.13f,(float)Field(oxygen,"manaPerSecond"),"paid mana rate");
             var oxygenComp=(ThingComp)Activator.CreateInstance(oxygen.compClass)!; oxygenComp.props=oxygen;
-            Check.Equal(true,Math.Abs(250f-(float)oxygen.compClass.GetProperty("SupportedCells")!.GetValue(oxygenComp)!) < .001f,"rated local atmosphere capacity");
+            Check.Equal(true,Math.Abs(325f-(float)oxygen.compClass.GetProperty("SupportedCells")!.GetValue(oxygenComp)!) < .001f,"rated local atmosphere capacity");
             Check.Equal(10f,(float)Field(oxygen,"manaPerMagicyte"),"magicyte paid credit");
             Check.Equal(60,(int)Field(oxygen,"pulseInterval"),"one second pulse");
             Check.Equal(100f,(float)Field(buffer,"manaCapacity"),"local mana capacity");

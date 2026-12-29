@@ -1,15 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "mods": [
     {
       "id": "content",
       "packageId": "Torann.ARimworldOfMagic",
       "workshopId": 3823345404,
       "name": "A RimWorld of Magic",
-      "version": "1.7.2.131",
-      "updatedDate": "2026-12-28",
+      "version": "1.7.2.132",
+      "updatedDate": "2026-12-29",
       "changelog": [
+        {
+          "version": "1.7.2.132",
+          "date": "2026-12-29",
+          "note": "Odyssey V3 visual overhaul (15 DLC-faithful building sprites, 4-direction Small/Large Magical Thrusters, aligned _Core/_Vortex/CrystalGlow layers, refreshed Odyssey item/pawn/mote/UI/world textures — 60 PNGs); Odyssey radius expansion (Mana Beacon, Atmosphere Dome, Combat & Thermal shields to 10 cells, Grav Engine & Extender to 30 cells, Magical Oxygen 0.13 mana/s); AetherFlow integration for Mana Siphon (Both/AetherOnly/MagesOnly source modes, ambient harvest, pipe intake) and Magofuel Reservoir (pure-Aether synthesis: 30 charge -> 1 magofuel, no chemfuel, WorkGiver_LoadSynthChemfuel skip, full legacy fallback when AetherFlow disabled); ScenPart_MagicalShipArrival fix for multi-layer ruins/floors and starter thruster exhaust clearance; 9-language Odyssey localization parity."
+        },
         {
           "version": "1.7.2.131",
           "date": "2026-12-28",
@@ -64,11 +69,6 @@
           "version": "1.7.2.121",
           "date": "2026-12-25",
           "note": "Add Output fluid filter gizmo/persistence/clipboard to Aether Pump Outlets and route PushFluid only across matching outlets; enforce fluid filters in Pump VacuumBehind and Reservoir SiphonIn modes (9 languages); fix missing ITab_Bills crafting tab on Memory Crystal Node (TM_MemoryCrystalNode)."
-        },
-        {
-          "version": "1.7.2.120",
-          "date": "2026-12-25",
-          "note": "Universal modded wall/embrasure Aether Flow support (AetherPermeabilityExtension, walkable walls); Anomaly Shambler necrotic Mending; third-party compat moved to Integrations; 3-tier Paracyte accelerators & Aether balance buffs (yield 10, reservoir 1500, pumps r=2, crystallizer 9h); Manaweave excluded from non-magic default bills; Shaman ChainLightning 30s CD; Area_TMChargeBattery + autocast; 9-language AUTO tooltips; Legion/Mimic spell picker (+ double Mimic error fix); flying summon & Voidseeker guards; PR #38-#43 by GrigorievNick (all melee golems parry, passive crab hauler, awake golem energy on load, rest/recharge draft fix, medieval mecha golem overhaul, golem wiki); isolate Controller post-write hooks & remove class progression startup soft-lock (9-language error details + Config path, no restart loop); EN/RU READMEs, BSD-3 license, docs."
         }
       ]
     },
@@ -112,9 +112,14 @@
       "packageId": "huginn.rwom.integrations",
       "workshopId": 3833946677,
       "name": "RWoM Integrations",
-      "version": "1.7.2.49",
-      "updatedDate": "2026-12-28",
+      "version": "1.7.2.50",
+      "updatedDate": "2026-12-29",
       "changelog": [
+        {
+          "version": "1.7.2.50",
+          "date": "2026-12-29",
+          "note": "Add optional compatibility for Ascension (cruesoe.ascension, Workshop 3861020663) and Research: Organized (cruesoe.research.organized, Workshop 3710900933). AscensionCompat resolves the Neolithic Mastery softlock by aligning TM_HollowGolemArtifactsRD to Medieval (matching TM_ArcaneArtifacts), holds TM_OpportunitySite_ArcaneBandits until Medieval (configurable in Ascension settings), and adds 9-language localized quest names. ResearchOrganizedCompat preserves the dedicated Magic (TMagic) tab before Anomaly with per-project era colors and auto-layout (still merges into Main when Combine All Tabs is enabled), and aligns TM_HollowGolemArtifactsRD to Medieval to prevent prerequisite era-promotion warnings and cost drift."
+        },
         {
           "version": "1.7.2.49",
           "date": "2026-12-28",
@@ -169,11 +174,6 @@
           "version": "1.7.2.39",
           "date": "2026-12-23",
           "note": "Community PR #10-#11 by GrigorievNick: Combat Extended support for the RoM golems series (CE melee stats, body shapes, stone golem smash, Brand: Melee CE parry/counter, VMM brand root loaded only without CE), rescaled golem MeleeParryChance for CE StatPart_NonHumanParry & postProcessCurve, and 8 non-English DefInjected translations for MO, Epochs, VMM, and CE compat patches."
-        },
-        {
-          "version": "1.7.2.38",
-          "date": "2026-12-23",
-          "note": "Golems Extended mod integrations by GrigorievNick (PR #8-#9: Exiled Golemancer scenario with Medieval Overhaul & Epochs Golems; Brand: Melee raises Vanilla Melee Modes parry & counter); Isekai RPG Leveling RoM tree compatibility patches; added As above, So below II (astryl.AsAboveSoBelow2) to loadAfter."
         }
       ]
     },

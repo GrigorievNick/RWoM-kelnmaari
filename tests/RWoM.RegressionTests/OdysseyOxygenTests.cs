@@ -158,20 +158,20 @@ internal static class OdysseyOxygenTests
     static void PlanetIdle()
     {
         var p = new Pump(); p.Mana(5); p.Fuel.Refuel(2); p.Mode("Magicyte");
-        p.Tick(60); Near(9.9, p.Credit, "vacuum prepays one crystal");
+        p.Tick(60); Near(9.87, p.Credit, "vacuum prepays one crystal");
         map.Biome.inVacuum = false;
         p.Tick(120); Near(0, p.LastSupplied, "planet atmosphere cannot buy output");
-        Near(9.9, p.Credit, "planet keeps paid crystal residue");
+        Near(9.87, p.Credit, "planet keeps paid crystal residue");
         Near(1, p.Fuel.Fuel, "planet does not burn another crystal");
         p.Mode("Mana"); p.Tick(180);
         Near(5, p.Charge, "planet keeps stored mana after mode switch");
         p.Oxygen.GetType().GetProperty("OutputMode")!.SetValue(p.Oxygen, Enum.Parse(T("OxygenOutputMode"), "PipeNetwork"));
-        p.Tick(240); Near(.1, p.LastSupplied, "pipe demand stays paid on planet");
-        Near(4.9, p.Charge, "planet pipe supply debits mana");
+        p.Tick(240); Near(.13, p.LastSupplied, "pipe demand stays paid on planet");
+        Near(4.87, p.Charge, "planet pipe supply debits mana");
         p.Oxygen.GetType().GetProperty("OutputMode")!.SetValue(p.Oxygen, Enum.Parse(T("OxygenOutputMode"), "Atmosphere"));
-        p.Tick(300); Near(4.9, p.Charge, "return to atmosphere idles");
+        p.Tick(300); Near(4.87, p.Charge, "return to atmosphere idles");
         p.Mode("Magicyte"); map.Biome.inVacuum = true; p.Tick(360);
-        Near(9.8, p.Credit, "vacuum resumes retained paid residue");
+        Near(9.74, p.Credit, "vacuum resumes retained paid residue");
         Near(1, p.Fuel.Fuel, "resume never pays crystal twice");
     }
 
@@ -180,13 +180,13 @@ internal static class OdysseyOxygenTests
         var p = new Pump();
         p.Mana(1);
         p.Tick(60);
-        Near(.1, p.LastSupplied, "pulse supply capped at configured budget");
-        Near(.9, p.Charge, "mana paid first");
+        Near(.13, p.LastSupplied, "pulse supply capped at configured budget");
+        Near(.87, p.Charge, "mana paid first");
         p.Tick(60);
         Near(0, p.LastSupplied, "duplicate pulse rejected");
         p.Tick(120);
-        Near(.1, p.LastSupplied, "next pulse");
-        Near(.8, p.Charge, "second payment");
+        Near(.13, p.LastSupplied, "next pulse");
+        Near(.74, p.Charge, "second payment");
     }
 
     static void Magicyte()
@@ -199,17 +199,17 @@ internal static class OdysseyOxygenTests
         p.Mode("Magicyte");
         p.Mana(2);
         p.Tick(120);
-        Near(.1, p.LastSupplied, "magicyte funds one pulse");
+        Near(.13, p.LastSupplied, "magicyte funds one pulse");
         Near(1, p.Fuel.Fuel, "one whole magicyte prepays residue");
-        Near(9.9, p.Credit, "paid residue retained");
+        Near(9.87, p.Credit, "paid residue retained");
         Near(2, p.Charge, "magicyte mode never pays mana");
         p.Mode("Mana");
         p.Tick(180);
-        Near(1.9, p.Charge, "explicit mana mode pays buffer");
-        Near(9.9, p.Credit, "switch does not consume or erase magicyte residue");
+        Near(1.87, p.Charge, "explicit mana mode pays buffer");
+        Near(9.87, p.Credit, "switch does not consume or erase magicyte residue");
         p.Mode("Magicyte");
         p.Tick(240);
-        Near(9.8, p.Credit, "return uses existing residue");
+        Near(9.74, p.Credit, "return uses existing residue");
         Near(1, p.Fuel.Fuel, "no duplicate crystal payment");
     }
 
@@ -223,8 +223,8 @@ internal static class OdysseyOxygenTests
         Near(.05, a.LastSupplied, "partial last mana returns only paid amount");
         Near(0, a.Charge, "partial charge consumed once");
         b.Tick(60);
-        Near(.1, b.LastSupplied, "second pump independently limited");
-        Near(.9, b.Charge, "second pump pays itself");
+        Near(.13, b.LastSupplied, "second pump independently limited");
+        Near(.87, b.Charge, "second pump pays itself");
         var source = (ThingComp)Activator.CreateInstance(T("CompMagofuelReservoir"))!;
         source.parent = new ThingWithComps
         {
@@ -283,23 +283,23 @@ internal static class OdysseyOxygenTests
         }
 
         Check.Equal("Magicyte", Get(loaded.Value.Oxygen, "SupplyMode").ToString()!, "mode survives real Scribe");
-        Near(9.9, loaded.Value.Credit, "paid local residue survives");
+        Near(9.87, loaded.Value.Credit, "paid local residue survives");
         Near(2, loaded.Value.Fuel.Fuel, "physical magicyte remains integral");
         Near(7, loaded.Value.Charge, "independent mana buffer survives");
         loaded.Value.Tick(60);
         Near(0, loaded.Value.LastSupplied, "load cannot repeat same pulse");
         loaded.Value.Tick(6000);
-        Near(.1, loaded.Value.LastSupplied, "missed ticks do not catch up supply");
-        Near(9.8, loaded.Value.Credit, "only one current pulse paid after load gap");
+        Near(.13, loaded.Value.LastSupplied, "missed ticks do not catch up supply");
+        Near(9.74, loaded.Value.Credit, "only one current pulse paid after load gap");
         Set(loaded.Value.Oxygen.parent, "mapIndexOrState", (sbyte)-1);
         var holder = new ThingOwner<Thing>();
         holder.TryAdd(loaded.Value.Oxygen.parent);
         loaded.Value.Tick(6060);
-        Near(9.8, loaded.Value.Credit, "held machine retains paid residue without operating");
+        Near(9.74, loaded.Value.Credit, "held machine retains paid residue without operating");
         holder.Remove(loaded.Value.Oxygen.parent);
         Set(loaded.Value.Oxygen.parent, "mapIndexOrState", (sbyte)0);
         loaded.Value.Tick(6120);
-        Near(9.7, loaded.Value.Credit, "reinstalled machine resumes original paid residue");
+        Near(9.61, loaded.Value.Credit, "reinstalled machine resumes original paid residue");
     }
 
     public sealed class SignalComp : ThingComp
@@ -336,8 +336,8 @@ internal static class OdysseyOxygenTests
         p.Mode("Magicyte");
         signal.Action = null;
         p.Tick(120);
-        Near(.1, p.LastSupplied, "next pulse uses retained payment");
-        Near(9.9, p.Credit, "retained payment consumed once");
+        Near(.13, p.LastSupplied, "next pulse uses retained payment");
+        Near(9.87, p.Credit, "retained payment consumed once");
         var q = new Pump(15);
         q.Mode("Magicyte");
         q.Fuel.Refuel(1);
@@ -365,7 +365,7 @@ internal static class OdysseyOxygenTests
         q.Tick(180);
         Near(0, q.LastSupplied, "throwing pulse cannot replay");
         q.Tick(240);
-        Near(.1, q.LastSupplied, "next pulse uses paid unit after callback exception");
+        Near(.13, q.LastSupplied, "next pulse uses paid unit after callback exception");
     }
 
     static void Invalid()
@@ -392,7 +392,7 @@ internal static class OdysseyOxygenTests
         Near(1, p.Fuel.Fuel, "custom multiplier cannot create paid balance");
         Set(p.Fuel.Props, "fuelMultiplier", 1f);
         p.Tick(120);
-        Near(.1, p.LastSupplied, "valid native unit prepays");
+        Near(.13, p.LastSupplied, "valid native unit prepays");
         var raw = p.Fuel.Props.fuelFilter.AnyAllowedDef;
         raw.thingClass = typeof(Thing);
         raw.destroyable = true;
@@ -418,7 +418,7 @@ internal static class OdysseyOxygenTests
 
         Near(1, p.Fuel.Fuel, "native refill accepts exactly whole item after prepay");
         Check.Equal(true, stack.Destroyed, "whole raw magicyte item consumed by native refill");
-        Near(9.9, p.Credit, "native refill does not erase paid fractional residue");
+        Near(9.87, p.Credit, "native refill does not erase paid fractional residue");
     }
 
     static void Rounding()
@@ -527,9 +527,9 @@ internal static class OdysseyOxygenTests
             Near(10, pump.Charge, "empty reservoir automatically supplies oxygen from magofuel");
             Near(2, fuel.Fuel, "one whole magofuel paid");
             Pulse(60); Near(2, fuel.Fuel, "same tick cannot convert again");
-            pump.Mana(9.9f); Pulse(120);
+            pump.Mana(9.87f); Pulse(120);
             Near(10, pump.Charge, "fractional oxygen deficit refilled");
-            Near(9.9, (float)Get(source, "StoredMana"), "unused whole-fuel yield stays in reservoir");
+            Near(9.87, (float)Get(source, "StoredMana"), "unused whole-fuel yield stays in reservoir");
             Near(1, fuel.Fuel, "fractional deficit consumes one whole unit only");
             Pulse(180); Near(1, fuel.Fuel, "full receiver does not burn fuel");
             Set(source, "storedMana", 0f); pump.Mana(0);
@@ -549,7 +549,7 @@ internal static class OdysseyOxygenTests
             Near(0, pump.Charge, "throw does not credit receiver");
             signal.Action = null; Pulse(480); Near(0, pump.Charge, "failed pulse cannot replay");
             Pulse(540); Near(10, pump.Charge, "next pulse transfers retained charge without second payment");
-            pump.Tick(540); Near(.1, pump.LastSupplied, "automatically converted fuel funds oxygen supply");
+            pump.Tick(540); Near(.13, pump.LastSupplied, "automatically converted fuel funds oxygen supply");
             Set(source, "storedMana", 0f); pump.Mana(0); fuel.Refuel(1);
             signal.Action = s => { if (s == "RanOutOfFuel") Set(beaconParent, "positionInt", new IntVec3(30, 0, 30)); };
             Pulse(600);
@@ -565,11 +565,11 @@ internal static class OdysseyOxygenTests
         Near(10, (float)Get(source, "StoredMana"), "native network transfer debits the A2 source");
         Near(1, pump.Fuel.Fuel, "mana channel never consumes local raw magicyte");
         pump.Tick(60);
-        Near(.1, pump.LastSupplied, "received network charge funds oxygen supply");
+        Near(.13, pump.LastSupplied, "received network charge funds oxygen supply");
         Set(Find.TickManager, "ticksGameInt", 120);
         graph.MapComponentTick();
         Near(10, pump.Charge, "next network tick honors configured target and only restores spent amount");
-        Near(9.9, (float)Get(source, "StoredMana"), "top-up debits only accepted fraction");
+        Near(9.87, (float)Get(source, "StoredMana"), "top-up debits only accepted fraction");
         pump.Oxygen.PostDeSpawn(map);
         receiver.PostDeSpawn(map);
     }

@@ -188,15 +188,15 @@ internal static class OdysseyThermalTests
         var c = Generator();
         Near(-100, Temp(), "unpaid native cold");
         Tick(60);
-        Near(21, Temp(20), "radius five edge warm");
-        Near(-100, Temp(21), "outside cold");
-        Near(.919f, Charge(c), "unique circle paid");
+        Near(21, Temp(25), "radius ten edge warm");
+        Near(-100, Temp(26), "outside cold");
+        Near(.683f, Charge(c), "unique circle paid");
         Tick(60);
-        Near(.919f, Charge(c), "repeat no debit");
+        Near(.683f, Charge(c), "repeat no debit");
         nativeTemperature = 100;
         Near(100, Temp(), "hot remains hot");
         Tick(120);
-        Near(.919f, Charge(c), "warm field no cost");
+        Near(.683f, Charge(c), "warm field no cost");
         nativeTemperature = -100;
         Tick(180);
         Near(21, Temp(), "ground cold warmed");
@@ -206,7 +206,7 @@ internal static class OdysseyThermalTests
         nativeTemperature = -100;
         Near(-100, Temp(), "move immediate invalidation");
         Tick(180);
-        Near(.838f, Charge(c), "move cannot repeat payment");
+        Near(.366f, Charge(c), "move cannot repeat payment");
         Tick(240);
         Near(21, Temp(), "next pulse resumes");
         Set(Find.TickManager, "ticksGameInt", 300);
@@ -229,11 +229,11 @@ internal static class OdysseyThermalTests
         }
 
         )
-            for (int x = -5; x <= 5; x++)
-                for (int z = -5; z <= 5; z++)
-                    if (x * x + z * z <= 25)
+            for (int x = -10; x <= 10; x++)
+                for (int z = -10; z <= 10; z++)
+                    if (x * x + z * z <= 100)
                         cells.Add(center + new IntVec3(x, 0, z));
-        Near(21, Temp(25), "one source warms entire network union");
+        Near(21, Temp(30), "one source warms entire network union");
         Near(1 - cells.Count * .001f, Charge(a), "unique union cells paid by one source");
         a.PostDeSpawn(map);
         Set(a.parent, "mapIndexOrState", (sbyte)-1);
@@ -264,7 +264,7 @@ internal static class OdysseyThermalTests
         c.parent.AllComps.Add(broken);
         Tick(60);
         Near(90, Charge(c), "withdraw limited to reservoir maxTransfer");
-        Near(-100 + 121 * (10f / 16.2f), Temp(), "bounded withdrawal gives partial field");
+        Near(-100 + 121 * (10f / (317f * .2f)), Temp(), "bounded withdrawal gives partial field");
         Set(flick, "switchOnInt", false);
         Near(-100, Temp(), "flick invalidates immediately");
         Tick(120);
@@ -288,7 +288,7 @@ internal static class OdysseyThermalTests
     {
         var c = Generator();
         Tick(60);
-        Near(.919f, Charge(c), "first map prepaid");
+        Near(.683f, Charge(c), "first map prepaid");
         c.PostDeSpawn(map);
         var destination = (Map)RuntimeHelpers.GetUninitializedObject(typeof(Map));
         destination.info = new MapInfo
@@ -308,11 +308,11 @@ internal static class OdysseyThermalTests
         Set(c.parent, "mapIndexOrState", (sbyte)1);
         c.PostSpawnSetup(false);
         other.MapComponentTick();
-        Near(.919f, Charge(c), "map transfer cannot repay same interval");
+        Near(.683f, Charge(c), "map transfer cannot repay same interval");
         Near(-100, GenTemperature.GetTemperatureForCell(c.parent.Position, destination), "moved source cannot reuse old paid geometry");
         Set(Find.TickManager, "ticksGameInt", 120);
         other.MapComponentTick();
-        Near(.838f, Charge(c), "next interval pays once on new map");
+        Near(.366f, Charge(c), "next interval pays once on new map");
         Near(21, GenTemperature.GetTemperatureForCell(c.parent.Position, destination), "new map next pulse warmth");
     }
 
@@ -406,7 +406,7 @@ internal static class OdysseyThermalTests
     {
         var c = Generator(mana: .04f);
         Tick(60);
-        float expected = -100 + 121 * (.04f / .081f);
+        float expected = -100 + 121 * (.04f / .317f);
         Near(expected, Temp(), "partial payment applied once");
         GenTemperature.TryGetTemperatureForCell(new IntVec3(15, 0, 15), map, out float direct);
         Near(expected, direct, "direct native Try agrees");
@@ -470,7 +470,7 @@ internal static class OdysseyThermalTests
         Near(-100, Temp(), "old save with no thermal keys restores no field");
         float beforeOld = Charge(c);
         Tick(180);
-        Near(beforeOld - .081f, Charge(c), "old save initializes a fresh paid pulse");
+        Near(beforeOld - .317f, Charge(c), "old save initializes a fresh paid pulse");
     }
 
     public sealed class ColdPlant : Plant
@@ -591,7 +591,7 @@ internal static class OdysseyThermalTests
         float before = cold.Severity;
         giver.OnIntervalPassed(pawn, null !);
         Check.Equal(true, cold.Severity < before, "native hypothermia recovery inside field");
-        Set(plant, "positionInt", new IntVec3(21, 0, 15));
+        Set(plant, "positionInt", new IntVec3(26, 0, 15));
         plant.CheckCold();
         Check.Equal(2, plant.ColdLeafless, "outside native leafless branch remains");
         Near(0, plant.GrowthRateFactor_Temperature, "outside growth stays cold");

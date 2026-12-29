@@ -10,7 +10,7 @@
   <TM_ManaNetworkTargetDesc>確保したいマナ貯蔵量を容量の10%〜100%で設定します。</TM_ManaNetworkTargetDesc>
   <TM_ManaNetworkConnected>ビーコンネットワーク: 接続済み</TM_ManaNetworkConnected>
   <TM_ManaNetworkDisconnected>ビーコンネットワーク: 未接続</TM_ManaNetworkDisconnected>
-  <TM_ManaBeaconInspect>接続ビーコン数: {0}\n範囲: 5マス\nネットワーク転送速度: 毎秒 10 マナ・5 マゴ燃料</TM_ManaBeaconInspect>
+  <TM_ManaBeaconInspect>接続ビーコン数: {0}\n範囲: 10マス\nネットワーク転送速度: 毎秒 10 マナ・5 マゴ燃料</TM_ManaBeaconInspect>
   <TM_ManaNetworkUnsupportedFuel>マゴ燃料転送不可: 燃料設定に互換性がありません。</TM_ManaNetworkUnsupportedFuel>
   <TM_ManaNetworkManaPriority>マナ優先度: {0}</TM_ManaNetworkManaPriority>
   <TM_ManaNetworkFuelPriority>マゴ燃料優先度: {0}</TM_ManaNetworkFuelPriority>

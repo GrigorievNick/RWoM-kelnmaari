@@ -87,7 +87,7 @@ internal static class OdysseySiphonDefinitionTests
         string[] langs=["English","Russian","Ukrainian","Spanish","ChineseSimplified","Portuguese","PortugueseBrazilian"];
         Dictionary<string,string> Keys(string lang)=>XDocument.Load(Path.Combine(f.Repository,"v1.7/Odyssey/Languages",lang,"Keyed/TM_ManaSiphon.xml")).Root!.Elements().ToDictionary(x=>x.Name.LocalName,x=>x.Value);
         var english=Keys("English");
-        Check.Equal(true,new[]{"TM_SiphonReserveLabel","TM_SiphonReserveDesc","TM_SiphonDonationLabel","TM_SiphonDonationDesc","TM_SiphonInspect","TM_SiphonNoTanks","TM_SiphonNeedsFullMana"}.ToHashSet().SetEquals(english.Keys),"all siphon UI keys");
+        Check.Equal(true,new[]{"TM_SiphonReserveLabel","TM_SiphonReserveDesc","TM_SiphonDonationLabel","TM_SiphonDonationDesc","TM_SiphonInspect","TM_SiphonNoTanks","TM_SiphonNeedsFullMana","TM_SiphonSourceModeLabel","TM_SiphonSourceModeDesc","TM_SiphonSourceModeBoth","TM_SiphonSourceModeAetherOnly","TM_SiphonSourceModeMagesOnly","TM_SiphonAetherInspect","TM_SiphonPipeInspect"}.ToHashSet().SetEquals(english.Keys),"all siphon UI keys");
         string Tokens(string s)=>string.Join("|",Regex.Matches(s,@"\{[^{}]+\}").Select(m=>m.Value).OrderBy(x=>x));
         foreach(var lang in langs)
         {

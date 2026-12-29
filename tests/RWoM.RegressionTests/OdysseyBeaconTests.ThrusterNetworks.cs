@@ -72,9 +72,9 @@ internal static partial class OdysseyBeaconTests
     static void ShipNetworks()
     {
         var floors=ShipFloor(); var engine=NativeEngine(floors);
-        var a=Make("ManaBeacon",10,10); var relay=Make("ManaBeacon",15,10); var b=Make("ManaBeacon",20,10);
+        var a=Make("ManaBeacon",10,10); var relay=Make("ManaBeacon",15,10); var b=Make("ManaBeacon",25,10);
         var source=Tank(9,9); source.parent.def.defName="TM_MagofuelReservoir"; var fuel=AddFuel(source,60);
-        var thruster=NativeThruster(engine,21,10,10);
+        var thruster=NativeThruster(engine,26,10,10);
         Check.Equal(1,MagicalThrusterFuel.Sources(thruster).Count,"connected ship reservoir found through relay");
         floors.Remove(relay.parent.Position);
         Check.Equal(0,MagicalThrusterFuel.Sources(thruster).Count,"ground relay cannot bridge two ship networks");

@@ -7,4 +7,11 @@
   <TM_SiphonNoTanks>マナを受け入れ可能な接続済みタンクがありません。</TM_SiphonNoTanks>
   <TM_SiphonDonationLabel>1回あたりの最大供出量</TM_SiphonDonationLabel>
   <TM_SiphonInspect>個人予備マナ: {0} / 1回あたりの最大供出量: {1}</TM_SiphonInspect>
+  <TM_SiphonSourceModeLabel>供給源: {0}</TM_SiphonSourceModeLabel>
+  <TM_SiphonSourceModeDesc>周囲のエーテルを吸収するか、魔術師からマナを受け取るか、両方を使用するかを選択します。</TM_SiphonSourceModeDesc>
+  <TM_SiphonSourceModeBoth>エーテル + 魔術師</TM_SiphonSourceModeBoth>
+  <TM_SiphonSourceModeAetherOnly>エーテルのみ</TM_SiphonSourceModeAetherOnly>
+  <TM_SiphonSourceModeMagesOnly>魔術師のみ</TM_SiphonSourceModeMagesOnly>
+  <TM_SiphonAetherInspect>エーテル密度: {0} / 採取: {1}/秒</TM_SiphonAetherInspect>
+  <TM_SiphonPipeInspect>パイプ流入: {0}</TM_SiphonPipeInspect>
 </LanguageData>

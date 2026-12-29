@@ -13,6 +13,7 @@ namespace TorannMagic.Odyssey
     {
         public bool includeReservoir;
         [ThreadStatic] internal static ScenPart_MagicalShipArrival active;
+        [ThreadStatic] internal static HashSet<IntVec3> intendedSubstructure;
         public override void ExposeData()
         {
             base.ExposeData();
@@ -21,19 +22,115 @@ namespace TorannMagic.Odyssey
         public override void GenerateIntoMap(Map map)
         {
             var previous = active;
+            var previousCells = intendedSubstructure;
             var existing = new HashSet<Thing>(map.listerThings.AllThings);
+            var placedCells = new HashSet<IntVec3>();
             active = this;
+            intendedSubstructure = placedCells;
             try
             {
                 base.GenerateIntoMap(map);
+                var newEngines = new List<Building_GravEngine>();
+                var newThrusters = new List<ThingWithComps>();
+                var newShipThings = new List<Thing>();
                 foreach (Thing thing in map.listerThings.AllThings)
-                    if (!existing.Contains(thing) && (thing.def.defName == "TM_MagicalGravEngine" || thing.def.defName == "TM_MagofuelReservoir"))
+                {
+                    if (existing.Contains(thing)) continue;
+                    if (thing.def.defName == "TM_MagicalGravEngine" || thing.def.defName == "TM_MagofuelReservoir")
                     {
                         var fuel = thing.TryGetComp<CompRefuelable>();
                         if (fuel != null && fuel.Fuel > 100f) fuel.ConsumeFuel(fuel.Fuel - 100f);
                     }
+                    if (thing is Building_GravEngine engine && thing.def.defName == "TM_MagicalGravEngine")
+                        newEngines.Add(engine);
+                    else if (thing is ThingWithComps twc && thing.def.defName == "TM_SmallMagicalThruster")
+                        newThrusters.Add(twc);
+
+                    if (thing.def == ThingDefOf.GravshipHull || thing.def == ThingDefOf.Door || thing.def == ThingDefOf.PilotConsole
+                        || thing.def.defName == "TM_MagicalGravEngine" || thing.def.defName == "TM_SmallMagicalThruster"
+                        || thing.def.defName == "TM_ManaBeacon" || thing.def.defName == "TM_MagofuelReservoir")
+                        newShipThings.Add(thing);
+                }
+
+                if (newEngines.Count > 0 && map.terrainGrid != null)
+                {
+                    EnsureStarterSubstructure(map, newShipThings, placedCells);
+                    ClearStarterThrusterExhaust(map, newThrusters);
+                    foreach (var engine in newEngines)
+                    {
+                        engine.ForceSubstructureDirty();
+                        _ = engine.ValidSubstructure;
+                    }
+                }
             }
-            finally { active = previous; }
+            finally
+            {
+                active = previous;
+                intendedSubstructure = previousCells;
+            }
+        }
+
+        internal static void EnsureFoundation(TerrainGrid grid, IntVec3 cell, TerrainDef foundation)
+        {
+            if (grid == null || foundation == null) return;
+            for (int i = 0; i < 4 && grid.TempTerrainAt(cell) != null; i++)
+                grid.RemoveTempTerrain(cell, false);
+            for (int i = 0; i < 8 && grid.UnderTerrainAt(cell) != null; i++)
+                grid.RemoveTopLayer(cell, false);
+            TerrainDef existing = grid.FoundationAt(cell);
+            if (existing != null && existing != foundation)
+                grid.RemoveFoundation(cell, false);
+            if (grid.FoundationAt(cell) != foundation)
+                grid.SetFoundation(cell, foundation);
+        }
+
+        private static void EnsureStarterSubstructure(Map map, List<Thing> shipThings, HashSet<IntVec3> placedCells)
+        {
+            TerrainDef sub = TerrainDefOf.Substructure;
+            if (sub == null) return;
+            var grid = map.terrainGrid;
+            foreach (var cell in placedCells)
+            {
+                if (cell.InBounds(map) && grid.FoundationAt(cell) != sub)
+                    EnsureFoundation(grid, cell, sub);
+            }
+            foreach (var thing in shipThings)
+            {
+                foreach (var cell in thing.OccupiedRect())
+                {
+                    if (cell.InBounds(map) && grid.FoundationAt(cell) != sub)
+                        EnsureFoundation(grid, cell, sub);
+                }
+            }
+        }
+
+        private static void ClearStarterThrusterExhaust(Map map, List<ThingWithComps> thrusters)
+        {
+            if (thrusters.Count == 0) return;
+            var exhaust = new List<IntVec3>();
+            foreach (var thruster in thrusters)
+            {
+                var comp = thruster.GetComp<CompGravshipThruster>();
+                if (comp?.Props == null) continue;
+                exhaust.Clear();
+                comp.Props.GetExclusionZone(thruster.Position, thruster.Rotation, ref exhaust);
+                foreach (var cell in exhaust)
+                {
+                    if (!cell.InBounds(map)) continue;
+                    var edifice = cell.GetEdifice(map);
+                    if (edifice != null && !edifice.Destroyed)
+                        edifice.Destroy(DestroyMode.Vanish);
+                    if (map.roofGrid?.Roofed(cell) == true)
+                        map.roofGrid.SetRoof(cell, null);
+                }
+                foreach (var cell in GenAdj.CellsAdjacentAlongEdge(thruster.Position, thruster.Rotation, thruster.def.size, thruster.Rotation.Opposite.AsInt))
+                {
+                    if (!cell.InBounds(map)) continue;
+                    if (map.roofGrid?.Roofed(cell) == true)
+                        map.roofGrid.SetRoof(cell, null);
+                }
+                comp.PostSpawnSetup(false);
+            }
         }
     }
 
@@ -102,11 +199,11 @@ namespace TorannMagic.Odyssey
             // RimWorld 1.7 rejects foundations on a removable floor (e.g. a
             // generated ruin). Only clear it when the scenario actually places
             // a hull cell after the native sketch's collision checks.
-            if (ScenPart_MagicalShipArrival.active != null && foundation == TerrainDefOf.Substructure &&
-                grid.UnderTerrainAt(cell) != null)
+            if (ScenPart_MagicalShipArrival.active != null && foundation == TerrainDefOf.Substructure)
             {
-                if (grid.TempTerrainAt(cell) != null) grid.RemoveTopLayer(cell, false);
-                grid.RemoveTopLayer(cell, false);
+                ScenPart_MagicalShipArrival.intendedSubstructure?.Add(cell);
+                ScenPart_MagicalShipArrival.EnsureFoundation(grid, cell, foundation);
+                return;
             }
             grid.SetFoundation(cell, foundation);
         }
