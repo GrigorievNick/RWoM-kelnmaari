@@ -91,4 +91,8 @@
   <TM_ResColor_Tip>Özel RGB / hex renk seçmek için renk çubuğuna veya Düzenle'ye tıklayın. Değişiklikler anında uygulanır.</TM_ResColor_Tip>
   <TM_MagicalProstheticsArtificial>Büyülü protezleri yapay uzuv olarak say</TM_MagicalProstheticsArtificial>
   <TM_MagicalProstheticsArtificialDesc>Etkinleştirildiğinde (varsayılan), üretilen büyüsel uzuvlar, gözler, omurgalar ve organlar Vücut Modifiye Edici, Transhümanist, Vücut Safçısı ve İdeoloji ilkelerinde sayılır. Doğal saymak için kapatın. Druid Yeniden Büyümesi her zaman doğaldır.</TM_MagicalProstheticsArtificialDesc>
+  <TM_ParacyteSoftCap>Paracyte / arkan yoğunluk yumuşak limiti:</TM_ParacyteSoftCap>
+  <TM_ParacyteSoftCapDesc>Haritadaki her Paracyte çalısı 1, yaşayan her büyücü (alttaki seçenek açıksa, Faceless hariç) 2 sayılır. Bu sınırın üzerindeki her fazla puan harita genelinde mana yenilenmesini düşürür (amount -= 0.000005 × fazlalık). Varsayılan: 50 (aralık 0–500).</TM_ParacyteSoftCapDesc>
+  <TM_ParacyteMagesCount>Yaşayan büyücüleri Paracyte yumuşak limitine dahil et</TM_ParacyteMagesCount>
+  <TM_ParacyteMagesCountDesc>Açıkken (varsayılan), haritadaki her yaşayan büyücü (hayvan, yabani ve Faceless hariç) yumuşak limite 2 ekler. Yalnızca Paracyte çalılarını saymak için kapatın.</TM_ParacyteMagesCountDesc>
 </LanguageData>

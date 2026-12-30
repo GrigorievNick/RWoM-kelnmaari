@@ -902,10 +902,48 @@ internal static class PlayerReportsBatchTests
         Check.Equal(-40f, heatComp.Props.heatPerSecond, "Cooler lvl 3 heatPerSecond");
         Check.Equal(-22f, heatComp.Props.heatPushMinTemperature, "Cooler lvl 3 min temp lowered to -22C");
 
-        // 2. TM_KnowledgePlanter declares wipesPlants=true in XML.
+        // 2. TM_KnowledgePlanter must NOT declare wipesPlants=true (otherwise GenSpawn.SpawningWipes deletes
+        //    planted Trees of Knowledge on save load!). Wild ground clutter is cleared only on fresh placement.
+        //    Also verify the AllowSow toggle defaults true and gates IPlantToGrowSettable.CanAcceptSowNow().
         var atlasDoc = XDocument.Load(Path.Combine(f.Repository, "v1.7/Defs/ColonyAtlas/ColonyAtlas_Defs.xml"));
         var planterEl = DefNamed(atlasDoc, "ThingDef", "TM_KnowledgePlanter");
-        Check.Equal("true", planterEl.Element("wipesPlants")?.Value, "TM_KnowledgePlanter sets wipesPlants=true");
+        Check.Equal(true, planterEl.Element("wipesPlants")?.Value != "true", "TM_KnowledgePlanter must not set wipesPlants=true");
+
+        var planterDef = Uninit<ThingDef>();
+        planterDef.defName = "TM_KnowledgePlanter";
+        planterDef.category = ThingCategory.Building;
+        planterDef.building = new BuildingProperties { sowTag = "TM_KnowledgePlanter" };
+        planterDef.comps = [];
+        var treeDef = Uninit<ThingDef>();
+        treeDef.defName = "TM_TreeOfKnowledge";
+        treeDef.category = ThingCategory.Plant;
+        Check.Equal(false, GenSpawn.SpawningWipes(planterDef, treeDef), "GenSpawn.SpawningWipes must preserve Tree of Knowledge inside Knowledge Planter on load");
+
+        var planter = new TorannMagic.ColonyAtlas.Building_KnowledgePlanter { def = planterDef };
+        var settable = (IPlantToGrowSettable)planter;
+        Check.Equal(true, planter.AllowSow, "Knowledge Planter AllowSow defaults true");
+        Check.Equal(true, settable.CanAcceptSowNow(), "Knowledge Planter accepts sowing when AllowSow=true");
+        planter.AllowSow = false;
+        Check.Equal(false, settable.CanAcceptSowNow(), "Knowledge Planter blocks sowing when AllowSow=false");
+
+        string planterXml = Path.Combine(f.WorkingDirectory, "knowledge-planter-scribe.xml");
+        var addedPlanterDef = DefDatabase<ThingDef>.GetNamedSilentFail("TM_KnowledgePlanter") == null;
+        if (addedPlanterDef) DefDatabase<ThingDef>.Add(planterDef);
+        try
+        {
+            planter.def = DefDatabase<ThingDef>.GetNamed("TM_KnowledgePlanter");
+            Scribe.saver.InitSaving(planterXml, "Planter");
+            try { planter.ExposeData(); } finally { Scribe.saver.FinalizeSaving(); }
+            var loadedPlanter = new TorannMagic.ColonyAtlas.Building_KnowledgePlanter();
+            Scribe.loader.InitLoading(planterXml);
+            try { loadedPlanter.ExposeData(); } finally { Scribe.loader.FinalizeLoading(); }
+            Check.Equal(false, loadedPlanter.AllowSow, "Knowledge Planter AllowSow persists across save/load");
+        }
+        finally
+        {
+            if (addedPlanterDef)
+                DefDatabase<ThingDef>.AllDefsListForReading.Remove(planterDef);
+        }
 
         // 3. SuperSoldierWeapons matches Revia shard cannon (Shot_Shotgun), *_Unique base weapons, and weaponTags while excluding snipers.
         var existingRifles = DefDatabase<WeaponCategoryList>.GetNamedSilentFail("TM_Category_Rifles");

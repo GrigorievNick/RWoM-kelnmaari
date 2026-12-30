@@ -257,7 +257,7 @@ Exclusively usable by non-gifted combatants (no magic/might class).</TM_AetherBe
   <TM_AetherSource_WildBloom>Stabilizer: absorbs &gt;200% ({0}) · releases &lt;50% (up to {1})</TM_AetherSource_WildBloom>
   <TM_AetherSource_WildBloomDesc>Natural crystal geode stabilizer (capacity 300 Aether units). Absorbs surplus ambient mana and local impurities whenever density exceeds 200%, and sublimates stored essence back into the air whenever density falls below 50% (releasing harmful outer crusts first and Wild Aether last).</TM_AetherSource_WildBloomDesc>
   <TM_AetherSource_Paracyte>Parasitic mana sink (counts toward map Paracyte soft cap)</TM_AetherSource_Paracyte>
-  <TM_AetherSource_ParacyteDesc>Arcane-parasitic shrub. Large concentrations of Paracyte bushes and active mages exceeding the map's Paracyte soft cap dampen global mage mana regeneration.</TM_AetherSource_ParacyteDesc>
+  <TM_AetherSource_ParacyteDesc>Arcane-parasitic shrub (1 pt each; living mages add 2 pts each when enabled). Exceeding the map's soft cap ONLY lowers map-wide mage mana regeneration (-0.000005 per excess point) — it does not spawn mana demons or events. Configure in Mod Settings: General → Arcane Density &amp; Daily Weakness.</TM_AetherSource_ParacyteDesc>
   <TM_AetherSource_ImpurityOnly>{0} {1}</TM_AetherSource_ImpurityOnly>
   <TM_AetherSource_CorpseWhenRotting>{0} {1} (when rotting)</TM_AetherSource_CorpseWhenRotting>
   <TM_AetherSource_CorpseDesc>Decaying remains exhale {0} {1} into the local Aether field, chilling living mortals (-50% mage mana recovery) while mending Undead injuries.</TM_AetherSource_CorpseDesc>
@@ -345,4 +345,6 @@ Exclusively usable by non-gifted combatants (no magic/might class).</TM_AetherBe
   <TM_AetherWorld_Layer_Orbit>Orbit</TM_AetherWorld_Layer_Orbit>
   <TM_AetherWorld_Layer_Both>Both</TM_AetherWorld_Layer_Both>
   <TM_AetherWorld_LayerTip>Switch planetary Aether flow overlay between Surface, Orbit, or Both layers.</TM_AetherWorld_LayerTip>
+  <TM_AetherSource_ParacyteLive>Paracyte cap: {0}/{1} ({2} bushes + {3} from mages) · no penalty</TM_AetherSource_ParacyteLive>
+  <TM_AetherSource_ParacyteLivePenalty>Paracyte cap: {0}/{1} ({2} bushes + {3} from mages) · -{4}/step regen</TM_AetherSource_ParacyteLivePenalty>
 </LanguageData>

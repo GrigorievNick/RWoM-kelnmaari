@@ -107,6 +107,50 @@ namespace TorannMagic.AutoCast
                 || job.def == AbilityUser.AbilityDefOf.CastAbilitySelf);
         }
 
+        public static bool IsInvalidAutocastEnemyTarget(Pawn caster, Thing targetThing)
+        {
+            if (targetThing is Pawn targetPawn)
+            {
+                if (targetPawn.Downed) return true;
+                // A prisoner keeps their original hostile faction even when calm/captive,
+                // so faction-level HostileTo flags them as enemies during FeedPatient/TendPatient.
+                if (targetPawn.IsPrisoner && !targetPawn.HostileTo(caster)) return true;
+            }
+            return false;
+        }
+
+        public static bool IsCareOrWardenJob(Job job)
+        {
+            string jobName = job?.def?.defName;
+            if (string.IsNullOrEmpty(jobName)) return false;
+            return jobName == "FeedPatient"
+                || jobName == "TendPatient"
+                || jobName == "Rescue"
+                || jobName == "CarryToBed"
+                || jobName == "TakeWoundedPrisonerToBed"
+                || jobName == "Capture"
+                || jobName == "DeliverFood"
+                || jobName == "PrisonerFriendlyChat"
+                || jobName == "PrisonerAttemptRecruit"
+                || jobName == "PrisonerConvert"
+                || jobName == "PrisonerReduceResistance"
+                || jobName == "PrisonerReduceWill"
+                || jobName == "PrisonerEnslave"
+                || jobName == "PrisonerRelease"
+                || jobName == "ReleasePrisoner"
+                || jobName == "VisitSickPawn";
+        }
+
+        public static bool AllowsUndraftedOnTarget(Pawn caster, TMAbilityDef ability, Thing targetThing)
+        {
+            if (ability?.MainVerb != null && ability.MainVerb.isViolent && targetThing is Pawn targetPawn)
+            {
+                if (targetPawn.IsPrisoner && !targetPawn.HostileTo(caster)) return false;
+                if (!targetPawn.HostileTo(caster) && IsCareOrWardenJob(caster?.CurJob)) return false;
+            }
+            return true;
+        }
+
         public static bool IsActiveOpponent(Pawn caster, Thing opponent)
         {
             if (caster == null || !caster.Spawned || caster.Dead || caster.Downed || caster.Destroyed

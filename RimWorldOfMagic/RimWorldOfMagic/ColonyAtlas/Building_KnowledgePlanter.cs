@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using RimWorld;
 using TorannMagic.AetherFlow;
 using Verse;
@@ -11,7 +12,7 @@ namespace TorannMagic.ColonyAtlas
     /// Aether Flow is disabled; when Aether Flow is enabled and fueled, gently stabilizes
     /// local root Aether density so sheltered trees do not wither from neighboring drain.
     /// </summary>
-    public sealed class Building_KnowledgePlanter : Building_PlantGrower
+    public sealed class Building_KnowledgePlanter : Building_PlantGrower, IPlantToGrowSettable
     {
         public const string DefName = "TM_KnowledgePlanter";
         private const float StabilizedDensityFloor = 0.65f;
@@ -19,13 +20,51 @@ namespace TorannMagic.ColonyAtlas
 
         private CompRefuelable refuelComp;
         private CompFlickable flickComp;
+        private bool allowSow = true;
+
+        public bool AllowSow
+        {
+            get => allowSow;
+            set => allowSow = value;
+        }
+
+        public override void ExposeData()
+        {
+            base.ExposeData();
+            Scribe_Values.Look(ref allowSow, "allowSow", true);
+        }
 
         public override void SpawnSetup(Map map, bool respawningAfterLoad)
         {
             base.SpawnSetup(map, respawningAfterLoad);
             refuelComp = GetComp<CompRefuelable>();
             flickComp = GetComp<CompFlickable>();
-            ClearForeignGroundPlants(map);
+            // Clear wild ground clutter only on fresh placement; never touch plants during save load.
+            if (!respawningAfterLoad)
+            {
+                ClearForeignGroundPlants(map);
+            }
+        }
+
+        bool IPlantToGrowSettable.CanAcceptSowNow() => allowSow && base.CanAcceptSowNow();
+
+        public new bool CanAcceptSowNow() => allowSow && base.CanAcceptSowNow();
+
+        public override IEnumerable<Gizmo> GetGizmos()
+        {
+            foreach (Gizmo g in base.GetGizmos())
+            {
+                yield return g;
+            }
+            yield return new Command_Toggle
+            {
+                defaultLabel = "CommandAllowSow".Translate(),
+                defaultDesc = "CommandAllowSowDesc".Translate(),
+                hotKey = KeyBindingDefOf.Command_ItemForbid,
+                icon = TexCommand.ForbidOff,
+                isActive = () => allowSow,
+                toggleAction = () => allowSow = !allowSow
+            };
         }
 
         private void ClearForeignGroundPlants(Map map)

@@ -2948,18 +2948,18 @@ namespace TorannMagic
                                             continue;
                                         }
                                         bool TE = mp.autocasting.targetEnemy && targetThing.Faction != null && targetThing.Faction.HostileTo(this.Pawn.Faction);
-                                        if (TE && targetThing is Pawn)
+                                        if (TE && AutoCast.TM_AutocastCombat.IsInvalidAutocastEnemyTarget(this.Pawn, targetThing))
                                         {
-                                            Pawn targetPawn = targetThing as Pawn;
-                                            if (targetPawn.Downed)
-                                            {
-                                                continue;
-                                            }
+                                            continue;
                                         }
                                         bool TN = mp.autocasting.targetNeutral && targetThing.Faction != null && !targetThing.Faction.HostileTo(this.Pawn.Faction);
                                         bool TNF = mp.autocasting.targetNoFaction && targetThing.Faction == null;
                                         bool TF = mp.autocasting.targetFriendly && targetThing.Faction == this.Pawn.Faction;
                                         if (!(TE || TN || TF || TNF))
+                                        {
+                                            continue;
+                                        }
+                                        if (!AutoCast.TM_AutocastCombat.AllowsUndraftedOnTarget(this.Pawn, tmad, targetThing))
                                         {
                                             continue;
                                         }
@@ -3032,13 +3032,9 @@ namespace TorannMagic
                                             continue;
                                         }
                                         bool TE = mp.autocasting.targetEnemy && targetThing.Faction != null && targetThing.Faction.HostileTo(this.Pawn.Faction);
-                                        if (TE && targetThing is Pawn)
+                                        if (TE && AutoCast.TM_AutocastCombat.IsInvalidAutocastEnemyTarget(this.Pawn, targetThing))
                                         {
-                                            Pawn targetPawn = targetThing as Pawn;
-                                            if (targetPawn.Downed)
-                                            {
-                                                continue;
-                                            }
+                                            continue;
                                         }
                                         bool TN = mp.autocasting.targetNeutral && targetThing.Faction != null && !targetThing.Faction.HostileTo(this.Pawn.Faction);
                                         bool TNF = mp.autocasting.targetNoFaction && targetThing.Faction == null;
@@ -3358,18 +3354,18 @@ namespace TorannMagic
                                             continue;
                                         }
                                         bool TE = mp.autocasting.targetEnemy && targetThing.Faction != null && targetThing.Faction.HostileTo(this.Pawn.Faction);
-                                        if (TE && targetThing is Pawn)
+                                        if (TE && AutoCast.TM_AutocastCombat.IsInvalidAutocastEnemyTarget(this.Pawn, targetThing))
                                         {
-                                            Pawn targetPawn = targetThing as Pawn;
-                                            if (targetPawn.Downed)
-                                            {
-                                                continue;
-                                            }
+                                            continue;
                                         }
                                         bool TN = mp.autocasting.targetNeutral && targetThing.Faction != null && !targetThing.Faction.HostileTo(this.Pawn.Faction);
                                         bool TNF = mp.autocasting.targetNoFaction && targetThing.Faction == null;
                                         bool TF = mp.autocasting.targetFriendly && targetThing.Faction == this.Pawn.Faction;
                                         if (!(TE || TN || TF || TNF))
+                                        {
+                                            continue;
+                                        }
+                                        if (!AutoCast.TM_AutocastCombat.AllowsUndraftedOnTarget(this.Pawn, tmad, targetThing))
                                         {
                                             continue;
                                         }
@@ -3441,18 +3437,18 @@ namespace TorannMagic
                                             continue;
                                         }
                                         bool TE = mp.autocasting.targetEnemy && targetThing.Faction != null && targetThing.Faction.HostileTo(this.Pawn.Faction);
-                                        if (TE && targetThing is Pawn)
+                                        if (TE && AutoCast.TM_AutocastCombat.IsInvalidAutocastEnemyTarget(this.Pawn, targetThing))
                                         {
-                                            Pawn targetPawn = targetThing as Pawn;
-                                            if (targetPawn.Downed)
-                                            {
-                                                continue;
-                                            }
+                                            continue;
                                         }
                                         bool TN = mp.autocasting.targetNeutral && targetThing.Faction != null && !targetThing.Faction.HostileTo(this.Pawn.Faction);
                                         bool TNF = mp.autocasting.targetNoFaction && targetThing.Faction == null;
                                         bool TF = mp.autocasting.targetFriendly && targetThing.Faction == this.Pawn.Faction;
                                         if (!(TE || TN || TF || TNF))
+                                        {
+                                            continue;
+                                        }
+                                        if (!AutoCast.TM_AutocastCombat.AllowsUndraftedOnTarget(this.Pawn, tmad, targetThing))
                                         {
                                             continue;
                                         }
@@ -3834,13 +3830,9 @@ namespace TorannMagic
                                             continue;
                                         }
                                         bool TE = mp.autocasting.targetEnemy && targetThing.Faction != null && targetThing.Faction.HostileTo(this.Pawn.Faction);
-                                        if (TE && targetThing is Pawn)
+                                        if (TE && AutoCast.TM_AutocastCombat.IsInvalidAutocastEnemyTarget(this.Pawn, targetThing))
                                         {
-                                            Pawn targetPawn = targetThing as Pawn;
-                                            if (targetPawn.Downed)
-                                            {
-                                                continue;
-                                            }
+                                            continue;
                                         }
                                         bool TN = mp.autocasting.targetNeutral && targetThing.Faction != null && !targetThing.Faction.HostileTo(this.Pawn.Faction);
                                         if (TN && targetThing is Pawn)
@@ -3945,13 +3937,9 @@ namespace TorannMagic
                                             continue;
                                         }
                                         bool TE = mp.autocasting.targetEnemy && targetThing.Faction != null && targetThing.Faction.HostileTo(this.Pawn.Faction);
-                                        if (TE && targetThing is Pawn)
+                                        if (TE && AutoCast.TM_AutocastCombat.IsInvalidAutocastEnemyTarget(this.Pawn, targetThing))
                                         {
-                                            Pawn targetPawn = targetThing as Pawn;
-                                            if (targetPawn.Downed)
-                                            {
-                                                continue;
-                                            }
+                                            continue;
                                         }
                                         bool TN = mp.autocasting.targetNeutral && targetThing.Faction != null && !targetThing.Faction.HostileTo(this.Pawn.Faction);
                                         if (TN && targetThing is Pawn)

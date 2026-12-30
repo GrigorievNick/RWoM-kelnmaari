@@ -247,6 +247,39 @@ namespace TorannMagic
             return 0;
         }
 
+        public static void GetMapParacyteBreakdown(
+            Map map,
+            out int paracyteCount,
+            out int mageCount,
+            out bool countMages,
+            out int totalLoad,
+            out int softCap,
+            out int excess,
+            out float penaltyPerInterval)
+        {
+            paracyteCount = 0;
+            mageCount = 0;
+            var settings = ModOptions.Settings.Instance;
+            countMages = settings == null || settings.paracyteMagesCount;
+            softCap = Mathf.RoundToInt(settings != null ? settings.paracyteSoftCap : 50f);
+            totalLoad = 0;
+            excess = 0;
+            penaltyPerInterval = 0f;
+
+            if (map == null || TorannMagicDefOf.TM_Plant_Paracyte == null || map.listerThings == null || map.mapPawns == null)
+                return;
+
+            int nowTick = Find.TickManager != null ? Find.TickManager.TicksGame : 0;
+            totalLoad = GetMapParacyteDrainerCount(map, nowTick, countMages);
+            if (MapParacyteCache.TryGetValue(map.uniqueID, out MapParacyteCacheEntry entry))
+            {
+                paracyteCount = entry.ParacyteCount;
+                mageCount = entry.MageCount;
+            }
+            excess = totalLoad > softCap ? totalLoad - softCap : 0;
+            penaltyPerInterval = 0.000005f * excess;
+        }
+
         private static int GetMapParacyteDrainerCount(Map map, int nowTick, bool countMages)
         {
             int gameHash = Current.Game != null ? System.Runtime.CompilerServices.RuntimeHelpers.GetHashCode(Current.Game) : 0;

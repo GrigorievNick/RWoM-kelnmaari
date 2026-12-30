@@ -255,7 +255,7 @@ Clique para trocar ou carregar outro cristal (Puro = escudo de 110 PV que permit
   <TM_AetherSource_WildBloom>Estabilizador: absorve &gt;200% ({0}) · liberta &lt;50% (até {1})</TM_AetherSource_WildBloom>
   <TM_AetherSource_WildBloomDesc>Geode cristalina estabilizadora natural (capacidade 300 u). Absorve o excesso de mana e impurezas acima de 200% e sublima a essência armazenada abaixo de 50% (libertando primeiro a crosta nociva e por fim o Éter selvagem).</TM_AetherSource_WildBloomDesc>
   <TM_AetherSource_Paracyte>Sorvedouro parasitário de mana (conta para o limite de Paracito do mapa)</TM_AetherSource_Paracyte>
-  <TM_AetherSource_ParacyteDesc>Arbusto parasita arcano. Grandes concentrações de Paracito e magos ativos acima do limite suave reduzem a regeneração global de mana.</TM_AetherSource_ParacyteDesc>
+  <TM_AetherSource_ParacyteDesc>Arbusto parasita arcano (1 pt cada; magos vivos somam 2 pts quando ativo). Exceder o limite suave APENAS reduz a regeneração de mana dos magos no mapa (-0.000005 por ponto extra) — não invoca demónios de mana nem eventos. Ajuste em Definições de Mods: Geral → Arcane Density &amp; Daily Weakness.</TM_AetherSource_ParacyteDesc>
   <TM_AetherSource_ImpurityOnly>{0} {1}</TM_AetherSource_ImpurityOnly>
   <TM_AetherSource_CorpseWhenRotting>{0} {1} (ao apodrecer)</TM_AetherSource_CorpseWhenRotting>
   <TM_AetherSource_CorpseDesc>Restos em decomposição exalam {0} de {1} para o campo de Éter, reduzindo em 50% a recuperação de mana dos vivos e curando mortos-vivos.</TM_AetherSource_CorpseDesc>
@@ -343,4 +343,6 @@ Clique para trocar ou carregar outro cristal (Puro = escudo de 110 PV que permit
   <TM_AetherWorld_Layer_Orbit>Órbita</TM_AetherWorld_Layer_Orbit>
   <TM_AetherWorld_Layer_Both>Ambos</TM_AetherWorld_Layer_Both>
   <TM_AetherWorld_LayerTip>Alterna a camada planetária de fluxo de Éter entre Superfície, Órbita ou Ambas.</TM_AetherWorld_LayerTip>
+  <TM_AetherSource_ParacyteLive>Limite Paracyte: {0}/{1} ({2} arbustos + {3} de magos) · sem penalidade</TM_AetherSource_ParacyteLive>
+  <TM_AetherSource_ParacyteLivePenalty>Limite Paracyte: {0}/{1} ({2} arbustos + {3} de magos) · -{4}/passo regen</TM_AetherSource_ParacyteLivePenalty>
 </LanguageData>

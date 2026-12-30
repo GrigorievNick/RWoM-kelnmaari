@@ -91,4 +91,8 @@
   <TM_ResColor_Tip>色バーまたは「編集」をクリックしてRGB / hexカラーを設定します。変更は即座に反映されます。</TM_ResColor_Tip>
   <TM_MagicalProstheticsArtificial>魔法義体を人工パーツとして扱う</TM_MagicalProstheticsArtificial>
   <TM_MagicalProstheticsArtificialDesc>有効時（既定）、製作した秘術の四肢・目・脊椎・臓器は改造マニア、トランスヒューマニスト、純粋主義者、イデオロギーの戒律にカウントされます。無効にすると自然な部位として扱います。ドルイドの再生は常に自然です。</TM_MagicalProstheticsArtificialDesc>
+  <TM_ParacyteSoftCap>パラサイト / 魔力密度ソフトキャップ：</TM_ParacyteSoftCap>
+  <TM_ParacyteSoftCapDesc>マップ上のパラサイト1株を1、生存中の魔導師（下記ON時、Faceless除外）1人を2として数えます。上限を超えた分だけマップ全体のマナ回復量が低下します（amount -= 0.000005 × 超過分）。既定値：50（範囲 0–500）。</TM_ParacyteSoftCapDesc>
+  <TM_ParacyteMagesCount>生存中の魔導師をパラサイト上限に含める</TM_ParacyteMagesCount>
+  <TM_ParacyteMagesCountDesc>有効（既定）時はマップ上の生存している魔導師（動物・野生児・Faceless除外）1人につき上限へ2加算されます。無効にするとパラサイト株のみ数えます。</TM_ParacyteMagesCountDesc>
 </LanguageData>

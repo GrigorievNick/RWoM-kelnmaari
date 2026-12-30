@@ -91,4 +91,8 @@
   <TM_ResColor_Tip>点击色条或“编辑”选择自定义 RGB / hex 颜色，立即生效。</TM_ResColor_Tip>
   <TM_MagicalProstheticsArtificial>将魔法义体视为人造部件</TM_MagicalProstheticsArtificial>
   <TM_MagicalProstheticsArtificialDesc>启用时（默认），制作的奥术四肢、眼睛、脊椎和器官会计入身体改造者、超人类主义者、身体纯粹主义者及意识形态戒律。禁用后视为自然部件。德鲁伊再生始终视为自然部件。</TM_MagicalProstheticsArtificialDesc>
+  <TM_ParacyteSoftCap>寄生藤 / 奥术密度软上限：</TM_ParacyteSoftCap>
+  <TM_ParacyteSoftCapDesc>地图上每株寄生藤计 1，每名存活法师（开启下方选项时，不含无面者）计 2。超过此软上限后，每多出 1 点会降低全图法师的法力回复（amount -= 0.000005 × 超出值）。默认：50（范围 0–500）。</TM_ParacyteSoftCapDesc>
+  <TM_ParacyteMagesCount>将存活法师计入寄生藤软上限</TM_ParacyteMagesCount>
+  <TM_ParacyteMagesCountDesc>开启（默认）时，地图上每名存活的非动物/非野人法师（无面者除外）在软上限计算中计为 2；关闭后仅计算寄生藤灌木。</TM_ParacyteMagesCountDesc>
 </LanguageData>

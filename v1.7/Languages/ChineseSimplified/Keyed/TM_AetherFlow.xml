@@ -257,7 +257,7 @@
   <TM_AetherSource_WildBloom>稳定晶簇：&gt;200% 吸收 ({0}) · &lt;50% 释放 (最高 {1})</TM_AetherSource_WildBloom>
   <TM_AetherSource_WildBloomDesc>天然晶洞稳定器（容量 300 以太单位）。环境浓度高于 200% 时吸收多余魔力与杂质；低于 50% 时逆向升华回补空气（先释放外层有害杂质壳，最后释放狂野以太核心）。</TM_AetherSource_WildBloomDesc>
   <TM_AetherSource_Paracyte>寄生噬魔灌木（计入地图噬魔草软上限）</TM_AetherSource_Paracyte>
-  <TM_AetherSource_ParacyteDesc>奥术寄生灌木。地图上过多的噬魔草与活跃法师超过软上限时，会压制全局法师回蓝速率。</TM_AetherSource_ParacyteDesc>
+  <TM_AetherSource_ParacyteDesc>寄生藤（每株 1 点；开启时存活法师每人 2 点）。超过地图软上限时仅会降低全图法师的法力回复（每超出 1 点 -0.000005），不会召唤法力恶魔或触发事件。可在「模组设置 → 常规 → Arcane Density &amp; Daily Weakness」调整。</TM_AetherSource_ParacyteDesc>
   <TM_AetherSource_ImpurityOnly>{0} {1}</TM_AetherSource_ImpurityOnly>
   <TM_AetherSource_CorpseWhenRotting>{0} {1} (腐烂时)</TM_AetherSource_CorpseWhenRotting>
   <TM_AetherSource_CorpseDesc>腐败遗骸向以太场散发 {0} {1}，令生者法师回蓝降低 50%，并持续修复亡灵伤势。</TM_AetherSource_CorpseDesc>
@@ -345,4 +345,6 @@
   <TM_AetherWorld_Layer_Orbit>轨道</TM_AetherWorld_Layer_Orbit>
   <TM_AetherWorld_Layer_Both>全部</TM_AetherWorld_Layer_Both>
   <TM_AetherWorld_LayerTip>在地表、轨道或双层之间切换全球以太流覆盖层。</TM_AetherWorld_LayerTip>
+  <TM_AetherSource_ParacyteLive>寄生藤上限：{0}/{1}（{2} 株 + {3} 法师点数）· 无惩罚</TM_AetherSource_ParacyteLive>
+  <TM_AetherSource_ParacyteLivePenalty>寄生藤上限：{0}/{1}（{2} 株 + {3} 法师点数）· -{4}/步回复</TM_AetherSource_ParacyteLivePenalty>
 </LanguageData>

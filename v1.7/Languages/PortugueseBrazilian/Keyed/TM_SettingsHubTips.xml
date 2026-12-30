@@ -91,4 +91,8 @@
   <TM_ResColor_Tip>Clique na barra de cor ou em Editar para escolher uma cor RGB / hex personalizada. Aplicado imediatamente.</TM_ResColor_Tip>
   <TM_MagicalProstheticsArtificial>Contar próteses mágicas como partes artificiais</TM_MagicalProstheticsArtificial>
   <TM_MagicalProstheticsArtificialDesc>Quando ativado (padrão), membros, olhos, colunas e órgãos arcanos fabricados contam para Modificador Corporal, Transumanista, Purista Corporal e preceitos de Ideologia. Desative para tratá-los como naturais. A Regeneração do Druida é sempre natural.</TM_MagicalProstheticsArtificialDesc>
+  <TM_ParacyteSoftCap>Limite suave de Paracyte / densidade arcana:</TM_ParacyteSoftCap>
+  <TM_ParacyteSoftCapDesc>Cada arbusto de Paracyte no mapa conta como 1 e cada mago vivo (com a opção abaixo ativada, exceto Faceless) conta como 2. Acima desse limite, cada ponto excedente reduz a regeneração de mana no mapa (amount -= 0.000005 × excesso). Padrão: 50 (faixa 0–500).</TM_ParacyteSoftCapDesc>
+  <TM_ParacyteMagesCount>Contar magos vivos no limite suave de Paracyte</TM_ParacyteMagesCount>
+  <TM_ParacyteMagesCountDesc>Quando ativado (padrão), cada mago vivo no mapa (exceto animais, selvagens e Faceless) soma 2 ao limite suave de Paracyte. Desative para contar apenas arbustos de Paracyte.</TM_ParacyteMagesCountDesc>
 </LanguageData>

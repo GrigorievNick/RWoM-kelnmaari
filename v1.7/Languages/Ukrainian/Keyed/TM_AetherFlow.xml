@@ -255,7 +255,7 @@
   <TM_AetherSource_WildBloom>Стабілізатор: вбирає &gt;200% ({0}) · віддає &lt;50% (до {1})</TM_AetherSource_WildBloom>
   <TM_AetherSource_WildBloomDesc>Природна кристалічна друза-стабілізатор (ємність 300 од. ефіру). Вбирає надлишок мани та домішок за щільності понад 200% і випаровує заряд назад у повітря за падіння нижче 50% (спочатку шкідливу зовнішню кірку, наприкінці — дикий ефір).</TM_AetherSource_WildBloomDesc>
   <TM_AetherSource_Paracyte>Паразитичний поглинач мани (враховується в ліміті парациту мапи)</TM_AetherSource_Paracyte>
-  <TM_AetherSource_ParacyteDesc>Магічний кущ-паразит. Надлишок заростей парациту й активних магів понад м'який ліміт мапи сповільнює глобальне відновлення мани.</TM_AetherSource_ParacyteDesc>
+  <TM_AetherSource_ParacyteDesc>Магічний кущ-паразит (1 очко за кущ; живі маги додають по 2 очки при увімкненій опції). Перевищення м'якого ліміту ЛИШЕ знижує регенерацію мани у магів на мапі (-0.000005 за зайву одиницю) — жодних манадемонів чи подій воно не викликає. Налаштування: Загальні → Арканна щільність і втома.</TM_AetherSource_ParacyteDesc>
   <TM_AetherSource_ImpurityOnly>{0} ({1})</TM_AetherSource_ImpurityOnly>
   <TM_AetherSource_CorpseWhenRotting>{0} ({1}, під час гниття)</TM_AetherSource_CorpseWhenRotting>
   <TM_AetherSource_CorpseDesc>Тлінні останки виділяють в ефірне поле {0} домішки «{1}», охолоджуючи живих магів (-50% відновлення мани) та зцілюючи нежить.</TM_AetherSource_CorpseDesc>
@@ -343,4 +343,6 @@
   <TM_AetherWorld_Layer_Orbit>Орбіта</TM_AetherWorld_Layer_Orbit>
   <TM_AetherWorld_Layer_Both>Обидва</TM_AetherWorld_Layer_Both>
   <TM_AetherWorld_LayerTip>Перемикання відображення світових потоків ефіру між поверхнею, орбітою та обома шарами.</TM_AetherWorld_LayerTip>
+  <TM_AetherSource_ParacyteLive>Ліміт парациту: {0}/{1} ({2} кущів + {3} від магів) · без штрафу</TM_AetherSource_ParacyteLive>
+  <TM_AetherSource_ParacyteLivePenalty>Ліміт парациту: {0}/{1} ({2} кущів + {3} від магів) · -{4}/крок реген</TM_AetherSource_ParacyteLivePenalty>
 </LanguageData>

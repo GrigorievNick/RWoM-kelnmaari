@@ -1,15 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "mods": [
     {
       "id": "content",
       "packageId": "Torann.ARimworldOfMagic",
       "workshopId": 3823345404,
       "name": "A RimWorld of Magic",
-      "version": "1.7.2.138",
-      "updatedDate": "2026-12-30",
+      "version": "1.7.2.139",
+      "updatedDate": "2026-12-31",
       "changelog": [
+        {
+          "version": "1.7.2.139",
+          "date": "2026-12-31",
+          "note": "Fix Knowledge Planter wiping Trees of Knowledge on load and add Allow Sowing toggle; stop autocast targeting calm prisoners/care targets; add live Paracyte soft cap readout and 9-language settings localization."
+        },
         {
           "version": "1.7.2.138",
           "date": "2026-12-30",
@@ -64,11 +69,6 @@
           "version": "1.7.2.128",
           "date": "2026-12-27",
           "note": "Delegate WorkGiver_DoMagicBill ingredient search to vanilla WorkGiver_DoBill.TryFindBestBillIngredients (fixes RimLayers multi-floor/cargo hoist search, IHaulSource containers, and fallback ingredient ordering bug); fix Winter's Reign / HediffComp_EnchantedItem initialization on unspawned pawns, auto-repair legacy rate=1 saves, and floor Winter's Chill room cooling at -10C (magic users only, Heatstroke removal kept for all holders); clarify inactive Super Soldier spec on Engineer Weapon copies and display real copied stats in InfoCard (9-language parity)."
-        },
-        {
-          "version": "1.7.2.127",
-          "date": "2026-12-27",
-          "note": "Golem ability work types, vanilla work coverage, and Complex Jobs work-type mapping/rules (PR #49-#51 + post-merge polish, 9-lang parity, perf memo); add hidden Aether conduits (Industrial/Medieval/Neolithic at 2x cost, transparent atlas) and isolate conduit linkType from electric power lines (Basic); fix Odyssey TM_MagicalGravEngine footprint outline, X/500 counter, and PlaceWorker_InRangeOfGravEngine for magical extenders & shared facilities; fix Spirit Rebirth blocked by transient ambient Aether flow hediffs; add public MentorInitiation API for Arcane Academy."
         }
       ]
     },

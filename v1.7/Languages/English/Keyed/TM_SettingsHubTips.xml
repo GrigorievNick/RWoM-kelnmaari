@@ -91,4 +91,8 @@
   <TM_ResColor_Tip>Click the color bar or Edit to choose a custom RGB / hex color. Changes apply immediately.</TM_ResColor_Tip>
   <TM_MagicalProstheticsArtificial>Count magical prosthetics as artificial parts</TM_MagicalProstheticsArtificial>
   <TM_MagicalProstheticsArtificialDesc>When enabled (default), crafted arcane limbs, eyes, spines, and organs count toward Body Modder, Transhumanist, Body Purist, and Ideology precepts. Disable to treat them as natural parts. Druid Regrowth is always natural.</TM_MagicalProstheticsArtificialDesc>
+  <TM_ParacyteSoftCap>Paracyte / arcane density soft cap:</TM_ParacyteSoftCap>
+  <TM_ParacyteSoftCapDesc>Each Paracyte bush on the map counts as 1, and each living mage (when the checkbox below is enabled, excluding Faceless) counts as 2. Above this threshold, each excess point lowers map-wide mage mana regeneration (amount -= 0.000005 × excess). Default: 50 (range 0–500).</TM_ParacyteSoftCapDesc>
+  <TM_ParacyteMagesCount>Count living mages toward Paracyte soft cap</TM_ParacyteMagesCount>
+  <TM_ParacyteMagesCountDesc>When enabled (default), each spawned living non-animal, non-wild mage on the map (excluding Faceless) adds 2 toward the Paracyte soft cap. Disable to count only Paracyte bushes.</TM_ParacyteMagesCountDesc>
 </LanguageData>

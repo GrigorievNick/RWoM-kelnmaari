@@ -6,7 +6,7 @@
       "id": "content",
       "packageId": "Torann.ARimworldOfMagic",
       "about": "About/About.xml",
-      "version": "1.7.2.138"
+      "version": "1.7.2.139"
     },
     {
       "id": "core",
@@ -1608,6 +1608,14 @@
         "content"
       ],
       "note": "Fix Ideology tooltip degree-0 errors for custom mage classes lacking degree 0 (e.g. Kure degree-4 classes like TM_RedMage); update Wood of Knowledge description and Colony Atlas wiki entry across all 9 languages."
+    },
+    {
+      "date": "2026-12-31",
+      "version": "1.7.2.139",
+      "components": [
+        "content"
+      ],
+      "note": "Fix Knowledge Planter wiping Trees of Knowledge on load and add Allow Sowing toggle; stop autocast targeting calm prisoners/care targets; add live Paracyte soft cap readout and 9-language settings localization."
     }
   ]
 }

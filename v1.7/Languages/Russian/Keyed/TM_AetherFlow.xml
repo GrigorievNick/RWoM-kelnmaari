@@ -257,7 +257,7 @@
   <TM_AetherSource_WildBloom>Стабилизатор: впитывает &gt;200% ({0}) · отдаёт &lt;50% (до {1})</TM_AetherSource_WildBloom>
   <TM_AetherSource_WildBloomDesc>Природная кристаллическая друза-стабилизатор (ёмкость 300 ед. эфира). Впитывает избыток маны и примесей при плотности выше 200% и испаряет накопленный заряд обратно в воздух при падении фона ниже 50% (сначала неприятную внешнюю корку, в конце — дикий эфир).</TM_AetherSource_WildBloomDesc>
   <TM_AetherSource_Paracyte>Паразитический поглотитель маны (учитывается в лимите парацита карты)</TM_AetherSource_Paracyte>
-  <TM_AetherSource_ParacyteDesc>Магический куст-паразит. Избыток зарослей парацита и активных магов сверх мягкого лимита карты снижает глобальное восстановление маны.</TM_AetherSource_ParacyteDesc>
+  <TM_AetherSource_ParacyteDesc>Магический куст-паразит (1 очко за куст; живые маги добавляют по 2 очка при включённой опции). Превышение мягкого лимита ТОЛЬКО снижает регенерацию маны у магов на карте (-0.000005 за каждую лишнюю единицу) — никаких манадемонов или событий оно не вызывает. Настройка: Общие → Арканная плотность и усталость.</TM_AetherSource_ParacyteDesc>
   <TM_AetherSource_ImpurityOnly>{0} ({1})</TM_AetherSource_ImpurityOnly>
   <TM_AetherSource_CorpseWhenRotting>{0} ({1}, при гниении)</TM_AetherSource_CorpseWhenRotting>
   <TM_AetherSource_CorpseDesc>Разлагающиеся останки выделяют в эфирное поле {0} примеси «{1}», замедляя восстановление маны живых магов (-50%) и залечивая раны нежити.</TM_AetherSource_CorpseDesc>
@@ -345,4 +345,6 @@
   <TM_AetherWorld_Layer_Orbit>Орбита</TM_AetherWorld_Layer_Orbit>
   <TM_AetherWorld_Layer_Both>Оба</TM_AetherWorld_Layer_Both>
   <TM_AetherWorld_LayerTip>Переключение отображения мировых потоков эфира между поверхностью, орбитой и обоими слоями.</TM_AetherWorld_LayerTip>
+  <TM_AetherSource_ParacyteLive>Лимит парацита: {0}/{1} ({2} кустов + {3} от магов) · без штрафа</TM_AetherSource_ParacyteLive>
+  <TM_AetherSource_ParacyteLivePenalty>Лимит парацита: {0}/{1} ({2} кустов + {3} от магов) · -{4}/шаг реген</TM_AetherSource_ParacyteLivePenalty>
 </LanguageData>

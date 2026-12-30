@@ -257,7 +257,7 @@ Yalnızca yeteneksiz savaşçılar tarafından kullanılabilir (büyü/kudret s�
   <TM_AetherSource_WildBloom>Dengeleyici: &gt;%200 soğurur ({0}) · &lt;%50 salar (en fazla {1})</TM_AetherSource_WildBloom>
   <TM_AetherSource_WildBloomDesc>Doğal kristal jeot dengeleyici (300 Eter birimi kapasite). Yoğunluk %200'ü aştığında fazla ortam manasını ve yerel safsızlıkları soğurur; %50'nin altına düştüğünde depolanmış özü havaya geri süblimleştirir (önce zararlı dış kabukları, en son Vahşi Eteri salar).</TM_AetherSource_WildBloomDesc>
   <TM_AetherSource_Paracyte>Parazitik mana yutucu (harita Paracyte esnek sınırına sayılır)</TM_AetherSource_Paracyte>
-  <TM_AetherSource_ParacyteDesc>Arkana paraziti çalı. Haritanın Paracyte esnek sınırını aşan yoğun Paracyte çalıları ve etkin büyücüler, küresel büyücü mana yenilenmesini azaltır.</TM_AetherSource_ParacyteDesc>
+  <TM_AetherSource_ParacyteDesc>Arkan parazit çalı (her biri 1 puan; açıkken yaşayan büyücüler 2 puan ekler). Yumuşak limiti aşmak YALNIZCA harita genelinde mana yenilenmesini düşürür (aşan puan başına -0.000005) — mana iblisi veya olay çağırmaz. Ayar: Mod Ayarları → Genel → Arcane Density &amp; Daily Weakness.</TM_AetherSource_ParacyteDesc>
   <TM_AetherSource_ImpurityOnly>{0} {1}</TM_AetherSource_ImpurityOnly>
   <TM_AetherSource_CorpseWhenRotting>{0} {1} (çürürken)</TM_AetherSource_CorpseWhenRotting>
   <TM_AetherSource_CorpseDesc>Çürüyen kalıntılar yerel Eter alanına {0} {1} salarak canlı ölümlüleri üşütür (-%50 büyücü mana yenilenmesi) ve Ölümsüz yaralarını onarır.</TM_AetherSource_CorpseDesc>
@@ -345,4 +345,6 @@ Yalnızca yeteneksiz savaşçılar tarafından kullanılabilir (büyü/kudret s�
   <TM_AetherWorld_Layer_Orbit>Yörünge</TM_AetherWorld_Layer_Orbit>
   <TM_AetherWorld_Layer_Both>İkisi</TM_AetherWorld_Layer_Both>
   <TM_AetherWorld_LayerTip>Gezegen eter akışı katmanını Yüzey, Yörünge veya İkisi arasında değiştirir.</TM_AetherWorld_LayerTip>
+  <TM_AetherSource_ParacyteLive>Paracyte limiti: {0}/{1} ({2} çalı + {3} büyücü puanı) · ceza yok</TM_AetherSource_ParacyteLive>
+  <TM_AetherSource_ParacyteLivePenalty>Paracyte limiti: {0}/{1} ({2} çalı + {3} büyücü puanı) · -{4}/adım yenil.</TM_AetherSource_ParacyteLivePenalty>
 </LanguageData>

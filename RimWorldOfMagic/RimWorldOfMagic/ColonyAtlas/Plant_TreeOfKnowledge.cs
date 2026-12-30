@@ -714,11 +714,11 @@ namespace TorannMagic.ColonyAtlas
             if (!Plant_TreeOfKnowledge.IsTreeOfKnowledgeDef(wantedDef))
                 return true;
 
-            // Enforce 1 centered tree per 2x2 Knowledge Planter (regardless of Aether Flow toggle).
+            // Enforce 1 centered tree per 2x2 Knowledge Planter and honor the planter's AllowSow toggle.
             Building_KnowledgePlanter planter = Plant_TreeOfKnowledge.GetPlanterAt(pawn.Map, c);
             if (planter != null)
             {
-                if (c != planter.Position)
+                if (!planter.AllowSow || c != planter.Position)
                 {
                     __result = null;
                     return false;

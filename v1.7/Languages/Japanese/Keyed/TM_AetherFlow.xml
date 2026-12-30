@@ -257,7 +257,7 @@
   <TM_AetherSource_WildBloom>安定晶花：&gt;200% で吸収 ({0}) · &lt;50% で放出 (最大 {1})</TM_AetherSource_WildBloom>
   <TM_AetherSource_WildBloomDesc>天然の結晶ジオード安定器（容量300単位）。濃度200%超で余剰マナと不純物を吸収し、50%未満になると蓄えたエッセンスを逆昇華して空気中へ戻します（有害な外殻を先に、野生エーテル核を最後に放出）。</TM_AetherSource_WildBloomDesc>
   <TM_AetherSource_Paracyte>寄生マナ吸収源（マップのパラサイト軟上限に加算）</TM_AetherSource_Paracyte>
-  <TM_AetherSource_ParacyteDesc>魔力寄生性の低木。パラサイトと魔術師の総数がマップの軟上限を超えると、全体のマナ回復速度が低下します。</TM_AetherSource_ParacyteDesc>
+  <TM_AetherSource_ParacyteDesc>魔力寄生低木（1株=1pt、ON時は生存魔導師1人=2pt）。ソフトキャップを超えてもマップ全体のマナ回復が低下するだけ（超過1ptにつき-0.000005）で、マナデーモンやイベントは発生しません。Mod設定「一般 → Arcane Density &amp; Daily Weakness」で変更可能。</TM_AetherSource_ParacyteDesc>
   <TM_AetherSource_ImpurityOnly>{0} {1}</TM_AetherSource_ImpurityOnly>
   <TM_AetherSource_CorpseWhenRotting>{0} {1} (腐敗時)</TM_AetherSource_CorpseWhenRotting>
   <TM_AetherSource_CorpseDesc>腐敗した遺骸は {0} の{1}をエーテル場へ放出し、生者のマナ回復を50%鈍らせる一方、アンデッドの傷を癒やします。</TM_AetherSource_CorpseDesc>
@@ -345,4 +345,6 @@
   <TM_AetherWorld_Layer_Orbit>軌道</TM_AetherWorld_Layer_Orbit>
   <TM_AetherWorld_Layer_Both>両方</TM_AetherWorld_Layer_Both>
   <TM_AetherWorld_LayerTip>惑星エーテル流オーバーレイを地表・軌道・両方の間で切り替えます。</TM_AetherWorld_LayerTip>
+  <TM_AetherSource_ParacyteLive>パラサイト上限: {0}/{1} ({2}株 + 魔導師{3}pt) · ペナルティなし</TM_AetherSource_ParacyteLive>
+  <TM_AetherSource_ParacyteLivePenalty>パラサイト上限: {0}/{1} ({2}株 + 魔導師{3}pt) · -{4}/ステップ回復</TM_AetherSource_ParacyteLivePenalty>
 </LanguageData>

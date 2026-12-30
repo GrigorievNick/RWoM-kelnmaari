@@ -154,8 +154,6 @@ namespace TorannMagic.AetherFlow
         public static bool TryDescribeSource(ThingDef def, Thing thing, ThingDef stuffOverride, out AetherSourceDescriptor desc)
         {
             desc = default;
-            if (!AetherFlowToggleUtility.IsEnabled)
-                return false;
 
             // Unwrap MinifiedThing so packaged sculptures & minified Aether devices display their true output!
             if (thing is MinifiedThing minified && minified.InnerThing != null)
@@ -170,6 +168,46 @@ namespace TorannMagic.AetherFlow
 
             ThingDef stuff = thing?.Stuff ?? stuffOverride;
             string dn = def.defName ?? string.Empty;
+
+            // Paracyte soft cap applies in Need_Mana regardless of whether Aether Flow is enabled.
+            if (dn == "TM_Plant_Paracyte")
+            {
+                Map map = thing?.Map ?? Find.CurrentMap;
+                string detailStr = Tr(
+                    "TM_AetherSource_ParacyteDesc",
+                    "Arcane-parasitic shrub (1 pt each; living mages add 2 pts each when enabled). Exceeding the map's soft cap ONLY lowers map-wide mage mana regeneration (-0.000005 per excess point) — it does not spawn mana demons or events. Configure in Mod Settings: General → Arcane Density & Daily Weakness.");
+                string shortStr;
+                if (map != null)
+                {
+                    Need_Mana.GetMapParacyteBreakdown(map, out int bushes, out int mages, out bool countMages, out int total, out int softCap, out int excess, out float penalty);
+                    int magePts = countMages ? mages * 2 : 0;
+                    if (excess > 0)
+                    {
+                        shortStr = TrFmt(
+                            "TM_AetherSource_ParacyteLivePenalty",
+                            "Paracyte cap: {0}/{1} ({2} bushes + {3} from mages) · -{4}/step regen",
+                            total, softCap, bushes, magePts, penalty.ToString("0.######", CultureInfo.InvariantCulture));
+                    }
+                    else
+                    {
+                        shortStr = TrFmt(
+                            "TM_AetherSource_ParacyteLive",
+                            "Paracyte cap: {0}/{1} ({2} bushes + {3} from mages) · no penalty",
+                            total, softCap, bushes, magePts);
+                    }
+                }
+                else
+                {
+                    shortStr = Tr(
+                        "TM_AetherSource_Paracyte",
+                        "Parasitic mana sink (counts toward map Paracyte soft cap)");
+                }
+                desc = new AetherSourceDescriptor(true, false, shortStr, detailStr);
+                return true;
+            }
+
+            if (!AetherFlowToggleUtility.IsEnabled)
+                return false;
 
             // 1. Magical Sculptures & CompArt Furniture (Mana Wood, Raw Magicyte, Arcalleum)
             QualityCategory qc = QualityCategory.Normal;
@@ -327,18 +365,7 @@ namespace TorannMagic.AetherFlow
                 return true;
             }
 
-            // 6. Paracyte Bush
-            if (dn == "TM_Plant_Paracyte")
-            {
-                string shortStr = Tr(
-                    "TM_AetherSource_Paracyte",
-                    "Parasitic mana sink (counts toward map Paracyte soft cap)");
-                string detailStr = Tr(
-                    "TM_AetherSource_ParacyteDesc",
-                    "Arcane-parasitic shrub. Large concentrations of Paracyte bushes and active mages exceeding the map's Paracyte soft cap dampen global mage mana regeneration.");
-                desc = new AetherSourceDescriptor(true, false, shortStr, detailStr);
-                return true;
-            }
+            // 6. Paracyte Bush (handled above before AetherFlowToggleUtility gate)
 
             // 7. Corpses (Rotting / Dessicated emit Necrotic Miasma)
             if (thing is Corpse corpse)

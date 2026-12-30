@@ -17,6 +17,37 @@ internal static class AutocastCombatTests
     }
     public static IEnumerable<TestCase> Cases()
     {
+        yield return new("AutocastCombat.DoesNotShootPrisonersOrCareTargets", f => World(f, w =>
+        {
+            w.Def.defName = "TM_Headshot";
+            w.Def.MainVerb.isViolent = true;
+            var healDef = f.AddAbility("TM_Heal");
+            healDef.MainVerb.isViolent = false;
+
+            // Active hostile non-prisoner remains a valid enemy target
+            Check.Equal(false, TM_AutocastCombat.IsInvalidAutocastEnemyTarget(w.Caster, w.Enemy), "standing hostile enemy is valid");
+            Check.Equal(true, TM_AutocastCombat.AllowsUndraftedOnTarget(w.Caster, w.Def, w.Enemy), "violent autocast allowed on standing hostile");
+
+            // Downed enemy rejected
+            Set(w.Enemy.health, "healthState", PawnHealthState.Down);
+            Check.Equal(true, TM_AutocastCombat.IsInvalidAutocastEnemyTarget(w.Caster, w.Enemy), "downed enemy rejected");
+            Set(w.Enemy.health, "healthState", PawnHealthState.Mobile);
+
+            // Calm prisoner belonging to hostile faction (even outside a prison cell!) is rejected
+            w.Enemy.guest.guestStatusInt = GuestStatus.Prisoner;
+            Set(w.Enemy.guest, "hostFactionInt", w.Caster.Faction);
+            w.Job(new JobDef { defName = "FeedPatient" }, w.Enemy);
+            Check.Equal(true, TM_AutocastCombat.IsInvalidAutocastEnemyTarget(w.Caster, w.Enemy), "calm hostile-faction prisoner rejected");
+            Check.Equal(false, TM_AutocastCombat.AllowsUndraftedOnTarget(w.Caster, w.Def, w.Enemy), "violent Headshot blocked on prisoner during FeedPatient");
+            Check.Equal(true, TM_AutocastCombat.AllowsUndraftedOnTarget(w.Caster, healDef, w.Enemy), "non-violent Heal still allowed on prisoner");
+
+            // Care/warden jobs on non-hostile allies/guests also block violent undrafted OnTarget autocasts
+            w.Job(new JobDef { defName = "FeedPatient" }, w.Ally);
+            Check.Equal(false, TM_AutocastCombat.AllowsUndraftedOnTarget(w.Caster, w.Def, w.Ally), "violent OnTarget blocked on ally during FeedPatient");
+            w.Job(new JobDef { defName = "TendPatient" }, w.Ally);
+            Check.Equal(false, TM_AutocastCombat.AllowsUndraftedOnTarget(w.Caster, w.Def, w.Ally), "violent OnTarget blocked on ally during TendPatient");
+            Check.Equal(true, TM_AutocastCombat.AllowsUndraftedOnTarget(w.Caster, healDef, w.Ally), "non-violent Heal allowed during TendPatient");
+        }));
         yield return new("AutocastCombat.PsychicShockSelectsSelf", f =>
         {
             var def=f.AddAbility("TM_PsychicShock");def.MainVerb.isViolent=true;def.MainVerb.range=0;def.MainVerb.AbilityTargetCategory=AbilityTargetCategory.TargetSelf;
