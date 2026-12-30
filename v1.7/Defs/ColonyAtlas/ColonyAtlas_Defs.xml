@@ -317,7 +317,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>TM_KnowledgeWood</defName>
     <label>wood of knowledge</label>
-    <description>Pale silver-ash timber harvested from a Tree of Knowledge. Faint violet-blue heartwood rings run through its grain, holding subtle arcane resonance ideal for crafting Notes of Development at a scribing table, as well as carving luminous sculptures and building refined arcane furniture, walls, and doors.</description>
+    <description>Pale silver-ash timber harvested from a Tree of Knowledge. Used at a Scribing Table to craft Notes of Development (25+3 Raw Magicyte→1, or 100+10→4), build the Heart of the Colony (150) and Atlas Sub-Cores (200), or fuel Aether Draft Braziers.\n\nLoose raw stacks do not emit Aether, but sculptures and artistic furniture (CompArt) crafted from it continuously radiate Aether and Anima Grace when Aether Flow is enabled (spreading 42%/35% to 4 cardinal neighbors). Footprint size does affect output (Normal quality): 1×1 ×1.0 (4.2%/s+2.6%/s), 2×2 ×2.2 (9.2%/s+5.7%/s), 3×3+ ×4.0 (16.8%/s+10.4%/s); quality scales 0.60×–2.00× (up to 33.6%/s+20.8%/s for a 3×3 Legendary); passive ceiling 142%–188%. Walls and doors conduct 72%/85% of ambient Aether (Beauty +3/×1.45, +8% arcane resistance).</description>
     <graphicData>
       <texPath>Things/Item/Resource/KnowledgeWood</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>

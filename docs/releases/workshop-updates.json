@@ -7,9 +7,14 @@
       "packageId": "Torann.ARimworldOfMagic",
       "workshopId": 3823345404,
       "name": "A RimWorld of Magic",
-      "version": "1.7.2.137",
+      "version": "1.7.2.138",
       "updatedDate": "2026-12-30",
       "changelog": [
+        {
+          "version": "1.7.2.138",
+          "date": "2026-12-30",
+          "note": "Fix Ideology tooltip degree-0 errors for custom mage classes lacking degree 0 (e.g. Kure degree-4 classes like TM_RedMage); update Wood of Knowledge description and Colony Atlas wiki entry across all 9 languages."
+        },
         {
           "version": "1.7.2.137",
           "date": "2026-12-30",
@@ -64,11 +69,6 @@
           "version": "1.7.2.127",
           "date": "2026-12-27",
           "note": "Golem ability work types, vanilla work coverage, and Complex Jobs work-type mapping/rules (PR #49-#51 + post-merge polish, 9-lang parity, perf memo); add hidden Aether conduits (Industrial/Medieval/Neolithic at 2x cost, transparent atlas) and isolate conduit linkType from electric power lines (Basic); fix Odyssey TM_MagicalGravEngine footprint outline, X/500 counter, and PlaceWorker_InRangeOfGravEngine for magical extenders & shared facilities; fix Spirit Rebirth blocked by transient ambient Aether flow hediffs; add public MentorInitiation API for Arcane Academy."
-        },
-        {
-          "version": "1.7.2.126",
-          "date": "2026-12-26",
-          "note": "Add Teleport space validation and cooldown reset on failure; add FloatMenu book picker for multiclass tome/script writing; fix Wanderer-Wayfarer multiclass tome reading; add Odyssey world Aether layer filter (Surface/Orbit/Both, 9 languages); fix Building_PoisonTrap missing DeadfallSpring SoundDef (-> TrapSpring); include merged PR #45-#47 (Settings Hub cards, dormant golem ability save fix, golem behavior tests)."
         }
       ]
     },

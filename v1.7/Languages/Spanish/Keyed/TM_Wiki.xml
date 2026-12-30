@@ -136,7 +136,9 @@ Integraciones: RimHUD, [LFS] UI Rethemed, Alpha Books, ICE: Codex e In-game wiki
 
 Códices, Sellos y Fragmentos de Núcleo: El Anillo 1 usa Notas de Desarrollo; los Anillos 2–4 y mejoras Nv. 2+ usan Códices Etéreos (150 de magicita + 2 Notas + cristales de maná o jade y oro). 10 Fragmentos de Axioma Antiguo (misiones) forman 1 Sello del Conocimiento para abrir el Anillo 2 y subir el límite de maestría a Nv. 6. Los Fragmentos de Núcleo (solo comerciantes) desbloquean Estabilización del Corazón I/II/III (-20% / -40% / -60% drenaje).
 
-Novedades: Notas de Desarrollo y Fragmentos de Axioma salen en misiones vanilla; los Árboles del Conocimiento mueren sin Éter; tasas configurables en ajustes del mod.</TM_WikiMech_ColonyAtlas_Body>
+Novedades: Notas de Desarrollo y Fragmentos de Axioma salen en misiones vanilla; los Árboles del Conocimiento mueren sin Éter; tasas configurables en ajustes del mod.
+
+Usos de la Madera del Conocimiento: Los troncos sueltos no emiten Éter, pero las esculturas/muebles artísticos (CompArt) irradian Éter + Gracia de Ánima con Flujo de Éter activo (el tamaño sí influye: 1×1 ×1.0 = 4.2%/s+2.6%/s, 2×2 ×2.2, 3×3+ ×4.0; calidad 0.60×–2.00×; tope 142%–188%, 42%/35% a 4 casillas). Paredes/puertas conducen 72%/85% (+8% resistencia arcana); también sirve para Notas de Desarrollo, Corazón/Subnúcleos y combustible del Brasero de Corriente.</TM_WikiMech_ColonyAtlas_Body>
   <TM_ShowClassAura>Mostrar aura de clase alrededor de magos y luchadores</TM_ShowClassAura>
   <TM_ShowClassAuraDesc>Muestra una sutil aura de color bajo los personajes mágicos y marciales. Los colonos del jugador solo la muestran al ser reclutados; los personajes hostiles y neutrales siempre la muestran.</TM_ShowClassAuraDesc>
   <TM_OpenModGuide>Guía de Clases y Magia (Enciclopedia)</TM_OpenModGuide>

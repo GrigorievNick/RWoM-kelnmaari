@@ -334,6 +334,76 @@ internal static class MegaUpdateBlock1Tests
         Check.Equal(true, forestBiome.wildPlants.Any(r => r.plant == treeDef), "forest biome contains TM_TreeOfKnowledge");
         Check.Equal(false, spaceBiome.wildPlants.Any(r => r.plant == treeDef), "vacuum biome skipped");
 
+        // 2b. Custom mage nullifiers use nullifyingTraitDegrees for non-zero trait degrees (e.g. Kure degree-4 classes)
+        //     so Precept.GetTip() -> TraitDef.DataAtDegree(...) never logs "found no data at degree 0".
+        var deg4Trait = new TraitDef
+        {
+            defName = "TM_TestRedMage",
+            degreeDatas = [new TraitDegreeData { degree = 4, label = "Red Mage" }]
+        };
+        var deg0Trait = new TraitDef
+        {
+            defName = "TM_TestZeroMage",
+            degreeDatas = [new TraitDegreeData { degree = 0, label = "Zero Mage" }]
+        };
+        var multiTrait = new TraitDef
+        {
+            defName = "TM_TestMultiMage",
+            degreeDatas =
+            [
+                new TraitDegreeData { degree = 0, label = "Non-Mage" },
+                new TraitDegreeData { degree = 2, label = "Mage" }
+            ]
+        };
+        var deg4FallbackTrait = new TraitDef
+        {
+            defName = "TM_TestRedMageUnsetDegree",
+            degreeDatas = [new TraitDegreeData { degree = 4, label = "Red Mage Unset" }]
+        };
+        var prePatchedNoZeroTrait = new TraitDef
+        {
+            defName = "TM_TestPrePatchedNoZero",
+            degreeDatas = [new TraitDegreeData { degree = 4, label = "Patched Red Mage" }]
+        };
+        var emptyTrait = new TraitDef { defName = "TM_TestEmptyTrait", degreeDatas = [] };
+        var testThought = new ThoughtDef
+        {
+            defName = "TM_TestMageOpinionThought",
+            nullifyingTraits = [prePatchedNoZeroTrait]
+        };
+        var customClasses = new List<TorannMagic.TMDefs.TM_CustomClass>
+        {
+            new() { isMage = true, classTrait = deg4Trait, traitDegree = 4 },
+            new() { isMage = true, classTrait = deg0Trait, traitDegree = 0 },
+            new() { isMage = true, classTrait = multiTrait, traitDegree = 2 },
+            new() { isMage = true, classTrait = deg4FallbackTrait, traitDegree = 0 },
+            new() { isMage = true, classTrait = emptyTrait, traitDegree = 0 },
+            new() { isMage = false, classTrait = deg4Trait, traitDegree = 4 }
+        };
+        TM_BiomeAndIdeologyDefSync.SyncCustomMageIdeologyNullifiers(customClasses, [testThought]);
+        TM_BiomeAndIdeologyDefSync.SyncCustomMageIdeologyNullifiers(customClasses, [testThought]); // idempotent
+
+        Check.Equal(true, testThought.nullifyingTraits.Contains(deg0Trait), "degree-0 custom mage added to nullifyingTraits");
+        Check.Equal(false, testThought.nullifyingTraits.Contains(deg4Trait), "degree-4 custom mage not added to nullifyingTraits");
+        Check.Equal(false, testThought.nullifyingTraits.Contains(multiTrait), "non-zero degree of multi-degree trait not added to nullifyingTraits");
+        Check.Equal(false, testThought.nullifyingTraits.Contains(deg4FallbackTrait), "degree-4 trait with unset traitDegree=0 not added to nullifyingTraits");
+        Check.Equal(false, testThought.nullifyingTraits.Contains(prePatchedNoZeroTrait), "pre-patched degree-0-less trait moved out of nullifyingTraits");
+        Check.Equal(false, testThought.nullifyingTraits.Contains(emptyTrait), "empty degreeDatas trait skipped");
+
+        Check.Equal(4, testThought.nullifyingTraitDegrees.Count, "exactly 4 unique nullifyingTraitDegrees entries added");
+        Check.Equal(true, testThought.nullifyingTraitDegrees.Any(r => r.def == deg4Trait && r.degree == 4), "degree-4 trait registered with degree 4");
+        Check.Equal(true, testThought.nullifyingTraitDegrees.Any(r => r.def == multiTrait && r.degree == 2), "multi-degree trait registered with degree 2");
+        Check.Equal(true, testThought.nullifyingTraitDegrees.Any(r => r.def == deg4FallbackTrait && r.degree == 4), "unset traitDegree falls back to defined degree 4");
+        Check.Equal(true, testThought.nullifyingTraitDegrees.Any(r => r.def == prePatchedNoZeroTrait && r.degree == 4), "pre-patched degree-0-less trait migrated to degree 4");
+
+        // Every TraitRequirement yielded by ThoughtUtility.GetNullifyingTraits must match a defined degreeData without falling back to degree 0
+        foreach (TraitRequirement req in ThoughtUtility.GetNullifyingTraits(testThought))
+        {
+            int targetDegree = req.degree.GetValueOrDefault();
+            Check.Equal(true, req.def.degreeDatas.Any(d => d.degree == targetDegree),
+                $"GetNullifyingTraits requirement {req.def.defName} resolves exact degree {targetDegree}");
+        }
+
         // 3. Royalty WoundedEvacuationQuest temporary lodger & cleanup fix
         string? royaltyDll = Environment.GetEnvironmentVariable("RWOM_ROYALTY_ADAPTER");
         Check.Equal(true, !string.IsNullOrEmpty(royaltyDll) && File.Exists(royaltyDll), "Royalty adapter built for test suite");

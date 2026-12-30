@@ -6,7 +6,7 @@
       "id": "content",
       "packageId": "Torann.ARimworldOfMagic",
       "about": "About/About.xml",
-      "version": "1.7.2.137"
+      "version": "1.7.2.138"
     },
     {
       "id": "core",
@@ -1600,6 +1600,14 @@
         "integrations"
       ],
       "note": "Combat Extended 17.8: collect and pre-generate BoundsInjector bounds for Plant_TreeOfKnowledge and Frost Tree of Knowledge sprout/bush stage graphics."
+    },
+    {
+      "date": "2026-12-30",
+      "version": "1.7.2.138",
+      "components": [
+        "content"
+      ],
+      "note": "Fix Ideology tooltip degree-0 errors for custom mage classes lacking degree 0 (e.g. Kure degree-4 classes like TM_RedMage); update Wood of Knowledge description and Colony Atlas wiki entry across all 9 languages."
     }
   ]
 }

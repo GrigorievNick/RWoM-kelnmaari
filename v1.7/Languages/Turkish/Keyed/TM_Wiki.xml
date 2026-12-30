@@ -138,7 +138,9 @@ Bilgi Ağacı: Bilgi Odunu verir. Eter Akışı etkinken bir haritada daha fazla
 
 Para Birimleri, Mühürler ve Çekirdek Parçaları: Kademe 1 giriş düğümleri Gelişim Notları kullanır. Kademe 2–4 düğümleri ve tüm Sv. 2+ yükseltmeler Eter Kodeksleri gerektirir (Yazım Masasında 2 Not, 150 Ham Majisit ve Saf Mana Kristalleri veya Yeşim + Altından üretilir). Kademe 2 dallarının mührünü açmak ve genel Düğüm Ustalık Sınırını Sv. 6'ya kadar yükseltmek için yalnızca görevlerden gelen 10 Kadim Aksiyom Parçasını toplayıp bir Bilgi Mührü birleştir. Kalp Stabilizasyonu I/II/III (-%20 / -%40 / -%60 pasif mana tüketimi) araştırmalarını açmak için yalnızca nadir tüccarların sattığı Çekirdek Parçalarını satın al ve Araştırma Masasında çöz.
 
-Yenilikler: Gelişim Notları ve Kadim Aksiyom Parçaları vanilla görev ödüllerinde de çıkar; Bilgelik Ağaçları Eter açlığında kuruyup ölür; tüketim oranları mod ayarlarından değiştirilebilir.</TM_WikiMech_ColonyAtlas_Body>
+Yenilikler: Gelişim Notları ve Kadim Aksiyom Parçaları vanilla görev ödüllerinde de çıkar; Bilgelik Ağaçları Eter açlığında kuruyup ölür; tüketim oranları mod ayarlarından değiştirilebilir.
+
+Bilgi Ağacı Odunu kullanımı: Ham kütükler Eter yaymaz; ancak Eter Akışı açıkken heykel ve sanatsal mobilyalar (CompArt) Eter + Anima Lütfu yayar (boyut gücü etkiler: 1×1 ×1.0 = 4.2%/sn+2.6%/sn, 2×2 ×2.2, 3×3+ ×4.0; kalite 0.60×–2.00×; tavan %142–%188, 4 kareye %42/%35). Duvar/kapılar %72/%85 iletir (+%8 büyü direnci); Gelişim Notları, Kalp/Alt Çekirdek ve Eter Akışı Mangalı yakıtı olarak da kullanılır.</TM_WikiMech_ColonyAtlas_Body>
   <TM_ShowClassAura>Büyücü ve savaşçıların etrafında sınıf aurasını göster</TM_ShowClassAura>
   <TM_ShowClassAuraDesc>Büyü ve savaş piyonlarının altında hafif renkli bir aura çizer. Oyuncu kolonistleri bunu yalnızca seferberken gösterir; düşman ve tarafsız piyonlar her zaman gösterir.</TM_ShowClassAuraDesc>
   <TM_OpenModGuide>Sınıf ve Büyü Rehberi (Ansiklopedi)</TM_OpenModGuide>
