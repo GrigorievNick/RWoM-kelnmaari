@@ -159,12 +159,21 @@ namespace TorannMagic.AetherFlow
 
         // Cached natural emitters refreshed every 300 ticks
         private readonly List<IntVec3> cachedAnimaCells = new List<IntVec3>();
+        private readonly List<AnimaFloraEmitter> cachedAnimaFloraEmitters = new List<AnimaFloraEmitter>();
         private readonly List<PomanaEmitter> cachedPomanaEmitters = new List<PomanaEmitter>();
         private readonly List<IntVec3> cachedMagicyteCells = new List<IntVec3>();
         private readonly List<IntVec3> cachedRottingCorpseCells = new List<IntVec3>();
         private readonly List<IntVec3> cachedVoidCoreCells = new List<IntVec3>();
         private readonly List<IntVec3> cachedVoidPerimeterCells = new List<IntVec3>();
         private int lastNaturalScanTick = -9999;
+
+        private struct AnimaFloraEmitter
+        {
+            public IntVec3 Cell;
+            public float AetherPerStep;
+            public float GracePerStep;
+            public float AetherCeiling;
+        }
 
         private struct PomanaEmitter
         {
@@ -175,6 +184,16 @@ namespace TorannMagic.AetherFlow
         public const float PomanaMaxAetherPerStep = 0.004f;
         public const float PomanaMaxAnimaGracePerStep = 0.003f;
         public const float PomanaAetherCeiling = 1.15f;
+
+        public const float AnimaYoungTreeAetherPerStep = 0.032f;
+        public const float AnimaYoungTreeGracePerStep = 0.028f;
+        public const float AnimaYoungTreeCeiling = 1.55f;
+        public const float AnimaFloraMaxAetherPerStep = 0.004f;
+        public const float AnimaFloraMaxGracePerStep = 0.003f;
+        public const float AnimaFloraAetherCeiling = 1.15f;
+        public const float AnimaGrassMaxAetherPerStep = 0.0012f;
+        public const float AnimaGrassMaxGracePerStep = 0.0015f;
+        public const float AnimaGrassAetherCeiling = 1.10f;
 
         // Scribe buffer
         private byte[] savedQuantizedDensity;
@@ -1724,13 +1743,22 @@ namespace TorannMagic.AetherFlow
                 }
             }
 
-            // 3. Natural emitters (Anima Trees, Pomana bushes, Magicyte veins, Rotting Corpses, Void Anomalies)
+            // 3. Natural emitters (Anima Trees & Anima flora/grass, Pomana bushes, Magicyte veins, Rotting Corpses, Void Anomalies)
             for (int i = 0; i < cachedAnimaCells.Count; i++)
             {
                 IntVec3 c = cachedAnimaCells[i];
                 int idx = solver.CellToIndex(c.x, c.z);
                 AddPassiveDensityUpToCeiling(solver, idx, 0.085f, 1.75f);
                 solver.AddImpurityImmediate(idx, TMAetherImpurityRegistry.SlotAnimaGrace, 0.065f);
+            }
+            for (int i = 0; i < cachedAnimaFloraEmitters.Count; i++)
+            {
+                AnimaFloraEmitter af = cachedAnimaFloraEmitters[i];
+                int idx = solver.CellToIndex(af.Cell.x, af.Cell.z);
+                if (af.AetherPerStep > 0f)
+                    AddPassiveDensityUpToCeiling(solver, idx, af.AetherPerStep, af.AetherCeiling);
+                if (af.GracePerStep > 0f)
+                    solver.AddImpurityImmediate(idx, TMAetherImpurityRegistry.SlotAnimaGrace, af.GracePerStep);
             }
             for (int i = 0; i < cachedPomanaEmitters.Count; i++)
             {
@@ -2595,9 +2623,118 @@ namespace TorannMagic.AetherFlow
             "TM_InfernalRift"
         };
 
+        private struct SecondaryAnimaDefSpec
+        {
+            public ThingDef Def;
+            public float MaxAetherPerStep;
+            public float MaxGracePerStep;
+            public float AetherCeiling;
+            public float MinGrowthFactor;
+        }
+
+        private static readonly HashSet<string> FullAnimaTreeDefNames = new HashSet<string>(StringComparer.Ordinal)
+        {
+            "Plant_TreeAnima",
+            "VEE_Plant_GrandAnimaTree",
+            "VEE_Plant_TreeAnima_Ancient",
+            "Plant_TreeAnimaBig"
+        };
+
+        private static readonly HashSet<string> SecondaryAnimaFloraDefNames = new HashSet<string>(StringComparer.Ordinal)
+        {
+            "VEE_Plant_AnimaHeartBlossom",
+            "VEE_Plant_AnimaBell",
+            "VEE_Plant_AnimaBush",
+            "VEE_Plant_AnimaRoot",
+            "VEE_Plant_AnimaBrambles",
+            "Romy_AnimaWoodstalk",
+            "Plant_AnimaFruit",
+            "DV_Plant_AnimaSprout",
+            "TM_AE_AnimaFrond",
+            "TM_AE_AnimaFern"
+        };
+
+        private static readonly HashSet<string> AnimaGrassDefNames = new HashSet<string>(StringComparer.Ordinal)
+        {
+            "Plant_GrassAnima",
+            "Plant_DomesticatedAnimaGrass"
+        };
+
+        private static readonly string[] ExcludedAnimaSubstrings =
+        {
+            "fake", "husk", "dead", "stump", "chopped", "smashed",
+            "seed", "wood", "log", "plank", "corpse", "statue", "sculpture", "anti"
+        };
+
+        public static bool IsFullAnimaTreeDefName(string defName)
+            => !string.IsNullOrEmpty(defName) && FullAnimaTreeDefNames.Contains(defName);
+
+        public static bool TryClassifySecondaryAnimaPlant(
+            ThingDef def,
+            out float maxAetherPerStep,
+            out float maxGracePerStep,
+            out float aetherCeiling,
+            out float minGrowthFactor)
+        {
+            maxAetherPerStep = 0f;
+            maxGracePerStep = 0f;
+            aetherCeiling = 0f;
+            minGrowthFactor = 0f;
+            if (def == null || string.IsNullOrEmpty(def.defName)) return false;
+            string dn = def.defName;
+            if (dn == "TM_Plant_Pomanasyrrium" || FullAnimaTreeDefNames.Contains(dn))
+                return false;
+
+            if (dn == "VEE_Plant_YoungAnimaTree")
+            {
+                maxAetherPerStep = AnimaYoungTreeAetherPerStep;
+                maxGracePerStep = AnimaYoungTreeGracePerStep;
+                aetherCeiling = AnimaYoungTreeCeiling;
+                minGrowthFactor = 0.35f;
+                return true;
+            }
+
+            if (SecondaryAnimaFloraDefNames.Contains(dn))
+            {
+                maxAetherPerStep = AnimaFloraMaxAetherPerStep;
+                maxGracePerStep = AnimaFloraMaxGracePerStep;
+                aetherCeiling = AnimaFloraAetherCeiling;
+                minGrowthFactor = 0f;
+                return true;
+            }
+
+            if (AnimaGrassDefNames.Contains(dn))
+            {
+                maxAetherPerStep = AnimaGrassMaxAetherPerStep;
+                maxGracePerStep = AnimaGrassMaxGracePerStep;
+                aetherCeiling = AnimaGrassAetherCeiling;
+                minGrowthFactor = 0f;
+                return true;
+            }
+
+            // Mod-agnostic fallback for any modded growable Anima grass / flora plant def.
+            if (def.category == ThingCategory.Plant && def.plant != null
+                && dn.IndexOf("anima", StringComparison.OrdinalIgnoreCase) >= 0)
+            {
+                for (int i = 0; i < ExcludedAnimaSubstrings.Length; i++)
+                {
+                    if (dn.IndexOf(ExcludedAnimaSubstrings[i], StringComparison.OrdinalIgnoreCase) >= 0)
+                        return false;
+                }
+                maxAetherPerStep = AnimaGrassMaxAetherPerStep;
+                maxGracePerStep = AnimaGrassMaxGracePerStep;
+                aetherCeiling = AnimaGrassAetherCeiling;
+                minGrowthFactor = 0f;
+                return true;
+            }
+
+            return false;
+        }
+
         private static bool emitterDefsCached;
         private static int cachedEmitterDefCount = -1;
-        private static ThingDef cachedAnimaTreeDef;
+        private static List<ThingDef> cachedAnimaTreeDefs;
+        private static List<SecondaryAnimaDefSpec> cachedSecondaryAnimaDefs;
         private static ThingDef cachedPomanaDef;
         private static ThingDef cachedMagicyteOreDef;
         private static ThingDef[] cachedVoidEmitterDefs;
@@ -2606,7 +2743,31 @@ namespace TorannMagic.AetherFlow
         {
             int defCount = DefDatabase<ThingDef>.DefCount;
             if (emitterDefsCached && cachedEmitterDefCount == defCount) return;
-            cachedAnimaTreeDef = DefDatabase<ThingDef>.GetNamedSilentFail("Plant_TreeAnima");
+
+            cachedAnimaTreeDefs = new List<ThingDef>();
+            cachedSecondaryAnimaDefs = new List<SecondaryAnimaDefSpec>();
+            var allDefs = DefDatabase<ThingDef>.AllDefsListForReading;
+            for (int i = 0; i < allDefs.Count; i++)
+            {
+                ThingDef d = allDefs[i];
+                if (d == null) continue;
+                if (IsFullAnimaTreeDefName(d.defName))
+                {
+                    cachedAnimaTreeDefs.Add(d);
+                }
+                else if (TryClassifySecondaryAnimaPlant(d, out float aRate, out float gRate, out float ceil, out float minG))
+                {
+                    cachedSecondaryAnimaDefs.Add(new SecondaryAnimaDefSpec
+                    {
+                        Def = d,
+                        MaxAetherPerStep = aRate,
+                        MaxGracePerStep = gRate,
+                        AetherCeiling = ceil,
+                        MinGrowthFactor = minG
+                    });
+                }
+            }
+
             cachedPomanaDef = DefDatabase<ThingDef>.GetNamedSilentFail("TM_Plant_Pomanasyrrium");
             cachedMagicyteOreDef = DefDatabase<ThingDef>.GetNamedSilentFail("TM_MineableMagicyte");
             cachedVoidEmitterDefs = new ThingDef[AnomalyVoidEmitterDefNames.Length];
@@ -2619,6 +2780,7 @@ namespace TorannMagic.AetherFlow
         private void ScanNaturalEmitters()
         {
             cachedAnimaCells.Clear();
+            cachedAnimaFloraEmitters.Clear();
             cachedPomanaEmitters.Clear();
             cachedMagicyteCells.Clear();
             cachedRottingCorpseCells.Clear();
@@ -2627,15 +2789,45 @@ namespace TorannMagic.AetherFlow
             if (map?.listerThings == null || solver == null) return;
             EnsureEmitterDefsCached();
 
-            // Anima Trees (unique map-wide emitters)
-            ThingDef animaTreeDef = cachedAnimaTreeDef;
-            if (animaTreeDef != null)
+            // Anima Trees (vanilla + VLE Grand/Ancient + Anima Forest Big)
+            if (cachedAnimaTreeDefs != null)
             {
-                var trees = map.listerThings.ThingsOfDef(animaTreeDef);
-                for (int i = 0; i < trees.Count; i++)
+                for (int d = 0; d < cachedAnimaTreeDefs.Count; d++)
                 {
-                    if (trees[i].Spawned && solver.InBounds(trees[i].Position.x, trees[i].Position.z))
-                        cachedAnimaCells.Add(trees[i].Position);
+                    ThingDef animaTreeDef = cachedAnimaTreeDefs[d];
+                    if (animaTreeDef == null) continue;
+                    var trees = map.listerThings.ThingsOfDef(animaTreeDef);
+                    for (int i = 0; i < trees.Count; i++)
+                    {
+                        if (trees[i].Spawned && solver.InBounds(trees[i].Position.x, trees[i].Position.z))
+                            cachedAnimaCells.Add(trees[i].Position);
+                    }
+                }
+            }
+
+            // Secondary Anima flora, young trees & growable Anima grass (VLE, Anima Integration, modded grass)
+            if (cachedSecondaryAnimaDefs != null)
+            {
+                for (int d = 0; d < cachedSecondaryAnimaDefs.Count; d++)
+                {
+                    SecondaryAnimaDefSpec spec = cachedSecondaryAnimaDefs[d];
+                    if (spec.Def == null) continue;
+                    var plants = map.listerThings.ThingsOfDef(spec.Def);
+                    for (int i = 0; i < plants.Count; i++)
+                    {
+                        Thing t = plants[i];
+                        if (!t.Spawned || !solver.InBounds(t.Position.x, t.Position.z)) continue;
+                        float growth = t is Plant p ? Mathf.Clamp01(p.Growth) : 1f;
+                        float scale = Mathf.Max(spec.MinGrowthFactor, growth);
+                        if (scale <= 0.01f) continue;
+                        cachedAnimaFloraEmitters.Add(new AnimaFloraEmitter
+                        {
+                            Cell = t.Position,
+                            AetherPerStep = spec.MaxAetherPerStep * scale,
+                            GracePerStep = spec.MaxGracePerStep * scale,
+                            AetherCeiling = spec.AetherCeiling
+                        });
+                    }
                 }
             }
 

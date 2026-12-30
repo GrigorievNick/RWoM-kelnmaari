@@ -208,8 +208,8 @@ namespace TorannMagic.AetherFlow
                 return true;
             }
 
-            // 2. Anima Tree
-            if (dn == "Plant_TreeAnima")
+            // 2. Anima Tree (vanilla + VLE Grand/Ancient + Anima Forest Big)
+            if (MapComponent_AetherFlow.IsFullAnimaTreeDefName(dn))
             {
                 string aRate = FormatPctRate(0.085f);
                 string gRate = FormatPctRate(0.065f);
@@ -222,6 +222,30 @@ namespace TorannMagic.AetherFlow
                     "TM_AetherSource_AnimaPlantDesc",
                     "Living Anima conduit (active at all growth stages). Continuously radiates {0} ambient Aether up to 175% local density and {1} purifying {2}, which boosts mage recovery by +50% and neutralizes Necrotic Miasma.",
                     aRate, gRate, gName);
+                desc = new AetherSourceDescriptor(true, false, shortStr, detailStr);
+                return true;
+            }
+
+            // 2a. Secondary Anima flora / grass (VLE, Anima Integration, growable Anima grass, Aether Ecology)
+            if (MapComponent_AetherFlow.TryClassifySecondaryAnimaPlant(def, out float secAether, out float secGrace, out float secCeil, out float secMinGrowth))
+            {
+                string aRate = FormatPctRate(secAether);
+                string gRate = FormatPctRate(secGrace);
+                int ceilPct = Mathf.RoundToInt(secCeil * 100f);
+                string gName = ImpurityName(TMAetherImpurityRegistry.SlotAnimaGrace);
+                string shortStr = TrFmt(
+                    "TM_AetherSource_ArtWithImpurity",
+                    "{0} Aether (up to {1}%) · {2} {3}",
+                    aRate, ceilPct, gRate, gName);
+                string detailStr = TrFmt(
+                    "TM_AetherSource_AnimaPlantDesc",
+                    "Living Anima conduit (active at all growth stages). Continuously radiates {0} ambient Aether up to {1}% local density and {2} purifying {3}, which boosts mage recovery by +50% and neutralizes Necrotic Miasma.",
+                    aRate, gRate, gName);
+                if (secMinGrowth < 0.01f)
+                    detailStr = TrFmt(
+                        "TM_AetherSource_PomanaPlantDesc",
+                        "Cultivated arcane bush (scales with growth; values shown at 100% maturity). Gently radiates up to {0} ambient Aether (capped at {1}% density) and {2} purifying {3}.",
+                        aRate, ceilPct, gRate, gName);
                 desc = new AetherSourceDescriptor(true, false, shortStr, detailStr);
                 return true;
             }

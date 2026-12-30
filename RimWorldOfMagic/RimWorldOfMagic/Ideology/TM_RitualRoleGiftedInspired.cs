@@ -29,6 +29,11 @@ namespace TorannMagic.Ideology
                 }
                 return false;
             }
+            if (ManaAllergy.HasManaAllergy(p))
+            {
+                if (!skipReason) reason = "TM_ManaAllergyBlocksMagic".Translate(p.LabelShort);
+                return false;
+            }
             if (ClassProgression.ClassEnrollment.HasChosenClass(p))
             {
                 if (!skipReason) reason = "TM_BestowRecipientUnavailable".Translate(p.LabelShort);

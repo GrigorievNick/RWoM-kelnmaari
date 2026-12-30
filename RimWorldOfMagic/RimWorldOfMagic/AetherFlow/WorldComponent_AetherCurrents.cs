@@ -329,6 +329,60 @@ namespace TorannMagic.AetherFlow
             return s;
         }
 
+        public static bool IsAnimaDefName(string defName)
+        {
+            if (string.IsNullOrEmpty(defName)) return false;
+            if (defName.IndexOf("anima", StringComparison.OrdinalIgnoreCase) < 0) return false;
+            if (defName.IndexOf("fake", StringComparison.OrdinalIgnoreCase) >= 0) return false;
+            if (defName.IndexOf("anti", StringComparison.OrdinalIgnoreCase) >= 0) return false;
+            if (defName.IndexOf("dead", StringComparison.OrdinalIgnoreCase) >= 0) return false;
+            if (defName.IndexOf("husk", StringComparison.OrdinalIgnoreCase) >= 0) return false;
+            return true;
+        }
+
+        public static bool EvaluateAnimaTileBonus(Tile wsTile, out float densityBonus, out float animaGraceStrength)
+        {
+            densityBonus = 0f;
+            animaGraceStrength = 0f;
+            if (wsTile == null) return false;
+            if (wsTile.PrimaryBiome != null && wsTile.PrimaryBiome.inVacuum) return false;
+
+            if (wsTile.PrimaryBiome != null && IsAnimaDefName(wsTile.PrimaryBiome.defName))
+            {
+                densityBonus += 0.10f;
+                animaGraceStrength += 0.42f;
+            }
+
+            try
+            {
+                if (wsTile.Landmark?.def != null && IsAnimaDefName(wsTile.Landmark.def.defName))
+                {
+                    densityBonus += 0.10f;
+                    animaGraceStrength += 0.38f;
+                }
+            }
+            catch
+            {
+            }
+
+            var mutators = wsTile.mutatorsNullable;
+            if (mutators != null)
+            {
+                for (int i = 0; i < mutators.Count; i++)
+                {
+                    if (mutators[i] != null && IsAnimaDefName(mutators[i].defName))
+                    {
+                        densityBonus += 0.04f;
+                        animaGraceStrength += 0.12f;
+                    }
+                }
+            }
+
+            densityBonus = Mathf.Min(densityBonus, 0.22f);
+            animaGraceStrength = Mathf.Min(animaGraceStrength, 0.65f);
+            return animaGraceStrength > 0f;
+        }
+
         public WorldAetherSample SampleTile(PlanetTile tile, int ticksAhead = 0)
         {
             if (!tile.Valid || world?.grid == null)
@@ -342,6 +396,7 @@ namespace TorannMagic.AetherFlow
                 return ApplyOrbitAttenuation(SampleDirection(center.normalized, ticksAhead));
 
             float biomeOffset = 0f;
+            float animaGraceStrength = 0f;
             try
             {
                 Tile wsTile = world.grid[tile];
@@ -354,6 +409,11 @@ namespace TorannMagic.AetherFlow
                     else if (bn.IndexOf("IceSheet", StringComparison.OrdinalIgnoreCase) >= 0 || bn.IndexOf("ExtremeDesert", StringComparison.OrdinalIgnoreCase) >= 0)
                         biomeOffset -= 0.10f;
                 }
+                if (wsTile != null && EvaluateAnimaTileBonus(wsTile, out float animaDensity, out float animaGrace))
+                {
+                    biomeOffset += animaDensity;
+                    animaGraceStrength = animaGrace;
+                }
                 if (wsTile != null && wsTile.hilliness >= Hilliness.LargeHills)
                     biomeOffset += 0.06f; // Magicyte-bearing mountain roots conduct planetary aether
             }
@@ -361,10 +421,10 @@ namespace TorannMagic.AetherFlow
             {
             }
 
-            return SampleDirection(center.normalized, ticksAhead, biomeOffset);
+            return SampleDirection(center.normalized, ticksAhead, biomeOffset, animaGraceStrength);
         }
 
-        public WorldAetherSample SampleDirection(Vector3 unitDir, int ticksAhead = 0, float biomeOffset = 0f)
+        public WorldAetherSample SampleDirection(Vector3 unitDir, int ticksAhead = 0, float biomeOffset = 0f, float animaGraceStrength = 0f)
         {
             EnsureBelts();
             unitDir = unitDir.sqrMagnitude > 1e-5f ? unitDir.normalized : Vector3.up;
@@ -377,6 +437,11 @@ namespace TorannMagic.AetherFlow
             float domFrontWeight = 0.08f;
             int domImpSlot = -1;
             float domImpStr = 0f;
+            if (animaGraceStrength > 0.01f)
+            {
+                domImpSlot = TMAetherImpurityRegistry.SlotAnimaGrace;
+                domImpStr = Mathf.Clamp01(animaGraceStrength);
+            }
 
             if (activeFronts != null)
             {

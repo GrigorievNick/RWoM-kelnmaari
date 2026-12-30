@@ -34,6 +34,8 @@ internal static class PlayerReportsBatchTests
         yield return new("PlayerReports.CommanderPerAllyAndWandererGizmo", CommanderPerAllyAndWandererGizmo);
         yield return new("PlayerReports.HealingTotemHealsAllies", HealingTotemHealsAllies);
         yield return new("PlayerReports.FullHeadApparelExplicitBodyPartGroups", FullHeadApparelExplicitBodyPartGroups);
+        yield return new("PlayerReports.ArcanePathwayBestowCustomClass", ArcanePathwayBestowCustomClass);
+        yield return new("PlayerReports.AnimaBiomesLandmarksAndModdedFlora", AnimaBiomesLandmarksAndModdedFlora);
         yield return new("PlayerReports.EightLanguageParity", EightLanguageParity);
     }
 
@@ -672,6 +674,213 @@ internal static class PlayerReportsBatchTests
         var necroMaskGroups = DefNamed(doc, "ThingDef", "TM_Necromancer_Mask").Element("apparel")!.Element("bodyPartGroups")!
             .Elements("li").Select(e => e.Value).ToList();
         Check.Equal(true, necroMaskGroups.SequenceEqual(["Eyes", "Teeth", "Mouth"]), "TM_Necromancer_Mask keeps face-only groups");
+    }
+
+    private static void ArcanePathwayBestowCustomClass(RuntimeFixture f)
+    {
+        var oldCustomClasses = TorannMagic.TM_ClassUtility.CustomClasses;
+        var oldGifted = TorannMagicDefOf.TM_Gifted;
+        var oldArcanePathways = TorannMagicDefOf.ID_ArcanePathways;
+        var oldSettings = TorannMagic.ModOptions.Settings.Instance;
+        var oldMagicTraits = typeof(TM_Data).GetField("_EnabledMagicTraits", BindingFlags.Static | BindingFlags.NonPublic)!.GetValue(null);
+        try
+        {
+            var gifted = new TraitDef { defName = "TM_Gifted", degreeDatas = [new TraitDegreeData { degree = 0, label = "gifted" }] };
+            var explorerTrait = new TraitDef
+            {
+                defName = "TM_Explorer",
+                degreeDatas = [new TraitDegreeData { degree = 4, label = "Explorer" }]
+            };
+            var arcanistTrait = new TraitDef
+            {
+                defName = "Arcanist",
+                degreeDatas = [new TraitDegreeData { degree = 0, label = "Arcanist" }]
+            };
+            var pathwayDef = new InspirationDef { defName = "ID_ArcanePathways", label = "arcane path", baseDurationDays = 2f };
+            TorannMagicDefOf.TM_Gifted = gifted;
+            TorannMagicDefOf.ID_ArcanePathways = pathwayDef;
+
+            var explorerCc = new TorannMagic.TMDefs.TM_CustomClass
+            {
+                classTrait = explorerTrait,
+                traitDegree = 4,
+                isMage = true,
+                isFighter = true,
+                isAdvancedClass = false,
+                classMageAbilities = [],
+                classFighterAbilities = []
+            };
+            TorannMagic.TM_ClassUtility.CustomClasses = [explorerCc];
+
+            // Deliberately omit TM_Explorer from Settings.CustomClass to ensure EnabledMagicTraits does not throw KeyNotFoundException.
+            var settings = new TorannMagic.ModOptions.Settings();
+            settings.CustomClass = new Dictionary<string, bool>();
+            TorannMagic.ModOptions.Settings.Instance = settings;
+            typeof(TM_Data).GetField("_EnabledMagicTraits", BindingFlags.Static | BindingFlags.NonPublic)!.SetValue(null, null);
+
+            var enabled = TM_Data.EnabledMagicTraits;
+            Check.Equal(true, enabled.Contains(explorerTrait), "EnabledMagicTraits includes custom mage class even when absent from Settings.CustomClass dictionary");
+
+            // Inspiration must resolve by traitDefName even when mageIndex is stale / out of bounds.
+            var insp = new TM_Inspiration_ArcanePathway
+            {
+                def = pathwayDef,
+                traitDefName = "TM_Explorer",
+                mageIndex = 999
+            };
+            Check.Equal(explorerTrait, insp.ResolveTargetTrait(), "ResolveTargetTrait resolves TM_Explorer by traitDefName when mageIndex is out of bounds");
+
+            // Granting TM_Explorer (traitDegree = 4, dual mage+fighter) via BestowClass removes TM_Gifted, grants degree 4, and ends inspiration.
+            var pawn = Uninit<Pawn>();
+            var raceDef = Uninit<ThingDef>();
+            raceDef.race = new RaceProperties { intelligence = Intelligence.Humanlike };
+            pawn.def = raceDef;
+            pawn.kindDef = new PawnKindDef { race = raceDef };
+            var traits = new TraitSet(pawn);
+            traits.allTraits.Add(new Trait(gifted, 0, true));
+            pawn.story = Uninit<Pawn_StoryTracker>();
+            pawn.story.traits = traits;
+            pawn.health = Uninit<Pawn_HealthTracker>();
+            typeof(Pawn_HealthTracker).GetField("healthState", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(pawn.health, PawnHealthState.Mobile);
+            pawn.health.hediffSet = new HediffSet(pawn);
+            pawn.workSettings = Uninit<Pawn_WorkSettings>();
+            typeof(Pawn_WorkSettings).GetField("pawn", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(pawn.workSettings, pawn);
+            pawn.skills = Uninit<Pawn_SkillTracker>();
+            pawn.skills.skills = new List<SkillRecord>();
+            typeof(Pawn_SkillTracker).GetField("pawn", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(pawn.skills, pawn);
+            pawn.needs = Uninit<Pawn_NeedsTracker>();
+            typeof(Pawn_NeedsTracker).GetField("pawn", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(pawn.needs, pawn);
+            typeof(Pawn_NeedsTracker).GetField("needs", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(pawn.needs, new List<Need>());
+            var mind = Uninit<Pawn_MindState>();
+            var ih = new InspirationHandler(pawn);
+            typeof(InspirationHandler).GetField("curState", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(ih, insp);
+            mind.inspirationHandler = ih;
+            pawn.mindState = mind;
+            insp.pawn = pawn;
+            typeof(Thing).GetField("mapIndexOrState", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(pawn, (sbyte)0);
+            typeof(ThingWithComps).GetField("comps", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(pawn, new List<ThingComp>());
+
+            JobDriver_BestowClass.BestowClass(pawn, null);
+            var granted = pawn.story.traits.GetTrait(explorerTrait);
+            if (granted == null)
+            {
+                bool chosen = (bool)typeof(ClassEnrollment).GetMethod("HasChosenClass", BindingFlags.Static | BindingFlags.NonPublic)!.Invoke(null, [pawn])!;
+                string diag = $"inspired={pawn.Inspired} inspType={pawn.Inspiration?.GetType().Name} allergy={ManaAllergy.HasManaAllergy(pawn)} chosen={chosen} resolved={insp.ResolveTargetTrait()?.defName} traits=[{string.Join(",", pawn.story.traits.allTraits.Select(t => t.def?.defName + ":" + t.Degree))}]";
+                throw new InvalidOperationException("BestowClass did not grant TM_Explorer: " + diag);
+            }
+            Check.Equal(true, granted != null, "BestowClass granted TM_Explorer trait");
+            Check.Equal(4, granted!.Degree, "BestowClass granted custom class traitDegree 4");
+            Check.Equal(false, pawn.story.traits.HasTrait(gifted), "BestowClass consumed TM_Gifted");
+            Check.Equal(false, pawn.Inspired, "BestowClass ended Arcane Pathway inspiration");
+
+            // Verify fallback to bounds-checked mageIndex for legacy saves without traitDefName.
+            typeof(TM_Data).GetField("_EnabledMagicTraits", BindingFlags.Static | BindingFlags.NonPublic)!.SetValue(null, new List<TraitDef> { arcanistTrait, explorerTrait });
+            var legacyInsp = new TM_Inspiration_ArcanePathway { def = pathwayDef, mageIndex = 1, traitDefName = null };
+            Check.Equal(explorerTrait, legacyInsp.ResolveTargetTrait(), "Legacy inspiration without traitDefName still falls back to bounds-checked mageIndex");
+            var badLegacy = new TM_Inspiration_ArcanePathway { def = pathwayDef, mageIndex = -5, traitDefName = null };
+            Check.Equal(true, badLegacy.ResolveTargetTrait() == null, "Out-of-bounds legacy mageIndex returns null instead of throwing");
+
+            // Verify TM_RitualRoleGiftedInspired rejects Mana Allergy pawns upfront.
+            var allergyTraitDef = new TraitDef { defName = ManaAllergy.TraitDefName, degreeDatas = [new TraitDegreeData { degree = 0, label = "mana allergy" }] };
+            var allergyPawn = Uninit<Pawn>();
+            allergyPawn.def = raceDef;
+            var playerFaction = Uninit<Faction>();
+            playerFaction.def = new FactionDef { isPlayer = true };
+            typeof(Thing).GetField("factionInt", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(allergyPawn, playerFaction);
+            allergyPawn.story = Uninit<Pawn_StoryTracker>();
+            var allergyTraits = new TraitSet(allergyPawn);
+            allergyTraits.allTraits.Add(new Trait(gifted, 0, true));
+            allergyTraits.allTraits.Add(new Trait(allergyTraitDef, 0, true));
+            allergyPawn.story.traits = allergyTraits;
+            allergyPawn.ideo = Uninit<Pawn_IdeoTracker>();
+            typeof(Pawn_IdeoTracker).GetField("ideo", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(allergyPawn.ideo, Uninit<Ideo>());
+            allergyPawn.health = Uninit<Pawn_HealthTracker>();
+            typeof(Pawn_HealthTracker).GetField("healthState", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(allergyPawn.health, PawnHealthState.Mobile);
+            allergyPawn.health.hediffSet = new HediffSet(allergyPawn);
+            var allergyMind = Uninit<Pawn_MindState>();
+            var allergyIh = new InspirationHandler(allergyPawn);
+            typeof(InspirationHandler).GetField("curState", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(allergyIh, new TM_Inspiration_ArcanePathway { def = pathwayDef, pawn = allergyPawn });
+            allergyMind.inspirationHandler = allergyIh;
+            allergyPawn.mindState = allergyMind;
+            Check.Equal(true, ManaAllergy.HasManaAllergy(allergyPawn), "Test fixture pawn has Mana Allergy");
+            var role = new TM_RitualRoleGiftedInspired();
+            bool allowed = role.AppliesToPawn(allergyPawn, out _, TargetInfo.Invalid, null, null, null, true);
+            Check.Equal(false, allowed, "TM_RitualRoleGiftedInspired rejects Mana Allergy pawn upfront");
+        }
+        finally
+        {
+            TorannMagic.TM_ClassUtility.CustomClasses = oldCustomClasses;
+            TorannMagicDefOf.TM_Gifted = oldGifted;
+            TorannMagicDefOf.ID_ArcanePathways = oldArcanePathways;
+            TorannMagic.ModOptions.Settings.Instance = oldSettings;
+            typeof(TM_Data).GetField("_EnabledMagicTraits", BindingFlags.Static | BindingFlags.NonPublic)!.SetValue(null, oldMagicTraits);
+        }
+    }
+
+    private static void AnimaBiomesLandmarksAndModdedFlora(RuntimeFixture f)
+    {
+        // World-level Anima biome / mutator / exclusion checks
+        var animaBiome = new BiomeDef { defName = "AnimaForest", inVacuum = false };
+        var tempBiome = new BiomeDef { defName = "TemperateForest", inVacuum = false };
+        var vacBiome = new BiomeDef { defName = "OuterSpaceBiome", inVacuum = true };
+
+        var tile = Uninit<RimWorld.Planet.Tile>();
+        tile.PrimaryBiome = animaBiome;
+        tile.mutatorsNullable = [new TileMutatorDef { defName = "VEE_AnimaSoils" }, new TileMutatorDef { defName = "VEE_AnimaFlora" }];
+        Check.Equal(true, TorannMagic.AetherFlow.WorldComponent_AetherCurrents.EvaluateAnimaTileBonus(tile, out float dens, out float grace), "AnimaForest + VLE mutators detected");
+        Check.Equal(true, dens > 0.10f && dens <= 0.22f, $"Anima tile density bonus bounded ({dens:F3})");
+        Check.Equal(true, grace >= 0.50f && grace <= 0.65f, $"Anima tile grace strength bounded ({grace:F3})");
+
+        var vacTile = Uninit<RimWorld.Planet.Tile>();
+        vacTile.PrimaryBiome = vacBiome;
+        Check.Equal(false, TorannMagic.AetherFlow.WorldComponent_AetherCurrents.EvaluateAnimaTileBonus(vacTile, out _, out _), "Vacuum tile gets no Anima Grace bonus");
+
+        var plainTile = Uninit<RimWorld.Planet.Tile>();
+        plainTile.PrimaryBiome = tempBiome;
+        plainTile.mutatorsNullable = [new TileMutatorDef { defName = "VEE_FakeAnimaLandmark" }];
+        Check.Equal(false, TorannMagic.AetherFlow.WorldComponent_AetherCurrents.EvaluateAnimaTileBonus(plainTile, out _, out _), "Fake/non-anima tiles get no Anima Grace bonus");
+
+        // WorldComponent SampleDirection surfaces Anima Grace when no stronger front overrides it
+        var wc = Uninit<TorannMagic.AetherFlow.WorldComponent_AetherCurrents>();
+        var beltsField = typeof(TorannMagic.AetherFlow.WorldComponent_AetherCurrents).GetField("cachedBelts", BindingFlags.Instance | BindingFlags.NonPublic)!;
+        typeof(TorannMagic.AetherFlow.WorldComponent_AetherCurrents).GetField("activeFronts", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(wc, new List<TorannMagic.AetherFlow.AetherFrontSystem>());
+        beltsField.SetValue(wc, Array.CreateInstance(beltsField.FieldType.GetElementType()!, 0));
+        typeof(TorannMagic.AetherFlow.WorldComponent_AetherCurrents).GetField("cachedBeltSeed", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(wc, 0);
+        var s = wc.SampleDirection(UnityEngine.Vector3.up, 0, dens, grace);
+        Check.Equal(TorannMagic.AetherFlow.TMAetherImpurityRegistry.SlotAnimaGrace, s.DominantImpuritySlot, "World sample surfaces SlotAnimaGrace on Anima tile");
+        Check.Equal(true, s.DominantImpurityStrength >= 0.50f, "World sample keeps Anima Grace strength");
+
+        // Map-level plant classification checks
+        Check.Equal(true, TorannMagic.AetherFlow.MapComponent_AetherFlow.IsFullAnimaTreeDefName("Plant_TreeAnima"), "Vanilla Plant_TreeAnima is full Anima tree");
+        Check.Equal(true, TorannMagic.AetherFlow.MapComponent_AetherFlow.IsFullAnimaTreeDefName("VEE_Plant_GrandAnimaTree"), "VLE Grand Anima Tree is full Anima tree");
+        Check.Equal(true, TorannMagic.AetherFlow.MapComponent_AetherFlow.IsFullAnimaTreeDefName("VEE_Plant_TreeAnima_Ancient"), "VLE Ancient Anima Tree is full Anima tree");
+        Check.Equal(true, TorannMagic.AetherFlow.MapComponent_AetherFlow.IsFullAnimaTreeDefName("Plant_TreeAnimaBig"), "Anima Forest Big Anima Tree is full Anima tree");
+        Check.Equal(false, TorannMagic.AetherFlow.MapComponent_AetherFlow.IsFullAnimaTreeDefName("VEE_Plant_FakeAnimaTree"), "VLE Fake Anima Tree excluded");
+
+        ThingDef MkPlant(string dn, bool asPlant = true)
+        {
+            var td = Uninit<ThingDef>();
+            td.defName = dn;
+            td.category = asPlant ? ThingCategory.Plant : ThingCategory.Item;
+            if (asPlant) td.plant = new PlantProperties();
+            return td;
+        }
+
+        Check.Equal(true, TorannMagic.AetherFlow.MapComponent_AetherFlow.TryClassifySecondaryAnimaPlant(MkPlant("VEE_Plant_YoungAnimaTree"), out float ya, out float yg, out _, out float ym) && ya > 0.02f && yg > 0.02f && ym > 0f, "Young Anima Tree classified as medium emitter");
+        Check.Equal(true, TorannMagic.AetherFlow.MapComponent_AetherFlow.TryClassifySecondaryAnimaPlant(MkPlant("VEE_Plant_AnimaHeartBlossom"), out float fa, out float fg, out _, out _) && fa == TorannMagic.AetherFlow.MapComponent_AetherFlow.AnimaFloraMaxAetherPerStep && fg == TorannMagic.AetherFlow.MapComponent_AetherFlow.AnimaFloraMaxGracePerStep, "VLE Anima Heart Blossom classified as flora emitter");
+        Check.Equal(true, TorannMagic.AetherFlow.MapComponent_AetherFlow.TryClassifySecondaryAnimaPlant(MkPlant("Romy_AnimaWoodstalk"), out _, out _, out _, out _), "Anima Expansion Woodstalk classified");
+        Check.Equal(true, TorannMagic.AetherFlow.MapComponent_AetherFlow.TryClassifySecondaryAnimaPlant(MkPlant("Plant_AnimaFruit"), out _, out _, out _, out _), "Anima Fruit plant classified");
+        Check.Equal(true, TorannMagic.AetherFlow.MapComponent_AetherFlow.TryClassifySecondaryAnimaPlant(MkPlant("TM_AE_AnimaFrond"), out _, out _, out _, out _), "Aether Ecology Anima Frond classified");
+        Check.Equal(true, TorannMagic.AetherFlow.MapComponent_AetherFlow.TryClassifySecondaryAnimaPlant(MkPlant("Plant_GrassAnima"), out float ga, out float gg, out _, out _) && ga == TorannMagic.AetherFlow.MapComponent_AetherFlow.AnimaGrassMaxAetherPerStep && gg == TorannMagic.AetherFlow.MapComponent_AetherFlow.AnimaGrassMaxGracePerStep, "Vanilla Plant_GrassAnima classified as subtle grass emitter");
+        Check.Equal(true, TorannMagic.AetherFlow.MapComponent_AetherFlow.TryClassifySecondaryAnimaPlant(MkPlant("Plant_DomesticatedAnimaGrass"), out _, out _, out _, out _), "Domesticated growable Anima Grass classified");
+        Check.Equal(true, TorannMagic.AetherFlow.MapComponent_AetherFlow.TryClassifySecondaryAnimaPlant(MkPlant("MyMod_GrowableAnimaGrass"), out _, out _, out _, out _), "Generic modded growable Anima Grass classified");
+
+        Check.Equal(false, TorannMagic.AetherFlow.MapComponent_AetherFlow.TryClassifySecondaryAnimaPlant(MkPlant("VEE_Plant_FakeAnimaTree"), out _, out _, out _, out _), "Fake Anima Tree excluded from secondary emitters");
+        Check.Equal(false, TorannMagic.AetherFlow.MapComponent_AetherFlow.TryClassifySecondaryAnimaPlant(MkPlant("VEE_Plant_AnimaHusk"), out _, out _, out _, out _), "Anima Husk excluded");
+        Check.Equal(false, TorannMagic.AetherFlow.MapComponent_AetherFlow.TryClassifySecondaryAnimaPlant(MkPlant("TM_Plant_Pomanasyrrium"), out _, out _, out _, out _), "Pomana stays on its dedicated Pomana list");
+        Check.Equal(false, TorannMagic.AetherFlow.MapComponent_AetherFlow.TryClassifySecondaryAnimaPlant(MkPlant("DV_Seed_AnimaSprout", asPlant: false), out _, out _, out _, out _), "Seed item excluded");
+        Check.Equal(false, TorannMagic.AetherFlow.MapComponent_AetherFlow.TryClassifySecondaryAnimaPlant(MkPlant("VEE_AnimaPearls", asPlant: false), out _, out _, out _, out _), "Non-plant Anima item excluded");
+        Check.Equal(false, TorannMagic.AetherFlow.MapComponent_AetherFlow.TryClassifySecondaryAnimaPlant(MkPlant("ChoppedStump_Anima"), out _, out _, out _, out _), "Anima stump excluded");
     }
 
     private static void EightLanguageParity(RuntimeFixture f)

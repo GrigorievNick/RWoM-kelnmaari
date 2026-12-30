@@ -31,9 +31,14 @@ namespace TorannMagic.Ideology
                 || ClassProgression.ClassEnrollment.HasChosenClass(pawn)
                 || !(pawn?.Inspiration is Thoughts.TM_Inspiration_ArcanePathway inspiration)) return;
 
-            TraitDef td = TM_Data.EnabledMagicTraits[inspiration.mageIndex];
+            TraitDef td = inspiration.ResolveTargetTrait();
             if (td != null)
             {
+                var customClass = TM_ClassUtility.GetCustomClassOfTrait(td);
+                int degree = customClass != null
+                    ? customClass.traitDegree
+                    : (td.degreeDatas?.FirstOrDefault()?.degree ?? 0);
+                Utils.TM_PawnTracker.EnsureClassComps(pawn);
                 CompUseEffect_LearnMagic.FixTrait(pawn, pawn.story.traits.allTraits);
                 if(td == TorannMagicDefOf.Priest)
                 {
@@ -44,7 +49,7 @@ namespace TorannMagic.Ideology
                     CompUseEffect_LearnMagic.FixBardSkills(pawn);
                 }
                 ClassProgression.ClassEnrollment.ConsumePotentials(pawn);
-                pawn.story.traits.GainTrait(new Trait(td, td.degreeDatas.FirstOrDefault().degree, false));
+                pawn.story.traits.GainTrait(new Trait(td, degree, false));
                 pawn.mindState.inspirationHandler.EndInspiration(inspiration);
             }
         }
@@ -152,7 +157,7 @@ namespace TorannMagic.Ideology
                     }
                     else
                     {
-                        Messages.Message("TM_DoesNotHaveArcanePathwayInspiration".Translate(pawn.LabelShort), MessageTypeDefOf.RejectInput);
+                        Messages.Message("TM_DoesNotHaveArcanePathwayInspiration".Translate(target.LabelShort), MessageTypeDefOf.RejectInput);
                     }
                 }                
             });

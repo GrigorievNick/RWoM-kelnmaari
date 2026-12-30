@@ -351,7 +351,9 @@ namespace TorannMagic
                     if (ModOptions.Settings.Instance.WeatherMage) { magicTraits.Add(TorannMagicDefOf.TM_WeatherMage); }
                     foreach (TMDefs.TM_CustomClass cc in TM_ClassUtility.CustomClasses)
                     {
-                        if (cc.isMage && !magicTraits.Contains(cc.classTrait) && ModOptions.Settings.Instance.CustomClass[cc.classTrait.ToString()])
+                        if (cc?.classTrait == null) continue;
+                        if (cc.isMage && !magicTraits.Contains(cc.classTrait)
+                            && (!ModOptions.Settings.Instance.CustomClass.TryGetValue(cc.classTrait.ToString(), out bool enabled) || enabled))
                         {
                             magicTraits.Add(cc.classTrait);
                         }

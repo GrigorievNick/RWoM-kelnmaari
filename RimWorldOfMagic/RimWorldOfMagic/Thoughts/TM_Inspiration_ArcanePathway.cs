@@ -11,16 +11,25 @@ namespace TorannMagic.Thoughts
     public class TM_Inspiration_ArcanePathway : Inspiration
     {
         public int mageIndex = 0;
+        public string traitDefName;
 
         public override void ExposeData()
         {
             base.ExposeData();
             Scribe_Values.Look<int>(ref this.mageIndex, "mageIndex", 0, false);
+            Scribe_Values.Look<string>(ref this.traitDefName, "traitDefName", null, false);
         }
 
-        private TraitDef ResolveTargetTrait()
+        public TraitDef ResolveTargetTrait()
         {
             var enabled = TM_Data.EnabledMagicTraits;
+            if (!string.IsNullOrEmpty(traitDefName))
+            {
+                TraitDef byName = enabled?.FirstOrDefault(t => t != null && t.defName == traitDefName)
+                    ?? DefDatabase<TraitDef>.GetNamedSilentFail(traitDefName);
+                if (byName != null)
+                    return byName;
+            }
             if (enabled == null || enabled.Count == 0)
                 return null;
             if (mageIndex < 0 || mageIndex >= enabled.Count)
@@ -51,6 +60,9 @@ namespace TorannMagic.Thoughts
                 End();
                 return;
             }
+            var enabled = TM_Data.EnabledMagicTraits;
+            if (enabled != null && mageIndex < enabled.Count)
+                traitDefName = enabled[mageIndex]?.defName;
             base.PostStart(sendLetter);
         }
 
