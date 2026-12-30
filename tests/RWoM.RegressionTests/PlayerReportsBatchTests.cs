@@ -37,6 +37,7 @@ internal static class PlayerReportsBatchTests
         yield return new("PlayerReports.ArcanePathwayBestowCustomClass", ArcanePathwayBestowCustomClass);
         yield return new("PlayerReports.AnimaBiomesLandmarksAndModdedFlora", AnimaBiomesLandmarksAndModdedFlora);
         yield return new("PlayerReports.CoolerPlanterAndModdedWeapons", CoolerPlanterAndModdedWeapons);
+        yield return new("PlayerReports.NewYear2027Gift", NewYear2027Gift);
         yield return new("PlayerReports.EightLanguageParity", EightLanguageParity);
     }
 
@@ -973,6 +974,44 @@ internal static class PlayerReportsBatchTests
             else if (addedRifles != null)
                 typeof(DefDatabase<WeaponCategoryList>).GetMethod("Remove", BindingFlags.Static | BindingFlags.NonPublic | BindingFlags.Public)?.Invoke(null, [addedRifles]);
         }
+    }
+
+    private static void NewYear2027Gift(RuntimeFixture f)
+    {
+        // Holiday window bounds
+        Check.Equal(false, TorannMagic.Campaign.GameComponent_NewYear2027Gift.IsInHolidayWindow(new DateTime(2026, 12, 24, 23, 59, 0)), "Dec 24 is before window");
+        Check.Equal(true, TorannMagic.Campaign.GameComponent_NewYear2027Gift.IsInHolidayWindow(new DateTime(2026, 12, 25, 0, 0, 0)), "Dec 25 starts window");
+        Check.Equal(true, TorannMagic.Campaign.GameComponent_NewYear2027Gift.IsInHolidayWindow(new DateTime(2026, 12, 30, 12, 0, 0)), "Dec 30 is inside window");
+        Check.Equal(true, TorannMagic.Campaign.GameComponent_NewYear2027Gift.IsInHolidayWindow(new DateTime(2027, 1, 3, 23, 59, 0)), "Jan 3 ends window");
+        Check.Equal(false, TorannMagic.Campaign.GameComponent_NewYear2027Gift.IsInHolidayWindow(new DateTime(2027, 1, 4, 0, 0, 0)), "Jan 4 is after window");
+
+        // All 33 configured class books exist in main mod XML defs (and BookOfQuestion is excluded).
+        var learnDoc = XDocument.Load(Path.Combine(f.Repository, "v1.7/Defs/ThingDefs/LearnAbility_Item.xml"));
+        var empathDoc = XDocument.Load(Path.Combine(f.Repository, "v1.7/Defs/ThingDefs/TM_EmpathBooks.xml"));
+        var allBooks = learnDoc.Root!.Elements("ThingDef").Concat(empathDoc.Root!.Elements("ThingDef"))
+            .Select(e => e.Element("defName")?.Value)
+            .Where(n => n != null)
+            .ToHashSet()!;
+        var configured = TorannMagic.Campaign.GameComponent_NewYear2027Gift.MainModClassBookDefNames;
+        Check.Equal(33, configured.Length, "33 main-mod class books configured");
+        Check.Equal(false, configured.Contains("BookOfQuestion"), "BookOfQuestion excluded");
+        foreach (string bn in configured)
+            Check.Equal(true, allBooks.Contains(bn), $"Class book exists in XML: {bn}");
+
+        // 9-language Keyed files exist and preserve {0} placeholder.
+        string[] all9 = ["ChineseSimplified", "English", "Japanese", "Portuguese", "PortugueseBrazilian", "Russian", "Spanish", "Turkish", "Ukrainian"];
+        foreach (string lang in all9)
+        {
+            var doc = XDocument.Load(Path.Combine(f.Repository, "v1.7/Languages", lang, "Keyed/TM_NewYear2027.xml"));
+            string title = doc.Root!.Element("TM_NewYear2027_Title")?.Value ?? "";
+            string body = doc.Root!.Element("TM_NewYear2027_Body")?.Value ?? "";
+            Check.Equal(true, title.Length > 0, $"{lang} title non-empty");
+            Check.Equal(true, body.Contains("{0}"), $"{lang} body contains {{0}} placeholder");
+        }
+        var ruDoc = XDocument.Load(Path.Combine(f.Repository, "v1.7/Languages/Russian/Keyed/TM_NewYear2027.xml"));
+        string ruBody = ruDoc.Root!.Element("TM_NewYear2027_Body")!.Value;
+        Check.Equal(true, ruBody.Contains("Я всех поздравляю с наступающим Новым годом!"), "Russian greeting matches author text");
+        Check.Equal(true, ruBody.Contains("2027 год принесёт только положительные эмоции"), "Russian greeting mentions 2027");
     }
 
     private static void EightLanguageParity(RuntimeFixture f)

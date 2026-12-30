@@ -6,7 +6,7 @@
       "id": "content",
       "packageId": "Torann.ARimworldOfMagic",
       "about": "About/About.xml",
-      "version": "1.7.2.136"
+      "version": "1.7.2.137"
     },
     {
       "id": "core",
@@ -18,7 +18,7 @@
       "id": "integrations",
       "packageId": "huginn.rwom.integrations",
       "about": "TorannMagic.Integrations/About/About.xml",
-      "version": "1.7.2.52"
+      "version": "1.7.2.53"
     }
   ],
   "history": [
@@ -1584,6 +1584,22 @@
         "integrations"
       ],
       "note": "Save Our Ship 2 (TorannMagic.SOS2): respect SOS2 EVA suit DecompressionResistance/HypoxiaResistance in TravelEnvironmentSafety (without calling CanSurviveVacuum/VehiclePawn), clearing false vacuum warnings for full EVA suits in both SOS2 and Odyssey+SOS2 while preserving Cold/Heat/ShellExpiring warnings."
+    },
+    {
+      "date": "2026-12-30",
+      "version": "1.7.2.137",
+      "components": [
+        "content"
+      ],
+      "note": "Secret Event"
+    },
+    {
+      "date": "2026-12-30",
+      "version": "1.7.2.53",
+      "components": [
+        "integrations"
+      ],
+      "note": "Combat Extended 17.8: collect and pre-generate BoundsInjector bounds for Plant_TreeOfKnowledge and Frost Tree of Knowledge sprout/bush stage graphics."
     }
   ]
 }

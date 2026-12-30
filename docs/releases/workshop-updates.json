@@ -7,9 +7,14 @@
       "packageId": "Torann.ARimworldOfMagic",
       "workshopId": 3823345404,
       "name": "A RimWorld of Magic",
-      "version": "1.7.2.136",
+      "version": "1.7.2.137",
       "updatedDate": "2026-12-30",
       "changelog": [
+        {
+          "version": "1.7.2.137",
+          "date": "2026-12-30",
+          "note": "Secret Event"
+        },
         {
           "version": "1.7.2.136",
           "date": "2026-12-30",
@@ -64,11 +69,6 @@
           "version": "1.7.2.126",
           "date": "2026-12-26",
           "note": "Add Teleport space validation and cooldown reset on failure; add FloatMenu book picker for multiclass tome/script writing; fix Wanderer-Wayfarer multiclass tome reading; add Odyssey world Aether layer filter (Surface/Orbit/Both, 9 languages); fix Building_PoisonTrap missing DeadfallSpring SoundDef (-> TrapSpring); include merged PR #45-#47 (Settings Hub cards, dormant golem ability save fix, golem behavior tests)."
-        },
-        {
-          "version": "1.7.2.125",
-          "date": "2026-12-26",
-          "note": "Add Check workers diagnostic gizmo and window (auto-covers RWoM and huginn.rwom.* addon benches, per-recipe filter and status breakdown, pawn/skill/work-type/mana/forbid checks, read-only missing/forbidden/out-of-radius ingredient checks, mod hook list, 9-language TM_BenchWorkers localization); fix Arcane Forge right-click silently skipping options when forbidden, missing materials (lazy-format MissingMaterials with missing ingredient), or low mana (< 50)."
         }
       ]
     },
@@ -112,9 +112,14 @@
       "packageId": "huginn.rwom.integrations",
       "workshopId": 3833946677,
       "name": "RWoM Integrations",
-      "version": "1.7.2.52",
+      "version": "1.7.2.53",
       "updatedDate": "2026-12-30",
       "changelog": [
+        {
+          "version": "1.7.2.53",
+          "date": "2026-12-30",
+          "note": "Combat Extended 17.8: collect and pre-generate BoundsInjector bounds for Plant_TreeOfKnowledge and Frost Tree of Knowledge sprout/bush stage graphics."
+        },
         {
           "version": "1.7.2.52",
           "date": "2026-12-30",
@@ -169,11 +174,6 @@
           "version": "1.7.2.42",
           "date": "2026-12-25",
           "note": "Add zero-dependency VanillaSkillsExpandedAdapter preserving VSE.Passions.PassionDef.hediffToAdd and Alpha Skills dynamic passion hediffs during Spirit Rebirth instead of rejecting the corpse with TM_SpiritRitualUnsafeEffect (full regression 3402/3402 passed)."
-        },
-        {
-          "version": "1.7.2.41",
-          "date": "2026-12-25",
-          "note": "Combat Extended golem parry support (PR #12 by GrigorievNick, CeGolemParry) with cached delegate/maxParry optimizations; move NMS Raiders Beware shutter/embrasure Aether Flow adapter & patch and One with Death necrotic undead mending adapter into Integrations; EN/RU READMEs, BSD-3 license, docs."
         }
       ]
     },
