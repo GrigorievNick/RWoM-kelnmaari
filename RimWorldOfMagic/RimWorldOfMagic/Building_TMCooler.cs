@@ -46,9 +46,22 @@ namespace TorannMagic
             heat.props = new CompProperties_HeatPusher
             {
                 heatPerSecond = baseline.heatPerSecond * (1f + .2f * powerLevel),
-                heatPushMinTemperature = baseline.heatPushMinTemperature,
+                heatPushMinTemperature = baseline.heatPushMinTemperature - 6f * powerLevel,
                 heatPushMaxTemperature = baseline.heatPushMaxTemperature
             };
+        }
+
+        private void SyncPowerFromSpawner()
+        {
+            var spawner = this.GetComp<CompSummoned>()?.Spawner;
+            var magic = spawner?.GetCompAbilityUserMagic();
+            if (magic?.MagicData == null) return;
+            int current = Mathf.Clamp(magic.MagicData.GetSkill_Power(TorannMagicDefOf.TM_Cooler)?.level ?? 0, 0, 3);
+            if (current != powerLevel)
+            {
+                powerLevel = current;
+                ApplyPower();
+            }
         }
 
         //public override void SpawnSetup(Map map, bool respawningAfterLoad)
@@ -84,6 +97,7 @@ namespace TorannMagic
             if (Find.TickManager.TicksGame >= this.nextSearch)
             {
                 this.nextSearch = Find.TickManager.TicksGame + Rand.Range(400, 500);
+                SyncPowerFromSpawner();
                 if (defensive)
                 {
                     List<Pawn> ePawns = TM_Calc.FindAllPawnsAround(this.Map, this.Position, 10, this.factionInt, false);

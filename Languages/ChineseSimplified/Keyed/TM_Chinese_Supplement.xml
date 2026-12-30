@@ -283,7 +283,7 @@
   <TM_CommanderAura_ver>感召魅力</TM_CommanderAura_ver>
   <TM_CommanderAura_ver_desc>每点技能使指挥官光环的作用半径扩大 2 格（基础 15 格），并使角色身上的光环持续时间延长 10%（基础为游戏时间 0.5 小时）。</TM_CommanderAura_ver_desc>
   <TM_Cooler_eff_desc>降低魔法冷源的法力维持占用。</TM_Cooler_eff_desc>
-  <TM_Cooler_pwr_desc>增强魔法冷源的制冷功率。</TM_Cooler_pwr_desc>
+  <TM_Cooler_pwr_desc>增强魔法冷源的制冷功率（每级 +20%），并降低最低目标温度（-4 / -10 / -16 / -22 °C）。</TM_Cooler_pwr_desc>
   <TM_Cooler_ver_desc>每级使魔法冷源的冷却时间缩短 10%。</TM_Cooler_ver_desc>
   <TM_CreateAreas>自动创建法术活动区</TM_CreateAreas>
   <TM_CreateAreasDesc>自动为大地精灵、物质转化与生命之种创建专用活动区。这些区域是相关技能发挥精细自动功能所必需的，且不会删除已有区域。玩家也可稍后手动创建这些区域，但区域名称必须严格命名为 "earth sprites"、"transmutate" 和 "regrowth seed"。运作机制：大地精灵始终会在 "earth sprites" 区域内选择新的地形改造点；当“物质转化”设为自动施放时，附魔师只会转化位于 "transmutate" 区域内的装备；当技能就绪时，德鲁伊会自动在 "regrowth seed" 区域生成新的生命之种（建议在该区域下方重叠设置生命之种储存区）。</TM_CreateAreasDesc>

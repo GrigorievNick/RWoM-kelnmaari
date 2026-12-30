@@ -4299,36 +4299,15 @@ namespace TorannMagic
             {
                 Thing wpn = p.equipment.Primary;
                 CompAbilityUserMight mightComp = p.GetCompAbilityUserMight();
-                //Log.Message("" + p.LabelShort + " is using a " + wpn.def.defName);
-                if(mightComp != null && mightComp.equipmentContainer != null && mightComp.equipmentContainer.Count > 0)
+                if (mightComp != null && mightComp.equipmentContainer != null && mightComp.equipmentContainer.Count > 0)
                 {
                     result = true;
                 }
-                else if (wpn.def.defName.ToLower().Contains("pistol") || wpn.def.defName.Contains("SMG") || wpn.def.defName.ToLower().Contains("revolver"))
+                else
                 {
-                    //Log.Message("weapon name contains pistol: " + wpn.def.defName);
-                    result = true;
+                    result = ClassProgression.SuperSoldierWeapons.Matches(wpn.def, "TM_PistolSpec");
                 }
-                else if(TM_Data.PistolList().Contains(wpn.def))
-                {
-                    //Log.Message("weapon found in custom defnames");
-                    result = true;
-                }
-                //else
-                //{
-                //    Messages.Message("TM_MustHaveWeaponType".Translate(
-                //    p.LabelShort,
-                //    wpn.LabelShort,
-                //    "pistol"
-                //    ), MessageTypeDefOf.NegativeEvent);                    
-                //}
             }
-            //else
-            //{
-            //    Messages.Message("MustHaveRangedWeapon".Translate(
-            //        p.LabelCap
-            //    ), MessageTypeDefOf.RejectInput);
-            //}
             return result;
         }
 
@@ -4342,36 +4321,15 @@ namespace TorannMagic
             {
                 Thing wpn = p.equipment.Primary;
                 CompAbilityUserMight mightComp = p.GetCompAbilityUserMight();
-                //Log.Message("" + p.LabelShort + " is using a " + wpn.def.defName);
                 if (mightComp != null && mightComp.equipmentContainer != null && mightComp.equipmentContainer.Count > 0)
                 {
                     result = true;
                 }
-                else if ((wpn.def.defName.ToLower().Contains("rifle") || wpn.def.defName.Contains("LMG")) && !(wpn.def.defName.ToLower().Contains("sniper")))
+                else
                 {
-                    //Log.Message("weapon name contains rifle: " + wpn.def.defName);
-                    result = true;
+                    result = ClassProgression.SuperSoldierWeapons.Matches(wpn.def, "TM_RifleSpec");
                 }
-                else if (TM_Data.RifleList().Contains(wpn.def))
-                {
-                    //Log.Message("weapon found in custom defnames");
-                    result = true;
-                }
-                //else
-                //{
-                //    Messages.Message("TM_MustHaveWeaponType".Translate(
-                //    p.LabelShort,
-                //    wpn.LabelShort,
-                //    "rifle"
-                //    ), MessageTypeDefOf.NegativeEvent);
-                //}
             }
-            //else
-            //{
-            //    Messages.Message("MustHaveRangedWeapon".Translate(
-            //        p.LabelCap
-            //    ), MessageTypeDefOf.RejectInput);
-            //}
             return result;
         }
 
@@ -4385,36 +4343,15 @@ namespace TorannMagic
             {
                 Thing wpn = p.equipment.Primary;
                 CompAbilityUserMight mightComp = p.GetCompAbilityUserMight();
-                //Log.Message("" + p.LabelShort + " is using a " + wpn.def.defName);
                 if (mightComp != null && mightComp.equipmentContainer != null && mightComp.equipmentContainer.Count > 0)
                 {
                     result = true;
                 }
-                else if (wpn.def.defName.ToLower().Contains("shotgun"))
+                else
                 {
-                    //Log.Message("weapon name contains shotgun: " + wpn.def.defName);
-                    result = true;
+                    result = ClassProgression.SuperSoldierWeapons.Matches(wpn.def, "TM_ShotgunSpec");
                 }
-                else if (TM_Data.ShotgunList().Contains(wpn.def))
-                {
-                    //Log.Message("weapon found in custom defnames");
-                    result = true;
-                }
-                //else
-                //{
-                //    Messages.Message("TM_MustHaveWeaponType".Translate(
-                //    p.LabelShort,
-                //    wpn.LabelShort,
-                //    "shotgun"
-                //    ), MessageTypeDefOf.NegativeEvent);
-                //}
             }
-            //else
-            //{
-            //    Messages.Message("MustHaveRangedWeapon".Translate(
-            //        p.LabelCap
-            //    ), MessageTypeDefOf.RejectInput);
-            //}
             return result;
         }
 

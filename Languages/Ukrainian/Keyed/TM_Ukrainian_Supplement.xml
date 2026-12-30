@@ -4,7 +4,7 @@
   <TM_ArcaneBolt_pwr_desc>Збільшує шкоду «Магічного болта».</TM_ArcaneBolt_pwr_desc>
   <TM_ArcaneBolt_ver_desc>Збільшує кількість застосувань «Магічного болта» до зростання часу перезаряджання.</TM_ArcaneBolt_ver_desc>
   <TM_Cooler_eff_desc>Зменшує витрати мани на підтримання «Магічного кулера».</TM_Cooler_eff_desc>
-  <TM_Cooler_pwr_desc>Підсилює охолодження «Магічного кулера».</TM_Cooler_pwr_desc>
+  <TM_Cooler_pwr_desc>Підсилює охолодження «Магічного кулера» (+20% за рівень) та знижує мінімальну цільову температуру (-4 / -10 / -16 / -22 °C).</TM_Cooler_pwr_desc>
   <TM_Cooler_ver_desc>Скорочує перезаряджання «Магічного кулера» на 10% за рівень.</TM_Cooler_ver_desc>
   <TM_Extinguish_eff_desc>Зменшує витрати мани на «Гасіння».</TM_Extinguish_eff_desc>
   <TM_Extinguish_pwr_desc>Збільшує область дії «Гасіння».</TM_Extinguish_pwr_desc>

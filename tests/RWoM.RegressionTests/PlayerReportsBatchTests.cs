@@ -36,6 +36,7 @@ internal static class PlayerReportsBatchTests
         yield return new("PlayerReports.FullHeadApparelExplicitBodyPartGroups", FullHeadApparelExplicitBodyPartGroups);
         yield return new("PlayerReports.ArcanePathwayBestowCustomClass", ArcanePathwayBestowCustomClass);
         yield return new("PlayerReports.AnimaBiomesLandmarksAndModdedFlora", AnimaBiomesLandmarksAndModdedFlora);
+        yield return new("PlayerReports.CoolerPlanterAndModdedWeapons", CoolerPlanterAndModdedWeapons);
         yield return new("PlayerReports.EightLanguageParity", EightLanguageParity);
     }
 
@@ -881,6 +882,97 @@ internal static class PlayerReportsBatchTests
         Check.Equal(false, TorannMagic.AetherFlow.MapComponent_AetherFlow.TryClassifySecondaryAnimaPlant(MkPlant("DV_Seed_AnimaSprout", asPlant: false), out _, out _, out _, out _), "Seed item excluded");
         Check.Equal(false, TorannMagic.AetherFlow.MapComponent_AetherFlow.TryClassifySecondaryAnimaPlant(MkPlant("VEE_AnimaPearls", asPlant: false), out _, out _, out _, out _), "Non-plant Anima item excluded");
         Check.Equal(false, TorannMagic.AetherFlow.MapComponent_AetherFlow.TryClassifySecondaryAnimaPlant(MkPlant("ChoppedStump_Anima"), out _, out _, out _, out _), "Anima stump excluded");
+    }
+
+    private static void CoolerPlanterAndModdedWeapons(RuntimeFixture f)
+    {
+        // 1. TM_Cooler power scaling lowers heatPushMinTemperature and scales cooling output.
+        var coolerDef = Uninit<ThingDef>();
+        coolerDef.defName = "TM_Cooler";
+        coolerDef.comps = [new CompProperties_HeatPusher { heatPerSecond = -25f, heatPushMinTemperature = -4f, heatPushMaxTemperature = 9999f }];
+        var cooler = Uninit<Building_TMCooler>();
+        cooler.def = coolerDef;
+        var heatComp = new CompHeatPusher { parent = cooler, props = coolerDef.comps[0] };
+        typeof(ThingWithComps).GetField("comps", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(cooler, new List<ThingComp> { heatComp });
+        cooler.SetPowerLevel(0);
+        Check.Equal(-25f, heatComp.Props.heatPerSecond, "Cooler lvl 0 heatPerSecond");
+        Check.Equal(-4f, heatComp.Props.heatPushMinTemperature, "Cooler lvl 0 min temp");
+        cooler.SetPowerLevel(3);
+        Check.Equal(-40f, heatComp.Props.heatPerSecond, "Cooler lvl 3 heatPerSecond");
+        Check.Equal(-22f, heatComp.Props.heatPushMinTemperature, "Cooler lvl 3 min temp lowered to -22C");
+
+        // 2. TM_KnowledgePlanter declares wipesPlants=true in XML.
+        var atlasDoc = XDocument.Load(Path.Combine(f.Repository, "v1.7/Defs/ColonyAtlas/ColonyAtlas_Defs.xml"));
+        var planterEl = DefNamed(atlasDoc, "ThingDef", "TM_KnowledgePlanter");
+        Check.Equal("true", planterEl.Element("wipesPlants")?.Value, "TM_KnowledgePlanter sets wipesPlants=true");
+
+        // 3. SuperSoldierWeapons matches Revia shard cannon (Shot_Shotgun), *_Unique base weapons, and weaponTags while excluding snipers.
+        var existingRifles = DefDatabase<WeaponCategoryList>.GetNamedSilentFail("TM_Category_Rifles");
+        var oldRifleNames = existingRifles?.weaponDefNames?.ToList();
+        WeaponCategoryList? addedRifles = null;
+        try
+        {
+            if (existingRifles != null)
+            {
+                existingRifles.weaponDefNames ??= [];
+                if (!existingRifles.weaponDefNames.Contains("Gun_ChargeLance"))
+                    existingRifles.weaponDefNames.Add("Gun_ChargeLance");
+            }
+            else
+            {
+                addedRifles = new WeaponCategoryList
+                {
+                    defName = "TM_Category_Rifles",
+                    weaponDefNames = ["Gun_ChargeLance"]
+                };
+                DefDatabase<WeaponCategoryList>.Add(addedRifles);
+            }
+
+            ThingDef MkGun(string defName, string label, string? soundDef = null, List<string>? tags = null)
+            {
+                var td = Uninit<ThingDef>();
+                td.defName = defName;
+                td.label = label;
+                td.category = ThingCategory.Item;
+                td.equipmentType = EquipmentType.Primary;
+                td.weaponTags = tags ?? [];
+                typeof(ThingDef).GetField("verbs", BindingFlags.Instance | BindingFlags.NonPublic)!
+                    .SetValue(td, new List<VerbProperties>
+                    {
+                        new VerbProperties
+                        {
+                            verbClass = typeof(Verb_Shoot),
+                            range = 15f,
+                            soundCast = soundDef != null ? new SoundDef { defName = soundDef } : null
+                        }
+                    });
+                return td;
+            }
+
+            var shardCannon = MkGun("ReviaFlechetteCannon", "shard cannon", "Shot_Shotgun", ["ReviaRangedAdvanced"]);
+            Check.Equal(true, SuperSoldierWeapons.Matches(shardCannon, "TM_ShotgunSpec"), "ReviaFlechetteCannon matches TM_ShotgunSpec via Shot_Shotgun");
+            Check.Equal(false, SuperSoldierWeapons.Matches(shardCannon, "TM_RifleSpec"), "ReviaFlechetteCannon does not match TM_RifleSpec");
+            Check.Equal(false, SuperSoldierWeapons.Matches(shardCannon, "TM_PistolSpec"), "ReviaFlechetteCannon does not match TM_PistolSpec");
+
+            var uniqueLance = MkGun("Gun_ChargeLance_Unique", "unique charge lance", "Shot_ChargeLance");
+            Check.Equal(true, SuperSoldierWeapons.Matches(uniqueLance, "TM_RifleSpec"), "Gun_ChargeLance_Unique inherits Gun_ChargeLance category");
+
+            var moddedPistol = MkGun("Mod_PlasmaSidearm", "plasma sidearm", "Shot_Autopistol");
+            Check.Equal(true, SuperSoldierWeapons.Matches(moddedPistol, "TM_PistolSpec"), "Modded pistol matched by Shot_Autopistol");
+
+            var moddedRifleByTag = MkGun("Mod_PulseBlaster", "pulse blaster", "Mod_CustomSound", ["AssaultRifle"]);
+            Check.Equal(true, SuperSoldierWeapons.Matches(moddedRifleByTag, "TM_RifleSpec"), "Modded rifle matched by weaponTags");
+
+            var moddedSniper = MkGun("Mod_LongRail", "long rail", "Shot_SniperRifle", ["SniperRifle"]);
+            Check.Equal(false, SuperSoldierWeapons.Matches(moddedSniper, "TM_RifleSpec"), "Modded sniper excluded from TM_RifleSpec");
+        }
+        finally
+        {
+            if (existingRifles != null)
+                existingRifles.weaponDefNames = oldRifleNames;
+            else if (addedRifles != null)
+                typeof(DefDatabase<WeaponCategoryList>).GetMethod("Remove", BindingFlags.Static | BindingFlags.NonPublic | BindingFlags.Public)?.Invoke(null, [addedRifles]);
+        }
     }
 
     private static void EightLanguageParity(RuntimeFixture f)

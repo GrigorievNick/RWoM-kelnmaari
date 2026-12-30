@@ -25,6 +25,37 @@ namespace TorannMagic.ColonyAtlas
             base.SpawnSetup(map, respawningAfterLoad);
             refuelComp = GetComp<CompRefuelable>();
             flickComp = GetComp<CompFlickable>();
+            ClearForeignGroundPlants(map);
+        }
+
+        private void ClearForeignGroundPlants(Map map)
+        {
+            if (map?.thingGrid == null)
+                return;
+            string sowTag = def?.building?.sowTag;
+            var toDestroy = new System.Collections.Generic.List<Plant>();
+            foreach (IntVec3 cell in this.OccupiedRect())
+            {
+                if (!cell.InBounds(map))
+                    continue;
+                var things = map.thingGrid.ThingsListAt(cell);
+                for (int i = 0; i < things.Count; i++)
+                {
+                    if (things[i] is not Plant plant || plant.Destroyed)
+                        continue;
+                    var props = plant.def?.plant;
+                    if (props == null || props.IsTree)
+                        continue;
+                    if (!string.IsNullOrEmpty(sowTag) && props.sowTags != null && props.sowTags.Contains(sowTag))
+                        continue;
+                    toDestroy.Add(plant);
+                }
+            }
+            for (int i = 0; i < toDestroy.Count; i++)
+            {
+                if (!toDestroy[i].Destroyed)
+                    toDestroy[i].Destroy(DestroyMode.Vanish);
+            }
         }
 
         public bool IsThermalAndArcaneActive =>

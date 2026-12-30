@@ -7,9 +7,14 @@
       "packageId": "Torann.ARimworldOfMagic",
       "workshopId": 3823345404,
       "name": "A RimWorld of Magic",
-      "version": "1.7.2.135",
+      "version": "1.7.2.136",
       "updatedDate": "2026-12-30",
       "changelog": [
+        {
+          "version": "1.7.2.136",
+          "date": "2026-12-30",
+          "note": "Magic Cooler (TM_Cooler_pwr) lowers minimum target temperature (-4/-10/-16/-22 C) and syncs live on active coolers (9 languages); Knowledge Planter sets wipesPlants=true and clears foreign ground plants on SpawnSetup; Super Soldier weapon classification generalized with *_Unique base inheritance, weaponTags, and soundCast heuristics (fixes Revia shard cannon, Gun_ChargeLance_Unique, and TM_Calc parity)."
+        },
         {
           "version": "1.7.2.135",
           "date": "2026-12-30",
@@ -64,11 +69,6 @@
           "version": "1.7.2.125",
           "date": "2026-12-26",
           "note": "Add Check workers diagnostic gizmo and window (auto-covers RWoM and huginn.rwom.* addon benches, per-recipe filter and status breakdown, pawn/skill/work-type/mana/forbid checks, read-only missing/forbidden/out-of-radius ingredient checks, mod hook list, 9-language TM_BenchWorkers localization); fix Arcane Forge right-click silently skipping options when forbidden, missing materials (lazy-format MissingMaterials with missing ingredient), or low mana (< 50)."
-        },
-        {
-          "version": "1.7.2.124",
-          "date": "2026-12-26",
-          "note": "Add powered Aether Autodoors (Conducting, Blocking, Filtering; Autodoors + Aether Engineering); allow pure opposite-domain custom classes under multiclass (e.g. Starseeker + Aspirant); fix Grimoire Cantrips/Field Training bonus tier display, wasted-SP guard, and 14-15 line clipping; merge PR #44 by GrigorievNick (wood golem pickaxe/shovel/multi-tool with material tiers incl. MayRequire Crysteel & Arcalleum, bone golem multi-tool/0-3 skills/Construction bills, optional flesh golem mining at skill 2 off by default) with post-merge TM_Bone_Skull description fix, materialRecipe reset, and 9-language DefInjected parity; full 9-language localization parity across RWoM (full regression 3411/3411 passed)."
         }
       ]
     },
@@ -112,9 +112,14 @@
       "packageId": "huginn.rwom.integrations",
       "workshopId": 3833946677,
       "name": "RWoM Integrations",
-      "version": "1.7.2.51",
+      "version": "1.7.2.52",
       "updatedDate": "2026-12-30",
       "changelog": [
+        {
+          "version": "1.7.2.52",
+          "date": "2026-12-30",
+          "note": "Save Our Ship 2 (TorannMagic.SOS2): respect SOS2 EVA suit DecompressionResistance/HypoxiaResistance in TravelEnvironmentSafety (without calling CanSurviveVacuum/VehiclePawn), clearing false vacuum warnings for full EVA suits in both SOS2 and Odyssey+SOS2 while preserving Cold/Heat/ShellExpiring warnings."
+        },
         {
           "version": "1.7.2.51",
           "date": "2026-12-30",
@@ -169,11 +174,6 @@
           "version": "1.7.2.41",
           "date": "2026-12-25",
           "note": "Combat Extended golem parry support (PR #12 by GrigorievNick, CeGolemParry) with cached delegate/maxParry optimizations; move NMS Raiders Beware shutter/embrasure Aether Flow adapter & patch and One with Death necrotic undead mending adapter into Integrations; EN/RU READMEs, BSD-3 license, docs."
-        },
-        {
-          "version": "1.7.2.40",
-          "date": "2026-12-24",
-          "note": "Add Smart Colony Groups class icon adapter (Ribbon.DrawCaption)."
         }
       ]
     },

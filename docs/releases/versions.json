@@ -6,7 +6,7 @@
       "id": "content",
       "packageId": "Torann.ARimworldOfMagic",
       "about": "About/About.xml",
-      "version": "1.7.2.135"
+      "version": "1.7.2.136"
     },
     {
       "id": "core",
@@ -18,7 +18,7 @@
       "id": "integrations",
       "packageId": "huginn.rwom.integrations",
       "about": "TorannMagic.Integrations/About/About.xml",
-      "version": "1.7.2.51"
+      "version": "1.7.2.52"
     }
   ],
   "history": [
@@ -1568,6 +1568,22 @@
         "integrations"
       ],
       "note": "Save Our Ship 2 v2.9 full compatibility adapter (TorannMagic.SOS2: vacuum/LS/thermal, shields, ship transfer/launch lifecycle, disconnected hologram ritual guard, 9 languages)."
+    },
+    {
+      "date": "2026-12-30",
+      "version": "1.7.2.136",
+      "components": [
+        "content"
+      ],
+      "note": "Magic Cooler (TM_Cooler_pwr) lowers minimum target temperature (-4/-10/-16/-22 C) and syncs live on active coolers (9 languages); Knowledge Planter sets wipesPlants=true and clears foreign ground plants on SpawnSetup; Super Soldier weapon classification generalized with *_Unique base inheritance, weaponTags, and soundCast heuristics (fixes Revia shard cannon, Gun_ChargeLance_Unique, and TM_Calc parity)."
+    },
+    {
+      "date": "2026-12-30",
+      "version": "1.7.2.52",
+      "components": [
+        "integrations"
+      ],
+      "note": "Save Our Ship 2 (TorannMagic.SOS2): respect SOS2 EVA suit DecompressionResistance/HypoxiaResistance in TravelEnvironmentSafety (without calling CanSurviveVacuum/VehiclePawn), clearing false vacuum warnings for full EVA suits in both SOS2 and Odyssey+SOS2 while preserving Cold/Heat/ShellExpiring warnings."
     }
   ]
 }

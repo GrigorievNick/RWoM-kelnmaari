@@ -2443,7 +2443,7 @@ DR: [5, 9, 13, 17, 20]%</TM_Golemancy_pwr_desc>
   <TM_Heater_pwr_desc>Увеличивает тепло обогревателя.</TM_Heater_pwr_desc>
   <TM_Heater_eff_desc>Уменьшает поддержание маны обогревателя.</TM_Heater_eff_desc>
   <TM_Heater_ver_desc>Продлевает длительность обогревателя.</TM_Heater_ver_desc>
-  <TM_Cooler_pwr_desc>Увеличивает охлаждение охладителя.</TM_Cooler_pwr_desc>
+  <TM_Cooler_pwr_desc>Увеличивает охлаждение охладителя (+20% за уровень) и снижает минимальную температуру (-4 / -10 / -16 / -22 °C).</TM_Cooler_pwr_desc>
   <TM_Cooler_eff_desc>Уменьшает поддержание маны охладителя.</TM_Cooler_eff_desc>
   <TM_Cooler_ver_desc>Уменьшает перезарядку охладителя на 10% за уровень.</TM_Cooler_ver_desc>
   <TM_SmokeCloud_pwr_desc>Увеличивает размер Облака дыма.</TM_SmokeCloud_pwr_desc>

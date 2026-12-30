@@ -2566,7 +2566,7 @@ Level 3: all 4 effects</TM_CombatDrugs_pwr_desc>
   <TM_Heater_pwr_desc>Increases Heater warmth output.</TM_Heater_pwr_desc>
   <TM_Heater_eff_desc>Reduces the mana upkeep of Heater.</TM_Heater_eff_desc>
   <TM_Heater_ver_desc>Extends Heater duration.</TM_Heater_ver_desc>
-  <TM_Cooler_pwr_desc>Increases Cooler cooling output.</TM_Cooler_pwr_desc>
+  <TM_Cooler_pwr_desc>Increases Cooler cooling output (+20% per level) and lowers minimum target temperature (-4 / -10 / -16 / -22 °C).</TM_Cooler_pwr_desc>
   <TM_Cooler_eff_desc>Reduces the mana upkeep of Cooler.</TM_Cooler_eff_desc>
   <TM_Cooler_ver_desc>Reduces Cooler cooldown by 10% per level.</TM_Cooler_ver_desc>
   <TM_SmokeCloud_pwr_desc>Increases Smoke Cloud size.</TM_SmokeCloud_pwr_desc>

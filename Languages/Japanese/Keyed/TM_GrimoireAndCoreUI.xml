@@ -304,7 +304,7 @@
   <TM_Heater_pwr_desc>ヒーターの暖房出力を増加させます。</TM_Heater_pwr_desc>
   <TM_Heater_eff_desc>ヒーターのマナ維持費を軽減します。</TM_Heater_eff_desc>
   <TM_Heater_ver_desc>ヒーターの持続時間を延長します。</TM_Heater_ver_desc>
-  <TM_Cooler_pwr_desc>クーラーの冷房出力を増加させます。</TM_Cooler_pwr_desc>
+  <TM_Cooler_pwr_desc>クーラーの冷房出力を増加させ（レベルごとに+20%）、最低目標温度を下げます（-4 / -10 / -16 / -22 °C）。</TM_Cooler_pwr_desc>
   <TM_Cooler_eff_desc>クーラーのマナ維持費を軽減します。</TM_Cooler_eff_desc>
   <TM_Cooler_ver_desc>1レベルごとにクーラーのクールダウンを10%短縮します。</TM_Cooler_ver_desc>
   <TM_SmokeCloud_pwr_desc>スモーククラウドの範囲を拡大します。</TM_SmokeCloud_pwr_desc>

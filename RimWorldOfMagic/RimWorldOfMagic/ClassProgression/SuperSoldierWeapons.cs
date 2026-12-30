@@ -31,9 +31,14 @@ namespace TorannMagic.ClassProgression
             if(category==SuperSoldierWeaponCategory.Rifle) return school=="TM_RifleSpec";
             if(category==SuperSoldierWeaponCategory.Shotgun) return school=="TM_ShotgunSpec";
             string name=weapon.defName??"",lower=name.ToLowerInvariant();
-            bool defPistol = lower.Contains("pistol") || name.Contains("SMG") || lower.Contains("revolver") || Listed(name,"TM_Category_Pistols");
-            bool defRifle = ((lower.Contains("rifle") || name.Contains("LMG")) && !lower.Contains("sniper")) || Listed(name,"TM_Category_Rifles");
-            bool defShotgun = lower.Contains("shotgun") || Listed(name,"TM_Category_Shotguns");
+            string baseName=name.EndsWith("_Unique",System.StringComparison.OrdinalIgnoreCase)&&name.Length>7?name.Substring(0,name.Length-7):null;
+            string baseLower=baseName?.ToLowerInvariant();
+            bool defPistol = lower.Contains("pistol") || name.Contains("SMG") || lower.Contains("revolver") || Listed(name,"TM_Category_Pistols") ||
+                (baseName!=null && (baseLower.Contains("pistol") || baseName.Contains("SMG") || baseLower.Contains("revolver") || Listed(baseName,"TM_Category_Pistols")));
+            bool defRifle = ((lower.Contains("rifle") || name.Contains("LMG")) && !lower.Contains("sniper")) || Listed(name,"TM_Category_Rifles") ||
+                (baseName!=null && (((baseLower.Contains("rifle") || baseName.Contains("LMG")) && !baseLower.Contains("sniper")) || Listed(baseName,"TM_Category_Rifles")));
+            bool defShotgun = lower.Contains("shotgun") || Listed(name,"TM_Category_Shotguns") ||
+                (baseName!=null && (baseLower.Contains("shotgun") || Listed(baseName,"TM_Category_Shotguns")));
             if (defPistol || defRifle || defShotgun)
             {
                 switch(school)
@@ -44,22 +49,59 @@ namespace TorannMagic.ClassProgression
                     default: return false;
                 }
             }
-            // Modded guns rarely follow vanilla defName conventions (e.g. VWE_Gun_AK47).
-            // When defName / WeaponCategoryList did not classify the weapon, inspect its label.
+            // Modded guns rarely follow vanilla defName conventions (e.g. VWE_Gun_AK47, ReviaFlechetteCannon).
+            // When defName / WeaponCategoryList did not classify the weapon, inspect its label, tags, and cast sound.
             string label=(weapon.label??"").ToLowerInvariant();
+            bool isSniperLike = lower.Contains("sniper") || label.Contains("sniper") || label.Contains("снайпер") ||
+                HasTagContaining(weapon, "sniper") || HasSoundCastMatching(weapon, "shot_sniperrifle", "sniper");
             switch(school)
             {
                 case "TM_PistolSpec": return label.Contains("pistol") || label.Contains("revolver") || label.Contains("smg") || label.Contains("submachine") ||
-                    label.Contains("пистолет") || label.Contains("револьвер");
-                case "TM_RifleSpec": return (label.Contains("rifle") || label.Contains("carbine") ||
-                    label.Contains("lmg") || label.Contains("machine gun") || label.Contains("machinegun") ||
-                    label.Contains("винтовк") || label.Contains("карабин") || label.Contains("пулемёт") || label.Contains("пулемет")) &&
-                    !lower.Contains("sniper") && !label.Contains("sniper") && !label.Contains("снайпер") && !label.Contains("shotgun") &&
-                    !label.Contains("пистолет");
+                    label.Contains("пистолет") || label.Contains("револьвер") ||
+                    HasTagContaining(weapon, "pistol", "revolver", "smg") ||
+                    HasSoundCastMatching(weapon, "shot_autopistol", "shot_revolver", "shot_machinepistol", "shot_heavysmg", "pistol", "revolver", "smg");
+                case "TM_RifleSpec": return !isSniperLike && !label.Contains("shotgun") && !label.Contains("пистолет") &&
+                    !HasTagContaining(weapon, "shotgun", "scattergun") &&
+                    !HasSoundCastMatching(weapon, "shot_shotgun", "shotgun", "scattergun") &&
+                    (label.Contains("rifle") || label.Contains("carbine") ||
+                     label.Contains("lmg") || label.Contains("machine gun") || label.Contains("machinegun") ||
+                     label.Contains("винтовк") || label.Contains("карабин") || label.Contains("пулемёт") || label.Contains("пулемет") ||
+                     HasTagContaining(weapon, "rifle", "carbine", "lmg") ||
+                     HasSoundCastMatching(weapon, "shot_assaultrifle", "shot_boltactionrifle", "shot_chargerifle", "shot_minigun", "rifle", "carbine", "lmg", "minigun"));
                 case "TM_ShotgunSpec": return label.Contains("shotgun") || label.Contains("scattergun") ||
-                    label.Contains("дробовик");
+                    label.Contains("дробовик") ||
+                    HasTagContaining(weapon, "shotgun", "scattergun") ||
+                    HasSoundCastMatching(weapon, "shot_shotgun", "shotgun", "scattergun");
                 default:return false;
             }
+        }
+        private static bool HasTagContaining(ThingDef weapon, params string[] tokens)
+        {
+            var tags = weapon?.weaponTags;
+            if (tags == null) return false;
+            for (int i = 0; i < tags.Count; i++)
+            {
+                string tag = tags[i];
+                if (string.IsNullOrEmpty(tag)) continue;
+                for (int j = 0; j < tokens.Length; j++)
+                    if (tag.IndexOf(tokens[j], System.StringComparison.OrdinalIgnoreCase) >= 0) return true;
+            }
+            return false;
+        }
+        private static bool HasSoundCastMatching(ThingDef weapon, params string[] tokens)
+        {
+            var verbs = weapon?.Verbs;
+            if (verbs == null) return false;
+            for (int i = 0; i < verbs.Count; i++)
+            {
+                var verb = verbs[i];
+                if (verb?.verbClass == null || verb.IsMeleeAttack) continue;
+                string sound = verb.soundCast?.defName;
+                if (string.IsNullOrEmpty(sound)) continue;
+                for (int j = 0; j < tokens.Length; j++)
+                    if (sound.IndexOf(tokens[j], System.StringComparison.OrdinalIgnoreCase) >= 0) return true;
+            }
+            return false;
         }
         internal static bool IsRangedWeapon(ThingDef weapon)
         {

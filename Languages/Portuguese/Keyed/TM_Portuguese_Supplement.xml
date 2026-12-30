@@ -4,7 +4,7 @@
   <TM_ArcaneBolt_pwr_desc>Aumenta o dano de Bolt mágico.</TM_ArcaneBolt_pwr_desc>
   <TM_ArcaneBolt_ver_desc>Aumenta o número de lançamentos de Bolt mágico antes de o tempo de recarga aumentar.</TM_ArcaneBolt_ver_desc>
   <TM_Cooler_eff_desc>Reduz o custo de manutenção de mana de Cooler mágico.</TM_Cooler_eff_desc>
-  <TM_Cooler_pwr_desc>Aumenta a potência de arrefecimento de Cooler mágico.</TM_Cooler_pwr_desc>
+  <TM_Cooler_pwr_desc>Aumenta a potência de arrefecimento de Cooler mágico (+20% por nível) e reduz a temperatura mínima alvo (-4 / -10 / -16 / -22 °C).</TM_Cooler_pwr_desc>
   <TM_Cooler_ver_desc>Reduz o tempo de recarga de Cooler mágico em 10% por nível.</TM_Cooler_ver_desc>
   <TM_Extinguish_eff_desc>Reduz o custo de mana de Apagar.</TM_Extinguish_eff_desc>
   <TM_Extinguish_pwr_desc>Aumenta a área de efeito de Apagar.</TM_Extinguish_pwr_desc>

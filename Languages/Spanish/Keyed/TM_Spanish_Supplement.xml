@@ -4,7 +4,7 @@
   <TM_ArcaneBolt_pwr_desc>Aumenta el daño de Proyectil arcano.</TM_ArcaneBolt_pwr_desc>
   <TM_ArcaneBolt_ver_desc>Aumenta el número de lanzamientos de Proyectil arcano antes de que aumente la recarga.</TM_ArcaneBolt_ver_desc>
   <TM_Cooler_eff_desc>Reduce el mantenimiento de maná de Enfriador mágico.</TM_Cooler_eff_desc>
-  <TM_Cooler_pwr_desc>Aumenta la potencia de enfriamiento de Enfriador mágico.</TM_Cooler_pwr_desc>
+  <TM_Cooler_pwr_desc>Aumenta la potencia de enfriamiento de Enfriador mágico (+20% por nivel) y reduce la temperatura mínima objetivo (-4 / -10 / -16 / -22 °C).</TM_Cooler_pwr_desc>
   <TM_Cooler_ver_desc>Reduce la recarga de Enfriador mágico un 10% por nivel.</TM_Cooler_ver_desc>
   <TM_Extinguish_eff_desc>Reduce el coste de maná de Extinguir.</TM_Extinguish_eff_desc>
   <TM_Extinguish_pwr_desc>Aumenta el área de efecto de Extinguir.</TM_Extinguish_pwr_desc>

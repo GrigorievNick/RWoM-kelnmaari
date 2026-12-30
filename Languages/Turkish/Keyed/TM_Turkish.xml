@@ -2565,7 +2565,7 @@ Seviye 3: 4 etkinin tamamı</TM_CombatDrugs_pwr_desc>
   <TM_Heater_pwr_desc>Isıtıcı sıcaklık çıkışını artırır.</TM_Heater_pwr_desc>
   <TM_Heater_eff_desc>Isıtıcı mana bakımını azaltır.</TM_Heater_eff_desc>
   <TM_Heater_ver_desc>Isıtıcı süresini uzatır.</TM_Heater_ver_desc>
-  <TM_Cooler_pwr_desc>Soğutucu soğutma çıkışını artırır.</TM_Cooler_pwr_desc>
+  <TM_Cooler_pwr_desc>Soğutucu soğutma çıkışını artırır (seviye başına +%20) ve minimum hedef sıcaklığı düşürür (-4 / -10 / -16 / -22 °C).</TM_Cooler_pwr_desc>
   <TM_Cooler_eff_desc>Soğutucu mana bakımını azaltır.</TM_Cooler_eff_desc>
   <TM_Cooler_ver_desc>Soğutucu bekleme süresini seviye başına %10 azaltır.</TM_Cooler_ver_desc>
   <TM_SmokeCloud_pwr_desc>Duman Bulutu boyutunu artırır.</TM_SmokeCloud_pwr_desc>

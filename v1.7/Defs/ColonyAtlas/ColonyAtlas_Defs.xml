@@ -105,6 +105,7 @@
       </shadowData>
     </graphicData>
     <altitudeLayer>LowPlant</altitudeLayer>
+    <wipesPlants>true</wipesPlants>
     <passability>PassThroughOnly</passability>
     <pathCost>20</pathCost>
     <fillPercent>0.30</fillPercent>
