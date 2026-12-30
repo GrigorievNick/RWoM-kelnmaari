@@ -373,11 +373,17 @@ internal static class MegaUpdateBlock6Tests
 
         // 2. Ideology precepts unlocked from TM_Transcendent + MartialCreed & WitchHunters memes
         var preceptDoc = XDocument.Load(Path.Combine(f.Repository, "v1.7/Defs/Ideology/PreceptDefs/TM_Precepts_MageOpinion.xml"));
-        foreach (string pName in new[] { "TM_Mages_Abhorrent", "TM_Mages_Disapprove", "TM_Mages_Approve", "TM_Mages_Venerated", "TM_SeverenceRitual", "TM_BestowMightRitual" })
+        foreach (string pName in new[] { "TM_Mages_Abhorrent", "TM_Mages_Disapprove", "TM_Mages_Approve", "TM_Mages_Venerated" })
         {
             var pEl = preceptDoc.Root!.Elements("PreceptDef").Single(e => e.Element("defName")!.Value == pName);
             Check.Equal<object?>(null, pEl.Element("requiredMemes"), $"{pName} has no TM_Transcendent requiredMemes lock");
         }
+        var severEl = preceptDoc.Root!.Elements("PreceptDef").Single(e => e.Element("defName")!.Value == "TM_SeverenceRitual");
+        Check.Equal(true, severEl.Element("requiredMemes")!.Elements("li").Select(e => e.Value).SequenceEqual(new[] { "TM_Transcendent", "TM_WitchHunters" }),
+            "TM_SeverenceRitual requires TM_Transcendent OR TM_WitchHunters");
+        var bestMightEl = preceptDoc.Root!.Elements("PreceptDef").Single(e => e.Element("defName")!.Value == "TM_BestowMightRitual");
+        Check.Equal(true, bestMightEl.Element("requiredMemes")!.Elements("li").Select(e => e.Value).SequenceEqual(new[] { "TM_Transcendent", "TM_MartialCreed" }),
+            "TM_BestowMightRitual requires TM_Transcendent OR TM_MartialCreed");
 
         var memeDoc = XDocument.Load(Path.Combine(f.Repository, "v1.7/Defs/Ideology/MemeDefs/TM_Memes.xml"));
         foreach (string mName in new[] { "TM_MartialCreed", "TM_WitchHunters" })

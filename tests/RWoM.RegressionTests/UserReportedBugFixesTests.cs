@@ -1324,14 +1324,22 @@ internal static class UserReportedBugFixesTests
                 harmonyType.GetMethod("UnpatchAll")!.Invoke(h, [harmonyType.GetProperty("Id")!.GetValue(h)]);
             }
 
-            // 3. Hosted reborn Spirit resolves Need_Spirit from held soul on possessed host
+            // 3. Ethereal and hosted reborn Spirit resolve Need_Spirit and show the Spirit gizmo bar.
             var state = f.Begin();
             var spiritNeed = new Need_Spirit(f.Original) { def = TorannMagicDefOf.TM_SpiritND, CurLevel = 77f };
             f.Original.needs.AllNeeds.Add(spiritNeed);
+            Check.Equal(true, (bool)metricsType.GetMethod("ShouldShowSpiritBar")!.Invoke(null, [f.Original])!, "Ethereal reborn Spirit enables Spirit bar gizmo");
+            var spiritGizmo = (Gizmo)RuntimeHelpers.GetUninitializedObject(energyGizmoType);
+            energyGizmoType.GetField("pawn")!.SetValue(spiritGizmo, f.Original);
+            Check.Equal(true, spiritGizmo.Visible, "Gizmo_EnergyStatus.Visible is true for ethereal reborn Spirit");
+            RuntimeLog.AcceptHeadlessResourceLoadWarnings();
             f.Hold(f.Host, f.Original);
             Check.Equal(true, SpiritRebirthStateTests.Invoke(state, "TryEnterHost", f.Original, f.Host), "enter host");
             var resolvedSpirit = (Need_Spirit?)metricsType.GetMethod("ResolveSpiritNeed")!.Invoke(null, [f.Host]);
             Check.Same(spiritNeed, resolvedSpirit!, "Gizmo_EnergyStatus resolves Need_Spirit from held reborn Spirit on host");
+            Check.Equal(true, (bool)metricsType.GetMethod("ShouldShowSpiritBar")!.Invoke(null, [f.Host])!, "Host possessed by reborn Spirit enables Spirit bar gizmo");
+            energyGizmoType.GetField("pawn")!.SetValue(spiritGizmo, f.Host);
+            Check.Equal(true, spiritGizmo.Visible, "Gizmo_EnergyStatus.Visible is true for host possessed by reborn Spirit");
         }
         finally
         {

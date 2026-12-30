@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_SeverenceRitual.label>cortar magia</TM_SeverenceRitual.label>
+  <TM_SeverenceRitual.description>Um buscador do vazio ou caçador de bruxas cortará a magia do alvo. A assistência verá o oficiante proferir um discurso de união, retirar a magia de um mago e dizer umas palavras finais. O alvo pode tentar um último feitiço de retaliação se o ritual correr mal. Se tiver êxito, ficará livre da magia.</TM_SeverenceRitual.description>
+  <TM_BestowMightRitual.label>conceder vigor marcial</TM_BestowMightRitual.label>
+  <TM_BestowMightRitual.description>Um buscador do vazio ou mestre de instrução tentará despertar o espírito guerreiro latente do alvo. A assistência verá o oficiante dizer algumas palavras sábias, tentar conceder destreza marcial e concluir o rito. Este ritual pode falhar e só pode ser realizado numa data específica.</TM_BestowMightRitual.description>
+</LanguageData>

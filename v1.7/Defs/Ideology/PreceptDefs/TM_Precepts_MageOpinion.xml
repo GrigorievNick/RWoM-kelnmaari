@@ -1038,7 +1038,7 @@
   <PreceptDef>
     <defName>TM_SeverenceRitual</defName>
     <label>sever magic</label>
-    <description>A voidseeker will sever magic from a target. The audience will watch as the voidseeker gives a unification speech, severs the magic from a mage, and says some closing words. The target may attempt one last retaliation spell if the ritual is poorly performed. If successful, the target will be free from magic.</description>
+    <description>A voidseeker or witchfinder will sever magic from a target. The audience will watch as the officiant gives a unification speech, severs the magic from a mage, and says some closing words. The target may attempt one last retaliation spell if the ritual is poorly performed. If successful, the target will be free from magic.</description>
     <issue>Ritual</issue>
     <impact>Medium</impact>
     <iconPath>Ideology/SeverMagic</iconPath>
@@ -1056,6 +1056,10 @@
       <li>TM_Transcendent</li>
       <li>TM_WitchHunters</li>
     </associatedMemes>
+    <requiredMemes>
+      <li>TM_Transcendent</li>
+      <li>TM_WitchHunters</li>
+    </requiredMemes>
   </PreceptDef>
   <PreceptDef>
     <defName>TM_BestowMagicRitual</defName>
@@ -1084,7 +1088,7 @@
   <PreceptDef>
     <defName>TM_BestowMightRitual</defName>
     <label>bestow might</label>
-    <description>A voidseeker will attempt to awaken the target's latent warrior spirit. The audience will watch as the voidseeker says a few words of wisdom, attempts to bestow martial prowess, and then says some closing words. This ritual may fail, and can only be performed on a specific date.</description>
+    <description>A voidseeker or drillmaster will attempt to awaken the target's latent warrior spirit. The audience will watch as the officiant says a few words of wisdom, attempts to bestow martial prowess, and then says some closing words. This ritual may fail, and can only be performed on a specific date.</description>
     <issue>Ritual</issue>
     <impact>Medium</impact>
     <iconPath>Ideology/Fighters</iconPath>
@@ -1101,6 +1105,10 @@
       <li>TM_Transcendent</li>
       <li>TM_MartialCreed</li>
     </associatedMemes>
+    <requiredMemes>
+      <li>TM_Transcendent</li>
+      <li>TM_MartialCreed</li>
+    </requiredMemes>
   </PreceptDef>
   <PreceptDef>
     <defName>TM_BestowClassRitual</defName>

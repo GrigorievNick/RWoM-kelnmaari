@@ -32,6 +32,7 @@ internal static class VfxAndElementalSynergyTests
         yield return new("VfxModernization.GrimoireAutoSwitchSummonMinionThirdSkillAndAtlasUndeadWealth", GrimoireAutoSwitchSummonMinionThirdSkillAndAtlasUndeadWealth);
         yield return new("VfxModernization.BeaconCombatShield80EmitterPerimeterFastPathAndInterception", BeaconCombatShield80EmitterPerimeterFastPathAndInterception);
         yield return new("VfxModernization.WaylithGpuShaderThreeTierSettingAssetsAndParity", WaylithGpuShaderThreeTierSettingAssetsAndParity);
+        yield return new("VfxModernization.RiftSlipThreadLimitsAndExcludedNonTeleportSkills", RiftSlipThreadLimitsAndExcludedNonTeleportSkills);
     }
 
     private sealed class VfxSandbox : IDisposable
@@ -1446,6 +1447,80 @@ internal static class VfxAndElementalSynergyTests
         finally
         {
             TM_ClassUtility.CustomClasses = prevCustomClasses;
+        }
+    }
+
+    private static void RiftSlipThreadLimitsAndExcludedNonTeleportSkills(RuntimeFixture f)
+    {
+        // 1. Movement-rift keyword filter excludes non-teleport buffs/utilities/charges
+        foreach (string excluded in new[] { "tm_sprint", "tm_rangersafetrail", "tm_chargebattery", "tm_breachingcharge", "tm_overchargearcaneimplant" })
+            Check.Equal(false, TM_GpuSkillVfxDirector.IsMovementRiftAbilityKey(excluded), $"{excluded} must not trigger DimensionalRift slip-thread");
+        foreach (string included in new[] { "tm_valiantcharge", "tm_fleshgolem_bullcharge", "tm_psionicdash", "tm_leap" })
+            Check.Equal(true, TM_GpuSkillVfxDirector.IsMovementRiftAbilityKey(included), $"{included} keeps DimensionalRift dash/charge behavior");
+
+        // 2. Zero-range self abilities never use CurJob.targetA as a remote teleport destination (except ShadowStep)
+        static TMAbilityDef StubRiftAbility(string defName, float range)
+        {
+            var d = (TMAbilityDef)RuntimeHelpers.GetUninitializedObject(typeof(TMAbilityDef));
+            d.defName = defName;
+            d.MainVerb = new AbilityUser.VerbProperties_Ability { range = range };
+            return d;
+        }
+        Check.Equal(true, TM_GpuSkillVfxDirector.IsZeroRangeSelfOnlyRift(StubRiftAbility("TM_Sprint", 0f), "tm_sprint"), "range=0 non-shadowstep is self-only");
+        Check.Equal(false, TM_GpuSkillVfxDirector.IsZeroRangeSelfOnlyRift(StubRiftAbility("TM_ShadowStep", 0f), "tm_shadowstep"), "TM_ShadowStep still allows remote host rift");
+        Check.Equal(false, TM_GpuSkillVfxDirector.IsZeroRangeSelfOnlyRift(StubRiftAbility("TM_Blink", 30f), "tm_blink"), "TM_Blink (range=30) allows remote arrival rift");
+
+        // 3. ShouldEmitRiftSlipThread enforces map, min/max distance (<= 18f), bounds, and unobstructed LoS
+        Check.Equal(false, TM_GpuSkillVfxDirector.ShouldEmitRiftSlipThread(null, new IntVec3(5, 0, 5), new IntVec3(10, 0, 5), 5f), "null map rejected");
+        var map = (Map)RuntimeHelpers.GetUninitializedObject(typeof(Map));
+        map.info = new MapInfo { Size = new IntVec3(120, 1, 120) };
+        Check.Equal(false, TM_GpuSkillVfxDirector.ShouldEmitRiftSlipThread(map, new IntVec3(5, 0, 5), new IntVec3(5, 0, 5), 0.5f), "short hop <= 0.9f rejected");
+        Check.Equal(false, TM_GpuSkillVfxDirector.ShouldEmitRiftSlipThread(map, new IntVec3(5, 0, 5), new IntVec3(60, 0, 5), 55f), "cross-map blink > 18f rejected");
+        Check.Equal(true, TM_GpuSkillVfxDirector.ShouldEmitRiftSlipThread(map, new IntVec3(5, 0, 5), new IntVec3(6, 0, 5), 1.0f), "adjacent unobstructed hop allowed");
+
+        // 4. Active rift slip-thread cap prevents 20+ simultaneous blink beams from saturating the screen
+        var prevGame = Current.Game;
+        var prevSettings = Settings.Instance;
+        var prevTier = prevSettings?.vfxQualityTier ?? VfxQualityTier.Ultra;
+        var prevState = Current.ProgramState;
+        var beamsField = typeof(TM_GpuSkillVfxDirector).GetField("Beams", BindingFlags.Static | BindingFlags.NonPublic)!;
+        try
+        {
+            var game = (Game)RuntimeHelpers.GetUninitializedObject(typeof(Game));
+            game.tickManager = (TickManager)RuntimeHelpers.GetUninitializedObject(typeof(TickManager));
+            Current.Game = game;
+            if (Settings.Instance == null) Settings.Instance = (Settings)RuntimeHelpers.GetUninitializedObject(typeof(Settings));
+            TM_GpuSkillVfxDirector.ClearMapResources(null);
+            Settings.Instance.vfxQualityTier = VfxQualityTier.Enhanced;
+            Current.ProgramState = ProgramState.Playing;
+            for (int i = 0; i < 20; i++)
+            {
+                TM_GpuSkillVfxDirector.SpawnBeam(
+                    map,
+                    new Vector3(5f, 0f, 5f),
+                    new Vector3(12f, 0f, 5f + i * 0.4f),
+                    0.14f, 0.24f, TM_VisualSchool.Arcane, 1,
+                    Color.cyan, Color.white, soulTether: true, isRiftSlipThread: true);
+            }
+            var beams = (System.Collections.IList)beamsField.GetValue(null)!;
+            Check.Equal(8, beams.Count, "Rift slip-thread beams capped at 8 per map");
+
+            // Non-rift support beams are unaffected by the rift thread cap
+            TM_GpuSkillVfxDirector.SpawnBeam(
+                map,
+                new Vector3(5f, 0f, 5f),
+                new Vector3(10f, 0f, 10f),
+                0.44f, 0.48f, TM_VisualSchool.Holy, 1,
+                Color.yellow, Color.white, soulTether: true, isRiftSlipThread: false);
+            Check.Equal(9, beams.Count, "Regular support tether beam still spawns when rift cap is full");
+        }
+        finally
+        {
+            TM_GpuSkillVfxDirector.ClearMapResources(null);
+            if (Settings.Instance != null) Settings.Instance.vfxQualityTier = prevTier;
+            Settings.Instance = prevSettings;
+            Current.ProgramState = prevState;
+            Current.Game = prevGame;
         }
     }
 }

@@ -162,7 +162,7 @@ internal static class ShamanTrialTests
                 foreach (var m in typeof(TM_MoteMaker).GetMethods().Where(m => m.Name == "ThrowGenericMote")) Prefix(m, nameof(Skip));
                 foreach (var m in typeof(MoteMaker).GetMethods().Where(m => m.Name == "ThrowText")) Prefix(m, nameof(Skip));
             }
-            if (tick) Prefix(typeof(TM_Calc).GetMethods().Single(m => m.Name == "FindNearbyInjuredPawn" && m.GetParameters()[0].ParameterType == typeof(IntVec3)), nameof(Nearby));
+            if (tick) Prefix(typeof(TM_Calc).GetMethods().Single(m => m.Name == "FindNearbyInjuredPawn" && m.GetParameters()[0].ParameterType == typeof(IntVec3) && m.GetParameters().Length == 7), nameof(Nearby));
             if (hex)
             {
                 foreach (var m in typeof(TM_Calc).GetMethods().Where(m => m.Name == "GetSpellSuccessChance")) Prefix(m, nameof(Resistance));

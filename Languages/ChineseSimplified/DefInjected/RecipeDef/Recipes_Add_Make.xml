@@ -249,9 +249,9 @@
   <Make_HoodOfMadness.description>制作疯狂兜帽.</Make_HoodOfMadness.description>
   <Make_HoodOfMadness.jobString>正在制作疯狂兜帽.</Make_HoodOfMadness.jobString>
 
-  <Make_ArcaneHood.label>制作法师兜帽</Make_ArcaneHood.label>
-  <Make_ArcaneHood.description>制作法师兜帽.</Make_ArcaneHood.description>
-  <Make_ArcaneHood.jobString>正在制作法师兜帽.</Make_ArcaneHood.jobString>
+  <Make_ArcaneHood.label>制作奥术兜帽</Make_ArcaneHood.label>
+  <Make_ArcaneHood.description>制作奥术兜帽。</Make_ArcaneHood.description>
+  <Make_ArcaneHood.jobString>正在制作奥术兜帽。</Make_ArcaneHood.jobString>
 
 
   <!-- Recipe Users: TableMagicPrinter -->

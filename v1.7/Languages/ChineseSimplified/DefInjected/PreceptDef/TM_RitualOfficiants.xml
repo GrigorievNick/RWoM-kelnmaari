@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_SeverenceRitual.label>断绝魔法</TM_SeverenceRitual.label>
+  <TM_SeverenceRitual.description>虚空行者或猎巫人将切断目标的魔法。观众将看到主持者发表统一演说，剥离法师的魔法并致结束词。若仪式执行不佳，目标可能会尝试最后一次反击法术。若成功，目标将彻底脱离魔法。</TM_SeverenceRitual.description>
+  <TM_BestowMightRitual.label>赐予武力</TM_BestowMightRitual.label>
+  <TM_BestowMightRitual.description>虚空行者或教官将尝试唤醒目标潜藏的战士精神。观众将看到主持者发表几句箴言，尝试赐予武道天赋并致结束词。该仪式可能失败，且只能在特定日期举行。</TM_BestowMightRitual.description>
+</LanguageData>

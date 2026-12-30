@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_SeverenceRitual.label>cercenar magia</TM_SeverenceRitual.label>
+  <TM_SeverenceRitual.description>Un buscador del vacío o cazador de brujas cercenará la magia del objetivo. Los espectadores verán cómo el oficiante pronuncia un discurso de unión, corta la magia de un mago y dice unas palabras finales. El objetivo puede intentar un último hechizo de represalia si el ritual sale mal. Si tiene éxito, quedará libre de magia.</TM_SeverenceRitual.description>
+  <TM_BestowMightRitual.label>otorgar poderío</TM_BestowMightRitual.label>
+  <TM_BestowMightRitual.description>Un buscador del vacío o maestro de instrucción intentará despertar el espíritu guerrero latente del objetivo. Los espectadores verán cómo el oficiante dice unas palabras sabias, intenta otorgar destreza marcial y concluye el rito. Este ritual puede fallar y solo puede realizarse en una fecha específica.</TM_BestowMightRitual.description>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_SeverenceRitual.label>büyüyü kes</TM_SeverenceRitual.label>
+  <TM_SeverenceRitual.description>Bir boşluk arayıcısı veya cadı avcısı hedefin büyüsünü kesecektir. İzleyiciler, yöneticinin birlik konuşması yapmasını, büyücünün büyüsünü kesmesini ve kapanış sözleri söylemesini izleyecektir. Ritüel kötü yürütülürse hedef son bir misilleme büyüsü deneyebilir. Başarılı olursa hedef büyüden kurtulur.</TM_SeverenceRitual.description>
+  <TM_BestowMightRitual.label>kudret bahşet</TM_BestowMightRitual.label>
+  <TM_BestowMightRitual.description>Bir boşluk arayıcısı veya talim ustası hedefteki gizli savaşçı ruhunu uyandırmaya çalışacaktır. İzleyiciler, yöneticinin bilge sözler söylemesini, dövüş mahareti bahşetmeye çalışmasını ve kapanış sözleri söylemesini izleyecektir. Bu ritüel başarısız olabilir ve yalnızca belirli bir tarihte yapılabilir.</TM_BestowMightRitual.description>
+</LanguageData>

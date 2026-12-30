@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_SeverenceRitual.label>відсічення магії</TM_SeverenceRitual.label>
+  <TM_SeverenceRitual.description>Шукач порожнечі або мисливець на відьом відсіче магію від цілі. Глядачі побачать, як ведучий виголосить промову про єдність, позбавить мага магії та скаже заключне слово. За невдалого ритуалу ціль може спробувати завдати удару у відповідь. У разі успіху ціль звільниться від магії.</TM_SeverenceRitual.description>
+  <TM_BestowMightRitual.label>дарування сили</TM_BestowMightRitual.label>
+  <TM_BestowMightRitual.description>Шукач порожнечі або майстер муштри спробує пробудити прихований дух воїна в цілі. Глядачі побачать, як ведучий скаже кілька мудрих слів, спробує дарувати бойову майстерність і завершить обряд. Ритуал може не вдатися і проводиться лише у визначену дату.</TM_BestowMightRitual.description>
+</LanguageData>

@@ -4668,7 +4668,9 @@ namespace TorannMagic
                                 }
                             }
                         }
-                        if (compMagic == null && compMight == null && itemComp == null)
+                        bool hasActiveSpiritResource = EnergyStatusMetrics.ShouldShowSpiritBar(__instance)
+                            && EnergyStatusMetrics.ResolveSpiritNeed(__instance) != null;
+                        if (compMagic == null && compMight == null && itemComp == null && !hasActiveSpiritResource)
                         {
                             __result = gizmoList;
                             return;
@@ -4676,7 +4678,11 @@ namespace TorannMagic
                         // Either comp can be absent on its own (post class removal or a
                         // partially initialized pawn); dereferencing the missing one here
                         // threw NullReferenceException and broke the pawn's gizmo grid.
-                        if ((compMagic == null || !compMagic.IsMagicUser) && (compMight == null || !compMight.IsMightUser) && itemComp == null && !canBecomeClassless)
+                        bool hasActiveClassResource = (compMagic != null && compMagic.IsMagicUser)
+                            || (compMight != null && compMight.IsMightUser)
+                            || itemComp != null
+                            || hasActiveSpiritResource;
+                        if (!hasActiveClassResource && !canBecomeClassless)
                         {
                             // Resource admission must not discard the already-created
                             // grimoire of a classless spirit (or a pending class owner).
@@ -4684,9 +4690,6 @@ namespace TorannMagic
                             return;
                         }
 
-                        bool hasActiveClassResource = (compMagic != null && compMagic.IsMagicUser)
-                            || (compMight != null && compMight.IsMightUser)
-                            || itemComp != null;
                         if (!canBecomeClassless || hasActiveClassResource)
                         {
                             Gizmo_EnergyStatus energyGizmo = new Gizmo_EnergyStatus

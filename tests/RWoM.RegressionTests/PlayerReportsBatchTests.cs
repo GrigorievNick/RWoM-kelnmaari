@@ -32,6 +32,8 @@ internal static class PlayerReportsBatchTests
         yield return new("PlayerReports.BookReadingLoopGuard", BookReadingLoopGuard);
         yield return new("PlayerReports.AltarMageManaBarGizmo", AltarMageManaBarGizmo);
         yield return new("PlayerReports.CommanderPerAllyAndWandererGizmo", CommanderPerAllyAndWandererGizmo);
+        yield return new("PlayerReports.HealingTotemHealsAllies", HealingTotemHealsAllies);
+        yield return new("PlayerReports.FullHeadApparelExplicitBodyPartGroups", FullHeadApparelExplicitBodyPartGroups);
         yield return new("PlayerReports.EightLanguageParity", EightLanguageParity);
     }
 
@@ -145,6 +147,18 @@ internal static class PlayerReportsBatchTests
             .Element("allowedRoles")!.Elements("li").Select(e => e.Value).ToList();
         Check.Equal(true, Allowed("TM_SeverMagic").SequenceEqual(new[] { "TM_IdeoRole_VoidSeeker", "TM_IdeoRole_Witchfinder" }), "Sever magic: void seeker or witchfinder");
         Check.Equal(true, Allowed("TM_BestowMight").SequenceEqual(new[] { "TM_IdeoRole_VoidSeeker", "TM_IdeoRole_Drillmaster" }), "Bestow might: void seeker or drillmaster");
+
+        var magePrecepts = XDocument.Load(Path.Combine(ideo, "PreceptDefs/TM_Precepts_MageOpinion.xml"));
+        var severDef = DefNamed(magePrecepts, "PreceptDef", "TM_SeverenceRitual");
+        var mightDef = DefNamed(magePrecepts, "PreceptDef", "TM_BestowMightRitual");
+        Check.Equal(true, severDef.Element("requiredMemes")!.Elements("li").Select(e => e.Value).SequenceEqual(new[] { "TM_Transcendent", "TM_WitchHunters" }),
+            "Sever magic requires Transcendent OR Witch Hunters");
+        Check.Equal(true, mightDef.Element("requiredMemes")!.Elements("li").Select(e => e.Value).SequenceEqual(new[] { "TM_Transcendent", "TM_MartialCreed" }),
+            "Bestow might requires Transcendent OR Martial Creed");
+        Check.Equal(true, severDef.Element("description")!.Value.Contains("witchfinder", StringComparison.OrdinalIgnoreCase),
+            "Sever magic description mentions witchfinder");
+        Check.Equal(true, mightDef.Element("description")!.Value.Contains("drillmaster", StringComparison.OrdinalIgnoreCase),
+            "Bestow might description mentions drillmaster");
 
         // Runtime role gate.
         var voidSeeker = new PreceptDef { defName = "TM_IdeoRole_VoidSeeker" };
@@ -535,7 +549,7 @@ internal static class PlayerReportsBatchTests
 
         string wandererBlock = harmonySrc.Substring(wIdx, fIdx - wIdx);
         string wayfarerBlock = harmonySrc.Substring(fIdx, gIdx - fIdx);
-        string gizmoBlock = harmonySrc.Substring(gIdx, Math.Min(400, harmonySrc.Length - gIdx));
+        string gizmoBlock = harmonySrc.Substring(gIdx, Math.Min(1200, harmonySrc.Length - gIdx));
 
         Check.Equal(true, wandererBlock.Contains("betaGizmoState.Vocation == ClassProgression.Vocation.None &&"),
             "canPromoteWanderer first branch requires Vocation.None (already-enrolled Mage is not offered Wanderer)");
@@ -558,6 +572,106 @@ internal static class PlayerReportsBatchTests
         string harmonySrc = File.ReadAllText(Path.Combine(f.Repository, "RimWorldOfMagic/RimWorldOfMagic/HarmonyPatches.cs"));
         Check.Equal(true, harmonySrc.Contains("ClassProgression.JobDriver_WandererSurvey.Eligible(__instance)"), "Direct Wanderer survey gizmo gated by Eligible");
         Check.Equal(true, harmonySrc.Contains("ClassProgression.JobDriver_WandererSurvey.SelectSite(surveyPawn)"), "Direct Wanderer survey gizmo opens site targeter");
+    }
+
+    private static void HealingTotemHealsAllies(RuntimeFixture f)
+    {
+        var map = Uninit<Map>();
+        var mapPawns = Uninit<MapPawns>();
+        typeof(Map).GetField("mapPawns", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic)!.SetValue(map, mapPawns);
+
+        var playerFac = new Faction { def = new FactionDef() };
+        var allyFac = new Faction { def = new FactionDef() };
+        var neutralFac = new Faction { def = new FactionDef() };
+        var hostileFac = new Faction { def = new FactionDef() };
+        typeof(Faction).GetField("relations", BindingFlags.Instance | BindingFlags.NonPublic)!
+            .SetValue(allyFac, new List<FactionRelation> { new() { other = playerFac, kind = FactionRelationKind.Ally } });
+        typeof(Faction).GetField("relations", BindingFlags.Instance | BindingFlags.NonPublic)!
+            .SetValue(neutralFac, new List<FactionRelation> { new() { other = playerFac, kind = FactionRelationKind.Neutral } });
+        typeof(Faction).GetField("relations", BindingFlags.Instance | BindingFlags.NonPublic)!
+            .SetValue(hostileFac, new List<FactionRelation> { new() { other = playerFac, kind = FactionRelationKind.Hostile } });
+
+        Pawn Injured(Faction fac, bool prisoner = false)
+        {
+            var p = Uninit<Pawn>();
+            typeof(Thing).GetField("factionInt", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(p, fac);
+            typeof(Thing).GetField("positionInt", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(p, new IntVec3(5, 0, 5));
+            var td = Uninit<ThingDef>();
+            var rp = Uninit<RaceProperties>();
+            typeof(RaceProperties).GetField("intelligence", BindingFlags.Instance | BindingFlags.Public)!.SetValue(rp, Intelligence.Humanlike);
+            typeof(ThingDef).GetField("race", BindingFlags.Instance | BindingFlags.Public)!.SetValue(td, rp);
+            p.def = td;
+            var health = Uninit<Pawn_HealthTracker>();
+            typeof(Pawn_HealthTracker).GetField("healthState", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(health, PawnHealthState.Mobile);
+            var hset = Uninit<HediffSet>();
+            var injury = new Hediff_Injury { def = new HediffDef { defName = "Cut" }, pawn = p };
+            typeof(Hediff).GetField("severityInt", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(injury, 5f);
+            hset.hediffs = [injury];
+            health.hediffSet = hset;
+            p.health = health;
+            var guest = new Pawn_GuestTracker(p);
+            if (prisoner) guest.guestStatusInt = GuestStatus.Prisoner;
+            p.guest = guest;
+            return p;
+        }
+
+        var ally = Injured(allyFac);
+        var allyPrisoner = Injured(allyFac, prisoner: true);
+        var neutral = Injured(neutralFac);
+        var hostile = Injured(hostileFac);
+
+        void SetSpawned(List<Pawn> pawns)
+            => typeof(MapPawns).GetField("pawnsSpawned", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(mapPawns, pawns);
+
+        // Default 6-arg overload excludes allies (preserves existing behavior).
+        SetSpawned([ally]);
+        Check.Equal(true, TM_Calc.FindNearbyInjuredPawn(new IntVec3(5, 0, 5), map, playerFac, 20, 0f, true) == null,
+            "6-arg FindNearbyInjuredPawn excludes allied faction by default");
+
+        // 7-arg overload with includeAllies=true heals allies...
+        Check.Same(ally, TM_Calc.FindNearbyInjuredPawn(new IntVec3(5, 0, 5), map, playerFac, 20, 0f, true, true)!,
+            "includeAllies=true selects injured ally");
+
+        // ...and excludes allied prisoners, neutrals, and hostiles.
+        SetSpawned([allyPrisoner, neutral, hostile]);
+        Check.Equal(true, TM_Calc.FindNearbyInjuredPawn(new IntVec3(5, 0, 5), map, playerFac, 20, 0f, true, true) == null,
+            "includeAllies=true excludes allied prisoners, neutrals, and hostiles");
+
+        string totemSrc = File.ReadAllText(Path.Combine(f.Repository, "RimWorldOfMagic/RimWorldOfMagic/Building_TMTotem_Healing.cs"));
+        Check.Equal(true, totemSrc.Contains("FindNearbyInjuredPawn(this.Position, this.Map, this.Faction, (int)range, 0f, true, true)"),
+            "Healing totem calls FindNearbyInjuredPawn with includeAllies=true");
+    }
+
+    private static void FullHeadApparelExplicitBodyPartGroups(RuntimeFixture f)
+    {
+        var doc = XDocument.Load(Path.Combine(f.Repository, "v1.7/Defs/ThingDefs/TM_Apparel.xml"));
+        string[] expected = ["FullHead", "UpperHead", "Eyes", "Teeth", "Mouth"];
+        string[] fullHeadItems =
+        [
+            "TM_HoodOfProtection",
+            "TM_DiscipleHood",
+            "ArcaneHood",
+            "HoodOfMadness",
+            "TM_SagesMask",
+            "RoyalHelm",
+            "ParagonHelm",
+            "TM_Necromancer_Hood",
+            "TM_DreamcatcherCoronet",
+        ];
+        foreach (string defName in fullHeadItems)
+        {
+            var groups = DefNamed(doc, "ThingDef", defName).Element("apparel")!.Element("bodyPartGroups")!
+                .Elements("li").Select(e => e.Value).ToList();
+            Check.Equal(true, expected.SequenceEqual(groups), $"{defName} lists FullHead/UpperHead/Eyes/Teeth/Mouth explicitly");
+        }
+
+        // Partial headgear keeps its narrow coverage.
+        var wizardHatGroups = DefNamed(doc, "ThingDef", "TM_WizardHat").Element("apparel")!.Element("bodyPartGroups")!
+            .Elements("li").Select(e => e.Value).ToList();
+        Check.Equal(true, wizardHatGroups.SequenceEqual(["UpperHead"]), "TM_WizardHat keeps UpperHead only");
+        var necroMaskGroups = DefNamed(doc, "ThingDef", "TM_Necromancer_Mask").Element("apparel")!.Element("bodyPartGroups")!
+            .Elements("li").Select(e => e.Value).ToList();
+        Check.Equal(true, necroMaskGroups.SequenceEqual(["Eyes", "Teeth", "Mouth"]), "TM_Necromancer_Mask keeps face-only groups");
     }
 
     private static void EightLanguageParity(RuntimeFixture f)

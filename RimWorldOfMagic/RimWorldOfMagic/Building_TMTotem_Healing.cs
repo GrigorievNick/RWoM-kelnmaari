@@ -34,7 +34,7 @@ namespace TorannMagic
             {
                 this.nextSearch = Find.TickManager.TicksGame + Rand.Range(60, 70);
 
-                target = TM_Calc.FindNearbyInjuredPawn(this.Position, this.Map, this.Faction, (int)range, 0f, true);
+                target = TM_Calc.FindNearbyInjuredPawn(this.Position, this.Map, this.Faction, (int)range, 0f, true, true);
                 if (target != null)
                 {
                     var trial = ClassProgression.ShamanTrials.CaptureHealing(this, target);

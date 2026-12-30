@@ -70,6 +70,8 @@ namespace TorannMagic.Visuals
     {
         private const int MaxPlumes = 64;
         private const int MaxBeams = 48;
+        private const int MaxRiftSlipThreadsPerMap = 8;
+        private const float MaxRiftSlipThreadDist = 18f;
         private const int MaxArcs = 48;
         private const int MaxEjecta = 48;
         private const int MaxZones = 48;
@@ -104,6 +106,7 @@ namespace TorannMagic.Visuals
             public float HoldDuration;
             public float WidthScale;
             public float Mode; // 0 = lance/arc, 1 = 3D sky-pillar, 2 = ethereal braided soul/mana tether
+            public bool IsRiftSlipThread;
             public TM_VisualSchool School;
             public int Rank;
             public Color Primary;
@@ -698,10 +701,23 @@ namespace TorannMagic.Visuals
             Thing trackEnd = null,
             bool skyPillar = false,
             bool soulTether = false,
-            bool forkedLightning = false)
+            bool forkedLightning = false,
+            bool isRiftSlipThread = false)
         {
             if (map == null || !TM_WaylithShaderEngine.UseGpuShaders || Current.ProgramState != ProgramState.Playing)
                 return;
+
+            if (isRiftSlipThread)
+            {
+                int activeRiftThreads = 0;
+                for (int i = 0; i < Beams.Count; i++)
+                {
+                    if (Beams[i].Map == map && Beams[i].IsRiftSlipThread)
+                        activeRiftThreads++;
+                }
+                if (activeRiftThreads >= MaxRiftSlipThreadsPerMap)
+                    return;
+            }
 
             if (Beams.Count >= MaxBeams)
                 Beams.RemoveAt(0);
@@ -718,6 +734,7 @@ namespace TorannMagic.Visuals
                 HoldDuration = Mathf.Clamp(holdDuration, 0.12f, 6.0f),
                 WidthScale = Mathf.Clamp(widthScale, 0.22f, 4.0f),
                 Mode = forkedLightning ? 3f : (soulTether ? 2f : (skyPillar ? 1f : 0f)),
+                IsRiftSlipThread = isRiftSlipThread,
                 School = school,
                 Rank = Mathf.Clamp(rank, 0, 3),
                 Primary = primary,
@@ -1157,6 +1174,33 @@ namespace TorannMagic.Visuals
             return GenSight.LineOfSight(startCell, endCell, map, skipFirstCell: true);
         }
 
+        public static bool ShouldEmitRiftSlipThread(Map map, IntVec3 startCell, IntVec3 endCell, float dist, float maxDist = MaxRiftSlipThreadDist)
+        {
+            if (map == null || dist <= 0.9f || dist > maxDist)
+                return false;
+            if (!startCell.InBounds(map) || !endCell.InBounds(map))
+                return false;
+            if (startCell == endCell || startCell.AdjacentTo8WayOrInside(endCell))
+                return true;
+            return GenSight.LineOfSight(startCell, endCell, map, skipFirstCell: true);
+        }
+
+        public static bool IsMovementRiftAbilityKey(string key)
+        {
+            if (string.IsNullOrEmpty(key))
+                return false;
+            return HasAny(key, "leap", "dash", "valiantcharge", "bullcharge");
+        }
+
+        public static bool IsZeroRangeSelfOnlyRift(TMAbilityDef abilityDef, string key)
+        {
+            float range = abilityDef?.MainVerb?.range ?? 0f;
+            if (range > 0.1f)
+                return false;
+            // Shadow Step targets a soul-bonded host across the map despite range=0.
+            return string.IsNullOrEmpty(key) || key.IndexOf("shadowstep", StringComparison.Ordinal) < 0;
+        }
+
         public static void NotifyAbilityActivated(Pawn caster, TMAbilityDef abilityDef, LocalTargetInfo target)
         {
             if (!TM_WaylithShaderEngine.UseGpuShaders || Current.ProgramState != ProgramState.Playing)
@@ -1286,8 +1330,8 @@ namespace TorannMagic.Visuals
                 return;
             }
 
-            // 3. Dimensional Rift / Shadow Step / Shadow Strike / Blink / Phase Strike / Teleport / Sprint
-            if (sig.Mode == TM_GpuImpactMode.DimensionalRift || HasAny(key, "leap", "dash", "charge", "sprint", "safetrail"))
+            // 3. Dimensional Rift / Shadow Step / Shadow Strike / Blink / Phase Strike / Teleport / Dash
+            if (sig.Mode == TM_GpuImpactMode.DimensionalRift || IsMovementRiftAbilityKey(key))
             {
                 // Origin imploding void/aether tear pinching shut (negative twist)
                 SpawnPlume(
@@ -1295,10 +1339,17 @@ namespace TorannMagic.Visuals
                     basePal.School, sig.Primary, sig.Glow, alphaScale: 0.92f, useLosOcclusion: false,
                     impactMode: TM_GpuImpactMode.DimensionalRift, dirDeg: aimDeg, symmetry: sig.Symmetry, twist: -Mathf.Abs(sig.Twist));
 
-                if (dist > 0.9f)
+                if (!IsZeroRangeSelfOnlyRift(abilityDef, key) && dist > 0.9f)
                 {
-                    // Subtle fleeting phantom slip-thread (NOT a heavy laser beam!)
-                    SpawnBeam(map, origin, dest, 0.14f, 0.28f * rankScale, basePal.School, rank, sig.Primary, sig.Glow, soulTether: true);
+                    IntVec3 riftEndCell = ResolveTargetCell(target, dest);
+                    // Only draw a subtle fleeting slip-thread for short, unobstructed hops;
+                    // long-range Blink/Teleport/ShadowStep/LightSkip show start & arrival rifts only.
+                    if (ShouldEmitRiftSlipThread(map, caster.Position, riftEndCell, dist))
+                    {
+                        SpawnBeam(
+                            map, origin, dest, 0.14f, 0.24f * rankScale, basePal.School, rank,
+                            sig.Primary, sig.Glow, soulTether: true, isRiftSlipThread: true);
+                    }
                     // Arrival slicing-open dimensional slit (positive twist)
                     SpawnPlume(
                         map, dest, 1.22f * rankScale * sig.RadiusFactor, 0.56f * sig.DurationFactor,

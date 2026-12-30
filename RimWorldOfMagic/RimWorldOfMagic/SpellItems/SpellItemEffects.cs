@@ -183,9 +183,12 @@ namespace TorannMagic.SpellItems
                 pawn.Map, start, 1.10f, 0.48f, Visuals.TM_VisualSchool.Arcane,
                 new Color(0.54f, 0.34f, 1.00f), new Color(0.86f, 0.66f, 1.00f),
                 alphaScale: 0.92f, impactMode: Visuals.TM_GpuImpactMode.DimensionalRift, dirDeg: aimDeg, symmetry: 4f, twist: -1.2f);
-            Visuals.TM_GpuSkillVfxDirector.SpawnBeam(
-                pawn.Map, start, end, 0.14f, 0.30f, Visuals.TM_VisualSchool.Arcane, 1,
-                new Color(0.54f, 0.34f, 1.00f), new Color(0.86f, 0.66f, 1.00f), soulTether: true);
+            if (Visuals.TM_GpuSkillVfxDirector.ShouldEmitRiftSlipThread(pawn.Map, origin, pawn.Position, diff.magnitude))
+            {
+                Visuals.TM_GpuSkillVfxDirector.SpawnBeam(
+                    pawn.Map, start, end, 0.14f, 0.24f, Visuals.TM_VisualSchool.Arcane, 1,
+                    new Color(0.54f, 0.34f, 1.00f), new Color(0.86f, 0.66f, 1.00f), soulTether: true, isRiftSlipThread: true);
+            }
             Visuals.TM_GpuSkillVfxDirector.SpawnPlume(
                 pawn.Map, end, 1.25f, 0.56f, Visuals.TM_VisualSchool.Arcane,
                 new Color(0.54f, 0.34f, 1.00f), new Color(0.86f, 0.66f, 1.00f),

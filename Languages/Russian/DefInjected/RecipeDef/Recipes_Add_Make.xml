@@ -367,9 +367,9 @@
   <Make_TM_WizardHat.label>создать шляпу Волшебника</Make_TM_WizardHat.label>
   <Make_TM_WizardHat.description>Сделайте Шляпу Волшебника.</Make_TM_WizardHat.description>
   <Make_TM_WizardHat.jobString>Изготовление Шляпы Волшебника.</Make_TM_WizardHat.jobString>
-  <Make_ArcaneHood.label>создать магический капюшон</Make_ArcaneHood.label>
-  <Make_ArcaneHood.description>Сделать магический капюшон.</Make_ArcaneHood.description>
-  <Make_ArcaneHood.jobString>Получить магический капюшон.</Make_ArcaneHood.jobString>
+  <Make_ArcaneHood.label>создать тайный капюшон</Make_ArcaneHood.label>
+  <Make_ArcaneHood.description>Сделать тайный капюшон.</Make_ArcaneHood.description>
+  <Make_ArcaneHood.jobString>Создаёт тайный капюшон.</Make_ArcaneHood.jobString>
   <Make_HoodOfMadness.label>создать капюшон безумия</Make_HoodOfMadness.label>
   <Make_HoodOfMadness.description>Сделать капюшон безумия.</Make_HoodOfMadness.description>
   <Make_HoodOfMadness.jobString>Получить капюшон безумия.</Make_HoodOfMadness.jobString>

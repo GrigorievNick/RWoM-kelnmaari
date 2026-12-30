@@ -1310,6 +1310,10 @@ Arcane Resistance: +10%</description>
 		</layers>
 		<bodyPartGroups>
 			<li>FullHead</li>
+			<li>UpperHead</li>
+			<li>Eyes</li>
+			<li>Teeth</li>
+			<li>Mouth</li>
 		</bodyPartGroups>
 	</apparel>
   </ThingDef>
@@ -1396,6 +1400,10 @@ Arcane Resistance: +15%</description>
 		</layers>
 		<bodyPartGroups>
 			<li>FullHead</li>
+			<li>UpperHead</li>
+			<li>Eyes</li>
+			<li>Teeth</li>
+			<li>Mouth</li>
 		</bodyPartGroups>
 	</apparel>
   </ThingDef>
@@ -1474,6 +1482,10 @@ Arcane Resistance: +10%</description>
 		</layers>
 		<bodyPartGroups>
 			<li>FullHead</li>
+			<li>UpperHead</li>
+			<li>Eyes</li>
+			<li>Teeth</li>
+			<li>Mouth</li>
 		</bodyPartGroups>
 	</apparel>
   </ThingDef>
@@ -1557,7 +1569,10 @@ Arcane Resistance: 30%</description>
 		</layers>
 		<bodyPartGroups>
 			<li>FullHead</li>
+			<li>UpperHead</li>
 			<li>Eyes</li>
+			<li>Teeth</li>
+			<li>Mouth</li>
 		</bodyPartGroups>
 	</apparel>
   </ThingDef>
@@ -1645,6 +1660,7 @@ Arcane Power: +10%</description>
 		</layers>
 		<bodyPartGroups>
 			<li>FullHead</li>
+			<li>UpperHead</li>
 			<li>Eyes</li>
 			<li>Teeth</li>
 			<li>Mouth</li>
@@ -1723,6 +1739,10 @@ Class XP Gain: +10%</description>
       </layers>
 		<bodyPartGroups>
 			<li>FullHead</li>
+			<li>UpperHead</li>
+			<li>Eyes</li>
+			<li>Teeth</li>
+			<li>Mouth</li>
 		</bodyPartGroups>
 	</apparel>
   </ThingDef>
@@ -1805,6 +1825,10 @@ Arcane Res: +10%</description>
       </layers>
 		<bodyPartGroups>
 			<li>FullHead</li>
+			<li>UpperHead</li>
+			<li>Eyes</li>
+			<li>Teeth</li>
+			<li>Mouth</li>
 		</bodyPartGroups>
 	</apparel>
   </ThingDef>
@@ -1959,6 +1983,7 @@ Shroud of Undeath: reduces undead upkeep costs by 20% for this necromancer and i
 		</layers>
 		<bodyPartGroups>
 			<li>FullHead</li>
+			<li>UpperHead</li>
 			<li>Eyes</li>
 			<li>Teeth</li>
 			<li>Mouth</li>
@@ -2047,7 +2072,10 @@ Arcane Res: +20%</description>
 		</layers>
 		<bodyPartGroups>
 			<li>FullHead</li>
+			<li>UpperHead</li>
 			<li>Eyes</li>
+			<li>Teeth</li>
+			<li>Mouth</li>
 		</bodyPartGroups>
 	</apparel>
   </ThingDef>

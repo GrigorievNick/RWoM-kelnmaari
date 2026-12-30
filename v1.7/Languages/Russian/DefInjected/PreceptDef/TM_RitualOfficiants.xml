@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_SeverenceRitual.label>отсечение магии</TM_SeverenceRitual.label>
+  <TM_SeverenceRitual.description>Искатель пустоты или охотник на ведьм отсечёт магию от цели. Зрители увидят, как ведущий произнесёт речь об единстве, лишит мага магии и скажет напутственное слово. При неудачном ритуале цель может попытаться нанести ответный удар. В случае успеха цель освободится от магии.</TM_SeverenceRitual.description>
+  <TM_BestowMightRitual.label>дарование силы</TM_BestowMightRitual.label>
+  <TM_BestowMightRitual.description>Искатель пустоты или мастер муштры попытается пробудить скрытый дух воина в цели. Зрители увидят, как ведущий скажет несколько мудрых слов, попытается даровать воинскую доблесть и завершит обряд. Ритуал может не удаться и проводится только в определённую дату.</TM_BestowMightRitual.description>
+</LanguageData>

@@ -1332,6 +1332,9 @@ namespace TorannMagic
         }
 
         public static Pawn FindNearbyInjuredPawn(IntVec3 center, Map map, Faction fac, int radius, float minSeverity, bool includeAnimals = false)
+            => FindNearbyInjuredPawn(center, map, fac, radius, minSeverity, includeAnimals, false);
+
+        public static Pawn FindNearbyInjuredPawn(IntVec3 center, Map map, Faction fac, int radius, float minSeverity, bool includeAnimals, bool includeAllies)
         {
             IReadOnlyList<Pawn> mapPawns = map.mapPawns.AllPawnsSpawned;
             List<Pawn> pawnList = new List<Pawn>();
@@ -1340,7 +1343,9 @@ namespace TorannMagic
             for (int i = 0; i < mapPawns.Count; i++)
             {
                 Pawn targetPawn = mapPawns[i];
-                if (targetPawn != null && !targetPawn.Dead && !targetPawn.Destroyed && targetPawn.Faction != null && targetPawn.Faction == fac
+                bool factionAllowed = targetPawn?.Faction != null && (targetPawn.Faction == fac
+                    || (includeAllies && fac != null && !targetPawn.IsPrisoner && targetPawn.Faction.RelationKindWith(fac) == FactionRelationKind.Ally));
+                if (targetPawn != null && !targetPawn.Dead && !targetPawn.Destroyed && factionAllowed
                     && (targetPawn.RaceProps.Humanlike || allowAnimals)
                     && (center - targetPawn.Position).LengthHorizontal <= radius
                     && !TM_Calc.IsUndead(targetPawn))

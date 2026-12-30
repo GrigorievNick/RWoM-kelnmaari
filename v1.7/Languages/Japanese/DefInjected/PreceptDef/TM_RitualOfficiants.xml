@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_SeverenceRitual.label>魔力遮断</TM_SeverenceRitual.label>
+  <TM_SeverenceRitual.description>虚空の求道者または魔女狩りが対象から魔力を断ち切ります。観衆が見守る中、司式者が結束の演説を行い、魔導師から魔力を奪い、締めの言葉を述べます。儀式が不首尾に終わると対象は反撃の呪文を放つことがあります。成功すれば対象は魔力から解放されます。</TM_SeverenceRitual.description>
+  <TM_BestowMightRitual.label>武勇授与</TM_BestowMightRitual.label>
+  <TM_BestowMightRitual.description>虚空の求道者または練兵官が対象に眠る戦士の魂を呼び覚まします。観衆が見守る中、司式者が助言を述べ、武勇を授けようとして締めの言葉を述べます。この儀式は失敗する可能性があり、特定の日付にのみ行えます。</TM_BestowMightRitual.description>
+</LanguageData>

@@ -1,196 +1,196 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-30",
-  "mods": [
-    {
-      "id": "content",
-      "packageId": "Torann.ARimworldOfMagic",
-      "workshopId": 3823345404,
-      "name": "A RimWorld of Magic",
-      "version": "1.7.2.133",
-      "updatedDate": "2026-12-30",
-      "changelog": [
-        {
-          "version": "1.7.2.133",
-          "date": "2026-12-30",
-          "note": "Bugfix & UX batch: fix Biotech child reading loop with TM_Grimoire/TM_CombatManual (Patch_BookUtility_TryGetRandomBookToRead); fix missing mana bar gizmo when a Mage also gains TM_Gifted; allow RWOM-Race-Support TM_RS_RacialBonus informational hediff during Spirit Rebirth; replace dead-end Spirit Rebirth block on non-transferable hediffs (e.g. Psylink) with a confirmation dialog listing all effects that will be removed (persisted per-job consent); count Commander Work Crew hauls/repairs/emergencies per accepted ally with credited/uncredited feedback and add missing TM_CommanderNoTakers key; add direct Wanderer Survey a waypoint gizmo button on the pawn bar; 9-language Keyed parity; update SpiritRitualJob and IntegrationPackage regression expectations."
-        },
-        {
-          "version": "1.7.2.132",
-          "date": "2026-12-29",
-          "note": "Odyssey V3 visual overhaul (15 DLC-faithful building sprites, 4-direction Small/Large Magical Thrusters, aligned _Core/_Vortex/CrystalGlow layers, refreshed Odyssey item/pawn/mote/UI/world textures — 60 PNGs); Odyssey radius expansion (Mana Beacon, Atmosphere Dome, Combat & Thermal shields to 10 cells, Grav Engine & Extender to 30 cells, Magical Oxygen 0.13 mana/s); AetherFlow integration for Mana Siphon (Both/AetherOnly/MagesOnly source modes, ambient harvest, pipe intake) and Magofuel Reservoir (pure-Aether synthesis: 30 charge -> 1 magofuel, no chemfuel, WorkGiver_LoadSynthChemfuel skip, full legacy fallback when AetherFlow disabled); ScenPart_MagicalShipArrival fix for multi-layer ruins/floors and starter thruster exhaust clearance; 9-language Odyssey localization parity."
-        },
-        {
-          "version": "1.7.2.131",
-          "date": "2026-12-28",
-          "note": "Major Waylith-native GPU VFX & performance overhaul (Waves 1-8 + live deepscan fixes): instanced GPU shaders for Aether streamlines and class auras, persistent VRAM SSBO for Aether field overlay (-64.7% MapComponentUpdate), dynamic on-demand Harmony patches (thermal, spirit, academy, fertility grid, dormant golem AI, crab carrier, ThoughtSuppression, loading ability toil), cached ThingDef lookup in TM_IdeologyApparelEquivalence, non-blocking Aether flow consumption, background resonance drift + FastSin LUT (-80.6% MapComponentTick), cached Aether overlay HUD texture/strings (-41.3% Overlay OnGUI, -94.3% GC alloc), and zero-alloc CompTick/autocast/passive paths (-44.6% RWoM Self Time, -45.7% calls, -42.1% Gen0 GC). Also includes PRs #52-#55 (battle branding settings & targets), gizmo right-click fix (Incite Passion/autocast), GPU VFX batch, crystallizer 2-stage UI, manhunter targeting fix, and initiation messages."
-        },
-        {
-          "version": "1.7.2.130",
-          "date": "2026-12-28",
-          "note": "Extensible dynamic TMAetherImpurityDef channels (slots 4+) in ViscousAetherSolver, unified fluid filter dropdowns with defName persistence across pumps/outlets/crystallizers/reservoirs, strict PureManaOnly blocking for addon impurities, dynamic impurity % readouts in Automation Thresholds & Crucible sensors, and sparse save persistence for addon channels."
-        },
-        {
-          "version": "1.7.2.129",
-          "date": "2026-12-27",
-          "note": "Upgrade in-game Grimoire Wiki with a new Addons (14) tab (Installed/Not installed status, descriptions, formulas, and links), collapsible Formulas & FAQ sections on core mechanics entries (Aether Flow, Class Progression, Necromancy Control), and localized Web Wiki links (https://kelnmaari.github.io/RWoM-Wiki/) in Grimoire Wiki, Initiation controls, and Settings Hub; add full 9-language TM_WikiAddons.xml parity; stabilize Arcane Curse (faded 0.10) and Arcane Weakness floor (0.20) when Leyline Mana-Heart is installed to prevent surgery Consciousness oscillation and downed-alert spam."
-        },
-        {
-          "version": "1.7.2.128",
-          "date": "2026-12-27",
-          "note": "Delegate WorkGiver_DoMagicBill ingredient search to vanilla WorkGiver_DoBill.TryFindBestBillIngredients (fixes RimLayers multi-floor/cargo hoist search, IHaulSource containers, and fallback ingredient ordering bug); fix Winter's Reign / HediffComp_EnchantedItem initialization on unspawned pawns, auto-repair legacy rate=1 saves, and floor Winter's Chill room cooling at -10C (magic users only, Heatstroke removal kept for all holders); clarify inactive Super Soldier spec on Engineer Weapon copies and display real copied stats in InfoCard (9-language parity)."
-        },
-        {
-          "version": "1.7.2.127",
-          "date": "2026-12-27",
-          "note": "Golem ability work types, vanilla work coverage, and Complex Jobs work-type mapping/rules (PR #49-#51 + post-merge polish, 9-lang parity, perf memo); add hidden Aether conduits (Industrial/Medieval/Neolithic at 2x cost, transparent atlas) and isolate conduit linkType from electric power lines (Basic); fix Odyssey TM_MagicalGravEngine footprint outline, X/500 counter, and PlaceWorker_InRangeOfGravEngine for magical extenders & shared facilities; fix Spirit Rebirth blocked by transient ambient Aether flow hediffs; add public MentorInitiation API for Arcane Academy."
-        },
-        {
-          "version": "1.7.2.126",
-          "date": "2026-12-26",
-          "note": "Add Teleport space validation and cooldown reset on failure; add FloatMenu book picker for multiclass tome/script writing; fix Wanderer-Wayfarer multiclass tome reading; add Odyssey world Aether layer filter (Surface/Orbit/Both, 9 languages); fix Building_PoisonTrap missing DeadfallSpring SoundDef (-> TrapSpring); include merged PR #45-#47 (Settings Hub cards, dormant golem ability save fix, golem behavior tests)."
-        },
-        {
-          "version": "1.7.2.125",
-          "date": "2026-12-26",
-          "note": "Add Check workers diagnostic gizmo and window (auto-covers RWoM and huginn.rwom.* addon benches, per-recipe filter and status breakdown, pawn/skill/work-type/mana/forbid checks, read-only missing/forbidden/out-of-radius ingredient checks, mod hook list, 9-language TM_BenchWorkers localization); fix Arcane Forge right-click silently skipping options when forbidden, missing materials (lazy-format MissingMaterials with missing ingredient), or low mana (< 50)."
-        },
-        {
-          "version": "1.7.2.124",
-          "date": "2026-12-26",
-          "note": "Add powered Aether Autodoors (Conducting, Blocking, Filtering; Autodoors + Aether Engineering); allow pure opposite-domain custom classes under multiclass (e.g. Starseeker + Aspirant); fix Grimoire Cantrips/Field Training bonus tier display, wasted-SP guard, and 14-15 line clipping; merge PR #44 by GrigorievNick (wood golem pickaxe/shovel/multi-tool with material tiers incl. MayRequire Crysteel & Arcalleum, bone golem multi-tool/0-3 skills/Construction bills, optional flesh golem mining at skill 2 off by default) with post-merge TM_Bone_Skull description fix, materialRecipe reset, and 9-language DefInjected parity; full 9-language localization parity across RWoM (full regression 3411/3411 passed)."
-        },
-        {
-          "version": "1.7.2.123",
-          "date": "2026-12-25",
-          "note": "Add built-in English fallbacks and reject empty/self-echoing keys in ClassProgressionStartupChoice so missing or broken Keyed translations never show raw TM_ProgressionStartup* strings (full regression 3402/3402 passed)."
-        },
-        {
-          "version": "1.7.2.122",
-          "date": "2026-12-25",
-          "note": "Fix Memory Crystal Node crafting bills not being worked (add DoBillsMemoryCrystalNode WorkGiverDef under Crafting, using Intellectual skill); optimize hot paths (SpiritTraitSuppressedPatch -35.5%/call, SpiritWorkSpeedPatch -30.0%/call, Ideology apparel equivalence -17.9%/call, ThoughtSuppression_Patch -15.3%/call, FiniteHediffStages TM_ filter & MemberwiseClone delegate, AbilityVerbPersistence CurToil fast-path, Vacuum/SpiritRebirth stat early exits); RWoM overall avg ms/tick -8.8% on 295-mod save; full regression 3402/3402 passed."
-        }
-      ]
-    },
-    {
-      "id": "core",
-      "packageId": "huginn.rwom.core",
-      "workshopId": 3833946439,
-      "name": "RWoM Core",
-      "version": "1.7.2.7",
-      "updatedDate": "2026-12-26",
-      "changelog": [
-        {
-          "version": "1.7.2.7",
-          "date": "2026-12-26",
-          "note": "Add public BenchWorkerDiagnostics API (IBenchWorkerCheck, IBenchHookReporter, bench registration, and dialog opener) so RWoM addons and third-party mods can participate in bench worker diagnostics without hard dependencies on RimWorldOfMagic."
-        },
-        {
-          "version": "1.7.2.6",
-          "date": "2026-12-24",
-          "note": "Expose IAetherPipeConsumer contract and AetherSilenceDetonated event in the public Core API for addon interoperability."
-        },
-        {
-          "version": "1.7.2.5",
-          "date": "2026-12-19",
-          "note": "Renamed to Aetheric and updated workshop preview artwork"
-        },
-        {
-          "version": "1.7.2.4",
-          "date": "2026-12-18",
-          "note": "Discord invite banner in About description"
-        },
-        {
-          "version": "1.7.2.3",
-          "date": "2026-11-28",
-          "note": "Shared core framework updates, synchronization primitives, and RimWorld 1.7 Waylith runtime stability."
-        }
-      ]
-    },
-    {
-      "id": "integrations",
-      "packageId": "huginn.rwom.integrations",
-      "workshopId": 3833946677,
-      "name": "RWoM Integrations",
-      "version": "1.7.2.50",
-      "updatedDate": "2026-12-29",
-      "changelog": [
-        {
-          "version": "1.7.2.50",
-          "date": "2026-12-29",
-          "note": "Add optional compatibility for Ascension (cruesoe.ascension, Workshop 3861020663) and Research: Organized (cruesoe.research.organized, Workshop 3710900933). AscensionCompat resolves the Neolithic Mastery softlock by aligning TM_HollowGolemArtifactsRD to Medieval (matching TM_ArcaneArtifacts), holds TM_OpportunitySite_ArcaneBandits until Medieval (configurable in Ascension settings), and adds 9-language localized quest names. ResearchOrganizedCompat preserves the dedicated Magic (TMagic) tab before Anomaly with per-project era colors and auto-layout (still merges into Main when Combine All Tabs is enabled), and aligns TM_HollowGolemArtifactsRD to Medieval to prevent prerequisite era-promotion warnings and cost drift."
-        },
-        {
-          "version": "1.7.2.49",
-          "date": "2026-12-28",
-          "note": "Verify live Engineer Weapon copy & Super Soldier firing compatibility against official Combat Extended (Workshop 2890901044, v17.8.0.0) on RimWorld 1.7 and update About.xml Workshop reference."
-        },
-        {
-          "version": "1.7.2.48",
-          "date": "2026-12-27",
-          "note": "Scope RimLayers QueryGeometry.CurrentMap around WorkGiver_DoMagicBill.JobOnThing (cached delegates, exception-safe Finalizer) so unfinished bill items are found across RimLayers floors."
-        },
-        {
-          "version": "1.7.2.47",
-          "date": "2026-12-27",
-          "note": "Add optional Immersive Farming (explo.agriculture) CropProfileDefs for all 4 base RWoM ground crops (Pomanasyrrium, Paracyte, Tree of Knowledge, Frost Tree of Knowledge)."
-        },
-        {
-          "version": "1.7.2.46",
-          "date": "2026-12-26",
-          "note": "Add [FSF] Complex Jobs compatibility (ComplexJobsCompat): grant Silk Golems FSFNurse (no tending/surgery) so they feed incapacitated prisoners and patients."
-        },
-        {
-          "version": "1.7.2.45",
-          "date": "2026-12-26",
-          "note": "Add BenchDiagnosticsIntegration (IBenchHookReporter) reporting external Harmony patch owners on ForbidUtility.IsForbidden, BillStack.AnyShouldDoNow, Building_WorkTable.UsableForBillsAfterFueling, Bill.PawnAllowedToStartAnew, WorkGiver_DoMagicBill.JobOnThing, and FloatMenuOptionProvider_WorkGivers.GetWorkGiverOption inside the Check workers dialog."
-        },
-        {
-          "version": "1.7.2.44",
-          "date": "2026-12-26",
-          "note": "Add optional Micro Designations (avilmask.MicroDesignations) compatibility: mark TM_CreateSkeletonMR as ignored (prevents dead DesignationDefs/corpse comp pollution and DoBillsArcaneForge RecipeJobDef log spam), register ArcaneForge_ChunkToMagicyte by defName for DoBill, and enforce spirit, mana (>= 50), and skill checks in MicroDesignationsAdapter."
-        },
-        {
-          "version": "1.7.2.43",
-          "date": "2026-12-26",
-          "note": "Keep pure opposite-domain custom class traits when assigning under multiclass in ModernCC (TorannMagic.ModernCC.dll); add full 9-language parity for RoECompat."
-        },
-        {
-          "version": "1.7.2.42",
-          "date": "2026-12-25",
-          "note": "Add zero-dependency VanillaSkillsExpandedAdapter preserving VSE.Passions.PassionDef.hediffToAdd and Alpha Skills dynamic passion hediffs during Spirit Rebirth instead of rejecting the corpse with TM_SpiritRitualUnsafeEffect (full regression 3402/3402 passed)."
-        },
-        {
-          "version": "1.7.2.41",
-          "date": "2026-12-25",
-          "note": "Combat Extended golem parry support (PR #12 by GrigorievNick, CeGolemParry) with cached delegate/maxParry optimizations; move NMS Raiders Beware shutter/embrasure Aether Flow adapter & patch and One with Death necrotic undead mending adapter into Integrations; EN/RU READMEs, BSD-3 license, docs."
-        },
-        {
-          "version": "1.7.2.40",
-          "date": "2026-12-24",
-          "note": "Add Smart Colony Groups class icon adapter (Ribbon.DrawCaption)."
-        },
-        {
-          "version": "1.7.2.39",
-          "date": "2026-12-23",
-          "note": "Community PR #10-#11 by GrigorievNick: Combat Extended support for the RoM golems series (CE melee stats, body shapes, stone golem smash, Brand: Melee CE parry/counter, VMM brand root loaded only without CE), rescaled golem MeleeParryChance for CE StatPart_NonHumanParry & postProcessCurve, and 8 non-English DefInjected translations for MO, Epochs, VMM, and CE compat patches."
-        }
-      ]
-    },
-    {
-      "id": "kure",
-      "packageId": "Kure.AROM",
-      "workshopId": 3823397177,
-      "name": "Kure's Rimworld of Magic Class Expansion Pack (1.7)",
-      "version": "",
-      "updatedDate": "2026-12-14",
-      "changelog": [
-        {
-          "version": "1.7",
-          "date": "2026-12-14",
-          "note": "RimWorld 1.7 compatibility updates for Kure's expansion classes, Troubadour songs, and multi-class progression."
-        }
-      ]
-    }
-  ]
+    "schemaVersion":  1,
+    "updatedAt":  "2026-12-30",
+    "mods":  [
+                 {
+                     "id":  "content",
+                     "packageId":  "Torann.ARimworldOfMagic",
+                     "workshopId":  3823345404,
+                     "name":  "A RimWorld of Magic",
+                     "version":  "1.7.2.134",
+                     "updatedDate":  "2026-12-30",
+                     "changelog":  [
+                                       {
+                                           "version":  "1.7.2.134",
+                                           "date":  "2026-12-30",
+                                           "note":  "Reborn Spirit bar gizmo, Bestow Might/Sever Magic meme gates \u0026 9-lang descriptions, Make_ArcaneHood RU/ZH labels, Healing Totem heals allies, explicit full-head bodyPartGroups, and bounded DimensionalRift blink slip-thread VFX."
+                                       },
+                                       {
+                                           "version":  "1.7.2.133",
+                                           "date":  "2026-12-30",
+                                           "note":  "Bugfix \u0026 UX batch: fix Biotech child reading loop with TM_Grimoire/TM_CombatManual (Patch_BookUtility_TryGetRandomBookToRead); fix missing mana bar gizmo when a Mage also gains TM_Gifted; allow RWOM-Race-Support TM_RS_RacialBonus informational hediff during Spirit Rebirth; replace dead-end Spirit Rebirth block on non-transferable hediffs (e.g. Psylink) with a confirmation dialog listing all effects that will be removed (persisted per-job consent); count Commander Work Crew hauls/repairs/emergencies per accepted ally with credited/uncredited feedback and add missing TM_CommanderNoTakers key; add direct Wanderer Survey a waypoint gizmo button on the pawn bar; 9-language Keyed parity; update SpiritRitualJob and IntegrationPackage regression expectations."
+                                       },
+                                       {
+                                           "version":  "1.7.2.132",
+                                           "date":  "2026-12-29",
+                                           "note":  "Odyssey V3 visual overhaul (15 DLC-faithful building sprites, 4-direction Small/Large Magical Thrusters, aligned _Core/_Vortex/CrystalGlow layers, refreshed Odyssey item/pawn/mote/UI/world textures — 60 PNGs); Odyssey radius expansion (Mana Beacon, Atmosphere Dome, Combat \u0026 Thermal shields to 10 cells, Grav Engine \u0026 Extender to 30 cells, Magical Oxygen 0.13 mana/s); AetherFlow integration for Mana Siphon (Both/AetherOnly/MagesOnly source modes, ambient harvest, pipe intake) and Magofuel Reservoir (pure-Aether synthesis: 30 charge -\u003e 1 magofuel, no chemfuel, WorkGiver_LoadSynthChemfuel skip, full legacy fallback when AetherFlow disabled); ScenPart_MagicalShipArrival fix for multi-layer ruins/floors and starter thruster exhaust clearance; 9-language Odyssey localization parity."
+                                       },
+                                       {
+                                           "version":  "1.7.2.131",
+                                           "date":  "2026-12-28",
+                                           "note":  "Major Waylith-native GPU VFX \u0026 performance overhaul (Waves 1-8 + live deepscan fixes): instanced GPU shaders for Aether streamlines and class auras, persistent VRAM SSBO for Aether field overlay (-64.7% MapComponentUpdate), dynamic on-demand Harmony patches (thermal, spirit, academy, fertility grid, dormant golem AI, crab carrier, ThoughtSuppression, loading ability toil), cached ThingDef lookup in TM_IdeologyApparelEquivalence, non-blocking Aether flow consumption, background resonance drift + FastSin LUT (-80.6% MapComponentTick), cached Aether overlay HUD texture/strings (-41.3% Overlay OnGUI, -94.3% GC alloc), and zero-alloc CompTick/autocast/passive paths (-44.6% RWoM Self Time, -45.7% calls, -42.1% Gen0 GC). Also includes PRs #52-#55 (battle branding settings \u0026 targets), gizmo right-click fix (Incite Passion/autocast), GPU VFX batch, crystallizer 2-stage UI, manhunter targeting fix, and initiation messages."
+                                       },
+                                       {
+                                           "version":  "1.7.2.130",
+                                           "date":  "2026-12-28",
+                                           "note":  "Extensible dynamic TMAetherImpurityDef channels (slots 4+) in ViscousAetherSolver, unified fluid filter dropdowns with defName persistence across pumps/outlets/crystallizers/reservoirs, strict PureManaOnly blocking for addon impurities, dynamic impurity % readouts in Automation Thresholds \u0026 Crucible sensors, and sparse save persistence for addon channels."
+                                       },
+                                       {
+                                           "version":  "1.7.2.129",
+                                           "date":  "2026-12-27",
+                                           "note":  "Upgrade in-game Grimoire Wiki with a new Addons (14) tab (Installed/Not installed status, descriptions, formulas, and links), collapsible Formulas \u0026 FAQ sections on core mechanics entries (Aether Flow, Class Progression, Necromancy Control), and localized Web Wiki links (https://kelnmaari.github.io/RWoM-Wiki/) in Grimoire Wiki, Initiation controls, and Settings Hub; add full 9-language TM_WikiAddons.xml parity; stabilize Arcane Curse (faded 0.10) and Arcane Weakness floor (0.20) when Leyline Mana-Heart is installed to prevent surgery Consciousness oscillation and downed-alert spam."
+                                       },
+                                       {
+                                           "version":  "1.7.2.128",
+                                           "date":  "2026-12-27",
+                                           "note":  "Delegate WorkGiver_DoMagicBill ingredient search to vanilla WorkGiver_DoBill.TryFindBestBillIngredients (fixes RimLayers multi-floor/cargo hoist search, IHaulSource containers, and fallback ingredient ordering bug); fix Winter\u0027s Reign / HediffComp_EnchantedItem initialization on unspawned pawns, auto-repair legacy rate=1 saves, and floor Winter\u0027s Chill room cooling at -10C (magic users only, Heatstroke removal kept for all holders); clarify inactive Super Soldier spec on Engineer Weapon copies and display real copied stats in InfoCard (9-language parity)."
+                                       },
+                                       {
+                                           "version":  "1.7.2.127",
+                                           "date":  "2026-12-27",
+                                           "note":  "Golem ability work types, vanilla work coverage, and Complex Jobs work-type mapping/rules (PR #49-#51 + post-merge polish, 9-lang parity, perf memo); add hidden Aether conduits (Industrial/Medieval/Neolithic at 2x cost, transparent atlas) and isolate conduit linkType from electric power lines (Basic); fix Odyssey TM_MagicalGravEngine footprint outline, X/500 counter, and PlaceWorker_InRangeOfGravEngine for magical extenders \u0026 shared facilities; fix Spirit Rebirth blocked by transient ambient Aether flow hediffs; add public MentorInitiation API for Arcane Academy."
+                                       },
+                                       {
+                                           "version":  "1.7.2.126",
+                                           "date":  "2026-12-26",
+                                           "note":  "Add Teleport space validation and cooldown reset on failure; add FloatMenu book picker for multiclass tome/script writing; fix Wanderer-Wayfarer multiclass tome reading; add Odyssey world Aether layer filter (Surface/Orbit/Both, 9 languages); fix Building_PoisonTrap missing DeadfallSpring SoundDef (-\u003e TrapSpring); include merged PR #45-#47 (Settings Hub cards, dormant golem ability save fix, golem behavior tests)."
+                                       },
+                                       {
+                                           "version":  "1.7.2.125",
+                                           "date":  "2026-12-26",
+                                           "note":  "Add Check workers diagnostic gizmo and window (auto-covers RWoM and huginn.rwom.* addon benches, per-recipe filter and status breakdown, pawn/skill/work-type/mana/forbid checks, read-only missing/forbidden/out-of-radius ingredient checks, mod hook list, 9-language TM_BenchWorkers localization); fix Arcane Forge right-click silently skipping options when forbidden, missing materials (lazy-format MissingMaterials with missing ingredient), or low mana (\u003c 50)."
+                                       },
+                                       {
+                                           "version":  "1.7.2.124",
+                                           "date":  "2026-12-26",
+                                           "note":  "Add powered Aether Autodoors (Conducting, Blocking, Filtering; Autodoors + Aether Engineering); allow pure opposite-domain custom classes under multiclass (e.g. Starseeker + Aspirant); fix Grimoire Cantrips/Field Training bonus tier display, wasted-SP guard, and 14-15 line clipping; merge PR #44 by GrigorievNick (wood golem pickaxe/shovel/multi-tool with material tiers incl. MayRequire Crysteel \u0026 Arcalleum, bone golem multi-tool/0-3 skills/Construction bills, optional flesh golem mining at skill 2 off by default) with post-merge TM_Bone_Skull description fix, materialRecipe reset, and 9-language DefInjected parity; full 9-language localization parity across RWoM (full regression 3411/3411 passed)."
+                                       },
+                                       {
+                                           "version":  "1.7.2.123",
+                                           "date":  "2026-12-25",
+                                           "note":  "Add built-in English fallbacks and reject empty/self-echoing keys in ClassProgressionStartupChoice so missing or broken Keyed translations never show raw TM_ProgressionStartup* strings (full regression 3402/3402 passed)."
+                                       }
+                                   ]
+                 },
+                 {
+                     "id":  "core",
+                     "packageId":  "huginn.rwom.core",
+                     "workshopId":  3833946439,
+                     "name":  "RWoM Core",
+                     "version":  "1.7.2.7",
+                     "updatedDate":  "2026-12-26",
+                     "changelog":  [
+                                       {
+                                           "version":  "1.7.2.7",
+                                           "date":  "2026-12-26",
+                                           "note":  "Add public BenchWorkerDiagnostics API (IBenchWorkerCheck, IBenchHookReporter, bench registration, and dialog opener) so RWoM addons and third-party mods can participate in bench worker diagnostics without hard dependencies on RimWorldOfMagic."
+                                       },
+                                       {
+                                           "version":  "1.7.2.6",
+                                           "date":  "2026-12-24",
+                                           "note":  "Expose IAetherPipeConsumer contract and AetherSilenceDetonated event in the public Core API for addon interoperability."
+                                       },
+                                       {
+                                           "version":  "1.7.2.5",
+                                           "date":  "2026-12-19",
+                                           "note":  "Renamed to Aetheric and updated workshop preview artwork"
+                                       },
+                                       {
+                                           "version":  "1.7.2.4",
+                                           "date":  "2026-12-18",
+                                           "note":  "Discord invite banner in About description"
+                                       },
+                                       {
+                                           "version":  "1.7.2.3",
+                                           "date":  "2026-11-28",
+                                           "note":  "Shared core framework updates, synchronization primitives, and RimWorld 1.7 Waylith runtime stability."
+                                       }
+                                   ]
+                 },
+                 {
+                     "id":  "integrations",
+                     "packageId":  "huginn.rwom.integrations",
+                     "workshopId":  3833946677,
+                     "name":  "RWoM Integrations",
+                     "version":  "1.7.2.50",
+                     "updatedDate":  "2026-12-29",
+                     "changelog":  [
+                                       {
+                                           "version":  "1.7.2.50",
+                                           "date":  "2026-12-29",
+                                           "note":  "Add optional compatibility for Ascension (cruesoe.ascension, Workshop 3861020663) and Research: Organized (cruesoe.research.organized, Workshop 3710900933). AscensionCompat resolves the Neolithic Mastery softlock by aligning TM_HollowGolemArtifactsRD to Medieval (matching TM_ArcaneArtifacts), holds TM_OpportunitySite_ArcaneBandits until Medieval (configurable in Ascension settings), and adds 9-language localized quest names. ResearchOrganizedCompat preserves the dedicated Magic (TMagic) tab before Anomaly with per-project era colors and auto-layout (still merges into Main when Combine All Tabs is enabled), and aligns TM_HollowGolemArtifactsRD to Medieval to prevent prerequisite era-promotion warnings and cost drift."
+                                       },
+                                       {
+                                           "version":  "1.7.2.49",
+                                           "date":  "2026-12-28",
+                                           "note":  "Verify live Engineer Weapon copy \u0026 Super Soldier firing compatibility against official Combat Extended (Workshop 2890901044, v17.8.0.0) on RimWorld 1.7 and update About.xml Workshop reference."
+                                       },
+                                       {
+                                           "version":  "1.7.2.48",
+                                           "date":  "2026-12-27",
+                                           "note":  "Scope RimLayers QueryGeometry.CurrentMap around WorkGiver_DoMagicBill.JobOnThing (cached delegates, exception-safe Finalizer) so unfinished bill items are found across RimLayers floors."
+                                       },
+                                       {
+                                           "version":  "1.7.2.47",
+                                           "date":  "2026-12-27",
+                                           "note":  "Add optional Immersive Farming (explo.agriculture) CropProfileDefs for all 4 base RWoM ground crops (Pomanasyrrium, Paracyte, Tree of Knowledge, Frost Tree of Knowledge)."
+                                       },
+                                       {
+                                           "version":  "1.7.2.46",
+                                           "date":  "2026-12-26",
+                                           "note":  "Add [FSF] Complex Jobs compatibility (ComplexJobsCompat): grant Silk Golems FSFNurse (no tending/surgery) so they feed incapacitated prisoners and patients."
+                                       },
+                                       {
+                                           "version":  "1.7.2.45",
+                                           "date":  "2026-12-26",
+                                           "note":  "Add BenchDiagnosticsIntegration (IBenchHookReporter) reporting external Harmony patch owners on ForbidUtility.IsForbidden, BillStack.AnyShouldDoNow, Building_WorkTable.UsableForBillsAfterFueling, Bill.PawnAllowedToStartAnew, WorkGiver_DoMagicBill.JobOnThing, and FloatMenuOptionProvider_WorkGivers.GetWorkGiverOption inside the Check workers dialog."
+                                       },
+                                       {
+                                           "version":  "1.7.2.44",
+                                           "date":  "2026-12-26",
+                                           "note":  "Add optional Micro Designations (avilmask.MicroDesignations) compatibility: mark TM_CreateSkeletonMR as ignored (prevents dead DesignationDefs/corpse comp pollution and DoBillsArcaneForge RecipeJobDef log spam), register ArcaneForge_ChunkToMagicyte by defName for DoBill, and enforce spirit, mana (\u003e= 50), and skill checks in MicroDesignationsAdapter."
+                                       },
+                                       {
+                                           "version":  "1.7.2.43",
+                                           "date":  "2026-12-26",
+                                           "note":  "Keep pure opposite-domain custom class traits when assigning under multiclass in ModernCC (TorannMagic.ModernCC.dll); add full 9-language parity for RoECompat."
+                                       },
+                                       {
+                                           "version":  "1.7.2.42",
+                                           "date":  "2026-12-25",
+                                           "note":  "Add zero-dependency VanillaSkillsExpandedAdapter preserving VSE.Passions.PassionDef.hediffToAdd and Alpha Skills dynamic passion hediffs during Spirit Rebirth instead of rejecting the corpse with TM_SpiritRitualUnsafeEffect (full regression 3402/3402 passed)."
+                                       },
+                                       {
+                                           "version":  "1.7.2.41",
+                                           "date":  "2026-12-25",
+                                           "note":  "Combat Extended golem parry support (PR #12 by GrigorievNick, CeGolemParry) with cached delegate/maxParry optimizations; move NMS Raiders Beware shutter/embrasure Aether Flow adapter \u0026 patch and One with Death necrotic undead mending adapter into Integrations; EN/RU READMEs, BSD-3 license, docs."
+                                       },
+                                       {
+                                           "version":  "1.7.2.40",
+                                           "date":  "2026-12-24",
+                                           "note":  "Add Smart Colony Groups class icon adapter (Ribbon.DrawCaption)."
+                                       },
+                                       {
+                                           "version":  "1.7.2.39",
+                                           "date":  "2026-12-23",
+                                           "note":  "Community PR #10-#11 by GrigorievNick: Combat Extended support for the RoM golems series (CE melee stats, body shapes, stone golem smash, Brand: Melee CE parry/counter, VMM brand root loaded only without CE), rescaled golem MeleeParryChance for CE StatPart_NonHumanParry \u0026 postProcessCurve, and 8 non-English DefInjected translations for MO, Epochs, VMM, and CE compat patches."
+                                       }
+                                   ]
+                 },
+                 {
+                     "id":  "kure",
+                     "packageId":  "Kure.AROM",
+                     "workshopId":  3823397177,
+                     "name":  "Kure\u0027s Rimworld of Magic Class Expansion Pack (1.7)",
+                     "version":  "",
+                     "updatedDate":  "2026-12-14",
+                     "changelog":  [
+                                       {
+                                           "version":  "1.7",
+                                           "date":  "2026-12-14",
+                                           "note":  "RimWorld 1.7 compatibility updates for Kure\u0027s expansion classes, Troubadour songs, and multi-class progression."
+                                       }
+                                   ]
+                 }
+             ]
 }

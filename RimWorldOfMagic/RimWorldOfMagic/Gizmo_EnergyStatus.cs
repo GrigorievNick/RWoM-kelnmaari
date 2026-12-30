@@ -95,6 +95,11 @@ namespace TorannMagic
             return (FillPercent(cur, max), FormatBarLabel(cur * 100f, max * 100f));
         }
 
+        public static bool ShouldShowSpiritBar(Pawn p)
+            => p != null && (TM_Calc.IsPossessedByOrIsSpirit(p)
+                || ClassProgression.SpiritRebirthFormPolicy.IsEthereal(p)
+                || ClassProgression.SpiritRebirthState.TryGetPossessingSpirit(p, out _));
+
         public static Need_Spirit ResolveSpiritNeed(Pawn p)
         {
             if (p == null) return null;
@@ -186,7 +191,7 @@ namespace TorannMagic
                 if (isMage && compMagic.Mana != null) return true;
                 if (isFighter && compMight.Stamina != null) return true;
                 if (iComp != null && iComp.NecroticEnergy > 0f) return true;
-                if (TM_Calc.IsPossessedByOrIsSpirit(pawn) && ResolveSpiritNeed(pawn) != null) return true;
+                if (EnergyStatusMetrics.ShouldShowSpiritBar(pawn) && ResolveSpiritNeed(pawn) != null) return true;
                 if (ResolveCustomHediff(compMagic, compMight, isMage, isFighter) != null) return true;
                 List<Hediff> pawnHediffs = pawn.health.hediffSet.hediffs;
                 for (int h = 0; h < pawnHediffs.Count; h++)
@@ -239,7 +244,7 @@ namespace TorannMagic
                 bool isBloodMage = bloodHediff != null;
                 bool isMonk = chiHediff != null;
                 bool isBrightmage = lightHediff != null;
-                Need_Spirit spiritNeed = TM_Calc.IsPossessedByOrIsSpirit(pawn) ? ResolveSpiritNeed(pawn) : null;
+                Need_Spirit spiritNeed = EnergyStatusMetrics.ShouldShowSpiritBar(pawn) ? ResolveSpiritNeed(pawn) : null;
                 bool isSpirit = spiritNeed != null;
                 bool isEnchantedItem = this.iComp != null && this.iComp.NecroticEnergy > 0f;
                 bool isCustom = ResolveCustomHediff(compMagic, compMight, isMage, isFighter) != null;
