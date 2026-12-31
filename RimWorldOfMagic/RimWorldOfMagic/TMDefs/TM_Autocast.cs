@@ -120,6 +120,10 @@ namespace TorannMagic.TMDefs
                                 meetsConditions = TargetDrafted(acc, target.Pawn);
                             }
                         }
+                        else if (acc.conditionClass == AutocastConditionClass.NeedsMedicalCare)
+                        {
+                            meetsConditions = NeedsMedicalCare(acc, acc.onlyAppliesToCaster ? caster : target.Pawn);
+                        }
 
                         if(!meetsConditions)
                         {
@@ -394,6 +398,32 @@ namespace TorannMagic.TMDefs
             }
             return false;
         }
+
+        public static bool NeedsMedicalCare(TM_AutocastCondition acc, Pawn pawn)
+        {
+            bool needsCare = false;
+            var hediffs = pawn?.health?.hediffSet?.hediffs;
+            if (hediffs != null)
+            {
+                for (int i = 0; i < hediffs.Count; i++)
+                {
+                    Hediff h = hediffs[i];
+                    if (h?.def == null) continue;
+                    if (h.def == HediffDefOf.FoodPoisoning
+                        || h.def == HediffDefOf.ToxicBuildup
+                        || h.def == HediffDefOf.WoundInfection
+                        || h.def.makesSickThought
+                        || (h is Hediff_Injury inj && inj.CanHealNaturally() && !inj.IsPermanent())
+                        || (h.TendableNow() && h.def.isBad)
+                        || (h.def.isBad && h.TryGetComp<HediffComp_Immunizable>() != null && !h.FullyImmune()))
+                    {
+                        needsCare = true;
+                        break;
+                    }
+                }
+            }
+            return acc != null && acc.invert ? !needsCare : needsCare;
+        }
     }    
 
     public enum AutocastType
@@ -413,6 +443,7 @@ namespace TorannMagic.TMDefs
         EnemiesInRange,
         AlliesInRange,
         TargetDrafted,
+        NeedsMedicalCare,
         Null
     }
 }

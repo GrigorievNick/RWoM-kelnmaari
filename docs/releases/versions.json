@@ -6,7 +6,7 @@
       "id": "content",
       "packageId": "Torann.ARimworldOfMagic",
       "about": "About/About.xml",
-      "version": "1.7.2.139"
+      "version": "1.7.2.140"
     },
     {
       "id": "core",
@@ -18,7 +18,7 @@
       "id": "integrations",
       "packageId": "huginn.rwom.integrations",
       "about": "TorannMagic.Integrations/About/About.xml",
-      "version": "1.7.2.53"
+      "version": "1.7.2.54"
     }
   ],
   "history": [
@@ -1616,6 +1616,22 @@
         "content"
       ],
       "note": "Fix Knowledge Planter wiping Trees of Knowledge on load and add Allow Sowing toggle; stop autocast targeting calm prisoners/care targets; add live Paracyte soft cap readout and 9-language settings localization."
+    },
+    {
+      "date": "2026-12-31",
+      "version": "1.7.2.140",
+      "components": [
+        "content"
+      ],
+      "note": "Game mechanics & UX batch: add post-storm/drain Calm release window (90k ticks, O(1)) in WorldComponent_AetherCurrents; add zero-alloc AetherAffinityCounters soft triangle (Anima>Necrotic, Void>Wild, Wild>Pure 1.35x/0.75x, Might>Void 1.25x); stop autocast from interrupting cremation/burn/long single-item DoBill jobs, scale peaceful autocast XP to 0.25x, add NeedsMedicalCare condition and reusable HediffComp_FriendlyBuffAura/Verb_ToggleFriendlyAura (Kure Chef aura support); show [AURA] gizmo badge for TM_SuppressiveAura (Empath) and all Verb_ToggleFriendlyAura skills; show live Wanderer progression status in Grimoire (9 languages); clarify Wood of Knowledge sculpture footprint wording (142%-162%, 9 languages); remove redundant constructEffect from TM_AetherConduit_Neolithic_Hidden."
+    },
+    {
+      "date": "2026-12-31",
+      "version": "1.7.2.54",
+      "components": [
+        "integrations"
+      ],
+      "note": "Add optional Divine World (WorldDivine.Core, Workshop 3866318824) deep compatibility module (WorldDivineCompat): research era unlock, 4 village buildings, arcane role, leyline shrine post, riches/events/secret bases with 34 BookOf* loot items, recruit/war room/challenge hooks, 12/12 Harmony targets, and full 9-language parity."
     }
   ]
 }

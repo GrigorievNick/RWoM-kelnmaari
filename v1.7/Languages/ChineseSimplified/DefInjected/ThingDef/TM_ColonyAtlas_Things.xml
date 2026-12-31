@@ -6,7 +6,7 @@
   <TM_KnowledgeWood.stuffProps.stuffAdjective>知识之木</TM_KnowledgeWood.stuffProps.stuffAdjective>
   <TM_KnowledgeWood.description>从知识之树上砍伐所得的淡银灰色木材，木纹间流淌着紫蓝色年轮。可用于在抄写台制作「发展手记」（25木+3原矿魔晶→1，或100+10→4），建造殖民地之心（150）与副核心（200），或作为以太气流火盆燃料。
 
-原木堆本身不释放以太；但制成雕塑或带雕刻的艺术家具（CompArt）后，开启以太流会持续释放以太与灵树之恩（向四周4格扩散42%/35%）。尺寸会影响强度（普通品质）：1×1 ×1.0（4.2%/s+2.6%/s）、2×2 ×2.2（9.2%/s+5.7%/s）、3×3+ ×4.0（16.8%/s+10.4%/s）；品质系数0.60×–2.00×（传奇3×3最高33.6%/s+20.8%/s）；被动上限142%–188%。用作墙/门时导通72%/85%以太（美观+3/×1.45，奥术抗性+8%）。</TM_KnowledgeWood.description>
+原木堆本身不释放以太；但制成雕塑或带雕刻的艺术家具（CompArt）后，开启以太流会持续释放以太与灵树之恩（向四周4格扩散42%/35%）。尺寸会影响强度（普通品质）：1×1（小型/大型均为1×1）×1.0（4.2%/s+2.6%/s）、2×2 ×2.2（9.2%/s+5.7%/s）、3×3+ ×4.0（16.8%/s+10.4%/s）；品质系数0.60×–2.00×（传奇3×3最高33.6%/s+20.8%/s）；被动上限142%–162%。用作墙/门时导通72%/85%以太（美观+3/×1.45，奥术抗性+8%）。</TM_KnowledgeWood.description>
   <TM_DevelopmentNotes.label>发展手记</TM_DevelopmentNotes.label>
   <TM_DevelopmentNotes.description>以知识之木压制的纸页与魔晶墨水精心抄录装订而成的册卷，记录着殖民地纲领、奥术图谱与实地研究。可在殖民地图谱标签页中直接消耗，以永久解锁面向整个殖民地的被动加成。\n\n可在抄写台制作，或作为任务奖励获得。</TM_DevelopmentNotes.description>
   <TM_AetherCodex.label>以太法典</TM_AetherCodex.label>

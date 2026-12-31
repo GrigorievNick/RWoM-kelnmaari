@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Runtime.CompilerServices;
 using System.Text;
 using HarmonyLib;
 using UnityEngine;
@@ -25,6 +26,37 @@ namespace TorannMagic.AutoCast
         /// suppressed while an autocast resolution is running.
         /// </summary>
         public static bool SelectionRestoreAllowed = true;
+
+        /// <summary>
+        /// XP multiplier applied to undrafted peaceful player autocasts so classes with
+        /// several frequent peacetime buffs do not dramatically out-level combat classes.
+        /// Manual casts, drafted combat casts and AI casts always remain at 1.0f.
+        /// </summary>
+        public const float PeacefulAutocastXpMultiplier = 0.25f;
+
+        [ThreadStatic]
+        public static bool EvaluatingPeacefulAutocast;
+
+        private static readonly object MarkerObject = new object();
+        private static readonly ConditionalWeakTable<Job, object> peacefulAutocastJobs = new ConditionalWeakTable<Job, object>();
+
+        public static void MarkPeacefulAutocastJob(Job job)
+        {
+            if (job == null) return;
+            peacefulAutocastJobs.Remove(job);
+            peacefulAutocastJobs.Add(job, MarkerObject);
+        }
+
+        public static bool IsPeacefulAutocastJob(Job job)
+            => job != null && peacefulAutocastJobs.TryGetValue(job, out _);
+
+        public static float GetCastXpMultiplier(Pawn pawn)
+        {
+            if (pawn != null && pawn.Drafted) return 1f;
+            if (EvaluatingPeacefulAutocast || IsPeacefulAutocastJob(pawn?.CurJob))
+                return PeacefulAutocastXpMultiplier;
+            return 1f;
+        }
 
         public static bool IsPlayerOrderedAbilityCast(Job job, Verb verb)
         {
@@ -1045,6 +1077,10 @@ namespace TorannMagic.AutoCast
                 && !Need_Mana.AllowsAutocastManaSpend(caster, jobTmDef))
             {
                 return;
+            }
+            if (AutoCastContext.EvaluatingPeacefulAutocast)
+            {
+                AutoCastContext.MarkPeacefulAutocastJob(job);
             }
             if (caster.IsColonist && ModOptions.Settings.Instance.autocastQueueing && !caster.Drafted && caster.CurJobDef != JobDefOf.Hunt)
             {

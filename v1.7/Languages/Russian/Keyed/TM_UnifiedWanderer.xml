@@ -6,4 +6,10 @@
   <TM_WandererSurveyInfo>Нажмите «Разметить маршрут» на панели пешки или в Гримуаре, чтобы разметить точку длиной от 12 клеток, и прочтите полный том любого класса. Для мастерства — маршрут от 24 клеток и мастерский том. Разметка расходует 10% каждого ресурса вашего пути. Каждая книга предлагает шесть навыков, из которых можно взять два.</TM_WandererSurveyInfo>
   <TM_WandererLessons>Выбрать навык (осталось {0})</TM_WandererLessons>
   <TM_BestowRecipientUnavailable>У {0} уже есть этот дар или выбран класс.</TM_BestowRecipientUnavailable>
+  <TM_WandererStatus_Lessons>Выберите оставшиеся умения ({0}) кнопкой слева, прежде чем начинать новую разведку.</TM_WandererStatus_Lessons>
+  <TM_WandererStatus_SurveyDone>Разведка точки выполнена. Изучите любую полную книгу класса, чтобы достичь этапа Адепт и выбрать 2 из 6 умений.</TM_WandererStatus_SurveyDone>
+  <TM_WandererStatus_ExpeditionPending>Разведайте точку в 24 клетках (стоит 10% каждого ресурса вашего пути), затем изучите том мастера.</TM_WandererStatus_ExpeditionPending>
+  <TM_WandererStatus_ExpeditionDone>Экспедиция на 24 клетки выполнена. Изучите любой том мастера, чтобы достичь этапа Мастер и выбрать 2 из 6 умений.</TM_WandererStatus_ExpeditionDone>
+  <TM_WandererStatus_Unavailable>(Кнопка разведки скрыта, пока пешка вне карты, без сознания, в срыве или не под контролем игрока.)</TM_WandererStatus_Unavailable>
+  <TM_WandererStatus_Complete>Испытания Странника завершены.</TM_WandererStatus_Complete>
 </LanguageData>

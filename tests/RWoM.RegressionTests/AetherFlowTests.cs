@@ -50,6 +50,7 @@ internal static class AetherFlowTests
         yield return new("AetherFlow.ShamblersAndOneWithDeathNecroticAetherMending", ShamblersAndOneWithDeathNecroticAetherMending);
         yield return new("AetherFlow.PumpOutletAndReservoirFluidFilters", PumpOutletAndReservoirFluidFilters);
         yield return new("AetherFlow.DynamicAddonImpurityChannelsAndUnifiedFilters", DynamicAddonImpurityChannelsAndUnifiedFilters);
+        yield return new("AetherFlow.GameMechanicsCalmCountersAndThrottle", GameMechanicsCalmCountersAndThrottle);
     }
 
     private sealed class AetherSandbox : IDisposable
@@ -5155,5 +5156,66 @@ internal static class AetherFlowTests
         {
             TMAetherImpurityRegistry.ClearManualDynamicDefsForTesting();
         }
+    }
+
+    private static void GameMechanicsCalmCountersAndThrottle(RuntimeFixture f)
+    {
+        // 1. Calm release window: activation, SampleDirection boost, expiry, and Scribe round-trip
+        using var sb = new AetherSandbox();
+        var wc = WorldComponent_AetherCurrents.Current!;
+        Vector3 dir = new Vector3(0.35f, 0.72f, -0.59f).normalized;
+        Vector3 farDir = -dir;
+        int now = sb.Game.tickManager.TicksGame;
+
+        Check.Equal(false, wc.IsInCalmPhase(dir, now), "No calm window active initially");
+        WorldAetherSample before = wc.SampleDirection(dir, 0);
+        wc.ActivateCalmRelease(dir, 0.25f, now);
+        Check.Equal(true, wc.IsInCalmPhase(dir, now), "Calm window active at center");
+        Check.Equal(false, wc.IsInCalmPhase(farDir, now), "Calm window localized to storm radius");
+        Check.Equal(true, wc.TryGetCalmInfo(dir, now, out int rem) && rem == WorldComponent_AetherCurrents.CalmReleaseDurationTicks, "TryGetCalmInfo returns full duration");
+        WorldAetherSample during = wc.SampleDirection(dir, 0);
+        Check.Equal(true, during.EffectiveDensity >= before.EffectiveDensity + 0.05f || during.EffectiveDensity >= 2.05f, "Calm window grants +0.08 density boost");
+        Check.Equal(false, wc.IsInCalmPhase(dir, now + WorldComponent_AetherCurrents.CalmReleaseDurationTicks + 1), "Calm window expires after duration");
+
+        var prevCulture = System.Globalization.CultureInfo.CurrentCulture;
+        System.Globalization.CultureInfo.CurrentCulture = System.Globalization.CultureInfo.InvariantCulture;
+        try
+        {
+            string xmlPath = Path.Combine(f.WorkingDirectory, "aether_calm_scribe.xml");
+            Scribe.saver.InitSaving(xmlPath, "WorldTest");
+            wc.ExposeData();
+            Scribe.saver.FinalizeSaving();
+            Scribe.ForceStop();
+
+            var loaded = new WorldComponent_AetherCurrents(sb.World);
+            Scribe.loader.InitLoading(xmlPath);
+            loaded.ExposeData();
+            Scribe.loader.FinalizeLoading();
+            Scribe.ForceStop();
+            Check.Equal(true, loaded.IsInCalmPhase(dir, now + 100), "Calm window survives Scribe round-trip");
+            Check.Equal(false, loaded.IsInCalmPhase(dir, now + WorldComponent_AetherCurrents.CalmReleaseDurationTicks + 100), "Loaded calm window still expires correctly");
+        }
+        finally
+        {
+            Scribe.ForceStop();
+            System.Globalization.CultureInfo.CurrentCulture = prevCulture;
+        }
+
+        // 2. Soft affinity counter triangle (zero hard immunities)
+        Check.Equal(true, Mathf.Abs(AetherAffinityCounters.EvaluateDamageMultiplier(TMAetherImpurityRegistry.SlotAnimaGrace, TMAetherImpurityRegistry.SlotNecrotic, false) - 1.35f) < 0.001f, "Anima > Necrotic = 1.35x");
+        Check.Equal(true, Mathf.Abs(AetherAffinityCounters.EvaluateDamageMultiplier(TMAetherImpurityRegistry.SlotNecrotic, TMAetherImpurityRegistry.SlotAnimaGrace, false) - 0.75f) < 0.001f, "Necrotic < Anima = 0.75x");
+        Check.Equal(true, Mathf.Abs(AetherAffinityCounters.EvaluateDamageMultiplier(TMAetherImpurityRegistry.SlotVoidHaze, TMAetherImpurityRegistry.SlotWildSurge, false) - 1.35f) < 0.001f, "Void > Wild = 1.35x");
+        Check.Equal(true, Mathf.Abs(AetherAffinityCounters.EvaluateDamageMultiplier(TMAetherImpurityRegistry.SlotWildSurge, TMAetherImpurityRegistry.SlotVoidHaze, false) - 0.75f) < 0.001f, "Wild < Void = 0.75x");
+        Check.Equal(true, Mathf.Abs(AetherAffinityCounters.EvaluateDamageMultiplier(TMAetherImpurityRegistry.SlotWildSurge, AetherAffinityCounters.SlotPure, false) - 1.35f) < 0.001f, "Wild > Pure = 1.35x");
+        Check.Equal(true, Mathf.Abs(AetherAffinityCounters.EvaluateDamageMultiplier(AetherAffinityCounters.SlotPure, TMAetherImpurityRegistry.SlotWildSurge, false) - 0.75f) < 0.001f, "Pure < Wild = 0.75x");
+        Check.Equal(true, Mathf.Abs(AetherAffinityCounters.EvaluateDamageMultiplier(AetherAffinityCounters.SlotPure, TMAetherImpurityRegistry.SlotVoidHaze, true) - 1.25f) < 0.001f, "Might > Void = 1.25x");
+        Check.Equal(true, Mathf.Abs(AetherAffinityCounters.EvaluateDamageMultiplier(AetherAffinityCounters.SlotPure, TMAetherImpurityRegistry.SlotNecrotic, false) - 1.0f) < 0.001f, "Neutral matchup = 1.0x");
+
+        // 3. Feedback throttle
+        AetherAffinityCounters.ClearFeedbackCache();
+        Check.Equal(true, AetherAffinityCounters.ShouldShowFeedback(777, 1000, AetherAffinityCounters.FavorableFeedbackCooldownTicks), "First feedback allowed");
+        Check.Equal(false, AetherAffinityCounters.ShouldShowFeedback(777, 1015, AetherAffinityCounters.FavorableFeedbackCooldownTicks), "Feedback throttled inside 30-tick cooldown");
+        Check.Equal(true, AetherAffinityCounters.ShouldShowFeedback(777, 1030, AetherAffinityCounters.FavorableFeedbackCooldownTicks), "Feedback allowed once cooldown elapses");
+        AetherAffinityCounters.ClearFeedbackCache();
     }
 }

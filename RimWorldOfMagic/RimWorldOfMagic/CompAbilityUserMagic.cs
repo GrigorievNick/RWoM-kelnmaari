@@ -4190,10 +4190,20 @@ namespace TorannMagic
         {
             if (AutoCast.TM_ExternalCastOwnership.IsCasting(this.Pawn)) return;
             if (!this.Pawn.Drafted && !this.Pawn.IsBurning() && AutoCast.TM_AutocastCombat.IsParticipatingInRitualOrCeremony(this.Pawn)) return;
+            if (!this.Pawn.Drafted && !this.Pawn.IsBurning() && AutoCast.TM_AutocastCombat.IsUninterruptibleBillJob(this.Pawn.CurJob)) return;
             if (ModOptions.Settings.Instance.autocastEnabled && this.Pawn.jobs != null && this.Pawn.CurJob != null && this.Pawn.CurJob.def != TorannMagicDefOf.TMCastAbilityVerb && this.Pawn.CurJob.def != TorannMagicDefOf.TMCastAbilitySelf &&
                 this.Pawn.CurJob.def != JobDefOf.Ingest && this.Pawn.CurJob.def != JobDefOf.ManTurret && this.Pawn.GetPosture() == PawnPosture.Standing && !this.Pawn.CurJob.playerForced && !this.Pawn.Map.GameConditionManager.ConditionIsActive(TorannMagicDefOf.ManaDrain) && !this.Pawn.Map.GameConditionManager.ConditionIsActive(TorannMagicDefOf.TM_ManaStorm))
             {
-                ResolvePlayerAutocastPowers();
+                bool prevPeaceful = AutoCast.AutoCastContext.EvaluatingPeacefulAutocast;
+                AutoCast.AutoCastContext.EvaluatingPeacefulAutocast = !this.Pawn.Drafted;
+                try
+                {
+                    ResolvePlayerAutocastPowers();
+                }
+                finally
+                {
+                    AutoCast.AutoCastContext.EvaluatingPeacefulAutocast = prevPeaceful;
+                }
             }
         }
 

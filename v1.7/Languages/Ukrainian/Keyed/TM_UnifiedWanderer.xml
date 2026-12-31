@@ -6,4 +6,10 @@
   <TM_WandererSurveyInfo>Натисніть «Розмітити маршрут» на панелі пішака або в Грімуарі, щоб розмітити точку на відстані від 12 клітинок, і прочитайте повний том будь-якого класу. Для майстерності — маршрут від 24 клітинок і майстерський том. Розмітка витрачає 10% кожного ресурсу вашого шляху. Кожна книга пропонує шість навичок, з яких можна обрати дві.</TM_WandererSurveyInfo>
   <TM_WandererLessons>Обрати навичку (залишилося {0})</TM_WandererLessons>
   <TM_BestowRecipientUnavailable>{0} вже має цей дар або обрав клас.</TM_BestowRecipientUnavailable>
+  <TM_WandererStatus_Lessons>Оберіть решту вмінь ({0}) кнопкою ліворуч, перш ніж починати нову розвідку.</TM_WandererStatus_Lessons>
+  <TM_WandererStatus_SurveyDone>Розвідку точки виконано. Вивчіть будь-яку повну книгу класу, щоб досягти етапу Адепт і обрати 2 з 6 вмінь.</TM_WandererStatus_SurveyDone>
+  <TM_WandererStatus_ExpeditionPending>Розвідайте точку за 24 клітинки (коштує 10% кожного ресурсу вашого шляху), потім вивчіть том майстра.</TM_WandererStatus_ExpeditionPending>
+  <TM_WandererStatus_ExpeditionDone>Експедицію на 24 клітинки виконано. Вивчіть будь-який том майстра, щоб досягти етапу Майстер і обрати 2 з 6 вмінь.</TM_WandererStatus_ExpeditionDone>
+  <TM_WandererStatus_Unavailable>(Кнопка розвідки прихована, доки пішак поза мапою, непритомний, у зриві або не під контролем гравця.)</TM_WandererStatus_Unavailable>
+  <TM_WandererStatus_Complete>Випробування Мандрівника завершені.</TM_WandererStatus_Complete>
 </LanguageData>

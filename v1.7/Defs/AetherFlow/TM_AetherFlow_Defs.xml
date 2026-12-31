@@ -3119,7 +3119,6 @@
     <soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
     <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
     <designationCategory>TM_RWoM</designationCategory>
-    <constructEffect>ConstructDirt</constructEffect>
     <clearBuildingArea>false</clearBuildingArea>
     <researchPrerequisites><li>TM_ArcaneConstruction</li></researchPrerequisites>
     <placeWorkers><li>TorannMagic.AetherFlow.PlaceWorker_ShowAetherFlow</li></placeWorkers>

@@ -213,9 +213,13 @@ internal static partial class AbilityProjectileTests
                 foreach (var def in oldHediffs.Where(h => !Buffs.ContainsKey(h.defName))) DefDatabase<HediffDef>.Add(def);
                 foreach (var def in Buffs.Values) DefDatabase<HediffDef>.Add(def);
                 foreach (string name in ChefFamilies.SelectMany(f => new[] { "", "_I", "_II", "_III" }.Select(r => f.Ability + r))
-                    .SelectMany(n => Abilities[n].Element("MainVerb")!.Element("hediffsToApply")!.Elements("li"))
+                    .SelectMany(n => Abilities[n].Element("MainVerb")?.Element("hediffsToApply")?.Elements("li") ?? Enumerable.Empty<XElement>())
                     .Select(n => n.Element("hediffDef")!.Value).Distinct())
                     if (DefDatabase<HediffDef>.GetNamedSilentFail(name) == null) DefDatabase<HediffDef>.Add(new HediffDef { defName = name });
+                foreach (string auraName in ChefFamilies.SelectMany(f => new[] { "", "_I", "_II", "_III" }.Select(r => f.Ability + r))
+                    .Select(n => Abilities[n].Element("abilityHediff")?.Value)
+                    .Where(v => !string.IsNullOrEmpty(v)).Distinct()!)
+                    if (DefDatabase<HediffDef>.GetNamedSilentFail(auraName) == null) DefDatabase<HediffDef>.Add(new HediffDef { defName = auraName });
                 DirectXmlCrossRefLoader.ResolveAllWantedCrossReferences(FailMode.LogErrors);
                 RuntimeLog.AssertClean();
             }
@@ -261,9 +265,16 @@ internal static partial class AbilityProjectileTests
         foreach (string suffix in new[] { "", "_I", "_II", "_III" })
         {
             string ability = family.Ability + suffix;
-            var verb = definitions.Abilities[ability].Element("MainVerb")!;
+            var abilityEl = definitions.Abilities[ability];
+            var verb = abilityEl.Element("MainVerb")!;
+            string verbClass = verb.Element("verbClass")!.Value;
+            if (verbClass == "TorannMagic.Verb_ToggleFriendlyAura")
+            {
+                Check.Equal(true, !string.IsNullOrEmpty(abilityEl.Element("abilityHediff")?.Value), "aura toggle defines abilityHediff: " + ability);
+                continue;
+            }
             Check.Equal(family.Carrier, verb.Element("defaultProjectile")!.Value, "all support ranks use an audited carrier: " + ability);
-            Check.Equal("TorannMagic.Verb_SB", verb.Element("verbClass")!.Value, "actual generic support cast path");
+            Check.Equal("TorannMagic.Verb_SB", verbClass, "actual generic support cast path");
             Check.Equal("TargetThing", verb.Element("AbilityTargetCategory")!.Value, "recipient-targeted support, not a caster fallback");
             var effects = definitions.Effects(ability);
             Check.Equal(1, effects.Count(e => e.hediffDef == definitions.Buffs[family.Buff] && e.applyChance == 1 && e.severity > 0),
@@ -282,6 +293,12 @@ internal static partial class AbilityProjectileTests
     {
         string root = ChefInstalledRoot() ?? throw new InvalidOperationException("The Kure XML fixture disappeared after test discovery.");
         using var definitions = new ChefDefinitions(root);
+        var abEl = definitions.Abilities[family.Ability + suffix];
+        if (abEl.Element("MainVerb")?.Element("verbClass")?.Value == "TorannMagic.Verb_ToggleFriendlyAura")
+        {
+            Check.Equal(true, !string.IsNullOrEmpty(abEl.Element("abilityHediff")?.Value), "aura toggle defines abilityHediff: " + family.Ability + suffix);
+            return;
+        }
         using var language = new FleshStatTests.LanguageScope(fixture.Repository);
         LanguageDatabase.activeLanguage.keyedReplacements["AU_CastSuccess"] = new LoadedLanguage.KeyedReplacement { key = "AU_CastSuccess", value = "Success" };
         World(fixture, (caster, victim, projectile) =>

@@ -93,6 +93,12 @@ namespace TorannMagic.AetherFlow
         private int lastSteppedTick = -1;
         private int lastForecastAlertTick = -99999;
 
+        // Post-storm / post-drain Tension & Release calm window (O(1), zero list bloat).
+        public const int CalmReleaseDurationTicks = 90000; // 1.5 in-game days
+        private Vector3 calmCenterDir = Vector3.zero;
+        private float calmRadiusRad;
+        private int calmUntilTick = -1;
+
         private LeylineBelt[] cachedBelts;
         private int cachedBeltSeed = int.MinValue;
         private int presentationVersion;
@@ -237,6 +243,10 @@ namespace TorannMagic.AetherFlow
                 var f = activeFronts[i];
                 if (f == null || (f.ExpiryTick > 0 && now >= f.ExpiryTick))
                 {
+                    if (f != null && (f.Kind == AetherFrontKind.Storm || f.Kind == AetherFrontKind.Drain))
+                    {
+                        ActivateCalmRelease(f.CenterDir, Mathf.Max(0.20f, f.RadiusRad * 1.15f), now);
+                    }
                     activeFronts.RemoveAt(i);
                     continue;
                 }
@@ -441,6 +451,15 @@ namespace TorannMagic.AetherFlow
             {
                 domImpSlot = TMAetherImpurityRegistry.SlotAnimaGrace;
                 domImpStr = Mathf.Clamp01(animaGraceStrength);
+            }
+            if (IsInCalmPhase(unitDir, now))
+            {
+                density += 0.08f;
+                if (domImpSlot < 0 || domImpStr < 0.18f)
+                {
+                    domImpSlot = TMAetherImpurityRegistry.SlotAnimaGrace;
+                    domImpStr = Mathf.Max(domImpStr, 0.18f);
+                }
             }
 
             if (activeFronts != null)
@@ -870,7 +889,9 @@ namespace TorannMagic.AetherFlow
                 float impStr = 0f;
 
                 // Guarantee at least one active Arcane Cyclone (Storm) on the playable map once >= 2 fronts exist
-                if (stormCount == 0 && activeFronts != null && activeFronts.Count >= 2)
+                // Skip spawning a Storm directly inside an active Calm release window so players enjoy the recovery breather.
+                bool insideCalm = IsInCalmPhase(dir, now);
+                if (stormCount == 0 && activeFronts != null && activeFronts.Count >= 2 && !insideCalm)
                 {
                     kind = AetherFrontKind.Storm;
                     impSlot = TMAetherImpurityRegistry.SlotWildSurge;
@@ -885,7 +906,7 @@ namespace TorannMagic.AetherFlow
                 {
                     kind = AetherFrontKind.Drain;
                 }
-                else if (roll < 0.84f)
+                else if (roll < 0.84f && !insideCalm)
                 {
                     kind = AetherFrontKind.Storm;
                     impSlot = TMAetherImpurityRegistry.SlotWildSurge;
@@ -942,6 +963,41 @@ namespace TorannMagic.AetherFlow
             };
         }
 
+        public void ActivateCalmRelease(Vector3 centerDir, float radiusRad, int now)
+        {
+            if (centerDir.sqrMagnitude < 1e-5f) return;
+            calmCenterDir = centerDir.normalized;
+            calmRadiusRad = Mathf.Clamp(radiusRad, 0.12f, 0.55f);
+            calmUntilTick = now + CalmReleaseDurationTicks;
+        }
+
+        public bool IsInCalmPhase(Vector3 unitDir, int nowTicks)
+        {
+            if (calmUntilTick <= 0 || nowTicks >= calmUntilTick || calmCenterDir.sqrMagnitude < 1e-5f || calmRadiusRad <= 0f)
+                return false;
+            if (unitDir.sqrMagnitude < 1e-5f) return false;
+            float dot = Mathf.Clamp(Vector3.Dot(unitDir.normalized, calmCenterDir), -1f, 1f);
+            return Mathf.Acos(dot) <= calmRadiusRad;
+        }
+
+        public bool IsInCalmPhase(PlanetTile tile)
+        {
+            if (!tile.Valid || world?.grid == null) return false;
+            int now = Verse.Current.Game?.tickManager?.TicksGame ?? 0;
+            return IsInCalmPhase(world.grid.GetTileCenter(tile), now);
+        }
+
+        public bool TryGetCalmInfo(Vector3 unitDir, int nowTicks, out int remainingTicks)
+        {
+            if (IsInCalmPhase(unitDir, nowTicks))
+            {
+                remainingTicks = Mathf.Max(0, calmUntilTick - nowTicks);
+                return true;
+            }
+            remainingTicks = 0;
+            return false;
+        }
+
         public override void ExposeData()
         {
             base.ExposeData();
@@ -949,6 +1005,9 @@ namespace TorannMagic.AetherFlow
             Scribe_Values.Look(ref nextFrontId, "TM_nextAetherFrontId", 1);
             Scribe_Values.Look(ref lastSteppedTick, "TM_lastAetherStepTick", -1);
             Scribe_Values.Look(ref lastForecastAlertTick, "TM_lastAetherForecastAlert", -99999);
+            Scribe_Values.Look(ref calmCenterDir, "TM_aetherCalmCenter", Vector3.zero);
+            Scribe_Values.Look(ref calmRadiusRad, "TM_aetherCalmRadius", 0f);
+            Scribe_Values.Look(ref calmUntilTick, "TM_aetherCalmUntil", -1);
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {
                 activeFronts ??= new List<AetherFrontSystem>();

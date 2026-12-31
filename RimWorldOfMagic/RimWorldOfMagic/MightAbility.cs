@@ -179,7 +179,8 @@ namespace TorannMagic
                             this.MightUser.Stamina.UseMightPower(this.MightUser.ActualStaminaCost(mightDef));
                         }
 
-                        int castXp = Mathf.Clamp((int)((mightDef.staminaCost * 180) * this.MightUser.xpGain * ModOptions.Settings.Instance.xpMultiplier), 0, 9999);
+                        float autocastXpMult = AutoCast.AutoCastContext.GetCastXpMultiplier(this.Pawn);
+                        int castXp = Mathf.Clamp((int)((mightDef.staminaCost * 180) * this.MightUser.xpGain * ModOptions.Settings.Instance.xpMultiplier * autocastXpMult), 0, 9999);
                         this.MightUser.MightUserXP += castXp;
                         ClassProgression.InfiniteActionExperience.Cast(ClassProgression.SpiritRebirthState.TryGet(Pawn, out var spirit) && spirit.HasValidHost(Pawn) ? spirit.Host : Pawn, this, castXp, false);
 
@@ -201,7 +202,7 @@ namespace TorannMagic
                     if (this.mightDef.chiCost != 0)
                     {
                         HealthUtility.AdjustSeverity(this.Pawn, TorannMagicDefOf.TM_ChiHD, -100 * this.ActualChiCost);
-                        this.MightUser.MightUserXP += Mathf.Clamp((int)((mightDef.chiCost * 100) * this.MightUser.xpGain * ModOptions.Settings.Instance.xpMultiplier),0 , 9999);
+                        this.MightUser.MightUserXP += Mathf.Clamp((int)((mightDef.chiCost * 100) * this.MightUser.xpGain * ModOptions.Settings.Instance.xpMultiplier * AutoCast.AutoCastContext.GetCastXpMultiplier(this.Pawn)),0 , 9999);
                     }
                     if (mightDef.requiredHediff != null)
                     {
@@ -209,7 +210,7 @@ namespace TorannMagic
                         if (reqHediff != null)
                         {
                             reqHediff.Severity -= ActualHediffCost(mightDef, this.MightUser);
-                            this.MightUser.MightUserXP += Mathf.Clamp((int)((mightDef.hediffXPFactor * this.MightUser.xpGain * ModOptions.Settings.Instance.xpMultiplier) * mightDef.hediffCost), 0 , 9999);
+                            this.MightUser.MightUserXP += Mathf.Clamp((int)((mightDef.hediffXPFactor * this.MightUser.xpGain * ModOptions.Settings.Instance.xpMultiplier * AutoCast.AutoCastContext.GetCastXpMultiplier(this.Pawn)) * mightDef.hediffCost), 0 , 9999);
                         }
                         else
                         {
@@ -222,7 +223,7 @@ namespace TorannMagic
                         {
                             Need nd = this.Pawn.needs.TryGetNeed(this.mightDef.requiredNeed);
                             nd.CurLevel -= ActualNeedCost(mightDef, this.MightUser);
-                            this.MightUser.MightUserXP += Mathf.Clamp((int)((mightDef.needXPFactor * this.MightUser.xpGain * ModOptions.Settings.Instance.xpMultiplier) * mightDef.needCost), 0, 9999);
+                            this.MightUser.MightUserXP += Mathf.Clamp((int)((mightDef.needXPFactor * this.MightUser.xpGain * ModOptions.Settings.Instance.xpMultiplier * AutoCast.AutoCastContext.GetCastXpMultiplier(this.Pawn)) * mightDef.needCost), 0, 9999);
                         }
                         else
                         {

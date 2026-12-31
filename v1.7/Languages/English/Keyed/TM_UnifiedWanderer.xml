@@ -6,4 +6,10 @@
   <TM_WandererSurveyInfo>Use the Survey a waypoint button on the pawn's bar or in the Grimoire to survey a waypoint 12 cells away, then study any full class book. For mastery, travel 24 cells and study a master tome. Each survey costs 10% of each resource your path uses. Each book offers six skills. Choose two.</TM_WandererSurveyInfo>
   <TM_WandererLessons>Choose a skill ({0} left)</TM_WandererLessons>
   <TM_BestowRecipientUnavailable>{0} already has this gift or has chosen a class.</TM_BestowRecipientUnavailable>
+  <TM_WandererStatus_Lessons>Choose {0} remaining skill(s) from your current book offer using the button on the left before surveying again.</TM_WandererStatus_Lessons>
+  <TM_WandererStatus_SurveyDone>Waypoint survey completed. Study any full class book to reach Adept and choose 2 of 6 skills.</TM_WandererStatus_SurveyDone>
+  <TM_WandererStatus_ExpeditionPending>Survey a waypoint 24 cells away (costs 10% of each resource your path uses), then study a master tome.</TM_WandererStatus_ExpeditionPending>
+  <TM_WandererStatus_ExpeditionDone>24-cell expedition completed. Study any master tome to reach Master and choose 2 of 6 skills.</TM_WandererStatus_ExpeditionDone>
+  <TM_WandererStatus_Unavailable>(Survey button hidden while the pawn is off-map, downed, in a mental state, or not player-controlled.)</TM_WandererStatus_Unavailable>
+  <TM_WandererStatus_Complete>Wanderer trials completed.</TM_WandererStatus_Complete>
 </LanguageData>

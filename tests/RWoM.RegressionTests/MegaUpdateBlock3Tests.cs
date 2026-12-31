@@ -248,6 +248,41 @@ internal static class MegaUpdateBlock3Tests
         Check.Equal(TMGizmoBadgeKind.AutocastOn,
             TMAbilityBarOverlay.ClassifyBadge(pawn, firebolt, magic, null, fireboltPower, null),
             "Firebolt classifies as right-click autocast");
+
+        var suppAura = (TMAbilityDef)RuntimeHelpers.GetUninitializedObject(typeof(TMAbilityDef));
+        suppAura.defName = "TM_SuppressiveAura";
+        var suppHdDef = TorannMagicDefOf.TM_SuppressiveAuraHD ??= new HediffDef { defName = "TM_SuppressiveAuraHD", hediffClass = typeof(Hediff) };
+        suppAura.abilityHediff = suppHdDef;
+        var suppPower = new MagicPower(new List<AbilityUser.AbilityDef> { suppAura }) { autocast = false };
+        Check.Equal(TMGizmoBadgeKind.SustainedOff,
+            TMAbilityBarOverlay.ClassifyBadge(pawn, suppAura, magic, null, suppPower, null),
+            "SuppressiveAura classifies as SustainedOff when hediff inactive");
+        Check.Equal(TMGizmoBadgeKind.SustainedOff,
+            TMAbilityBarOverlay.ClassifyBadge(pawn, suppAura, magic, null, null, null),
+            "SuppressiveAura classifies as SustainedOff even without MagicPower lookup");
+        var suppHd = (Hediff)RuntimeHelpers.GetUninitializedObject(typeof(Hediff));
+        suppHd.def = suppHdDef;
+        pawn.health.hediffSet.hediffs.Add(suppHd);
+        Check.Equal(TMGizmoBadgeKind.SustainedActive,
+            TMAbilityBarOverlay.ClassifyBadge(pawn, suppAura, magic, null, suppPower, null),
+            "SuppressiveAura classifies as SustainedActive when hediff active");
+        pawn.health.hediffSet.hediffs.Remove(suppHd);
+
+        var friendlyAuraDef = (TMAbilityDef)RuntimeHelpers.GetUninitializedObject(typeof(TMAbilityDef));
+        friendlyAuraDef.defName = "TM_HomeCooking";
+        var friendlyAuraHdDef = new HediffDef { defName = "TM_HomeCooking_AuraHD", hediffClass = typeof(Hediff) };
+        friendlyAuraDef.abilityHediff = friendlyAuraHdDef;
+        friendlyAuraDef.MainVerb = new AbilityUser.VerbProperties_Ability { verbClass = typeof(Verb_ToggleFriendlyAura) };
+        Check.Equal(TMGizmoBadgeKind.SustainedOff,
+            TMAbilityBarOverlay.ClassifyBadge(pawn, friendlyAuraDef, null, null, null, null),
+            "Verb_ToggleFriendlyAura classifies as SustainedOff when hediff inactive");
+        var fHd = (Hediff)RuntimeHelpers.GetUninitializedObject(typeof(Hediff));
+        fHd.def = friendlyAuraHdDef;
+        pawn.health.hediffSet.hediffs.Add(fHd);
+        Check.Equal(TMGizmoBadgeKind.SustainedActive,
+            TMAbilityBarOverlay.ClassifyBadge(pawn, friendlyAuraDef, null, null, null, null),
+            "Verb_ToggleFriendlyAura classifies as SustainedActive when hediff active");
+        pawn.health.hediffSet.hediffs.Remove(fHd);
     }
 
     private static void NativeAlertsEligibilityAndSafety(RuntimeFixture f)

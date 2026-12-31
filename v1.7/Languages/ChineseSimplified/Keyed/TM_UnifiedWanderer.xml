@@ -6,4 +6,10 @@
   <TM_WandererSurveyInfo>点击角色栏或魔导书中的「勘察路标」按钮，前往12格外的地点勘察，然后研读任意完整职业书籍。晋升大师需前往24格外并研读大师典籍。每次勘察消耗所属路线10%的对应资源。每本书提供六个技能，可选择两个。</TM_WandererSurveyInfo>
   <TM_WandererLessons>选择技能（还可选 {0} 个）</TM_WandererLessons>
   <TM_BestowRecipientUnavailable>{0} 已有此天赋或已选定职业。</TM_BestowRecipientUnavailable>
+  <TM_WandererStatus_Lessons>请先使用左侧按钮从当前书卷中选择剩余的 {0} 项技能，再进行下一次勘察。</TM_WandererStatus_Lessons>
+  <TM_WandererStatus_SurveyDone>航点勘察已完成。研读任意完整职业书即可晋升至熟练者并从 6 项技能中选择 2 项。</TM_WandererStatus_SurveyDone>
+  <TM_WandererStatus_ExpeditionPending>勘察 24 格外的航点（消耗本职业路径 10% 的各项资源），然后研读大师典籍。</TM_WandererStatus_ExpeditionPending>
+  <TM_WandererStatus_ExpeditionDone>24 格远征已完成。研读任意大师典籍即可晋升至大师并从 6 项技能中选择 2 项。</TM_WandererStatus_ExpeditionDone>
+  <TM_WandererStatus_Unavailable>（当殖民者不在地图上、倒地、精神崩溃或不受玩家控制时，勘察按钮会隐藏。）</TM_WandererStatus_Unavailable>
+  <TM_WandererStatus_Complete>流浪者试炼已完成。</TM_WandererStatus_Complete>
 </LanguageData>

@@ -156,8 +156,9 @@ namespace TorannMagic
                     badgeText = ("TM_ProgressionStage_" + wanderer.Stage).Translate().ToString(),
                     showBadge = true,
                     stageIndex = Mathf.Clamp((int)wanderer.Stage, 0, 3),
-                    accent = TrialAccentInfo,
-                    body = (wanderer.IsCorpseChild ? "TM_CorpseChildDesc" : "TM_WandererSurveyInfo").Translate().ToString()
+                    accent = wanderer.Stage >= InitiationStage.Master ? TrialAccentDone : TrialAccentInfo,
+                    isDone = wanderer.Stage >= InitiationStage.Master,
+                    body = WandererStatusText(wanderer, pawn)
                 });
                 handledTrialClasses.Add("rwom.wanderer");
             }
@@ -955,6 +956,32 @@ namespace TorannMagic
             }
 
             return y + totalH;
+        }
+
+        private static string WandererStatusText(DisciplineProgress wanderer, Pawn pawn)
+        {
+            if (wanderer == null) return string.Empty;
+            if (wanderer.IsCorpseChild) return "TM_CorpseChildDesc".Translate().ToString();
+            if (wanderer.Lessons?.Remaining > 0) return "TM_WandererStatus_Lessons".Translate(wanderer.Lessons.Remaining).ToString();
+            if (wanderer.Stage == InitiationStage.Foundation)
+            {
+                if (wanderer.CompletedTrials.Contains("rwom.wanderer.survey"))
+                    return "TM_WandererStatus_SurveyDone".Translate().ToString();
+                string baseText = "TM_WandererSurveyInfo".Translate().ToString();
+                if (!JobDriver_WandererSurvey.Eligible(pawn))
+                    baseText += "\n" + "TM_WandererStatus_Unavailable".Translate().ToString();
+                return baseText;
+            }
+            if (wanderer.Stage == InitiationStage.Adept)
+            {
+                if (wanderer.CompletedTrials.Contains("rwom.wanderer.expedition"))
+                    return "TM_WandererStatus_ExpeditionDone".Translate().ToString();
+                string baseText = "TM_WandererStatus_ExpeditionPending".Translate().ToString();
+                if (!JobDriver_WandererSurvey.Eligible(pawn))
+                    baseText += "\n" + "TM_WandererStatus_Unavailable".Translate().ToString();
+                return baseText;
+            }
+            return "TM_WandererStatus_Complete".Translate().ToString();
         }
     }
 }

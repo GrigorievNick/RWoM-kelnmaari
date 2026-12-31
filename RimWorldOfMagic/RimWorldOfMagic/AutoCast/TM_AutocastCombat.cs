@@ -151,6 +151,26 @@ namespace TorannMagic.AutoCast
             return true;
         }
 
+        /// <summary>
+        /// Returns true for DoBill jobs whose recipe has no UnfinishedThing (so interrupting
+        /// resets 100% of progress) and is either a cremation/burning recipe or long-running
+        /// (workAmount >= 900). Leaves quick cooking bills unaffected.
+        /// </summary>
+        public static bool IsUninterruptibleBillJob(Job job)
+        {
+            if (job?.def != JobDefOf.DoBill) return false;
+            RecipeDef recipe = job.bill?.recipe;
+            if (recipe == null || recipe.unfinishedThingDef != null) return false;
+            string defName = recipe.defName;
+            if (!string.IsNullOrEmpty(defName)
+                && (defName.IndexOf("Cremate", StringComparison.OrdinalIgnoreCase) >= 0
+                    || defName.IndexOf("Burn", StringComparison.OrdinalIgnoreCase) >= 0))
+            {
+                return true;
+            }
+            return recipe.workAmount >= 900f;
+        }
+
         public static bool IsActiveOpponent(Pawn caster, Thing opponent)
         {
             if (caster == null || !caster.Spawned || caster.Dead || caster.Downed || caster.Destroyed

@@ -6,4 +6,10 @@
   <TM_WandererSurveyInfo>ポーンのコマンドバーまたはグリモワール内の「中継点を測量」ボタンで12マス先を測量し、任意の完全なクラス書を読んでください。達人昇格には24マス先の測量と達人の書が必要です。測量ごとに各リソースの10%を消費します。各書籍は6つのスキルを提示し、2つを選べます。</TM_WandererSurveyInfo>
   <TM_WandererLessons>スキルを選択（残り{0}）</TM_WandererLessons>
   <TM_BestowRecipientUnavailable>{0}はすでにこの素質を持っているか、クラスを選択済みです。</TM_BestowRecipientUnavailable>
+  <TM_WandererStatus_Lessons>次の調査を行う前に、左側のボタンから残りのスキル（{0}）を選択してください。</TM_WandererStatus_Lessons>
+  <TM_WandererStatus_SurveyDone>地点調査は完了しました。任意の完全なクラスブックを学んで熟練者に昇格し、6つから2つのスキルを選んでください。</TM_WandererStatus_SurveyDone>
+  <TM_WandererStatus_ExpeditionPending>24マス離れた地点を調査し（各リソース10%消費）、その後マスターの書を学んでください。</TM_WandererStatus_ExpeditionPending>
+  <TM_WandererStatus_ExpeditionDone>24マス遠征は完了しました。任意のマスターの書を学んでマスターに昇格し、6つから2つのスキルを選んでください。</TM_WandererStatus_ExpeditionDone>
+  <TM_WandererStatus_Unavailable>（マップ外・ダウン中・精神異常・操作不可の間は調査ボタンが非表示になります。）</TM_WandererStatus_Unavailable>
+  <TM_WandererStatus_Complete>放浪者の試練は完了しました。</TM_WandererStatus_Complete>
 </LanguageData>

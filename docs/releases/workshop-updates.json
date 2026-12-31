@@ -7,9 +7,14 @@
       "packageId": "Torann.ARimworldOfMagic",
       "workshopId": 3823345404,
       "name": "A RimWorld of Magic",
-      "version": "1.7.2.139",
+      "version": "1.7.2.140",
       "updatedDate": "2026-12-31",
       "changelog": [
+        {
+          "version": "1.7.2.140",
+          "date": "2026-12-31",
+          "note": "Game mechanics & UX batch: add post-storm/drain Calm release window (90k ticks, O(1)) in WorldComponent_AetherCurrents; add zero-alloc AetherAffinityCounters soft triangle (Anima>Necrotic, Void>Wild, Wild>Pure 1.35x/0.75x, Might>Void 1.25x); stop autocast from interrupting cremation/burn/long single-item DoBill jobs, scale peaceful autocast XP to 0.25x, add NeedsMedicalCare condition and reusable HediffComp_FriendlyBuffAura/Verb_ToggleFriendlyAura (Kure Chef aura support); show [AURA] gizmo badge for TM_SuppressiveAura (Empath) and all Verb_ToggleFriendlyAura skills; show live Wanderer progression status in Grimoire (9 languages); clarify Wood of Knowledge sculpture footprint wording (142%-162%, 9 languages); remove redundant constructEffect from TM_AetherConduit_Neolithic_Hidden."
+        },
         {
           "version": "1.7.2.139",
           "date": "2026-12-31",
@@ -64,11 +69,6 @@
           "version": "1.7.2.129",
           "date": "2026-12-27",
           "note": "Upgrade in-game Grimoire Wiki with a new Addons (14) tab (Installed/Not installed status, descriptions, formulas, and links), collapsible Formulas & FAQ sections on core mechanics entries (Aether Flow, Class Progression, Necromancy Control), and localized Web Wiki links (https://kelnmaari.github.io/RWoM-Wiki/) in Grimoire Wiki, Initiation controls, and Settings Hub; add full 9-language TM_WikiAddons.xml parity; stabilize Arcane Curse (faded 0.10) and Arcane Weakness floor (0.20) when Leyline Mana-Heart is installed to prevent surgery Consciousness oscillation and downed-alert spam."
-        },
-        {
-          "version": "1.7.2.128",
-          "date": "2026-12-27",
-          "note": "Delegate WorkGiver_DoMagicBill ingredient search to vanilla WorkGiver_DoBill.TryFindBestBillIngredients (fixes RimLayers multi-floor/cargo hoist search, IHaulSource containers, and fallback ingredient ordering bug); fix Winter's Reign / HediffComp_EnchantedItem initialization on unspawned pawns, auto-repair legacy rate=1 saves, and floor Winter's Chill room cooling at -10C (magic users only, Heatstroke removal kept for all holders); clarify inactive Super Soldier spec on Engineer Weapon copies and display real copied stats in InfoCard (9-language parity)."
         }
       ]
     },
@@ -112,9 +112,14 @@
       "packageId": "huginn.rwom.integrations",
       "workshopId": 3833946677,
       "name": "RWoM Integrations",
-      "version": "1.7.2.53",
-      "updatedDate": "2026-12-30",
+      "version": "1.7.2.54",
+      "updatedDate": "2026-12-31",
       "changelog": [
+        {
+          "version": "1.7.2.54",
+          "date": "2026-12-31",
+          "note": "Add optional Divine World (WorldDivine.Core, Workshop 3866318824) deep compatibility module (WorldDivineCompat): research era unlock, 4 village buildings, arcane role, leyline shrine post, riches/events/secret bases with 34 BookOf* loot items, recruit/war room/challenge hooks, 12/12 Harmony targets, and full 9-language parity."
+        },
         {
           "version": "1.7.2.53",
           "date": "2026-12-30",
@@ -169,11 +174,6 @@
           "version": "1.7.2.43",
           "date": "2026-12-26",
           "note": "Keep pure opposite-domain custom class traits when assigning under multiclass in ModernCC (TorannMagic.ModernCC.dll); add full 9-language parity for RoECompat."
-        },
-        {
-          "version": "1.7.2.42",
-          "date": "2026-12-25",
-          "note": "Add zero-dependency VanillaSkillsExpandedAdapter preserving VSE.Passions.PassionDef.hediffToAdd and Alpha Skills dynamic passion hediffs during Spirit Rebirth instead of rejecting the corpse with TM_SpiritRitualUnsafeEffect (full regression 3402/3402 passed)."
         }
       ]
     },

@@ -138,7 +138,7 @@ Códices, Selos e Estilhaços de Núcleo: O Anel 1 usa Notas de Desenvolvimento;
 
 Novidades: Notas de Desenvolvimento e Fragmentos de Axioma aparecem em missões vanilla; Árvores do Conhecimento morrem sem Éter; taxas ajustáveis nas opções do mod.
 
-Usos da Madeira do Conhecimento: Pilhas brutas não emitem Éter, mas esculturas/móveis artísticos (CompArt) irradiam Éter + Graça de Anima com Fluxo de Éter ativo (o tamanho afeta a potência: 1×1 ×1.0 = 4.2%/s+2.6%/s, 2×2 ×2.2, 3×3+ ×4.0; qualidade 0.60×–2.00×; teto 142%–188%, difusão 42%/35% em 4 células). Paredes/portas conduzem 72%/85% (+8% resistência arcana); também serve para Notas de Desenvolvimento, Coração/Subnúcleos e combustível do Braseiro de Corrente.</TM_WikiMech_ColonyAtlas_Body>
+Usos da Madeira do Conhecimento: Pilhas brutas não emitem Éter, mas esculturas/móveis artísticos (CompArt) irradiam Éter + Graça de Anima com Fluxo de Éter ativo (o tamanho afeta a potência: 1×1 (Pequena e Grande = 1×1) ×1.0 = 4.2%/s+2.6%/s, 2×2 ×2.2, 3×3+ ×4.0; qualidade 0.60×–2.00×; teto 142%–162%, difusão 42%/35% em 4 células). Paredes/portas conduzem 72%/85% (+8% resistência arcana); também serve para Notas de Desenvolvimento, Coração/Subnúcleos e combustível do Braseiro de Corrente.</TM_WikiMech_ColonyAtlas_Body>
   <TM_ShowClassAura>Mostrar aura de classe ao redor de magos &amp; combatentes</TM_ShowClassAura>
   <TM_ShowClassAuraDesc>Desenha uma aura colorida sutil sob colonos mágicos e marciais. Colonos do jogador mostram a aura apenas quando recrutados para combate; peões hostis e neutros sempre a mostram.</TM_ShowClassAuraDesc>
   <TM_OpenModGuide>Guia de Classes e Magia (Enciclopédia)</TM_OpenModGuide>

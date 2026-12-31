@@ -176,7 +176,8 @@ namespace TorannMagic
                     if (magicDef != TorannMagicDefOf.TM_TransferMana && magicDef.abilityHediff == null &&
                         ClassProgression.FiniteSkillEffects.AllowsActivationExperience(Pawn, body, magicDef))
                     {                        
-                        int castXp = Mathf.Clamp((int)((magicDef.manaCost * 300) * this.MagicUser.xpGain * ModOptions.Settings.Instance.xpMultiplier), 0, 9999);
+                        float autocastXpMult = AutoCast.AutoCastContext.GetCastXpMultiplier(this.Pawn);
+                        int castXp = Mathf.Clamp((int)((magicDef.manaCost * 300) * this.MagicUser.xpGain * ModOptions.Settings.Instance.xpMultiplier * autocastXpMult), 0, 9999);
                         this.MagicUser.MagicUserXP += castXp;
                         ClassProgression.InfiniteActionExperience.Cast(body, this, castXp, false);
                     }
@@ -202,7 +203,7 @@ namespace TorannMagic
                 {
                     CompAbilityUserMight mightComp = this.MagicUser.Pawn.GetCompAbilityUserMight();
                     mightComp.Stamina.UseMightPower(magicDef.manaCost);
-                    mightComp.MightUserXP += Mathf.Clamp((int)((magicDef.manaCost * 180) * mightComp.xpGain * ModOptions.Settings.Instance.xpMultiplier),0,9999);
+                    mightComp.MightUserXP += Mathf.Clamp((int)((magicDef.manaCost * 180) * mightComp.xpGain * ModOptions.Settings.Instance.xpMultiplier * AutoCast.AutoCastContext.GetCastXpMultiplier(this.Pawn)),0,9999);
                 }
                 if (this.magicDef.staminaCost != 0)
                 {
@@ -223,7 +224,7 @@ namespace TorannMagic
                     if (reqHediff != null)
                     {
                         reqHediff.Severity -= ActualHediffCost(magicDef, this.MagicUser);
-                        this.MagicUser.MagicUserXP += Mathf.Clamp((int)((magicDef.hediffXPFactor * this.MagicUser.xpGain * ModOptions.Settings.Instance.xpMultiplier) * magicDef.hediffCost),0,9999);
+                        this.MagicUser.MagicUserXP += Mathf.Clamp((int)((magicDef.hediffXPFactor * this.MagicUser.xpGain * ModOptions.Settings.Instance.xpMultiplier * AutoCast.AutoCastContext.GetCastXpMultiplier(this.Pawn)) * magicDef.hediffCost),0,9999);
                     }
                     else
                     {
@@ -238,7 +239,7 @@ namespace TorannMagic
                         if (nd is Need_Spirit spirit && ClassProgression.SpiritRebirthEnergy.Marked(this.Pawn))
                             spirit.SpendSpirit(ActualNeedCost(magicDef, this.MagicUser), deferCollapse: true);
                         else nd.CurLevel -= ActualNeedCost(magicDef, this.MagicUser);
-                        this.MagicUser.MagicUserXP += Mathf.Clamp((int)((magicDef.needXPFactor * this.MagicUser.xpGain * ModOptions.Settings.Instance.xpMultiplier) * magicDef.needCost),0,9999);
+                        this.MagicUser.MagicUserXP += Mathf.Clamp((int)((magicDef.needXPFactor * this.MagicUser.xpGain * ModOptions.Settings.Instance.xpMultiplier * AutoCast.AutoCastContext.GetCastXpMultiplier(this.Pawn)) * magicDef.needCost),0,9999);
                     }
                     else
                     {

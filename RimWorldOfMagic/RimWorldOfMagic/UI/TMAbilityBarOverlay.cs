@@ -73,6 +73,8 @@ namespace TorannMagic.Hud
                 if (!AutoCast.AutocastPolicy.HasPlayerToggle(def, autocastCfg))
                     return true;
             }
+            if (def.MainVerb?.verbClass != null && typeof(Verb_ToggleFriendlyAura).IsAssignableFrom(def.MainVerb.verbClass))
+                return true;
             string baseName = TM_Calc.BaseAbilityDefName(def.defName);
             return baseName == "TM_Entertain"
                 || baseName == "TM_EnchantedAura"
@@ -84,7 +86,8 @@ namespace TorannMagic.Hud
                 || baseName == "TM_Prediction"
                 || baseName == "TM_Nightshade"
                 || baseName == "TM_Blur"
-                || baseName == "TM_MageLight";
+                || baseName == "TM_MageLight"
+                || baseName == "TM_SuppressiveAura";
         }
 
         public static bool IsSustainedAbilityCurrentlyActive(Pawn pawn, TMAbilityDef def, CompAbilityUserMagic compMagic, CompAbilityUserMight compMight, bool powerFlag)
@@ -95,6 +98,10 @@ namespace TorannMagic.Hud
             if (baseName == "TM_Prediction" && TorannMagicDefOf.TM_PredictionHD != null && pawn.health?.hediffSet != null)
             {
                 return pawn.health.hediffSet.HasHediff(TorannMagicDefOf.TM_PredictionHD);
+            }
+            if (baseName == "TM_SuppressiveAura" && TorannMagicDefOf.TM_SuppressiveAuraHD != null && pawn.health?.hediffSet != null)
+            {
+                return pawn.health.hediffSet.HasHediff(TorannMagicDefOf.TM_SuppressiveAuraHD);
             }
 
             if (compMagic != null)
@@ -262,10 +269,13 @@ namespace TorannMagic.Hud
                 return autoOn ? TMGizmoBadgeKind.AutocastOn : TMGizmoBadgeKind.AutocastOff;
             }
             // Sustained ability without a power entry in DrawAutoCastForGizmo
-            if (def != null && (def.upkeepEnergyCost > 0.0001f || def.upkeepRegenCost > 0.0001f))
+            if (def != null && (def.upkeepEnergyCost > 0.0001f || def.upkeepRegenCost > 0.0001f || IsSustainedToggleAbility(def, null)))
             {
                 if (IsSustainedAbilityCurrentlyActive(pawn, def, compMagic, compMight, false))
                     return TMGizmoBadgeKind.SustainedActive;
+                if (TM_Calc.BaseAbilityDefName(def.defName) == "TM_SuppressiveAura"
+                    || (def.MainVerb?.verbClass != null && typeof(Verb_ToggleFriendlyAura).IsAssignableFrom(def.MainVerb.verbClass)))
+                    return TMGizmoBadgeKind.SustainedOff;
             }
             return TMGizmoBadgeKind.None;
         }

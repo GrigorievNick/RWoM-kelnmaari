@@ -116,7 +116,7 @@ namespace TorannMagic
                 }
             }
             if (state.Find("rwom.wanderer") is DisciplineProgress wanderer)
-                text += "\n" + (wanderer.IsCorpseChild ? "TM_CorpseChildDesc" : "TM_WandererSurveyInfo").Translate();
+                text += "\n" + WandererStatusText(wanderer, pawn);
             var shadow = state.Find("rwom.shadow");
             if (shadow != null)
                 text += "\n" + (shadow.Stage == InitiationStage.Foundation ? "TM_ShadowCrossingTrial" : "TM_ShadowCrossingReward").Translate();

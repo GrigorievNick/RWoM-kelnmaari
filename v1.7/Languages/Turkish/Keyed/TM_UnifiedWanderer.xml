@@ -6,4 +6,10 @@
   <TM_WandererSurveyInfo>12 kare uzaktaki bir noktayı keşfetmek için piyon çubuğundaki veya Grimoire içindeki Bir noktayı keşfet düğmesini kullan ve ardından herhangi bir tam sınıf kitabını incele. Ustalık için 24 kare git ve bir usta kitabı incele. Her keşif yolunun kullandığı her kaynağın %10'unu harcar. Her kitap altı yetenek sunar; ikisini seç.</TM_WandererSurveyInfo>
   <TM_WandererLessons>Bir beceri seç ({0} kaldı)</TM_WandererLessons>
   <TM_BestowRecipientUnavailable>{0} bu yeteneğe zaten sahip veya bir sınıf seçmiş.</TM_BestowRecipientUnavailable>
+  <TM_WandererStatus_Lessons>Tekrar keşif yapmadan önce soldaki düğmeyle kalan {0} yeteneği seçin.</TM_WandererStatus_Lessons>
+  <TM_WandererStatus_SurveyDone>Nokta keşfi tamamlandı. Uzman aşamasına geçip 6 yetenekten 2'sini seçmek için herhangi bir tam sınıf kitabını çalışın.</TM_WandererStatus_SurveyDone>
+  <TM_WandererStatus_ExpeditionPending>24 kare uzaklıkta bir noktayı keşfedin (yolunuzun her kaynağından %10 harcar), ardından bir usta kitabı çalışın.</TM_WandererStatus_ExpeditionPending>
+  <TM_WandererStatus_ExpeditionDone>24 karelik sefer tamamlandı. Usta aşamasına geçip 6 yetenekten 2'sini seçmek için herhangi bir usta kitabı çalışın.</TM_WandererStatus_ExpeditionDone>
+  <TM_WandererStatus_Unavailable>(Kolonist harita dışında, yerde, zihinsel krizdeyken veya oyuncu kontrolünde değilken keşif düğmesi gizlenir.)</TM_WandererStatus_Unavailable>
+  <TM_WandererStatus_Complete>Gezgin sınavları tamamlandı.</TM_WandererStatus_Complete>
 </LanguageData>

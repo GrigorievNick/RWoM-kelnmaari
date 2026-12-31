@@ -14,6 +14,8 @@ internal static class AutocastCombatTests
     public static void Initialize()
     {
         RuntimeLog.EnsureHeadlessDefOfInitialized(typeof(MentalStateDefOf));
+        RuntimeLog.EnsureHeadlessDefOfInitialized(typeof(BillRepeatModeDefOf));
+        RuntimeLog.EnsureHeadlessDefOfInitialized(typeof(BillStoreModeDefOf));
     }
     public static IEnumerable<TestCase> Cases()
     {
@@ -47,6 +49,90 @@ internal static class AutocastCombatTests
             w.Job(new JobDef { defName = "TendPatient" }, w.Ally);
             Check.Equal(false, TM_AutocastCombat.AllowsUndraftedOnTarget(w.Caster, w.Def, w.Ally), "violent OnTarget blocked on ally during TendPatient");
             Check.Equal(true, TM_AutocastCombat.AllowsUndraftedOnTarget(w.Caster, healDef, w.Ally), "non-violent Heal allowed during TendPatient");
+        }));
+        yield return new("AutocastCombat.BlocksUninterruptibleDoBillAndScalesPeacefulXp", f => World(f, w =>
+        {
+            var prevDoBill = JobDefOf.DoBill;
+            var doBillDef = prevDoBill ?? new JobDef { defName = "DoBill" };
+            JobDefOf.DoBill = doBillDef;
+            try
+            {
+                Job MakeBillJob(string recipeName, float workAmount, ThingDef unfinished)
+                {
+                    var bill = new Bill_Production(new RecipeDef
+                    {
+                        defName = recipeName,
+                        workAmount = workAmount,
+                        unfinishedThingDef = unfinished,
+                        fixedIngredientFilter = new ThingFilter(),
+                        defaultIngredientFilter = new ThingFilter()
+                    });
+                    return new Job(doBillDef) { bill = bill };
+                }
+
+                Check.Equal(true, TM_AutocastCombat.IsUninterruptibleBillJob(MakeBillJob("CremateCorpse", 180f, null)), "CremateCorpse blocks peaceful autocast");
+                Check.Equal(true, TM_AutocastCombat.IsUninterruptibleBillJob(MakeBillJob("BurnApparel", 60f, null)), "BurnApparel blocks peaceful autocast");
+                Check.Equal(true, TM_AutocastCombat.IsUninterruptibleBillJob(MakeBillJob("Mod_LongRitualCraft", 1200f, null)), "long non-unfinished bill blocks peaceful autocast");
+                var unfinishedDummy = (ThingDef)RuntimeHelpers.GetUninitializedObject(typeof(ThingDef));
+                unfinishedDummy.defName = "UnfinishedArmor";
+                Check.Equal(false, TM_AutocastCombat.IsUninterruptibleBillJob(MakeBillJob("Make_Armor", 1200f, unfinishedDummy)), "bill with unfinished thing can pause safely");
+                Check.Equal(false, TM_AutocastCombat.IsUninterruptibleBillJob(MakeBillJob("CookMealSimple", 300f, null)), "quick cooking bill still allows autocast");
+
+                // Peaceful autocast XP multiplier
+                bool prevEval = AutoCastContext.EvaluatingPeacefulAutocast;
+                try
+                {
+                    AutoCastContext.EvaluatingPeacefulAutocast = false;
+                    Check.Equal(1f, AutoCastContext.GetCastXpMultiplier(w.Caster), "manual cast keeps full XP");
+                    AutoCastContext.EvaluatingPeacefulAutocast = true;
+                    Check.Equal(AutoCastContext.PeacefulAutocastXpMultiplier, AutoCastContext.GetCastXpMultiplier(w.Caster), "scoped peaceful autocast scales XP");
+                    AutoCastContext.EvaluatingPeacefulAutocast = false;
+
+                    var queued = new Job(new JobDef { defName = "TMCastAbilityVerb" });
+                    AutoCastContext.MarkPeacefulAutocastJob(queued);
+                    Set(w.Caster.jobs, "curJob", queued);
+                    Check.Equal(AutoCastContext.PeacefulAutocastXpMultiplier, AutoCastContext.GetCastXpMultiplier(w.Caster), "marked peaceful autocast job scales XP");
+
+                    w.Caster.drafter ??= (Pawn_DraftController)RuntimeHelpers.GetUninitializedObject(typeof(Pawn_DraftController));
+                    Set(w.Caster.drafter, "draftedInt", true);
+                    Check.Equal(1f, AutoCastContext.GetCastXpMultiplier(w.Caster), "drafted cast keeps full XP");
+                }
+                finally
+                {
+                    AutoCastContext.EvaluatingPeacefulAutocast = prevEval;
+                }
+            }
+            finally
+            {
+                JobDefOf.DoBill = prevDoBill;
+            }
+        }));
+        yield return new("AutocastCombat.NeedsMedicalCareFiltersHealthyPawns", f => World(f, w =>
+        {
+            var prevFp = HediffDefOf.FoodPoisoning;
+            var prevTb = HediffDefOf.ToxicBuildup;
+            var prevWi = HediffDefOf.WoundInfection;
+            HediffDefOf.FoodPoisoning ??= new HediffDef { defName = "FoodPoisoning" };
+            HediffDefOf.ToxicBuildup ??= new HediffDef { defName = "ToxicBuildup" };
+            HediffDefOf.WoundInfection ??= new HediffDef { defName = "WoundInfection" };
+            try
+            {
+                var cond = new TorannMagic.TMDefs.TM_AutocastCondition();
+                var inv = new TorannMagic.TMDefs.TM_AutocastCondition { invert = true };
+                Check.Equal(false, TorannMagic.TMDefs.TM_Autocast.NeedsMedicalCare(cond, w.Ally), "healthy pawn does not need medical cooking");
+                Check.Equal(true, TorannMagic.TMDefs.TM_Autocast.NeedsMedicalCare(inv, w.Ally), "inverted condition matches healthy pawn");
+
+                var fp = HediffMaker.MakeHediff(HediffDefOf.FoodPoisoning, w.Ally);
+                w.Ally.health.hediffSet.hediffs.Add(fp);
+                Check.Equal(true, TorannMagic.TMDefs.TM_Autocast.NeedsMedicalCare(cond, w.Ally), "food poisoning triggers medicinal cooking");
+                Check.Equal(false, TorannMagic.TMDefs.TM_Autocast.NeedsMedicalCare(inv, w.Ally), "inverted rejects sick pawn");
+            }
+            finally
+            {
+                HediffDefOf.FoodPoisoning = prevFp;
+                HediffDefOf.ToxicBuildup = prevTb;
+                HediffDefOf.WoundInfection = prevWi;
+            }
         }));
         yield return new("AutocastCombat.PsychicShockSelectsSelf", f =>
         {

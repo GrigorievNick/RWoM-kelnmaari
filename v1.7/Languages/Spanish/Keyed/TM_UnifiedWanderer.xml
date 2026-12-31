@@ -6,4 +6,10 @@
   <TM_WandererSurveyInfo>Usa el botón Reconocer un punto en la barra del colono o en el Grimorio para explorar a 12 casillas de distancia y luego estudia cualquier libro de clase completo. Para maestría, viaja 24 casillas y estudia un tomo maestro. Cada reconocimiento cuesta el 10% de cada recurso de tu senda. Cada libro ofrece seis habilidades; elige dos.</TM_WandererSurveyInfo>
   <TM_WandererLessons>Elegir habilidad (quedan {0})</TM_WandererLessons>
   <TM_BestowRecipientUnavailable>{0} ya posee este don o ha elegido una clase.</TM_BestowRecipientUnavailable>
+  <TM_WandererStatus_Lessons>Elige las {0} habilidad(es) restante(s) con el botón de la izquierda antes de volver a explorar.</TM_WandererStatus_Lessons>
+  <TM_WandererStatus_SurveyDone>Reconocimiento del punto completado. Estudia cualquier libro de clase completo para alcanzar Adepto y elegir 2 de 6 habilidades.</TM_WandererStatus_SurveyDone>
+  <TM_WandererStatus_ExpeditionPending>Reconoce un punto a 24 casillas (cuesta un 10% de cada recurso de tu senda) y luego estudia un tomo maestro.</TM_WandererStatus_ExpeditionPending>
+  <TM_WandererStatus_ExpeditionDone>Expedición de 24 casillas completada. Estudia cualquier tomo maestro para alcanzar Maestro y elegir 2 de 6 habilidades.</TM_WandererStatus_ExpeditionDone>
+  <TM_WandererStatus_Unavailable>(El botón se oculta mientras el colono está fuera del mapa, derribado, en crisis mental o sin control del jugador.)</TM_WandererStatus_Unavailable>
+  <TM_WandererStatus_Complete>Pruebas del Errante completadas.</TM_WandererStatus_Complete>
 </LanguageData>

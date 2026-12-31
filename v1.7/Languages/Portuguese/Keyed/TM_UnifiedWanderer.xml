@@ -6,4 +6,10 @@
   <TM_WandererSurveyInfo>Use o botão Reconhecer um ponto na barra do colono ou no Grimório para explorar a 12 células de distância e depois estude qualquer livro de classe completo. Para maestria, viaje 24 células e estude um tomo mestre. Cada reconhecimento custa 10% de cada recurso do seu caminho. Cada livro oferece seis habilidades; escolha duas.</TM_WandererSurveyInfo>
   <TM_WandererLessons>Escolher aptidão ({0} restantes)</TM_WandererLessons>
   <TM_BestowRecipientUnavailable>{0} já tem este dom ou escolheu uma classe.</TM_BestowRecipientUnavailable>
+  <TM_WandererStatus_Lessons>Escolhe as {0} habilidade(s) restante(s) no botão à esquerda antes de fazer novo levantamento.</TM_WandererStatus_Lessons>
+  <TM_WandererStatus_SurveyDone>Levantamento do ponto concluído. Estuda qualquer livro completo de classe para chegar a Adepto e escolher 2 de 6 habilidades.</TM_WandererStatus_SurveyDone>
+  <TM_WandererStatus_ExpeditionPending>Faz o levantamento de um ponto a 24 células (custa 10% de cada recurso do teu caminho) e depois estuda um tomo mestre.</TM_WandererStatus_ExpeditionPending>
+  <TM_WandererStatus_ExpeditionDone>Expedição de 24 células concluída. Estuda qualquer tomo mestre para chegar a Mestre e escolher 2 de 6 habilidades.</TM_WandererStatus_ExpeditionDone>
+  <TM_WandererStatus_Unavailable>(O botão fica oculto enquanto o colono estiver fora do mapa, caído, em colapso mental ou fora do controlo do jogador.)</TM_WandererStatus_Unavailable>
+  <TM_WandererStatus_Complete>Provações do Andarilho concluídas.</TM_WandererStatus_Complete>
 </LanguageData>
