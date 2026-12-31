@@ -1798,6 +1798,26 @@ namespace TorannMagic.AetherFlow
                 if (curImp < 0.65f)
                     solver.AddImpurityImmediate(idx, TMAetherImpurityRegistry.SlotVoidHaze, Mathf.Min(0.036f, 0.65f - curImp));
             }
+            if (map?.info != null && Find.World?.grid != null && map.Tile.Valid && IsDuskwoodBiome(map.Biome))
+            {
+                // Gentle ambient necrotic shroud from Duskwood's eternal grave mist & Veil waters.
+                // Respects blocking/filter walls and caps below severe penalty so colonies remain playable,
+                // while Necromancers, Liches and Undead thrive inside the mist.
+                int w = solver.Width;
+                int h = solver.Height;
+                for (int gz = 0; gz < h; gz += 4)
+                {
+                    for (int gx = 0; gx < w; gx += 4)
+                    {
+                        int idx = gz * w + gx;
+                        if (solver.Permeability[idx] <= 0.12f || solver.FilterGrateMask[idx] != 0)
+                            continue;
+                        float curNecro = solver.SampleIndex(idx).Impurity0;
+                        if (curNecro < 0.24f)
+                            solver.AddImpurityImmediate(idx, TMAetherImpurityRegistry.SlotNecrotic, Mathf.Min(DuskwoodAmbientNecroticStep, 0.24f - curNecro));
+                    }
+                }
+            }
 
             // 4. Mana Crucibles (exhaust emission + special 12-1 aura), Pipe Network sync, Pumps & Reservoirs
             EnsurePipeNetworksBuilt();
@@ -3097,6 +3117,11 @@ namespace TorannMagic.AetherFlow
             }
             return false;
         }
+
+        public const float DuskwoodAmbientNecroticStep = 0.012f;
+
+        public static bool IsDuskwoodBiome(BiomeDef biome) =>
+            biome != null && string.Equals(biome.defName, "Duskwood", StringComparison.OrdinalIgnoreCase);
 
         public static bool IsNecroticAetherUndead(Pawn pawn) =>
             pawn != null && (TM_Calc.IsUndead(pawn) || IsExternalNecroticUndead(pawn));

@@ -5202,10 +5202,19 @@ namespace TorannMagic
                             ? mpDef.customPower.abilityDefs[0] : null;
                         if (def0 != null && def0.defName == savedDef.defName)
                         {
-                            if (mpDef.customPower.autocasting != null)
+                            TMAbilityDef tmDef0 = def0 as TMAbilityDef;
+                            if (TMDefs.TM_AutocastDefaults.IsFriendlyToggleAura(tmDef0))
+                            {
+                                mp.autocast = false;
+                                mp.autocasting = TMDefs.TM_AutocastDefaults.For(tmDef0, true).CopyForOwner();
+                                var knowledge = AbilityKnowledgeComp.FromPawn(this.Pawn);
+                                var entry = knowledge?.Find(SpellIds.Of(mp.abilityDef ?? tmDef0));
+                                if (entry != null) entry.autocast = false;
+                            }
+                            else if (mpDef.customPower.autocasting != null)
                             {
                                 mp.autocasting = TMDefs.TM_AutocastDefaults.RepairIfDescriptionPromisesAutocast(
-                                    def0 as TMAbilityDef,
+                                    tmDef0,
                                     mpDef.customPower.autocasting,
                                     mightUser: true);
                             }

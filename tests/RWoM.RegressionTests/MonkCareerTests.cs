@@ -117,6 +117,10 @@ internal static class MonkCareerTests
         Check.Equal(alternate?40f:30f,chi.Severity,"restore preserves existing chi");
         var bodyTraining=pawn.health.hediffSet.GetFirstHediffOfDef(TorannMagicDefOf.TM_MindOverBodyHD);
         Check.NotNull(bodyTraining,"new monk restores physical training without legacy class trait");
+        var mindOverBodyPower=might.MightData.MightPowersM.Single(p=>p.TMabilityDefs.Contains(TorannMagicDefOf.TM_MindOverBody));
+        Check.Equal(true,mindOverBodyPower.learned,"new monk marks Mind Over Body power as learned so it appears in the Grimoire");
+        var monkPowers=(System.Collections.Generic.IEnumerable<MightPower>)api.GetMethod("Powers",BindingFlags.NonPublic|BindingFlags.Instance)!.Invoke(inst,[might])!;
+        Check.Equal(true,monkPowers.Contains(mindOverBodyPower),"MonkMartialPath.Powers exposes Mind Over Body");
         var trainingRank=might.MightData.MightPowerSkill_MindOverBody.Single(s=>s.label=="TM_MindOverBody_pwr");
         trainingRank.level=1;
         GrimoireKnowledge.SyncRank(pawn,TorannMagicDefOf.TM_MindOverBody,trainingRank.label,trainingRank.level);

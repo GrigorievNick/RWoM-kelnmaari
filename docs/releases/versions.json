@@ -6,19 +6,19 @@
       "id": "content",
       "packageId": "Torann.ARimworldOfMagic",
       "about": "About/About.xml",
-      "version": "1.7.2.140"
+      "version": "1.7.2.141"
     },
     {
       "id": "core",
       "packageId": "huginn.rwom.core",
       "about": "TorannMagic.Core/About/About.xml",
-      "version": "1.7.2.7"
+      "version": "1.7.2.8"
     },
     {
       "id": "integrations",
       "packageId": "huginn.rwom.integrations",
       "about": "TorannMagic.Integrations/About/About.xml",
-      "version": "1.7.2.54"
+      "version": "1.7.2.55"
     }
   ],
   "history": [
@@ -1632,6 +1632,30 @@
         "integrations"
       ],
       "note": "Add optional Divine World (WorldDivine.Core, Workshop 3866318824) deep compatibility module (WorldDivineCompat): research era unlock, 4 village buildings, arcane role, leyline shrine post, riches/events/secret bases with 34 BookOf* loot items, recruit/war room/challenge hooks, 12/12 Harmony targets, and full 9-language parity."
+    },
+    {
+      "date": "2026-12-31",
+      "version": "1.7.2.141",
+      "components": [
+        "content"
+      ],
+      "note": "Okagrim Undead 1.7 support (OKU_Undead fleshType, OKX_Physiology gene, Raise Undead guard, Duskwood biome ambient necrotic shroud with WorldGrid null guard); CoreBridge RelicResolved hook; Kure Chef toggle aura & autocast hardening (carried-infant aura support, cache-key isolation for Verb_ToggleFriendlyAura in TM_AutocastDefaults). Fix Progression 2.0 Monk missing Mind Over Body card in Grimoire (mark learned on Restore) and clarify Monk meditation choice descriptions (9 languages)."
+    },
+    {
+      "date": "2026-12-31",
+      "version": "1.7.2.8",
+      "components": [
+        "core"
+      ],
+      "note": "Add RelicResolvedEvent, RelicResolved event, and RaiseRelicResolved helper to RWoMEvents bus for cross-addon relic deciphering and backlash reactions."
+    },
+    {
+      "date": "2026-12-31",
+      "version": "1.7.2.55",
+      "components": [
+        "integrations"
+      ],
+      "note": "Add optional Alpha Books (sarg.alphabooks) compatibility (TorannMagic.AlphaBooks.dll, library loot GenStep and defs) and Okagrim Undead 1.7 series compatibility (UndeadCoreCompat, UndeadXenotypesCompat, UndeadArmoryCompat incl. DuskKit)."
     }
   ]
 }

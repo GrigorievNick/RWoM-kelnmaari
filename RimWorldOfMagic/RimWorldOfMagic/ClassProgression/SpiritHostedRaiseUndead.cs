@@ -39,6 +39,7 @@ namespace TorannMagic
             string name = pawn.def.defName;
             if (name is "SL_Runner" or "SL_Peon" or "SL_Archer" or "SL_Hero") return true;
             return !name.Contains("ROM_") && !pawn.IsEntity && pawn.RaceProps.IsFlesh &&
+                !TM_Calc.HasOkagrimUndeadGene(pawn) &&
                 !pawn.health.hediffSet.hediffs.Any(h => h.def.defName is "ROM_Vampirism" or "ROM_GhoulHediff");
         }
 

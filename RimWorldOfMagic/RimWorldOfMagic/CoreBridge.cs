@@ -20,6 +20,7 @@ namespace TorannMagic
         private static Action<Pawn, Def, LocalTargetInfo, string, float> _raiseSpellCast;
         private static Action<Pawn, string, int, int, int> _raiseClassChanged;
         private static Action<string, int, int, int> _raiseAtlasNodeChanged;
+        private static Action<Map, IntVec3, Def, int, bool> _raiseRelicResolved;
         private static readonly FieldInfo _pawnAbilityVerbField =
             typeof(AbilityUser.PawnAbility).GetField("verb", BindingFlags.Instance | BindingFlags.NonPublic);
 
@@ -46,6 +47,12 @@ namespace TorannMagic
         {
             Scan();
             _raiseAtlasNodeChanged?.Invoke(nodeId, oldLevel, newLevel, essenceSpent);
+        }
+
+        public static void NotifyRelicResolved(Map map, IntVec3 position, Def relicDef, int stage, bool backlashed)
+        {
+            Scan();
+            _raiseRelicResolved?.Invoke(map, position, relicDef, stage, backlashed);
         }
 
         public static bool IsExternallyCasting(Pawn pawn)
@@ -87,6 +94,8 @@ namespace TorannMagic
                     if (mClass != null) _raiseClassChanged = (Action<Pawn, string, int, int, int>)Delegate.CreateDelegate(typeof(Action<Pawn, string, int, int, int>), mClass);
                     var mAtlas = eventsType.GetMethod("RaiseAtlasNodeChanged", new[] { typeof(string), typeof(int), typeof(int), typeof(int) });
                     if (mAtlas != null) _raiseAtlasNodeChanged = (Action<string, int, int, int>)Delegate.CreateDelegate(typeof(Action<string, int, int, int>), mAtlas);
+                    var mRelic = eventsType.GetMethod("RaiseRelicResolved", new[] { typeof(Map), typeof(IntVec3), typeof(Def), typeof(int), typeof(bool) });
+                    if (mRelic != null) _raiseRelicResolved = (Action<Map, IntVec3, Def, int, bool>)Delegate.CreateDelegate(typeof(Action<Map, IntVec3, Def, int, bool>), mRelic);
                 }
                 return;
             }

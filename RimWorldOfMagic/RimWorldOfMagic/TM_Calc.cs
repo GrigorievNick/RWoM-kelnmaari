@@ -139,6 +139,79 @@ namespace TorannMagic
             return defName;
         }
 
+        private static int okagrimFleshDefCount = -1;
+        private static FleshTypeDef okagrimUndeadFlesh;
+        private static int okagrimGeneDefCount = -1;
+        private static GeneDef okagrimPhysiologyGene;
+        private static GeneDef okagrimLichGene;
+        private static GeneDef okagrimServantGene;
+        private static GeneDef okagrimZombieGene;
+        private static GeneDef okagrimArcherGene;
+        private static GeneDef okagrimDeathKnightGene;
+
+        private static FleshTypeDef GetOkagrimUndeadFlesh()
+        {
+            int count = DefDatabase<FleshTypeDef>.DefCount;
+            if (count != okagrimFleshDefCount)
+            {
+                okagrimFleshDefCount = count;
+                okagrimUndeadFlesh = DefDatabase<FleshTypeDef>.GetNamedSilentFail("OKU_Undead");
+            }
+            return okagrimUndeadFlesh;
+        }
+
+        private static void EnsureOkagrimGenes()
+        {
+            int count = DefDatabase<GeneDef>.DefCount;
+            if (count != okagrimGeneDefCount)
+            {
+                okagrimGeneDefCount = count;
+                okagrimPhysiologyGene = DefDatabase<GeneDef>.GetNamedSilentFail("OKX_Physiology");
+                okagrimLichGene = DefDatabase<GeneDef>.GetNamedSilentFail("OKX_Lich");
+                okagrimServantGene = DefDatabase<GeneDef>.GetNamedSilentFail("OKX_Servant");
+                okagrimZombieGene = DefDatabase<GeneDef>.GetNamedSilentFail("OKX_Zombie");
+                okagrimArcherGene = DefDatabase<GeneDef>.GetNamedSilentFail("OKX_Archer");
+                okagrimDeathKnightGene = DefDatabase<GeneDef>.GetNamedSilentFail("OKX_DeathKnight");
+            }
+        }
+
+        internal static bool HasOkagrimUndeadGene(Pawn pawn)
+        {
+            if (pawn?.genes == null || !ModsConfig.BiotechActive) return false;
+            EnsureOkagrimGenes();
+            return okagrimPhysiologyGene != null && pawn.genes.HasActiveGene(okagrimPhysiologyGene);
+        }
+
+        internal static bool IsOkagrimUndead(Pawn pawn, bool ignoreLichForm)
+        {
+            if (pawn == null) return false;
+            FleshTypeDef okuFlesh = GetOkagrimUndeadFlesh();
+            if (okuFlesh != null && pawn.RaceProps?.FleshType == okuFlesh)
+                return true;
+
+            if (pawn.genes != null && ModsConfig.BiotechActive)
+            {
+                EnsureOkagrimGenes();
+                if (okagrimPhysiologyGene != null && pawn.genes.HasActiveGene(okagrimPhysiologyGene))
+                {
+                    if (ignoreLichForm)
+                    {
+                        bool isMinionOrKnight =
+                            (okagrimServantGene != null && pawn.genes.HasActiveGene(okagrimServantGene))
+                            || (okagrimZombieGene != null && pawn.genes.HasActiveGene(okagrimZombieGene))
+                            || (okagrimArcherGene != null && pawn.genes.HasActiveGene(okagrimArcherGene))
+                            || (okagrimDeathKnightGene != null && pawn.genes.HasActiveGene(okagrimDeathKnightGene));
+                        bool isLich = (okagrimLichGene != null && pawn.genes.HasActiveGene(okagrimLichGene))
+                            || pawn.genes.Xenotype?.defName == "OKX_Lich";
+                        if (isLich && !isMinionOrKnight)
+                            return false;
+                    }
+                    return true;
+                }
+            }
+            return false;
+        }
+
         public static bool IsUndead(Pawn pawn) => IsUndead(pawn, false);
 
         internal static bool IsUndead(Pawn pawn, bool ignoreLichForm)
@@ -158,17 +231,25 @@ namespace TorannMagic
                 return true;
             }
 
-            if (pawn.def.defName == "SL_Runner" || pawn.def.defName == "SL_Peon" || pawn.def.defName == "SL_Archer" || pawn.def.defName == "SL_Hero" ||
+            if (pawn.def?.defName == "SL_Runner" || pawn.def?.defName == "SL_Peon" || pawn.def?.defName == "SL_Archer" || pawn.def?.defName == "SL_Hero" ||
                 pawn.def == TorannMagicDefOf.TM_GiantSkeletonR || pawn.def == TorannMagicDefOf.TM_SkeletonR || pawn.def == TorannMagicDefOf.TM_SkeletonLichR)
             {
                 return true;
             }
 
-            for (int i = 0; i < pawn.AllComps.Count; i++)
+            if (IsOkagrimUndead(pawn, ignoreLichForm))
             {
-                if (pawn.AllComps[i] is CompAbilityUserTMBase comp)
+                return true;
+            }
+
+            if (pawn.AllComps != null)
+            {
+                for (int i = 0; i < pawn.AllComps.Count; i++)
                 {
-                    if (comp.customClass != null && comp.customClass.isUndead) return true;
+                    if (pawn.AllComps[i] is CompAbilityUserTMBase comp)
+                    {
+                        if (comp.customClass != null && comp.customClass.isUndead) return true;
+                    }
                 }
             }
 

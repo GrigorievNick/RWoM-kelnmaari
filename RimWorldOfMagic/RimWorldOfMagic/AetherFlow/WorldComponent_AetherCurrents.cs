@@ -414,6 +414,8 @@ namespace TorannMagic.AetherFlow
                 {
                     string bn = wsTile.PrimaryBiome.defName ?? string.Empty;
                     if (wsTile.PrimaryBiome.inVacuum) biomeOffset -= 0.35f;
+                    else if (string.Equals(bn, "Duskwood", StringComparison.OrdinalIgnoreCase))
+                        biomeOffset += 0.10f;
                     else if (bn.IndexOf("TemperateForest", StringComparison.OrdinalIgnoreCase) >= 0 || bn.IndexOf("Tropical", StringComparison.OrdinalIgnoreCase) >= 0)
                         biomeOffset += 0.08f;
                     else if (bn.IndexOf("IceSheet", StringComparison.OrdinalIgnoreCase) >= 0 || bn.IndexOf("ExtremeDesert", StringComparison.OrdinalIgnoreCase) >= 0)

@@ -34,6 +34,13 @@ namespace TorannMagic.Core
         int SilencedCount,
         IReadOnlyList<Pawn> AffectedPawns);
 
+    public readonly record struct RelicResolvedEvent(
+        Map Map,
+        IntVec3 Position,
+        Def RelicDef,
+        int Stage,
+        bool Backlashed);
+
     // Exception-isolated lifecycle event bus for RWoM add-ons and integrations.
     public static class RWoMEvents
     {
@@ -41,6 +48,7 @@ namespace TorannMagic.Core
         public static event Action<ClassChangedEvent> ClassChanged;
         public static event Action<AtlasNodeChangedEvent> AtlasNodeChanged;
         public static event Action<AetherSilenceDetonatedEvent> AetherSilenceDetonated;
+        public static event Action<RelicResolvedEvent> RelicResolved;
 
         public static void RaiseSpellCast(Pawn caster, Def abilityDef, LocalTargetInfo target, string resourceId, float resourceCost)
         {
@@ -133,6 +141,25 @@ namespace TorannMagic.Core
                 {
                     Log.ErrorOnce("RWoM Core AetherSilenceDetonated listener failed (" + d.Method?.DeclaringType?.FullName + "): " + e,
                         GenText.StableStringHash("rwom.core.event.aethersilence." + d.Method?.DeclaringType?.FullName));
+                }
+            }
+        }
+
+        public static void RaiseRelicResolved(Map map, IntVec3 position, Def relicDef, int stage, bool backlashed)
+        {
+            var handlers = RelicResolved;
+            if (handlers == null || map == null) return;
+            var ev = new RelicResolvedEvent(map, position, relicDef, stage, backlashed);
+            foreach (Delegate d in handlers.GetInvocationList())
+            {
+                try
+                {
+                    ((Action<RelicResolvedEvent>)d)(ev);
+                }
+                catch (Exception e)
+                {
+                    Log.ErrorOnce("RWoM Core RelicResolved listener failed (" + d.Method?.DeclaringType?.FullName + "): " + e,
+                        GenText.StableStringHash("rwom.core.event.relicresolved." + d.Method?.DeclaringType?.FullName));
                 }
             }
         }

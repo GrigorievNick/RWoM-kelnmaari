@@ -116,14 +116,14 @@ namespace TorannMagic.AutoCast
             // entry must not hide a separately learned custom/hybrid power.
             return data.AllMagicPowers.Where(power => power != null && power.learned &&
                 power.TMabilityDefs != null && power.abilityDef is TMAbilityDef def &&
-                !TM_AutocastDefaults.IsManualOnly(def)).Distinct();
+                !TM_AutocastDefaults.IsManualOnly(def) && !TM_AutocastDefaults.IsFriendlyToggleAura(def)).Distinct();
         }
 
         public static IEnumerable<MightPower> MightPowers(MightData data)
         {
             return data.AllMightPowers.Where(power => power != null && power.learned &&
                 power.TMabilityDefs != null && power.abilityDef is TMAbilityDef def &&
-                !TM_AutocastDefaults.IsManualOnly(def)).Distinct();
+                !TM_AutocastDefaults.IsManualOnly(def) && !TM_AutocastDefaults.IsFriendlyToggleAura(def)).Distinct();
         }
 
         // Ф4 step 3: knowledge-aware dispatch sources. A knowledge entry
@@ -160,11 +160,13 @@ namespace TorannMagic.AutoCast
 
         public static IEnumerable<MagicPower> AIPowers(MagicData data, TorannMagic.AbilityKnowledgeComp knowledge)
             => AIPowers(data.AllMagicPowers.Where(power => power != null && power.TMabilityDefs != null &&
-                power.abilityDef is TMAbilityDef def && !TM_AutocastDefaults.IsManualOnly(def)).Distinct(), knowledge);
+                power.abilityDef is TMAbilityDef def && !TM_AutocastDefaults.IsManualOnly(def) &&
+                !TM_AutocastDefaults.IsFriendlyToggleAura(def)).Distinct(), knowledge);
 
         public static IEnumerable<MightPower> AIPowers(MightData data, TorannMagic.AbilityKnowledgeComp knowledge)
             => AIPowers(data.AllMightPowers.Where(power => power != null && power.TMabilityDefs != null &&
-                power.abilityDef is TMAbilityDef def && !TM_AutocastDefaults.IsManualOnly(def)).Distinct(), knowledge);
+                power.abilityDef is TMAbilityDef def && !TM_AutocastDefaults.IsManualOnly(def) &&
+                !TM_AutocastDefaults.IsFriendlyToggleAura(def)).Distinct(), knowledge);
 
         public static IEnumerable<MightPower> AIPowers(IEnumerable<MightPower> powers,
             TorannMagic.AbilityKnowledgeComp knowledge)
@@ -299,8 +301,8 @@ namespace TorannMagic.AutoCast
 
         public static bool HasPlayerToggle(TMAbilityDef def, TM_Autocast config)
         {
-            return def != null && !TM_AutocastDefaults.IsManualOnly(def) && config != null &&
-                config.type != AutocastType.Null && (config.drafted || config.undrafted);
+            return def != null && !TM_AutocastDefaults.IsManualOnly(def) && !TM_AutocastDefaults.IsFriendlyToggleAura(def) &&
+                config != null && config.type != AutocastType.Null && (config.drafted || config.undrafted);
         }
     }
 

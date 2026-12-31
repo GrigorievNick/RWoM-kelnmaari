@@ -134,12 +134,17 @@ namespace TorannMagic.TMDefs
         public static bool IsNonCombatForCooldown(TMAbilityDef def)
         {
             if (def == null || string.IsNullOrEmpty(def.defName)) return true;
+            if (IsFriendlyToggleAura(def)) return true;
             string baseName = BaseName(def.defName);
             if (MaintainedNoAutocast.Contains(baseName)) return true;
             if (StrategicNonCombatManual.Contains(baseName)) return true;
             if (UtilityNoAI.Contains(baseName) && !TacticalCombatMobility.Contains(baseName)) return true;
             return false;
         }
+
+        public static bool IsFriendlyToggleAura(TMAbilityDef def)
+            => def?.MainVerb?.verbClass != null
+                && typeof(Verb_ToggleFriendlyAura).IsAssignableFrom(def.MainVerb.verbClass);
 
         public static bool IsManualOnly(TMAbilityDef def)
         {
@@ -148,7 +153,7 @@ namespace TorannMagic.TMDefs
 
         public static bool NeverAutocast(TMAbilityDef def)
         {
-            return def != null && MaintainedNoAutocast.Contains(BaseName(def.defName));
+            return def != null && (MaintainedNoAutocast.Contains(BaseName(def.defName)) || IsFriendlyToggleAura(def));
         }
 
         // Maintained powers use recasting as an off switch, not an automatic
@@ -168,7 +173,8 @@ namespace TorannMagic.TMDefs
                 return null;
             }
             string baseName = BaseName(def.defName);
-            string key = baseName + (mightUser ? "|M" : "|G");
+            bool isFriendlyAura = IsFriendlyToggleAura(def);
+            string key = baseName + (mightUser ? "|M" : "|G") + (isFriendlyAura ? "|A" : "");
             TM_Autocast ac;
             if (cache.TryGetValue(key, out ac))
             {
@@ -324,7 +330,7 @@ namespace TorannMagic.TMDefs
                 includeSelf = false
             };
 
-            if (NoAutocast.Contains(baseName) || MaintainedNoAutocast.Contains(baseName))
+            if (NoAutocast.Contains(baseName) || MaintainedNoAutocast.Contains(baseName) || IsFriendlyToggleAura(def))
             {
                 // type Null: the autocast toggle is not offered and every
                 // autocast loop skips the power

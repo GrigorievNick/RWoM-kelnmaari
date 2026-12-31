@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <TM_ReadMonkRestorative>Restorative meditation — Classic healing meditation.</TM_ReadMonkRestorative>
-  <TM_ReadMonkCultivation>Focused cultivation — Gain 6/8/10 chi after 600 uninterrupted ticks, according to Palm Seal rank.</TM_ReadMonkCultivation>
+  <TM_ReadMonkRestorative>Restorative meditation — Classic healing meditation mode (purges ailments for chi; slow chi/rest/joy regen). Both paths grant Palm Seal.</TM_ReadMonkRestorative>
+  <TM_ReadMonkCultivation>Focused cultivation — Meditate mode gives 6/8/10 chi after 600 uninterrupted ticks (scales with Palm Seal rank; no healing). Both paths grant Palm Seal.</TM_ReadMonkCultivation>
   <TM_MonkFoundationTrial>Interrupt enemy preparations: {0}/8, or treat different wounds: {1}/20.</TM_MonkFoundationTrial>
   <TM_MonkAdeptTrial>Cultivate and provide medical aid within 24 hours: {0}/10 days.</TM_MonkAdeptTrial>
   <TM_MonkMasterTrial>Unarmed rescues: {0}/8 or days extinguishing home fires: {1}/10. Might level {2}/30.</TM_MonkMasterTrial>

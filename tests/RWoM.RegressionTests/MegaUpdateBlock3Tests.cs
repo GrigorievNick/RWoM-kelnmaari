@@ -283,7 +283,100 @@ internal static class MegaUpdateBlock3Tests
             TMAbilityBarOverlay.ClassifyBadge(pawn, friendlyAuraDef, null, null, null, null),
             "Verb_ToggleFriendlyAura classifies as SustainedActive when hediff active");
         pawn.health.hediffSet.hediffs.Remove(fHd);
+
+        // Regression for Kure Chef toggle auras (Saruman report):
+        // Even if a localized description still says "(Автоприменение: ...)" and an old save kept
+        // autocast=true with synthesized OnSelf/drafted+undrafted, Verb_ToggleFriendlyAura must
+        // NEVER be configured, repaired, or dispatched by autocast.
+        friendlyAuraDef.description = "Home Cooking\n\n(Автоприменение: пытается наложить заклинание на ближайших союзников, у которых нет баффа, если не призван.)";
+        Check.Equal(false, TorannMagic.TMDefs.TM_AutocastDefaults.CanConfigureAutocast(friendlyAuraDef),
+            "Verb_ToggleFriendlyAura cannot configure autocast");
+        Check.Equal(true, TorannMagic.TMDefs.TM_AutocastDefaults.NeverAutocast(friendlyAuraDef),
+            "Verb_ToggleFriendlyAura is NeverAutocast");
+        var staleCfg = new TorannMagic.TMDefs.TM_Autocast
+        {
+            type = TorannMagic.TMDefs.AutocastType.OnSelf,
+            mightUser = true,
+            drafted = true,
+            undrafted = true
+        };
+        Check.Equal(false, TorannMagic.AutoCast.AutocastPolicy.HasPlayerToggle(friendlyAuraDef, staleCfg),
+            "Verb_ToggleFriendlyAura never exposes a player autocast toggle");
+        var unrepaired = TorannMagic.TMDefs.TM_AutocastDefaults.RepairIfDescriptionPromisesAutocast(friendlyAuraDef, null, mightUser: true);
+        Check.Equal(true, unrepaired == null,
+            "RepairIfDescriptionPromisesAutocast must not synthesize autocast for Verb_ToggleFriendlyAura");
+        var stalePower = new MightPower(new List<AbilityUser.AbilityDef> { friendlyAuraDef })
+        {
+            learned = true,
+            autocast = true,
+            autocasting = staleCfg
+        };
+        var fakeMightData = new MightData();
+        fakeMightData.mightPowerCustom = new List<MightPower> { stalePower };
+        fakeMightData.customPowersInitialized = true;
+        GrimoireProgressionTests.Set(fakeMightData, "initializedCustomPowerDefCount", DefDatabase<TM_CustomPowerDef>.DefCount);
+        GrimoireProgressionTests.Set(fakeMightData, "allMightPowersList", new List<MightPower>());
+        GrimoireProgressionTests.Set(fakeMightData, "allMightPowersWithSkills", new List<MightPower>());
+        Check.Equal(0, TorannMagic.AutoCast.AutocastPolicy.MightPowers(fakeMightData).Count(p => ReferenceEquals(p, stalePower)),
+            "AutocastPolicy.MightPowers must exclude Verb_ToggleFriendlyAura even with stale saved flags");
+        SpellSanitizer.Sanitize(stalePower);
+        Check.Equal(false, stalePower.autocast, "SpellSanitizer clears stale autocast flag on Verb_ToggleFriendlyAura");
+        Check.Equal(TorannMagic.TMDefs.AutocastType.Null, stalePower.autocasting.type,
+            "SpellSanitizer resets autocasting type to Null on Verb_ToggleFriendlyAura");
+
+        // Verify Verb_ToggleFriendlyAura toggles ON -> OFF -> ON and sets rank severity cleanly
+        // without touching an unrelated aura.
+        var homeRank1 = (TMAbilityDef)RuntimeHelpers.GetUninitializedObject(typeof(TMAbilityDef));
+        homeRank1.defName = "TM_HomeCooking_I";
+        homeRank1.abilityHediff = friendlyAuraHdDef;
+        homeRank1.MainVerb = new AbilityUser.VerbProperties_Ability { verbClass = typeof(Verb_ToggleFriendlyAura) };
+        if (Current.Game == null) Current.Game = (Game)RuntimeHelpers.GetUninitializedObject(typeof(Game));
+        if (Find.TickManager == null) GrimoireProgressionTests.Set(Current.Game, "tickManager", new TickManager());
+        if (Find.UniqueIDsManager == null) GrimoireProgressionTests.Set(Current.Game, "uniqueIDsManager", new UniqueIDsManager());
+        friendlyAuraHdDef.maxSeverity = 4.0f;
+        var (auraPawn, _, _) = GrimoireProgressionTests.PawnWithComps(false, false);
+        auraPawn.def.race.body = new BodyDef { corePart = new BodyPartRecord { def = new BodyPartDef { defName = "ChefAuraBody" } } };
+        GrimoireProgressionTests.Set(auraPawn.def.race, "fleshType", new FleshTypeDef { defName = "ChefAuraFlesh", isOrganic = true });
+        var roastHdDef = new HediffDef { defName = "TM_HunterRoast_AuraHD", hediffClass = typeof(Hediff) };
+        var roastHd = (Hediff)RuntimeHelpers.GetUninitializedObject(typeof(Hediff));
+        roastHd.def = roastHdDef;
+        auraPawn.health.hediffSet.hediffs.Add(roastHd);
+
+        var pawnAbility = (AbilityUser.PawnAbility)RuntimeHelpers.GetUninitializedObject(typeof(AbilityUser.PawnAbility));
+        GrimoireProgressionTests.Set(pawnAbility, "powerDef", homeRank1);
+        var verb = new Verb_ToggleFriendlyAura { caster = auraPawn, Ability = pawnAbility };
+        var tryCastShot = typeof(Verb_ToggleFriendlyAura).GetMethod("TryCastShot", Flags)!;
+        var oldCaps = DefDatabase<PawnCapacityDef>.AllDefsListForReading.ToArray();
+        var stateChange = typeof(Pawn_HealthTracker).GetMethod("CheckForStateChange")!;
+        var hAsm = System.Reflection.Assembly.Load("0Harmony");
+        string hId = "rwom.test.chefaura." + Guid.NewGuid();
+        var hInst = Activator.CreateInstance(hAsm.GetType("HarmonyLib.Harmony")!, hId)!;
+        var hHook = Activator.CreateInstance(hAsm.GetType("HarmonyLib.HarmonyMethod")!,
+            typeof(MegaUpdateBlock3Tests).GetMethod(nameof(SkipCheckForStateChange), Flags)!)!;
+        try
+        {
+            hInst.GetType().GetMethod("Patch")!.Invoke(hInst, new object?[] { stateChange, hHook, null, null, null });
+            if (oldCaps.Length == 0)
+                DefDatabase<PawnCapacityDef>.Add(new PawnCapacityDef { defName = "ChefAuraCapacity" });
+            Check.Equal(true, (bool)tryCastShot.Invoke(verb, null)!, "first cast toggles aura ON");
+            var addedHome = auraPawn.health.hediffSet.GetFirstHediffOfDef(friendlyAuraHdDef);
+            Check.NotNull(addedHome, "TM_HomeCooking_AuraHD added");
+            Check.Equal(1.5f, addedHome.Severity, "rank _I sets severity 1.5");
+            Check.Equal(true, auraPawn.health.hediffSet.HasHediff(roastHdDef), "unrelated aura preserved");
+            Check.Equal(true, (bool)tryCastShot.Invoke(verb, null)!, "second cast toggles aura OFF");
+            Check.Equal(false, auraPawn.health.hediffSet.HasHediff(friendlyAuraHdDef), "TM_HomeCooking_AuraHD removed");
+            Check.Equal(true, auraPawn.health.hediffSet.HasHediff(roastHdDef), "unrelated aura still preserved");
+        }
+        finally
+        {
+            hInst.GetType().GetMethod("UnpatchAll")!.Invoke(hInst, new object[] { hId });
+            DefDatabase<PawnCapacityDef>.Clear();
+            foreach (var c in oldCaps) DefDatabase<PawnCapacityDef>.Add(c);
+            auraPawn.health.hediffSet.hediffs.Remove(roastHd);
+        }
     }
+
+    private static bool SkipCheckForStateChange() => false;
 
     private static void NativeAlertsEligibilityAndSafety(RuntimeFixture f)
     {

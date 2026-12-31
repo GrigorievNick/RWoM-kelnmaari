@@ -64,6 +64,7 @@ namespace TorannMagic.ClassProgression
                 might.Pawn.health.AddHediff(TorannMagicDefOf.TM_ChiHD);
             RefreshTraining(might.Pawn);
             Grant(might,TorannMagicDefOf.TM_Chi,false);
+            Grant(might,TorannMagicDefOf.TM_MindOverBody,false);
             Grant(might,TorannMagicDefOf.TM_Meditate,true);
             TM_ClassState.AddRuntimeAbility(might,DefDatabase<TMAbilityDef>.GetNamedSilentFail(SealName));
             if (path.Stage>=InitiationStage.Adept) Grant(might,TorannMagicDefOf.TM_TigerStrike,true);

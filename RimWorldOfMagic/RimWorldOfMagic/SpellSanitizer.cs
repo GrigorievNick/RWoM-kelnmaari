@@ -56,7 +56,17 @@ namespace TorannMagic
                 && (config.advancedConditionDefs == null || config.advancedConditionDefs.Count == 0))
                 power.autocasting = TMDefs.TM_AutocastDefaults.For(extinguish, false).CopyForOwner();
             if (power.abilityDef is TMAbilityDef magicAbil)
-                power.autocasting = TMDefs.TM_AutocastDefaults.RepairIfDescriptionPromisesAutocast(magicAbil, power.autocasting, mightUser: false);
+            {
+                if (TMDefs.TM_AutocastDefaults.IsFriendlyToggleAura(magicAbil))
+                {
+                    power.autocast = false;
+                    power.autocasting = TMDefs.TM_AutocastDefaults.For(magicAbil, false).CopyForOwner();
+                }
+                else
+                {
+                    power.autocasting = TMDefs.TM_AutocastDefaults.RepairIfDescriptionPromisesAutocast(magicAbil, power.autocasting, mightUser: false);
+                }
+            }
         }
 
         public static void Sanitize(MightPower power)
@@ -64,7 +74,17 @@ namespace TorannMagic
             if (power?.TMabilityDefs == null) return;
             CompactRanks(power.TMabilityDefs, ref power.level, ref power.maxLevel, ref power.learned, ref power.autocast);
             if (power.abilityDef is TMAbilityDef mightAbil)
-                power.autocasting = TMDefs.TM_AutocastDefaults.RepairIfDescriptionPromisesAutocast(mightAbil, power.autocasting, mightUser: true);
+            {
+                if (TMDefs.TM_AutocastDefaults.IsFriendlyToggleAura(mightAbil))
+                {
+                    power.autocast = false;
+                    power.autocasting = TMDefs.TM_AutocastDefaults.For(mightAbil, true).CopyForOwner();
+                }
+                else
+                {
+                    power.autocasting = TMDefs.TM_AutocastDefaults.RepairIfDescriptionPromisesAutocast(mightAbil, power.autocasting, mightUser: true);
+                }
+            }
         }
 
         private static void CompactRanks(List<AbilityUser.AbilityDef> defs, ref int level, ref int maxLevel,

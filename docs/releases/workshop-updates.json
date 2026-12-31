@@ -7,9 +7,14 @@
       "packageId": "Torann.ARimworldOfMagic",
       "workshopId": 3823345404,
       "name": "A RimWorld of Magic",
-      "version": "1.7.2.140",
+      "version": "1.7.2.141",
       "updatedDate": "2026-12-31",
       "changelog": [
+        {
+          "version": "1.7.2.141",
+          "date": "2026-12-31",
+          "note": "Okagrim Undead 1.7 support (OKU_Undead fleshType, OKX_Physiology gene, Raise Undead guard, Duskwood biome ambient necrotic shroud with WorldGrid null guard); CoreBridge RelicResolved hook; Kure Chef toggle aura & autocast hardening (carried-infant aura support, cache-key isolation for Verb_ToggleFriendlyAura in TM_AutocastDefaults). Fix Progression 2.0 Monk missing Mind Over Body card in Grimoire (mark learned on Restore) and clarify Monk meditation choice descriptions (9 languages)."
+        },
         {
           "version": "1.7.2.140",
           "date": "2026-12-31",
@@ -64,11 +69,6 @@
           "version": "1.7.2.130",
           "date": "2026-12-28",
           "note": "Extensible dynamic TMAetherImpurityDef channels (slots 4+) in ViscousAetherSolver, unified fluid filter dropdowns with defName persistence across pumps/outlets/crystallizers/reservoirs, strict PureManaOnly blocking for addon impurities, dynamic impurity % readouts in Automation Thresholds & Crucible sensors, and sparse save persistence for addon channels."
-        },
-        {
-          "version": "1.7.2.129",
-          "date": "2026-12-27",
-          "note": "Upgrade in-game Grimoire Wiki with a new Addons (14) tab (Installed/Not installed status, descriptions, formulas, and links), collapsible Formulas & FAQ sections on core mechanics entries (Aether Flow, Class Progression, Necromancy Control), and localized Web Wiki links (https://kelnmaari.github.io/RWoM-Wiki/) in Grimoire Wiki, Initiation controls, and Settings Hub; add full 9-language TM_WikiAddons.xml parity; stabilize Arcane Curse (faded 0.10) and Arcane Weakness floor (0.20) when Leyline Mana-Heart is installed to prevent surgery Consciousness oscillation and downed-alert spam."
         }
       ]
     },
@@ -77,9 +77,14 @@
       "packageId": "huginn.rwom.core",
       "workshopId": 3833946439,
       "name": "RWoM Core",
-      "version": "1.7.2.7",
-      "updatedDate": "2026-12-26",
+      "version": "1.7.2.8",
+      "updatedDate": "2026-12-31",
       "changelog": [
+        {
+          "version": "1.7.2.8",
+          "date": "2026-12-31",
+          "note": "Add RelicResolvedEvent, RelicResolved event, and RaiseRelicResolved helper to RWoMEvents bus for cross-addon relic deciphering and backlash reactions."
+        },
         {
           "version": "1.7.2.7",
           "date": "2026-12-26",
@@ -112,9 +117,14 @@
       "packageId": "huginn.rwom.integrations",
       "workshopId": 3833946677,
       "name": "RWoM Integrations",
-      "version": "1.7.2.54",
+      "version": "1.7.2.55",
       "updatedDate": "2026-12-31",
       "changelog": [
+        {
+          "version": "1.7.2.55",
+          "date": "2026-12-31",
+          "note": "Add optional Alpha Books (sarg.alphabooks) compatibility (TorannMagic.AlphaBooks.dll, library loot GenStep and defs) and Okagrim Undead 1.7 series compatibility (UndeadCoreCompat, UndeadXenotypesCompat, UndeadArmoryCompat incl. DuskKit)."
+        },
         {
           "version": "1.7.2.54",
           "date": "2026-12-31",
@@ -169,11 +179,6 @@
           "version": "1.7.2.44",
           "date": "2026-12-26",
           "note": "Add optional Micro Designations (avilmask.MicroDesignations) compatibility: mark TM_CreateSkeletonMR as ignored (prevents dead DesignationDefs/corpse comp pollution and DoBillsArcaneForge RecipeJobDef log spam), register ArcaneForge_ChunkToMagicyte by defName for DoBill, and enforce spirit, mana (>= 50), and skill checks in MicroDesignationsAdapter."
-        },
-        {
-          "version": "1.7.2.43",
-          "date": "2026-12-26",
-          "note": "Keep pure opposite-domain custom class traits when assigning under multiclass in ModernCC (TorannMagic.ModernCC.dll); add full 9-language parity for RoECompat."
         }
       ]
     },
@@ -183,8 +188,13 @@
       "workshopId": 3823397177,
       "name": "Kure's Rimworld of Magic Class Expansion Pack (1.7)",
       "version": "",
-      "updatedDate": "2026-12-14",
+      "updatedDate": "2026-12-31",
       "changelog": [
+        {
+          "version": "1.7",
+          "date": "2026-12-31",
+          "note": "Convert Chef Home Cooking, Hunter Roast, and Fresh Roasted Coffee (all ranks) to toggleable friendly buff auras (Verb_ToggleFriendlyAura) and update Russian descriptions to remove outdated autocast notes."
+        },
         {
           "version": "1.7",
           "date": "2026-12-14",

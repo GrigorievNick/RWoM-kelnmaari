@@ -297,6 +297,38 @@ internal static class MegaUpdateBlock2Tests
                 silenceEvent.RemoveEventHandler(null, dSilenceThrow);
                 silenceEvent.RemoveEventHandler(null, dSilenceOk);
             }
+
+            // RelicResolved event contract & exception isolation
+            var relicEvent = eventsType.GetEvent("RelicResolved")!;
+            int relicHits = 0;
+            int lastStage = -1;
+            bool lastBacklash = false;
+            var dRelicThrow = Wrap(relicEvent, OnSpellThrow);
+            var dRelicOk = Wrap(relicEvent, ev =>
+            {
+                relicHits++;
+                lastStage = (int)ev.GetType().GetProperty("Stage")!.GetValue(ev)!;
+                lastBacklash = (bool)ev.GetType().GetProperty("Backlashed")!.GetValue(ev)!;
+            });
+            relicEvent.AddEventHandler(null, dRelicThrow);
+            relicEvent.AddEventHandler(null, dRelicOk);
+            try
+            {
+                var dummyMap = (Map)RuntimeHelpers.GetUninitializedObject(typeof(Map));
+                var dummyDef = (ThingDef)RuntimeHelpers.GetUninitializedObject(typeof(ThingDef));
+                dummyDef.defName = "TestRelic";
+                eventsType.GetMethod("RaiseRelicResolved")!.Invoke(null,
+                    [dummyMap, new IntVec3(3, 0, 4), dummyDef, 3, true]);
+                RuntimeLog.Clear();
+                Check.Equal(1, relicHits, "healthy RelicResolved listener runs after throwing listener");
+                Check.Equal(3, lastStage, "RelicResolved reports Stage");
+                Check.Equal(true, lastBacklash, "RelicResolved reports Backlashed");
+            }
+            finally
+            {
+                relicEvent.RemoveEventHandler(null, dRelicThrow);
+                relicEvent.RemoveEventHandler(null, dRelicOk);
+            }
         }
         finally
         {

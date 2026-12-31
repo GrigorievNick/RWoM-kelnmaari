@@ -4,6 +4,7 @@ using System.Runtime.Loader;
 using System.Security.Cryptography;
 using System.Xml;
 using System.Xml.Linq;
+using RimWorld;
 using Verse;
 
 namespace RWoM.RegressionTests;
@@ -47,6 +48,8 @@ internal static class IntegrationPackageTests
         yield return new("IntegrationPackage.IsekaiSingleOwnership", IsekaiOwnership);
         yield return new("IntegrationPackage.IsekaiLevelingCompat", IsekaiLevelingCompat);
         yield return new("IntegrationPackage.MicroDesignationsCompat", MicroDesignationsCompat);
+        yield return new("IntegrationPackage.AlphaBooksCompat", AlphaBooksCompat);
+        yield return new("IntegrationPackage.OkagrimUndeadCompat", OkagrimUndeadCompat);
         if (!string.IsNullOrEmpty(Environment.GetEnvironmentVariable("RWOM_STAGED_RELEASE")))
             yield return new("IntegrationPackage.StagedNativeRoots", StagedRoots);
         if (!string.IsNullOrEmpty(Environment.GetEnvironmentVariable("RWOM_VGE_ADAPTER")))
@@ -164,6 +167,345 @@ internal static class IntegrationPackageTests
         Check.Equal(1, defs.SelectNodes("//bonuses/li[bonusType='RoM_MaxMana']")!.Count, "second run does not duplicate RoM_MaxMana");
         Check.Equal(1, defs.SelectNodes("//bonuses/li[bonusType='RoM_ManaRegen']")!.Count, "second run does not duplicate RoM_ManaRegen");
     }
+    static void AlphaBooksCompat(RuntimeFixture f)
+    {
+        var xml = new XmlDocument();
+        xml.Load(Path.Combine(Root(f), "LoadFolders.xml"));
+        var folders = new ModLoadFolders();
+        folders.LoadDataFromXmlCustom(xml.DocumentElement!);
+        var root = folders.FoldersForVersion("1.7").Single(x => x.folderName == Path.Combine("v1.7", "AlphaBooksCompat"));
+        Check.Equal(true, root.requiredAnyOfPackageIds?.Contains("sarg.alphabooks") == true, "AlphaBooksCompat gated by sarg.alphabooks");
+
+        string defPath = Path.Combine(Root(f), root.folderName, "Defs", "AlphaBooks_RWoM_Defs.xml");
+        Check.Equal(true, File.Exists(defPath), "AlphaBooks_RWoM_Defs.xml exists");
+        var defs = XDocument.Load(defPath);
+        var step = defs.Root!.Elements("GenStepDef").Single(x => x.Element("defName")?.Value == "TM_AlphaBooks_RuinedLibraryLoot");
+        Check.Equal("ABooks_RuinedLibrary", step.Element("linkWithSite")?.Value, "GenStepDef links to ABooks_RuinedLibrary");
+        Check.Equal("460", step.Element("order")?.Value, "GenStepDef runs after library structure gen (450)");
+        Check.Equal("TorannMagic.AlphaBooks.GenStep_RWoMLibraryLoot", step.Element("genStep")?.Attribute("Class")?.Value, "GenStepDef class matches");
+
+        string dllPath = Path.Combine(Root(f), root.folderName, "Assemblies", "TorannMagic.AlphaBooks.dll");
+        Check.Equal(true, File.Exists(dllPath), "TorannMagic.AlphaBooks.dll built");
+        var asm = Assembly.LoadFrom(dllPath);
+        var genType = asm.GetType("TorannMagic.AlphaBooks.GenStep_RWoMLibraryLoot", true)!;
+        var classify = genType.GetMethod("ClassifyPool", BindingFlags.Public | BindingFlags.Static)!;
+        var roll = genType.GetMethod("RollLootCounts", BindingFlags.Public | BindingFlags.Static)!;
+
+        var skillCat = (ThingCategoryDef)RuntimeHelpers.GetUninitializedObject(typeof(ThingCategoryDef));
+        skillCat.defName = "TM_SkillBooks";
+        var scrollCat = (ThingCategoryDef)RuntimeHelpers.GetUninitializedObject(typeof(ThingCategoryDef));
+        scrollCat.defName = "TM_Scrolls";
+        ThingDef MakeDef(string name, Type thingClass, ThingCategory cat, params ThingCategoryDef[] cats)
+        {
+            var d = (ThingDef)RuntimeHelpers.GetUninitializedObject(typeof(ThingDef));
+            d.defName = name;
+            d.thingClass = thingClass;
+            d.category = cat;
+            d.thingCategories = cats.ToList();
+            return d;
+        }
+
+        Check.Equal("Scroll", classify.Invoke(null, [MakeDef("SpellOf_Blink", typeof(ThingWithComps), ThingCategory.Item, scrollCat), skillCat, scrollCat])!.ToString(), "spell scroll classified");
+        Check.Equal("Scroll", classify.Invoke(null, [MakeDef("SkillOf_FirstAid", typeof(ThingWithComps), ThingCategory.Item, scrollCat), skillCat, scrollCat])!.ToString(), "skill scroll classified");
+        Check.Equal("Scroll", classify.Invoke(null, [MakeDef("TM_CastScroll_Fireball", typeof(ThingWithComps), ThingCategory.Item), skillCat, scrollCat])!.ToString(), "cast scroll classified");
+        Check.Equal("Scroll", classify.Invoke(null, [MakeDef("TM_ScrollOfWildSummoning", typeof(ThingWithComps), ThingCategory.Item, skillCat), skillCat, scrollCat])!.ToString(), "wild summoning scroll classified");
+        Check.Equal("TornClassBook", classify.Invoke(null, [MakeDef("Torn_BookOfInnerFire", typeof(ThingWithComps), ThingCategory.Item, skillCat), skillCat, scrollCat])!.ToString(), "torn class book classified");
+        Check.Equal("FullClassBook", classify.Invoke(null, [MakeDef("BookOfInnerFire", typeof(ThingWithComps), ThingCategory.Item, skillCat), skillCat, scrollCat])!.ToString(), "full class book classified");
+        Check.Equal("FullClassBook", classify.Invoke(null, [MakeDef("BookOfGladiator", typeof(ThingWithComps), ThingCategory.Item, skillCat), skillCat, scrollCat])!.ToString(), "combat form classified");
+        Check.Equal("RareTome", classify.Invoke(null, [MakeDef("TM_MasterTomeFire", typeof(ThingWithComps), ThingCategory.Item, skillCat), skillCat, scrollCat])!.ToString(), "master tome classified");
+        Check.Equal("RareTome", classify.Invoke(null, [MakeDef("TM_SelfWritingTome", typeof(ThingWithComps), ThingCategory.Item, skillCat), skillCat, scrollCat])!.ToString(), "self-writing tome classified");
+        Check.Equal("None", classify.Invoke(null, [MakeDef("BookOfQuestion", typeof(ThingWithComps), ThingCategory.Item, skillCat), skillCat, scrollCat])!.ToString(), "BookOfQuestion excluded");
+        Check.Equal("None", classify.Invoke(null, [MakeDef("BookOfSuperSoldier", typeof(ThingWithComps), ThingCategory.Item, skillCat), skillCat, scrollCat])!.ToString(), "spacer serum excluded");
+        Check.Equal("None", classify.Invoke(null, [MakeDef("TM_MasterTomeRift", typeof(Thing), ThingCategory.Ethereal, skillCat), skillCat, scrollCat])!.ToString(), "ethereal rift excluded");
+        Check.Equal("None", classify.Invoke(null, [MakeDef("TM_Grimoire", typeof(Book), ThingCategory.Item, skillCat), skillCat, scrollCat])!.ToString(), "Verse.Book excluded from scatter (already in Alpha Books bookcases)");
+
+        var zero = roll.Invoke(null, [0f])!;
+        Check.Equal("(0, 0, 0)", zero.ToString(), "multiplier 0 spawns no extra books");
+    }
+
+    static void OkagrimUndeadCompat(RuntimeFixture f)
+    {
+        var xml = new XmlDocument();
+        xml.Load(Path.Combine(Root(f), "LoadFolders.xml"));
+        var folders = new ModLoadFolders();
+        folders.LoadDataFromXmlCustom(xml.DocumentElement!);
+        var v17 = folders.FoldersForVersion("1.7");
+
+        void CheckGate(string folderName, string packageId)
+        {
+            var entry = v17.Single(x => x.folderName == Path.Combine("v1.7", folderName));
+            Check.Equal(true, entry.requiredAnyOfPackageIds?.Contains(packageId) == true, $"{folderName} gated by {packageId}");
+        }
+        CheckGate("UndeadCoreCompat", "okagrim.undead.1.7");
+        CheckGate("UndeadXenotypesCompat", "okagrim.undeadxenotypes.1.7");
+        CheckGate("UndeadArmoryCompat", "Okagrim.UndeadLegendaryArmory.1.7");
+
+        void ApplyTwice(string patchRelPath, XmlDocument doc, Action<XmlDocument> verify)
+        {
+            string full = Path.Combine(Root(f), "v1.7", patchRelPath);
+            Check.Equal(true, File.Exists(full), "patch exists: " + patchRelPath);
+            var patch = new XmlDocument();
+            patch.Load(full);
+            var ops = patch.SelectNodes("/Patch/Operation")!;
+            Check.Equal(true, ops.Count > 0, "patch has operations: " + patchRelPath);
+            for (int pass = 0; pass < 2; pass++)
+            {
+                foreach (XmlNode op in ops)
+                    Check.Equal(true, DirectXmlToObject.ObjectFromXml<PatchOperation>(op, false).Apply(doc), $"{patchRelPath} pass {pass + 1}");
+                verify(doc);
+            }
+        }
+
+        // 1. Undead Core XML idempotency (synthetic)
+        var coreSynth = new XmlDocument();
+        coreSynth.LoadXml("<Defs>" +
+            "<ThingDef><defName>OKU_DarkMetal</defName><statBases/></ThingDef>" +
+            "<ThingDef><defName>OKU_AncientCloth</defName><statBases/></ThingDef>" +
+            "<ThingDef><defName>OKU_Bones</defName><statBases/></ThingDef>" +
+            "<ThingDef><defName>OKU_RotHide</defName><statBases/></ThingDef>" +
+            "<ThingDef><defName>OKD_Weave</defName><statBases/></ThingDef>" +
+            "<ThingDef><defName>OKD_SpiderHide</defName><statBases/></ThingDef>" +
+            "<ThingDef><defName>OKU_NecroStaff</defName><statBases/></ThingDef>" +
+            "</Defs>");
+        ApplyTwice("UndeadCoreCompat/Patches/UndeadCore_RWoM_Patches.xml", coreSynth, d =>
+        {
+            foreach (var mat in new[] { "OKU_DarkMetal", "OKU_AncientCloth", "OKU_Bones", "OKU_RotHide", "OKD_Weave", "OKD_SpiderHide" })
+            {
+                Check.Equal(1, d.SelectNodes($"//ThingDef[defName='{mat}']/statBases/TM_StuffPower_ArcaneResistance")!.Count, mat + " arcane res once");
+                Check.Equal(1, d.SelectNodes($"//ThingDef[defName='{mat}']/statBases/StuffPower_Armor_Harmony")!.Count, mat + " harmony armor once");
+            }
+            Check.Equal(1, d.SelectNodes("//ThingDef[defName='OKU_NecroStaff']/equippedStatOffsets/TM_ArcaneResistance")!.Count, "OKU_NecroStaff arcane res once");
+        });
+
+        // 2. Undead Xenotypes XML idempotency (synthetic)
+        var xenoSynth = new XmlDocument();
+        xenoSynth.LoadXml("<Defs>" +
+            "<GeneDef><defName>OKX_Lich</defName></GeneDef>" +
+            "<GeneDef><defName>OKX_DeathKnight</defName><statOffsets/></GeneDef>" +
+            "</Defs>");
+        ApplyTwice("UndeadXenotypesCompat/Patches/UndeadXenotypes_RWoM_Patches.xml", xenoSynth, d =>
+        {
+            Check.Equal(1, d.SelectNodes("//GeneDef[defName='OKX_Lich']/statOffsets/TM_ArcaneResistance")!.Count, "OKX_Lich arcane res once");
+            Check.Equal(1, d.SelectNodes("//GeneDef[defName='OKX_DeathKnight']/statOffsets/TM_ArcaneResistance")!.Count, "OKX_DeathKnight arcane res once");
+        });
+
+        // 3. Undead Armory XML idempotency (synthetic, including DuskKit)
+        var armorySynth = new XmlDocument();
+        armorySynth.LoadXml("<Defs>" +
+            "<ThingDef><defName>Okagrim_AinzArmor</defName><statBases/><equippedStatOffsets/></ThingDef>" +
+            "<ThingDef><defName>Okagrim_AinzHelmet</defName><statBases/><equippedStatOffsets/></ThingDef>" +
+            "<ThingDef><defName>Okagrim_AinzScepter</defName><statBases/></ThingDef>" +
+            "<ThingDef><defName>Okagrim_LKArmor</defName><statBases/><equippedStatOffsets/></ThingDef>" +
+            "<ThingDef><defName>Okagrim_LKHelm</defName><statBases/><equippedStatOffsets/></ThingDef>" +
+            "<ThingDef><defName>Okagrim_LKSword</defName><statBases/></ThingDef>" +
+            "<ThingDef><defName>OKA_DKArmor</defName><statBases/><equippedStatOffsets/></ThingDef>" +
+            "<ThingDef><defName>OKA_DKHelm</defName><statBases/><equippedStatOffsets/></ThingDef>" +
+            "<ThingDef><defName>OKA_DKShield</defName><statBases/><equippedStatOffsets/></ThingDef>" +
+            "<ThingDef><defName>OKA_DKSword</defName><statBases/></ThingDef>" +
+            "</Defs>");
+        ApplyTwice("UndeadArmoryCompat/Patches/UndeadArmory_RWoM_Patches.xml", armorySynth, d =>
+        {
+            foreach (var item in new[] { "Okagrim_AinzArmor", "Okagrim_AinzHelmet", "Okagrim_LKArmor", "Okagrim_LKHelm", "OKA_DKArmor", "OKA_DKHelm", "OKA_DKShield" })
+                Check.Equal(1, d.SelectNodes($"//ThingDef[defName='{item}']/statBases/ArmorRating_Alignment")!.Count, item + " alignment armor once");
+            foreach (var item in new[] { "Okagrim_AinzArmor", "Okagrim_AinzHelmet", "Okagrim_AinzScepter", "Okagrim_LKArmor", "Okagrim_LKHelm", "Okagrim_LKSword", "OKA_DKArmor", "OKA_DKHelm", "OKA_DKShield", "OKA_DKSword" })
+                Check.Equal(1, d.SelectNodes($"//ThingDef[defName='{item}']/equippedStatOffsets/TM_ArcaneResistance")!.Count, item + " arcane res once");
+            foreach (var item in new[] { "Okagrim_AinzArmor", "Okagrim_AinzHelmet", "Okagrim_AinzScepter" })
+                Check.Equal(1, d.SelectNodes($"//ThingDef[defName='{item}']/comps/li[@Class='TorannMagic.Enchantment.CompProperties_EnchantedItem']")!.Count, item + " enchantment comp once");
+        });
+
+        // 4. Optional check against real Workshop XML files when installed locally
+        const string ws = "C:/Program Files (x86)/Steam/steamapps/workshop/content/294100";
+        static XmlDocument MergeDefs(params string[] paths)
+        {
+            var merged = new XmlDocument();
+            merged.LoadXml("<Defs/>");
+            foreach (var p in paths)
+            {
+                var doc = new XmlDocument();
+                doc.Load(p);
+                foreach (XmlNode child in doc.DocumentElement!.ChildNodes)
+                    merged.DocumentElement!.AppendChild(merged.ImportNode(child, true));
+            }
+            return merged;
+        }
+        string[] coreFiles = [Path.Combine(ws, "3863440340/Defs/Materials.xml"), Path.Combine(ws, "3863440340/Defs/Shared.xml")];
+        if (coreFiles.All(File.Exists))
+        {
+            ApplyTwice("UndeadCoreCompat/Patches/UndeadCore_RWoM_Patches.xml", MergeDefs(coreFiles), d =>
+            {
+                Check.Equal(1, d.SelectNodes("//ThingDef[defName='OKU_DarkMetal']/statBases/TM_StuffPower_ArcaneResistance")!.Count, "real OKU_DarkMetal");
+                Check.Equal(1, d.SelectNodes("//ThingDef[defName='OKU_NecroStaff']/equippedStatOffsets/TM_ArcaneResistance")!.Count, "real OKU_NecroStaff");
+            });
+        }
+        string xenoFile = Path.Combine(ws, "3863440787/1.7/Defs/GeneDefs/Genes.xml");
+        if (File.Exists(xenoFile))
+        {
+            ApplyTwice("UndeadXenotypesCompat/Patches/UndeadXenotypes_RWoM_Patches.xml", MergeDefs(xenoFile), d =>
+            {
+                Check.Equal(1, d.SelectNodes("//GeneDef[defName='OKX_Lich']/statOffsets/TM_ArcaneResistance")!.Count, "real OKX_Lich");
+                Check.Equal(1, d.SelectNodes("//GeneDef[defName='OKX_DeathKnight']/statOffsets/TM_ArcaneResistance")!.Count, "real OKX_DeathKnight");
+            });
+        }
+        string[] armoryFiles = [Path.Combine(ws, "3863440607/Defs/Equipment.xml"), Path.Combine(ws, "3863440607/DuskKit/Defs/DeathKnight.xml")];
+        if (armoryFiles.All(File.Exists))
+        {
+            ApplyTwice("UndeadArmoryCompat/Patches/UndeadArmory_RWoM_Patches.xml", MergeDefs(armoryFiles), d =>
+            {
+                Check.Equal(1, d.SelectNodes("//ThingDef[defName='Okagrim_AinzScepter']/comps/li[@Class='TorannMagic.Enchantment.CompProperties_EnchantedItem']")!.Count, "real AinzScepter comp");
+                Check.Equal(1, d.SelectNodes("//ThingDef[defName='Okagrim_LKArmor']/statBases/ArmorRating_Alignment")!.Count, "real LKArmor");
+                Check.Equal(1, d.SelectNodes("//ThingDef[defName='OKA_DKSword']/equippedStatOffsets/TM_ArcaneResistance")!.Count, "real OKA_DKSword");
+            });
+        }
+
+        // 5. Duskwood biome helper
+        Check.Equal(true, TorannMagic.AetherFlow.MapComponent_AetherFlow.IsDuskwoodBiome(new BiomeDef { defName = "Duskwood" }), "Duskwood biome detected");
+        Check.Equal(false, TorannMagic.AetherFlow.MapComponent_AetherFlow.IsDuskwoodBiome(new BiomeDef { defName = "TemperateForest" }), "TemperateForest not Duskwood");
+        Check.Equal(false, TorannMagic.AetherFlow.MapComponent_AetherFlow.IsDuskwoodBiome(null), "null biome not Duskwood");
+
+        // 6. C# IsUndead, ignoreLichForm & SpiritHostedRaiseUndead.CanRaiseCorpse
+        const BindingFlags sf = BindingFlags.Static | BindingFlags.NonPublic;
+        var oldGame = Current.Game;
+        var tempGame = (Game)RuntimeHelpers.GetUninitializedObject(typeof(Game));
+        typeof(Game).GetField("uniqueIDsManager", BindingFlags.Instance | BindingFlags.NonPublic | BindingFlags.Public)!.SetValue(tempGame, new UniqueIDsManager());
+        typeof(Game).GetField("tickManager", BindingFlags.Instance | BindingFlags.NonPublic | BindingFlags.Public)!.SetValue(tempGame, new TickManager());
+        var biotechField = typeof(ModsConfig).GetField("biotechActive", sf)!;
+        bool oldBiotech = (bool)biotechField.GetValue(null)!;
+        var biotechInstalledField = typeof(ModLister).GetField("biotechInstalled", sf)!;
+        bool oldBiotechInstalled = (bool)biotechInstalledField.GetValue(null)!;
+        var fleshListField = typeof(DefDatabase<FleshTypeDef>).GetField("defsList", sf)!;
+        var fleshMapField = typeof(DefDatabase<FleshTypeDef>).GetField("defsByName", sf)!;
+        var geneListField = typeof(DefDatabase<GeneDef>).GetField("defsList", sf)!;
+        var geneMapField = typeof(DefDatabase<GeneDef>).GetField("defsByName", sf)!;
+        var capListField = typeof(DefDatabase<PawnCapacityDef>).GetField("defsList", sf)!;
+        var capMapField = typeof(DefDatabase<PawnCapacityDef>).GetField("defsByName", sf)!;
+        var oldFleshList = ((List<FleshTypeDef>)fleshListField.GetValue(null)!).ToList();
+        var oldFleshMap = new Dictionary<string, FleshTypeDef>((Dictionary<string, FleshTypeDef>)fleshMapField.GetValue(null)!);
+        var oldGeneList = ((List<GeneDef>)geneListField.GetValue(null)!).ToList();
+        var oldGeneMap = new Dictionary<string, GeneDef>((Dictionary<string, GeneDef>)geneMapField.GetValue(null)!);
+        var oldCapList = ((List<PawnCapacityDef>)capListField.GetValue(null)!).ToList();
+        var oldCapMap = new Dictionary<string, PawnCapacityDef>((Dictionary<string, PawnCapacityDef>)capMapField.GetValue(null)!);
+        var isUndeadIgnore = typeof(TorannMagic.TM_Calc).GetMethod("IsUndead", sf, null, [typeof(Pawn), typeof(bool)], null)!;
+        var canRaise = typeof(TorannMagic.TM_Calc).Assembly.GetType("TorannMagic.Projectile_RaiseUndead", true)!.GetMethod("CanRaiseCorpse", sf)!;
+
+        static void ResetCalcCaches()
+        {
+            typeof(TorannMagic.TM_Calc).GetField("okagrimFleshDefCount", sf)!.SetValue(null, -1);
+            typeof(TorannMagic.TM_Calc).GetField("okagrimGeneDefCount", sf)!.SetValue(null, -1);
+        }
+
+        Pawn MakePawn(FleshTypeDef flesh, params GeneDef[] genes)
+        {
+            var p = (Pawn)RuntimeHelpers.GetUninitializedObject(typeof(Pawn));
+            p.stackCount = 1;
+            p.def = (ThingDef)RuntimeHelpers.GetUninitializedObject(typeof(ThingDef));
+            p.def.defName = "Human";
+            p.def.stackLimit = 1;
+            p.def.race = new RaceProperties
+            {
+                body = new BodyDef { corePart = new BodyPartRecord { def = new BodyPartDef { defName = "OkagrimTestBody" } } }
+            };
+            typeof(RaceProperties).GetField("fleshType", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(p.def.race, flesh);
+            p.health = new Pawn_HealthTracker(p);
+            p.genes = new Pawn_GeneTracker(p);
+            p.genes.SetXenotypeDirect(new XenotypeDef { defName = "Baseliner" });
+            foreach (var g in genes)
+                Check.NotNull(p.genes.AddGene(g, true), "AddGene succeeded for " + g.defName);
+            return p;
+        }
+
+        Corpse MakeDeadCorpse(Pawn inner)
+        {
+            inner.health.SetDead();
+            var c = (Corpse)RuntimeHelpers.GetUninitializedObject(typeof(Corpse));
+            var owner = new ThingOwner<Pawn>(c, oneStackOnly: true);
+            Check.Equal(true, owner.TryAdd(inner, false), "corpse container accepted pawn");
+            typeof(Corpse).GetField("innerContainer", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(c, owner);
+            Check.Equal(true, c.InnerPawn == inner, "InnerPawn resolves");
+            Check.Equal(true, inner.Dead, "inner pawn is Dead");
+            Check.Equal(false, inner.Discarded, "inner pawn not Discarded");
+            Check.Equal(true, inner.RaceProps.IsFlesh, "inner pawn IsFlesh");
+            return c;
+        }
+
+        try
+        {
+            Current.Game = tempGame;
+            biotechField.SetValue(null, true);
+            biotechInstalledField.SetValue(null, true);
+            if (DefDatabase<PawnCapacityDef>.DefCount == 0)
+                DefDatabase<PawnCapacityDef>.Add(new PawnCapacityDef { defName = "OkagrimTestCapacity" });
+            ResetCalcCaches();
+            var okuFlesh = new FleshTypeDef { defName = "OKU_Undead", isOrganic = false };
+            var normalFlesh = new FleshTypeDef { defName = "Normal", isOrganic = true };
+            if (DefDatabase<FleshTypeDef>.GetNamedSilentFail("OKU_Undead") == null)
+                DefDatabase<FleshTypeDef>.Add(okuFlesh);
+            else
+                okuFlesh = DefDatabase<FleshTypeDef>.GetNamed("OKU_Undead");
+
+            GeneDef EnsureGene(string name)
+            {
+                var g = DefDatabase<GeneDef>.GetNamedSilentFail(name);
+                if (g == null) { g = new GeneDef { defName = name, geneClass = typeof(Gene) }; DefDatabase<GeneDef>.Add(g); }
+                return g;
+            }
+            var gPhys = EnsureGene("OKX_Physiology");
+            var gLich = EnsureGene("OKX_Lich");
+            var gDK = EnsureGene("OKX_DeathKnight");
+            var gZombie = EnsureGene("OKX_Zombie");
+            var gArcher = EnsureGene("OKX_Archer");
+            var gServant = EnsureGene("OKX_Servant");
+
+            var okuPawn = MakePawn(okuFlesh);
+            Check.Equal(true, TorannMagic.TM_Calc.IsUndead(okuPawn), "OKU_Undead flesh is undead");
+            Check.Equal(true, (bool)isUndeadIgnore.Invoke(null, [okuPawn, true])!, "OKU_Undead remains undead with ignoreLichForm");
+
+            var lichPawn = MakePawn(normalFlesh, gPhys, gLich);
+            Check.Equal(true, TorannMagic.TM_Calc.IsUndead(lichPawn), "OKX_Lich is undead");
+            Check.Equal(false, (bool)isUndeadIgnore.Invoke(null, [lichPawn, true])!, "pure OKX_Lich ignored when ignoreLichForm=true");
+
+            var lichXenotypePawn = MakePawn(normalFlesh, gPhys);
+            lichXenotypePawn.genes.SetXenotypeDirect(new XenotypeDef { defName = "OKX_Lich" });
+            Check.Equal(false, (bool)isUndeadIgnore.Invoke(null, [lichXenotypePawn, true])!, "OKX_Lich xenotype ignored when ignoreLichForm=true");
+
+            foreach (var g in new[] { gDK, gZombie, gArcher, gServant })
+            {
+                var minion = MakePawn(normalFlesh, gPhys, g);
+                Check.Equal(true, (bool)isUndeadIgnore.Invoke(null, [minion, true])!, $"{g.defName} remains undead with ignoreLichForm");
+            }
+            var lichDk = MakePawn(normalFlesh, gPhys, gLich, gDK);
+            Check.Equal(true, (bool)isUndeadIgnore.Invoke(null, [lichDk, true])!, "OKX_Lich + OKX_DeathKnight remains undead with ignoreLichForm");
+
+            var normalPawn = MakePawn(normalFlesh);
+            Check.Equal(false, TorannMagic.TM_Calc.IsUndead(normalPawn), "normal pawn is not undead");
+            Check.Equal(true, (bool)canRaise.Invoke(null, [MakeDeadCorpse(normalPawn)])!, "normal flesh corpse can be raised");
+            var xenoCorpsePawn = MakePawn(normalFlesh, gPhys, gZombie);
+            Check.Equal(false, (bool)canRaise.Invoke(null, [MakeDeadCorpse(xenoCorpsePawn)])!, "OKX_Physiology corpse rejected by RaiseUndead");
+
+            biotechField.SetValue(null, false);
+            Check.Equal(false, TorannMagic.TM_Calc.IsUndead(lichPawn), "OKX gene ignored when Biotech inactive");
+            Check.Equal(true, TorannMagic.TM_Calc.IsUndead(okuPawn), "OKU_Undead flesh works without Biotech");
+        }
+        finally
+        {
+            Current.Game = oldGame;
+            biotechField.SetValue(null, oldBiotech);
+            biotechInstalledField.SetValue(null, oldBiotechInstalled);
+            var curFleshList = (List<FleshTypeDef>)fleshListField.GetValue(null)!;
+            curFleshList.Clear(); curFleshList.AddRange(oldFleshList);
+            var curFleshMap = (Dictionary<string, FleshTypeDef>)fleshMapField.GetValue(null)!;
+            curFleshMap.Clear(); foreach (var kv in oldFleshMap) curFleshMap[kv.Key] = kv.Value;
+            var curGeneList = (List<GeneDef>)geneListField.GetValue(null)!;
+            curGeneList.Clear(); curGeneList.AddRange(oldGeneList);
+            var curGeneMap = (Dictionary<string, GeneDef>)geneMapField.GetValue(null)!;
+            curGeneMap.Clear(); foreach (var kv in oldGeneMap) curGeneMap[kv.Key] = kv.Value;
+            var curCapList = (List<PawnCapacityDef>)capListField.GetValue(null)!;
+            curCapList.Clear(); curCapList.AddRange(oldCapList);
+            var curCapMap = (Dictionary<string, PawnCapacityDef>)capMapField.GetValue(null)!;
+            curCapMap.Clear(); foreach (var kv in oldCapMap) curCapMap[kv.Key] = kv.Value;
+            ResetCalcCaches();
+        }
+    }
+
     static void MicroDesignationsCompat(RuntimeFixture f)
     {
         var xml = new XmlDocument();
@@ -279,7 +621,7 @@ internal static class IntegrationPackageTests
         var ownFiles = ModContentPack.GetAllFilesForMod(null, "Patches/", null, Roots(Root(f))).Values.ToArray();
         Check.Equal(true, parentFiles.Length > 0, "native loader actually reads main patch content");
         var withoutRoyalty = ModContentPack.GetAllFilesForMod(null, "Patches/", null, Roots(Root(f), includeRoyalty: false));
-        Check.Equal(34, withoutRoyalty.Count, "existing integrations without Royalty");
+        Check.Equal(37, withoutRoyalty.Count, "existing integrations without Royalty");
         var titlePatch = ownFiles.Single(file => file.Name == "FactionTitles.xml");
         Check.Equal("RoyaltyCompat", titlePatch.Directory?.Parent?.Name, "faction titles belong to the optional DLC root");
         Check.Equal(true, withoutRoyalty.Values.All(file => file.Name != titlePatch.Name), "faction title patch absent without its DLC root");
@@ -307,7 +649,7 @@ internal static class IntegrationPackageTests
         Check.Equal("1.7", string.Join(",", about.Element("supportedVersions")!.Elements().Select(x => x.Value)), "no accidental v1.6 migration");
         Check.Equal("huginn.rwom.core,Torann.ARimworldOfMagic", string.Join(",", about.Element("modDependencies")!.Elements().Select(x => x.Element("packageId")!.Value)), "Core contract and Content required; vendor mods stay optional");
         var folders = XDocument.Load(Path.Combine(Root(f), "LoadFolders.xml"));
-        Check.Equal("v1.7,v1.7/RoyaltyCompat,v1.7/VGECompat,v1.7/SOS2Compat,v1.7/MultiplayerCompat,v1.7/IsekaiCompat,v1.7/IsekaiLevelingCompat,v1.7/AbilityAICompat,v1.7/CECompat,v1.7/ModernCCCompat,v1.7/CombatExtendedCompat,v1.7/KindredCompat,v1.7/DiscordPresenceCompat,v1.7/NeedBarsCompat,v1.7/NeedBarsAnimatedCompat,v1.7/JewelryCompat,v1.7/AchievementsCompat,v1.7/UIRethemedCoreCompat,v1.7/UIRethemedResearchCompat,v1.7/UIRethemedColonistCardCompat,v1.7/RimHUDCompat,v1.7/RoECompat,v1.7/VanillaMeleeModesCompat,v1.7/MedievalOverhaulCompat,v1.7/RimFantasyHouseDoyleCompat,v1.7/EpochsGolemsCompat,v1.7/MicroDesignationsCompat,v1.7/ComplexJobsCompat,v1.7/ImmersiveFarmingCompat,v1.7/AscensionCompat,v1.7/ResearchOrganizedCompat,v1.7/WorldDivineCompat", string.Join(",", folders.Root!.Element("v1.7")!.Elements().Select(x => x.Value)), "explicit adapter content roots");
+        Check.Equal("v1.7,v1.7/RoyaltyCompat,v1.7/VGECompat,v1.7/SOS2Compat,v1.7/MultiplayerCompat,v1.7/IsekaiCompat,v1.7/IsekaiLevelingCompat,v1.7/AbilityAICompat,v1.7/CECompat,v1.7/ModernCCCompat,v1.7/CombatExtendedCompat,v1.7/KindredCompat,v1.7/DiscordPresenceCompat,v1.7/NeedBarsCompat,v1.7/NeedBarsAnimatedCompat,v1.7/JewelryCompat,v1.7/AchievementsCompat,v1.7/UIRethemedCoreCompat,v1.7/UIRethemedResearchCompat,v1.7/UIRethemedColonistCardCompat,v1.7/RimHUDCompat,v1.7/RoECompat,v1.7/VanillaMeleeModesCompat,v1.7/MedievalOverhaulCompat,v1.7/RimFantasyHouseDoyleCompat,v1.7/EpochsGolemsCompat,v1.7/MicroDesignationsCompat,v1.7/ComplexJobsCompat,v1.7/ImmersiveFarmingCompat,v1.7/AscensionCompat,v1.7/ResearchOrganizedCompat,v1.7/WorldDivineCompat,v1.7/AlphaBooksCompat,v1.7/UndeadCoreCompat,v1.7/UndeadXenotypesCompat,v1.7/UndeadArmoryCompat", string.Join(",", folders.Root!.Element("v1.7")!.Elements().Select(x => x.Value)), "explicit adapter content roots");
         var sos2 = folders.Root!.Element("v1.7")!.Elements().Single(x => x.Value == "v1.7/SOS2Compat");
         Check.Equal("kentington.saveourship2", sos2.Attribute("IfModActive")?.Value, "SOS2 adapter loads only when Save Our Ship 2 is active");
         var royalty = folders.Root.Element("v1.7")!.Elements().Single(x => x.Value == "v1.7/RoyaltyCompat");

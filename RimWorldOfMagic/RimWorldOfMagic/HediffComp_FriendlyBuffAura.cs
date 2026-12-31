@@ -60,47 +60,65 @@ namespace TorannMagic
             var pawns = emitter.Map.mapPawns.SpawnedPawnsInFaction(emitter.Faction);
             if (pawns == null) return;
 
-            int rank = Mathf.Clamp(Mathf.FloorToInt(parent.Severity - 0.5f), 0, 3);
+            int rank = Mathf.Clamp(Mathf.RoundToInt(parent.Severity - 0.5f), 0, 3);
             float applySeverity = Props.baseSeverity + rank * Props.severityPerRank;
+
+            // Include a carried pawn (e.g., an infant being fed or carried by the caster).
+            if (emitter.carryTracker?.CarriedThing is Pawn carried
+                && carried.Faction == emitter.Faction
+                && TryApplyToPawn(emitter, carried, applySeverity, now, interval))
+            {
+                return;
+            }
 
             for (int i = 0; i < pawns.Count; i++)
             {
                 Pawn target = pawns[i];
-                if (target == null || target.Dead || target.Destroyed || target.health?.hediffSet == null) continue;
-                if (Props.skipAnimals && target.RaceProps?.Animal == true) continue;
-                if (Props.skipUndead && TM_Calc.IsUndead(target)) continue;
-                if (target.health.hediffSet.HasHediff(Props.hediffDef, mustBeVisible: false)) continue;
+                if (target == null) continue;
                 if ((target.Position - emitter.Position).LengthHorizontalSquared > radiusSq) continue;
-
-                Hediff existing = target.health.hediffSet.GetFirstHediffOfDef(Props.hediffDef);
-                if (existing == null)
-                {
-                    Hediff added = HediffMaker.MakeHediff(Props.hediffDef, target);
-                    added.Severity = applySeverity;
-                    target.health.AddHediff(added);
-                }
-                if (Props.secondaryHediffDef != null && Props.secondarySeverity > 0f)
-                {
-                    HealthUtility.AdjustSeverity(target, Props.secondaryHediffDef, Props.secondarySeverity);
-                }
-                FleckMaker.ThrowMicroSparks(target.DrawPos, target.Map);
-
-                if (Props.grantXp > 0)
-                {
-                    var might = emitter.GetCompAbilityUserMight();
-                    if (might != null && might.IsMightUser)
-                        might.MightUserXP += Props.grantXp;
-                    else
-                    {
-                        var magic = emitter.GetCompAbilityUserMagic();
-                        if (magic != null && magic.IsMagicUser)
-                            magic.MagicUserXP += Props.grantXp;
-                    }
-                }
-
-                nextApplyTick = now + Mathf.Max(interval, Props.cooldownPerApplyTicks);
-                break;
+                if (TryApplyToPawn(emitter, target, applySeverity, now, interval))
+                    break;
             }
+        }
+
+        private bool TryApplyToPawn(Pawn emitter, Pawn target, float applySeverity, int now, int interval)
+        {
+            if (target == null || target.Dead || target.Destroyed || target.health?.hediffSet == null) return false;
+            if (Props.skipAnimals && target.RaceProps?.Animal == true) return false;
+            if (Props.skipUndead && TM_Calc.IsUndead(target)) return false;
+            if (target.health.hediffSet.HasHediff(Props.hediffDef, mustBeVisible: false)) return false;
+
+            Hediff added = HediffMaker.MakeHediff(Props.hediffDef, target);
+            added.Severity = applySeverity;
+            target.health.AddHediff(added);
+
+            if (Props.secondaryHediffDef != null && Props.secondarySeverity > 0f)
+            {
+                HealthUtility.AdjustSeverity(target, Props.secondaryHediffDef, Props.secondarySeverity);
+            }
+
+            Map fxMap = target.Map ?? emitter.Map;
+            if (fxMap != null)
+            {
+                Vector3 fxPos = target.Spawned ? target.DrawPos : emitter.DrawPos;
+                FleckMaker.ThrowMicroSparks(fxPos, fxMap);
+            }
+
+            if (Props.grantXp > 0)
+            {
+                var might = emitter.GetCompAbilityUserMight();
+                if (might != null && might.IsMightUser)
+                    might.MightUserXP += Props.grantXp;
+                else
+                {
+                    var magic = emitter.GetCompAbilityUserMagic();
+                    if (magic != null && magic.IsMagicUser)
+                        magic.MagicUserXP += Props.grantXp;
+                }
+            }
+
+            nextApplyTick = now + Mathf.Max(interval, Props.cooldownPerApplyTicks);
+            return true;
         }
     }
 
@@ -117,6 +135,8 @@ namespace TorannMagic
             if (caster?.health?.hediffSet == null || def?.abilityHediff == null)
                 return false;
 
+            ClearLegacyAutocastFlag(caster, def);
+
             Hediff existing = caster.health.hediffSet.GetFirstHediffOfDef(def.abilityHediff);
             if (existing != null)
             {
@@ -128,8 +148,36 @@ namespace TorannMagic
             Hediff aura = HediffMaker.MakeHediff(def.abilityHediff, caster);
             aura.Severity = 0.5f + rank;
             caster.health.AddHediff(aura);
-            FleckMaker.ThrowMicroSparks(caster.DrawPos, caster.Map);
+            if (caster.Map != null)
+                FleckMaker.ThrowMicroSparks(caster.DrawPos, caster.Map);
             return true;
+        }
+
+        private static void ClearLegacyAutocastFlag(Pawn caster, TMAbilityDef def)
+        {
+            var knowledge = AbilityKnowledgeComp.FromPawn(caster);
+            var might = caster.GetCompAbilityUserMight();
+            if (might != null && might.IsMightUser && might.MightData != null)
+            {
+                MightPower mp = might.MightData.ReturnMatchingMightPower(def);
+                if (mp != null)
+                {
+                    mp.autocast = false;
+                    var entry = knowledge?.Find(SpellIds.Of(mp.abilityDef ?? def));
+                    if (entry != null) entry.autocast = false;
+                }
+            }
+            var magic = caster.GetCompAbilityUserMagic();
+            if (magic != null && magic.IsMagicUser && magic.MagicData != null)
+            {
+                MagicPower mp = magic.MagicData.ReturnMatchingMagicPower(def);
+                if (mp != null)
+                {
+                    mp.autocast = false;
+                    var entry = knowledge?.Find(SpellIds.Of(mp.abilityDef ?? def));
+                    if (entry != null) entry.autocast = false;
+                }
+            }
         }
 
         private static int GetAbilityRank(string defName)
