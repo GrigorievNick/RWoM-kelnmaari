@@ -265,32 +265,81 @@ namespace TorannMagic.ClassProgression
                     && (a.defName == root || a.defName.StartsWith(root + "_", StringComparison.Ordinal)));
         }
 
+        internal static string GetSelectedMastery(Pawn pawn, string spellId)
+        {
+            if (pawn == null || string.IsNullOrEmpty(spellId)) return null;
+            if (ClassIdentity.TryGetState(pawn, out var state))
+                return state.Mastery(spellId);
+            return pawn.GetCompAbilityUserMagic()?.GetLegacyMastery(spellId)
+                ?? pawn.GetCompAbilityUserMight()?.GetLegacyMastery(spellId);
+        }
+
+        internal static void SetSelectedMastery(Pawn pawn, string spellId, string choiceId)
+        {
+            if (pawn == null || string.IsNullOrEmpty(spellId)) return;
+            if (ClassIdentity.TryGetState(pawn, out var state))
+            {
+                state.SetMastery(spellId, choiceId);
+                return;
+            }
+            bool isMight = Choices.Any(c => c.Spell == spellId && c.Domain == DisciplineDomain.Might);
+            if (isMight)
+            {
+                var mc = pawn.GetCompAbilityUserMight();
+                if (mc != null) { mc.SetLegacyMastery(spellId, choiceId); return; }
+            }
+            var mg = pawn.GetCompAbilityUserMagic();
+            if (mg != null) mg.SetLegacyMastery(spellId, choiceId);
+            else pawn.GetCompAbilityUserMight()?.SetLegacyMastery(spellId, choiceId);
+        }
+
         internal static bool Eligible(Pawn pawn, Choice choice, out ClassProgressionState state)
         {
             state = null;
             var ability = choice?.Ability;
-            if (ability == null || !ClassIdentity.TryGetState(pawn, out state)
-                || ClassInitiation.HasLegacyClass(pawn)) return false;
+            if (pawn == null || ability == null) return false;
+
+            bool hasProgState = ClassIdentity.TryGetState(pawn, out state);
+            bool isLegacyPawn = !hasProgState || ClassInitiation.HasLegacyClass(pawn);
 
             if (choice.Domain == DisciplineDomain.Might)
             {
                 var mightComp = pawn.GetCompAbilityUserMight();
                 var mightData = mightComp?.ExistingMightData;
                 if (mightData == null) return false;
-                var mDisc = state.Find(choice.ClassId);
-                if (mDisc == null || mDisc.Domain != DisciplineDomain.Might
-                    || (mDisc.Stage != InitiationStage.Master && mDisc.Stage != InitiationStage.Ascended))
-                    return false;
-                return mightData.AllMightPowers.Any(p => p?.learned == true && p.TMabilityDefs != null
+
+                bool ownsMightAbility = mightData.AllMightPowers.Any(p => p?.learned == true && p.TMabilityDefs != null
                     && p.TMabilityDefs.Any(a => a?.defName != null
                         && (a.defName == ability.defName || a.defName.StartsWith(ability.defName + "_", StringComparison.Ordinal))));
+                if (!ownsMightAbility) return false;
+
+                if (isLegacyPawn)
+                    return mightData.MightUserLevel >= 10 || DebugSettings.godMode;
+
+                var mDisc = state.Find(choice.ClassId);
+                return mDisc != null && mDisc.Domain == DisciplineDomain.Might
+                    && (mDisc.Stage == InitiationStage.Master || mDisc.Stage == InitiationStage.Ascended);
+            }
+
+            var comp = pawn.GetCompAbilityUserMagic();
+            var data = comp?.ExistingMagicData;
+            if (data == null) return false;
+
+            if (isLegacyPawn)
+            {
+                if (data.MagicUserLevel < 10 && !DebugSettings.godMode) return false;
+                if (ability == TorannMagicDefOf.TM_Heal)
+                    return comp.spell_Heal || data.AllMagicPowers.Any(p => MatchesAbilityFamily(p, ability));
+                if (string.IsNullOrEmpty(choice.ClassId)) return false;
+                if (choice.ClassId == "rwom.chaos")
+                    return data.AllMagicPowers.Any(p => MatchesAbilityFamily(p, ability));
+                var legacyPowers = ClassPowerList(data, choice.ClassId);
+                return (legacyPowers != null && legacyPowers.Any(p => MatchesAbilityFamily(p, ability)))
+                    || data.AllMagicPowers.Any(p => MatchesAbilityFamily(p, ability));
             }
 
             if (!state.Disciplines.Any(d => d?.Domain == DisciplineDomain.Magic
                 && (d.Stage == InitiationStage.Master || d.Stage == InitiationStage.Ascended))) return false;
-            var comp = pawn.GetCompAbilityUserMagic();
-            var data = comp?.ExistingMagicData;
-            if (data == null) return false;
             if (choice.ClassId != "rwom.chaos" && state.Find("rwom.chaos")?.Chaos?.Contains(choice.Spell) == true) return false;
 
             if (ability == TorannMagicDefOf.TM_Heal)
@@ -324,31 +373,27 @@ namespace TorannMagic.ClassProgression
 
         internal static string Active(Pawn pawn, PawnAbility owner)
         {
-            if (pawn == null || owner?.Pawn != pawn || !(owner.AbilityUser is CompAbilityUserMagic magic)
-                || !ClassIdentity.TryGetState(pawn, out var state)) return null;
+            if (pawn == null || owner?.Pawn != pawn || !(owner.AbilityUser is CompAbilityUserMagic magic)) return null;
             var tdef = owner.Def as TMAbilityDef;
             var choice = Choices.FirstOrDefault(c => MatchesChoiceAbility(c, tdef));
-            var selected = state.Mastery(choice?.Spell);
+            var selected = GetSelectedMastery(pawn, choice?.Spell);
             return selected != null && magic.AbilityData.Powers.Any(a => ReferenceEquals(a, owner))
                 && Eligible(pawn, choice, out _) ? selected : null;
         }
 
         internal static Choice ActiveChoiceForDef(Pawn pawn, TMAbilityDef def)
         {
-            if (pawn == null || def == null || !ClassIdentity.TryGetState(pawn, out var state)) return null;
+            if (pawn == null || def == null) return null;
             Choice firstMatch = Choices.FirstOrDefault(c => MatchesChoiceAbility(c, def));
             if (firstMatch == null) return null;
-            string selectedId = state.Mastery(firstMatch.Spell);
+            string selectedId = GetSelectedMastery(pawn, firstMatch.Spell);
             if (string.IsNullOrEmpty(selectedId)) return null;
             Choice active = Choices.FirstOrDefault(c => c.Spell == firstMatch.Spell && c.Id == selectedId);
             return active != null && Eligible(pawn, active, out _) ? active : null;
         }
 
         internal static string ActiveChoiceIdFor(Pawn pawn, string spellId)
-        {
-            if (pawn == null || string.IsNullOrEmpty(spellId) || !ClassIdentity.TryGetState(pawn, out var state)) return null;
-            return state.Mastery(spellId);
-        }
+            => GetSelectedMastery(pawn, spellId);
 
         internal static float GetStaminaCostFactor(Pawn pawn, TMAbilityDef def)
             => ActiveChoiceForDef(pawn, def)?.StaminaCostFactor ?? 1f;

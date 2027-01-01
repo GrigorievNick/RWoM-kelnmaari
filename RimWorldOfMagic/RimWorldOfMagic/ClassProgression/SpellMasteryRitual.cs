@@ -16,8 +16,8 @@ namespace TorannMagic.ClassProgression
             return pawn?.Spawned == true && pawn.IsColonistPlayerControlled && !pawn.Dead && !pawn.Downed
                 && circle is Building_TMMagicCircle ring && ring.Spawned && ring.Map == pawn.Map
                 && ring.Faction == pawn.Faction && !ring.IsActive && !ring.IsPending && ring.MageList.Count == 0
-                && !ring.IsForbidden(pawn) && SpellMastery.Eligible(pawn, choice, out var state)
-                && state.Mastery(choice.Spell) != choice.Id;
+                && !ring.IsForbidden(pawn) && SpellMastery.Eligible(pawn, choice, out _)
+                && SpellMastery.GetSelectedMastery(pawn, choice.Spell) != choice.Id;
         }
 
         private static bool WithinCircle(Pawn pawn, Thing circle, Thing thing)
@@ -101,7 +101,7 @@ namespace TorannMagic.ClassProgression
                 }
                 if (pieces.Any(t => t == null || t.Spawned || t.Destroyed || t.holdingOwner != null)
                     || !Valid(pawn, job.targetA.Thing, choice) || pawn.CurJob != job) return false;
-                ClassIdentity.Component(pawn).State.SetMastery(choice.Spell, choice.Id);
+                SpellMastery.SetSelectedMastery(pawn, choice.Spell, choice.Id);
                 committed = true;
                 return true;
             }
@@ -129,10 +129,10 @@ namespace TorannMagic.ClassProgression
         {
             foreach (var choice in SpellMastery.Choices)
             {
-                if (!SpellMastery.Eligible(pawn, choice, out var state)) continue;
+                if (!SpellMastery.Eligible(pawn, choice, out _)) continue;
                 string label = "TM_MasteryRitual".Translate(choice.Ability.LabelCap, ("TM_Mastery_" + choice.Id).Translate(),
                     choice.Magicyte, choice.Scroll == null ? "" : " + " + (DefDatabase<ThingDef>.GetNamedSilentFail(choice.Scroll)?.LabelCap.ToString() ?? choice.Scroll));
-                if (state.Mastery(choice.Spell) == choice.Id || Offerings(pawn, circle, choice) == null)
+                if (SpellMastery.GetSelectedMastery(pawn, choice.Spell) == choice.Id || Offerings(pawn, circle, choice) == null)
                     yield return new FloatMenuOption(label, null);
                 else yield return new FloatMenuOption(label, () =>
                 {

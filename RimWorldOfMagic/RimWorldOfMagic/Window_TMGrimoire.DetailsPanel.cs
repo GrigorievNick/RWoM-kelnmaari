@@ -6,6 +6,7 @@ using TorannMagic.ClassProgression;
 using TorannMagic.Utils;
 using UnityEngine;
 using Verse;
+using Verse.Sound;
 
 namespace TorannMagic
 {
@@ -408,7 +409,7 @@ namespace TorannMagic
             if (state.ElementalPair) notes.Add("TM_ElementalHybridAscension".Translate().ToString());
             if (state.NeedsLegacyElementChoice) notes.Add("TM_ImportedElementChoiceHint".Translate().ToString());
             foreach (var mastery in SpellMastery.Choices)
-                if (SpellMastery.Eligible(pawn, mastery, out _) && state.Mastery(mastery.Spell) == mastery.Id)
+                if (SpellMastery.Eligible(pawn, mastery, out _) && SpellMastery.GetSelectedMastery(pawn, mastery.Spell) == mastery.Id)
                     notes.Add("TM_MasteryCurrent".Translate(mastery.Ability.LabelCap, ("TM_Mastery_" + mastery.Id).Translate()).ToString());
             if (SpellMastery.Choices.Any(c => SpellMastery.Eligible(pawn, c, out _)))
                 notes.Add("TM_MasteryHint".Translate().ToString());
@@ -820,7 +821,6 @@ namespace TorannMagic
                 return y + h;
             }
 
-            ClassIdentity.TryGetState(pawn, out var state);
             foreach (var g in groups)
             {
                 cy += 6f;
@@ -832,7 +832,7 @@ namespace TorannMagic
                 Label(new Rect(box.x + pad, cy, innerW, 16f), spellTitle, TextAnchor.MiddleLeft, TMIsekaiUI.LabelGold);
                 cy += 16f;
 
-                string activeId = state?.Mastery(first.Spell);
+                string activeId = SpellMastery.GetSelectedMastery(pawn, first.Spell);
                 foreach (var c in g)
                 {
                     bool isCurrent = activeId == c.Id;
@@ -852,27 +852,48 @@ namespace TorannMagic
                     string mark = isCurrent ? "✓" : (c.IsAetherBranch ? "✦" : "•");
                     Label(new Rect(rr.x + 7f, rr.y, 16f, rr.height), mark, TextAnchor.MiddleCenter, isCurrent ? Color.white : border);
                     Label(new Rect(rr.x + 24f, rr.y + 3f, rr.width - 30f, rr.height - 6f), label, TextAnchor.MiddleLeft, isCurrent ? Color.white : new Color(0.86f, 0.89f, 0.92f));
+                    string tip = label + "\n\n" + (isCurrent
+                        ? AetherFlow.AetherClassSynergy.Tr("TM_SkillTree_MasteryActiveTip", "Currently active specialization.")
+                        : (string.IsNullOrEmpty(activeId)
+                            ? AetherFlow.AetherClassSynergy.Tr("TM_SkillTree_MasteryFreeTip", "Click to activate this specialization (first choice is free).")
+                            : AetherFlow.AetherClassSynergy.Tr("TM_SkillTree_MasterySwapTip", "Click to change specialization via Magic Circle ritual ({0} Raw Magicyte).", c.Magicyte)));
+                    TooltipHandler.TipRegion(rr, tip);
                     if (!isCurrent && Widgets.ButtonInvisible(rr))
-                    {
-                        if (Prefs.DevMode && state != null)
-                        {
-                            state.SetMastery(c.Spell, c.Id);
-                        }
-                        else if (pawn.Spawned && pawn.Map != null)
-                        {
-                            var circle = pawn.Map.listerBuildings.AllBuildingsColonistOfClass<Building_TMMagicCircle>()
-                                .FirstOrDefault(b => b != null && b.Spawned && !b.IsActive && !b.IsPending && b.MageList.Count == 0 && !b.IsForbidden(pawn));
-                            var order = circle != null ? SpellMasteryRitual.Order(pawn, circle, c) : null;
-                            if (order != null)
-                                pawn.jobs.TryTakeOrderedJob(order, Verse.AI.JobTag.Misc);
-                            else
-                                Messages.Message("TM_MasteryRitualNeedCircle".Translate(c.Magicyte), MessageTypeDefOf.RejectInput, false);
-                        }
-                    }
+                        SelectOrRitualMastery(pawn, c);
                     cy += ch + gap;
                 }
             }
             return y + h;
+        }
+
+        private static void SelectOrRitualMastery(Pawn targetPawn, SpellMastery.Choice choice)
+        {
+            if (targetPawn == null || choice == null) return;
+            string activeId = SpellMastery.GetSelectedMastery(targetPawn, choice.Spell);
+            // First-time specialization choice is free right from the UI (no DevMode required, works on old saves too).
+            if (Prefs.DevMode || string.IsNullOrEmpty(activeId))
+            {
+                SpellMastery.SetSelectedMastery(targetPawn, choice.Spell, choice.Id);
+                SoundDefOf.Tick_High.PlayOneShotOnCamera();
+                string chosen = AetherFlow.AetherClassSynergy.ShortMasteryLabel(choice.Id);
+                string spellName = choice.Ability != null ? choice.Ability.LabelCap.ToString() : choice.Spell;
+                Messages.Message(
+                    AetherFlow.AetherClassSynergy.Tr("TM_SkillTree_MasteryChosenMsg", "{0}: specialization set to {1}.", spellName, chosen),
+                    targetPawn,
+                    MessageTypeDefOf.PositiveEvent,
+                    false);
+                return;
+            }
+            if (targetPawn.Spawned && targetPawn.Map != null)
+            {
+                var circle = targetPawn.Map.listerBuildings.AllBuildingsColonistOfClass<Building_TMMagicCircle>()
+                    .FirstOrDefault(b => b != null && b.Spawned && !b.IsActive && !b.IsPending && b.MageList.Count == 0 && !b.IsForbidden(targetPawn));
+                var order = circle != null ? SpellMasteryRitual.Order(targetPawn, circle, choice) : null;
+                if (order != null)
+                    targetPawn.jobs.TryTakeOrderedJob(order, Verse.AI.JobTag.Misc);
+                else
+                    Messages.Message("TM_MasteryRitualNeedCircle".Translate(choice.Magicyte), MessageTypeDefOf.RejectInput, false);
+            }
         }
 
         private static float DrawDetailCard(DetailCardData card, float width, float y, bool draw)

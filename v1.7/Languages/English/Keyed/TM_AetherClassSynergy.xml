@@ -93,4 +93,35 @@
   <TM_Mastery_focused_mind>Focused Mind (+20% effectiveness)</TM_Mastery_focused_mind>
   <TM_Mastery_agile_breath>Agile Breath (-25% CD, -20% stamina)</TM_Mastery_agile_breath>
   <TM_Mastery_ley_meditation>Ley Meditation (-15% stamina, Anima Grace &amp; stamina refund)</TM_Mastery_ley_meditation>
+  <TM_SkillTree_ModeTree>Tree</TM_SkillTree_ModeTree>
+  <TM_SkillTree_ModeList>List</TM_SkillTree_ModeList>
+  <TM_SkillTree_ToggleTip>Switch between the branching Skill Tree (grouped by class stage with upgrade sub-branches and 1-of-3 Mastery forks) and the classic vertical list. Progress and ranks are identical in both views.</TM_SkillTree_ToggleTip>
+  <TM_SkillTree_TitleSuffix>Skill Tree</TM_SkillTree_TitleSuffix>
+  <TM_SkillTree_StageLine>Stage: {0} ({1}/4) · Lv {2}</TM_SkillTree_StageLine>
+  <TM_SkillTree_StageTip>Current class stage ({0}/4: {1}). Higher stages unlock deeper branches and Mastery specializations.</TM_SkillTree_StageTip>
+  <TM_SkillTree_AetherPill>Aether: {0}% · {1}</TM_SkillTree_AetherPill>
+  <TM_SkillTree_AetherPillTip>Local ambient Aether density at {0}'s tile: {1}% (dominant: {2}). Matching abilities trigger Resonance bonuses.</TM_SkillTree_AetherPillTip>
+  <TM_SkillTree_SpPill>SP: {0}</TM_SkillTree_SpPill>
+  <TM_SkillTree_SpPillTip>Available skill points for {0}. Click any node or sub-branch dot to learn or upgrade.</TM_SkillTree_SpPillTip>
+  <TM_SkillTree_Empty>No abilities match the current filter.</TM_SkillTree_Empty>
+  <TM_SkillTree_ColTip>Stage {0}: {1} ({2}).</TM_SkillTree_ColTip>
+  <TM_SkillTree_Unlocked>Unlocked</TM_SkillTree_Unlocked>
+  <TM_SkillTree_Locked>Locked — advance your class stage</TM_SkillTree_Locked>
+  <TM_SkillTree_ForkHeader>{0} (1/3)</TM_SkillTree_ForkHeader>
+  <TM_SkillTree_BranchAether>Aether</TM_SkillTree_BranchAether>
+  <TM_SkillTree_BranchClassic>Classic</TM_SkillTree_BranchClassic>
+  <TM_SkillTree_BranchTactical>Tactical</TM_SkillTree_BranchTactical>
+  <TM_SkillTree_MasteryActiveTip>Currently active specialization.</TM_SkillTree_MasteryActiveTip>
+  <TM_SkillTree_MasteryFreeTip>Click to activate this specialization (first choice is free).</TM_SkillTree_MasteryFreeTip>
+  <TM_SkillTree_MasterySwapTip>Click to change specialization via Magic Circle ritual ({0} Raw Magicyte).</TM_SkillTree_MasterySwapTip>
+  <TM_SkillTree_MasteryChosenMsg>{0}: specialization set to {1}.</TM_SkillTree_MasteryChosenMsg>
+  <TM_SkillTree_SubUpgradeTip>Click to upgrade (+1, costs 1 SP).</TM_SkillTree_SubUpgradeTip>
+  <TM_SkillTree_SubMaxTip>Maximum rank reached.</TM_SkillTree_SubMaxTip>
+  <TM_SkillTree_SubLockedTip>Learn the ability and earn SP to upgrade.</TM_SkillTree_SubLockedTip>
+  <TM_SkillTree_NodeUnlearnedTip>Click to select and learn in the footer bar.</TM_SkillTree_NodeUnlearnedTip>
+  <TM_SkillTree_NodeLockedTip>Advance your class stage to unlock this ability.</TM_SkillTree_NodeLockedTip>
+  <TM_SkillTree_ShortPwr>Power</TM_SkillTree_ShortPwr>
+  <TM_SkillTree_ShortEff>Eff.</TM_SkillTree_ShortEff>
+  <TM_SkillTree_ShortVer>Vers.</TM_SkillTree_ShortVer>
+  <TM_SkillTree_ShortStr>Str.</TM_SkillTree_ShortStr>
 </LanguageData>

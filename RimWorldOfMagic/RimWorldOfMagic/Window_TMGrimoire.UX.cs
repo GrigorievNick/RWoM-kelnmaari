@@ -435,6 +435,9 @@ namespace TorannMagic
             }
 
             // Search box + Clear button
+            bool treeView = ModOptions.Settings.Instance == null || ModOptions.Settings.Instance.grimoireSkillTreeView;
+            string viewLbl = treeView ? UxTr("TM_SkillTree_ModeTree", "Tree") : UxTr("TM_SkillTree_ModeList", "List");
+            float viewBtnW = Mathf.Clamp(Text.CalcSize(viewLbl).x + 18f, 62f, 92f);
             float learnedBtnW = 84f;
             int savedSteps = TotalSavedPlanStepsCount;
             float planBtnW = savedSteps > 0 ? 106f : 90f;
@@ -442,7 +445,7 @@ namespace TorannMagic
             float confirmBlockW = planModeActive
                 ? (stagedCount > 0 ? 154f : (savedSteps > 0 ? 110f : 70f))
                 : 0f;
-            float searchW = Mathf.Max(68f, bar.width - (clearW + histBtnW + learnedBtnW + planBtnW + confirmBlockW + 39f));
+            float searchW = Mathf.Max(60f, bar.width - (clearW + viewBtnW + histBtnW + learnedBtnW + planBtnW + confirmBlockW + 46f));
 
             Rect sRect = new Rect(x, y, searchW, h);
             string nextQuery = Widgets.TextField(sRect, spellSearchQuery ?? string.Empty);
@@ -460,6 +463,20 @@ namespace TorannMagic
             if (Widgets.ButtonText(new Rect(x, y, clearW, h), "×") && !string.IsNullOrEmpty(spellSearchQuery))
                 SpellSearchQuery = string.Empty;
             x += clearW + 6f;
+
+            // Tree / List view toggle
+            Rect viewBtnRect = new Rect(x, y, viewBtnW, h);
+            if (treeView) GUI.color = new Color(0.91f, 0.80f, 0.50f);
+            if (Widgets.ButtonText(viewBtnRect, viewLbl) && ModOptions.Settings.Instance != null)
+            {
+                ModOptions.Settings.Instance.grimoireSkillTreeView = !treeView;
+                viewHeightKey = long.MinValue;
+            }
+            GUI.color = prevCol;
+            TooltipHandler.TipRegion(viewBtnRect, UxTr(
+                "TM_SkillTree_ToggleTip",
+                "Switch between the branching Skill Tree (grouped by class stage with upgrade sub-branches and 1-of-3 Mastery forks) and the classic vertical list. Progress and ranks are identical in both views."));
+            x += viewBtnW + 5f;
 
             // Cast History mini-tab toggle
             Rect histBtnRect = new Rect(x, y, histBtnW, h);

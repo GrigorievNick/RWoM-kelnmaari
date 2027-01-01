@@ -93,4 +93,35 @@
   <TM_Mastery_focused_mind>Mente Focada (+20% eficácia)</TM_Mastery_focused_mind>
   <TM_Mastery_agile_breath>Respiração Ágil (-25% recarga, -20% vigor)</TM_Mastery_agile_breath>
   <TM_Mastery_ley_meditation>Meditação Ley (-15% vigor, pulso de Anima e retorno)</TM_Mastery_ley_meditation>
+  <TM_SkillTree_ModeTree>Árvore</TM_SkillTree_ModeTree>
+  <TM_SkillTree_ModeList>Lista</TM_SkillTree_ModeList>
+  <TM_SkillTree_ToggleTip>Alterne entre a Árvore de Habilidades (por estágio, com sub-ramos e escolha 1 de 3) e a lista clássica. O progresso é idêntico.</TM_SkillTree_ToggleTip>
+  <TM_SkillTree_TitleSuffix>Árvore de Habilidades</TM_SkillTree_TitleSuffix>
+  <TM_SkillTree_StageLine>Estágio: {0} ({1}/4) · Nv {2}</TM_SkillTree_StageLine>
+  <TM_SkillTree_StageTip>Estágio atual da classe ({0}/4: {1}). Estágios maiores desbloqueiam ramos e maestrias.</TM_SkillTree_StageTip>
+  <TM_SkillTree_AetherPill>Éter: {0}% · {1}</TM_SkillTree_AetherPill>
+  <TM_SkillTree_AetherPillTip>Densidade local de Éter em {0}: {1}% (dominante: {2}). Habilidades compatíveis ativam Ressonância.</TM_SkillTree_AetherPillTip>
+  <TM_SkillTree_SpPill>SP: {0}</TM_SkillTree_SpPill>
+  <TM_SkillTree_SpPillTip>Pontos disponíveis de {0}. Clique em um nó ou sub-ramo para aprender ou melhorar.</TM_SkillTree_SpPillTip>
+  <TM_SkillTree_Empty>Nenhuma habilidade corresponde ao filtro atual.</TM_SkillTree_Empty>
+  <TM_SkillTree_ColTip>Estágio {0}: {1} ({2}).</TM_SkillTree_ColTip>
+  <TM_SkillTree_Unlocked>Desbloqueado</TM_SkillTree_Unlocked>
+  <TM_SkillTree_Locked>Bloqueado — avance o estágio da classe</TM_SkillTree_Locked>
+  <TM_SkillTree_ForkHeader>Escolha: {0} (1/3)</TM_SkillTree_ForkHeader>
+  <TM_SkillTree_BranchAether>Éter</TM_SkillTree_BranchAether>
+  <TM_SkillTree_BranchClassic>Clássico</TM_SkillTree_BranchClassic>
+  <TM_SkillTree_BranchTactical>Tático</TM_SkillTree_BranchTactical>
+  <TM_SkillTree_MasteryActiveTip>Especialização ativa no momento.</TM_SkillTree_MasteryActiveTip>
+  <TM_SkillTree_MasteryFreeTip>Clique para ativar (a primeira escolha é grátis, compatível com saves antigos).</TM_SkillTree_MasteryFreeTip>
+  <TM_SkillTree_MasterySwapTip>Clique para trocar via ritual no Círculo Mágico ({0} Magicita Bruta).</TM_SkillTree_MasterySwapTip>
+  <TM_SkillTree_MasteryChosenMsg>{0}: especialização definida como {1}.</TM_SkillTree_MasteryChosenMsg>
+  <TM_SkillTree_SubUpgradeTip>Clique para melhorar (+1, custa 1 SP).</TM_SkillTree_SubUpgradeTip>
+  <TM_SkillTree_SubMaxTip>Nível máximo atingido.</TM_SkillTree_SubMaxTip>
+  <TM_SkillTree_SubLockedTip>Aprenda a habilidade e ganhe SP para melhorar.</TM_SkillTree_SubLockedTip>
+  <TM_SkillTree_NodeUnlearnedTip>Clique para selecionar e aprender na barra inferior.</TM_SkillTree_NodeUnlearnedTip>
+  <TM_SkillTree_NodeLockedTip>Avance o estágio da classe para desbloquear esta habilidade.</TM_SkillTree_NodeLockedTip>
+  <TM_SkillTree_ShortPwr>Poder</TM_SkillTree_ShortPwr>
+  <TM_SkillTree_ShortEff>Efic.</TM_SkillTree_ShortEff>
+  <TM_SkillTree_ShortVer>Vers.</TM_SkillTree_ShortVer>
+  <TM_SkillTree_ShortStr>For.</TM_SkillTree_ShortStr>
 </LanguageData>

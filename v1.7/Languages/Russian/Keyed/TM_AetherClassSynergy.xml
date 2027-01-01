@@ -93,4 +93,35 @@
   <TM_Mastery_focused_mind>Собранный разум (+20% эффективности)</TM_Mastery_focused_mind>
   <TM_Mastery_agile_breath>Лёгкое дыхание (-25% КД, -20% выносливости)</TM_Mastery_agile_breath>
   <TM_Mastery_ley_meditation>Медитация лей-линии (-15% выносливости, Благодать Анимы и возврат)</TM_Mastery_ley_meditation>
+  <TM_SkillTree_ModeTree>Дерево</TM_SkillTree_ModeTree>
+  <TM_SkillTree_ModeList>Список</TM_SkillTree_ModeList>
+  <TM_SkillTree_ToggleTip>Переключение между деревом способностей (по этапам класса с ответвлениями улучшений и развилкой специализации 1 из 3) и классическим списком. Прогресс и ранги полностью одинаковы.</TM_SkillTree_ToggleTip>
+  <TM_SkillTree_TitleSuffix>Дерево способностей</TM_SkillTree_TitleSuffix>
+  <TM_SkillTree_StageLine>Этап: {0} ({1}/4) · Ур. {2}</TM_SkillTree_StageLine>
+  <TM_SkillTree_StageTip>Текущий этап класса ({0}/4: {1}). Высокие этапы открывают более глубокие ветки и специализации.</TM_SkillTree_StageTip>
+  <TM_SkillTree_AetherPill>Эфир: {0}% · {1}</TM_SkillTree_AetherPill>
+  <TM_SkillTree_AetherPillTip>Плотность окружающего Эфира в клетке {0}: {1}% (преобладает: {2}). Совпадающие способности дают бонус Резонанса.</TM_SkillTree_AetherPillTip>
+  <TM_SkillTree_SpPill>Очки: {0}</TM_SkillTree_SpPill>
+  <TM_SkillTree_SpPillTip>Свободные очки прокачки ({0}). Нажмите на узел или ответвление, чтобы изучить или улучшить.</TM_SkillTree_SpPillTip>
+  <TM_SkillTree_Empty>Нет способностей, подходящих под фильтр.</TM_SkillTree_Empty>
+  <TM_SkillTree_ColTip>Этап {0}: {1} ({2}).</TM_SkillTree_ColTip>
+  <TM_SkillTree_Unlocked>Открыто</TM_SkillTree_Unlocked>
+  <TM_SkillTree_Locked>Закрыто — повысьте этап класса</TM_SkillTree_Locked>
+  <TM_SkillTree_ForkHeader>Развилка: {0} (1/3)</TM_SkillTree_ForkHeader>
+  <TM_SkillTree_BranchAether>Эфир</TM_SkillTree_BranchAether>
+  <TM_SkillTree_BranchClassic>Классика</TM_SkillTree_BranchClassic>
+  <TM_SkillTree_BranchTactical>Тактика</TM_SkillTree_BranchTactical>
+  <TM_SkillTree_MasteryActiveTip>Сейчас выбрана эта специализация.</TM_SkillTree_MasteryActiveTip>
+  <TM_SkillTree_MasteryFreeTip>Нажмите, чтобы активировать специализацию (первый выбор бесплатный, работает и на старых сейвах).</TM_SkillTree_MasteryFreeTip>
+  <TM_SkillTree_MasterySwapTip>Нажмите, чтобы сменить специализацию ритуалом на Магическом круге ({0} необработанного магицита).</TM_SkillTree_MasterySwapTip>
+  <TM_SkillTree_MasteryChosenMsg>{0}: выбрана специализация «{1}».</TM_SkillTree_MasteryChosenMsg>
+  <TM_SkillTree_SubUpgradeTip>Нажмите, чтобы улучшить (+1, стоит 1 очко).</TM_SkillTree_SubUpgradeTip>
+  <TM_SkillTree_SubMaxTip>Достигнут максимальный ранг.</TM_SkillTree_SubMaxTip>
+  <TM_SkillTree_SubLockedTip>Изучите способность и накопите очки для улучшения.</TM_SkillTree_SubLockedTip>
+  <TM_SkillTree_NodeUnlearnedTip>Нажмите, чтобы выбрать и изучить в нижней панели.</TM_SkillTree_NodeUnlearnedTip>
+  <TM_SkillTree_NodeLockedTip>Повысьте этап класса, чтобы открыть эту способность.</TM_SkillTree_NodeLockedTip>
+  <TM_SkillTree_ShortPwr>Сила</TM_SkillTree_ShortPwr>
+  <TM_SkillTree_ShortEff>Эфф.</TM_SkillTree_ShortEff>
+  <TM_SkillTree_ShortVer>Унив.</TM_SkillTree_ShortVer>
+  <TM_SkillTree_ShortStr>Мощь</TM_SkillTree_ShortStr>
 </LanguageData>

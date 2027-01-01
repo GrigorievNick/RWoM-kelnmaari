@@ -93,4 +93,35 @@
   <TM_Mastery_focused_mind>专注心神（+20%效果）</TM_Mastery_focused_mind>
   <TM_Mastery_agile_breath>轻盈吐纳（-25%冷却，-20%耐力）</TM_Mastery_agile_breath>
   <TM_Mastery_ley_meditation>灵脉冥想（-15%耐力，释放生机恩泽并回复耐力）</TM_Mastery_ley_meditation>
+  <TM_SkillTree_ModeTree>技能树</TM_SkillTree_ModeTree>
+  <TM_SkillTree_ModeList>列表</TM_SkillTree_ModeList>
+  <TM_SkillTree_ToggleTip>在分支技能树（按职业阶段分组，含强化子分支与三选一专精）与经典列表之间切换。两种视图的进度和等级完全一致。</TM_SkillTree_ToggleTip>
+  <TM_SkillTree_TitleSuffix>技能树</TM_SkillTree_TitleSuffix>
+  <TM_SkillTree_StageLine>阶段：{0}（{1}/4）· 等级 {2}</TM_SkillTree_StageLine>
+  <TM_SkillTree_StageTip>当前职业阶段（{0}/4：{1}）。更高阶段会解锁更深分支和专精。</TM_SkillTree_StageTip>
+  <TM_SkillTree_AetherPill>以太：{0}% · {1}</TM_SkillTree_AetherPill>
+  <TM_SkillTree_AetherPillTip>{0} 所在格的以太密度：{1}%（主导：{2}）。匹配技能会触发共鸣加成。</TM_SkillTree_AetherPillTip>
+  <TM_SkillTree_SpPill>技能点：{0}</TM_SkillTree_SpPill>
+  <TM_SkillTree_SpPillTip>{0} 的可用技能点。点击任意节点或子分支即可学习或升级。</TM_SkillTree_SpPillTip>
+  <TM_SkillTree_Empty>没有符合当前筛选条件的技能。</TM_SkillTree_Empty>
+  <TM_SkillTree_ColTip>阶段 {0}：{1}（{2}）。</TM_SkillTree_ColTip>
+  <TM_SkillTree_Unlocked>已解锁</TM_SkillTree_Unlocked>
+  <TM_SkillTree_Locked>锁定 — 请提升职业阶段</TM_SkillTree_Locked>
+  <TM_SkillTree_ForkHeader>分支：{0}（三选一）</TM_SkillTree_ForkHeader>
+  <TM_SkillTree_BranchAether>以太</TM_SkillTree_BranchAether>
+  <TM_SkillTree_BranchClassic>经典</TM_SkillTree_BranchClassic>
+  <TM_SkillTree_BranchTactical>战术</TM_SkillTree_BranchTactical>
+  <TM_SkillTree_MasteryActiveTip>当前已激活该专精。</TM_SkillTree_MasteryActiveTip>
+  <TM_SkillTree_MasteryFreeTip>点击激活此专精（首次选择免费，兼容旧存档）。</TM_SkillTree_MasteryFreeTip>
+  <TM_SkillTree_MasterySwapTip>点击通过魔法阵仪式切换专精（需要 {0} 原生魔石）。</TM_SkillTree_MasterySwapTip>
+  <TM_SkillTree_MasteryChosenMsg>{0}：已选择专精「{1}」。</TM_SkillTree_MasteryChosenMsg>
+  <TM_SkillTree_SubUpgradeTip>点击升级（+1，消耗 1 技能点）。</TM_SkillTree_SubUpgradeTip>
+  <TM_SkillTree_SubMaxTip>已达最高等级。</TM_SkillTree_SubMaxTip>
+  <TM_SkillTree_SubLockedTip>请先学习该技能并获得技能点。</TM_SkillTree_SubLockedTip>
+  <TM_SkillTree_NodeUnlearnedTip>点击选中，并在底部栏学习。</TM_SkillTree_NodeUnlearnedTip>
+  <TM_SkillTree_NodeLockedTip>提升职业阶段即可解锁此技能。</TM_SkillTree_NodeLockedTip>
+  <TM_SkillTree_ShortPwr>威力</TM_SkillTree_ShortPwr>
+  <TM_SkillTree_ShortEff>效率</TM_SkillTree_ShortEff>
+  <TM_SkillTree_ShortVer>泛用</TM_SkillTree_ShortVer>
+  <TM_SkillTree_ShortStr>力量</TM_SkillTree_ShortStr>
 </LanguageData>

@@ -93,4 +93,35 @@
   <TM_Mastery_focused_mind>Odaklanmış Zihin (+%20 etkinlik)</TM_Mastery_focused_mind>
   <TM_Mastery_agile_breath>Çevik Nefes (-%25 bekleme, -%20 dayanıklılık)</TM_Mastery_agile_breath>
   <TM_Mastery_ley_meditation>Ley Meditasyonu (-%15 dayanıklılık, Anima ve iade)</TM_Mastery_ley_meditation>
+  <TM_SkillTree_ModeTree>Ağaç</TM_SkillTree_ModeTree>
+  <TM_SkillTree_ModeList>Liste</TM_SkillTree_ModeList>
+  <TM_SkillTree_ToggleTip>Dallanmış Yetenek Ağacı (sınıf aşamalı, alt dallı ve 3'ten 1'i uzmanlık) ile klasik liste arasında geçiş yapın. İlerleme aynıdır.</TM_SkillTree_ToggleTip>
+  <TM_SkillTree_TitleSuffix>Yetenek Ağacı</TM_SkillTree_TitleSuffix>
+  <TM_SkillTree_StageLine>Aşama: {0} ({1}/4) · Sv {2}</TM_SkillTree_StageLine>
+  <TM_SkillTree_StageTip>Mevcut sınıf aşaması ({0}/4: {1}). Üst aşamalar daha derin dalları ve ustalıkları açar.</TM_SkillTree_StageTip>
+  <TM_SkillTree_AetherPill>Eter: %{0} · {1}</TM_SkillTree_AetherPill>
+  <TM_SkillTree_AetherPillTip>{0} karesindeki yerel Eter yoğunluğu: %{1} (baskın: {2}). Uyumlu yetenekler Rezonans bonusu verir.</TM_SkillTree_AetherPillTip>
+  <TM_SkillTree_SpPill>SP: {0}</TM_SkillTree_SpPill>
+  <TM_SkillTree_SpPillTip>{0} için kullanılabilir puan. Öğrenmek veya yükseltmek için bir düğüme veya alt dala tıklayın.</TM_SkillTree_SpPillTip>
+  <TM_SkillTree_Empty>Mevcut filtreyle eşleşen yetenek yok.</TM_SkillTree_Empty>
+  <TM_SkillTree_ColTip>Aşama {0}: {1} ({2}).</TM_SkillTree_ColTip>
+  <TM_SkillTree_Unlocked>Açık</TM_SkillTree_Unlocked>
+  <TM_SkillTree_Locked>Kilitli — sınıf aşamasını yükseltin</TM_SkillTree_Locked>
+  <TM_SkillTree_ForkHeader>Seçim: {0} (1/3)</TM_SkillTree_ForkHeader>
+  <TM_SkillTree_BranchAether>Eter</TM_SkillTree_BranchAether>
+  <TM_SkillTree_BranchClassic>Klasik</TM_SkillTree_BranchClassic>
+  <TM_SkillTree_BranchTactical>Taktik</TM_SkillTree_BranchTactical>
+  <TM_SkillTree_MasteryActiveTip>Şu anda aktif olan uzmanlık.</TM_SkillTree_MasteryActiveTip>
+  <TM_SkillTree_MasteryFreeTip>Etkinleştirmek için tıklayın (ilk seçim ücretsiz, eski kayıtlarla uyumlu).</TM_SkillTree_MasteryFreeTip>
+  <TM_SkillTree_MasterySwapTip>Büyü Çemberi ritüeliyle değiştirmek için tıklayın ({0} Ham Majisit).</TM_SkillTree_MasterySwapTip>
+  <TM_SkillTree_MasteryChosenMsg>{0}: uzmanlık «{1}» olarak ayarlandı.</TM_SkillTree_MasteryChosenMsg>
+  <TM_SkillTree_SubUpgradeTip>Yükseltmek için tıklayın (+1, 1 SP harcar).</TM_SkillTree_SubUpgradeTip>
+  <TM_SkillTree_SubMaxTip>Maksimum seviyeye ulaşıldı.</TM_SkillTree_SubMaxTip>
+  <TM_SkillTree_SubLockedTip>Yükseltmek için yeteneği öğrenin ve SP kazanın.</TM_SkillTree_SubLockedTip>
+  <TM_SkillTree_NodeUnlearnedTip>Seçip alt çubuktan öğrenmek için tıklayın.</TM_SkillTree_NodeUnlearnedTip>
+  <TM_SkillTree_NodeLockedTip>Bu yeteneği açmak için sınıf aşamasını yükseltin.</TM_SkillTree_NodeLockedTip>
+  <TM_SkillTree_ShortPwr>Güç</TM_SkillTree_ShortPwr>
+  <TM_SkillTree_ShortEff>Ver.</TM_SkillTree_ShortEff>
+  <TM_SkillTree_ShortVer>Çeş.</TM_SkillTree_ShortVer>
+  <TM_SkillTree_ShortStr>Kuv.</TM_SkillTree_ShortStr>
 </LanguageData>

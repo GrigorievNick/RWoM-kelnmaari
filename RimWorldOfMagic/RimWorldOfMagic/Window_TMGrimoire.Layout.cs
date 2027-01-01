@@ -71,6 +71,12 @@ namespace TorannMagic
                     {
                         DrawCastHistorySection(center, y);
                     }
+                    else if (ModOptions.Settings.Instance == null || ModOptions.Settings.Instance.grimoireSkillTreeView)
+                    {
+                        if (HasMagicPage) y = DrawSkillTreeSection(center, y, isMagic: true);
+                        if (might != null && might.IsMightUser) y = DrawSkillTreeSection(center, y, isMagic: false);
+                        DrawSleepingSection(center, y);
+                    }
                     else
                     {
                         if (HasMagicPage) y = DrawMagicSection(center, y);

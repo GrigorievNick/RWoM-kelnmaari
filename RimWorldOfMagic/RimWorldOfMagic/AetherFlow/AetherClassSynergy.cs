@@ -572,8 +572,8 @@ namespace TorannMagic.AetherFlow
 
         private static string ActiveMasteryId(Pawn pawn, string spellId)
         {
-            if (pawn == null || string.IsNullOrEmpty(spellId) || !ClassIdentity.TryGetState(pawn, out var state)) return null;
-            string selected = state.Mastery(spellId);
+            if (pawn == null || string.IsNullOrEmpty(spellId)) return null;
+            string selected = SpellMastery.GetSelectedMastery(pawn, spellId);
             if (string.IsNullOrEmpty(selected)) return null;
             for (int i = 0; i < SpellMastery.Choices.Length; i++)
             {
@@ -768,7 +768,7 @@ namespace TorannMagic.AetherFlow
             {
                 get
                 {
-                    if (!Prefs.DevMode || pawn == null || !ClassIdentity.TryGetState(pawn, out var state))
+                    if (!Prefs.DevMode || pawn == null)
                         yield break;
 
                     foreach (var choice in SpellMastery.Choices)
@@ -778,9 +778,9 @@ namespace TorannMagic.AetherFlow
                         if (ab == null) continue;
                         if (localChoice.Domain == DisciplineDomain.Magic && !TM_Calc.IsMagicUser(pawn)) continue;
                         if (localChoice.Domain == DisciplineDomain.Might && !TM_Calc.IsMightUser(pawn)) continue;
-                        bool current = state.Mastery(localChoice.Spell) == localChoice.Id;
+                        bool current = SpellMastery.GetSelectedMastery(pawn, localChoice.Spell) == localChoice.Id;
                         string lbl = $"[Dev] {ab.LabelCap}: {Tr("TM_Mastery_" + localChoice.Id, localChoice.Id)}" + (current ? " ✓" : "");
-                        yield return new FloatMenuOption(lbl, () => state.SetMastery(localChoice.Spell, localChoice.Id));
+                        yield return new FloatMenuOption(lbl, () => SpellMastery.SetSelectedMastery(pawn, localChoice.Spell, localChoice.Id));
                     }
                 }
             }

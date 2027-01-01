@@ -93,4 +93,35 @@
   <TM_Mastery_focused_mind>Зосереджений розум (+20% ефективності)</TM_Mastery_focused_mind>
   <TM_Mastery_agile_breath>Легке дихання (-25% КД, -20% витривалості)</TM_Mastery_agile_breath>
   <TM_Mastery_ley_meditation>Медитація лей-лінії (-15% витривалості, Благодать Аніми й повернення)</TM_Mastery_ley_meditation>
+  <TM_SkillTree_ModeTree>Дерево</TM_SkillTree_ModeTree>
+  <TM_SkillTree_ModeList>Список</TM_SkillTree_ModeList>
+  <TM_SkillTree_ToggleTip>Перемикання між деревом здібностей (за етапами класу з відгалуженнями покращень і розвилкою спеціалізації 1 із 3) та класичним списком. Прогрес і ранги однакові.</TM_SkillTree_ToggleTip>
+  <TM_SkillTree_TitleSuffix>Дерево здібностей</TM_SkillTree_TitleSuffix>
+  <TM_SkillTree_StageLine>Етап: {0} ({1}/4) · Рів. {2}</TM_SkillTree_StageLine>
+  <TM_SkillTree_StageTip>Поточний етап класу ({0}/4: {1}). Вищі етапи відкривають глибші гілки та спеціалізації.</TM_SkillTree_StageTip>
+  <TM_SkillTree_AetherPill>Ефір: {0}% · {1}</TM_SkillTree_AetherPill>
+  <TM_SkillTree_AetherPillTip>Щільність навколишнього Ефіру у клітинці {0}: {1}% (переважає: {2}). Відповідні здібності дають бонус Резонансу.</TM_SkillTree_AetherPillTip>
+  <TM_SkillTree_SpPill>Очки: {0}</TM_SkillTree_SpPill>
+  <TM_SkillTree_SpPillTip>Вільні очки прокачування ({0}). Натисніть на вузол або відгалуження, щоб вивчити чи покращити.</TM_SkillTree_SpPillTip>
+  <TM_SkillTree_Empty>Немає здібностей, що відповідають фільтру.</TM_SkillTree_Empty>
+  <TM_SkillTree_ColTip>Етап {0}: {1} ({2}).</TM_SkillTree_ColTip>
+  <TM_SkillTree_Unlocked>Відкрито</TM_SkillTree_Unlocked>
+  <TM_SkillTree_Locked>Закрито — підвищте етап класу</TM_SkillTree_Locked>
+  <TM_SkillTree_ForkHeader>Розвилка: {0} (1/3)</TM_SkillTree_ForkHeader>
+  <TM_SkillTree_BranchAether>Ефір</TM_SkillTree_BranchAether>
+  <TM_SkillTree_BranchClassic>Класика</TM_SkillTree_BranchClassic>
+  <TM_SkillTree_BranchTactical>Тактика</TM_SkillTree_BranchTactical>
+  <TM_SkillTree_MasteryActiveTip>Зараз вибрана ця спеціалізація.</TM_SkillTree_MasteryActiveTip>
+  <TM_SkillTree_MasteryFreeTip>Натисніть, щоб активувати спеціалізацію (перший вибір безкоштовний, працює й на старих сейвах).</TM_SkillTree_MasteryFreeTip>
+  <TM_SkillTree_MasterySwapTip>Натисніть, щоб змінити спеціалізацію ритуалом на Магічному колі ({0} необробленого магіциту).</TM_SkillTree_MasterySwapTip>
+  <TM_SkillTree_MasteryChosenMsg>{0}: вибрано спеціалізацію «{1}».</TM_SkillTree_MasteryChosenMsg>
+  <TM_SkillTree_SubUpgradeTip>Натисніть, щоб покращити (+1, коштує 1 очко).</TM_SkillTree_SubUpgradeTip>
+  <TM_SkillTree_SubMaxTip>Досягнуто максимальний ранг.</TM_SkillTree_SubMaxTip>
+  <TM_SkillTree_SubLockedTip>Вивчіть здібність і накопичте очки для покращення.</TM_SkillTree_SubLockedTip>
+  <TM_SkillTree_NodeUnlearnedTip>Натисніть, щоб вибрати й вивчити в нижній панелі.</TM_SkillTree_NodeUnlearnedTip>
+  <TM_SkillTree_NodeLockedTip>Підвищте етап класу, щоб відкрити цю здібність.</TM_SkillTree_NodeLockedTip>
+  <TM_SkillTree_ShortPwr>Сила</TM_SkillTree_ShortPwr>
+  <TM_SkillTree_ShortEff>Еф.</TM_SkillTree_ShortEff>
+  <TM_SkillTree_ShortVer>Унів.</TM_SkillTree_ShortVer>
+  <TM_SkillTree_ShortStr>Міць</TM_SkillTree_ShortStr>
 </LanguageData>

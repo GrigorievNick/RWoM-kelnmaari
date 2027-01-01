@@ -33,6 +33,7 @@ namespace TorannMagic.ModOptions
         public bool AIHardMode = false;        
         public bool SlavesCanScribe = false;   // allow slaves to write class tomes
         public bool grimoireOnAbilityBar = true;  // false = Grimoire becomes an inspect-pane tab instead of a gizmo
+        public bool grimoireSkillTreeView = true; // true = branching stage skill tree in Grimoire; false = classic list
         public bool newProgressionBeta = true;    // Only used at startup.
         internal bool progressionStartupChoicePending = true;
         public int maxClassesPerPawn = 2;
@@ -348,6 +349,7 @@ namespace TorannMagic.ModOptions
             Scribe_Values.Look<bool>(ref this.AIHardMode, "AIHardMode", false, false);
             Scribe_Values.Look<bool>(ref this.SlavesCanScribe, "SlavesCanScribe", false, false);
             Scribe_Values.Look<bool>(ref this.grimoireOnAbilityBar, "grimoireOnAbilityBar", true, false);
+            Scribe_Values.Look<bool>(ref this.grimoireSkillTreeView, "grimoireSkillTreeView", true, false);
             // Older settings omitted the false value. Only a fresh Settings
             // instance (without a file to load) starts enabled and pending.
             Scribe_Values.Look(ref newProgressionBeta, "newProgressionBeta", false, forceSave: true);

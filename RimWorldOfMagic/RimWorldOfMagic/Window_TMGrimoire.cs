@@ -1294,6 +1294,7 @@ namespace TorannMagic
                 key = key * 31 + (filterLearnedOnly ? 1 : 0);
                 key = key * 31 + (planModeActive ? 1 : 0);
                 key = key * 31 + (showCastHistoryTab ? 1 : 0);
+                key = key * 31 + ((ModOptions.Settings.Instance == null || ModOptions.Settings.Instance.grimoireSkillTreeView) ? 1 : 0);
                 key = key * 31 + (castHistoryAllColony ? 1 : 0);
                 key = key * 31 + castHistoryModeFilter;
                 key = key * 31 + (showCastHistoryTab ? TMCastHistory.Revision : 0);
@@ -1343,6 +1344,20 @@ namespace TorannMagic
                 return MeasureCastHistoryHeight(width);
 
             EnsureFilters();
+            if (ModOptions.Settings.Instance == null || ModOptions.Settings.Instance.grimoireSkillTreeView)
+            {
+                float th = 12f;
+                if (HasMagicPage && magic.MagicData != null)
+                    th += MeasureSkillTreeSectionHeight(width, isMagic: true) + 10f;
+                if (might != null && might.IsMightUser && might.MightData != null)
+                    th += MeasureSkillTreeSectionHeight(width, isMagic: false) + 10f;
+                if (magic?.MagicData != null && magicRenderable != null)
+                {
+                    var sleepingTree = GrimoireKnowledge.SleepingSpells(pawn);
+                    if (sleepingTree.Count > 0) th += 42f + sleepingTree.Count * 56f;
+                }
+                return th;
+            }
             float h = 12f;
             if (HasMagicPage && magic.MagicData != null)
             {

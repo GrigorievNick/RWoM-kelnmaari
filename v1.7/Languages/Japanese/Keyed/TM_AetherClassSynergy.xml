@@ -93,4 +93,35 @@
   <TM_Mastery_focused_mind>フォーカスドマインド（効果+20%）</TM_Mastery_focused_mind>
   <TM_Mastery_agile_breath>アジャイルブレス（CD-25%、スタミナ-20%）</TM_Mastery_agile_breath>
   <TM_Mastery_ley_meditation>レイ瞑想（スタミナ-15%、アニマ恩寵＆スタミナ還元）</TM_Mastery_ley_meditation>
+  <TM_SkillTree_ModeTree>ツリー</TM_SkillTree_ModeTree>
+  <TM_SkillTree_ModeList>リスト</TM_SkillTree_ModeList>
+  <TM_SkillTree_ToggleTip>分岐スキルツリー（段階別・強化枝・3択熟練）と従来のリスト表示を切り替えます。進行状況とランクは同じです。</TM_SkillTree_ToggleTip>
+  <TM_SkillTree_TitleSuffix>スキルツリー</TM_SkillTree_TitleSuffix>
+  <TM_SkillTree_StageLine>段階：{0}（{1}/4）・Lv {2}</TM_SkillTree_StageLine>
+  <TM_SkillTree_StageTip>現在のクラス段階（{0}/4：{1}）。上位段階で深い枝や熟練が解放されます。</TM_SkillTree_StageTip>
+  <TM_SkillTree_AetherPill>エーテル：{0}% · {1}</TM_SkillTree_AetherPill>
+  <TM_SkillTree_AetherPillTip>{0} のタイルの周囲エーテル密度：{1}%（優勢：{2}）。一致する能力は共鳴ボーナスを得ます。</TM_SkillTree_AetherPillTip>
+  <TM_SkillTree_SpPill>SP：{0}</TM_SkillTree_SpPill>
+  <TM_SkillTree_SpPillTip>{0} の使用可能SP。ノードや強化枝をクリックして習得・強化できます。</TM_SkillTree_SpPillTip>
+  <TM_SkillTree_Empty>現在のフィルターに一致する能力がありません。</TM_SkillTree_Empty>
+  <TM_SkillTree_ColTip>段階 {0}：{1}（{2}）。</TM_SkillTree_ColTip>
+  <TM_SkillTree_Unlocked>解放済み</TM_SkillTree_Unlocked>
+  <TM_SkillTree_Locked>ロック中 — クラス段階を進めてください</TM_SkillTree_Locked>
+  <TM_SkillTree_ForkHeader>分岐：{0}（3択）</TM_SkillTree_ForkHeader>
+  <TM_SkillTree_BranchAether>エーテル</TM_SkillTree_BranchAether>
+  <TM_SkillTree_BranchClassic>クラシック</TM_SkillTree_BranchClassic>
+  <TM_SkillTree_BranchTactical>タクティカル</TM_SkillTree_BranchTactical>
+  <TM_SkillTree_MasteryActiveTip>現在選択中の熟練です。</TM_SkillTree_MasteryActiveTip>
+  <TM_SkillTree_MasteryFreeTip>クリックして有効化（初回選択は無料・旧セーブ対応）。</TM_SkillTree_MasteryFreeTip>
+  <TM_SkillTree_MasterySwapTip>クリックして魔法陣の儀式で変更（未加工マジサイト {0} 個）。</TM_SkillTree_MasterySwapTip>
+  <TM_SkillTree_MasteryChosenMsg>{0}：熟練「{1}」を選択しました。</TM_SkillTree_MasteryChosenMsg>
+  <TM_SkillTree_SubUpgradeTip>クリックして強化（+1、SP 1 消費）。</TM_SkillTree_SubUpgradeTip>
+  <TM_SkillTree_SubMaxTip>最大ランクに到達しました。</TM_SkillTree_SubMaxTip>
+  <TM_SkillTree_SubLockedTip>能力を習得しSPを獲得すると強化できます。</TM_SkillTree_SubLockedTip>
+  <TM_SkillTree_NodeUnlearnedTip>クリックして選択し、下部バーから習得できます。</TM_SkillTree_NodeUnlearnedTip>
+  <TM_SkillTree_NodeLockedTip>クラス段階を進めると解放されます。</TM_SkillTree_NodeLockedTip>
+  <TM_SkillTree_ShortPwr>威力</TM_SkillTree_ShortPwr>
+  <TM_SkillTree_ShortEff>効率</TM_SkillTree_ShortEff>
+  <TM_SkillTree_ShortVer>汎用</TM_SkillTree_ShortVer>
+  <TM_SkillTree_ShortStr>筋力</TM_SkillTree_ShortStr>
 </LanguageData>
