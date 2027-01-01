@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using HarmonyLib;
 using Verse;
 
 namespace TorannMagic.ClassProgression
@@ -115,5 +116,34 @@ namespace TorannMagic.ClassProgression
         private static bool MapOwns(Thing thing, Map map) => thing != null && thing.Spawned && thing.Map == map
             && ReferenceEquals(thing.holdingOwner, map?.spawnedThings)
             && ReferenceEquals(thing.holdingOwner?.Owner, map) && map.spawnedThings.Contains(thing);
+    }
+
+    // Route direct lethal kills (including dev-mode Kill) on an active spawned ethereal Spirit
+    // through the existing Soul Stone collapse pipeline instead of spawning a broken corpse.
+    [HarmonyPatch(typeof(Pawn), nameof(Pawn.Kill))]
+    internal static class SpiritRebirthKillPatch
+    {
+        [HarmonyPriority(Priority.High)]
+        static bool Prefix(Pawn __instance)
+        {
+            if (__instance == null || !SpiritRebirthIndex.IsMaybeMarked(__instance)) return true;
+            if (!SpiritRebirthFormPolicy.IsSpawnedEthereal(__instance)) return true;
+            if (!SpiritRebirthState.TryGet(__instance, out var state) || state.Form != SpiritRebirthForm.Ethereal) return true;
+
+            var need = SpiritRebirthEnergy.Need(__instance);
+            if (need != null && need.CurLevel > 0f)
+            {
+                SpiritRebirthEnergy.Change(__instance, need, -need.CurLevel, deferCollapse: false);
+            }
+            else if (!state.DepletionPending && state.BeginDepletion(__instance))
+            {
+                SpiritRebirthEnergy.Retry(__instance);
+            }
+            else if (state.DepletionPending)
+            {
+                SpiritRebirthEnergy.Retry(__instance);
+            }
+            return false;
+        }
     }
 }

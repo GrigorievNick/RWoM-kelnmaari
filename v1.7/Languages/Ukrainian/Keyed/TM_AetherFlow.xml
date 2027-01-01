@@ -345,4 +345,18 @@
   <TM_AetherWorld_LayerTip>Перемикання відображення світових потоків ефіру між поверхнею, орбітою та обома шарами.</TM_AetherWorld_LayerTip>
   <TM_AetherSource_ParacyteLive>Ліміт парациту: {0}/{1} ({2} кущів + {3} від магів) · без штрафу</TM_AetherSource_ParacyteLive>
   <TM_AetherSource_ParacyteLivePenalty>Ліміт парациту: {0}/{1} ({2} кущів + {3} від магів) · -{4}/крок реген</TM_AetherSource_ParacyteLivePenalty>
+  <TM_AetherPump_ModePipedLine>Режим: Трубопровід -&gt; {0}</TM_AetherPump_ModePipedLine>
+  <TM_AetherPump_PushingFluid>Активна фракція: {0}</TM_AetherPump_PushingFluid>
+  <TM_AetherPump_StandaloneNoConsumers>Режим: Автономний (лише повітря — на підключеній трубі немає активних приймачів)</TM_AetherPump_StandaloneNoConsumers>
+  <TM_AetherPump_StandaloneUnpiped>Режим: Автономний (лише повітря — не підключений до труб)</TM_AetherPump_StandaloneUnpiped>
+  <TM_AetherNode_Cryst>крист.</TM_AetherNode_Cryst>
+  <TM_AetherNode_Tank>бак</TM_AetherNode_Tank>
+  <TM_AetherNode_Outlet>вихід</TM_AetherNode_Outlet>
+  <TM_AetherNode_Turret>турель</TM_AetherNode_Turret>
+  <TM_AetherNode_Heart>серце</TM_AetherNode_Heart>
+  <TM_AetherNode_Device>пристр.</TM_AetherNode_Device>
+  <TM_AetherPipe_Connected>Труба: підключена</TM_AetherPipe_Connected>
+  <TM_AetherPipe_NotConnected>Труба: НЕ підключена</TM_AetherPipe_NotConnected>
+  <TM_AetherCrystallizer_Offline>Вимкнений (немає живлення, поломка або вимикач)</TM_AetherCrystallizer_Offline>
+  <TM_AetherReservoir_AutoBufferPriority>Авто-буфер віддає потік споживачам перед накопиченням</TM_AetherReservoir_AutoBufferPriority>
 </LanguageData>

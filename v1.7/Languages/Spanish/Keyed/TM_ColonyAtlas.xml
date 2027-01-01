@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <TM_Atlas_Title>Atlas de la colonia</TM_Atlas_Title>
   <TM_Atlas_StatPartLabel>Atlas de la colonia</TM_Atlas_StatPartLabel>
@@ -133,7 +133,7 @@
   <TM_Atlas_SubBranchTag>Subrama</TM_Atlas_SubBranchTag>
   <TM_TreeOfKnowledge_InspectCapActive>Límite de arboleda: {0}/{1} Árboles del Conocimiento activos</TM_TreeOfKnowledge_InspectCapActive>
   <TM_TreeOfKnowledge_InspectCapPaused>Crecimiento detenido: límite de {0} Árboles del Conocimiento alcanzado ({1} en el mapa)</TM_TreeOfKnowledge_InspectCapPaused>
-  <TM_TreeOfKnowledge_InspectAetherHalted>Sin éter ({0}% &lt; 25%): marchitándose sin maná (sin madera) · Drenaje ×{2} ({1} árboles)</TM_TreeOfKnowledge_InspectAetherHalted>
+  <TM_TreeOfKnowledge_InspectAetherHalted>Falta de éter ({0}% &lt; 25%, &gt;= 1d): talar no da nada y libera maná del Vacío · Drenaje del bosque ×{2} ({1} árboles)</TM_TreeOfKnowledge_InspectAetherHalted>
   <TM_TreeOfKnowledge_InspectAetherSlowed>Éter bajo ({0}%): crecimiento {1}% · Drenaje ×{3} ({2} árboles)</TM_TreeOfKnowledge_InspectAetherSlowed>
   <TM_TreeOfKnowledge_InspectAetherHealthy>Nutrición etérea ({0}%): crecimiento {1}% · Drenaje ×{3} ({2} árboles)</TM_TreeOfKnowledge_InspectAetherHealthy>
   <TM_TreeOfKnowledge_MaxCapReached>límite de {0} Árboles del Conocimiento por mapa alcanzado</TM_TreeOfKnowledge_MaxCapReached>
@@ -196,5 +196,7 @@
   <TM_Atlas_RingBadge_2>Anillo II · Sello de rama</TM_Atlas_RingBadge_2>
   <TM_Atlas_RingBadge_3>Anillo III · Subnúcleo</TM_Atlas_RingBadge_3>
   <TM_Atlas_RingBadge_4>Anillo IV · Piedras angulares</TM_Atlas_RingBadge_4>
-  <TM_TreeOfKnowledge_InspectAetherPaused>Falta de Éter ({0}% &lt; 25%): crecimiento pausado (marchitar desactivado) · Dreno ×{2} ({1} árboles)</TM_TreeOfKnowledge_InspectAetherPaused>
+  <TM_TreeOfKnowledge_InspectAetherPaused>Falta de éter ({0}% &lt; 25%): crecimiento pausado (penalización desactivada) · Drenaje del bosque ×{2} ({1} árboles)</TM_TreeOfKnowledge_InspectAetherPaused>
+  <TM_TreeOfKnowledge_InspectAetherStarving>Falta de éter ({0}% &lt; 25%): crecimiento pausado ({1}% para explosión del Vacío) · Drenaje del bosque ×{3} ({2} árboles)</TM_TreeOfKnowledge_InspectAetherStarving>
+  <TM_TreeOfKnowledge_VoidBurstMessage>¡El Árbol del Conocimiento agotado no dio nada y liberó una densa nube de maná del Vacío!</TM_TreeOfKnowledge_VoidBurstMessage>
 </LanguageData>

@@ -47,6 +47,11 @@ namespace TorannMagic.ClassProgression
         private static bool IsBuiltInTrait(TraitDef trait)
         {
             if (trait == null) return true;
+            // Transformations with dedicated body/lifecycle owners must never be synthesized as
+            // assignable beta custom classes (e.g. Spirit Rebirth uses SpiritRebirthState/SpiritProgression).
+            if (trait.defName == "TM_Possessor" || trait.defName == "TM_Possessed"
+                || trait.defName == "Lich" || trait.defName == "Undead")
+                return true;
             if (DefDatabase<ClassDisciplineDef>.AllDefsListForReading.Any(d => d?.legacyTrait == trait))
                 return true;
             if (TM_ClassGroups.MagicEntriesField.Any(e => e.trait == trait.defName)

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <TM_Atlas_Title>Атлас Развития</TM_Atlas_Title>
   <TM_Atlas_StatPartLabel>Атлас Развития</TM_Atlas_StatPartLabel>
@@ -133,7 +133,7 @@
   <TM_Atlas_SubBranchTag>Подветка</TM_Atlas_SubBranchTag>
   <TM_TreeOfKnowledge_InspectCapActive>Лимит рощи: {0}/{1} активных Деревьев Знаний</TM_TreeOfKnowledge_InspectCapActive>
   <TM_TreeOfKnowledge_InspectCapPaused>Рост остановлен: достигнут лимит в {0} Деревьев Знаний (на карте: {1})</TM_TreeOfKnowledge_InspectCapPaused>
-  <TM_TreeOfKnowledge_InspectAetherHalted>Эфирное голодание ({0}% &lt; 25%): увядает без маны (нет древесины) · Потребление рощи ×{2} (деревьев: {1})</TM_TreeOfKnowledge_InspectAetherHalted>
+  <TM_TreeOfKnowledge_InspectAetherHalted>Эфирное голодание ({0}% &lt; 25%, &gt;= 1 сут.): сруб ничего не даст и выплеснет пустотную ману · Потребление рощи ×{2} (деревьев: {1})</TM_TreeOfKnowledge_InspectAetherHalted>
   <TM_TreeOfKnowledge_InspectAetherSlowed>Нехватка эфира ({0}%): скорость роста {1}% · Потребление рощи ×{3} (деревьев: {2})</TM_TreeOfKnowledge_InspectAetherSlowed>
   <TM_TreeOfKnowledge_InspectAetherHealthy>Питание эфиром ({0}%): скорость роста {1}% · Потребление рощи ×{3} (деревьев: {2})</TM_TreeOfKnowledge_InspectAetherHealthy>
   <TM_TreeOfKnowledge_MaxCapReached>достигнут лимит в {0} Деревьев Знаний на карту</TM_TreeOfKnowledge_MaxCapReached>
@@ -196,5 +196,7 @@
   <TM_Atlas_RingBadge_2>Круг II · Печать ветки</TM_Atlas_RingBadge_2>
   <TM_Atlas_RingBadge_3>Круг III · Суб-ядро</TM_Atlas_RingBadge_3>
   <TM_Atlas_RingBadge_4>Круг IV · Ключевые узлы</TM_Atlas_RingBadge_4>
-  <TM_TreeOfKnowledge_InspectAetherPaused>Нехватка эфира ({0}% &lt; 25%): рост приостановлен (усыхание выкл.) · Расход рощи ×{2} ({1} дер.)</TM_TreeOfKnowledge_InspectAetherPaused>
+  <TM_TreeOfKnowledge_InspectAetherPaused>Эфирное голодание ({0}% &lt; 25%): рост приостановлен (штраф голодания выкл.) · Потребление рощи ×{2} (деревьев: {1})</TM_TreeOfKnowledge_InspectAetherPaused>
+  <TM_TreeOfKnowledge_InspectAetherStarving>Эфирное голодание ({0}% &lt; 25%): рост остановлен ({1}% до выброса пустоты) · Потребление рощи ×{3} (деревьев: {2})</TM_TreeOfKnowledge_InspectAetherStarving>
+  <TM_TreeOfKnowledge_VoidBurstMessage>Истощённое Дерево Познания не дало древесины и выплеснуло облако пустотной маны!</TM_TreeOfKnowledge_VoidBurstMessage>
 </LanguageData>

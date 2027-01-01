@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <TM_Atlas_Title>コロニー・アトラス</TM_Atlas_Title>
   <TM_Atlas_StatPartLabel>コロニー・アトラス</TM_Atlas_StatPartLabel>
@@ -133,7 +133,7 @@
   <TM_Atlas_SubBranchTag>サブブランチ</TM_Atlas_SubBranchTag>
   <TM_TreeOfKnowledge_InspectCapActive>木立の上限: {0}/{1} 本の知識の樹が稼働中</TM_TreeOfKnowledge_InspectCapActive>
   <TM_TreeOfKnowledge_InspectCapPaused>成長停止: 知識の樹の上限 {0} 本に到達（マップ上 {1} 本）</TM_TreeOfKnowledge_InspectCapPaused>
-  <TM_TreeOfKnowledge_InspectAetherHalted>エーテル枯渇 ({0}% &lt; 25%): マナ不足で枯死進行中（木材収穫なし） · 木立吸収 ×{2} ({1} 本)</TM_TreeOfKnowledge_InspectAetherHalted>
+  <TM_TreeOfKnowledge_InspectAetherHalted>エーテル欠乏（{0}% &lt; 25%、1日以上）：伐採しても何も得られず虚空マナを噴出 · 森の消費 ×{2}（{1}本）</TM_TreeOfKnowledge_InspectAetherHalted>
   <TM_TreeOfKnowledge_InspectAetherSlowed>エーテル不足 ({0}%): 成長速度 {1}% · 木立吸収 ×{3} ({2} 本)</TM_TreeOfKnowledge_InspectAetherSlowed>
   <TM_TreeOfKnowledge_InspectAetherHealthy>エーテル供給 ({0}%): 成長速度 {1}% · 木立吸収 ×{3} ({2} 本)</TM_TreeOfKnowledge_InspectAetherHealthy>
   <TM_TreeOfKnowledge_MaxCapReached>マップあたりの知識の樹の上限（{0}本）に達しています</TM_TreeOfKnowledge_MaxCapReached>
@@ -196,5 +196,7 @@
   <TM_Atlas_RingBadge_2>第II環 · 分岐の印章</TM_Atlas_RingBadge_2>
   <TM_Atlas_RingBadge_3>第III環 · サブコア</TM_Atlas_RingBadge_3>
   <TM_Atlas_RingBadge_4>第IV環 · 基石ノード</TM_Atlas_RingBadge_4>
-  <TM_TreeOfKnowledge_InspectAetherPaused>エーテル不足（{0}% &lt; 25%）: 成長停止（枯死無効） · 群生消費 ×{2}（{1}本）</TM_TreeOfKnowledge_InspectAetherPaused>
+  <TM_TreeOfKnowledge_InspectAetherPaused>エーテル欠乏（{0}% &lt; 25%）：成長停止（欠乏ペナルティ無効） · 森の消費 ×{2}（{1}本）</TM_TreeOfKnowledge_InspectAetherPaused>
+  <TM_TreeOfKnowledge_InspectAetherStarving>エーテル欠乏（{0}% &lt; 25%）：成長停止（虚空噴出まで {1}%） · 森の消費 ×{3}（{2}本）</TM_TreeOfKnowledge_InspectAetherStarving>
+  <TM_TreeOfKnowledge_VoidBurstMessage>エーテル欠乏の知識の木は何も生み出さず、濃密な虚空マナを噴出した！</TM_TreeOfKnowledge_VoidBurstMessage>
 </LanguageData>

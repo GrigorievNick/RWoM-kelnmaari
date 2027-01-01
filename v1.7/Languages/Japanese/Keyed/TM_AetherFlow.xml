@@ -347,4 +347,18 @@
   <TM_AetherWorld_LayerTip>惑星エーテル流オーバーレイを地表・軌道・両方の間で切り替えます。</TM_AetherWorld_LayerTip>
   <TM_AetherSource_ParacyteLive>パラサイト上限: {0}/{1} ({2}株 + 魔導師{3}pt) · ペナルティなし</TM_AetherSource_ParacyteLive>
   <TM_AetherSource_ParacyteLivePenalty>パラサイト上限: {0}/{1} ({2}株 + 魔導師{3}pt) · -{4}/ステップ回復</TM_AetherSource_ParacyteLivePenalty>
+  <TM_AetherPump_ModePipedLine>モード：配管網 -&gt; {0}</TM_AetherPump_ModePipedLine>
+  <TM_AetherPump_PushingFluid>送出中：{0}</TM_AetherPump_PushingFluid>
+  <TM_AetherPump_StandaloneNoConsumers>モード：単独（気流のみ — 接続配管に稼働中の消費設備なし）</TM_AetherPump_StandaloneNoConsumers>
+  <TM_AetherPump_StandaloneUnpiped>モード：単独（気流のみ — 導管に未接続）</TM_AetherPump_StandaloneUnpiped>
+  <TM_AetherNode_Cryst>結晶器</TM_AetherNode_Cryst>
+  <TM_AetherNode_Tank>貯蔵槽</TM_AetherNode_Tank>
+  <TM_AetherNode_Outlet>排出口</TM_AetherNode_Outlet>
+  <TM_AetherNode_Turret>タレット</TM_AetherNode_Turret>
+  <TM_AetherNode_Heart>核</TM_AetherNode_Heart>
+  <TM_AetherNode_Device>装置</TM_AetherNode_Device>
+  <TM_AetherPipe_Connected>導管：接続済み</TM_AetherPipe_Connected>
+  <TM_AetherPipe_NotConnected>導管：未接続</TM_AetherPipe_NotConnected>
+  <TM_AetherCrystallizer_Offline>停止中（停電・故障・スイッチOFF）</TM_AetherCrystallizer_Offline>
+  <TM_AetherReservoir_AutoBufferPriority>自動バッファは貯蔵より先に接続設備へ供給します</TM_AetherReservoir_AutoBufferPriority>
 </LanguageData>

@@ -347,4 +347,18 @@
   <TM_AetherWorld_LayerTip>在地表、轨道或双层之间切换全球以太流覆盖层。</TM_AetherWorld_LayerTip>
   <TM_AetherSource_ParacyteLive>寄生藤上限：{0}/{1}（{2} 株 + {3} 法师点数）· 无惩罚</TM_AetherSource_ParacyteLive>
   <TM_AetherSource_ParacyteLivePenalty>寄生藤上限：{0}/{1}（{2} 株 + {3} 法师点数）· -{4}/步回复</TM_AetherSource_ParacyteLivePenalty>
+  <TM_AetherPump_ModePipedLine>模式：管网输送 -&gt; {0}</TM_AetherPump_ModePipedLine>
+  <TM_AetherPump_PushingFluid>当前输送：{0}</TM_AetherPump_PushingFluid>
+  <TM_AetherPump_StandaloneNoConsumers>模式：独立（仅改变气流——所连管网无可用接收端）</TM_AetherPump_StandaloneNoConsumers>
+  <TM_AetherPump_StandaloneUnpiped>模式：独立（仅改变气流——未连接导管）</TM_AetherPump_StandaloneUnpiped>
+  <TM_AetherNode_Cryst>结晶器</TM_AetherNode_Cryst>
+  <TM_AetherNode_Tank>储罐</TM_AetherNode_Tank>
+  <TM_AetherNode_Outlet>出口</TM_AetherNode_Outlet>
+  <TM_AetherNode_Turret>炮塔</TM_AetherNode_Turret>
+  <TM_AetherNode_Heart>核心</TM_AetherNode_Heart>
+  <TM_AetherNode_Device>设备</TM_AetherNode_Device>
+  <TM_AetherPipe_Connected>导管：已连接</TM_AetherPipe_Connected>
+  <TM_AetherPipe_NotConnected>导管：未连接</TM_AetherPipe_NotConnected>
+  <TM_AetherCrystallizer_Offline>离线（断电、故障或已关闭）</TM_AetherCrystallizer_Offline>
+  <TM_AetherReservoir_AutoBufferPriority>自动缓冲会优先供给已连接的耗能设备</TM_AetherReservoir_AutoBufferPriority>
 </LanguageData>

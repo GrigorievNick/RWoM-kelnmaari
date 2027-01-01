@@ -347,4 +347,18 @@ Exclusively usable by non-gifted combatants (no magic/might class).</TM_AetherBe
   <TM_AetherWorld_LayerTip>Switch planetary Aether flow overlay between Surface, Orbit, or Both layers.</TM_AetherWorld_LayerTip>
   <TM_AetherSource_ParacyteLive>Paracyte cap: {0}/{1} ({2} bushes + {3} from mages) · no penalty</TM_AetherSource_ParacyteLive>
   <TM_AetherSource_ParacyteLivePenalty>Paracyte cap: {0}/{1} ({2} bushes + {3} from mages) · -{4}/step regen</TM_AetherSource_ParacyteLivePenalty>
+  <TM_AetherPump_ModePipedLine>Mode: Pipe Network -&gt; {0}</TM_AetherPump_ModePipedLine>
+  <TM_AetherPump_PushingFluid>Active fluid: {0}</TM_AetherPump_PushingFluid>
+  <TM_AetherPump_StandaloneNoConsumers>Mode: Standalone (air only — no active consumers on connected pipe)</TM_AetherPump_StandaloneNoConsumers>
+  <TM_AetherPump_StandaloneUnpiped>Mode: Standalone (air only — not connected to conduits)</TM_AetherPump_StandaloneUnpiped>
+  <TM_AetherNode_Cryst>cryst.</TM_AetherNode_Cryst>
+  <TM_AetherNode_Tank>tank</TM_AetherNode_Tank>
+  <TM_AetherNode_Outlet>outlet</TM_AetherNode_Outlet>
+  <TM_AetherNode_Turret>turret</TM_AetherNode_Turret>
+  <TM_AetherNode_Heart>heart</TM_AetherNode_Heart>
+  <TM_AetherNode_Device>device</TM_AetherNode_Device>
+  <TM_AetherPipe_Connected>Conduit: connected</TM_AetherPipe_Connected>
+  <TM_AetherPipe_NotConnected>Conduit: NOT connected</TM_AetherPipe_NotConnected>
+  <TM_AetherCrystallizer_Offline>Offline (unpowered, broken, or switched off)</TM_AetherCrystallizer_Offline>
+  <TM_AetherReservoir_AutoBufferPriority>Auto-Buffer feeds connected consumers before storing</TM_AetherReservoir_AutoBufferPriority>
 </LanguageData>

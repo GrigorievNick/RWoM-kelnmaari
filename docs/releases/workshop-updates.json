@@ -1,15 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "mods": [
     {
       "id": "content",
       "packageId": "Torann.ARimworldOfMagic",
       "workshopId": 3823345404,
       "name": "A RimWorld of Magic",
-      "version": "1.7.2.141",
-      "updatedDate": "2026-12-31",
+      "version": "1.7.2.142",
+      "updatedDate": "2027-01-01",
       "changelog": [
+        {
+          "version": "1.7.2.142",
+          "date": "2027-01-01",
+          "note": "AetherFlow pipe UX overhaul (BFS directional flow chevrons, active fluid color, pipe network highlights, pump Mode/Active fluid/status indicator, Auto-Buffer priority hint, 9-lang TM_AetherFlow.xml); Tree of Knowledge Void burst on starvation instead of withering (9-lang TM_ColonyAtlas.xml); Spirit Rebirth Pawn.Kill soul-stone protection, exclude spirit/undead from beta custom classes, block class reassignment on Spirit Rebirth pawns; AutoCast ActualManaCost/ActualStaminaCost checks; HediffComp_FriendlyBuffAura buffs all allies per pulse with persisted nextXpTick; refreshed Hero-style Workshop Preview.png."
+        },
         {
           "version": "1.7.2.141",
           "date": "2026-12-31",
@@ -64,11 +69,6 @@
           "version": "1.7.2.131",
           "date": "2026-12-28",
           "note": "Major Waylith-native GPU VFX & performance overhaul (Waves 1-8 + live deepscan fixes): instanced GPU shaders for Aether streamlines and class auras, persistent VRAM SSBO for Aether field overlay (-64.7% MapComponentUpdate), dynamic on-demand Harmony patches (thermal, spirit, academy, fertility grid, dormant golem AI, crab carrier, ThoughtSuppression, loading ability toil), cached ThingDef lookup in TM_IdeologyApparelEquivalence, non-blocking Aether flow consumption, background resonance drift + FastSin LUT (-80.6% MapComponentTick), cached Aether overlay HUD texture/strings (-41.3% Overlay OnGUI, -94.3% GC alloc), and zero-alloc CompTick/autocast/passive paths (-44.6% RWoM Self Time, -45.7% calls, -42.1% Gen0 GC). Also includes PRs #52-#55 (battle branding settings & targets), gizmo right-click fix (Incite Passion/autocast), GPU VFX batch, crystallizer 2-stage UI, manhunter targeting fix, and initiation messages."
-        },
-        {
-          "version": "1.7.2.130",
-          "date": "2026-12-28",
-          "note": "Extensible dynamic TMAetherImpurityDef channels (slots 4+) in ViscousAetherSolver, unified fluid filter dropdowns with defName persistence across pumps/outlets/crystallizers/reservoirs, strict PureManaOnly blocking for addon impurities, dynamic impurity % readouts in Automation Thresholds & Crucible sensors, and sparse save persistence for addon channels."
         }
       ]
     },
@@ -77,9 +77,14 @@
       "packageId": "huginn.rwom.core",
       "workshopId": 3833946439,
       "name": "RWoM Core",
-      "version": "1.7.2.8",
-      "updatedDate": "2026-12-31",
+      "version": "1.7.2.9",
+      "updatedDate": "2027-01-01",
       "changelog": [
+        {
+          "version": "1.7.2.9",
+          "date": "2027-01-01",
+          "note": "Refresh Hero-style Workshop Preview.png to match the unified Aetheric collection branding; no API or binary changes."
+        },
         {
           "version": "1.7.2.8",
           "date": "2026-12-31",
@@ -117,9 +122,14 @@
       "packageId": "huginn.rwom.integrations",
       "workshopId": 3833946677,
       "name": "RWoM Integrations",
-      "version": "1.7.2.55",
-      "updatedDate": "2026-12-31",
+      "version": "1.7.2.56",
+      "updatedDate": "2027-01-01",
       "changelog": [
+        {
+          "version": "1.7.2.56",
+          "date": "2027-01-01",
+          "note": "Add StorageFrameworkAdapter and StorageCompat_Patches.xml for Adaptive Storage Framework, LWM Deep Storage, OgreStack/Stack XXL, Neat/Reel/Gravship/Simple/Primitive/VFE storage packs (supporting RWoM: Aether Storage); refresh Hero-style Workshop Preview.png."
+        },
         {
           "version": "1.7.2.55",
           "date": "2026-12-31",
@@ -174,11 +184,6 @@
           "version": "1.7.2.45",
           "date": "2026-12-26",
           "note": "Add BenchDiagnosticsIntegration (IBenchHookReporter) reporting external Harmony patch owners on ForbidUtility.IsForbidden, BillStack.AnyShouldDoNow, Building_WorkTable.UsableForBillsAfterFueling, Bill.PawnAllowedToStartAnew, WorkGiver_DoMagicBill.JobOnThing, and FloatMenuOptionProvider_WorkGivers.GetWorkGiverOption inside the Check workers dialog."
-        },
-        {
-          "version": "1.7.2.44",
-          "date": "2026-12-26",
-          "note": "Add optional Micro Designations (avilmask.MicroDesignations) compatibility: mark TM_CreateSkeletonMR as ignored (prevents dead DesignationDefs/corpse comp pollution and DoBillsArcaneForge RecipeJobDef log spam), register ArcaneForge_ChunkToMagicyte by defName for DoBill, and enforce spirit, mana (>= 50), and skill checks in MicroDesignationsAdapter."
         }
       ]
     },

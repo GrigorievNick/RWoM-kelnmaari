@@ -18,7 +18,11 @@ namespace TorannMagic.GrimoireEditing
                         Label=trait.degreeDatas?.FirstOrDefault()?.label??trait.defName,Domain=role.ToString()};
                 }
             var seen=new HashSet<string>();
-            foreach(var option in ClassGrantTool.Options())if(seen.Add(option.Id))yield return option;
+            foreach(var option in ClassGrantTool.Options())
+            {
+                if(option==null || option.Id=="Lich" || option.Id=="TM_Possessor" || option.Id=="TM_Possessed")continue;
+                if(seen.Add(option.Id))yield return option;
+            }
             if(!beta)
                 foreach(var name in TM_ClassGroups.MagicEntriesField.Select(e=>e.trait).Concat(TM_ClassGroups.MightEntriesField.Select(e=>e.trait)))
                 {

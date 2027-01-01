@@ -123,6 +123,8 @@ namespace TorannMagic.AetherFlow
         private AetherFluidSelection selectedFluid = AetherFluidSelection.Any;
         private string selectedFluidDefName;
         private float lastStepTransferred;
+        private int lastTransferredSlot = -2; // -2 = none, -1 = pure mana, 0..N = impurity
+        private bool lastPipedModeActive;
 
         // Threshold automation (safe presets enabled by default)
         private bool enableImpurityThreshold = true;
@@ -217,6 +219,8 @@ namespace TorannMagic.AetherFlow
         public bool IsIntakeReservePaused => intakeReservePaused;
         public bool IsOutputPressurePaused => outputPressurePaused;
         public float LastStepTransferred => lastStepTransferred;
+        public int LastTransferredSlot => lastTransferredSlot;
+        public bool LastPipedModeActive => lastPipedModeActive;
 
         public CompProperties_AetherPump Props => (CompProperties_AetherPump)props;
 
@@ -348,6 +352,8 @@ namespace TorannMagic.AetherFlow
         public void TickFluidStep(MapComponent_AetherFlow comp, ViscousAetherSolver solver)
         {
             lastStepTransferred = 0f;
+            lastTransferredSlot = -2;
+            lastPipedModeActive = false;
             if (!IsActive || solver == null)
             {
                 isStandbyIdle = false;
@@ -608,10 +614,13 @@ namespace TorannMagic.AetherFlow
 
         private void TickPipedExtraction(AetherPipeNetwork net, ViscousAetherSolver solver)
         {
+            lastPipedModeActive = true;
             IntVec3 origin = parent.Position;
             outputPressurePaused = false;
             // Sustained pipe throughput (scaled by pump transferRatePerStep; slightly faster with 13-cell r=2 intake)
             float pipeBudget = Props.transferRatePerStep * 1.25f;
+            int bestSlot = -2;
+            float bestSlotTransferred = 0f;
 
             // A. Extract selected impurities first if filter permits impurities
             if (!string.IsNullOrEmpty(selectedFluidDefName) || selectedFluid != AetherFluidSelection.PureManaOnly)
@@ -623,6 +632,7 @@ namespace TorannMagic.AetherFlow
                     {
                         if (!AetherFluidUtility.MatchesFilter(selectedFluid, selectedFluidDefName, slot)) continue;
 
+                        float slotTransferred = 0f;
                         for (int k = 0; k < IntakeOffsets.Length && pipeBudget > 0.001f; k++)
                         {
                             if (!TryGetReachableIntakeCellIndex(solver, origin, k, out int idx))
@@ -641,7 +651,14 @@ namespace TorannMagic.AetherFlow
                                 solver.ConsumeImpurityImmediate(idx, slot, acceptedPipe / AetherFluidUtility.ImpurityToPipeUnits);
                                 pipeBudget -= acceptedPipe;
                                 lastStepTransferred += acceptedPipe;
+                                slotTransferred += acceptedPipe;
                             }
+                        }
+
+                        if (slotTransferred > bestSlotTransferred)
+                        {
+                            bestSlotTransferred = slotTransferred;
+                            bestSlot = slot;
                         }
                     }
                 }
@@ -659,6 +676,7 @@ namespace TorannMagic.AetherFlow
                 {
                     // Cap pure mana draw at 0.20/step (800 u/day) so 1 industrial pump + 1 crystallizer (500 u + 22500t) yields 1.0 Pure Crystal/day.
                     float pureBudget = Mathf.Min(pipeBudget, 0.20f);
+                    float pureTransferred = 0f;
                     for (int k = 0; k < IntakeOffsets.Length && pureBudget > 0.001f; k++)
                     {
                         if (!TryGetReachableIntakeCellIndex(solver, origin, k, out int idx))
@@ -678,7 +696,14 @@ namespace TorannMagic.AetherFlow
                             solver.ConsumeDensityImmediate(idx, accepted);
                             pureBudget -= accepted;
                             lastStepTransferred += accepted;
+                            pureTransferred += accepted;
                         }
+                    }
+
+                    if (pureTransferred > bestSlotTransferred)
+                    {
+                        bestSlotTransferred = pureTransferred;
+                        bestSlot = -1;
                     }
                 }
             }
@@ -686,6 +711,8 @@ namespace TorannMagic.AetherFlow
             {
                 intakeReservePaused = false;
             }
+
+            lastTransferredSlot = bestSlot;
         }
 
         public override IEnumerable<Gizmo> CompGetGizmosExtra()
@@ -778,11 +805,63 @@ namespace TorannMagic.AetherFlow
             return null;
         }
 
+        public override void PostDraw()
+        {
+            base.PostDraw();
+            if (parent == null || !parent.Spawned || !IsActive) return;
+
+            bool flowing = lastStepTransferred > 0.0001f;
+            Color barCol;
+            float fill;
+            if (flowing && lastPipedModeActive)
+            {
+                int colorSlot = lastTransferredSlot >= -1 ? lastTransferredSlot : -1;
+                barCol = AetherFluidUtility.GetFluidColor(colorSlot);
+                fill = 1f;
+            }
+            else if (flowing)
+            {
+                barCol = new Color(0.48f, 0.78f, 0.92f);
+                fill = 0.65f;
+            }
+            else if (isStandbyIdle)
+            {
+                barCol = new Color(0.92f, 0.68f, 0.22f);
+                fill = 0.30f;
+            }
+            else
+            {
+                return;
+            }
+
+            GenDraw.FillableBarRequest r = default;
+            r.center = parent.DrawPos + Vector3.up * 0.1f + new Vector3(0f, 0f, -0.42f);
+            r.size = new Vector2(0.62f, 0.09f);
+            r.fillPercent = fill;
+            r.filledMat = SolidColorMaterials.SimpleSolidColorMaterial(barCol);
+            r.unfilledMat = SolidColorMaterials.SimpleSolidColorMaterial(new Color(0.12f, 0.14f, 0.18f));
+            r.margin = 0.02f;
+            GenDraw.DrawFillableBar(r);
+        }
+
         public override void PostDrawExtraSelectionOverlays()
         {
             base.PostDrawExtraSelectionOverlays();
             if (parent?.Map != null)
-                MapComponent_AetherFlow.For(parent.Map)?.DrawPipeConduitHighlights();
+                MapComponent_AetherFlow.For(parent.Map)?.DrawPipeNetworkHighlights(parent);
+        }
+
+        private static string FormatNetworkTargetsSummary(AetherPipeNetwork net)
+        {
+            if (net == null) return "0";
+            var parts = new List<string>(6);
+            if (net.Crystallizers.Count > 0) parts.Add(net.Crystallizers.Count + " " + "TM_AetherNode_Cryst".TranslateSimple());
+            if (net.Reservoirs.Count > 0) parts.Add(net.Reservoirs.Count + " " + "TM_AetherNode_Tank".TranslateSimple());
+            if (net.Outlets.Count > 0) parts.Add(net.Outlets.Count + " " + "TM_AetherNode_Outlet".TranslateSimple());
+            if (net.Turrets.Count > 0) parts.Add(net.Turrets.Count + " " + "TM_AetherNode_Turret".TranslateSimple());
+            if (net.ColonyHearts.Count > 0) parts.Add(net.ColonyHearts.Count + " " + "TM_AetherNode_Heart".TranslateSimple());
+            if (net.ExternalConsumers.Count > 0) parts.Add(net.ExternalConsumers.Count + " " + "TM_AetherNode_Device".TranslateSimple());
+            return parts.Count > 0 ? string.Join(", ", parts) : "0";
         }
 
         public override string CompInspectStringExtra()
@@ -797,10 +876,16 @@ namespace TorannMagic.AetherFlow
                 AetherPipeNetwork net = flow?.GetPipeNetworkFor(parent);
                 if (net != null && net.HasDownstreamConsumers(parent))
                 {
+                    int nodeCount = net.Crystallizers.Count + net.Reservoirs.Count + net.Outlets.Count
+                        + net.Turrets.Count + net.ColonyHearts.Count + net.ExternalConsumers.Count;
+                    string modeLine = "\n" + "TM_AetherPump_ModePipedLine".Translate(FormatNetworkTargetsSummary(net));
+                    string flowLine = lastStepTransferred > 0.0001f && lastTransferredSlot >= -1
+                        ? "\n" + "TM_AetherPump_PushingFluid".Translate(AetherFluidUtility.GetSlotLabel(lastTransferredSlot))
+                        : string.Empty;
                     return "TM_AetherPump_PipedInspect".Translate(
                         filt,
                         (lastStepTransferred * 4f).ToString("F2"),
-                        net.Crystallizers.Count + net.Reservoirs.Count + net.Outlets.Count + net.Turrets.Count) + suffix;
+                        nodeCount) + modeLine + flowLine + suffix;
                 }
 
                 if (flow != null)
@@ -810,7 +895,12 @@ namespace TorannMagic.AetherFlow
                         : "TM_AetherPump_ModeVacuum".TranslateSimple();
                     int inPct = Mathf.RoundToInt(flow.SampleCell(IntakeCell).Density * 100f);
                     int outPct = Mathf.RoundToInt(flow.SampleCell(OutputCell).Density * 100f);
-                    return "TM_AetherPump_Inspect".Translate(m, inPct, outPct) + "\n" + "TM_AetherPump_FilterLine".Translate(filt) + suffix;
+                    string standaloneHint = net != null && net.ConduitCells.Count > 0
+                        ? "\n" + "TM_AetherPump_StandaloneNoConsumers".TranslateSimple()
+                        : "\n" + "TM_AetherPump_StandaloneUnpiped".TranslateSimple();
+                    return "TM_AetherPump_Inspect".Translate(m, inPct, outPct)
+                        + "\n" + "TM_AetherPump_FilterLine".Translate(filt)
+                        + standaloneHint + suffix;
                 }
             }
             return "TM_AetherPump_FilterLine".Translate(filt);
@@ -1119,7 +1209,7 @@ namespace TorannMagic.AetherFlow
         public override void PostDraw()
         {
             base.PostDraw();
-            if (parent == null || !parent.Spawned || TotalStoredUnits <= 0.2f) return;
+            if (parent == null || !parent.Spawned || TotalStoredUnits <= 0.05f) return;
 
             Color barCol = AetherFluidUtility.GetFluidColor(StoredImpuritySlot);
             GenDraw.FillableBarRequest r = default;
@@ -1182,7 +1272,7 @@ namespace TorannMagic.AetherFlow
         {
             base.PostDrawExtraSelectionOverlays();
             if (parent?.Map != null)
-                MapComponent_AetherFlow.For(parent.Map)?.DrawPipeConduitHighlights();
+                MapComponent_AetherFlow.For(parent.Map)?.DrawPipeNetworkHighlights(parent);
         }
 
         public override string CompInspectStringExtra()
@@ -1203,6 +1293,20 @@ namespace TorannMagic.AetherFlow
             {
                 string impName = TMAetherImpurityRegistry.GetSlot(StoredImpuritySlot)?.LabelCap ?? "Miasma";
                 baseLine += "\n" + "TM_AetherReservoir_ImpurityInspect".Translate(impName, storedImpurityUnits.ToString("F1"));
+            }
+
+            if (parent?.Map != null)
+            {
+                AetherPipeNetwork net = MapComponent_AetherFlow.For(parent.Map)?.GetPipeNetworkFor(parent);
+                bool connected = net != null && net.HasAnyConnection(parent);
+                baseLine += "\n" + (connected
+                    ? "TM_AetherPipe_Connected".TranslateSimple()
+                    : "TM_AetherPipe_NotConnected".TranslateSimple());
+                if (connected && mode == AetherReservoirMode.AutoBuffer
+                    && (net.Crystallizers.Count > 0 || net.Turrets.Count > 0 || net.ColonyHearts.Count > 0 || net.ExternalConsumers.Count > 0))
+                {
+                    baseLine += "\n" + "TM_AetherReservoir_AutoBufferPriority".TranslateSimple();
+                }
             }
             return baseLine;
         }

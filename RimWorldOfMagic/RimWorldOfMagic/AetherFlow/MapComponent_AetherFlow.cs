@@ -538,6 +538,97 @@ namespace TorannMagic.AetherFlow
             }
         }
 
+        /// <summary>
+        /// Highlights only the pipe network connected to <paramref name="focal"/> and draws direct
+        /// flow lines from active pumps on that network to every accepting downstream consumer.
+        /// </summary>
+        public void DrawPipeNetworkHighlights(Thing focal)
+        {
+            if (focal == null || !focal.Spawned || focal.Destroyed) return;
+            EnsurePipeNetworksBuilt();
+            AetherPipeNetwork net = GetPipeNetworkFor(focal);
+            if (net == null || !net.HasAnyConnection(focal))
+            {
+                tmpConduitHighlightCells.Clear();
+                foreach (IntVec3 c in focal.OccupiedRect())
+                    tmpConduitHighlightCells.Add(c);
+                if (tmpConduitHighlightCells.Count > 0)
+                    GenDraw.DrawFieldEdges(tmpConduitHighlightCells, new Color(0.95f, 0.68f, 0.22f));
+                return;
+            }
+
+            bool hasActiveFlow = false;
+            for (int i = 0; i < net.Pumps.Count; i++)
+            {
+                CompAetherPump p = net.Pumps[i];
+                if (p != null && p.IsActive && !p.IsStandbyIdle && p.LastPipedModeActive && p.LastStepTransferred > 0.001f)
+                {
+                    hasActiveFlow = true;
+                    break;
+                }
+            }
+
+            tmpConduitHighlightCells.Clear();
+            foreach (IntVec3 c in net.ConduitCells)
+                tmpConduitHighlightCells.Add(c);
+            if (tmpConduitHighlightCells.Count > 0)
+            {
+                Color edgeCol = hasActiveFlow
+                    ? new Color(0.28f, 0.92f, 1.00f)
+                    : new Color(0.95f, 0.72f, 0.25f);
+                GenDraw.DrawFieldEdges(tmpConduitHighlightCells, edgeCol);
+            }
+
+            // Draw clean link lines from each actively flowing pump to accepting downstream nodes
+            for (int pi = 0; pi < net.Pumps.Count; pi++)
+            {
+                CompAetherPump p = net.Pumps[pi];
+                if (p?.parent == null || !p.parent.Spawned || !p.IsActive || p.IsStandbyIdle
+                    || !p.LastPipedModeActive || p.LastStepTransferred <= 0.001f)
+                {
+                    continue;
+                }
+                Vector3 from = p.parent.TrueCenter();
+                for (int i = 0; i < net.Turrets.Count; i++)
+                {
+                    var t = net.Turrets[i];
+                    if (t?.parent != null && t.parent != p.parent && t.CanAcceptFromPipe)
+                        GenDraw.DrawLineBetween(from, t.parent.TrueCenter(), SimpleColor.Cyan);
+                }
+                for (int i = 0; i < net.ColonyHearts.Count; i++)
+                {
+                    var ch = net.ColonyHearts[i];
+                    if (ch?.parent != null && ch.parent != p.parent && ch.CanAcceptPureManaFromPipe)
+                        GenDraw.DrawLineBetween(from, ch.parent.TrueCenter(), SimpleColor.Cyan);
+                }
+                for (int i = 0; i < net.Crystallizers.Count; i++)
+                {
+                    var cr = net.Crystallizers[i];
+                    if (cr?.parent != null && cr.parent != p.parent && cr.IsActive && !cr.IsFormingCrystal)
+                        GenDraw.DrawLineBetween(from, cr.parent.TrueCenter(), SimpleColor.Cyan);
+                }
+                for (int i = 0; i < net.ExternalConsumers.Count; i++)
+                {
+                    var ext = net.ExternalConsumers[i];
+                    Thing ep = (ext as ThingComp)?.parent;
+                    if (ep != null && ep != p.parent && ext.CanAcceptFromPipe)
+                        GenDraw.DrawLineBetween(from, ep.TrueCenter(), SimpleColor.Cyan);
+                }
+                for (int i = 0; i < net.Reservoirs.Count; i++)
+                {
+                    var res = net.Reservoirs[i];
+                    if (res?.parent != null && res.parent != p.parent && res.CanAcceptFromPipe)
+                        GenDraw.DrawLineBetween(from, res.parent.TrueCenter(), SimpleColor.Green);
+                }
+                for (int i = 0; i < net.Outlets.Count; i++)
+                {
+                    var o = net.Outlets[i];
+                    if (o?.parent != null && o.parent != p.parent && o.IsValveOpen)
+                        GenDraw.DrawLineBetween(from, o.parent.TrueCenter(), SimpleColor.Yellow);
+                }
+            }
+        }
+
         public void MarkPipeNetworksDirty()
         {
             pipeNetworksDirty = true;

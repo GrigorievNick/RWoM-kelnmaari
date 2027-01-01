@@ -321,7 +321,7 @@ namespace TorannMagic.AutoCast
         {
             success = false;
             if (ability == null || !TM_Calc.AutocastTargetAcceptable(casterComp.Pawn, abilitydef, target)) return;
-            if (casterComp.Mana.CurLevel >= abilitydef.manaCost && ability.CooldownTicksLeft <= 0)
+            if (casterComp.Mana.CurLevel >= casterComp.ActualManaCost(abilitydef) && ability.CooldownTicksLeft <= 0)
             {
                 Pawn caster = casterComp.Pawn;
                 LocalTargetInfo jobTarget = target;
@@ -356,7 +356,7 @@ namespace TorannMagic.AutoCast
         {
             success = false;
             if (ability == null || !TM_Calc.AutocastTargetAcceptable(casterComp.Pawn, abilitydef, target)) return;
-            if (casterComp.Stamina.CurLevel >= abilitydef.staminaCost && ability.CooldownTicksLeft <= 0)
+            if (casterComp.Stamina.CurLevel >= casterComp.ActualStaminaCost(abilitydef) && ability.CooldownTicksLeft <= 0)
             {
                 Pawn caster = casterComp.Pawn;
                 LocalTargetInfo jobTarget = target;
@@ -380,7 +380,7 @@ namespace TorannMagic.AutoCast
         {
             success = false;
             if (ability == null || !TM_Calc.AutocastTargetAcceptable(casterComp.Pawn, abilitydef, target)) return;
-            if (casterComp.Stamina.CurLevel >= abilitydef.staminaCost && ability.CooldownTicksLeft <= 0)
+            if (casterComp.Stamina.CurLevel >= casterComp.ActualStaminaCost(abilitydef) && ability.CooldownTicksLeft <= 0)
             {
                 Pawn caster = casterComp.Pawn;
                 LocalTargetInfo jobTarget = target;
@@ -402,7 +402,7 @@ namespace TorannMagic.AutoCast
         {
             success = false;
             if (ability == null || !TM_Calc.AutocastTargetAcceptable(casterComp.Pawn, abilitydef, target)) return;
-            if (casterComp.Stamina.CurLevel >= abilitydef.staminaCost && ability.CooldownTicksLeft <= 0)
+            if (casterComp.Stamina.CurLevel >= casterComp.ActualStaminaCost(abilitydef) && ability.CooldownTicksLeft <= 0)
             {
                 Pawn caster = casterComp.Pawn;
                 LocalTargetInfo jobTarget = target;
@@ -424,7 +424,7 @@ namespace TorannMagic.AutoCast
         {
             success = false;
             if (ability == null || !TM_Calc.AutocastTargetAcceptable(casterComp.Pawn, abilitydef, target)) return;
-            if (casterComp.Mana.CurLevel >= abilitydef.manaCost && ability.CooldownTicksLeft <= 0)
+            if (casterComp.Mana.CurLevel >= casterComp.ActualManaCost(abilitydef) && ability.CooldownTicksLeft <= 0)
             {
                 Pawn caster = casterComp.Pawn;
                 LocalTargetInfo jobTarget = target;
@@ -446,7 +446,7 @@ namespace TorannMagic.AutoCast
         {
             success = false;
             if (ability == null || !TM_Calc.AutocastTargetAcceptable(casterComp.Pawn, abilitydef, target)) return;
-            if (casterComp.Stamina.CurLevel >= abilitydef.staminaCost && ability.CooldownTicksLeft <= 0)
+            if (casterComp.Stamina.CurLevel >= casterComp.ActualStaminaCost(abilitydef) && ability.CooldownTicksLeft <= 0)
             {
                 Pawn caster = casterComp.Pawn;
                 LocalTargetInfo jobTarget = target;
@@ -468,7 +468,7 @@ namespace TorannMagic.AutoCast
         {
             success = false;
             if (ability == null || !TM_Calc.AutocastTargetAcceptable(casterComp.Pawn, abilitydef, target)) return;
-            if (casterComp.Mana.CurLevel >= abilitydef.manaCost && ability.CooldownTicksLeft <= 0)
+            if (casterComp.Mana.CurLevel >= casterComp.ActualManaCost(abilitydef) && ability.CooldownTicksLeft <= 0)
             {
                 Pawn caster = casterComp.Pawn;
                 LocalTargetInfo jobTarget = target;
@@ -489,7 +489,7 @@ namespace TorannMagic.AutoCast
         public static void Evaluate(CompAbilityUserMight mightComp, TMAbilityDef abilitydef, PawnAbility ability, MightPower power, int minTargetCount, int radiusAround, IntVec3 evaluatedCenter, bool hostile, out bool success)
         {
             success = false;
-            if (mightComp.Stamina.CurLevel >= abilitydef.staminaCost && ability.CooldownTicksLeft <= 0)
+            if (mightComp.Stamina.CurLevel >= mightComp.ActualStaminaCost(abilitydef) && ability.CooldownTicksLeft <= 0)
             {
                 Pawn caster = mightComp.Pawn;
                 List<Pawn> targetList = TM_Calc.FindPawnsNearTarget(caster, radiusAround, evaluatedCenter, hostile);
@@ -526,7 +526,7 @@ namespace TorannMagic.AutoCast
         public static void EvaluateMinRange(CompAbilityUserMight casterComp, TMAbilityDef abilitydef, PawnAbility ability, MightPower power, float minRange, out bool success)
         {
             success = false;
-            if (casterComp.Stamina.CurLevel >= abilitydef.staminaCost && ability.CooldownTicksLeft <= 0)
+            if (casterComp.Stamina.CurLevel >= casterComp.ActualStaminaCost(abilitydef) && ability.CooldownTicksLeft <= 0)
             {
                 Pawn caster = casterComp.Pawn;
                 LocalTargetInfo jobTarget = TM_Calc.FindNearbyEnemy(caster, (int)(abilitydef.MainVerb.range * .9f));
@@ -1136,7 +1136,7 @@ namespace TorannMagic.AutoCast
         public static void Evaluate(CompAbilityUserMight casterComp, TMAbilityDef abilitydef, PawnAbility ability, MightPower power, out bool success)
         {
             success = false;
-            if (casterComp.Stamina.CurLevel >= abilitydef.staminaCost && ability.CooldownTicksLeft <= 0)
+            if (casterComp.Stamina.CurLevel >= casterComp.ActualStaminaCost(abilitydef) && ability.CooldownTicksLeft <= 0)
             {
                 Pawn caster = casterComp.Pawn;
                 LocalTargetInfo jobTarget = TM_Calc.FindNearbyFighter(caster, (int)(abilitydef.MainVerb.range * 1.5f), false);

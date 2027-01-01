@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <TM_Atlas_Title>Colony Atlas</TM_Atlas_Title>
   <TM_Atlas_StatPartLabel>Colony Atlas</TM_Atlas_StatPartLabel>
@@ -133,7 +133,7 @@
   <TM_Atlas_SubBranchTag>Sub-Branch</TM_Atlas_SubBranchTag>
   <TM_TreeOfKnowledge_InspectCapActive>Grove limit: {0}/{1} active Trees of Knowledge</TM_TreeOfKnowledge_InspectCapActive>
   <TM_TreeOfKnowledge_InspectCapPaused>Growth halted: limit of {0} Trees of Knowledge reached ({1} on map)</TM_TreeOfKnowledge_InspectCapPaused>
-  <TM_TreeOfKnowledge_InspectAetherHalted>Aether starved ({0}% &lt; 25%): withering without mana (no wood yield) · Grove drain ×{2} ({1} trees)</TM_TreeOfKnowledge_InspectAetherHalted>
+  <TM_TreeOfKnowledge_InspectAetherHalted>Aether starved ({0}% &lt; 25%, &gt;= 1d): felling yields nothing &amp; bursts Void mana · Grove drain ×{2} ({1} trees)</TM_TreeOfKnowledge_InspectAetherHalted>
   <TM_TreeOfKnowledge_InspectAetherSlowed>Low Aether ({0}%): growth speed {1}% · Grove drain ×{3} ({2} trees)</TM_TreeOfKnowledge_InspectAetherSlowed>
   <TM_TreeOfKnowledge_InspectAetherHealthy>Aether nourishment ({0}%): growth speed {1}% · Grove drain ×{3} ({2} trees)</TM_TreeOfKnowledge_InspectAetherHealthy>
   <TM_TreeOfKnowledge_MaxCapReached>limit of {0} Trees of Knowledge per map reached</TM_TreeOfKnowledge_MaxCapReached>
@@ -196,5 +196,7 @@
   <TM_Atlas_RingBadge_2>Ring II · Branch Seal</TM_Atlas_RingBadge_2>
   <TM_Atlas_RingBadge_3>Ring III · Sub-Core</TM_Atlas_RingBadge_3>
   <TM_Atlas_RingBadge_4>Ring IV · Keystones</TM_Atlas_RingBadge_4>
-  <TM_TreeOfKnowledge_InspectAetherPaused>Aether starved ({0}% &lt; 25%): growth paused (withering disabled) · Grove drain ×{2} ({1} trees)</TM_TreeOfKnowledge_InspectAetherPaused>
+  <TM_TreeOfKnowledge_InspectAetherPaused>Aether starved ({0}% &lt; 25%): growth paused (starvation penalty disabled) · Grove drain ×{2} ({1} trees)</TM_TreeOfKnowledge_InspectAetherPaused>
+  <TM_TreeOfKnowledge_InspectAetherStarving>Aether starved ({0}% &lt; 25%): growth paused ({1}% to Void burst) · Grove drain ×{3} ({2} trees)</TM_TreeOfKnowledge_InspectAetherStarving>
+  <TM_TreeOfKnowledge_VoidBurstMessage>The starved Tree of Knowledge yielded nothing and burst with dense Void mana!</TM_TreeOfKnowledge_VoidBurstMessage>
 </LanguageData>

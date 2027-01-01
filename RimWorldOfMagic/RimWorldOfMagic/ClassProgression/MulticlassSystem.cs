@@ -82,7 +82,8 @@ namespace TorannMagic.ClassProgression
                         seen.Add("custom:" + dn);
                 }
             }
-            if (TorannMagicDefOf.TM_Possessor != null && traits.HasTrait(TorannMagicDefOf.TM_Possessor))
+            if ((TorannMagicDefOf.TM_Possessor != null && traits.HasTrait(TorannMagicDefOf.TM_Possessor))
+                || SpiritRebirthState.TryGet(pawn, out _))
                 seen.Add("special:TM_Possessor");
             return seen.Count;
         }

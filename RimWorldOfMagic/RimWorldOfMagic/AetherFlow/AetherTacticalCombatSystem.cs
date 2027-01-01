@@ -1408,7 +1408,7 @@ namespace TorannMagic.AetherFlow
             base.PostDrawExtraSelectionOverlays();
             if (parent?.Map == null) return;
             GenDraw.DrawRadiusRing(parent.Position, EffectiveRadius, new Color(0.45f, 0.88f, 1.00f));
-            MapComponent_AetherFlow.For(parent.Map)?.DrawPipeConduitHighlights();
+            MapComponent_AetherFlow.For(parent.Map)?.DrawPipeNetworkHighlights(parent);
         }
 
         public override string CompInspectStringExtra()
@@ -1663,7 +1663,7 @@ namespace TorannMagic.AetherFlow
         {
             base.PostDrawExtraSelectionOverlays();
             if (parent?.Map != null)
-                MapComponent_AetherFlow.For(parent.Map)?.DrawPipeConduitHighlights();
+                MapComponent_AetherFlow.For(parent.Map)?.DrawPipeNetworkHighlights(parent);
         }
 
         public override string CompInspectStringExtra()

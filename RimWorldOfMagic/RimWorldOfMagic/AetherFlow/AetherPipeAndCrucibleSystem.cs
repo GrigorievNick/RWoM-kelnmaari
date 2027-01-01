@@ -234,6 +234,27 @@ namespace TorannMagic.AetherFlow
         public readonly List<ColonyAtlas.CompColonyHeart> ColonyHearts = new List<ColonyAtlas.CompColonyHeart>();
         public readonly List<IAetherPipeConsumer> ExternalConsumers = new List<IAetherPipeConsumer>();
 
+        /// <summary>
+        /// True if <paramref name="self"/> is connected to at least one conduit cell or another pipe-network node.
+        /// Prevents standalone buildings (which get a trivial 1-node graph during network build) from reporting as connected.
+        /// </summary>
+        public bool HasAnyConnection(Thing self)
+        {
+            if (ConduitCells.Count > 0) return true;
+            for (int i = 0; i < Pumps.Count; i++) if (Pumps[i]?.parent != null && Pumps[i].parent != self) return true;
+            for (int i = 0; i < Outlets.Count; i++) if (Outlets[i]?.parent != null && Outlets[i].parent != self) return true;
+            for (int i = 0; i < Reservoirs.Count; i++) if (Reservoirs[i]?.parent != null && Reservoirs[i].parent != self) return true;
+            for (int i = 0; i < Crystallizers.Count; i++) if (Crystallizers[i]?.parent != null && Crystallizers[i].parent != self) return true;
+            for (int i = 0; i < Turrets.Count; i++) if (Turrets[i]?.parent != null && Turrets[i].parent != self) return true;
+            for (int i = 0; i < ColonyHearts.Count; i++) if (ColonyHearts[i]?.parent != null && ColonyHearts[i].parent != self) return true;
+            for (int i = 0; i < ExternalConsumers.Count; i++)
+            {
+                Thing ep = (ExternalConsumers[i] as ThingComp)?.parent;
+                if (ep != null && ep != self) return true;
+            }
+            return false;
+        }
+
         public bool HasDownstreamConsumers(Thing sender)
         {
             for (int i = 0; i < Turrets.Count; i++)
@@ -648,7 +669,7 @@ namespace TorannMagic.AetherFlow
         {
             base.PostDrawExtraSelectionOverlays();
             if (parent?.Map != null)
-                MapComponent_AetherFlow.For(parent.Map)?.DrawPipeConduitHighlights();
+                MapComponent_AetherFlow.For(parent.Map)?.DrawPipeNetworkHighlights(parent);
         }
 
         public override string CompInspectStringExtra()
@@ -671,7 +692,8 @@ namespace TorannMagic.AetherFlow
             }
 
             int now = Find.TickManager?.TicksGame ?? 0;
-            bool connected = parent?.Map != null && MapComponent_AetherFlow.For(parent.Map)?.GetPipeNetworkFor(parent) != null;
+            AetherPipeNetwork outletNet = parent?.Map != null ? MapComponent_AetherFlow.For(parent.Map)?.GetPipeNetworkFor(parent) : null;
+            bool connected = outletNet != null && outletNet.HasAnyConnection(parent);
             if (lastDischargedSlot >= -1 && now - lastDischargeTick <= 120)
             {
                 return "TM_AetherOutlet_Active".Translate(
@@ -868,7 +890,7 @@ namespace TorannMagic.AetherFlow
         public override void PostDraw()
         {
             base.PostDraw();
-            if (parent == null || !parent.Spawned || (!isFormingCrystal && accumulatedUnits <= 0.5f)) return;
+            if (parent == null || !parent.Spawned || (!isFormingCrystal && accumulatedUnits <= 0.05f)) return;
 
             int colorSlot = isFormingCrystal ? formationFluidSlot : activeBatchSlot;
             Color barCol = AetherFluidUtility.GetFluidColor(colorSlot == -2 ? -1 : colorSlot);
@@ -932,12 +954,23 @@ namespace TorannMagic.AetherFlow
         {
             base.PostDrawExtraSelectionOverlays();
             if (parent?.Map != null)
-                MapComponent_AetherFlow.For(parent.Map)?.DrawPipeConduitHighlights();
+                MapComponent_AetherFlow.For(parent.Map)?.DrawPipeNetworkHighlights(parent);
         }
 
         public override string CompInspectStringExtra()
         {
             string filt = AetherFluidUtility.GetFilterLabel(targetFilter, targetFilterDefName);
+            string statusSuffix = string.Empty;
+            if (!IsActive)
+                statusSuffix += "\n" + "TM_AetherCrystallizer_Offline".TranslateSimple();
+            if (parent?.Map != null)
+            {
+                AetherPipeNetwork crystNet = MapComponent_AetherFlow.For(parent.Map)?.GetPipeNetworkFor(parent);
+                bool connected = crystNet != null && crystNet.HasAnyConnection(parent);
+                statusSuffix += "\n" + (connected
+                    ? "TM_AetherPipe_Connected".TranslateSimple()
+                    : "TM_AetherPipe_NotConnected".TranslateSimple());
+            }
             if (isFormingCrystal)
             {
                 string formName = AetherFluidUtility.GetSlotLabel(formationFluidSlot);
@@ -947,10 +980,10 @@ namespace TorannMagic.AetherFlow
                     formName,
                     formPct,
                     hoursLeft.ToString("F1"),
-                    filt);
+                    filt) + statusSuffix;
             }
             if (activeBatchSlot == -2 || accumulatedUnits < 0.05f)
-                return "TM_AetherCrystallizer_InspectEmpty".Translate(filt);
+                return "TM_AetherCrystallizer_InspectEmpty".Translate(filt) + statusSuffix;
 
             string batchName = AetherFluidUtility.GetSlotLabel(activeBatchSlot);
             int pct = Mathf.RoundToInt(Progress01 * 100f);
@@ -959,7 +992,7 @@ namespace TorannMagic.AetherFlow
                 pct,
                 accumulatedUnits.ToString("F1"),
                 Props.unitsPerCrystal.ToString("F0"),
-                filt);
+                filt) + statusSuffix;
         }
 
         public override void PostExposeData()

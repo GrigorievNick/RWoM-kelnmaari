@@ -386,17 +386,42 @@ internal static class ColonyAtlasHeartReworkTests
                         Check.Equal(0, starvedTree.AetherStarvationSteps, "With withering disabled, starvation counter stays reset");
                         Check.Equal(0f, Plant_TreeOfKnowledge.EvaluateAetherGrowthMultiplier(0.05f), "With withering disabled, growth is still paused below 25% Aether");
 
-                        // 5. Verify withering toggle ON: mana-starved Tree of Knowledge (< 25% Aether) yields 0 wood if chopped and withers to death!
+                        // 4b. Verify starvation NEVER kills Tree of Knowledge, and high Aether (>= 60%) regenerates prior damage
+                        var regenTree = trees[1];
+                        regenTree.HitPoints = 100;
                         Settings.Instance.treeOfKnowledgeWitherOnStarvation = true;
-                        Check.Equal(0, starvedTree.YieldNow(), "Aether-starved Tree of Knowledge yields 0 wood when chopped");
+                        for (int step = 0; step < 30; step++)
+                            Check.Equal(false, regenTree.ApplyAetherStarvationStep(0.05f), "During drought (<25%), tree never dies from starvation");
+                        Check.Equal(100, regenTree.HitPoints, "Starvation deals zero wither HP damage (death removed)");
+                        for (int step = 0; step < 80; step++)
+                            regenTree.ApplyAetherStarvationStep(1.50f);
+                        Check.Equal(true, regenTree.HitPoints > 100, "High Aether (>= 60%) regenerates lost HP after recovery");
+                        Check.Equal(0, regenTree.AetherStarvationSteps, "High Aether clears starvation counter");
+                        for (int step = 0; step < 1000; step++)
+                            regenTree.ApplyAetherStarvationStep(1.60f);
+                        Check.Equal(true, regenTree.HitPoints <= 300, "Regeneration clamps cleanly at max HP");
 
-                        bool diedFromStarvation = false;
-                        for (int step = 0; step < 2500 && !diedFromStarvation; step++)
-                        {
-                            diedFromStarvation = starvedTree.ApplyAetherStarvationStep(0.05f);
-                        }
-                        Check.Equal(true, diedFromStarvation && (starvedTree.Destroyed || starvedTree.HitPoints == 0),
-                            "Sustained mana starvation (< 25% Aether) withers and kills Tree of Knowledge");
+                        // 5. Verify starvation < 1 day keeps wood yield; >= 1 full day (4000 steps) yields 0 wood, NEVER dies, and bursts Void Haze on felling!
+                        Settings.Instance.treeOfKnowledgeWitherOnStarvation = true;
+                        Check.Equal(false, starvedTree.IsDesiccatedNoWoodYield(), "Below 1 day starvation, tree is not yet desiccated");
+                        for (int step = 0; step < Plant_TreeOfKnowledge.StarvationDayFluidSteps - 1; step++)
+                            Check.Equal(false, starvedTree.ApplyAetherStarvationStep(0.05f), "Tree never dies before 1 full day of starvation");
+                        Check.Equal(false, starvedTree.IsDesiccatedNoWoodYield(), "At 3999/4000 steps, tree is still not desiccated");
+                        Check.Equal(false, starvedTree.ApplyAetherStarvationStep(0.05f), "Tree still never dies at 1 full day of starvation");
+                        Check.Equal(120, starvedTree.HitPoints, "Tree takes zero HP damage even after 1 full day of starvation");
+                        Check.Equal(true, starvedTree.IsDesiccatedNoWoodYield(), "At >= 1 full day of starvation, tree is desiccated");
+                        Check.Equal(0, starvedTree.YieldNow(), "Full-day starved Tree of Knowledge yields 0 wood when felled");
+
+                        // Verify Void Haze burst on felling (via MapComponent_AetherFlow solver)
+                        var burstComp = new MapComponent_AetherFlow(map);
+                        var burstSolver = new ViscousAetherSolver(20, 20, 1.0f);
+                        GrimoireProgressionTests.Set(burstComp, "solver", burstSolver);
+                        map.components = new List<MapComponent> { burstComp };
+                        int voidCells = starvedTree.TriggerVoidManaBurst();
+                        Check.Equal(true, voidCells > 30, "Void burst floods a wide radius around the felled tree");
+                        Check.Equal(true, burstSolver.SampleIndex(burstSolver.CellToIndex(starvedTree.Position.x, starvedTree.Position.z)).GetImpurity(TMAetherImpurityRegistry.SlotVoidHaze) >= 0.99f,
+                            "Center cell saturated with 100% Void Haze on felling");
+                        Check.Equal(0, starvedTree.TriggerVoidManaBurst(), "Void burst triggers only once per tree");
                     }
                     finally
                     {

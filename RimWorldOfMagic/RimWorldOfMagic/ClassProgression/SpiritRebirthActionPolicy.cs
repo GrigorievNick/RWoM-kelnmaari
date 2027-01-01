@@ -25,6 +25,9 @@ namespace TorannMagic.ClassProgression
             if (job.def == JobDefOf.Wait || job.def == JobDefOf.Wait_MaintainPosture) return true;
             if (!SpiritRebirthFormPolicy.IsEthereal(pawn)) return false;
             if (job.def == JobDefOf.Goto || job.def == JobDefOf.Wait_Wander || job.def == JobDefOf.GotoWander) return true;
+            if (job.def == JobDefOf.Wear || job.def == JobDefOf.RemoveApparel || job.def == JobDefOf.DropEquipment
+                || job.def == JobDefOf.TakeInventory || job.def == JobDefOf.UnloadYourInventory
+                || job.def.defName == "HaulToInventory" || job.def.defName == "DropUnusedInventory") return true;
             if (job.def.joyKind != null && pawn.needs?.joy != null) return true;
             if (job.def == JobDefOf.Equip && job.targetA.Thing?.def.IsRangedWeapon == true
                 && DefDatabase<WorkTypeDef>.GetNamedSilentFail("Hunting") is WorkTypeDef hunting)

@@ -23,6 +23,9 @@ namespace TorannMagic.AetherFlow
         private readonly List<TM_PosColorUvVertex> verts = new List<TM_PosColorUvVertex>(256);
         private readonly HashSet<IntVec3> visibleCells = new HashSet<IntVec3>();
         private readonly List<IntVec3> foggedConduitCells = new List<IntVec3>();
+        private readonly Dictionary<IntVec3, int> cellFlowDist = new Dictionary<IntVec3, int>();
+        private readonly Queue<IntVec3> bfsQueue = new Queue<IntVec3>();
+        private readonly HashSet<AetherPipeNetwork> seededNets = new HashSet<AetherPipeNetwork>();
         private bool dirty = true;
         private bool hasBuiltOnce;
         private int lastStateSignature;
@@ -108,10 +111,11 @@ namespace TorannMagic.AetherFlow
                 foreach (CompAetherPump pump in flow.AetherPumps)
                 {
                     if (pump == null) continue;
-                    bool flowing = pump.IsActive && !pump.IsStandbyIdle && pump.LastStepTransferred > 0.001f;
+                    bool flowing = pump.IsActive && !pump.IsStandbyIdle && pump.LastPipedModeActive && pump.LastStepTransferred > 0.001f;
                     hash = hash * 31 + (flowing ? 1 : 0);
                     if (flowing)
                     {
+                        hash = hash * 31 + pump.LastTransferredSlot + 3;
                         hash = hash * 31 + (int)pump.SelectedFluid;
                         hash = hash * 31 + (pump.SelectedFluidDefName != null ? pump.SelectedFluidDefName.GetHashCode() : 0);
                     }
@@ -125,6 +129,65 @@ namespace TorannMagic.AetherFlow
                 }
 
                 return hash;
+            }
+        }
+
+        private void ComputeNetworkFlowDistances(MapComponent_AetherFlow flow)
+        {
+            cellFlowDist.Clear();
+            seededNets.Clear();
+            bfsQueue.Clear();
+
+            foreach (CompAetherPump pump in flow.AetherPumps)
+            {
+                if (pump?.parent == null || !pump.parent.Spawned || !pump.IsActive || pump.IsStandbyIdle
+                    || !pump.LastPipedModeActive || pump.LastStepTransferred <= 0.001f)
+                {
+                    continue;
+                }
+                AetherPipeNetwork net = flow.GetPipeNetworkFor(pump.parent);
+                if (net == null || net.ConduitCells.Count == 0) continue;
+
+                seededNets.Add(net);
+                CellRect rect = pump.parent.OccupiedRect();
+                for (int z = rect.minZ; z <= rect.maxZ; z++)
+                {
+                    for (int x = rect.minX; x <= rect.maxX; x++)
+                    {
+                        IntVec3 pc = new IntVec3(x, 0, z);
+                        if (net.ConduitCells.Contains(pc) && !cellFlowDist.ContainsKey(pc))
+                        {
+                            cellFlowDist[pc] = 0;
+                            bfsQueue.Enqueue(pc);
+                        }
+                        foreach (IntVec3 adj in GenAdj.CardinalDirections)
+                        {
+                            IntVec3 nc = pc + adj;
+                            if (net.ConduitCells.Contains(nc) && !cellFlowDist.ContainsKey(nc))
+                            {
+                                cellFlowDist[nc] = 0;
+                                bfsQueue.Enqueue(nc);
+                            }
+                        }
+                    }
+                }
+            }
+
+            while (bfsQueue.Count > 0)
+            {
+                IntVec3 cur = bfsQueue.Dequeue();
+                int nextDist = cellFlowDist[cur] + 1;
+                AetherPipeNetwork net = flow.GetPipeNetworkAt(cur);
+                if (net == null) continue;
+                foreach (IntVec3 adj in GenAdj.CardinalDirections)
+                {
+                    IntVec3 nc = cur + adj;
+                    if (net.ConduitCells.Contains(nc) && !cellFlowDist.ContainsKey(nc))
+                    {
+                        cellFlowDist[nc] = nextDist;
+                        bfsQueue.Enqueue(nc);
+                    }
+                }
             }
         }
 
@@ -154,6 +217,9 @@ namespace TorannMagic.AetherFlow
                 return;
             }
 
+            // Compute exact BFS distances from active flowing pumps so chevrons march away from pumps toward consumers.
+            ComputeNetworkFlowDistances(flow);
+
             float y = AltitudeLayer.FloorEmplacement.AltitudeFor() + 0.015f;
             const float halfW = 0.11f;
             FogGrid fog = map.fogGrid;
@@ -180,10 +246,14 @@ namespace TorannMagic.AetherFlow
                     for (int p = 0; p < net.Pumps.Count; p++)
                     {
                         CompAetherPump pump = net.Pumps[p];
-                        if (pump != null && pump.IsActive && !pump.IsStandbyIdle && pump.LastStepTransferred > 0.001f)
+                        if (pump != null && pump.IsActive && !pump.IsStandbyIdle && pump.LastPipedModeActive && pump.LastStepTransferred > 0.001f)
                         {
                             anyActive = true;
-                            if (!string.IsNullOrEmpty(pump.SelectedFluidDefName))
+                            if (pump.LastTransferredSlot >= -1)
+                            {
+                                fluidCol = AetherFluidUtility.GetFluidColor(pump.LastTransferredSlot);
+                            }
+                            else if (!string.IsNullOrEmpty(pump.SelectedFluidDefName))
                             {
                                 int s = TMAetherImpurityRegistry.GetSlotIndex(pump.SelectedFluidDefName);
                                 if (s >= 0) fluidCol = AetherFluidUtility.GetFluidColor(s);
@@ -220,16 +290,47 @@ namespace TorannMagic.AetherFlow
 
                 float cx = c.x + 0.5f;
                 float cz = c.z + 0.5f;
-                bool hasE = visibleCells.Contains(c + IntVec3.East);
-                bool hasN = visibleCells.Contains(c + IntVec3.North);
+                IntVec3 cE = c + IntVec3.East;
+                IntVec3 cN = c + IntVec3.North;
+                bool hasE = visibleCells.Contains(cE);
+                bool hasN = visibleCells.Contains(cN);
                 bool hasW = visibleCells.Contains(c + IntVec3.West);
                 bool hasS = visibleCells.Contains(c + IntVec3.South);
+                int distC = -1;
+                if (net != null && seededNets.Contains(net) && cellFlowDist.TryGetValue(c, out int foundDist))
+                    distC = foundDist;
 
-                // Emit one segment per East/North pair so shared links are never doubled
+                // Emit one segment per East/North pair so shared links are never doubled;
+                // orient endpoints along increasing BFS distance from active pumps so chevrons match flow direction.
+                // Modulo 50 keeps exact phase continuity with TM_AetherConduit.frag.glsl (50 * 1.8 = 90.0 integer cycles).
                 if (hasE)
-                    AddSegment(cx, cz, cx + 1.0f, cz, y, halfW, (c.x & 7) * 0.5f, c32, ref minX, ref minZ, ref maxX, ref maxZ);
+                {
+                    if (distC >= 0 && cellFlowDist.TryGetValue(cE, out int distE) && flow.GetPipeNetworkAt(cE) == net)
+                    {
+                        if (distE < distC)
+                            AddSegment(cx + 1.0f, cz, cx, cz, y, halfW, distE % 50, c32, ref minX, ref minZ, ref maxX, ref maxZ);
+                        else
+                            AddSegment(cx, cz, cx + 1.0f, cz, y, halfW, distC % 50, c32, ref minX, ref minZ, ref maxX, ref maxZ);
+                    }
+                    else
+                    {
+                        AddSegment(cx, cz, cx + 1.0f, cz, y, halfW, (c.x & 7) * 0.5f, c32, ref minX, ref minZ, ref maxX, ref maxZ);
+                    }
+                }
                 if (hasN)
-                    AddSegment(cx, cz, cx, cz + 1.0f, y, halfW, (c.z & 7) * 0.5f, c32, ref minX, ref minZ, ref maxX, ref maxZ);
+                {
+                    if (distC >= 0 && cellFlowDist.TryGetValue(cN, out int distN) && flow.GetPipeNetworkAt(cN) == net)
+                    {
+                        if (distN < distC)
+                            AddSegment(cx, cz + 1.0f, cx, cz, y, halfW, distN % 50, c32, ref minX, ref minZ, ref maxX, ref maxZ);
+                        else
+                            AddSegment(cx, cz, cx, cz + 1.0f, y, halfW, distC % 50, c32, ref minX, ref minZ, ref maxX, ref maxZ);
+                    }
+                    else
+                    {
+                        AddSegment(cx, cz, cx, cz + 1.0f, y, halfW, (c.z & 7) * 0.5f, c32, ref minX, ref minZ, ref maxX, ref maxZ);
+                    }
+                }
                 if (!hasE && !hasN && !hasW && !hasS)
                     AddSegment(cx - 0.25f, cz, cx + 0.25f, cz, y, halfW, 0f, c32, ref minX, ref minZ, ref maxX, ref maxZ);
             }

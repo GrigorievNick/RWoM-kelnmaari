@@ -33,6 +33,7 @@ namespace TorannMagic
     public class HediffComp_FriendlyBuffAura : HediffComp
     {
         private int nextApplyTick;
+        private int nextXpTick;
 
         public HediffCompProperties_FriendlyBuffAura Props => (HediffCompProperties_FriendlyBuffAura)props;
 
@@ -40,6 +41,7 @@ namespace TorannMagic
         {
             base.CompExposeData();
             Scribe_Values.Look(ref nextApplyTick, "nextApplyTick", 0);
+            Scribe_Values.Look(ref nextXpTick, "nextXpTick", 0);
         }
 
         public override void CompPostTick(ref float severityAdjustment)
@@ -62,26 +64,43 @@ namespace TorannMagic
 
             int rank = Mathf.Clamp(Mathf.RoundToInt(parent.Severity - 0.5f), 0, 3);
             float applySeverity = Props.baseSeverity + rank * Props.severityPerRank;
+            bool appliedAny = false;
 
             // Include a carried pawn (e.g., an infant being fed or carried by the caster).
             if (emitter.carryTracker?.CarriedThing is Pawn carried
                 && carried.Faction == emitter.Faction
-                && TryApplyToPawn(emitter, carried, applySeverity, now, interval))
+                && TryApplyToPawn(emitter, carried, applySeverity))
             {
-                return;
+                appliedAny = true;
             }
 
+            // Buff all eligible allies (and self) within radius on this pulse so the caster
+            // never hogs the aura cooldown and locks out nearby colonists.
             for (int i = 0; i < pawns.Count; i++)
             {
                 Pawn target = pawns[i];
                 if (target == null) continue;
                 if ((target.Position - emitter.Position).LengthHorizontalSquared > radiusSq) continue;
-                if (TryApplyToPawn(emitter, target, applySeverity, now, interval))
-                    break;
+                if (TryApplyToPawn(emitter, target, applySeverity))
+                    appliedAny = true;
+            }
+
+            if (appliedAny && Props.grantXp > 0 && now >= nextXpTick)
+            {
+                var might = emitter.GetCompAbilityUserMight();
+                if (might != null && might.IsMightUser)
+                    might.MightUserXP += Props.grantXp;
+                else
+                {
+                    var magic = emitter.GetCompAbilityUserMagic();
+                    if (magic != null && magic.IsMagicUser)
+                        magic.MagicUserXP += Props.grantXp;
+                }
+                nextXpTick = now + Mathf.Max(interval, Props.cooldownPerApplyTicks);
             }
         }
 
-        private bool TryApplyToPawn(Pawn emitter, Pawn target, float applySeverity, int now, int interval)
+        private bool TryApplyToPawn(Pawn emitter, Pawn target, float applySeverity)
         {
             if (target == null || target.Dead || target.Destroyed || target.health?.hediffSet == null) return false;
             if (Props.skipAnimals && target.RaceProps?.Animal == true) return false;
@@ -104,20 +123,6 @@ namespace TorannMagic
                 FleckMaker.ThrowMicroSparks(fxPos, fxMap);
             }
 
-            if (Props.grantXp > 0)
-            {
-                var might = emitter.GetCompAbilityUserMight();
-                if (might != null && might.IsMightUser)
-                    might.MightUserXP += Props.grantXp;
-                else
-                {
-                    var magic = emitter.GetCompAbilityUserMagic();
-                    if (magic != null && magic.IsMagicUser)
-                        magic.MagicUserXP += Props.grantXp;
-                }
-            }
-
-            nextApplyTick = now + Mathf.Max(interval, Props.cooldownPerApplyTicks);
             return true;
         }
     }

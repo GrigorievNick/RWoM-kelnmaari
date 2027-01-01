@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <TM_Atlas_Title>殖民地图谱</TM_Atlas_Title>
   <TM_Atlas_StatPartLabel>殖民地图谱</TM_Atlas_StatPartLabel>
@@ -133,7 +133,7 @@
   <TM_Atlas_SubBranchTag>子分支</TM_Atlas_SubBranchTag>
   <TM_TreeOfKnowledge_InspectCapActive>林地上限：{0}/{1} 棵活跃智慧之树</TM_TreeOfKnowledge_InspectCapActive>
   <TM_TreeOfKnowledge_InspectCapPaused>生长暂停：已达每张地图 {0} 棵智慧之树上限（当前 {1} 棵）</TM_TreeOfKnowledge_InspectCapPaused>
-  <TM_TreeOfKnowledge_InspectAetherHalted>以太枯竭（{0}% &lt; 25%）：缺魔枯萎中（砍伐无木材）· 林地汲取倍率 ×{2}（共 {1} 棵）</TM_TreeOfKnowledge_InspectAetherHalted>
+  <TM_TreeOfKnowledge_InspectAetherHalted>以太匮乏（{0}% &lt; 25%，已满1天）：砍伐无产出并喷发虚空魔力 · 树林消耗 ×{2}（{1} 棵）</TM_TreeOfKnowledge_InspectAetherHalted>
   <TM_TreeOfKnowledge_InspectAetherSlowed>以太稀薄（{0}%）：生长速度 {1}% · 林地汲取倍率 ×{3}（共 {2} 棵）</TM_TreeOfKnowledge_InspectAetherSlowed>
   <TM_TreeOfKnowledge_InspectAetherHealthy>以太充沛（{0}%）：生长速度 {1}% · 林地汲取倍率 ×{3}（共 {2} 棵）</TM_TreeOfKnowledge_InspectAetherHealthy>
   <TM_TreeOfKnowledge_MaxCapReached>已达到每张地图最多 {0} 棵智慧之树的上限</TM_TreeOfKnowledge_MaxCapReached>
@@ -196,5 +196,7 @@
   <TM_Atlas_RingBadge_2>第 II 环 · 分支印记</TM_Atlas_RingBadge_2>
   <TM_Atlas_RingBadge_3>第 III 环 · 子核心</TM_Atlas_RingBadge_3>
   <TM_Atlas_RingBadge_4>第 IV 环 · 基石节点</TM_Atlas_RingBadge_4>
-  <TM_TreeOfKnowledge_InspectAetherPaused>以太匮乏（{0}% &lt; 25%）：已暂停生长（枯萎已关闭） · 林地消耗 ×{2}（{1} 棵）</TM_TreeOfKnowledge_InspectAetherPaused>
+  <TM_TreeOfKnowledge_InspectAetherPaused>以太匮乏（{0}% &lt; 25%）：生长暂停（已关闭匮乏惩罚） · 树林消耗 ×{2}（{1} 棵）</TM_TreeOfKnowledge_InspectAetherPaused>
+  <TM_TreeOfKnowledge_InspectAetherStarving>以太匮乏（{0}% &lt; 25%）：生长暂停（距虚空喷发 {1}%） · 树林消耗 ×{3}（{2} 棵）</TM_TreeOfKnowledge_InspectAetherStarving>
+  <TM_TreeOfKnowledge_VoidBurstMessage>匮乏的知识之树没有产出任何木材，并喷发了浓密的虚空魔力！</TM_TreeOfKnowledge_VoidBurstMessage>
 </LanguageData>

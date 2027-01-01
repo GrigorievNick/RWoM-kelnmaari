@@ -366,7 +366,7 @@ namespace TorannMagic.ColonyAtlas
             if (AetherFlowToggleUtility.IsEnabled)
             {
                 GenDraw.DrawRadiusRing(parent.Position, ColonyAtlasDefs.HeartAmbientSiphonRadius, new Color(0.36f, 0.86f, 1.0f));
-                MapComponent_AetherFlow.For(parent.Map)?.DrawPipeConduitHighlights();
+                MapComponent_AetherFlow.For(parent.Map)?.DrawPipeNetworkHighlights(parent);
             }
         }
 

@@ -347,4 +347,18 @@ Yalnızca yeteneksiz savaşçılar tarafından kullanılabilir (büyü/kudret s�
   <TM_AetherWorld_LayerTip>Gezegen eter akışı katmanını Yüzey, Yörünge veya İkisi arasında değiştirir.</TM_AetherWorld_LayerTip>
   <TM_AetherSource_ParacyteLive>Paracyte limiti: {0}/{1} ({2} çalı + {3} büyücü puanı) · ceza yok</TM_AetherSource_ParacyteLive>
   <TM_AetherSource_ParacyteLivePenalty>Paracyte limiti: {0}/{1} ({2} çalı + {3} büyücü puanı) · -{4}/adım yenil.</TM_AetherSource_ParacyteLivePenalty>
+  <TM_AetherPump_ModePipedLine>Mod: Boru Hattı -&gt; {0}</TM_AetherPump_ModePipedLine>
+  <TM_AetherPump_PushingFluid>Aktif akışkan: {0}</TM_AetherPump_PushingFluid>
+  <TM_AetherPump_StandaloneNoConsumers>Mod: Bağımsız (yalnızca hava — bağlı hatta aktif tüketici yok)</TM_AetherPump_StandaloneNoConsumers>
+  <TM_AetherPump_StandaloneUnpiped>Mod: Bağımsız (yalnızca hava — borulara bağlı değil)</TM_AetherPump_StandaloneUnpiped>
+  <TM_AetherNode_Cryst>krist.</TM_AetherNode_Cryst>
+  <TM_AetherNode_Tank>tank</TM_AetherNode_Tank>
+  <TM_AetherNode_Outlet>çıkış</TM_AetherNode_Outlet>
+  <TM_AetherNode_Turret>taret</TM_AetherNode_Turret>
+  <TM_AetherNode_Heart>kalp</TM_AetherNode_Heart>
+  <TM_AetherNode_Device>cihaz</TM_AetherNode_Device>
+  <TM_AetherPipe_Connected>Boru: bağlı</TM_AetherPipe_Connected>
+  <TM_AetherPipe_NotConnected>Boru: bağlı DEĞİL</TM_AetherPipe_NotConnected>
+  <TM_AetherCrystallizer_Offline>Çevrimdışı (güç yok, arızalı veya kapalı)</TM_AetherCrystallizer_Offline>
+  <TM_AetherReservoir_AutoBufferPriority>Otomatik Tampon depolamadan önce bağlı tüketicileri besler</TM_AetherReservoir_AutoBufferPriority>
 </LanguageData>

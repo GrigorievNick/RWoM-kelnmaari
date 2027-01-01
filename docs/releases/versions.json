@@ -6,19 +6,19 @@
       "id": "content",
       "packageId": "Torann.ARimworldOfMagic",
       "about": "About/About.xml",
-      "version": "1.7.2.141"
+      "version": "1.7.2.142"
     },
     {
       "id": "core",
       "packageId": "huginn.rwom.core",
       "about": "TorannMagic.Core/About/About.xml",
-      "version": "1.7.2.8"
+      "version": "1.7.2.9"
     },
     {
       "id": "integrations",
       "packageId": "huginn.rwom.integrations",
       "about": "TorannMagic.Integrations/About/About.xml",
-      "version": "1.7.2.55"
+      "version": "1.7.2.56"
     }
   ],
   "history": [
@@ -1656,6 +1656,30 @@
         "integrations"
       ],
       "note": "Add optional Alpha Books (sarg.alphabooks) compatibility (TorannMagic.AlphaBooks.dll, library loot GenStep and defs) and Okagrim Undead 1.7 series compatibility (UndeadCoreCompat, UndeadXenotypesCompat, UndeadArmoryCompat incl. DuskKit)."
+    },
+    {
+      "date": "2027-01-01",
+      "version": "1.7.2.142",
+      "components": [
+        "content"
+      ],
+      "note": "AetherFlow pipe UX overhaul (BFS directional flow chevrons, active fluid color, pipe network highlights, pump Mode/Active fluid/status indicator, Auto-Buffer priority hint, 9-lang TM_AetherFlow.xml); Tree of Knowledge Void burst on starvation instead of withering (9-lang TM_ColonyAtlas.xml); Spirit Rebirth Pawn.Kill soul-stone protection, exclude spirit/undead from beta custom classes, block class reassignment on Spirit Rebirth pawns; AutoCast ActualManaCost/ActualStaminaCost checks; HediffComp_FriendlyBuffAura buffs all allies per pulse with persisted nextXpTick; refreshed Hero-style Workshop Preview.png."
+    },
+    {
+      "date": "2027-01-01",
+      "version": "1.7.2.9",
+      "components": [
+        "core"
+      ],
+      "note": "Refresh Hero-style Workshop Preview.png to match the unified Aetheric collection branding; no API or binary changes."
+    },
+    {
+      "date": "2027-01-01",
+      "version": "1.7.2.56",
+      "components": [
+        "integrations"
+      ],
+      "note": "Add StorageFrameworkAdapter and StorageCompat_Patches.xml for Adaptive Storage Framework, LWM Deep Storage, OgreStack/Stack XXL, Neat/Reel/Gravship/Simple/Primitive/VFE storage packs (supporting RWoM: Aether Storage); refresh Hero-style Workshop Preview.png."
     }
   ]
 }

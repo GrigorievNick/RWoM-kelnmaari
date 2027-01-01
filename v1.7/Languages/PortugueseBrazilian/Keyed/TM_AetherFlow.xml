@@ -345,4 +345,18 @@ Clique para trocar ou carregar outro cristal (Puro = escudo de 110 PV que permit
   <TM_AetherWorld_LayerTip>Alterna a camada planetária de fluxo de Éter entre Superfície, Órbita ou Ambas.</TM_AetherWorld_LayerTip>
   <TM_AetherSource_ParacyteLive>Limite Paracyte: {0}/{1} ({2} arbustos + {3} de magos) · sem penalidade</TM_AetherSource_ParacyteLive>
   <TM_AetherSource_ParacyteLivePenalty>Limite Paracyte: {0}/{1} ({2} arbustos + {3} de magos) · -{4}/passo regen</TM_AetherSource_ParacyteLivePenalty>
+  <TM_AetherPump_ModePipedLine>Modo: Rede de condutos -&gt; {0}</TM_AetherPump_ModePipedLine>
+  <TM_AetherPump_PushingFluid>Fluido ativo: {0}</TM_AetherPump_PushingFluid>
+  <TM_AetherPump_StandaloneNoConsumers>Modo: Autônomo (apenas ar — sem consumidores ativos no conduto)</TM_AetherPump_StandaloneNoConsumers>
+  <TM_AetherPump_StandaloneUnpiped>Modo: Autônomo (apenas ar — não conectado a condutos)</TM_AetherPump_StandaloneUnpiped>
+  <TM_AetherNode_Cryst>crist.</TM_AetherNode_Cryst>
+  <TM_AetherNode_Tank>tanque</TM_AetherNode_Tank>
+  <TM_AetherNode_Outlet>saída</TM_AetherNode_Outlet>
+  <TM_AetherNode_Turret>torreta</TM_AetherNode_Turret>
+  <TM_AetherNode_Heart>coração</TM_AetherNode_Heart>
+  <TM_AetherNode_Device>disp.</TM_AetherNode_Device>
+  <TM_AetherPipe_Connected>Conduto: conectado</TM_AetherPipe_Connected>
+  <TM_AetherPipe_NotConnected>Conduto: NÃO conectado</TM_AetherPipe_NotConnected>
+  <TM_AetherCrystallizer_Offline>Desligado (sem energia, quebrado ou desligado)</TM_AetherCrystallizer_Offline>
+  <TM_AetherReservoir_AutoBufferPriority>Auto-Buffer abastece consumidores conectados antes de armazenar</TM_AetherReservoir_AutoBufferPriority>
 </LanguageData>

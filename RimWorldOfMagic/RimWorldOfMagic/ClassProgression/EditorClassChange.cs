@@ -108,7 +108,13 @@ namespace TorannMagic.ClassProgression
                 return true;
             }
             var progression = pawn.AllComps.OfType<CompClassProgression>().FirstOrDefault();
-            if (pawn.Dead || progression?.SpiritRebirth != null || progression?.SpiritRitual != null)
+            if (pawn.Dead)
+                return Refuse(pawn, before, "Cannot change class of a dead pawn.", out error);
+            if (progression?.SpiritRitual != null && progression.SpiritRebirth?.Form == SpiritRebirthForm.Dormant)
+                return Refuse(pawn, before, "Finish the spirit transformation before changing class.", out error);
+            if (progression?.SpiritRebirth != null)
+                return Refuse(pawn, before, "Spirit Rebirth manages this pawn's form and progression directly; class reassignment is not supported.", out error);
+            if (progression?.SpiritRitual != null)
                 return Refuse(pawn, before, "Finish the spirit transformation before changing class.", out error);
             var current = pawn.story.traits.allTraits.Where(IsClass).Where(t => !t.def.defName.StartsWith("TM_Vocation")).ToList();
             var added = current.Where(t => !before.Traits.Any(old => old.def == t.def && old.Degree == t.Degree)).ToList();
