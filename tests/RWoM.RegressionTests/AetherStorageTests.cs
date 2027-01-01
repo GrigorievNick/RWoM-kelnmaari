@@ -132,6 +132,7 @@ internal static class AetherStorageTests
             "TorannMagic.AetherStorage.Patch_CompTempRuinable_AetherVaultTick",
             "TorannMagic.AetherStorage.Patch_CompTempRuinable_AetherVaultTickRare",
             "TorannMagic.AetherStorage.Patch_BuildingStorage_AetherVaultAccepts",
+            "TorannMagic.AetherStorage.Patch_Thing_DrawGUIOverlayHideInAetherVault",
             "TorannMagic.AetherStorage.Patch_WorkGiver_DoBill_AetherVaultPull",
         ];
         try
@@ -142,6 +143,29 @@ internal static class AetherStorageTests
                 object proc = createProc.Invoke(harmony, [pt])!;
                 proc.GetType().GetMethod("Patch", Type.EmptyTypes)!.Invoke(proc, null);
             }
+
+            // Regression: calling Building_Storage.Accepts(Thing) on a Building_AetherStorage
+            // must NOT recurse into CanAcceptDeposit -> base.Accepts -> StackOverflowException.
+            Type vaultType = asm.GetType("TorannMagic.AetherStorage.Building_AetherStorage", throwOnError: true)!;
+            var vault = (RimWorld.Building_Storage)RuntimeHelpers.GetUninitializedObject(vaultType);
+            var storageSettings = new RimWorld.StorageSettings();
+            storageSettings.filter.SetAllowAll(null, true);
+            typeof(RimWorld.Building_Storage).GetField("settings", BindingFlags.Public | BindingFlags.Instance)!.SetValue(vault, storageSettings);
+            var testItemDef = (ThingDef)RuntimeHelpers.GetUninitializedObject(typeof(ThingDef));
+            testItemDef.defName = "TM_AS_TestItem";
+            testItemDef.category = ThingCategory.Item;
+            testItemDef.stackLimit = 75;
+            var allowedDefs = (HashSet<ThingDef>)typeof(ThingFilter)
+                .GetField("allowedDefs", BindingFlags.Instance | BindingFlags.NonPublic)!
+                .GetValue(storageSettings.filter)!;
+            allowedDefs.Add(testItemDef);
+            var testItem = (Thing)RuntimeHelpers.GetUninitializedObject(typeof(Thing));
+            testItem.def = testItemDef;
+            testItem.stackCount = 1;
+            Check.Equal(true, vault.Accepts(testItem), "Patched Building_Storage.Accepts returns true on Building_AetherStorage without StackOverflowException");
+
+            MethodInfo directAccept = vaultType.GetMethod("CanAcceptDeposit", [typeof(Thing)])!;
+            Check.Equal(true, (bool)directAccept.Invoke(vault, [testItem])!, "Direct CanAcceptDeposit also succeeds without recursion");
         }
         finally
         {
@@ -181,12 +205,13 @@ internal static class AetherStorageTests
         toggleHide.Invoke(comp, null);
         Check.Equal(before, (bool)hideProp.GetValue(comp)!, "ToggleHideStoredItems restores state");
 
-        // Startup registers all 5 vault defs
+        // Startup registers all 5 vault defs + wall access terminal
         Type startupType = asm.GetType("TorannMagic.AetherStorage.AetherStorageStartup", throwOnError: true)!;
         string[] registered = (string[])startupType.GetField("RegisteredDefNames", BindingFlags.Public | BindingFlags.Static)!.GetValue(null)!;
-        Check.Equal(5, registered.Length, "5 Aether Vault defs registered with AetherFlowToggleUtility");
+        Check.Equal(6, registered.Length, "5 Aether Vault defs + Wall Terminal registered with AetherFlowToggleUtility");
         foreach (int tier in Tiers)
             Check.Equal(true, registered.Contains($"TM_AS_Vault_{tier}"), $"RegisteredDefNames contains TM_AS_Vault_{tier}");
+        Check.Equal(true, registered.Contains("TM_AS_WallTerminal"), "RegisteredDefNames contains TM_AS_WallTerminal");
 
         // Verify AetherVaultNetwork fee calculation & clamping
         Type netType = asm.GetType("TorannMagic.AetherStorage.AetherVaultNetwork", throwOnError: true)!;
