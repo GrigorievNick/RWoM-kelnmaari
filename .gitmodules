@@ -40,3 +40,6 @@
 [submodule "RWOM-Aetheric-Bestiary"]
 	path = RWOM-Aetheric-Bestiary
 	url = https://github.com/kelnmaari/RWOM-Aetheric-Bestiary.git
+[submodule "RWOM-Aether-Storage"]
+	path = RWOM-Aether-Storage
+	url = https://github.com/kelnmaari/RWOM-Aether-Storage.git
