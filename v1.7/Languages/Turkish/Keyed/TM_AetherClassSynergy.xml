@@ -137,4 +137,8 @@
   <TM_SkillTree_FilterAllTip>Tüm sınıf ağaçlarını, Kaos'u, Gezgin'i ve parşömen yeteneklerini göster.</TM_SkillTree_FilterAllTip>
   <TM_SkillTree_ScrollBadge>{0} yetenek</TM_SkillTree_ScrollBadge>
   <TM_SkillTree_ScrollOrigin>Parşömen: {0}</TM_SkillTree_ScrollOrigin>
+  <TM_SkillTree_FullPwr>Güç</TM_SkillTree_FullPwr>
+  <TM_SkillTree_FullEff>Verimlilik</TM_SkillTree_FullEff>
+  <TM_SkillTree_FullVer>Çeşitlilik</TM_SkillTree_FullVer>
+  <TM_SkillTree_FullStr>Kuvvet</TM_SkillTree_FullStr>
 </LanguageData>

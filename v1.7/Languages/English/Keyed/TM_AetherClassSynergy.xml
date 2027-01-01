@@ -137,4 +137,8 @@
   <TM_SkillTree_FilterAllTip>Show all class trees, Chaos, Wanderer, and scroll-learned spells.</TM_SkillTree_FilterAllTip>
   <TM_SkillTree_ScrollBadge>{0} spells</TM_SkillTree_ScrollBadge>
   <TM_SkillTree_ScrollOrigin>Scroll: {0}</TM_SkillTree_ScrollOrigin>
+  <TM_SkillTree_FullPwr>Power</TM_SkillTree_FullPwr>
+  <TM_SkillTree_FullEff>Efficiency</TM_SkillTree_FullEff>
+  <TM_SkillTree_FullVer>Versatility</TM_SkillTree_FullVer>
+  <TM_SkillTree_FullStr>Strength</TM_SkillTree_FullStr>
 </LanguageData>

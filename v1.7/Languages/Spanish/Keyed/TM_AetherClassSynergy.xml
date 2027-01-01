@@ -137,4 +137,8 @@
   <TM_SkillTree_FilterAllTip>Mostrar todos los árboles de clase, Caos, Errante y pergaminos.</TM_SkillTree_FilterAllTip>
   <TM_SkillTree_ScrollBadge>{0} hab.</TM_SkillTree_ScrollBadge>
   <TM_SkillTree_ScrollOrigin>Pergamino: {0}</TM_SkillTree_ScrollOrigin>
+  <TM_SkillTree_FullPwr>Poder</TM_SkillTree_FullPwr>
+  <TM_SkillTree_FullEff>Eficiencia</TM_SkillTree_FullEff>
+  <TM_SkillTree_FullVer>Versatilidad</TM_SkillTree_FullVer>
+  <TM_SkillTree_FullStr>Fuerza</TM_SkillTree_FullStr>
 </LanguageData>

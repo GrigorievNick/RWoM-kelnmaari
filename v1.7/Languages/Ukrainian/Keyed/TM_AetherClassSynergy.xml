@@ -137,4 +137,8 @@
   <TM_SkillTree_FilterAllTip>Показати всі дерева класів, Мага Хаосу, Мандрівника та закляття із сувоїв.</TM_SkillTree_FilterAllTip>
   <TM_SkillTree_ScrollBadge>{0} шт.</TM_SkillTree_ScrollBadge>
   <TM_SkillTree_ScrollOrigin>Сувій: {0}</TM_SkillTree_ScrollOrigin>
+  <TM_SkillTree_FullPwr>Сила</TM_SkillTree_FullPwr>
+  <TM_SkillTree_FullEff>Ефективність</TM_SkillTree_FullEff>
+  <TM_SkillTree_FullVer>Універсальність</TM_SkillTree_FullVer>
+  <TM_SkillTree_FullStr>Міць</TM_SkillTree_FullStr>
 </LanguageData>

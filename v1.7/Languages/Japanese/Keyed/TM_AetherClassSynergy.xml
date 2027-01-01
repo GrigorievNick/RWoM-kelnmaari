@@ -137,4 +137,8 @@
   <TM_SkillTree_FilterAllTip>全クラスツリー・カオス・放浪者・巻物スキルを表示します。</TM_SkillTree_FilterAllTip>
   <TM_SkillTree_ScrollBadge>{0} 種</TM_SkillTree_ScrollBadge>
   <TM_SkillTree_ScrollOrigin>巻物：{0}</TM_SkillTree_ScrollOrigin>
+  <TM_SkillTree_FullPwr>威力</TM_SkillTree_FullPwr>
+  <TM_SkillTree_FullEff>効率</TM_SkillTree_FullEff>
+  <TM_SkillTree_FullVer>汎用性</TM_SkillTree_FullVer>
+  <TM_SkillTree_FullStr>筋力</TM_SkillTree_FullStr>
 </LanguageData>

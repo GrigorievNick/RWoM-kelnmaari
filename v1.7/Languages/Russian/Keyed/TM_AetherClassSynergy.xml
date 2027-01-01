@@ -137,4 +137,8 @@
   <TM_SkillTree_FilterAllTip>Показать все деревья классов, Мага Хаоса, Странника и заклинания со свитков.</TM_SkillTree_FilterAllTip>
   <TM_SkillTree_ScrollBadge>{0} шт.</TM_SkillTree_ScrollBadge>
   <TM_SkillTree_ScrollOrigin>Свиток: {0}</TM_SkillTree_ScrollOrigin>
+  <TM_SkillTree_FullPwr>Сила</TM_SkillTree_FullPwr>
+  <TM_SkillTree_FullEff>Эффективность</TM_SkillTree_FullEff>
+  <TM_SkillTree_FullVer>Универсальность</TM_SkillTree_FullVer>
+  <TM_SkillTree_FullStr>Мощь</TM_SkillTree_FullStr>
 </LanguageData>

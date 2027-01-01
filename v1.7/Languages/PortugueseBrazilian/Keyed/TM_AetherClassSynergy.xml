@@ -137,4 +137,8 @@
   <TM_SkillTree_FilterAllTip>Mostrar todas as árvores de classe, Caos, Andarilho e pergaminhos.</TM_SkillTree_FilterAllTip>
   <TM_SkillTree_ScrollBadge>{0} itens</TM_SkillTree_ScrollBadge>
   <TM_SkillTree_ScrollOrigin>Pergaminho: {0}</TM_SkillTree_ScrollOrigin>
+  <TM_SkillTree_FullPwr>Poder</TM_SkillTree_FullPwr>
+  <TM_SkillTree_FullEff>Eficiência</TM_SkillTree_FullEff>
+  <TM_SkillTree_FullVer>Versatilidade</TM_SkillTree_FullVer>
+  <TM_SkillTree_FullStr>Força</TM_SkillTree_FullStr>
 </LanguageData>

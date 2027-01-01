@@ -761,7 +761,16 @@ namespace TorannMagic
             string domLabel = AetherFlow.AetherClassSynergy.GetTagLabel(tag);
             Color domColor = AetherFlow.AetherClassSynergy.GetTagColor(tag);
 
-            float h = pad + 26f;
+            // Top row: ambient Aether + Overchannel toggle (height adapts so label never clips)
+            float btnW = Mathf.Min(110f, innerW * 0.44f);
+            float statusW = Mathf.Max(60f, innerW - btnW - 6f);
+            Text.Font = GameFont.Tiny;
+            string statusLine = AetherFlow.AetherClassSynergy.Tr(
+                "TM_GrimoireAetherStatus",
+                "Local Aether: {0}% ({1})",
+                densityPct, domLabel);
+            float topRowH = Mathf.Max(22f, Text.CalcHeight(statusLine, statusW) + 2f);
+            float h = pad + topRowH + 4f;
             if (groups.Count > 0)
             {
                 foreach (var g in groups)
@@ -791,15 +800,9 @@ namespace TorannMagic
             float cy = box.y + pad;
 
             // Top row: ambient Aether + Overchannel toggle
-            float btnW = Mathf.Min(138f, innerW * 0.48f);
-            Text.Font = GameFont.Tiny;
-            string statusLine = AetherFlow.AetherClassSynergy.Tr(
-                "TM_GrimoireAetherStatus",
-                "Local Aether: {0}% ({1})",
-                densityPct, domLabel);
-            Label(new Rect(box.x + pad, cy, innerW - btnW - 6f, 22f), statusLine, TextAnchor.MiddleLeft, domColor);
+            Label(new Rect(box.x + pad, cy, statusW, topRowH), statusLine, TextAnchor.MiddleLeft, domColor);
 
-            Rect ocRect = new Rect(box.xMax - pad - btnW, cy, btnW, 22f);
+            Rect ocRect = new Rect(box.xMax - pad - btnW, cy + (topRowH - 22f) * 0.5f, btnW, 22f);
             Widgets.DrawBoxSolid(ocRect, ocActive ? new Color(0.14f, 0.38f, 0.46f, 0.95f) : new Color(0.14f, 0.16f, 0.20f, 0.95f));
             GUI.color = ocActive ? new Color(0.35f, 0.90f, 1f, 0.95f) : TrialDividerColor;
             Widgets.DrawBox(ocRect, 1);
@@ -810,7 +813,7 @@ namespace TorannMagic
                 ocActive ? Color.white : TrialSubtleText);
             if (Widgets.ButtonInvisible(ocRect))
                 AetherFlow.AetherClassSynergy.SetOverchannel(pawn, !ocActive);
-            cy += 26f;
+            cy += topRowH + 4f;
 
             if (groups.Count == 0)
             {
