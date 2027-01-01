@@ -7,9 +7,14 @@
       "packageId": "Torann.ARimworldOfMagic",
       "workshopId": 3823345404,
       "name": "A RimWorld of Magic",
-      "version": "1.7.2.142",
+      "version": "1.7.2.143",
       "updatedDate": "2027-01-01",
       "changelog": [
+        {
+          "version": "1.7.2.143",
+          "date": "2027-01-01",
+          "note": "Fix \"Found non-bill-giver tagged as PotentialBillGiver\" error when opening storage blueprint tabs: remove TM_ArcaneStove from <recipeUsers> in Recipes_ArcaneEconomy.xml, list all 6 recipes directly in CompArcaneStove.BuiltinMealRecipes (all recipes preserved), and add Patch_BillUtility_MapBillGivers guard that skips any non-IBillGiver and logs a single warning naming the offending defName and mod."
+        },
         {
           "version": "1.7.2.142",
           "date": "2027-01-01",
@@ -64,11 +69,6 @@
           "version": "1.7.2.132",
           "date": "2026-12-29",
           "note": "Odyssey V3 visual overhaul (15 DLC-faithful building sprites, 4-direction Small/Large Magical Thrusters, aligned _Core/_Vortex/CrystalGlow layers, refreshed Odyssey item/pawn/mote/UI/world textures — 60 PNGs); Odyssey radius expansion (Mana Beacon, Atmosphere Dome, Combat & Thermal shields to 10 cells, Grav Engine & Extender to 30 cells, Magical Oxygen 0.13 mana/s); AetherFlow integration for Mana Siphon (Both/AetherOnly/MagesOnly source modes, ambient harvest, pipe intake) and Magofuel Reservoir (pure-Aether synthesis: 30 charge -> 1 magofuel, no chemfuel, WorkGiver_LoadSynthChemfuel skip, full legacy fallback when AetherFlow disabled); ScenPart_MagicalShipArrival fix for multi-layer ruins/floors and starter thruster exhaust clearance; 9-language Odyssey localization parity."
-        },
-        {
-          "version": "1.7.2.131",
-          "date": "2026-12-28",
-          "note": "Major Waylith-native GPU VFX & performance overhaul (Waves 1-8 + live deepscan fixes): instanced GPU shaders for Aether streamlines and class auras, persistent VRAM SSBO for Aether field overlay (-64.7% MapComponentUpdate), dynamic on-demand Harmony patches (thermal, spirit, academy, fertility grid, dormant golem AI, crab carrier, ThoughtSuppression, loading ability toil), cached ThingDef lookup in TM_IdeologyApparelEquivalence, non-blocking Aether flow consumption, background resonance drift + FastSin LUT (-80.6% MapComponentTick), cached Aether overlay HUD texture/strings (-41.3% Overlay OnGUI, -94.3% GC alloc), and zero-alloc CompTick/autocast/passive paths (-44.6% RWoM Self Time, -45.7% calls, -42.1% Gen0 GC). Also includes PRs #52-#55 (battle branding settings & targets), gizmo right-click fix (Incite Passion/autocast), GPU VFX batch, crystallizer 2-stage UI, manhunter targeting fix, and initiation messages."
         }
       ]
     },

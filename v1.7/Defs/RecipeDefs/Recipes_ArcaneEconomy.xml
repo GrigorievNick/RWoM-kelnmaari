@@ -174,9 +174,6 @@
     <workSkill>Cooking</workSkill>
     <effectWorking>Cook</effectWorking>
     <soundWorking>Recipe_Brewing</soundWorking>
-    <recipeUsers>
-      <li>TM_ArcaneStove</li>
-    </recipeUsers>
     <researchPrerequisite>TM_Enchanting</researchPrerequisite>
     <skillRequirements>
       <Cooking>5</Cooking>
@@ -270,7 +267,6 @@
     <recipeUsers>
       <li>FueledStove</li>
       <li>ElectricStove</li>
-      <li>TM_ArcaneStove</li>
     </recipeUsers>
     <researchPrerequisite>TM_MagicyteRefining</researchPrerequisite>
     <skillRequirements>
@@ -319,7 +315,6 @@
       <li>Campfire</li>
       <li>DrugLab</li>
       <li>TableArcaneForge</li>
-      <li>TM_ArcaneStove</li>
     </recipeUsers>
     <ingredients>
       <li>
@@ -366,7 +361,6 @@
       <li>Campfire</li>
       <li>DrugLab</li>
       <li>TableArcaneForge</li>
-      <li>TM_ArcaneStove</li>
     </recipeUsers>
     <ingredients>
       <li>
@@ -457,7 +451,6 @@
     <recipeUsers>
       <li>DrugLab</li>
       <li>TableArcaneForge</li>
-      <li>TM_ArcaneStove</li>
     </recipeUsers>
     <ingredients>
       <li>
@@ -501,7 +494,6 @@
     <effectWorking>Cook</effectWorking>
     <soundWorking>Recipe_CookMeal</soundWorking>
     <recipeUsers>
-      <li>TM_ArcaneStove</li>
       <li>ElectricStove</li>
       <li>FueledStove</li>
     </recipeUsers>

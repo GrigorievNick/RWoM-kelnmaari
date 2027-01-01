@@ -6,7 +6,7 @@
       "id": "content",
       "packageId": "Torann.ARimworldOfMagic",
       "about": "About/About.xml",
-      "version": "1.7.2.142"
+      "version": "1.7.2.143"
     },
     {
       "id": "core",
@@ -1680,6 +1680,14 @@
         "integrations"
       ],
       "note": "Add StorageFrameworkAdapter and StorageCompat_Patches.xml for Adaptive Storage Framework, LWM Deep Storage, OgreStack/Stack XXL, Neat/Reel/Gravship/Simple/Primitive/VFE storage packs (supporting RWoM: Aether Storage); refresh Hero-style Workshop Preview.png."
+    },
+    {
+      "date": "2027-01-01",
+      "version": "1.7.2.143",
+      "components": [
+        "content"
+      ],
+      "note": "Fix \"Found non-bill-giver tagged as PotentialBillGiver\" error when opening storage blueprint tabs: remove TM_ArcaneStove from <recipeUsers> in Recipes_ArcaneEconomy.xml, list all 6 recipes directly in CompArcaneStove.BuiltinMealRecipes (all recipes preserved), and add Patch_BillUtility_MapBillGivers guard that skips any non-IBillGiver and logs a single warning naming the offending defName and mod."
     }
   ]
 }

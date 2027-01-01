@@ -61,7 +61,18 @@ namespace TorannMagic.Household
         public const string DefaultRecipeDefName = "CookMealSimple";
 
         private static readonly int[] TargetLimits = { 10, 20, 40, 80, 0 }; // 0 = unlimited
-        private static readonly string[] BuiltinMealRecipes = { "CookMealSimple", "CookMealFine", "CookMealLavish" };
+        private static readonly string[] BuiltinMealRecipes =
+        {
+            "CookMealSimple",
+            "CookMealFine",
+            "CookMealLavish",
+            "TM_BrewManaPotion_ArcaneStove",
+            "TM_BrewManaPotion_RefiningStove",
+            "TM_Brew_StaminaTonic",
+            "TM_Brew_ChiElixir",
+            "TM_Brew_BloodVessel",
+            "TM_Cook_MealPomanaLavish"
+        };
 
         private static int cachedRecipeDefCount = -1;
         private static readonly List<RecipeDef> cachedRecipes = new List<RecipeDef>();
