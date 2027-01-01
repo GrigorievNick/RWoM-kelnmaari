@@ -141,4 +141,15 @@
   <TM_SkillTree_FullEff>效率</TM_SkillTree_FullEff>
   <TM_SkillTree_FullVer>泛用性</TM_SkillTree_FullVer>
   <TM_SkillTree_FullStr>力量</TM_SkillTree_FullStr>
+  <TM_SkillTree_ForkLockedHeader>学习：{0}（三选一）</TM_SkillTree_ForkLockedHeader>
+  <TM_SkillTree_ForkTip>「{0}」的三选一专精分支。首次选择免费，切换需通过魔法阵仪式。</TM_SkillTree_ForkTip>
+  <TM_SkillTree_ForkLockedTip>「{0}」三选一专精预览。学习「{0}」（并达到大师／飞升阶段）即可解锁。</TM_SkillTree_ForkLockedTip>
+  <TM_FleshTree_ToggleTip>在分支血肉进化树与经典列表之间切换。</TM_FleshTree_ToggleTip>
+  <TM_FleshTree_NecroPill>死灵以太：{0}%</TM_FleshTree_NecroPill>
+  <TM_FleshTree_NecroPillTip>{0} 所在格的死灵瘴气密度：{1}%。亡灵在死灵以太（&gt;= 5%）中会缓慢修复并变强。</TM_FleshTree_NecroPillTip>
+  <TM_FleshTree_Col1>1 · 饥渴</TM_FleshTree_Col1>
+  <TM_FleshTree_Col2>2 · 战斗</TM_FleshTree_Col2>
+  <TM_FleshTree_Col3>3 · 血肉成长</TM_FleshTree_Col3>
+  <TM_FleshTree_Col4>4 · 终极盛宴</TM_FleshTree_Col4>
+  <TM_FleshTree_FeastLockTip>将全部 8 项血肉技能升满（已完成 {0}/8）即可解锁血肉盛宴。</TM_FleshTree_FeastLockTip>
 </LanguageData>

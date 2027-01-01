@@ -141,4 +141,15 @@
   <TM_SkillTree_FullEff>Eficiencia</TM_SkillTree_FullEff>
   <TM_SkillTree_FullVer>Versatilidad</TM_SkillTree_FullVer>
   <TM_SkillTree_FullStr>Fuerza</TM_SkillTree_FullStr>
+  <TM_SkillTree_ForkLockedHeader>Aprende: {0} (1/3)</TM_SkillTree_ForkLockedHeader>
+  <TM_SkillTree_ForkTip>Rama de especialización (1 de 3) para {0}. La primera elección es gratis; cambiar usa un ritual en el Círculo Mágico.</TM_SkillTree_ForkTip>
+  <TM_SkillTree_ForkLockedTip>Vista previa de la especialización (1 de 3) de {0}. Aprende {0} (etapa Maestro / Ascendido) para desbloquear.</TM_SkillTree_ForkLockedTip>
+  <TM_FleshTree_ToggleTip>Cambia entre el árbol de Evolución de la Carne y la lista clásica.</TM_FleshTree_ToggleTip>
+  <TM_FleshTree_NecroPill>Éter Necrótico: {0}%</TM_FleshTree_NecroPill>
+  <TM_FleshTree_NecroPillTip>Densidad de Miasma Necrótico en {0}: {1}%. Los no muertos se reparan en Éter Necrótico (&gt;= 5%).</TM_FleshTree_NecroPillTip>
+  <TM_FleshTree_Col1>1 · Hambre</TM_FleshTree_Col1>
+  <TM_FleshTree_Col2>2 · Combate</TM_FleshTree_Col2>
+  <TM_FleshTree_Col3>3 · Crecimiento</TM_FleshTree_Col3>
+  <TM_FleshTree_Col4>4 · Festín</TM_FleshTree_Col4>
+  <TM_FleshTree_FeastLockTip>Maximiza las 8 habilidades ({0}/8 listas) para desbloquear Festín de Carne.</TM_FleshTree_FeastLockTip>
 </LanguageData>

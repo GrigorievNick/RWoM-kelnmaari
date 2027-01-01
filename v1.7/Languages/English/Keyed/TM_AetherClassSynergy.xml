@@ -141,4 +141,15 @@
   <TM_SkillTree_FullEff>Efficiency</TM_SkillTree_FullEff>
   <TM_SkillTree_FullVer>Versatility</TM_SkillTree_FullVer>
   <TM_SkillTree_FullStr>Strength</TM_SkillTree_FullStr>
+  <TM_SkillTree_ForkLockedHeader>Learn {0} (1/3)</TM_SkillTree_ForkLockedHeader>
+  <TM_SkillTree_ForkTip>Specialization fork (1 of 3) for {0}. First choice is free; changing uses a Magic Circle ritual.</TM_SkillTree_ForkTip>
+  <TM_SkillTree_ForkLockedTip>Preview of the 1-of-3 specialization for {0}. Learn {0} (and reach Master / Ascended stage) to unlock.</TM_SkillTree_ForkLockedTip>
+  <TM_FleshTree_ToggleTip>Switch between the branching Flesh Evolution tree and the classic vertical list.</TM_FleshTree_ToggleTip>
+  <TM_FleshTree_NecroPill>Necrotic Aether: {0}%</TM_FleshTree_NecroPill>
+  <TM_FleshTree_NecroPillTip>Local Necrotic Miasma density at {0}'s tile: {1}%. Undead slowly mend and thrive inside Necrotic Aether (&gt;= 5%).</TM_FleshTree_NecroPillTip>
+  <TM_FleshTree_Col1>1 · Hunger</TM_FleshTree_Col1>
+  <TM_FleshTree_Col2>2 · Combat</TM_FleshTree_Col2>
+  <TM_FleshTree_Col3>3 · Flesh Growth</TM_FleshTree_Col3>
+  <TM_FleshTree_Col4>4 · Apex Feast</TM_FleshTree_Col4>
+  <TM_FleshTree_FeastLockTip>Max out all 8 Flesh skills ({0}/8 done) to unlock Feast of Flesh.</TM_FleshTree_FeastLockTip>
 </LanguageData>

@@ -141,4 +141,15 @@
   <TM_SkillTree_FullEff>効率</TM_SkillTree_FullEff>
   <TM_SkillTree_FullVer>汎用性</TM_SkillTree_FullVer>
   <TM_SkillTree_FullStr>筋力</TM_SkillTree_FullStr>
+  <TM_SkillTree_ForkLockedHeader>習得：{0}（3択）</TM_SkillTree_ForkLockedHeader>
+  <TM_SkillTree_ForkTip>「{0}」の3択熟練分岐。初回は無料、変更は魔法陣の儀式で行います。</TM_SkillTree_ForkTip>
+  <TM_SkillTree_ForkLockedTip>「{0}」の3択熟練プレビュー。「{0}」を習得（達人／昇華段階）すると解放されます。</TM_SkillTree_ForkLockedTip>
+  <TM_FleshTree_ToggleTip>分岐する肉体進化ツリーと従来のリスト表示を切り替えます。</TM_FleshTree_ToggleTip>
+  <TM_FleshTree_NecroPill>ネクロエーテル：{0}%</TM_FleshTree_NecroPill>
+  <TM_FleshTree_NecroPillTip>{0} のタイルの死霊瘴気密度：{1}%。アンデッドは死霊エーテル（&gt;=5%）内で回復・強化されます。</TM_FleshTree_NecroPillTip>
+  <TM_FleshTree_Col1>1 · 飢餓</TM_FleshTree_Col1>
+  <TM_FleshTree_Col2>2 · 戦闘</TM_FleshTree_Col2>
+  <TM_FleshTree_Col3>3 · 肉体成長</TM_FleshTree_Col3>
+  <TM_FleshTree_Col4>4 · 肉体の饗宴</TM_FleshTree_Col4>
+  <TM_FleshTree_FeastLockTip>8つの肉体スキルを最大（{0}/8 完了）にすると解放されます。</TM_FleshTree_FeastLockTip>
 </LanguageData>

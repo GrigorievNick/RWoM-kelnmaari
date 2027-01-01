@@ -181,6 +181,19 @@ namespace TorannMagic
                 .ToList();
             var claimedMastery = new HashSet<string>(StringComparer.Ordinal);
 
+            // Also track preview mastery forks for classes whose signature spell isn't learned yet (e.g. Necromancer before Death Bolt)
+            var previewMasteryGroups = new List<IGrouping<string, SpellMastery.Choice>>();
+            if (isMagic && hasState || !isMagic && hasState)
+            {
+                foreach (var mg in SpellMastery.Choices.Where(c => c.Domain == dom).GroupBy(c => c.Spell))
+                {
+                    if (allMastery.Any(a => a.Key == mg.Key)) continue;
+                    string cid = mg.First().ClassId;
+                    if (!string.IsNullOrEmpty(cid) && state.Find(cid) != null)
+                        previewMasteryGroups.Add(mg);
+                }
+            }
+
             List<IGrouping<string, SpellMastery.Choice>> TakeMasteryFor(string classId, HashSet<string> groupAbilityDefs = null)
             {
                 var result = new List<IGrouping<string, SpellMastery.Choice>>();
@@ -194,6 +207,18 @@ namespace TorannMagic
                     {
                         result.Add(g);
                         claimedMastery.Add(g.Key);
+                    }
+                }
+                if (result.Count == 0 && !string.IsNullOrEmpty(classId))
+                {
+                    foreach (var pg in previewMasteryGroups)
+                    {
+                        if (claimedMastery.Contains(pg.Key)) continue;
+                        if (pg.First().ClassId == classId)
+                        {
+                            result.Add(pg);
+                            claimedMastery.Add(pg.Key);
+                        }
                     }
                 }
                 return result;
@@ -615,7 +640,7 @@ namespace TorannMagic
                 if (s == 2 && grp.MasteryGroups.Count > 0)
                 {
                     foreach (var g in grp.MasteryGroups)
-                        ch += 20f + g.Count() * 34f + 8f;
+                        ch += 28f + g.Count() * 34f + 8f;
                 }
                 maxColH = Mathf.Max(maxColH, ch + 8f);
             }
@@ -667,7 +692,8 @@ namespace TorannMagic
             Label(new Rect(crest.xMax + 9f, topBar.y + 4f, topBar.width - crest.xMax - rightControlsW - 14f, 20f),
                 sectionTitle, TextAnchor.MiddleLeft, TMIsekaiUI.LabelGold);
 
-            int topStage = visibleGroups.Count > 0 ? visibleGroups.Max(g => g.StageIndex) : ResolveLegacyStageIndex(isMagic);
+            var classGroupsOnly = visibleGroups.Where(g => g.Kind != TreeGroupKind.Scrolls).ToList();
+            int topStage = classGroupsOnly.Count > 0 ? classGroupsOnly.Max(g => g.StageIndex) : ResolveLegacyStageIndex(isMagic);
             float px = crest.xMax + 9f;
             float py = topBar.y + 26f;
             Rect pipsTipRect = new Rect(px, py - 2f, 220f, 16f);
@@ -1163,48 +1189,56 @@ namespace TorannMagic
         {
             var first = mg.First();
             string spName = first.Ability != null ? first.Ability.LabelCap.ToString() : first.Spell;
-            string activeId = SpellMastery.GetSelectedMastery(pawn, first.Spell);
+            bool eligible = SpellMastery.Eligible(pawn, first, out _);
+            string activeId = eligible ? SpellMastery.GetSelectedMastery(pawn, first.Spell) : null;
             Text.Font = GameFont.Tiny;
-            Label(new Rect(x + 2f, y, w - 4f, 18f),
-                "✦ " + TreeTr("TM_SkillTree_ForkHeader", "{0} (1/3)", spName),
-                TextAnchor.MiddleLeft, TreeBorderAether);
-            y += 18f;
+            string hdr = eligible
+                ? ("✦ " + TreeTr("TM_SkillTree_ForkHeader", "{0} (1/3)", spName))
+                : ("🔒 " + TreeTr("TM_SkillTree_ForkLockedHeader", "Learn {0} (1/3)", spName));
+            float hdrH = Mathf.Max(18f, Text.CalcHeight(hdr, Mathf.Max(40f, w - 4f)) + 2f);
+            Label(new Rect(x + 2f, y, w - 4f, hdrH), hdr, TextAnchor.MiddleLeft, eligible ? TreeBorderAether : TreeLockedText);
+            TooltipHandler.TipRegion(new Rect(x + 2f, y, w - 4f, hdrH), eligible
+                ? TreeTr("TM_SkillTree_ForkTip", "Specialization fork (1 of 3) for {0}. First choice is free; changing uses a Magic Circle ritual.", spName)
+                : TreeTr("TM_SkillTree_ForkLockedTip", "Preview of the 1-of-3 specialization for {0}. Learn {0} (and reach Master / Ascended stage) to unlock.", spName));
+            y += hdrH + 2f;
 
             float forkTop = y;
             float forkX = x + 4f;
             foreach (var choice in mg)
             {
-                bool isCur = activeId == choice.Id;
+                bool isCur = eligible && activeId == choice.Id;
                 Rect mRect = new Rect(forkX + 7f, y, w - 11f, 31f);
-                Widgets.DrawBoxSolid(new Rect(forkX, mRect.center.y - 0.5f, 7f, 1.5f), new Color(0.27f, 0.85f, 1f, 0.45f));
-                Widgets.DrawBoxSolid(mRect, isCur ? new Color(0.11f, 0.31f, 0.38f, 0.96f) : new Color(0.08f, 0.11f, 0.16f, 0.90f));
-                Color barCol = isCur ? TreeBorderAether : (choice.IsAetherBranch ? new Color(0.27f, 0.72f, 0.95f, 0.65f) : TreeBorderDim);
+                Widgets.DrawBoxSolid(new Rect(forkX, mRect.center.y - 0.5f, 7f, 1.5f), eligible ? new Color(0.27f, 0.85f, 1f, 0.45f) : new Color(0.45f, 0.52f, 0.62f, 0.28f));
+                Widgets.DrawBoxSolid(mRect, isCur ? new Color(0.11f, 0.31f, 0.38f, 0.96f) : new Color(0.08f, 0.11f, 0.16f, eligible ? 0.90f : 0.60f));
+                Color barCol = isCur ? TreeBorderAether : (eligible ? (choice.IsAetherBranch ? new Color(0.27f, 0.72f, 0.95f, 0.65f) : TreeBorderDim) : new Color(0.45f, 0.52f, 0.62f, 0.30f));
                 Widgets.DrawBoxSolid(new Rect(mRect.x, mRect.y, 3f, mRect.height), barCol);
-                if (Mouse.IsOver(mRect)) Widgets.DrawHighlight(mRect);
+                if (eligible && Mouse.IsOver(mRect)) Widgets.DrawHighlight(mRect);
 
                 string shortName = AetherClassSynergy.ShortMasteryLabel(choice.Id);
                 string mark = isCur ? "✓ " : (choice.IsAetherBranch ? "✦ " : "• ");
-                Label(new Rect(mRect.x + 6f, mRect.y + 1f, mRect.width - 10f, 15f),
-                    mark + shortName, TextAnchor.MiddleLeft, isCur ? Color.white : new Color(0.88f, 0.92f, 0.96f));
+                DrawSingleLineLabel(new Rect(mRect.x + 6f, mRect.y + 1f, mRect.width - 10f, 15f),
+                    mark + shortName, TextAnchor.MiddleLeft, isCur ? Color.white : (eligible ? new Color(0.88f, 0.92f, 0.96f) : TreeLockedText));
                 string kind = choice.IsAetherBranch
                     ? TreeTr("TM_SkillTree_BranchAether", "Aether")
                     : (choice.DamageFactor > 1f ? TreeTr("TM_SkillTree_BranchClassic", "Classic") : TreeTr("TM_SkillTree_BranchTactical", "Tactical"));
-                Label(new Rect(mRect.x + 6f, mRect.y + 15f, mRect.width - 10f, 14f),
-                    kind, TextAnchor.MiddleLeft, choice.IsAetherBranch ? TreeBorderAether : TreeSubText);
+                DrawSingleLineLabel(new Rect(mRect.x + 6f, mRect.y + 15f, mRect.width - 10f, 14f),
+                    kind, TextAnchor.MiddleLeft, eligible && choice.IsAetherBranch ? TreeBorderAether : TreeSubText);
 
                 string fullDesc = ("TM_Mastery_" + choice.Id).Translate().ToString();
-                string tip = fullDesc + "\n\n" + (isCur
-                    ? TreeTr("TM_SkillTree_MasteryActiveTip", "Currently active specialization.")
-                    : (string.IsNullOrEmpty(activeId)
-                        ? TreeTr("TM_SkillTree_MasteryFreeTip", "Click to activate this specialization (first choice is free).")
-                        : TreeTr("TM_SkillTree_MasterySwapTip", "Click to change specialization via Magic Circle ritual ({0} Raw Magicyte).", choice.Magicyte)));
+                string tip = fullDesc + "\n\n" + (!eligible
+                    ? TreeTr("TM_SkillTree_ForkLockedTip", "Preview of the 1-of-3 specialization for {0}. Learn {0} (and reach Master / Ascended stage) to unlock.", spName)
+                    : (isCur
+                        ? TreeTr("TM_SkillTree_MasteryActiveTip", "Currently active specialization.")
+                        : (string.IsNullOrEmpty(activeId)
+                            ? TreeTr("TM_SkillTree_MasteryFreeTip", "Click to activate this specialization (first choice is free).")
+                            : TreeTr("TM_SkillTree_MasterySwapTip", "Click to change specialization via Magic Circle ritual ({0} Raw Magicyte).", choice.Magicyte))));
                 TooltipHandler.TipRegion(mRect, tip);
 
-                if (!isCur && Widgets.ButtonInvisible(mRect))
+                if (eligible && !isCur && Widgets.ButtonInvisible(mRect))
                     SelectOrRitualMastery(pawn, choice);
                 y += 34f;
             }
-            Widgets.DrawBoxSolid(new Rect(forkX, forkTop, 1.5f, y - forkTop - 16f), new Color(0.27f, 0.85f, 1f, 0.45f));
+            Widgets.DrawBoxSolid(new Rect(forkX, forkTop, 1.5f, y - forkTop - 16f), eligible ? new Color(0.27f, 0.85f, 1f, 0.45f) : new Color(0.45f, 0.52f, 0.62f, 0.28f));
             return y + 6f;
         }
 

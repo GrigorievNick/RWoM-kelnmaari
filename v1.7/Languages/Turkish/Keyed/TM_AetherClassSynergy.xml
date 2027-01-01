@@ -141,4 +141,15 @@
   <TM_SkillTree_FullEff>Verimlilik</TM_SkillTree_FullEff>
   <TM_SkillTree_FullVer>Çeşitlilik</TM_SkillTree_FullVer>
   <TM_SkillTree_FullStr>Kuvvet</TM_SkillTree_FullStr>
+  <TM_SkillTree_ForkLockedHeader>Öğren: {0} (1/3)</TM_SkillTree_ForkLockedHeader>
+  <TM_SkillTree_ForkTip>{0} için 3'ten 1'i uzmanlık dalı. İlk seçim ücretsiz; değişim Büyü Çemberi ritüeli gerektirir.</TM_SkillTree_ForkTip>
+  <TM_SkillTree_ForkLockedTip>{0} uzmanlık önizlemesi (3'ten 1'i). Açmak için {0} öğrenin (Usta / Yükselmiş aşaması).</TM_SkillTree_ForkLockedTip>
+  <TM_FleshTree_ToggleTip>Dallanmış Et Evrimi ağacı ile klasik liste arasında geçiş yapın.</TM_FleshTree_ToggleTip>
+  <TM_FleshTree_NecroPill>Nekrotik Eter: %{0}</TM_FleshTree_NecroPill>
+  <TM_FleshTree_NecroPillTip>{0} karesindeki Nekrotik Miasma yoğunluğu: %{1}. Ölümsüzler Nekrotik Eterde (&gt;= %5) iyileşir.</TM_FleshTree_NecroPillTip>
+  <TM_FleshTree_Col1>1 · Açlık</TM_FleshTree_Col1>
+  <TM_FleshTree_Col2>2 · Savaş</TM_FleshTree_Col2>
+  <TM_FleshTree_Col3>3 · Et Gelişimi</TM_FleshTree_Col3>
+  <TM_FleshTree_Col4>4 · Ziyafet</TM_FleshTree_Col4>
+  <TM_FleshTree_FeastLockTip>Et Ziyafeti'ni açmak için 8 yeteneğin tamamını maks yapın ({0}/8).</TM_FleshTree_FeastLockTip>
 </LanguageData>
