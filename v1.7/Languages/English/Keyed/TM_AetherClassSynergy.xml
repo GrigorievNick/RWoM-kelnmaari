@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Overchannel_Label>Aether Overchannel ({0}%)</TM_Overchannel_Label>
+  <TM_Overchannel_DescMage>Draw ambient Aether to cast faster and harder: -30% personal Mana cost and +20% spell power (when local density &gt;= 35%), at the cost of deeper Aether suction and slight Arcane Overload buildup. Right-click in Dev Mode to preview Mastery specializations.</TM_Overchannel_DescMage>
+  <TM_Overchannel_DescMight>Channel ambient Aether into combat strikes: -20% Stamina cost, +18% damage, and stronger Aether Cleave (when local density &gt;= 55%), at the cost of local Aether drain and slight Arcane Overload buildup. Right-click in Dev Mode to preview Mastery specializations.</TM_Overchannel_DescMight>
+  <TM_Mote_OverchannelOn>Aether Overchannel</TM_Mote_OverchannelOn>
+  <TM_Mote_AetherSynergy>Resonance!</TM_Mote_AetherSynergy>
+  <TM_Mote_AetherResisted>Dampened</TM_Mote_AetherResisted>
+  <TM_AetherTag_Pure>Pure</TM_AetherTag_Pure>
+  <TM_AetherTag_Anima>Anima</TM_AetherTag_Anima>
+  <TM_AetherTag_Wild>Wild</TM_AetherTag_Wild>
+  <TM_AetherTag_Necrotic>Necrotic</TM_AetherTag_Necrotic>
+  <TM_AetherTag_Void>Void</TM_AetherTag_Void>
+  <TM_AetherTag_Physical>Physical</TM_AetherTag_Physical>
+  <TM_AetherTagReact_Pure>Balanced; boosted on Leylines</TM_AetherTagReact_Pure>
+  <TM_AetherTagReact_Anima>+35% vs Necrotic; boosted in Anima</TM_AetherTagReact_Anima>
+  <TM_AetherTagReact_Wild>+35% vs Pure; boosted in Wild</TM_AetherTagReact_Wild>
+  <TM_AetherTagReact_Necrotic>Thrives in Necrotic; weak vs Anima</TM_AetherTagReact_Necrotic>
+  <TM_AetherTagReact_Void>+35% vs Wild; weaker vs Physical</TM_AetherTagReact_Void>
+  <TM_AetherTagReact_Physical>+25% vs Void; disperses Aether on hit</TM_AetherTagReact_Physical>
+  <TM_AetherTag_Tooltip>&lt;color=#{0}&gt;Aether Tag: {1}&lt;/color&gt; — {2}</TM_AetherTag_Tooltip>
+  <TM_AetherMastery_Tooltip>Mastery: {0}</TM_AetherMastery_Tooltip>
+  <TM_Mastery_wild_ignition>Wild Ignition (+15% dmg, leaves Wild Aether surge)</TM_Mastery_wild_ignition>
+  <TM_Mastery_anima_sanctuary>Anima Sanctuary (-15% cooldown, blooms Anima Grace)</TM_Mastery_anima_sanctuary>
+  <TM_Mastery_miasma_siphon>Miasma Siphon (+20% dmg, refunds 15% mana in Necrotic Miasma)</TM_Mastery_miasma_siphon>
+  <TM_Mastery_iron_tempest>Iron Tempest (+25% damage)</TM_Mastery_iron_tempest>
+  <TM_Mastery_arena_breaker>Arena Breaker (-20% stamina, -15% cooldown)</TM_Mastery_arena_breaker>
+  <TM_Mastery_void_splitter>Void Splitter (-10% stamina, +25% vs Void &amp; wide Aether cleave)</TM_Mastery_void_splitter>
+  <TM_Mastery_keen_edge>Keen Edge (+25% damage)</TM_Mastery_keen_edge>
+  <TM_Mastery_swift_steps>Swift Steps (-25% cooldown, -15% stamina)</TM_Mastery_swift_steps>
+  <TM_Mastery_gale_ribbon>Gale Ribbon (-15% stamina, emits Wild Aether &amp; bonus in Wild)</TM_Mastery_gale_ribbon>
+  <TM_Mastery_heavy_slug>Heavy Slug (+30% damage)</TM_Mastery_heavy_slug>
+  <TM_Mastery_rapid_bolt>Rapid Bolt (-25% cooldown, -15% stamina)</TM_Mastery_rapid_bolt>
+  <TM_Mastery_leyline_round>Leyline Round (-10% stamina, +30% dmg in dense or Wild Aether)</TM_Mastery_leyline_round>
+</LanguageData>

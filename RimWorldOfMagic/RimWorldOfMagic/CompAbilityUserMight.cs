@@ -2201,7 +2201,9 @@ namespace TorannMagic
                 mightDef.abilityClass == typeof(ClassProgression.CommanderOperationAbility))
             {
                 float basePayment = mightDef.staminaCost * (Stamina?.MaxLevel ?? 1f);
-                float adjusted = basePayment * ClassProgression.FiniteSkillEffects.CastCost(Pawn, mightDef.defName);
+                float adjusted = basePayment * ClassProgression.FiniteSkillEffects.CastCost(Pawn, mightDef.defName)
+                    * ClassProgression.SpellMastery.GetStaminaCostFactor(Pawn, mightDef)
+                    * AetherFlow.AetherClassSynergy.GetOverchannelStaminaCostFactor(Pawn);
                 return ClassProgression.InfiniteAttributeEffects.ResourceCost(Pawn,false,adjusted,basePayment,0f);
             }
             float adjustedStaminaCost = mightDef.staminaCost;
@@ -2494,7 +2496,12 @@ namespace TorannMagic
             }
 
             float floor = .5f * mightDef.staminaCost;
-            float cost = Mathf.Max(adjustedStaminaCost * ClassProgression.FiniteSkillEffects.CastCost(Pawn, mightDef.defName),floor);
+            float cost = Mathf.Max(
+                adjustedStaminaCost
+                * ClassProgression.FiniteSkillEffects.CastCost(Pawn, mightDef.defName)
+                * ClassProgression.SpellMastery.GetStaminaCostFactor(Pawn, mightDef)
+                * AetherFlow.AetherClassSynergy.GetOverchannelStaminaCostFactor(Pawn),
+                floor);
             return ClassProgression.InfiniteAttributeEffects.ResourceCost(Pawn,false,cost,mightDef.staminaCost,floor);
 
         }
@@ -4835,8 +4842,11 @@ namespace TorannMagic
             spiritRuntimeClock?.ClearCooldownsForEditor();
         }
 
+        public bool aetherOverchannel = false;
+
         public override void PostExposeData()
         {
+            Scribe_Values.Look(ref this.aetherOverchannel, "TM_aetherOverchannel", false, false);
             bool saving = Scribe.mode == LoadSaveMode.Saving;
             bool tracks = saving && TracksAbilityCooldowns;
             if (tracks) spiritRuntimeClock.CaptureCooldowns(this);

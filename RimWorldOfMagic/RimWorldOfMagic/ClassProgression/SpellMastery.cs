@@ -19,6 +19,9 @@ namespace TorannMagic.ClassProgression
             internal readonly float RadiusFactor;
             internal readonly float ManaCostFactor;
             internal readonly float CooldownFactor;
+            internal readonly float StaminaCostFactor;
+            internal readonly DisciplineDomain Domain;
+            internal readonly bool IsAetherBranch;
 
             internal int Magicyte => Scroll == null ? 200 : 100;
 
@@ -32,7 +35,10 @@ namespace TorannMagic.ClassProgression
                 float damageFactor = 1f,
                 float radiusFactor = 1f,
                 float manaCostFactor = 1f,
-                float cooldownFactor = 1f)
+                float cooldownFactor = 1f,
+                float staminaCostFactor = 1f,
+                DisciplineDomain domain = DisciplineDomain.Magic,
+                bool isAetherBranch = false)
             {
                 Number = number;
                 Id = id;
@@ -44,6 +50,9 @@ namespace TorannMagic.ClassProgression
                 RadiusFactor = radiusFactor;
                 ManaCostFactor = manaCostFactor;
                 CooldownFactor = cooldownFactor;
+                StaminaCostFactor = staminaCostFactor;
+                Domain = domain;
+                IsAetherBranch = isAetherBranch;
             }
 
             internal TMAbilityDef Ability
@@ -120,7 +129,25 @@ namespace TorannMagic.ClassProgression
             new(38, "gentle_grace", "rwom.tm_purify", null, "rwom.priest", "TM_Purify", manaCostFactor: 0.75f, cooldownFactor: 0.75f),
 
             new(39, "monsoon_blessing", "rwom.tm_weatherfertilerain", null, WeatherMageProgression.Id, "TM_WeatherFertileRain", radiusFactor: 1.25f),
-            new(40, "tempest_fury", "rwom.tm_weatherfertilerain", null, WeatherMageProgression.Id, "TM_WeatherFertileRain", manaCostFactor: 0.80f, cooldownFactor: 0.80f)
+            new(40, "tempest_fury", "rwom.tm_weatherfertilerain", null, WeatherMageProgression.Id, "TM_WeatherFertileRain", manaCostFactor: 0.80f, cooldownFactor: 0.80f),
+
+            // Pick One of Three — Pilot Aether 3rd branches for Magic (41..43)
+            new(41, "wild_ignition", "rwom.tm_fireball", null, "rwom.fire", "TM_Fireball", damageFactor: 1.15f, isAetherBranch: true),
+            new(42, "anima_sanctuary", "rwom.tm_purify", null, "rwom.priest", "TM_Purify", cooldownFactor: 0.85f, isAetherBranch: true),
+            new(43, "miasma_siphon", "rwom.tm_deathbolt", null, "rwom.necromancer", "TM_DeathBolt", damageFactor: 1.20f, isAetherBranch: true),
+
+            // Pick One of Three — Pilot Martial Mastery for Might (44..52)
+            new(44, "iron_tempest", "rwom.tm_whirlwind", null, "rwom.gladiator", "TM_Whirlwind", damageFactor: 1.25f, domain: DisciplineDomain.Might),
+            new(45, "arena_breaker", "rwom.tm_whirlwind", null, "rwom.gladiator", "TM_Whirlwind", cooldownFactor: 0.85f, staminaCostFactor: 0.80f, domain: DisciplineDomain.Might),
+            new(46, "void_splitter", "rwom.tm_whirlwind", null, "rwom.gladiator", "TM_Whirlwind", staminaCostFactor: 0.90f, domain: DisciplineDomain.Might, isAetherBranch: true),
+
+            new(47, "keen_edge", "rwom.tm_bladespin", null, "rwom.bladedancer", "TM_BladeSpin", damageFactor: 1.25f, domain: DisciplineDomain.Might),
+            new(48, "swift_steps", "rwom.tm_bladespin", null, "rwom.bladedancer", "TM_BladeSpin", cooldownFactor: 0.75f, staminaCostFactor: 0.85f, domain: DisciplineDomain.Might),
+            new(49, "gale_ribbon", "rwom.tm_bladespin", null, "rwom.bladedancer", "TM_BladeSpin", staminaCostFactor: 0.85f, domain: DisciplineDomain.Might, isAetherBranch: true),
+
+            new(50, "heavy_slug", "rwom.tm_headshot", null, "rwom.sniper", "TM_Headshot", damageFactor: 1.30f, domain: DisciplineDomain.Might),
+            new(51, "rapid_bolt", "rwom.tm_headshot", null, "rwom.sniper", "TM_Headshot", cooldownFactor: 0.75f, staminaCostFactor: 0.85f, domain: DisciplineDomain.Might),
+            new(52, "leyline_round", "rwom.tm_headshot", null, "rwom.sniper", "TM_Headshot", staminaCostFactor: 0.90f, domain: DisciplineDomain.Might, isAetherBranch: true)
         };
 
         private static List<MagicPower> ClassPowerList(MagicData data, string classId)
@@ -167,9 +194,24 @@ namespace TorannMagic.ClassProgression
             state = null;
             var ability = choice?.Ability;
             if (ability == null || !ClassIdentity.TryGetState(pawn, out state)
-                || !state.Disciplines.Any(d => d?.Domain == DisciplineDomain.Magic
-                    && (d.Stage == InitiationStage.Master || d.Stage == InitiationStage.Ascended))
                 || ClassInitiation.HasLegacyClass(pawn)) return false;
+
+            if (choice.Domain == DisciplineDomain.Might)
+            {
+                var mightComp = pawn.GetCompAbilityUserMight();
+                var mightData = mightComp?.ExistingMightData;
+                if (mightData == null) return false;
+                var mDisc = state.Find(choice.ClassId);
+                if (mDisc == null || mDisc.Domain != DisciplineDomain.Might
+                    || (mDisc.Stage != InitiationStage.Master && mDisc.Stage != InitiationStage.Ascended))
+                    return false;
+                return mightData.AllMightPowers.Any(p => p?.learned == true && p.TMabilityDefs != null
+                    && p.TMabilityDefs.Any(a => a?.defName != null
+                        && (a.defName == ability.defName || a.defName.StartsWith(ability.defName + "_", StringComparison.Ordinal))));
+            }
+
+            if (!state.Disciplines.Any(d => d?.Domain == DisciplineDomain.Magic
+                && (d.Stage == InitiationStage.Master || d.Stage == InitiationStage.Ascended))) return false;
             var comp = pawn.GetCompAbilityUserMagic();
             var data = comp?.ExistingMagicData;
             if (data == null) return false;
@@ -226,15 +268,24 @@ namespace TorannMagic.ClassProgression
             return active != null && Eligible(pawn, active, out _) ? active : null;
         }
 
+        internal static string ActiveChoiceIdFor(Pawn pawn, string spellId)
+        {
+            if (pawn == null || string.IsNullOrEmpty(spellId) || !ClassIdentity.TryGetState(pawn, out var state)) return null;
+            return state.Mastery(spellId);
+        }
+
+        internal static float GetStaminaCostFactor(Pawn pawn, TMAbilityDef def)
+            => ActiveChoiceForDef(pawn, def)?.StaminaCostFactor ?? 1f;
+
         internal static float GetManaCostFactor(Pawn pawn, TMAbilityDef def)
             => ActiveChoiceForDef(pawn, def)?.ManaCostFactor ?? 1f;
 
         internal static float GetCooldownFactor(Pawn pawn, PawnAbility ability)
         {
-            string id = Active(pawn, ability);
-            if (string.IsNullOrEmpty(id)) return 1f;
-            var tdef = ability?.Def as TMAbilityDef;
-            Choice active = Choices.FirstOrDefault(c => c.Id == id && MatchesChoiceAbility(c, tdef));
+            if (pawn == null || ability == null) return 1f;
+            var tdef = ability.Def as TMAbilityDef;
+            if (tdef == null) return 1f;
+            Choice active = ActiveChoiceForDef(pawn, tdef);
             return active?.CooldownFactor ?? 1f;
         }
 

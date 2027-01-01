@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Overchannel_Label>以太超频 ({0}%)</TM_Overchannel_Label>
+  <TM_Overchannel_DescMage>抽取周围以太来强化施法：局部密度 &gt;= 35% 时个人法力消耗 -30%、法术强度 +20%，但会加深以太抽取并轻微累积奥术过载。开发者模式下右键可快速预览专精分支。</TM_Overchannel_DescMage>
+  <TM_Overchannel_DescMight>将周围以太注入战斗攻击：局部密度 &gt;= 55% 时耐力消耗 -20%、伤害 +18%，并强化以太斩裂，但会消耗局部以太并轻微累积奥术过载。开发者模式下右键可快速预览专精分支。</TM_Overchannel_DescMight>
+  <TM_Mote_OverchannelOn>以太超频</TM_Mote_OverchannelOn>
+  <TM_Mote_AetherSynergy>共鸣！</TM_Mote_AetherSynergy>
+  <TM_Mote_AetherResisted>削弱</TM_Mote_AetherResisted>
+  <TM_AetherTag_Pure>纯净</TM_AetherTag_Pure>
+  <TM_AetherTag_Anima>灵能</TM_AetherTag_Anima>
+  <TM_AetherTag_Wild>狂野</TM_AetherTag_Wild>
+  <TM_AetherTag_Necrotic>死灵</TM_AetherTag_Necrotic>
+  <TM_AetherTag_Void>虚空</TM_AetherTag_Void>
+  <TM_AetherTag_Physical>物理</TM_AetherTag_Physical>
+  <TM_AetherTagReact_Pure>均衡；在魔力脉线上强化</TM_AetherTagReact_Pure>
+  <TM_AetherTagReact_Anima>对死灵 +35%；在灵能中强化</TM_AetherTagReact_Anima>
+  <TM_AetherTagReact_Wild>对纯净 +35%；在狂野以太中强化</TM_AetherTagReact_Wild>
+  <TM_AetherTagReact_Necrotic>在死灵瘴气中增强；对灵能较弱</TM_AetherTagReact_Necrotic>
+  <TM_AetherTagReact_Void>对狂野 +35%；对物理较弱</TM_AetherTagReact_Void>
+  <TM_AetherTagReact_Physical>对虚空 +25%；命中时驱散以太</TM_AetherTagReact_Physical>
+  <TM_AetherTag_Tooltip>&lt;color=#{0}&gt;以太标签：{1}&lt;/color&gt; — {2}</TM_AetherTag_Tooltip>
+  <TM_AetherMastery_Tooltip>专精：{0}</TM_AetherMastery_Tooltip>
+  <TM_Mastery_wild_ignition>狂野引燃（+15% 伤害，留下狂野以太涌流）</TM_Mastery_wild_ignition>
+  <TM_Mastery_anima_sanctuary>灵能圣所（-15% 冷却，绽放灵能恩典）</TM_Mastery_anima_sanctuary>
+  <TM_Mastery_miasma_siphon>瘴气虹吸（+20% 伤害，在死灵瘴气中返还 15% 法力）</TM_Mastery_miasma_siphon>
+  <TM_Mastery_iron_tempest>钢铁风暴（+25% 伤害）</TM_Mastery_iron_tempest>
+  <TM_Mastery_arena_breaker>斗技破阵（-20% 耐力，-15% 冷却）</TM_Mastery_arena_breaker>
+  <TM_Mastery_void_splitter>虚空裂斩（-10% 耐力，对虚空 +25% 并强化以太斩裂）</TM_Mastery_void_splitter>
+  <TM_Mastery_keen_edge>锋锐之刃（+25% 伤害）</TM_Mastery_keen_edge>
+  <TM_Mastery_swift_steps>疾风步（-25% 冷却，-15% 耐力）</TM_Mastery_swift_steps>
+  <TM_Mastery_gale_ribbon>飓风绸舞（-15% 耐力，释放狂野以太并在狂野中获得加成）</TM_Mastery_gale_ribbon>
+  <TM_Mastery_heavy_slug>重型独头弹（+30% 伤害）</TM_Mastery_heavy_slug>
+  <TM_Mastery_rapid_bolt>速射枪栓（-25% 冷却，-15% 耐力）</TM_Mastery_rapid_bolt>
+  <TM_Mastery_leyline_round>魔脉弹丸（-10% 耐力，在高密度或狂野以太中 +30% 伤害）</TM_Mastery_leyline_round>
+</LanguageData>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Overchannel_Label>Етерний форсаж ({0}%)</TM_Overchannel_Label>
+  <TM_Overchannel_DescMage>Тягнути навколишній Етер для підсилення магії: -30% до витрат особистої мани та +20% до сили заклять (при щільності &gt;= 35%), ціною глибшого витягування Етеру та легкого перевантаження. У Dev Mode ПКМ відкриває швидкий вибір спеціалізацій.</TM_Overchannel_DescMage>
+  <TM_Overchannel_DescMight>Спрямовувати навколишній Етер у бойові прийоми: -20% до витрат витривалості, +18% шкоди та посилене розсічення Етеру (при щільності &gt;= 55%), ціною витрати локального Етеру та легкого перевантаження. У Dev Mode ПКМ відкриває швидкий вибір спеціалізацій.</TM_Overchannel_DescMight>
+  <TM_Mote_OverchannelOn>Етерний форсаж</TM_Mote_OverchannelOn>
+  <TM_Mote_AetherSynergy>Резонанс!</TM_Mote_AetherSynergy>
+  <TM_Mote_AetherResisted>Ослаблено</TM_Mote_AetherResisted>
+  <TM_AetherTag_Pure>Чистий</TM_AetherTag_Pure>
+  <TM_AetherTag_Anima>Аніма</TM_AetherTag_Anima>
+  <TM_AetherTag_Wild>Дикий</TM_AetherTag_Wild>
+  <TM_AetherTag_Necrotic>Некротика</TM_AetherTag_Necrotic>
+  <TM_AetherTag_Void>Порожнеча</TM_AetherTag_Void>
+  <TM_AetherTag_Physical>Фізика</TM_AetherTag_Physical>
+  <TM_AetherTagReact_Pure>Баланс; підсилення на лей-лініях</TM_AetherTagReact_Pure>
+  <TM_AetherTagReact_Anima>+35% проти Некротики; підсилення в Анімі</TM_AetherTagReact_Anima>
+  <TM_AetherTagReact_Wild>+35% проти Чистого; підсилення в Дикому потоці</TM_AetherTagReact_Wild>
+  <TM_AetherTagReact_Necrotic>Сильніше в Некротиці; слабше проти Аніми</TM_AetherTagReact_Necrotic>
+  <TM_AetherTagReact_Void>+35% проти Дикого; слабше проти Фізики</TM_AetherTagReact_Void>
+  <TM_AetherTagReact_Physical>+25% проти Порожнечі; розсіює Етер при ударі</TM_AetherTagReact_Physical>
+  <TM_AetherTag_Tooltip>&lt;color=#{0}&gt;Етерний тег: {1}&lt;/color&gt; — {2}</TM_AetherTag_Tooltip>
+  <TM_AetherMastery_Tooltip>Спеціалізація: {0}</TM_AetherMastery_Tooltip>
+  <TM_Mastery_wild_ignition>Дике займання (+15% шкоди, лишає сплеск Дикого етеру)</TM_Mastery_wild_ignition>
+  <TM_Mastery_anima_sanctuary>Святилище Аніми (-15% КД, створює кишеню Благодаті Аніми)</TM_Mastery_anima_sanctuary>
+  <TM_Mastery_miasma_siphon>Сифон міазм (+20% шкоди, повертає 15% мани в Некротичній міазмі)</TM_Mastery_miasma_siphon>
+  <TM_Mastery_iron_tempest>Залізна буря (+25% шкоди)</TM_Mastery_iron_tempest>
+  <TM_Mastery_arena_breaker>Руйнівник арени (-20% витривалості, -15% КД)</TM_Mastery_arena_breaker>
+  <TM_Mastery_void_splitter>Розсікач Порожнечі (-10% витривалості, +25% по Порожнечі та широке розсічення Етеру)</TM_Mastery_void_splitter>
+  <TM_Mastery_keen_edge>Гостра кромка (+25% шкоди)</TM_Mastery_keen_edge>
+  <TM_Mastery_swift_steps>Стрімкий крок (-25% КД, -15% витривалості)</TM_Mastery_swift_steps>
+  <TM_Mastery_gale_ribbon>Стрічка вихору (-15% витривалості, викид Дикого етеру та бонус у Дикому потоці)</TM_Mastery_gale_ribbon>
+  <TM_Mastery_heavy_slug>Важка куля (+30% шкоди)</TM_Mastery_heavy_slug>
+  <TM_Mastery_rapid_bolt>Швидкий затвор (-25% КД, -15% витривалості)</TM_Mastery_rapid_bolt>
+  <TM_Mastery_leyline_round>Постріл лей-лінії (-10% витривалості, +30% шкоди зі щільного або Дикого етеру)</TM_Mastery_leyline_round>
+</LanguageData>

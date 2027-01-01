@@ -283,6 +283,7 @@ namespace TorannMagic
                     AetherFlow.MapComponent_AetherFlow.For(body.Map)?.RecordSpellCastRipple(
                         body, castTarget.IsValid ? castTarget.Cell : body.Position, aetherRippleCost, this.magicDef);
                     AetherFlow.AetherTacticalCombatUtility.NotifyMageSpellCastInPocket(body, this.magicDef);
+                    AetherFlow.AetherClassSynergy.NotifyAbilityCast(body, this.magicDef, castTarget.IsValid ? castTarget.Cell : body.Position, isMight: false);
                     Visuals.TM_GpuSkillVfxDirector.NotifyAbilityActivated(body, this.magicDef, castTarget);
                 }
                 if(magicDef.chainedAbility != null)
@@ -796,6 +797,9 @@ namespace TorannMagic
             StringBuilder stringBuilder = new StringBuilder();
             stringBuilder.AppendLine(magicDef.GetDescription());
             stringBuilder.AppendLine(PostAbilityVerbCompDesc(Verb.UseAbilityProps));
+            string aetherLine = AetherFlow.AetherClassSynergy.BuildTooltipLine(base.Pawn, this.magicDef, isMight: false);
+            if (!string.IsNullOrEmpty(aetherLine))
+                stringBuilder.AppendLine(aetherLine);
             command_PawnAbility.defaultDesc = stringBuilder.ToString();
             stringBuilder = null;
             command_PawnAbility.targetingParams = magicDef.MainVerb.targetParams;

@@ -3829,6 +3829,7 @@ namespace TorannMagic
             }
             adjustedManaCost *= ClassProgression.FiniteSkillEffects.CastCost(Pawn, magicDef.defName);
             adjustedManaCost *= ClassProgression.SpellMastery.GetManaCostFactor(Pawn, magicDef);
+            adjustedManaCost *= AetherFlow.AetherClassSynergy.GetOverchannelManaCostFactor(Pawn);
             if (this.Pawn.Map != null && this.Pawn.Map.gameConditionManager.ConditionIsActive(TorannMagicDefOf.TM_ManaStorm))
             {
                 float cost = Mathf.Max(adjustedManaCost *.5f, 0f);
@@ -7174,6 +7175,7 @@ namespace TorannMagic
             _mpRegenRate -= (_mpRegenRateUpkeep);
 
             _arcaneDmg += AetherFlow.AmbientAetherInfluenceUtility.GetMageSpellPowerOffset(this.Pawn);
+            _arcaneDmg += AetherFlow.AetherClassSynergy.GetOverchannelSpellPowerOffset(this.Pawn);
             _arcaneDmg += Golems.Extended.ArcaneBrand.Bonus(this.Pawn);
 
             //finalize (preserve external multipliers such as Isekai RPG Leveling applied in CompTick
@@ -7348,8 +7350,11 @@ namespace TorannMagic
                 unlockedVisualAspects = new List<string>();
         }
 
+        public bool aetherOverchannel = false;
+
         public override void PostExposeData()
         {
+            Scribe_Values.Look(ref this.aetherOverchannel, "TM_aetherOverchannel", false, false);
             ExposeVisualAspects();
             if (Scribe.mode != LoadSaveMode.Saving || (abilityBarProfile != null && !abilityBarProfile.IsEmpty))
                 Scribe_Deep.Look(ref abilityBarProfile, "TM_abilityBarProfile");

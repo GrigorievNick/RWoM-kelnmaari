@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Overchannel_Label>Sobrecarga de Éter ({0}%)</TM_Overchannel_Label>
+  <TM_Overchannel_DescMage>Extrae Éter ambiental para lanzar con más fuerza: -30% de coste personal de Maná y +20% de poder mágico (si densidad &gt;= 35%), a cambio de mayor succión de Éter y leve Sobrecarga Arcana. Clic derecho en Modo Dev para probar especializaciones.</TM_Overchannel_DescMage>
+  <TM_Overchannel_DescMight>Canaliza Éter ambiental en los golpes: -20% de Aguante, +18% de daño y Tajo de Éter reforzado (si densidad &gt;= 55%), a cambio de drenaje local y leve Sobrecarga Arcana. Clic derecho en Modo Dev para probar especializaciones.</TM_Overchannel_DescMight>
+  <TM_Mote_OverchannelOn>Sobrecarga de Éter</TM_Mote_OverchannelOn>
+  <TM_Mote_AetherSynergy>¡Resonancia!</TM_Mote_AetherSynergy>
+  <TM_Mote_AetherResisted>Atenuado</TM_Mote_AetherResisted>
+  <TM_AetherTag_Pure>Puro</TM_AetherTag_Pure>
+  <TM_AetherTag_Anima>Ánima</TM_AetherTag_Anima>
+  <TM_AetherTag_Wild>Salvaje</TM_AetherTag_Wild>
+  <TM_AetherTag_Necrotic>Necrótico</TM_AetherTag_Necrotic>
+  <TM_AetherTag_Void>Vacío</TM_AetherTag_Void>
+  <TM_AetherTag_Physical>Físico</TM_AetherTag_Physical>
+  <TM_AetherTagReact_Pure>Equilibrado; potenciado en líneas ley</TM_AetherTagReact_Pure>
+  <TM_AetherTagReact_Anima>+35% contra Necrótico; potenciado en Ánima</TM_AetherTagReact_Anima>
+  <TM_AetherTagReact_Wild>+35% contra Puro; potenciado en Salvaje</TM_AetherTagReact_Wild>
+  <TM_AetherTagReact_Necrotic>Prospera en Necrótico; débil contra Ánima</TM_AetherTagReact_Necrotic>
+  <TM_AetherTagReact_Void>+35% contra Salvaje; débil contra Físico</TM_AetherTagReact_Void>
+  <TM_AetherTagReact_Physical>+25% contra Vacío; dispersa Éter al golpear</TM_AetherTagReact_Physical>
+  <TM_AetherTag_Tooltip>&lt;color=#{0}&gt;Etiqueta de Éter: {1}&lt;/color&gt; — {2}</TM_AetherTag_Tooltip>
+  <TM_AetherMastery_Tooltip>Especialización: {0}</TM_AetherMastery_Tooltip>
+  <TM_Mastery_wild_ignition>Ignición salvaje (+15% daño, genera oleada de Éter Salvaje)</TM_Mastery_wild_ignition>
+  <TM_Mastery_anima_sanctuary>Santuario de Ánima (-15% recarga, florece Gracia de Ánima)</TM_Mastery_anima_sanctuary>
+  <TM_Mastery_miasma_siphon>Sifón de miasma (+20% daño, devuelve 15% de maná en Miasma Necrótico)</TM_Mastery_miasma_siphon>
+  <TM_Mastery_iron_tempest>Tempestad de hierro (+25% daño)</TM_Mastery_iron_tempest>
+  <TM_Mastery_arena_breaker>Rompearenas (-20% aguante, -15% recarga)</TM_Mastery_arena_breaker>
+  <TM_Mastery_void_splitter>Hiende-Vacío (-10% aguante, +25% contra Vacío y amplio corte de Éter)</TM_Mastery_void_splitter>
+  <TM_Mastery_keen_edge>Filo agudo (+25% daño)</TM_Mastery_keen_edge>
+  <TM_Mastery_swift_steps>Pasos veloces (-25% recarga, -15% aguante)</TM_Mastery_swift_steps>
+  <TM_Mastery_gale_ribbon>Cinta de vendaval (-15% aguante, emite Éter Salvaje y bonificación en Salvaje)</TM_Mastery_gale_ribbon>
+  <TM_Mastery_heavy_slug>Bala pesada (+30% daño)</TM_Mastery_heavy_slug>
+  <TM_Mastery_rapid_bolt>Cerrojo rápido (-25% recarga, -15% aguante)</TM_Mastery_rapid_bolt>
+  <TM_Mastery_leyline_round>Disparo de línea ley (-10% aguante, +30% daño en Éter denso o Salvaje)</TM_Mastery_leyline_round>
+</LanguageData>

@@ -153,7 +153,7 @@ namespace TorannMagic
             }
             else
             {
-                this.CooldownTicksLeft = Mathf.RoundToInt(maxCastingTicks * this.MightUser.coolDown);
+                this.CooldownTicksLeft = Mathf.RoundToInt(maxCastingTicks * this.MightUser.coolDown * ClassProgression.SpellMastery.GetCooldownFactor(Pawn, this));
             }
             if (Rand.Chance(MightUser.arcalleumCooldown))
             {
@@ -258,6 +258,7 @@ namespace TorannMagic
                     mightBody);
                 if (mightBody != null && mightBody.Spawned && mightBody.Map != null)
                 {
+                    AetherFlow.AetherClassSynergy.NotifyAbilityCast(mightBody, this.mightDef, castTarget.IsValid ? castTarget.Cell : mightBody.Position, isMight: true);
                     Visuals.TM_GpuSkillVfxDirector.NotifyAbilityActivated(mightBody, this.mightDef, castTarget);
                 }
                 if (mightDef.chainedAbility != null)
@@ -589,6 +590,11 @@ namespace TorannMagic
                 if (flag4)
                 {
                     stringBuilder.AppendLine(text3);
+                }
+                string aetherLine = AetherFlow.AetherClassSynergy.BuildTooltipLine(mightUser?.Pawn, mightAbilityDef, isMight: true);
+                if (!string.IsNullOrEmpty(aetherLine))
+                {
+                    stringBuilder.AppendLine(aetherLine);
                 }
                 result = stringBuilder.ToString();
             }

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Overchannel_Label>Sobrecarga de Éter ({0}%)</TM_Overchannel_Label>
+  <TM_Overchannel_DescMage>Atrai Éter ambiente para conjurar com mais força: -30% de custo pessoal de Mana e +20% de poder mágico (com densidade &gt;= 35%), ao custo de maior sucção de Éter e leve Sobrecarga Arcana. Botão direito no Modo Dev para pré-visualizar especializações.</TM_Overchannel_DescMage>
+  <TM_Overchannel_DescMight>Canaliza Éter ambiente nos golpes: -20% de Vigor, +18% de dano e Corte de Éter reforçado (com densidade &gt;= 55%), ao custo de drenagem local e leve Sobrecarga Arcana. Botão direito no Modo Dev para pré-visualizar especializações.</TM_Overchannel_DescMight>
+  <TM_Mote_OverchannelOn>Sobrecarga de Éter</TM_Mote_OverchannelOn>
+  <TM_Mote_AetherSynergy>Ressonância!</TM_Mote_AetherSynergy>
+  <TM_Mote_AetherResisted>Atenuado</TM_Mote_AetherResisted>
+  <TM_AetherTag_Pure>Puro</TM_AetherTag_Pure>
+  <TM_AetherTag_Anima>Anima</TM_AetherTag_Anima>
+  <TM_AetherTag_Wild>Selvagem</TM_AetherTag_Wild>
+  <TM_AetherTag_Necrotic>Necrótico</TM_AetherTag_Necrotic>
+  <TM_AetherTag_Void>Vazio</TM_AetherTag_Void>
+  <TM_AetherTag_Physical>Físico</TM_AetherTag_Physical>
+  <TM_AetherTagReact_Pure>Equilibrado; reforçado em linhas ley</TM_AetherTagReact_Pure>
+  <TM_AetherTagReact_Anima>+35% vs Necrótico; reforçado em Anima</TM_AetherTagReact_Anima>
+  <TM_AetherTagReact_Wild>+35% vs Puro; reforçado em Selvagem</TM_AetherTagReact_Wild>
+  <TM_AetherTagReact_Necrotic>Prospera em Necrótico; fraco vs Anima</TM_AetherTagReact_Necrotic>
+  <TM_AetherTagReact_Void>+35% vs Selvagem; fraco vs Físico</TM_AetherTagReact_Void>
+  <TM_AetherTagReact_Physical>+25% vs Vazio; dispersa Éter no impacto</TM_AetherTagReact_Physical>
+  <TM_AetherTag_Tooltip>&lt;color=#{0}&gt;Etiqueta de Éter: {1}&lt;/color&gt; — {2}</TM_AetherTag_Tooltip>
+  <TM_AetherMastery_Tooltip>Especialização: {0}</TM_AetherMastery_Tooltip>
+  <TM_Mastery_wild_ignition>Ignição Selvagem (+15% dano, cria surto de Éter Selvagem)</TM_Mastery_wild_ignition>
+  <TM_Mastery_anima_sanctuary>Santuário de Anima (-15% recarga, gera Graça de Anima)</TM_Mastery_anima_sanctuary>
+  <TM_Mastery_miasma_siphon>Sifão de Miasma (+20% dano, devolve 15% de mana em Miasma Necrótico)</TM_Mastery_miasma_siphon>
+  <TM_Mastery_iron_tempest>Tempestade de Ferro (+25% dano)</TM_Mastery_iron_tempest>
+  <TM_Mastery_arena_breaker>Quebra-Arena (-20% vigor, -15% recarga)</TM_Mastery_arena_breaker>
+  <TM_Mastery_void_splitter>Cinde-Vazio (-10% vigor, +25% vs Vazio e corte amplo de Éter)</TM_Mastery_void_splitter>
+  <TM_Mastery_keen_edge>Fio Afiado (+25% dano)</TM_Mastery_keen_edge>
+  <TM_Mastery_swift_steps>Passos Ágeis (-25% recarga, -15% vigor)</TM_Mastery_swift_steps>
+  <TM_Mastery_gale_ribbon>Fita de Vendaval (-15% vigor, emite Éter Selvagem e bónus em Selvagem)</TM_Mastery_gale_ribbon>
+  <TM_Mastery_heavy_slug>Projétil Pesado (+30% dano)</TM_Mastery_heavy_slug>
+  <TM_Mastery_rapid_bolt>Ferrolho Rápido (-25% recarga, -15% vigor)</TM_Mastery_rapid_bolt>
+  <TM_Mastery_leyline_round>Tiro de Linha Ley (-10% vigor, +30% dano em Éter denso ou Selvagem)</TM_Mastery_leyline_round>
+</LanguageData>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Overchannel_Label>Эфирный форсаж ({0}%)</TM_Overchannel_Label>
+  <TM_Overchannel_DescMage>Тянуть окружающий Эфир для усиления магии: -30% к расходу личной маны и +20% к силе заклинаний (при плотности &gt;= 35%), ценой более глубокого вытягивания Эфира и лёгкой перегрузки. В Dev Mode ПКМ открывает быстрый выбор специализаций.</TM_Overchannel_DescMage>
+  <TM_Overchannel_DescMight>Направлять окружающий Эфир в боевые приёмы: -20% к расходу выносливости, +18% урона и усиленное рассечение Эфира (при плотности &gt;= 55%), ценой расхода локального Эфира и лёгкой перегрузки. В Dev Mode ПКМ открывает быстрый выбор специализаций.</TM_Overchannel_DescMight>
+  <TM_Mote_OverchannelOn>Эфирный форсаж</TM_Mote_OverchannelOn>
+  <TM_Mote_AetherSynergy>Резонанс!</TM_Mote_AetherSynergy>
+  <TM_Mote_AetherResisted>Ослаблено</TM_Mote_AetherResisted>
+  <TM_AetherTag_Pure>Чистый</TM_AetherTag_Pure>
+  <TM_AetherTag_Anima>Анима</TM_AetherTag_Anima>
+  <TM_AetherTag_Wild>Дикий</TM_AetherTag_Wild>
+  <TM_AetherTag_Necrotic>Некротика</TM_AetherTag_Necrotic>
+  <TM_AetherTag_Void>Пустота</TM_AetherTag_Void>
+  <TM_AetherTag_Physical>Физика</TM_AetherTag_Physical>
+  <TM_AetherTagReact_Pure>Баланс; усиление на лей-линиях</TM_AetherTagReact_Pure>
+  <TM_AetherTagReact_Anima>+35% против Некротики; усиление в Аниме</TM_AetherTagReact_Anima>
+  <TM_AetherTagReact_Wild>+35% против Чистого; усиление в Диком потоке</TM_AetherTagReact_Wild>
+  <TM_AetherTagReact_Necrotic>Сильнее в Некротике; слабее против Анимы</TM_AetherTagReact_Necrotic>
+  <TM_AetherTagReact_Void>+35% против Дикого; слабее против Физики</TM_AetherTagReact_Void>
+  <TM_AetherTagReact_Physical>+25% против Пустоты; рассеивает Эфир при ударе</TM_AetherTagReact_Physical>
+  <TM_AetherTag_Tooltip>&lt;color=#{0}&gt;Эфирный тег: {1}&lt;/color&gt; — {2}</TM_AetherTag_Tooltip>
+  <TM_AetherMastery_Tooltip>Специализация: {0}</TM_AetherMastery_Tooltip>
+  <TM_Mastery_wild_ignition>Дикое воспламенение (+15% урона, оставляет всплеск Дикого эфира)</TM_Mastery_wild_ignition>
+  <TM_Mastery_anima_sanctuary>Святилище Анимы (-15% КД, создаёт карман Благодати Анимы)</TM_Mastery_anima_sanctuary>
+  <TM_Mastery_miasma_siphon>Сифон миазм (+20% урона, возвращает 15% маны в Некротической миазме)</TM_Mastery_miasma_siphon>
+  <TM_Mastery_iron_tempest>Железная буря (+25% урона)</TM_Mastery_iron_tempest>
+  <TM_Mastery_arena_breaker>Крушитель арены (-20% выносливости, -15% КД)</TM_Mastery_arena_breaker>
+  <TM_Mastery_void_splitter>Рассекатель Пустоты (-10% выносливости, +25% по Пустоте и широкое рассечение Эфира)</TM_Mastery_void_splitter>
+  <TM_Mastery_keen_edge>Острая кромка (+25% урона)</TM_Mastery_keen_edge>
+  <TM_Mastery_swift_steps>Стремительный шаг (-25% КД, -15% выносливости)</TM_Mastery_swift_steps>
+  <TM_Mastery_gale_ribbon>Лента вихря (-15% выносливости, выброс Дикого эфира и бонус в Диком потоке)</TM_Mastery_gale_ribbon>
+  <TM_Mastery_heavy_slug>Тяжёлая пуля (+30% урона)</TM_Mastery_heavy_slug>
+  <TM_Mastery_rapid_bolt>Быстрый затвор (-25% КД, -15% выносливости)</TM_Mastery_rapid_bolt>
+  <TM_Mastery_leyline_round>Выстрел лей-линии (-10% выносливости, +30% урона из плотного или Дикого эфира)</TM_Mastery_leyline_round>
+</LanguageData>

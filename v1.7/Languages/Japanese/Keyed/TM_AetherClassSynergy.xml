@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Overchannel_Label>エーテル過充填 ({0}%)</TM_Overchannel_Label>
+  <TM_Overchannel_DescMage>周囲のエーテルを引き込んで詠唱を強化：密度 35% 以上でマナ消費 -30%、呪文威力 +20%。代わりにエーテル吸引が深まり、わずかに魔力過負荷が蓄積します。Devモードで右クリックすると専門化をプレビューできます。</TM_Overchannel_DescMage>
+  <TM_Overchannel_DescMight>周囲のエーテルを攻撃に乗せる：密度 55% 以上でスタミナ消費 -20%、ダメージ +18%、エーテル切断を強化。代わりに局所エーテルを消費し、わずかに魔力過負荷が蓄積します。Devモードで右クリックすると専門化をプレビューできます。</TM_Overchannel_DescMight>
+  <TM_Mote_OverchannelOn>エーテル過充填</TM_Mote_OverchannelOn>
+  <TM_Mote_AetherSynergy>共鳴！</TM_Mote_AetherSynergy>
+  <TM_Mote_AetherResisted>減衰</TM_Mote_AetherResisted>
+  <TM_AetherTag_Pure>純粋</TM_AetherTag_Pure>
+  <TM_AetherTag_Anima>アニマ</TM_AetherTag_Anima>
+  <TM_AetherTag_Wild>ワイルド</TM_AetherTag_Wild>
+  <TM_AetherTag_Necrotic>ネクロ</TM_AetherTag_Necrotic>
+  <TM_AetherTag_Void>ヴォイド</TM_AetherTag_Void>
+  <TM_AetherTag_Physical>物理</TM_AetherTag_Physical>
+  <TM_AetherTagReact_Pure>均整；レイライン上で強化</TM_AetherTagReact_Pure>
+  <TM_AetherTagReact_Anima>ネクロに +35%；アニマ中で強化</TM_AetherTagReact_Anima>
+  <TM_AetherTagReact_Wild>純粋に +35%；ワイルド中で強化</TM_AetherTagReact_Wild>
+  <TM_AetherTagReact_Necrotic>ネクロ中で強化；アニマに弱い</TM_AetherTagReact_Necrotic>
+  <TM_AetherTagReact_Void>ワイルドに +35%；物理に弱い</TM_AetherTagReact_Void>
+  <TM_AetherTagReact_Physical>ヴォイドに +25%；命中でエーテルを分散</TM_AetherTagReact_Physical>
+  <TM_AetherTag_Tooltip>&lt;color=#{0}&gt;エーテル属性：{1}&lt;/color&gt; — {2}</TM_AetherTag_Tooltip>
+  <TM_AetherMastery_Tooltip>専門化：{0}</TM_AetherMastery_Tooltip>
+  <TM_Mastery_wild_ignition>ワイルド発火（ダメージ+15%、ワイルド急流を発生）</TM_Mastery_wild_ignition>
+  <TM_Mastery_anima_sanctuary>アニマ聖域（CD-15%、アニマの恩寵を展開）</TM_Mastery_anima_sanctuary>
+  <TM_Mastery_miasma_siphon>瘴気吸収（ダメージ+20%、ネクロ瘴気内でマナ15%還元）</TM_Mastery_miasma_siphon>
+  <TM_Mastery_iron_tempest>鉄嵐（ダメージ+25%）</TM_Mastery_iron_tempest>
+  <TM_Mastery_arena_breaker>闘技場破り（スタミナ-20%、CD-15%）</TM_Mastery_arena_breaker>
+  <TM_Mastery_void_splitter>虚無裂き（スタミナ-10%、ヴォイドに+25%＆広域切断）</TM_Mastery_void_splitter>
+  <TM_Mastery_keen_edge>鋭刃（ダメージ+25%）</TM_Mastery_keen_edge>
+  <TM_Mastery_swift_steps>疾歩（CD-25%、スタミナ-15%）</TM_Mastery_swift_steps>
+  <TM_Mastery_gale_ribbon>疾風のリボン（スタミナ-15%、ワイルド発生＆ワイルド強化）</TM_Mastery_gale_ribbon>
+  <TM_Mastery_heavy_slug>ヘビースラッグ（ダメージ+30%）</TM_Mastery_heavy_slug>
+  <TM_Mastery_rapid_bolt>高速ボルト（CD-25%、スタミナ-15%）</TM_Mastery_rapid_bolt>
+  <TM_Mastery_leyline_round>レイライン弾（スタミナ-10%、高密度/ワイルドでダメージ+30%）</TM_Mastery_leyline_round>
+</LanguageData>
