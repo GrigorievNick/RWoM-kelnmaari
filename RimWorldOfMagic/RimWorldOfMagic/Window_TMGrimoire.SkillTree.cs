@@ -601,21 +601,10 @@ namespace TorannMagic
             return finiteLines > 0 ? (finiteLines * 24f + 6f) : 0f;
         }
 
-        private IGrouping<string, SpellMastery.Choice> SelectedMasteryForkForGroup(TreeGroup grp, TreeNodeEntry selectedEntry)
-        {
-            if (selectedEntry != null && grp.Entries.Contains(selectedEntry))
-            {
-                DisciplineDomain dom = selectedEntry.IsMagic ? DisciplineDomain.Magic : DisciplineDomain.Might;
-                var choices = SpellMastery.ChoicesForAbility(selectedEntry.Ability, dom);
-                if (choices.Length > 0)
-                    return choices.GroupBy(c => c.Spell).FirstOrDefault();
-            }
-            return grp.MasteryGroups.FirstOrDefault();
-        }
+        private const float TreeFooterHeight = 132f;
 
-        private float MeasureGroupHeight(TreeGroup grp, TreeNodeEntry selectedEntry)
+        private float MeasureGroupHeight(TreeGroup grp)
         {
-            var fork = SelectedMasteryForkForGroup(grp, selectedEntry);
             if (grp.Kind == TreeGroupKind.Scrolls)
             {
                 int rows = Mathf.CeilToInt(grp.Entries.Count / 4f);
@@ -633,8 +622,7 @@ namespace TorannMagic
                     }
                     maxCellH = Mathf.Max(maxCellH, rh);
                 }
-                float mh = fork != null ? (30f + fork.Count() * 34f + 8f) : 0f;
-                return 26f + Math.Max(1, rows) * maxCellH + mh + 10f;
+                return 26f + Math.Max(1, rows) * maxCellH + 10f;
             }
 
             var byStage = new List<TreeNodeEntry>[4];
@@ -650,8 +638,6 @@ namespace TorannMagic
                     int subCount = node.IsMagic ? (node.MagicSkills?.Count ?? 0) : (node.MightSkills?.Count ?? 0);
                     ch += 42f + subCount * 20f + (subCount > 0 ? 6f : 0f) + MeasureFiniteSubHeight(node) + 8f;
                 }
-                if (s == 2 && fork != null)
-                    ch += 32f + fork.Count() * 34f + 10f;
                 maxColH = Mathf.Max(maxColH, ch + 8f);
             }
             return 26f + maxColH + 8f;
@@ -662,12 +648,9 @@ namespace TorannMagic
             var allGroups = BuildTreeGroups(isMagic);
             if (allGroups.Count == 0) return 44f + 56f;
             var visible = FilterVisibleGroups(isMagic, allGroups);
-            var allVisibleEntries = visible.SelectMany(g => g.Entries).ToList();
-            TMAbilityDef curSelected = isMagic ? selectedTreeMagicAbility : selectedTreeMightAbility;
-            TreeNodeEntry selectedEntry = allVisibleEntries.FirstOrDefault(e => e.Ability == curSelected) ?? allVisibleEntries.FirstOrDefault();
             float filterBarH = allGroups.Count > 1 ? 28f : 0f;
-            float groupsH = visible.Sum(g => MeasureGroupHeight(g, selectedEntry) + 8f);
-            return 44f + filterBarH + groupsH + 74f + 16f;
+            float groupsH = visible.Sum(g => MeasureGroupHeight(g) + 8f);
+            return 44f + filterBarH + groupsH + TreeFooterHeight + 16f;
         }
 
         private float DrawSkillTreeSection(Rect center, float startY, bool isMagic)
@@ -858,16 +841,16 @@ namespace TorannMagic
             // --- RENDER EACH TREE GROUP ---
             foreach (var grp in visibleGroups)
             {
-                float gh = MeasureGroupHeight(grp, selectedEntry);
+                float gh = MeasureGroupHeight(grp);
                 Rect gBox = new Rect(box.x + 8f, curY, box.width - 16f, gh);
                 DrawSingleTreeGroup(gBox, grp, selectedEntry, isMagic, points, aetherOn);
                 curY += gh + 8f;
             }
 
-            // --- BOTTOM SELECTED-NODE INSPECTOR BAR ---
+            // --- BOTTOM SELECTED-NODE INSPECTOR + 3-BRANCH SPECIALIZATION BAR ---
             if (selectedEntry != null)
             {
-                Rect footer = new Rect(box.x + 10f, box.yMax - 74f - 8f, box.width - 20f, 74f);
+                Rect footer = new Rect(box.x + 10f, box.yMax - TreeFooterHeight - 8f, box.width - 20f, TreeFooterHeight);
                 Widgets.DrawBoxSolid(footer, new Color(0.055f, 0.070f, 0.095f, 0.96f));
                 AetherAffinityTag selTag = AetherClassSynergy.ResolveTagForAbility(selectedEntry.Ability, pawn);
                 Color selCol = AetherClassSynergy.GetTagColor(selTag);
@@ -875,7 +858,8 @@ namespace TorannMagic
                 Widgets.DrawBox(footer, 1);
                 GUI.color = Color.white;
 
-                Rect fIcon = new Rect(footer.x + 8f, footer.y + 15f, 44f, 44f);
+                // Top row of footer: icon + name/tag + description + preview/learn button
+                Rect fIcon = new Rect(footer.x + 8f, footer.y + 10f, 44f, 44f);
                 if (selectedEntry.Icon != null)
                     Widgets.DrawTextureFitted(fIcon, selectedEntry.Icon, 1f);
 
@@ -886,7 +870,7 @@ namespace TorannMagic
 
                 string originTag = !string.IsNullOrEmpty(selectedEntry.OriginLabel) ? $" · {selectedEntry.OriginLabel}" : "";
                 Text.Font = GameFont.Small;
-                Label(new Rect(fMetaX, footer.y + 6f, fMetaW, 20f),
+                DrawSingleLineLabel(new Rect(fMetaX, footer.y + 5f, fMetaW, 20f),
                     selectedEntry.Ability.LabelCap.ToString() + (aetherOn ? $"  [{AetherClassSynergy.GetTagLabel(selTag)}]" : "") + originTag,
                     TextAnchor.MiddleLeft, Color.white);
 
@@ -894,18 +878,24 @@ namespace TorannMagic
                 string fDesc = selectedEntry.Ability.GetDescription() ?? string.Empty;
                 string aetherLine = aetherOn ? AetherClassSynergy.BuildTooltipLine(pawn, selectedEntry.Ability, !isMagic) : string.Empty;
                 string combined = string.IsNullOrEmpty(aetherLine) ? fDesc : (aetherLine + "\n" + fDesc);
-                Rect fDescRect = new Rect(fMetaX, footer.y + 27f, fMetaW, 42f);
+                Rect fDescRect = new Rect(fMetaX, footer.y + 25f, fMetaW, 38f);
                 Widgets.Label(fDescRect, combined);
                 TooltipHandler.TipRegion(fDescRect, combined);
 
-                Rect prevRect = new Rect(footer.xMax - actW - prevW - 14f, footer.y + 24f, prevW, 26f);
+                Rect prevRect = new Rect(footer.xMax - actW - prevW - 14f, footer.y + 19f, prevW, 26f);
                 if (Widgets.ButtonText(prevRect, "▶"))
                     TriggerSpellPreview(selectedEntry.Ability);
                 TooltipHandler.TipRegion(prevRect, "TM_VfxPreview_Tooltip".CanTranslate() ? "TM_VfxPreview_Tooltip".Translate().ToString() : "Preview ability VFX");
 
-                Rect actRect = new Rect(footer.xMax - actW - 8f, footer.y + 24f, actW, 26f);
+                Rect actRect = new Rect(footer.xMax - actW - 8f, footer.y + 19f, actW, 26f);
                 if (isMagic) DrawMagicPowerAction(actRect, selectedEntry.MagicPower, points);
                 else DrawMightPowerAction(actRect, selectedEntry.MightPower, points);
+
+                // Bottom row of footer: horizontal 1-of-3 Specialization fork for the SELECTED ability
+                Widgets.DrawBoxSolid(new Rect(footer.x + 8f, footer.y + 66f, footer.width - 16f, 1f), new Color(1f, 1f, 1f, 0.10f));
+                DisciplineDomain sDom = selectedEntry.IsMagic ? DisciplineDomain.Magic : DisciplineDomain.Might;
+                var selChoices = SpellMastery.ChoicesForAbility(selectedEntry.Ability, sDom);
+                DrawHorizontalMasteryRow(new Rect(footer.x + 8f, footer.y + 72f, footer.width - 16f, 52f), selectedEntry.Ability, selChoices);
             }
 
             return startY + totalH + 10f;
@@ -983,9 +973,6 @@ namespace TorannMagic
                     }
                     sy += rowMaxH + 4f;
                 }
-                var scrollFork = SelectedMasteryForkForGroup(grp, selectedEntry);
-                if (scrollFork != null)
-                    sy = DrawMasteryForkBlock(gBox.x + 6f, sy, gBox.width - 12f, scrollFork);
                 return;
             }
 
@@ -997,8 +984,6 @@ namespace TorannMagic
             float areaH = gBox.yMax - bodyY - 6f;
             var nodeRight = new Dictionary<int, List<Vector2>>();
             var nodeLeft = new Dictionary<int, List<Vector2>>();
-            Vector2? mLeft = null;
-            Vector2? mRight = null;
 
             for (int s = 0; s < 4; s++)
             {
@@ -1033,33 +1018,16 @@ namespace TorannMagic
                     nodeRight[s].Add(new Vector2(colRect.xMax - 5f, ny + 20f));
                     ny += DrawTreeNodeCardAndSubs(colRect.x + 5f, ny, colRect.width - 10f, node, selectedEntry, unlocked, isMagic, points, aetherOn) + 6f;
                 }
-
-                var stageFork = s == 2 ? SelectedMasteryForkForGroup(grp, selectedEntry) : null;
-                if (stageFork != null)
-                {
-                    if (!mLeft.HasValue) mLeft = new Vector2(colRect.x + 5f, ny + 34f);
-                    ny = DrawMasteryForkBlock(colRect.x + 5f, ny, colRect.width - 10f, stageFork);
-                    mRight = new Vector2(colRect.xMax - 5f, ny - 20f);
-                }
             }
 
-            // Bezier stage connectors
+            // Clean Bezier stage connectors (node -> next stage only)
             for (int s = 0; s < 3; s++)
             {
-                if (nodeRight[s].Count == 0) continue;
+                if (nodeRight[s].Count == 0 || nodeLeft[s + 1].Count == 0) continue;
                 Vector2 src = nodeRight[s].Last();
-                if (nodeLeft[s + 1].Count > 0)
-                {
-                    foreach (var dst in nodeLeft[s + 1].Take(2))
-                        DrawBezierConnector(src, dst, s + 1 <= grp.StageIndex ? new Color(grp.Accent.r, grp.Accent.g, grp.Accent.b, 0.45f) : new Color(0.45f, 0.52f, 0.62f, 0.32f), s + 1 <= grp.StageIndex ? 1.8f : 1.2f);
-                }
-                else if (s == 1 && mLeft.HasValue)
-                {
-                    DrawBezierConnector(src, mLeft.Value, new Color(0.27f, 0.85f, 1f, 0.62f), 2.0f);
-                }
+                foreach (var dst in nodeLeft[s + 1].Take(2))
+                    DrawBezierConnector(src, dst, s + 1 <= grp.StageIndex ? new Color(grp.Accent.r, grp.Accent.g, grp.Accent.b, 0.45f) : new Color(0.45f, 0.52f, 0.62f, 0.32f), s + 1 <= grp.StageIndex ? 1.8f : 1.2f);
             }
-            if (mRight.HasValue && nodeLeft[3].Count > 0)
-                DrawBezierConnector(mRight.Value, nodeLeft[3].First(), grp.StageIndex >= 3 ? grp.Accent : new Color(0.45f, 0.52f, 0.62f, 0.32f), 1.6f);
         }
 
         private float DrawTreeNodeCardAndSubs(float x, float y, float w, TreeNodeEntry node, TreeNodeEntry selectedEntry, bool stageUnlocked, bool isMagic, int points, bool aetherOn)
@@ -1194,43 +1162,55 @@ namespace TorannMagic
             return y - startY;
         }
 
-        private float DrawMasteryForkBlock(float x, float y, float w, IGrouping<string, SpellMastery.Choice> mg)
+        private void DrawHorizontalMasteryRow(Rect area, TMAbilityDef ability, SpellMastery.Choice[] choices)
         {
-            var first = mg.First();
-            string spName = first.Ability != null ? first.Ability.LabelCap.ToString() : first.Spell;
-            bool eligible = SpellMastery.Eligible(pawn, first, out _);
-            string activeId = eligible ? SpellMastery.GetSelectedMastery(pawn, first.Spell) : null;
             Text.Font = GameFont.Tiny;
+            if (choices == null || choices.Length == 0 || ability == null)
+            {
+                DrawSingleLineLabel(area,
+                    TreeTr("TM_GrimoireMasteryLocked", "Mastery branches (1 of 3) unlock at Master / Ascended stage."),
+                    TextAnchor.MiddleLeft, TreeLockedText);
+                return;
+            }
+
+            string spName = ability.LabelCap.ToString();
+            bool eligible = SpellMastery.Eligible(pawn, choices[0], out _);
+            string activeId = eligible ? SpellMastery.GetSelectedMastery(pawn, choices[0].Spell) : null;
+
             string hdr = eligible
                 ? ("✦ " + TreeTr("TM_SkillTree_ForkHeader", "{0} (1/3)", spName))
                 : ("🔒 " + TreeTr("TM_SkillTree_ForkLockedHeader", "Learn {0} (1/3)", spName));
-            float hdrH = Mathf.Max(18f, Text.CalcHeight(hdr, Mathf.Max(40f, w - 4f)) + 2f);
-            Label(new Rect(x + 2f, y, w - 4f, hdrH), hdr, TextAnchor.MiddleLeft, eligible ? TreeBorderAether : TreeLockedText);
-            TooltipHandler.TipRegion(new Rect(x + 2f, y, w - 4f, hdrH), eligible
-                ? TreeTr("TM_SkillTree_ForkTip", "Specialization fork (1 of 3) for {0}. First choice is free; changing uses a Magic Circle ritual.", spName)
-                : TreeTr("TM_SkillTree_ForkLockedTip", "Preview of the 1-of-3 specialization for {0}. Learn {0} (and reach Master / Ascended stage) to unlock.", spName));
-            y += hdrH + 2f;
+            DrawSingleLineLabel(new Rect(area.x, area.y, area.width, 16f), hdr, TextAnchor.MiddleLeft, eligible ? TreeBorderAether : TreeLockedText);
 
-            float forkTop = y;
-            float forkX = x + 4f;
-            foreach (var choice in mg)
+            float cardY = area.y + 18f;
+            float cardH = Mathf.Max(30f, area.height - 18f);
+            float gap = 6f;
+            float cardW = (area.width - gap * (choices.Length - 1)) / choices.Length;
+
+            for (int i = 0; i < choices.Length; i++)
             {
+                var choice = choices[i];
                 bool isCur = eligible && activeId == choice.Id;
-                Rect mRect = new Rect(forkX + 7f, y, w - 11f, 31f);
-                Widgets.DrawBoxSolid(new Rect(forkX, mRect.center.y - 0.5f, 7f, 1.5f), eligible ? new Color(0.27f, 0.85f, 1f, 0.45f) : new Color(0.45f, 0.52f, 0.62f, 0.28f));
-                Widgets.DrawBoxSolid(mRect, isCur ? new Color(0.11f, 0.31f, 0.38f, 0.96f) : new Color(0.08f, 0.11f, 0.16f, eligible ? 0.90f : 0.60f));
-                Color barCol = isCur ? TreeBorderAether : (eligible ? (choice.IsAetherBranch ? new Color(0.27f, 0.72f, 0.95f, 0.65f) : TreeBorderDim) : new Color(0.45f, 0.52f, 0.62f, 0.30f));
+                Rect mRect = new Rect(area.x + i * (cardW + gap), cardY, cardW, cardH);
+                Widgets.DrawBoxSolid(mRect, isCur ? new Color(0.11f, 0.31f, 0.38f, 0.96f) : new Color(0.08f, 0.11f, 0.16f, eligible ? 0.92f : 0.60f));
+                Color barCol = isCur ? TreeBorderAether : (eligible ? (choice.IsAetherBranch ? new Color(0.27f, 0.72f, 0.95f, 0.72f) : TreeBorderDim) : new Color(0.45f, 0.52f, 0.62f, 0.30f));
                 Widgets.DrawBoxSolid(new Rect(mRect.x, mRect.y, 3f, mRect.height), barCol);
+                if (isCur)
+                {
+                    GUI.color = TreeBorderAether;
+                    Widgets.DrawBox(mRect, 1);
+                    GUI.color = Color.white;
+                }
                 if (eligible && Mouse.IsOver(mRect)) Widgets.DrawHighlight(mRect);
 
                 string shortName = AetherClassSynergy.ShortMasteryLabel(choice.Id);
                 string mark = isCur ? "✓ " : (choice.IsAetherBranch ? "✦ " : "• ");
-                DrawSingleLineLabel(new Rect(mRect.x + 6f, mRect.y + 1f, mRect.width - 10f, 15f),
-                    mark + shortName, TextAnchor.MiddleLeft, isCur ? Color.white : (eligible ? new Color(0.88f, 0.92f, 0.96f) : TreeLockedText));
                 string kind = choice.IsAetherBranch
                     ? TreeTr("TM_SkillTree_BranchAether", "Aether")
                     : (choice.DamageFactor > 1f ? TreeTr("TM_SkillTree_BranchClassic", "Classic") : TreeTr("TM_SkillTree_BranchTactical", "Tactical"));
-                DrawSingleLineLabel(new Rect(mRect.x + 6f, mRect.y + 15f, mRect.width - 10f, 14f),
+                DrawSingleLineLabel(new Rect(mRect.x + 7f, mRect.y + 2f, mRect.width - 12f, 15f),
+                    mark + shortName, TextAnchor.MiddleLeft, isCur ? Color.white : (eligible ? new Color(0.90f, 0.93f, 0.97f) : TreeLockedText));
+                DrawSingleLineLabel(new Rect(mRect.x + 7f, mRect.y + 17f, mRect.width - 12f, 14f),
                     kind, TextAnchor.MiddleLeft, eligible && choice.IsAetherBranch ? TreeBorderAether : TreeSubText);
 
                 string fullDesc = ("TM_Mastery_" + choice.Id).Translate().ToString();
@@ -1245,10 +1225,7 @@ namespace TorannMagic
 
                 if (eligible && !isCur && Widgets.ButtonInvisible(mRect))
                     SelectOrRitualMastery(pawn, choice);
-                y += 34f;
             }
-            Widgets.DrawBoxSolid(new Rect(forkX, forkTop, 1.5f, y - forkTop - 16f), eligible ? new Color(0.27f, 0.85f, 1f, 0.45f) : new Color(0.45f, 0.52f, 0.62f, 0.28f));
-            return y + 6f;
         }
 
         private void DrawTreeMagicSubNode(Rect rect, TreeNodeEntry node, MagicPowerSkill sk, int points)
