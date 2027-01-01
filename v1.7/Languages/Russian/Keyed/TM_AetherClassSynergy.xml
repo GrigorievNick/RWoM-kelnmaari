@@ -152,4 +152,7 @@
   <TM_FleshTree_Col3>3 · Рост плоти</TM_FleshTree_Col3>
   <TM_FleshTree_Col4>4 · Пир плоти</TM_FleshTree_Col4>
   <TM_FleshTree_FeastLockTip>Прокачайте все 8 навыков Плоти ({0}/8 готово), чтобы открыть «Пир плоти».</TM_FleshTree_FeastLockTip>
+  <TM_Mastery_uni_power>Усиленная форма (+25% урона / силы)</TM_Mastery_uni_power>
+  <TM_Mastery_uni_tempo>Быстрый ритм (-20% КД, -15% стоимости)</TM_Mastery_uni_tempo>
+  <TM_Mastery_uni_aether>Эфирное насыщение (+12% силы, -10% стоимости, всплеск тега Эфира)</TM_Mastery_uni_aether>
 </LanguageData>

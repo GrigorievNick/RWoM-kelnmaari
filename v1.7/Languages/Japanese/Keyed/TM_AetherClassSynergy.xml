@@ -152,4 +152,7 @@
   <TM_FleshTree_Col3>3 · 肉体成長</TM_FleshTree_Col3>
   <TM_FleshTree_Col4>4 · 肉体の饗宴</TM_FleshTree_Col4>
   <TM_FleshTree_FeastLockTip>8つの肉体スキルを最大（{0}/8 完了）にすると解放されます。</TM_FleshTree_FeastLockTip>
+  <TM_Mastery_uni_power>強化形態（威力・効果+25%）</TM_Mastery_uni_power>
+  <TM_Mastery_uni_tempo>迅速の律動（CD-20%、コスト-15%）</TM_Mastery_uni_tempo>
+  <TM_Mastery_uni_aether>エーテル充填（効果+12%、コスト-10%、属性エーテル放出）</TM_Mastery_uni_aether>
 </LanguageData>

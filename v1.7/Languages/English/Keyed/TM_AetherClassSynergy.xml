@@ -152,4 +152,7 @@
   <TM_FleshTree_Col3>3 · Flesh Growth</TM_FleshTree_Col3>
   <TM_FleshTree_Col4>4 · Apex Feast</TM_FleshTree_Col4>
   <TM_FleshTree_FeastLockTip>Max out all 8 Flesh skills ({0}/8 done) to unlock Feast of Flesh.</TM_FleshTree_FeastLockTip>
+  <TM_Mastery_uni_power>Amplified Form (+25% damage / potency)</TM_Mastery_uni_power>
+  <TM_Mastery_uni_tempo>Swift Cadence (-20% CD, -15% cost)</TM_Mastery_uni_tempo>
+  <TM_Mastery_uni_aether>Aether Infused (+12% potency, -10% cost, Aether tag burst)</TM_Mastery_uni_aether>
 </LanguageData>

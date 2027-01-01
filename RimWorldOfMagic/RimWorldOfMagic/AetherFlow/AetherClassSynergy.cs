@@ -677,6 +677,17 @@ namespace TorannMagic.AetherFlow
                 case "plasma_jacket": consumeAtCaster = 0.18f; break;
                 case "phase_echo": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.40f; burstStrength = 0.55f; burstAtCaster = true; break;
                 case "ley_meditation": if (casterSample.Density >= 0.60f) staminaRefund = 0.05f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.35f; burstStrength = 0.50f; burstAtCaster = true; break;
+                case "uni_aether":
+                {
+                    AetherAffinityTag uTag = ResolveTagForAbility(def, caster);
+                    if (uTag == AetherAffinityTag.Wild) { burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.55f; burstStrength = 0.68f; }
+                    else if (uTag == AetherAffinityTag.Anima) { burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.68f; }
+                    else if (uTag == AetherAffinityTag.Necrotic) { burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.55f; burstStrength = 0.68f; }
+                    else if (uTag == AetherAffinityTag.Void) { burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.68f; }
+                    else if (uTag == AetherAffinityTag.Physical) { consumeAtCaster = 0.25f; if (casterSample.Density >= 0.60f) staminaRefund = 0.03f; }
+                    else { if (casterSample.Density >= 0.60f) manaRefundPct = 0.12f; }
+                    break;
+                }
             }
 
             IntVec3 effectCell = burstAtCaster ? caster.Position : cell;

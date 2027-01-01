@@ -745,6 +745,22 @@ namespace TorannMagic
             var eligible = SpellMastery.Choices.Where(c => SpellMastery.Eligible(pawn, c, out _)).ToList();
             var groups = eligible.GroupBy(c => c.Spell).ToList();
 
+            // Also include the currently selected Skill Tree ability (supports ALL skills + Kure!)
+            TMAbilityDef treeSel = selectedTreeMagicAbility ?? selectedTreeMightAbility;
+            if (treeSel != null)
+            {
+                DisciplineDomain sDom = (selectedTreeMagicAbility != null && treeSel == selectedTreeMagicAbility)
+                    ? DisciplineDomain.Magic
+                    : DisciplineDomain.Might;
+                var selChoices = SpellMastery.ChoicesForAbility(treeSel, sDom);
+                if (selChoices.Length > 0 && SpellMastery.Eligible(pawn, selChoices[0], out _))
+                {
+                    var selGrp = selChoices.GroupBy(c => c.Spell).FirstOrDefault();
+                    if (selGrp != null && groups.All(g => g.Key != selGrp.Key))
+                        groups.Insert(0, selGrp);
+                }
+            }
+
             int densityPct = 0;
             int domSlot = AetherFlow.AetherAffinityCounters.SlotPure;
             if (pawn.Spawned && pawn.Map != null)

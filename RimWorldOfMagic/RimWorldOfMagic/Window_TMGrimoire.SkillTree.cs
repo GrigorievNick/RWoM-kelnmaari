@@ -601,8 +601,21 @@ namespace TorannMagic
             return finiteLines > 0 ? (finiteLines * 24f + 6f) : 0f;
         }
 
-        private float MeasureGroupHeight(TreeGroup grp)
+        private IGrouping<string, SpellMastery.Choice> SelectedMasteryForkForGroup(TreeGroup grp, TreeNodeEntry selectedEntry)
         {
+            if (selectedEntry != null && grp.Entries.Contains(selectedEntry))
+            {
+                DisciplineDomain dom = selectedEntry.IsMagic ? DisciplineDomain.Magic : DisciplineDomain.Might;
+                var choices = SpellMastery.ChoicesForAbility(selectedEntry.Ability, dom);
+                if (choices.Length > 0)
+                    return choices.GroupBy(c => c.Spell).FirstOrDefault();
+            }
+            return grp.MasteryGroups.FirstOrDefault();
+        }
+
+        private float MeasureGroupHeight(TreeGroup grp, TreeNodeEntry selectedEntry)
+        {
+            var fork = SelectedMasteryForkForGroup(grp, selectedEntry);
             if (grp.Kind == TreeGroupKind.Scrolls)
             {
                 int rows = Mathf.CeilToInt(grp.Entries.Count / 4f);
@@ -620,7 +633,7 @@ namespace TorannMagic
                     }
                     maxCellH = Mathf.Max(maxCellH, rh);
                 }
-                float mh = grp.MasteryGroups.Sum(g => 20f + g.Count() * 34f + 6f);
+                float mh = fork != null ? (30f + fork.Count() * 34f + 8f) : 0f;
                 return 26f + Math.Max(1, rows) * maxCellH + mh + 10f;
             }
 
@@ -637,11 +650,8 @@ namespace TorannMagic
                     int subCount = node.IsMagic ? (node.MagicSkills?.Count ?? 0) : (node.MightSkills?.Count ?? 0);
                     ch += 42f + subCount * 20f + (subCount > 0 ? 6f : 0f) + MeasureFiniteSubHeight(node) + 8f;
                 }
-                if (s == 2 && grp.MasteryGroups.Count > 0)
-                {
-                    foreach (var g in grp.MasteryGroups)
-                        ch += 28f + g.Count() * 34f + 8f;
-                }
+                if (s == 2 && fork != null)
+                    ch += 32f + fork.Count() * 34f + 10f;
                 maxColH = Mathf.Max(maxColH, ch + 8f);
             }
             return 26f + maxColH + 8f;
@@ -652,8 +662,11 @@ namespace TorannMagic
             var allGroups = BuildTreeGroups(isMagic);
             if (allGroups.Count == 0) return 44f + 56f;
             var visible = FilterVisibleGroups(isMagic, allGroups);
+            var allVisibleEntries = visible.SelectMany(g => g.Entries).ToList();
+            TMAbilityDef curSelected = isMagic ? selectedTreeMagicAbility : selectedTreeMightAbility;
+            TreeNodeEntry selectedEntry = allVisibleEntries.FirstOrDefault(e => e.Ability == curSelected) ?? allVisibleEntries.FirstOrDefault();
             float filterBarH = allGroups.Count > 1 ? 28f : 0f;
-            float groupsH = visible.Sum(g => MeasureGroupHeight(g) + 8f);
+            float groupsH = visible.Sum(g => MeasureGroupHeight(g, selectedEntry) + 8f);
             return 44f + filterBarH + groupsH + 74f + 16f;
         }
 
@@ -845,7 +858,7 @@ namespace TorannMagic
             // --- RENDER EACH TREE GROUP ---
             foreach (var grp in visibleGroups)
             {
-                float gh = MeasureGroupHeight(grp);
+                float gh = MeasureGroupHeight(grp, selectedEntry);
                 Rect gBox = new Rect(box.x + 8f, curY, box.width - 16f, gh);
                 DrawSingleTreeGroup(gBox, grp, selectedEntry, isMagic, points, aetherOn);
                 curY += gh + 8f;
@@ -970,11 +983,9 @@ namespace TorannMagic
                     }
                     sy += rowMaxH + 4f;
                 }
-                if (grp.MasteryGroups.Count > 0)
-                {
-                    foreach (var mg in grp.MasteryGroups)
-                        sy = DrawMasteryForkBlock(gBox.x + 6f, sy, gBox.width - 12f, mg);
-                }
+                var scrollFork = SelectedMasteryForkForGroup(grp, selectedEntry);
+                if (scrollFork != null)
+                    sy = DrawMasteryForkBlock(gBox.x + 6f, sy, gBox.width - 12f, scrollFork);
                 return;
             }
 
@@ -1023,14 +1034,12 @@ namespace TorannMagic
                     ny += DrawTreeNodeCardAndSubs(colRect.x + 5f, ny, colRect.width - 10f, node, selectedEntry, unlocked, isMagic, points, aetherOn) + 6f;
                 }
 
-                if (s == 2 && grp.MasteryGroups.Count > 0)
+                var stageFork = s == 2 ? SelectedMasteryForkForGroup(grp, selectedEntry) : null;
+                if (stageFork != null)
                 {
-                    foreach (var mg in grp.MasteryGroups)
-                    {
-                        if (!mLeft.HasValue) mLeft = new Vector2(colRect.x + 5f, ny + 34f);
-                        ny = DrawMasteryForkBlock(colRect.x + 5f, ny, colRect.width - 10f, mg);
-                        mRight = new Vector2(colRect.xMax - 5f, ny - 20f);
-                    }
+                    if (!mLeft.HasValue) mLeft = new Vector2(colRect.x + 5f, ny + 34f);
+                    ny = DrawMasteryForkBlock(colRect.x + 5f, ny, colRect.width - 10f, stageFork);
+                    mRight = new Vector2(colRect.xMax - 5f, ny - 20f);
                 }
             }
 

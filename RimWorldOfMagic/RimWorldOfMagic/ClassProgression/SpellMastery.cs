@@ -22,6 +22,7 @@ namespace TorannMagic.ClassProgression
             internal readonly float StaminaCostFactor;
             internal readonly DisciplineDomain Domain;
             internal readonly bool IsAetherBranch;
+            internal readonly bool IsUniversal;
 
             internal int Magicyte => Scroll == null ? 200 : 100;
 
@@ -38,7 +39,8 @@ namespace TorannMagic.ClassProgression
                 float cooldownFactor = 1f,
                 float staminaCostFactor = 1f,
                 DisciplineDomain domain = DisciplineDomain.Magic,
-                bool isAetherBranch = false)
+                bool isAetherBranch = false,
+                bool isUniversal = false)
             {
                 Number = number;
                 Id = id;
@@ -53,6 +55,7 @@ namespace TorannMagic.ClassProgression
                 StaminaCostFactor = staminaCostFactor;
                 Domain = domain;
                 IsAetherBranch = isAetherBranch;
+                IsUniversal = isUniversal;
             }
 
             internal TMAbilityDef Ability
@@ -265,6 +268,113 @@ namespace TorannMagic.ClassProgression
                     && (a.defName == root || a.defName.StartsWith(root + "_", StringComparison.Ordinal)));
         }
 
+        private static int cachedDefCount = -1;
+        private static readonly Dictionary<string, Choice[]> universalByAbility = new Dictionary<string, Choice[]>(StringComparer.Ordinal);
+        private static readonly Dictionary<int, Choice> universalByNumber = new Dictionary<int, Choice>();
+
+        private static string RootDefName(TMAbilityDef def)
+        {
+            if (def == null || string.IsNullOrEmpty(def.defName)) return null;
+            string dn = def.defName;
+            foreach (string suf in new[] { "_III", "_II", "_I" })
+            {
+                if (dn.EndsWith(suf, StringComparison.Ordinal))
+                    return dn.Substring(0, dn.Length - suf.Length);
+            }
+            return dn;
+        }
+
+        private static void EnsureUniversalCache()
+        {
+            var all = DefDatabase<TMAbilityDef>.AllDefsListForReading;
+            int count = all?.Count ?? 0;
+            if (count == cachedDefCount && universalByAbility.Count > 0) return;
+
+            cachedDefCount = count;
+            universalByAbility.Clear();
+            universalByNumber.Clear();
+            if (all == null || count == 0) return;
+
+            var roots = new List<string>();
+            var seen = new HashSet<string>(StringComparer.Ordinal);
+            for (int i = 0; i < count; i++)
+            {
+                var d = all[i];
+                string r = RootDefName(d);
+                if (string.IsNullOrEmpty(r) || !seen.Add(r)) continue;
+                roots.Add(r);
+            }
+            roots.Sort(StringComparer.Ordinal);
+
+            for (int i = 0; i < roots.Count; i++)
+            {
+                string root = roots[i];
+                // Skip abilities that already have handcrafted choices
+                if (Choices.Any(c => string.Equals(c.AbilityDefName, root, StringComparison.OrdinalIgnoreCase)))
+                    continue;
+                if (root == "TM_ChaosTradition") continue;
+
+                var def = DefDatabase<TMAbilityDef>.GetNamedSilentFail(root);
+                if (def == null) continue;
+                bool isMight = def.staminaCost > 0f && def.manaCost <= 0f;
+                DisciplineDomain dom = isMight ? DisciplineDomain.Might : DisciplineDomain.Magic;
+                string spellKey = "rwom." + root.ToLowerInvariant();
+                int baseNum = 10000 + i * 3;
+
+                var trio = new[]
+                {
+                    new Choice(baseNum, "uni_power", spellKey, null, null, root,
+                        damageFactor: 1.25f, domain: dom, isUniversal: true),
+                    new Choice(baseNum + 1, "uni_tempo", spellKey, null, null, root,
+                        manaCostFactor: isMight ? 1f : 0.85f,
+                        staminaCostFactor: isMight ? 0.85f : 1f,
+                        cooldownFactor: 0.80f,
+                        domain: dom, isUniversal: true),
+                    new Choice(baseNum + 2, "uni_aether", spellKey, null, null, root,
+                        damageFactor: 1.12f,
+                        manaCostFactor: isMight ? 1f : 0.90f,
+                        staminaCostFactor: isMight ? 0.90f : 1f,
+                        domain: dom, isAetherBranch: true, isUniversal: true)
+                };
+                universalByAbility[root] = trio;
+                for (int b = 0; b < 3; b++) universalByNumber[trio[b].Number] = trio[b];
+            }
+        }
+
+        internal static Choice FindByNumber(int number)
+        {
+            if (number <= 0) return null;
+            var hc = Choices.FirstOrDefault(c => c.Number == number);
+            if (hc != null) return hc;
+            EnsureUniversalCache();
+            return universalByNumber.TryGetValue(number, out var uni) ? uni : null;
+        }
+
+        internal static Choice[] ChoicesForAbility(TMAbilityDef def, DisciplineDomain domain)
+        {
+            string root = RootDefName(def);
+            if (string.IsNullOrEmpty(root)) return Array.Empty<Choice>();
+
+            var handcrafted = Choices
+                .Where(c => string.Equals(c.AbilityDefName, root, StringComparison.OrdinalIgnoreCase))
+                .ToArray();
+            if (handcrafted.Length > 0) return handcrafted;
+
+            if (root == "TM_ChaosTradition") return Array.Empty<Choice>();
+            EnsureUniversalCache();
+            if (universalByAbility.TryGetValue(root, out var trio)) return trio;
+
+            // Runtime safety fallback for late/synthetic defs
+            string spellKey = "rwom." + root.ToLowerInvariant();
+            bool isMight = domain == DisciplineDomain.Might;
+            return new[]
+            {
+                new Choice(0, "uni_power", spellKey, null, null, root, damageFactor: 1.25f, domain: domain, isUniversal: true),
+                new Choice(0, "uni_tempo", spellKey, null, null, root, manaCostFactor: isMight ? 1f : 0.85f, staminaCostFactor: isMight ? 0.85f : 1f, cooldownFactor: 0.80f, domain: domain, isUniversal: true),
+                new Choice(0, "uni_aether", spellKey, null, null, root, damageFactor: 1.12f, manaCostFactor: isMight ? 1f : 0.90f, staminaCostFactor: isMight ? 0.90f : 1f, domain: domain, isAetherBranch: true, isUniversal: true)
+            };
+        }
+
         internal static string GetSelectedMastery(Pawn pawn, string spellId)
         {
             if (pawn == null || string.IsNullOrEmpty(spellId)) return null;
@@ -301,6 +411,34 @@ namespace TorannMagic.ClassProgression
 
             bool hasProgState = ClassIdentity.TryGetState(pawn, out state);
             bool isLegacyPawn = !hasProgState || ClassInitiation.HasLegacyClass(pawn);
+
+            if (choice.IsUniversal)
+            {
+                if (choice.Domain == DisciplineDomain.Might)
+                {
+                    var mc = pawn.GetCompAbilityUserMight();
+                    var md = mc?.ExistingMightData;
+                    if (md == null) return false;
+                    bool ownsM = md.AllMightPowers.Any(p => p?.learned == true && p.TMabilityDefs != null
+                        && p.TMabilityDefs.Any(a => a?.defName != null
+                            && (a.defName == ability.defName || a.defName.StartsWith(ability.defName + "_", StringComparison.Ordinal))));
+                    if (!ownsM) return false;
+                    if (isLegacyPawn) return md.MightUserLevel >= 10 || DebugSettings.godMode;
+                    return state.Disciplines.Any(d => d != null && (d.Domain & DisciplineDomain.Might) != 0
+                        && (d.Stage == InitiationStage.Master || d.Stage == InitiationStage.Ascended)) || DebugSettings.godMode;
+                }
+                else
+                {
+                    var mg = pawn.GetCompAbilityUserMagic();
+                    var md = mg?.ExistingMagicData;
+                    if (md == null) return false;
+                    bool ownsG = md.AllMagicPowers.Any(p => MatchesAbilityFamily(p, ability));
+                    if (!ownsG) return false;
+                    if (isLegacyPawn) return md.MagicUserLevel >= 10 || DebugSettings.godMode;
+                    return state.Disciplines.Any(d => d != null && (d.Domain & DisciplineDomain.Magic) != 0
+                        && (d.Stage == InitiationStage.Master || d.Stage == InitiationStage.Ascended)) || DebugSettings.godMode;
+                }
+            }
 
             if (choice.Domain == DisciplineDomain.Might)
             {
@@ -385,11 +523,24 @@ namespace TorannMagic.ClassProgression
         {
             if (pawn == null || def == null) return null;
             Choice firstMatch = Choices.FirstOrDefault(c => MatchesChoiceAbility(c, def));
-            if (firstMatch == null) return null;
-            string selectedId = GetSelectedMastery(pawn, firstMatch.Spell);
-            if (string.IsNullOrEmpty(selectedId)) return null;
-            Choice active = Choices.FirstOrDefault(c => c.Spell == firstMatch.Spell && c.Id == selectedId);
-            return active != null && Eligible(pawn, active, out _) ? active : null;
+            if (firstMatch != null)
+            {
+                string selectedId = GetSelectedMastery(pawn, firstMatch.Spell);
+                if (string.IsNullOrEmpty(selectedId)) return null;
+                Choice active = Choices.FirstOrDefault(c => c.Spell == firstMatch.Spell && c.Id == selectedId);
+                return active != null && Eligible(pawn, active, out _) ? active : null;
+            }
+
+            // Universal fallback for every other Magic/Might/scroll/Kure ability
+            string root = RootDefName(def);
+            if (string.IsNullOrEmpty(root) || root == "TM_ChaosTradition") return null;
+            string spellKey = "rwom." + root.ToLowerInvariant();
+            string uniId = GetSelectedMastery(pawn, spellKey);
+            if (string.IsNullOrEmpty(uniId)) return null;
+            DisciplineDomain dom = def.staminaCost > 0f && def.manaCost <= 0f ? DisciplineDomain.Might : DisciplineDomain.Magic;
+            var trio = ChoicesForAbility(def, dom);
+            Choice uniActive = trio.FirstOrDefault(c => c.Id == uniId);
+            return uniActive != null && Eligible(pawn, uniActive, out _) ? uniActive : null;
         }
 
         internal static string ActiveChoiceIdFor(Pawn pawn, string spellId)

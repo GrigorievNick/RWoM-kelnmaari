@@ -152,4 +152,7 @@
   <TM_FleshTree_Col3>3 · Crecimiento</TM_FleshTree_Col3>
   <TM_FleshTree_Col4>4 · Festín</TM_FleshTree_Col4>
   <TM_FleshTree_FeastLockTip>Maximiza las 8 habilidades ({0}/8 listas) para desbloquear Festín de Carne.</TM_FleshTree_FeastLockTip>
+  <TM_Mastery_uni_power>Forma Amplificada (+25% daño / potencia)</TM_Mastery_uni_power>
+  <TM_Mastery_uni_tempo>Cadencia Veloz (-20% enfriamiento, -15% coste)</TM_Mastery_uni_tempo>
+  <TM_Mastery_uni_aether>Infusión de Éter (+12% potencia, -10% coste, pulso de Éter)</TM_Mastery_uni_aether>
 </LanguageData>

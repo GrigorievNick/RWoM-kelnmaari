@@ -9,7 +9,7 @@ namespace TorannMagic.ClassProgression
     public static class SpellMasteryRitual
     {
         private static readonly HashSet<Pawn> committing = new HashSet<Pawn>();
-        internal static SpellMastery.Choice Selected(Job job) => SpellMastery.Choices.FirstOrDefault(c => c.Number == job?.count);
+        internal static SpellMastery.Choice Selected(Job job) => SpellMastery.FindByNumber(job?.count ?? 0);
 
         private static bool Valid(Pawn pawn, Thing circle, SpellMastery.Choice choice)
         {

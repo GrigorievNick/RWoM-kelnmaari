@@ -152,4 +152,7 @@
   <TM_FleshTree_Col3>3 · 血肉成长</TM_FleshTree_Col3>
   <TM_FleshTree_Col4>4 · 终极盛宴</TM_FleshTree_Col4>
   <TM_FleshTree_FeastLockTip>将全部 8 项血肉技能升满（已完成 {0}/8）即可解锁血肉盛宴。</TM_FleshTree_FeastLockTip>
+  <TM_Mastery_uni_power>强化形态（+25%伤害／效能）</TM_Mastery_uni_power>
+  <TM_Mastery_uni_tempo>迅捷节奏（-20%冷却，-15%消耗）</TM_Mastery_uni_tempo>
+  <TM_Mastery_uni_aether>以太灌注（+12%效能，-10%消耗，释放对应以太）</TM_Mastery_uni_aether>
 </LanguageData>

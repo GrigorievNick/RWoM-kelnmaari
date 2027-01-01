@@ -152,4 +152,7 @@
   <TM_FleshTree_Col3>3 · Evolução</TM_FleshTree_Col3>
   <TM_FleshTree_Col4>4 · Banquete</TM_FleshTree_Col4>
   <TM_FleshTree_FeastLockTip>Maximize todas as 8 habilidades ({0}/8 concluídas) para desbloquear Banquete de Carne.</TM_FleshTree_FeastLockTip>
+  <TM_Mastery_uni_power>Forma Amplificada (+25% dano / potência)</TM_Mastery_uni_power>
+  <TM_Mastery_uni_tempo>Cadência Veloz (-20% recarga, -15% custo)</TM_Mastery_uni_tempo>
+  <TM_Mastery_uni_aether>Infusão de Éter (+12% potência, -10% custo, pulso do Éter)</TM_Mastery_uni_aether>
 </LanguageData>

@@ -152,4 +152,7 @@
   <TM_FleshTree_Col3>3 · Et Gelişimi</TM_FleshTree_Col3>
   <TM_FleshTree_Col4>4 · Ziyafet</TM_FleshTree_Col4>
   <TM_FleshTree_FeastLockTip>Et Ziyafeti'ni açmak için 8 yeteneğin tamamını maks yapın ({0}/8).</TM_FleshTree_FeastLockTip>
+  <TM_Mastery_uni_power>Güçlendirilmiş Biçim (+%25 hasar / etki)</TM_Mastery_uni_power>
+  <TM_Mastery_uni_tempo>Hızlı Tempo (-%20 bekleme, -%15 bedel)</TM_Mastery_uni_tempo>
+  <TM_Mastery_uni_aether>Eter Aşısı (+%12 etki, -%10 bedel, Eter etiketi patlaması)</TM_Mastery_uni_aether>
 </LanguageData>

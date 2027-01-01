@@ -152,4 +152,7 @@
   <TM_FleshTree_Col3>3 · Ріст плоті</TM_FleshTree_Col3>
   <TM_FleshTree_Col4>4 · Бенкет плоті</TM_FleshTree_Col4>
   <TM_FleshTree_FeastLockTip>Прокачайте всі 8 навичок Плоті ({0}/8 готово), щоб відкрити «Бенкет плоті».</TM_FleshTree_FeastLockTip>
+  <TM_Mastery_uni_power>Посилена форма (+25% шкоди / сили)</TM_Mastery_uni_power>
+  <TM_Mastery_uni_tempo>Швидкий ритм (-20% КД, -15% вартості)</TM_Mastery_uni_tempo>
+  <TM_Mastery_uni_aether>Ефірне насичення (+12% сили, -10% вартості, сплеск тегу Ефіру)</TM_Mastery_uni_aether>
 </LanguageData>
