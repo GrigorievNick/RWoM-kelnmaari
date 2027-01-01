@@ -32,4 +32,65 @@
   <TM_Mastery_heavy_slug>Тяжёлая пуля (+30% урона)</TM_Mastery_heavy_slug>
   <TM_Mastery_rapid_bolt>Быстрый затвор (-25% КД, -15% выносливости)</TM_Mastery_rapid_bolt>
   <TM_Mastery_leyline_round>Выстрел лей-линии (-10% выносливости, +30% урона из плотного или Дикого эфира)</TM_Mastery_leyline_round>
+  <TM_GrimoirePanel_AetherMastery>Эфир и специализация</TM_GrimoirePanel_AetherMastery>
+  <TM_GrimoireAetherStatus>Эфир рядом: {0}% ({1})</TM_GrimoireAetherStatus>
+  <TM_GrimoireOverchannelBtn>Форсаж: {0}</TM_GrimoireOverchannelBtn>
+  <TM_GrimoireMasteryLocked>Ветки специализации (1 из 3) открываются на стадии Мастера / Вознесения.</TM_GrimoireMasteryLocked>
+  <TM_MasteryRitualNeedCircle>Нужен свободный Магический круг и {0} необработанного магицита в радиусе 5 клеток.</TM_MasteryRitualNeedCircle>
+  <TM_Mastery_anima_surge>Всплеск Анимы (+15% лечения, -10% КД, выброс Благодати Анимы)</TM_Mastery_anima_surge>
+  <TM_Mastery_void_frost>Мороз Пустоты (-15% маны, выброс Дымки Пустоты)</TM_Mastery_void_frost>
+  <TM_Mastery_storm_catalyst>Катализатор бури (+15% урона, выброс Дикого всплеска)</TM_Mastery_storm_catalyst>
+  <TM_Mastery_leyline_barrage>Залп лей-линии (-15% КД, возврат 15% маны в плотном Эфире)</TM_Mastery_leyline_barrage>
+  <TM_Mastery_seismic_rift>Сейсмический разлом (+15% урона, выброс Дикого всплеска)</TM_Mastery_seismic_rift>
+  <TM_Mastery_aether_capacitor>Эфирный конденсатор (-20% маны, -15% КД, подпитка из Эфира)</TM_Mastery_aether_capacitor>
+  <TM_Mastery_necrotic_boil>Некротическое кипение (+15% урона, выброс миазм)</TM_Mastery_necrotic_boil>
+  <TM_Mastery_rift_anchor>Якорь разлома (-15% маны, выброс Дымки Пустоты)</TM_Mastery_rift_anchor>
+  <TM_Mastery_verdant_ley>Зелёная лей-линия (-15% КД, выброс Благодати Анимы)</TM_Mastery_verdant_ley>
+  <TM_Mastery_wild_conduit>Дикий проводник (-15% КД, выброс Дикого всплеска)</TM_Mastery_wild_conduit>
+  <TM_Mastery_solar_sanctuary>Солнечное святилище (+15% урона, выброс Благодати Анимы)</TM_Mastery_solar_sanctuary>
+  <TM_Mastery_void_dilation>Искажение Пустоты (-18% КД, выброс Дымки Пустоты)</TM_Mastery_void_dilation>
+  <TM_Mastery_abyss_resonance>Резонанс бездны (+15% урона, выброс Дымки Пустоты)</TM_Mastery_abyss_resonance>
+  <TM_Mastery_void_beckon>Зов Пустоты (-18% маны, выброс Дымки Пустоты)</TM_Mastery_void_beckon>
+  <TM_Mastery_prismatic_flux>Призматический поток (-15% КД, сменный выброс Эфира)</TM_Mastery_prismatic_flux>
+  <TM_Mastery_rune_conduit>Рунный проводник (-15% маны, выброс Благодати Анимы)</TM_Mastery_rune_conduit>
+  <TM_Mastery_anima_tempest>Буря Анимы (-15% КД, широкий выброс Благодати Анимы)</TM_Mastery_anima_tempest>
+  <TM_Mastery_resonant_anthem>Резонансный гимн (-22% КД)</TM_Mastery_resonant_anthem>
+  <TM_Mastery_gentle_ballad>Тихая баллада (-25% маны)</TM_Mastery_gentle_ballad>
+  <TM_Mastery_anima_chorus>Хор Анимы (-15% КД, выброс Благодати Анимы)</TM_Mastery_anima_chorus>
+  <TM_Mastery_wild_hex>Дикий сглаз (+25% урона)</TM_Mastery_wild_hex>
+  <TM_Mastery_deft_shift>Ловкое превращение (-15% маны, -22% КД)</TM_Mastery_deft_shift>
+  <TM_Mastery_void_transmute>Трансмутация Пустоты (-15% маны, выброс Дымки Пустоты)</TM_Mastery_void_transmute>
+  <TM_Mastery_ambush_blade>Клинок засады (+25% урона)</TM_Mastery_ambush_blade>
+  <TM_Mastery_ghost_step>Шаг призрака (-25% КД, -15% маны)</TM_Mastery_ghost_step>
+  <TM_Mastery_eclipse_veil>Покров затмения (-15% маны, выброс Дымки Пустоты)</TM_Mastery_eclipse_veil>
+  <TM_Mastery_barbed_volley>Колючий залп (+25% урона)</TM_Mastery_barbed_volley>
+  <TM_Mastery_swift_draw>Быстрое натяжение (-22% КД, -15% выносливости)</TM_Mastery_swift_draw>
+  <TM_Mastery_gale_arrows>Штормовые стрелы (-10% выносливости, всплеск Дикого эфира)</TM_Mastery_gale_arrows>
+  <TM_Mastery_iron_palm>Железная ладонь (+25% урона)</TM_Mastery_iron_palm>
+  <TM_Mastery_flowing_stance>Текучая стойка (-22% КД, -15% выносливости)</TM_Mastery_flowing_stance>
+  <TM_Mastery_chi_resonance>Резонанс Ци (-12% выносливости, +20% урона в плотном Эфире)</TM_Mastery_chi_resonance>
+  <TM_Mastery_mind_shatter>Раскол разума (+25% урона)</TM_Mastery_mind_shatter>
+  <TM_Mastery_lucid_pulse>Ясный импульс (-22% КД, -15% выносливости)</TM_Mastery_lucid_pulse>
+  <TM_Mastery_void_surge>Всплеск Пустоты (-10% выносливости, Дымка Пустоты и +24%)</TM_Mastery_void_surge>
+  <TM_Mastery_dread_impact>Удар ужаса (+25% урона)</TM_Mastery_dread_impact>
+  <TM_Mastery_relentless_march>Неумолимый шаг (-22% КД, -15% выносливости)</TM_Mastery_relentless_march>
+  <TM_Mastery_grave_miasma>Могильные миазмы (-10% выносливости, выброс миазм)</TM_Mastery_grave_miasma>
+  <TM_Mastery_potent_salve>Сильная мазь (+25% силы)</TM_Mastery_potent_salve>
+  <TM_Mastery_brisk_triage>Быстрая перевязка (-25% КД, -20% выносливости)</TM_Mastery_brisk_triage>
+  <TM_Mastery_anima_poultice>Припарка Анимы (-15% выносливости, выброс Благодати Анимы)</TM_Mastery_anima_poultice>
+  <TM_Mastery_lethal_backstab>Смертельный удар в спину (+30% урона)</TM_Mastery_lethal_backstab>
+  <TM_Mastery_silent_step>Тихий шаг (-25% КД, -15% выносливости)</TM_Mastery_silent_step>
+  <TM_Mastery_void_fang>Клык Пустоты (-12% выносливости, Дымка Пустоты и +25%)</TM_Mastery_void_fang>
+  <TM_Mastery_iron_watch>Железный дозор (+20% эффективности)</TM_Mastery_iron_watch>
+  <TM_Mastery_crisp_orders>Чёткие приказы (-25% КД, -20% выносливости)</TM_Mastery_crisp_orders>
+  <TM_Mastery_ley_beacon>Маяк лей-линии (-15% выносливости, возврат в плотном Эфире)</TM_Mastery_ley_beacon>
+  <TM_Mastery_heavy_burst>Тяжёлая очередь (+25% урона)</TM_Mastery_heavy_burst>
+  <TM_Mastery_tactical_reload>Тактическая перезарядка (-22% КД, -15% выносливости)</TM_Mastery_tactical_reload>
+  <TM_Mastery_plasma_jacket>Плазменная оболочка (-10% выносливости, Эфир на +22% урона)</TM_Mastery_plasma_jacket>
+  <TM_Mastery_mirror_edge>Зеркальная кромка (+25% урона)</TM_Mastery_mirror_edge>
+  <TM_Mastery_quick_feint>Быстрый финт (-25% КД, -15% выносливости)</TM_Mastery_quick_feint>
+  <TM_Mastery_phase_echo>Фазовое эхо (-12% выносливости, эхо Пустоты и +20%)</TM_Mastery_phase_echo>
+  <TM_Mastery_focused_mind>Собранный разум (+20% эффективности)</TM_Mastery_focused_mind>
+  <TM_Mastery_agile_breath>Лёгкое дыхание (-25% КД, -20% выносливости)</TM_Mastery_agile_breath>
+  <TM_Mastery_ley_meditation>Медитация лей-линии (-15% выносливости, Благодать Анимы и возврат)</TM_Mastery_ley_meditation>
 </LanguageData>

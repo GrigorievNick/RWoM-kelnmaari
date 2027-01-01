@@ -32,4 +32,65 @@
   <TM_Mastery_heavy_slug>Heavy Slug (+30% damage)</TM_Mastery_heavy_slug>
   <TM_Mastery_rapid_bolt>Rapid Bolt (-25% cooldown, -15% stamina)</TM_Mastery_rapid_bolt>
   <TM_Mastery_leyline_round>Leyline Round (-10% stamina, +30% dmg in dense or Wild Aether)</TM_Mastery_leyline_round>
+  <TM_GrimoirePanel_AetherMastery>Aether &amp; Mastery</TM_GrimoirePanel_AetherMastery>
+  <TM_GrimoireAetherStatus>Local Aether: {0}% ({1})</TM_GrimoireAetherStatus>
+  <TM_GrimoireOverchannelBtn>Overchannel: {0}</TM_GrimoireOverchannelBtn>
+  <TM_GrimoireMasteryLocked>Mastery branches (1 of 3) unlock at Master / Ascended stage.</TM_GrimoireMasteryLocked>
+  <TM_MasteryRitualNeedCircle>Requires an idle Magic Circle with {0} Raw Magicyte within 5 tiles.</TM_MasteryRitualNeedCircle>
+  <TM_Mastery_anima_surge>Anima Surge (+15% healing, -10% CD, Anima Grace burst)</TM_Mastery_anima_surge>
+  <TM_Mastery_void_frost>Void Frost (-15% mana, Void Haze burst)</TM_Mastery_void_frost>
+  <TM_Mastery_storm_catalyst>Storm Catalyst (+15% damage, Wild Surge burst)</TM_Mastery_storm_catalyst>
+  <TM_Mastery_leyline_barrage>Leyline Barrage (-15% CD, 15% mana refund in dense Aether)</TM_Mastery_leyline_barrage>
+  <TM_Mastery_seismic_rift>Seismic Rift (+15% damage, Wild Surge burst)</TM_Mastery_seismic_rift>
+  <TM_Mastery_aether_capacitor>Aether Capacitor (-20% mana, -15% CD, draws local Aether)</TM_Mastery_aether_capacitor>
+  <TM_Mastery_necrotic_boil>Necrotic Boil (+15% damage, Necrotic Miasma burst)</TM_Mastery_necrotic_boil>
+  <TM_Mastery_rift_anchor>Rift Anchor (-15% mana, Void Haze burst)</TM_Mastery_rift_anchor>
+  <TM_Mastery_verdant_ley>Verdant Ley (-15% CD, Anima Grace burst)</TM_Mastery_verdant_ley>
+  <TM_Mastery_wild_conduit>Wild Conduit (-15% CD, Wild Surge burst)</TM_Mastery_wild_conduit>
+  <TM_Mastery_solar_sanctuary>Solar Sanctuary (+15% damage, Anima Grace burst)</TM_Mastery_solar_sanctuary>
+  <TM_Mastery_void_dilation>Void Dilation (-18% CD, Void Haze burst)</TM_Mastery_void_dilation>
+  <TM_Mastery_abyss_resonance>Abyss Resonance (+15% damage, Void Haze burst)</TM_Mastery_abyss_resonance>
+  <TM_Mastery_void_beckon>Void Beckon (-18% mana, Void Haze burst)</TM_Mastery_void_beckon>
+  <TM_Mastery_prismatic_flux>Prismatic Flux (-15% CD, shifting Aether burst)</TM_Mastery_prismatic_flux>
+  <TM_Mastery_rune_conduit>Rune Conduit (-15% mana, Anima Grace burst)</TM_Mastery_rune_conduit>
+  <TM_Mastery_anima_tempest>Anima Tempest (-15% CD, wide Anima Grace burst)</TM_Mastery_anima_tempest>
+  <TM_Mastery_resonant_anthem>Resonant Anthem (-22% CD)</TM_Mastery_resonant_anthem>
+  <TM_Mastery_gentle_ballad>Gentle Ballad (-25% mana)</TM_Mastery_gentle_ballad>
+  <TM_Mastery_anima_chorus>Anima Chorus (-15% CD, Anima Grace burst)</TM_Mastery_anima_chorus>
+  <TM_Mastery_wild_hex>Wild Hex (+25% damage)</TM_Mastery_wild_hex>
+  <TM_Mastery_deft_shift>Deft Shift (-15% mana, -22% CD)</TM_Mastery_deft_shift>
+  <TM_Mastery_void_transmute>Void Transmute (-15% mana, Void Haze burst)</TM_Mastery_void_transmute>
+  <TM_Mastery_ambush_blade>Ambush Blade (+25% damage)</TM_Mastery_ambush_blade>
+  <TM_Mastery_ghost_step>Ghost Step (-25% CD, -15% mana)</TM_Mastery_ghost_step>
+  <TM_Mastery_eclipse_veil>Eclipse Veil (-15% mana, Void Haze burst)</TM_Mastery_eclipse_veil>
+  <TM_Mastery_barbed_volley>Barbed Volley (+25% damage)</TM_Mastery_barbed_volley>
+  <TM_Mastery_swift_draw>Swift Draw (-22% CD, -15% stamina)</TM_Mastery_swift_draw>
+  <TM_Mastery_gale_arrows>Gale Arrows (-10% stamina, Wild Surge burst &amp; bonus)</TM_Mastery_gale_arrows>
+  <TM_Mastery_iron_palm>Iron Palm (+25% damage)</TM_Mastery_iron_palm>
+  <TM_Mastery_flowing_stance>Flowing Stance (-22% CD, -15% stamina)</TM_Mastery_flowing_stance>
+  <TM_Mastery_chi_resonance>Chi Resonance (-12% stamina, +20% &amp; refund in dense Aether)</TM_Mastery_chi_resonance>
+  <TM_Mastery_mind_shatter>Mind Shatter (+25% damage)</TM_Mastery_mind_shatter>
+  <TM_Mastery_lucid_pulse>Lucid Pulse (-22% CD, -15% stamina)</TM_Mastery_lucid_pulse>
+  <TM_Mastery_void_surge>Void Surge (-10% stamina, Void Haze burst &amp; +24%)</TM_Mastery_void_surge>
+  <TM_Mastery_dread_impact>Dread Impact (+25% damage)</TM_Mastery_dread_impact>
+  <TM_Mastery_relentless_march>Relentless March (-22% CD, -15% stamina)</TM_Mastery_relentless_march>
+  <TM_Mastery_grave_miasma>Grave Miasma (-10% stamina, Necrotic Miasma burst)</TM_Mastery_grave_miasma>
+  <TM_Mastery_potent_salve>Potent Salve (+25% potency)</TM_Mastery_potent_salve>
+  <TM_Mastery_brisk_triage>Brisk Triage (-25% CD, -20% stamina)</TM_Mastery_brisk_triage>
+  <TM_Mastery_anima_poultice>Anima Poultice (-15% stamina, Anima Grace burst)</TM_Mastery_anima_poultice>
+  <TM_Mastery_lethal_backstab>Lethal Backstab (+30% damage)</TM_Mastery_lethal_backstab>
+  <TM_Mastery_silent_step>Silent Step (-25% CD, -15% stamina)</TM_Mastery_silent_step>
+  <TM_Mastery_void_fang>Void Fang (-12% stamina, Void Haze burst &amp; +25%)</TM_Mastery_void_fang>
+  <TM_Mastery_iron_watch>Iron Watch (+20% effectiveness)</TM_Mastery_iron_watch>
+  <TM_Mastery_crisp_orders>Crisp Orders (-25% CD, -20% stamina)</TM_Mastery_crisp_orders>
+  <TM_Mastery_ley_beacon>Ley Beacon (-15% stamina, stamina refund in dense Aether)</TM_Mastery_ley_beacon>
+  <TM_Mastery_heavy_burst>Heavy Burst (+25% damage)</TM_Mastery_heavy_burst>
+  <TM_Mastery_tactical_reload>Tactical Reload (-22% CD, -15% stamina)</TM_Mastery_tactical_reload>
+  <TM_Mastery_plasma_jacket>Plasma Jacket (-10% stamina, drains Aether for +22% dmg)</TM_Mastery_plasma_jacket>
+  <TM_Mastery_mirror_edge>Mirror Edge (+25% damage)</TM_Mastery_mirror_edge>
+  <TM_Mastery_quick_feint>Quick Feint (-25% CD, -15% stamina)</TM_Mastery_quick_feint>
+  <TM_Mastery_phase_echo>Phase Echo (-12% stamina, Void Haze echo &amp; +20%)</TM_Mastery_phase_echo>
+  <TM_Mastery_focused_mind>Focused Mind (+20% effectiveness)</TM_Mastery_focused_mind>
+  <TM_Mastery_agile_breath>Agile Breath (-25% CD, -20% stamina)</TM_Mastery_agile_breath>
+  <TM_Mastery_ley_meditation>Ley Meditation (-15% stamina, Anima Grace &amp; stamina refund)</TM_Mastery_ley_meditation>
 </LanguageData>

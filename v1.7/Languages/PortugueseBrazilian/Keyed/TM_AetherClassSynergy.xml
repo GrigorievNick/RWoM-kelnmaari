@@ -32,4 +32,65 @@
   <TM_Mastery_heavy_slug>Projétil Pesado (+30% dano)</TM_Mastery_heavy_slug>
   <TM_Mastery_rapid_bolt>Ferrolho Rápido (-25% recarga, -15% vigor)</TM_Mastery_rapid_bolt>
   <TM_Mastery_leyline_round>Tiro de Linha Ley (-10% vigor, +30% dano em Éter denso ou Selvagem)</TM_Mastery_leyline_round>
+  <TM_GrimoirePanel_AetherMastery>Éter e Maestria</TM_GrimoirePanel_AetherMastery>
+  <TM_GrimoireAetherStatus>Éter local: {0}% ({1})</TM_GrimoireAetherStatus>
+  <TM_GrimoireOverchannelBtn>Sobrecarga: {0}</TM_GrimoireOverchannelBtn>
+  <TM_GrimoireMasteryLocked>Ramos de maestria (1 de 3) desbloqueiam no estágio Mestre / Ascendido.</TM_GrimoireMasteryLocked>
+  <TM_MasteryRitualNeedCircle>Requer um Círculo Mágico livre com {0} Magicita Bruta em até 5 ladrilhos.</TM_MasteryRitualNeedCircle>
+  <TM_Mastery_anima_surge>Surto de Anima (+15% cura, -10% recarga, pulso de Anima)</TM_Mastery_anima_surge>
+  <TM_Mastery_void_frost>Geada do Vazio (-15% mana, pulso de Névoa do Vazio)</TM_Mastery_void_frost>
+  <TM_Mastery_storm_catalyst>Catalisador da Tempestade (+15% dano, pulso Selvagem)</TM_Mastery_storm_catalyst>
+  <TM_Mastery_leyline_barrage>Barragem Ley (-15% recarga, reembolsa 15% mana em Éter denso)</TM_Mastery_leyline_barrage>
+  <TM_Mastery_seismic_rift>Fenda Sísmica (+15% dano, pulso Selvagem)</TM_Mastery_seismic_rift>
+  <TM_Mastery_aether_capacitor>Capacitor de Éter (-20% mana, -15% recarga, drena Éter local)</TM_Mastery_aether_capacitor>
+  <TM_Mastery_necrotic_boil>Fervura Necrótica (+15% dano, pulso de Miasma)</TM_Mastery_necrotic_boil>
+  <TM_Mastery_rift_anchor>Âncora da Fenda (-15% mana, pulso de Névoa do Vazio)</TM_Mastery_rift_anchor>
+  <TM_Mastery_verdant_ley>Ley Verdejante (-15% recarga, pulso de Anima)</TM_Mastery_verdant_ley>
+  <TM_Mastery_wild_conduit>Conduto Selvagem (-15% recarga, pulso Selvagem)</TM_Mastery_wild_conduit>
+  <TM_Mastery_solar_sanctuary>Santuário Solar (+15% dano, pulso de Anima)</TM_Mastery_solar_sanctuary>
+  <TM_Mastery_void_dilation>Dilatação do Vazio (-18% recarga, pulso do Vazio)</TM_Mastery_void_dilation>
+  <TM_Mastery_abyss_resonance>Ressonância Abissal (+15% dano, pulso do Vazio)</TM_Mastery_abyss_resonance>
+  <TM_Mastery_void_beckon>Chamado do Vazio (-18% mana, pulso do Vazio)</TM_Mastery_void_beckon>
+  <TM_Mastery_prismatic_flux>Fluxo Prismático (-15% recarga, pulso de Éter variável)</TM_Mastery_prismatic_flux>
+  <TM_Mastery_rune_conduit>Conduto Rúnico (-15% mana, pulso de Anima)</TM_Mastery_rune_conduit>
+  <TM_Mastery_anima_tempest>Tempestade de Anima (-15% recarga, amplo pulso de Anima)</TM_Mastery_anima_tempest>
+  <TM_Mastery_resonant_anthem>Hino Ressonante (-22% recarga)</TM_Mastery_resonant_anthem>
+  <TM_Mastery_gentle_ballad>Balada Suave (-25% mana)</TM_Mastery_gentle_ballad>
+  <TM_Mastery_anima_chorus>Coro de Anima (-15% recarga, pulso de Anima)</TM_Mastery_anima_chorus>
+  <TM_Mastery_wild_hex>Feitiço Selvagem (+25% dano)</TM_Mastery_wild_hex>
+  <TM_Mastery_deft_shift>Mudança Ágil (-15% mana, -22% recarga)</TM_Mastery_deft_shift>
+  <TM_Mastery_void_transmute>Transmutação do Vazio (-15% mana, pulso do Vazio)</TM_Mastery_void_transmute>
+  <TM_Mastery_ambush_blade>Lâmina da Emboscada (+25% dano)</TM_Mastery_ambush_blade>
+  <TM_Mastery_ghost_step>Passo Fantasma (-25% recarga, -15% mana)</TM_Mastery_ghost_step>
+  <TM_Mastery_eclipse_veil>Véu do Eclipse (-15% mana, pulso do Vazio)</TM_Mastery_eclipse_veil>
+  <TM_Mastery_barbed_volley>Saraivada Farpada (+25% dano)</TM_Mastery_barbed_volley>
+  <TM_Mastery_swift_draw>Puxada Rápida (-22% recarga, -15% vigor)</TM_Mastery_swift_draw>
+  <TM_Mastery_gale_arrows>Flechas de Vendaval (-10% vigor, pulso Selvagem)</TM_Mastery_gale_arrows>
+  <TM_Mastery_iron_palm>Palma de Ferro (+25% dano)</TM_Mastery_iron_palm>
+  <TM_Mastery_flowing_stance>Postura Fluida (-22% recarga, -15% vigor)</TM_Mastery_flowing_stance>
+  <TM_Mastery_chi_resonance>Ressonância Chi (-12% vigor, +20% dano em Éter denso)</TM_Mastery_chi_resonance>
+  <TM_Mastery_mind_shatter>Estilhaço Mental (+25% dano)</TM_Mastery_mind_shatter>
+  <TM_Mastery_lucid_pulse>Pulso Lúcido (-22% recarga, -15% vigor)</TM_Mastery_lucid_pulse>
+  <TM_Mastery_void_surge>Surto do Vazio (-10% vigor, pulso do Vazio e +24%)</TM_Mastery_void_surge>
+  <TM_Mastery_dread_impact>Impacto do Pavor (+25% dano)</TM_Mastery_dread_impact>
+  <TM_Mastery_relentless_march>Marcha Implacável (-22% recarga, -15% vigor)</TM_Mastery_relentless_march>
+  <TM_Mastery_grave_miasma>Miasma Sepulcral (-10% vigor, pulso de Miasma)</TM_Mastery_grave_miasma>
+  <TM_Mastery_potent_salve>Unguento Potente (+25% potência)</TM_Mastery_potent_salve>
+  <TM_Mastery_brisk_triage>Triagem Ágil (-25% recarga, -20% vigor)</TM_Mastery_brisk_triage>
+  <TM_Mastery_anima_poultice>Cataplasma de Anima (-15% vigor, pulso de Anima)</TM_Mastery_anima_poultice>
+  <TM_Mastery_lethal_backstab>Punhalada Letal (+30% dano)</TM_Mastery_lethal_backstab>
+  <TM_Mastery_silent_step>Passo Silencioso (-25% recarga, -15% vigor)</TM_Mastery_silent_step>
+  <TM_Mastery_void_fang>Presa do Vazio (-12% vigor, pulso do Vazio e +25%)</TM_Mastery_void_fang>
+  <TM_Mastery_iron_watch>Vigília de Ferro (+20% eficácia)</TM_Mastery_iron_watch>
+  <TM_Mastery_crisp_orders>Ordens Firmes (-25% recarga, -20% vigor)</TM_Mastery_crisp_orders>
+  <TM_Mastery_ley_beacon>Farol Ley (-15% vigor, recupera vigor em Éter denso)</TM_Mastery_ley_beacon>
+  <TM_Mastery_heavy_burst>Rajada Pesada (+25% dano)</TM_Mastery_heavy_burst>
+  <TM_Mastery_tactical_reload>Recarga Tática (-22% recarga, -15% vigor)</TM_Mastery_tactical_reload>
+  <TM_Mastery_plasma_jacket>Jaqueta de Plasma (-10% vigor, drena Éter p/ +22% dano)</TM_Mastery_plasma_jacket>
+  <TM_Mastery_mirror_edge>Gume Espelhado (+25% dano)</TM_Mastery_mirror_edge>
+  <TM_Mastery_quick_feint>Finta Rápida (-25% recarga, -15% vigor)</TM_Mastery_quick_feint>
+  <TM_Mastery_phase_echo>Eco de Fase (-12% vigor, eco do Vazio e +20%)</TM_Mastery_phase_echo>
+  <TM_Mastery_focused_mind>Mente Focada (+20% eficácia)</TM_Mastery_focused_mind>
+  <TM_Mastery_agile_breath>Respiração Ágil (-25% recarga, -20% vigor)</TM_Mastery_agile_breath>
+  <TM_Mastery_ley_meditation>Meditação Ley (-15% vigor, pulso de Anima e retorno)</TM_Mastery_ley_meditation>
 </LanguageData>

@@ -32,4 +32,65 @@
   <TM_Mastery_heavy_slug>Важка куля (+30% шкоди)</TM_Mastery_heavy_slug>
   <TM_Mastery_rapid_bolt>Швидкий затвор (-25% КД, -15% витривалості)</TM_Mastery_rapid_bolt>
   <TM_Mastery_leyline_round>Постріл лей-лінії (-10% витривалості, +30% шкоди зі щільного або Дикого етеру)</TM_Mastery_leyline_round>
+  <TM_GrimoirePanel_AetherMastery>Ефір і спеціалізація</TM_GrimoirePanel_AetherMastery>
+  <TM_GrimoireAetherStatus>Ефір поруч: {0}% ({1})</TM_GrimoireAetherStatus>
+  <TM_GrimoireOverchannelBtn>Форсаж: {0}</TM_GrimoireOverchannelBtn>
+  <TM_GrimoireMasteryLocked>Гілки спеціалізації (1 із 3) відкриваються на стадії Майстра / Вознесіння.</TM_GrimoireMasteryLocked>
+  <TM_MasteryRitualNeedCircle>Потрібне вільне Магічне коло та {0} необробленого магіциту в радіусі 5 клітинок.</TM_MasteryRitualNeedCircle>
+  <TM_Mastery_anima_surge>Сплеск Аніми (+15% лікування, -10% КД, викид Благодаті Аніми)</TM_Mastery_anima_surge>
+  <TM_Mastery_void_frost>Мороз Порожнечі (-15% мани, викид Серпанку Порожнечі)</TM_Mastery_void_frost>
+  <TM_Mastery_storm_catalyst>Каталізатор бурі (+15% шкоди, викид Дикого сплеску)</TM_Mastery_storm_catalyst>
+  <TM_Mastery_leyline_barrage>Залп лей-лінії (-15% КД, повернення 15% мани у щільному Ефірі)</TM_Mastery_leyline_barrage>
+  <TM_Mastery_seismic_rift>Сейсмічний розлом (+15% шкоди, викид Дикого сплеску)</TM_Mastery_seismic_rift>
+  <TM_Mastery_aether_capacitor>Ефірний конденсатор (-20% мани, -15% КД, живлення з Ефіру)</TM_Mastery_aether_capacitor>
+  <TM_Mastery_necrotic_boil>Некротичне кипіння (+15% шкоди, викид міазм)</TM_Mastery_necrotic_boil>
+  <TM_Mastery_rift_anchor>Якір розлому (-15% мани, викид Серпанку Порожнечі)</TM_Mastery_rift_anchor>
+  <TM_Mastery_verdant_ley>Зелена лей-лінія (-15% КД, викид Благодаті Аніми)</TM_Mastery_verdant_ley>
+  <TM_Mastery_wild_conduit>Дикий провідник (-15% КД, викид Дикого сплеску)</TM_Mastery_wild_conduit>
+  <TM_Mastery_solar_sanctuary>Сонячне святилище (+15% шкоди, викид Благодаті Аніми)</TM_Mastery_solar_sanctuary>
+  <TM_Mastery_void_dilation>Викривлення Порожнечі (-18% КД, викид Серпанку Порожнечі)</TM_Mastery_void_dilation>
+  <TM_Mastery_abyss_resonance>Резонанс безодні (+15% шкоди, викид Серпанку Порожнечі)</TM_Mastery_abyss_resonance>
+  <TM_Mastery_void_beckon>Поклик Порожнечі (-18% мани, викид Серпанку Порожнечі)</TM_Mastery_void_beckon>
+  <TM_Mastery_prismatic_flux>Призматичний потік (-15% КД, змінний викид Ефіру)</TM_Mastery_prismatic_flux>
+  <TM_Mastery_rune_conduit>Рунний провідник (-15% мани, викид Благодаті Аніми)</TM_Mastery_rune_conduit>
+  <TM_Mastery_anima_tempest>Буря Аніми (-15% КД, широкий викид Благодаті Аніми)</TM_Mastery_anima_tempest>
+  <TM_Mastery_resonant_anthem>Резонансний гімн (-22% КД)</TM_Mastery_resonant_anthem>
+  <TM_Mastery_gentle_ballad>Тиха балада (-25% мани)</TM_Mastery_gentle_ballad>
+  <TM_Mastery_anima_chorus>Хор Аніми (-15% КД, викид Благодаті Аніми)</TM_Mastery_anima_chorus>
+  <TM_Mastery_wild_hex>Дикий пристріт (+25% шкоди)</TM_Mastery_wild_hex>
+  <TM_Mastery_deft_shift>Спритне перетворення (-15% мани, -22% КД)</TM_Mastery_deft_shift>
+  <TM_Mastery_void_transmute>Трансмутація Порожнечі (-15% мани, викид Серпанку Порожнечі)</TM_Mastery_void_transmute>
+  <TM_Mastery_ambush_blade>Клинок засідки (+25% шкоди)</TM_Mastery_ambush_blade>
+  <TM_Mastery_ghost_step>Крок привида (-25% КД, -15% мани)</TM_Mastery_ghost_step>
+  <TM_Mastery_eclipse_veil>Покров затемнення (-15% мани, викид Серпанку Порожнечі)</TM_Mastery_eclipse_veil>
+  <TM_Mastery_barbed_volley>Колючий залп (+25% шкоди)</TM_Mastery_barbed_volley>
+  <TM_Mastery_swift_draw>Швидке натягнення (-22% КД, -15% витривалості)</TM_Mastery_swift_draw>
+  <TM_Mastery_gale_arrows>Штормові стріли (-10% витривалості, сплеск Дикого ефіру)</TM_Mastery_gale_arrows>
+  <TM_Mastery_iron_palm>Залізна долоня (+25% шкоди)</TM_Mastery_iron_palm>
+  <TM_Mastery_flowing_stance>Текуча стійка (-22% КД, -15% витривалості)</TM_Mastery_flowing_stance>
+  <TM_Mastery_chi_resonance>Резонанс Ці (-12% витривалості, +20% шкоди у щільному Ефірі)</TM_Mastery_chi_resonance>
+  <TM_Mastery_mind_shatter>Розкол розуму (+25% шкоди)</TM_Mastery_mind_shatter>
+  <TM_Mastery_lucid_pulse>Ясний імпульс (-22% КД, -15% витривалості)</TM_Mastery_lucid_pulse>
+  <TM_Mastery_void_surge>Сплеск Порожнечі (-10% витривалості, Серпанок і +24%)</TM_Mastery_void_surge>
+  <TM_Mastery_dread_impact>Удар жаху (+25% шкоди)</TM_Mastery_dread_impact>
+  <TM_Mastery_relentless_march>Невблаганний крок (-22% КД, -15% витривалості)</TM_Mastery_relentless_march>
+  <TM_Mastery_grave_miasma>Могильні міазми (-10% витривалості, викид міазм)</TM_Mastery_grave_miasma>
+  <TM_Mastery_potent_salve>Сильна мазь (+25% сили)</TM_Mastery_potent_salve>
+  <TM_Mastery_brisk_triage>Швидка перев'язка (-25% КД, -20% витривалості)</TM_Mastery_brisk_triage>
+  <TM_Mastery_anima_poultice>Припарка Аніми (-15% витривалості, викид Благодаті Аніми)</TM_Mastery_anima_poultice>
+  <TM_Mastery_lethal_backstab>Смертельний удар у спину (+30% шкоди)</TM_Mastery_lethal_backstab>
+  <TM_Mastery_silent_step>Тихий крок (-25% КД, -15% витривалості)</TM_Mastery_silent_step>
+  <TM_Mastery_void_fang>Ікло Порожнечі (-12% витривалості, Серпанок і +25%)</TM_Mastery_void_fang>
+  <TM_Mastery_iron_watch>Залізний дозор (+20% ефективності)</TM_Mastery_iron_watch>
+  <TM_Mastery_crisp_orders>Чіткі накази (-25% КД, -20% витривалості)</TM_Mastery_crisp_orders>
+  <TM_Mastery_ley_beacon>Маяк лей-лінії (-15% витривалості, повернення у щільному Ефірі)</TM_Mastery_ley_beacon>
+  <TM_Mastery_heavy_burst>Важка черга (+25% шкоди)</TM_Mastery_heavy_burst>
+  <TM_Mastery_tactical_reload>Тактична перезарядка (-22% КД, -15% витривалості)</TM_Mastery_tactical_reload>
+  <TM_Mastery_plasma_jacket>Плазмова оболонка (-10% витривалості, Ефір на +22% шкоди)</TM_Mastery_plasma_jacket>
+  <TM_Mastery_mirror_edge>Дзеркальна кромка (+25% шкоди)</TM_Mastery_mirror_edge>
+  <TM_Mastery_quick_feint>Швидкий фінт (-25% КД, -15% витривалості)</TM_Mastery_quick_feint>
+  <TM_Mastery_phase_echo>Фазова луна (-12% витривалості, відлуння Порожнечі та +20%)</TM_Mastery_phase_echo>
+  <TM_Mastery_focused_mind>Зосереджений розум (+20% ефективності)</TM_Mastery_focused_mind>
+  <TM_Mastery_agile_breath>Легке дихання (-25% КД, -20% витривалості)</TM_Mastery_agile_breath>
+  <TM_Mastery_ley_meditation>Медитація лей-лінії (-15% витривалості, Благодать Аніми й повернення)</TM_Mastery_ley_meditation>
 </LanguageData>

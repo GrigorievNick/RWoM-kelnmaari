@@ -31,6 +31,8 @@ namespace TorannMagic.AetherFlow
         {
             public int LastMightSparkTick = -9999;
             public int LastOverchannelMoteTick = -9999;
+            public int LastCastTick = -9999;
+            public TMAbilityDef LastCastDef;
         }
 
         private static readonly ConditionalWeakTable<Pawn, PawnReactionStamp> Stamps =
@@ -355,16 +357,32 @@ namespace TorannMagic.AetherFlow
                 }
             }
 
-            // 3. Unique Might-class Aether reactions (beyond generic cleave)
+            // 3. Universal SpellMastery DamageFactor fallback for spells/strikes not self-handled (Fireball/Meteor/Heal handle themselves)
+            var attStamp = Stamps.GetValue(attacker, _ => new PawnReactionStamp());
+            int curTick = Find.TickManager?.TicksGame ?? 0;
+            if (attStamp.LastCastDef != null && curTick - attStamp.LastCastTick <= 75)
+            {
+                string ldn = attStamp.LastCastDef.defName ?? string.Empty;
+                if (!ldn.StartsWith("TM_Fireball", StringComparison.Ordinal)
+                    && !ldn.StartsWith("TM_Meteor", StringComparison.Ordinal)
+                    && !ldn.StartsWith("TM_Heal", StringComparison.Ordinal))
+                {
+                    float masteryDmg = SpellMastery.GetDamageFactor(attacker, attStamp.LastCastDef);
+                    if (!Mathf.Approximately(masteryDmg, 1f))
+                        mult *= Mathf.Clamp(masteryDmg, 0.8f, 1.5f);
+                }
+            }
+
+            // 4. Unique Might-class Aether reactions (all native Might classes + Kure/custom fallback)
             if (isMight)
             {
-                int now = Find.TickManager?.TicksGame ?? 0;
-                var stamp = Stamps.GetValue(attacker, _ => new PawnReactionStamp());
+                int now = curTick;
+                var stamp = attStamp;
                 bool canSpark = now - stamp.LastMightSparkTick >= 60;
 
                 if (isMelee && HasTraitName(attacker, "Gladiator"))
                 {
-                    bool voidMastery = SpellMastery.ActiveChoiceIdFor(attacker, "rwom.tm_whirlwind") == "void_splitter";
+                    bool voidMastery = ActiveMasteryId(attacker, "rwom.tm_whirlwind") == "void_splitter";
                     if (targetSlot == TMAetherImpurityRegistry.SlotVoidHaze || voidMastery)
                     {
                         mult *= voidMastery ? 1.25f : 1.15f;
@@ -376,7 +394,7 @@ namespace TorannMagic.AetherFlow
                 {
                     if (attSample.Impurity1 >= 0.08f)
                     {
-                        bool galeMastery = SpellMastery.ActiveChoiceIdFor(attacker, "rwom.tm_bladespin") == "gale_ribbon";
+                        bool galeMastery = ActiveMasteryId(attacker, "rwom.tm_bladespin") == "gale_ribbon";
                         mult *= galeMastery ? 1.22f : 1.14f;
                         triggerPositiveMote = true;
                         if (canSpark)
@@ -391,11 +409,20 @@ namespace TorannMagic.AetherFlow
                     bool denseOrWild = attSample.Density >= 1.20f || attSample.Impurity1 >= 0.06f;
                     if (denseOrWild)
                     {
-                        bool leyMastery = SpellMastery.ActiveChoiceIdFor(attacker, "rwom.tm_headshot") == "leyline_round";
+                        bool leyMastery = ActiveMasteryId(attacker, "rwom.tm_headshot") == "leyline_round";
                         mult *= leyMastery ? 1.30f : 1.15f;
                         triggerPositiveMote = true;
                         if (leyMastery)
                             flow.TryConsumeAetherAt(attacker.Position, 0.20f);
+                    }
+                }
+                else if (isRanged && (HasTraitName(attacker, "Ranger") || HasTraitName(attacker, "TM_Ranger")))
+                {
+                    if (attSample.Impurity1 >= 0.06f || attSample.Impurity2 >= 0.06f)
+                    {
+                        bool galeArrows = ActiveMasteryId(attacker, "rwom.tm_arrowstorm") == "gale_arrows";
+                        mult *= galeArrows ? 1.22f : 1.12f;
+                        triggerPositiveMote = true;
                     }
                 }
                 else if (isMelee && HasTraitName(attacker, "Paladin"))
@@ -417,6 +444,71 @@ namespace TorannMagic.AetherFlow
                         flow.InjectAetherAt(victim.Position, 0.18f, TMAetherImpurityRegistry.SlotNecrotic, 0.30f);
                         triggerPositiveMote = true;
                     }
+                }
+                else if (isMelee && HasTraitName(attacker, "TM_Monk"))
+                {
+                    if (attSample.Density >= 0.70f && canSpark)
+                    {
+                        stamp.LastMightSparkTick = now;
+                        bool chiRes = ActiveMasteryId(attacker, "rwom.tm_dragonstrike") == "chi_resonance";
+                        mult *= chiRes ? 1.20f : 1.10f;
+                        attacker.GetCompAbilityUserMight()?.Stamina?.GainNeed(chiRes ? 0.05f : 0.025f);
+                        triggerPositiveMote = true;
+                    }
+                }
+                else if (HasTraitName(attacker, "TM_Psionic"))
+                {
+                    if (attSample.Impurity3 >= 0.06f && canSpark)
+                    {
+                        stamp.LastMightSparkTick = now;
+                        bool voidSurge = ActiveMasteryId(attacker, "rwom.tm_psionicblast") == "void_surge";
+                        mult *= voidSurge ? 1.24f : 1.14f;
+                        triggerPositiveMote = true;
+                    }
+                }
+                else if (isMelee && (HasTraitName(attacker, "TM_TheShadow") || HasTraitName(attacker, "Shadow")))
+                {
+                    if ((attSample.Impurity3 >= 0.06f || targetSlot == TMAetherImpurityRegistry.SlotVoidHaze) && canSpark)
+                    {
+                        stamp.LastMightSparkTick = now;
+                        bool voidFang = ActiveMasteryId(attacker, "rwom.tm_shadowstrike") == "void_fang";
+                        mult *= voidFang ? 1.25f : 1.14f;
+                        flow.InjectAetherAt(victim.Position, 0.16f, TMAetherImpurityRegistry.SlotVoidHaze, 0.25f);
+                        triggerPositiveMote = true;
+                    }
+                }
+                else if (HasTraitName(attacker, "TM_Apothecary") && canSpark && attSample.Impurity2 >= 0.06f)
+                {
+                    stamp.LastMightSparkTick = now;
+                    attacker.GetCompAbilityUserMight()?.Stamina?.GainNeed(0.03f);
+                    flow.InjectAetherAt(attacker.Position, 0.15f, TMAetherImpurityRegistry.SlotAnimaGrace, 0.25f);
+                    triggerPositiveMote = true;
+                }
+                else if (isRanged && HasTraitName(attacker, "TM_SuperSoldier") && canSpark && attSample.Density >= 0.90f)
+                {
+                    stamp.LastMightSparkTick = now;
+                    bool plasma = ActiveMasteryId(attacker, "rwom.tm_suppressingfire") == "plasma_jacket";
+                    mult *= plasma ? 1.22f : 1.12f;
+                    flow.TryConsumeAetherAt(attacker.Position, 0.12f);
+                    triggerPositiveMote = true;
+                }
+                else if (HasTraitName(attacker, "TM_Commander") && canSpark && attSample.Density >= 0.80f)
+                {
+                    stamp.LastMightSparkTick = now;
+                    attacker.GetCompAbilityUserMight()?.Stamina?.GainNeed(0.03f);
+                    triggerPositiveMote = true;
+                }
+                else if (HasTraitName(attacker, "Faceless") && canSpark && targetSlot != AetherAffinityCounters.SlotPure)
+                {
+                    stamp.LastMightSparkTick = now;
+                    mult *= ActiveMasteryId(attacker, "rwom.tm_reversal") == "phase_echo" ? 1.20f : 1.10f;
+                    triggerPositiveMote = true;
+                }
+                else if (HasTraitName(attacker, "TM_Wayfarer") && canSpark && attSample.Density >= 0.70f)
+                {
+                    stamp.LastMightSparkTick = now;
+                    attacker.GetCompAbilityUserMight()?.Stamina?.GainNeed(0.03f);
+                    triggerPositiveMote = true;
                 }
                 else if (isMelee && canSpark)
                 {
@@ -478,6 +570,20 @@ namespace TorannMagic.AetherFlow
             }
         }
 
+        private static string ActiveMasteryId(Pawn pawn, string spellId)
+        {
+            if (pawn == null || string.IsNullOrEmpty(spellId) || !ClassIdentity.TryGetState(pawn, out var state)) return null;
+            string selected = state.Mastery(spellId);
+            if (string.IsNullOrEmpty(selected)) return null;
+            for (int i = 0; i < SpellMastery.Choices.Length; i++)
+            {
+                var c = SpellMastery.Choices[i];
+                if (c.Spell == spellId && c.Id == selected)
+                    return SpellMastery.Eligible(pawn, c, out _) ? selected : null;
+            }
+            return null;
+        }
+
         // ==================== 3. ABILITY CAST MASTERY + OVERCHANNEL HOOKS ====================
 
         public static void NotifyAbilityCast(Pawn caster, TMAbilityDef def, IntVec3 targetCell, bool isMight)
@@ -487,6 +593,10 @@ namespace TorannMagic.AetherFlow
 
             var flow = MapComponent_AetherFlow.For(caster.Map);
             if (flow == null) return;
+
+            var castStamp = Stamps.GetValue(caster, _ => new PawnReactionStamp());
+            castStamp.LastCastDef = def;
+            castStamp.LastCastTick = Find.TickManager?.TicksGame ?? 0;
 
             IntVec3 cell = targetCell.IsValid && targetCell.InBounds(caster.Map) ? targetCell : caster.Position;
             LocalAetherCellSample casterSample = flow.SampleCell(caster.Position);
@@ -503,11 +613,10 @@ namespace TorannMagic.AetherFlow
                 }
                 if (AetherTacticalCombatUtility.CanEmitLiveMapVisuals(caster.Map))
                 {
-                    int now = Find.TickManager?.TicksGame ?? 0;
-                    var stamp = Stamps.GetValue(caster, _ => new PawnReactionStamp());
-                    if (now - stamp.LastOverchannelMoteTick >= 90)
+                    int now = castStamp.LastCastTick;
+                    if (now - castStamp.LastOverchannelMoteTick >= 90)
                     {
-                        stamp.LastOverchannelMoteTick = now;
+                        castStamp.LastOverchannelMoteTick = now;
                         MoteMaker.ThrowText(
                             AetherTacticalCombatUtility.SafePawnVisualPos(caster) + new Vector3(0f, 0f, 0.60f),
                             caster.Map,
@@ -518,48 +627,83 @@ namespace TorannMagic.AetherFlow
                 }
             }
 
-            // Pilot Aether 3rd-branch mastery effects
-            string dn = def.defName ?? string.Empty;
-            if (!isMight)
+            // All Aether 3rd-branch mastery cast effects (verified via Eligible so tooltip & cast never desync)
+            SpellMastery.Choice active = SpellMastery.ActiveChoiceForDef(caster, def);
+            if (active == null || !active.IsAetherBranch) return;
+
+            int burstSlot = -1;
+            float burstAmount = 0f;
+            float burstStrength = 0.60f;
+            bool burstAtCaster = false;
+            float manaRefundPct = 0f;
+            float staminaRefund = 0f;
+            float consumeAtCaster = 0f;
+
+            switch (active.Id)
             {
-                if (dn.StartsWith("TM_Fireball", StringComparison.Ordinal)
-                    && SpellMastery.ActiveChoiceIdFor(caster, "rwom.tm_fireball") == "wild_ignition")
-                {
-                    flow.InjectAetherAt(cell, 0.65f, TMAetherImpurityRegistry.SlotWildSurge, 0.72f);
-                    if (AetherTacticalCombatUtility.CanEmitLiveMapVisuals(caster.Map))
-                        FleckMaker.ThrowMicroSparks(cell.ToVector3Shifted(), caster.Map);
-                }
-                else if (dn.StartsWith("TM_Purify", StringComparison.Ordinal)
-                    && SpellMastery.ActiveChoiceIdFor(caster, "rwom.tm_purify") == "anima_sanctuary")
-                {
-                    flow.InjectAetherAt(cell, 0.70f, TMAetherImpurityRegistry.SlotAnimaGrace, 0.80f);
-                }
-                else if (dn.StartsWith("TM_DeathBolt", StringComparison.Ordinal)
-                    && SpellMastery.ActiveChoiceIdFor(caster, "rwom.tm_deathbolt") == "miasma_siphon")
-                {
-                    if (casterSample.Impurity0 >= 0.06f)
-                    {
-                        float refund = def.manaCost * 0.15f;
-                        caster.GetCompAbilityUserMagic()?.Mana?.GainNeed(refund);
-                    }
-                    flow.InjectAetherAt(cell, 0.35f, TMAetherImpurityRegistry.SlotNecrotic, 0.45f);
-                }
+                case "wild_ignition": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.65f; burstStrength = 0.72f; break;
+                case "anima_sanctuary": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.70f; burstStrength = 0.80f; break;
+                case "miasma_siphon": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.35f; burstStrength = 0.45f; if (casterSample.Impurity0 >= 0.06f) manaRefundPct = 0.15f; break;
+                case "anima_surge": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "void_frost": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.60f; burstStrength = 0.68f; break;
+                case "storm_catalyst": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.60f; burstStrength = 0.72f; break;
+                case "leyline_barrage": if (casterSample.Density >= 0.80f) manaRefundPct = 0.15f; break;
+                case "seismic_rift": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.75f; burstStrength = 0.75f; break;
+                case "aether_capacitor": consumeAtCaster = 0.25f; manaRefundPct = 0.10f; break;
+                case "necrotic_boil": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.65f; burstStrength = 0.72f; break;
+                case "rift_anchor": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.62f; break;
+                case "verdant_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.65f; burstStrength = 0.72f; break;
+                case "wild_conduit": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.60f; burstStrength = 0.70f; break;
+                case "solar_sanctuary": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.65f; burstStrength = 0.75f; break;
+                case "void_dilation": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.65f; break;
+                case "abyss_resonance": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.60f; burstStrength = 0.70f; break;
+                case "void_beckon": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.65f; break;
+                case "prismatic_flux": burstSlot = (castStamp.LastCastTick / 60) % 4; burstAmount = 0.70f; burstStrength = 0.78f; break;
+                case "rune_conduit": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "anima_tempest": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.80f; burstStrength = 0.75f; break;
+                case "anima_chorus": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.60f; burstStrength = 0.70f; burstAtCaster = true; break;
+                case "void_transmute": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "eclipse_veil": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.65f; burstAtCaster = true; break;
+                case "void_splitter": consumeAtCaster = 0.45f; break;
+                case "gale_ribbon": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.45f; burstStrength = 0.58f; burstAtCaster = true; break;
+                case "leyline_round": consumeAtCaster = 0.20f; break;
+                case "gale_arrows": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.45f; burstStrength = 0.60f; break;
+                case "chi_resonance": if (casterSample.Density >= 0.70f) staminaRefund = 0.04f; break;
+                case "void_surge": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.45f; burstStrength = 0.60f; break;
+                case "grave_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.50f; burstStrength = 0.65f; break;
+                case "anima_poultice": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.68f; break;
+                case "void_fang": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.40f; burstStrength = 0.60f; break;
+                case "ley_beacon": if (casterSample.Density >= 0.70f) staminaRefund = 0.03f; break;
+                case "plasma_jacket": consumeAtCaster = 0.18f; break;
+                case "phase_echo": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.40f; burstStrength = 0.55f; burstAtCaster = true; break;
+                case "ley_meditation": if (casterSample.Density >= 0.60f) staminaRefund = 0.05f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.35f; burstStrength = 0.50f; burstAtCaster = true; break;
             }
-            else
+
+            IntVec3 effectCell = burstAtCaster ? caster.Position : cell;
+            if (burstSlot >= 0 && burstAmount > 0f)
+                flow.InjectAetherAt(effectCell, burstAmount, burstSlot, burstStrength);
+            if (consumeAtCaster > 0f)
+                flow.TryConsumeAetherAt(caster.Position, consumeAtCaster);
+            if (manaRefundPct > 0f)
+                caster.GetCompAbilityUserMagic()?.Mana?.GainNeed(def.manaCost * manaRefundPct);
+            if (staminaRefund > 0f)
+                caster.GetCompAbilityUserMight()?.Stamina?.GainNeed(staminaRefund);
+
+            if (AetherTacticalCombatUtility.CanEmitLiveMapVisuals(caster.Map))
             {
-                if (dn.StartsWith("TM_Whirlwind", StringComparison.Ordinal)
-                    && SpellMastery.ActiveChoiceIdFor(caster, "rwom.tm_whirlwind") == "void_splitter")
-                {
-                    flow.TryConsumeAetherAt(caster.Position, 0.45f);
-                    if (AetherTacticalCombatUtility.CanEmitLiveMapVisuals(caster.Map))
-                        FleckMaker.ThrowMicroSparks(caster.DrawPos, caster.Map);
-                }
-                else if (dn.StartsWith("TM_BladeSpin", StringComparison.Ordinal)
-                    && SpellMastery.ActiveChoiceIdFor(caster, "rwom.tm_bladespin") == "gale_ribbon")
-                {
-                    flow.InjectAetherAt(caster.Position, 0.40f, TMAetherImpurityRegistry.SlotWildSurge, 0.55f);
-                }
+                Color fxColor = burstSlot >= 0 ? AetherAffinityCounters.ResolveSlotColor(burstSlot) : new Color(0.45f, 0.90f, 1.00f);
+                Vector3 fxPos = effectCell.ToVector3Shifted();
+                FleckMaker.ThrowMicroSparks(fxPos, caster.Map);
+                MoteMaker.ThrowText(fxPos + new Vector3(0f, 0f, 0.45f), caster.Map, ShortMasteryLabel(active.Id) + "!", fxColor, 1.7f);
             }
+        }
+
+        public static string ShortMasteryLabel(string choiceId)
+        {
+            if (string.IsNullOrEmpty(choiceId)) return string.Empty;
+            string full = Tr("TM_Mastery_" + choiceId, choiceId.Replace('_', ' '));
+            int paren = full.IndexOf(" (", StringComparison.Ordinal);
+            return paren > 0 ? full.Substring(0, paren).Trim() : full;
         }
 
         // ==================== 4. TOOLTIP / INSPECT HELPER ====================

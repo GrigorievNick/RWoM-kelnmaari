@@ -32,4 +32,65 @@
   <TM_Mastery_heavy_slug>Bala pesada (+30% daño)</TM_Mastery_heavy_slug>
   <TM_Mastery_rapid_bolt>Cerrojo rápido (-25% recarga, -15% aguante)</TM_Mastery_rapid_bolt>
   <TM_Mastery_leyline_round>Disparo de línea ley (-10% aguante, +30% daño en Éter denso o Salvaje)</TM_Mastery_leyline_round>
+  <TM_GrimoirePanel_AetherMastery>Éter y Maestría</TM_GrimoirePanel_AetherMastery>
+  <TM_GrimoireAetherStatus>Éter local: {0}% ({1})</TM_GrimoireAetherStatus>
+  <TM_GrimoireOverchannelBtn>Sobrecarga: {0}</TM_GrimoireOverchannelBtn>
+  <TM_GrimoireMasteryLocked>Las ramas de maestría (1 de 3) se desbloquean en Maestro / Ascendido.</TM_GrimoireMasteryLocked>
+  <TM_MasteryRitualNeedCircle>Requiere un Círculo Mágico libre con {0} Magicita Bruta en un radio de 5 casillas.</TM_MasteryRitualNeedCircle>
+  <TM_Mastery_anima_surge>Oleada de Ánima (+15% curación, -10% enfriamiento, pulso de Ánima)</TM_Mastery_anima_surge>
+  <TM_Mastery_void_frost>Escarcha del Vacío (-15% maná, pulso de Bruma del Vacío)</TM_Mastery_void_frost>
+  <TM_Mastery_storm_catalyst>Catalizador de Tormenta (+15% daño, pulso Salvaje)</TM_Mastery_storm_catalyst>
+  <TM_Mastery_leyline_barrage>Descarga Ley (-15% enfriamiento, devuelve 15% maná en Éter denso)</TM_Mastery_leyline_barrage>
+  <TM_Mastery_seismic_rift>Grieta Sísmica (+15% daño, pulso Salvaje)</TM_Mastery_seismic_rift>
+  <TM_Mastery_aether_capacitor>Condensador de Éter (-20% maná, -15% enfriamiento, absorbe Éter)</TM_Mastery_aether_capacitor>
+  <TM_Mastery_necrotic_boil>Hervor Necrótico (+15% daño, pulso de Miasma)</TM_Mastery_necrotic_boil>
+  <TM_Mastery_rift_anchor>Ancla de Grieta (-15% maná, pulso de Bruma del Vacío)</TM_Mastery_rift_anchor>
+  <TM_Mastery_verdant_ley>Ley Verde (-15% enfriamiento, pulso de Ánima)</TM_Mastery_verdant_ley>
+  <TM_Mastery_wild_conduit>Conducto Salvaje (-15% enfriamiento, pulso Salvaje)</TM_Mastery_wild_conduit>
+  <TM_Mastery_solar_sanctuary>Santuario Solar (+15% daño, pulso de Ánima)</TM_Mastery_solar_sanctuary>
+  <TM_Mastery_void_dilation>Dilatación del Vacío (-18% enfriamiento, pulso del Vacío)</TM_Mastery_void_dilation>
+  <TM_Mastery_abyss_resonance>Resonancia Abisal (+15% daño, pulso del Vacío)</TM_Mastery_abyss_resonance>
+  <TM_Mastery_void_beckon>Llamada del Vacío (-18% maná, pulso del Vacío)</TM_Mastery_void_beckon>
+  <TM_Mastery_prismatic_flux>Flujo Prismático (-15% enfriamiento, pulso variable)</TM_Mastery_prismatic_flux>
+  <TM_Mastery_rune_conduit>Conducto Rúnico (-15% maná, pulso de Ánima)</TM_Mastery_rune_conduit>
+  <TM_Mastery_anima_tempest>Tempestad de Ánima (-15% enfriamiento, pulso amplio)</TM_Mastery_anima_tempest>
+  <TM_Mastery_resonant_anthem>Himno Resonante (-22% enfriamiento)</TM_Mastery_resonant_anthem>
+  <TM_Mastery_gentle_ballad>Balada Suave (-25% maná)</TM_Mastery_gentle_ballad>
+  <TM_Mastery_anima_chorus>Coro de Ánima (-15% enfriamiento, pulso de Ánima)</TM_Mastery_anima_chorus>
+  <TM_Mastery_wild_hex>Maleficio Salvaje (+25% daño)</TM_Mastery_wild_hex>
+  <TM_Mastery_deft_shift>Cambio Ágil (-15% maná, -22% enfriamiento)</TM_Mastery_deft_shift>
+  <TM_Mastery_void_transmute>Transmutación del Vacío (-15% maná, pulso del Vacío)</TM_Mastery_void_transmute>
+  <TM_Mastery_ambush_blade>Hoja de Emboscada (+25% daño)</TM_Mastery_ambush_blade>
+  <TM_Mastery_ghost_step>Paso Fantasma (-25% enfriamiento, -15% maná)</TM_Mastery_ghost_step>
+  <TM_Mastery_eclipse_veil>Velo del Eclipse (-15% maná, pulso del Vacío)</TM_Mastery_eclipse_veil>
+  <TM_Mastery_barbed_volley>Andanada Dentada (+25% daño)</TM_Mastery_barbed_volley>
+  <TM_Mastery_swift_draw>Tiro Rápido (-22% enfriamiento, -15% resistencia)</TM_Mastery_swift_draw>
+  <TM_Mastery_gale_arrows>Flechas de Vendaval (-10% resistencia, pulso Salvaje)</TM_Mastery_gale_arrows>
+  <TM_Mastery_iron_palm>Palma de Hierro (+25% daño)</TM_Mastery_iron_palm>
+  <TM_Mastery_flowing_stance>Postura Fluida (-22% enfriamiento, -15% resistencia)</TM_Mastery_flowing_stance>
+  <TM_Mastery_chi_resonance>Resonancia Chi (-12% resistencia, +20% en Éter denso)</TM_Mastery_chi_resonance>
+  <TM_Mastery_mind_shatter>Quiebre Mental (+25% daño)</TM_Mastery_mind_shatter>
+  <TM_Mastery_lucid_pulse>Pulso Lúcido (-22% enfriamiento, -15% resistencia)</TM_Mastery_lucid_pulse>
+  <TM_Mastery_void_surge>Oleada del Vacío (-10% resistencia, pulso y +24%)</TM_Mastery_void_surge>
+  <TM_Mastery_dread_impact>Impacto de Pavor (+25% daño)</TM_Mastery_dread_impact>
+  <TM_Mastery_relentless_march>Marcha Implacable (-22% enfriamiento, -15% resistencia)</TM_Mastery_relentless_march>
+  <TM_Mastery_grave_miasma>Miasma Sepulcral (-10% resistencia, pulso de Miasma)</TM_Mastery_grave_miasma>
+  <TM_Mastery_potent_salve>Ungüento Potente (+25% potencia)</TM_Mastery_potent_salve>
+  <TM_Mastery_brisk_triage>Triaje Ágil (-25% enfriamiento, -20% resistencia)</TM_Mastery_brisk_triage>
+  <TM_Mastery_anima_poultice>Cataplasma de Ánima (-15% resistencia, pulso de Ánima)</TM_Mastery_anima_poultice>
+  <TM_Mastery_lethal_backstab>Puñalada Letal (+30% daño)</TM_Mastery_lethal_backstab>
+  <TM_Mastery_silent_step>Paso Silencioso (-25% enfriamiento, -15% resistencia)</TM_Mastery_silent_step>
+  <TM_Mastery_void_fang>Colmillo del Vacío (-12% resistencia, pulso y +25%)</TM_Mastery_void_fang>
+  <TM_Mastery_iron_watch>Vigilia de Hierro (+20% eficacia)</TM_Mastery_iron_watch>
+  <TM_Mastery_crisp_orders>Órdenes Firmes (-25% enfriamiento, -20% resistencia)</TM_Mastery_crisp_orders>
+  <TM_Mastery_ley_beacon>Faro Ley (-15% resistencia, recupera en Éter denso)</TM_Mastery_ley_beacon>
+  <TM_Mastery_heavy_burst>Ráfaga Pesada (+25% daño)</TM_Mastery_heavy_burst>
+  <TM_Mastery_tactical_reload>Recarga Táctica (-22% enfriamiento, -15% resistencia)</TM_Mastery_tactical_reload>
+  <TM_Mastery_plasma_jacket>Camisa de Plasma (-10% resistencia, drena Éter +22%)</TM_Mastery_plasma_jacket>
+  <TM_Mastery_mirror_edge>Filo Espejo (+25% daño)</TM_Mastery_mirror_edge>
+  <TM_Mastery_quick_feint>Finta Rápida (-25% enfriamiento, -15% resistencia)</TM_Mastery_quick_feint>
+  <TM_Mastery_phase_echo>Eco de Fase (-12% resistencia, eco del Vacío y +20%)</TM_Mastery_phase_echo>
+  <TM_Mastery_focused_mind>Mente Enfocada (+20% eficacia)</TM_Mastery_focused_mind>
+  <TM_Mastery_agile_breath>Respiración Ágil (-25% enfriamiento, -20% resistencia)</TM_Mastery_agile_breath>
+  <TM_Mastery_ley_meditation>Meditación Ley (-15% resistencia, pulso de Ánima y retorno)</TM_Mastery_ley_meditation>
 </LanguageData>

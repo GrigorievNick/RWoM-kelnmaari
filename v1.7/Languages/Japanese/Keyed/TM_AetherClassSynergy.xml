@@ -32,4 +32,65 @@
   <TM_Mastery_heavy_slug>ヘビースラッグ（ダメージ+30%）</TM_Mastery_heavy_slug>
   <TM_Mastery_rapid_bolt>高速ボルト（CD-25%、スタミナ-15%）</TM_Mastery_rapid_bolt>
   <TM_Mastery_leyline_round>レイライン弾（スタミナ-10%、高密度/ワイルドでダメージ+30%）</TM_Mastery_leyline_round>
+  <TM_GrimoirePanel_AetherMastery>エーテルと熟練</TM_GrimoirePanel_AetherMastery>
+  <TM_GrimoireAetherStatus>周囲エーテル：{0}%（{1}）</TM_GrimoireAetherStatus>
+  <TM_GrimoireOverchannelBtn>過負荷：{0}</TM_GrimoireOverchannelBtn>
+  <TM_GrimoireMasteryLocked>熟練分岐（3択）は達人／昇華段階で解放されます。</TM_GrimoireMasteryLocked>
+  <TM_MasteryRitualNeedCircle>待機中の魔法陣と周囲5マス以内の未加工マジサイト {0} 個が必要です。</TM_MasteryRitualNeedCircle>
+  <TM_Mastery_anima_surge>アニマサージ（回復+15%、CD-10%、アニマ恩寵放出）</TM_Mastery_anima_surge>
+  <TM_Mastery_void_frost>ヴォイドフロスト（マナ-15%、虚空霞放出）</TM_Mastery_void_frost>
+  <TM_Mastery_storm_catalyst>ストームカタリスト（威力+15%、ワイルドサージ放出）</TM_Mastery_storm_catalyst>
+  <TM_Mastery_leyline_barrage>レイライン弾幕（CD-15%、高密度エーテルでマナ15%還元）</TM_Mastery_leyline_barrage>
+  <TM_Mastery_seismic_rift>サイズミックリフト（威力+15%、ワイルドサージ放出）</TM_Mastery_seismic_rift>
+  <TM_Mastery_aether_capacitor>エーテルキャパシタ（マナ-20%、CD-15%、周囲エーテル吸収）</TM_Mastery_aether_capacitor>
+  <TM_Mastery_necrotic_boil>ネクロボイル（威力+15%、ネクロ瘴気放出）</TM_Mastery_necrotic_boil>
+  <TM_Mastery_rift_anchor>リフトアンカー（マナ-15%、虚空霞放出）</TM_Mastery_rift_anchor>
+  <TM_Mastery_verdant_ley>ヴァーダントレイ（CD-15%、アニマ恩寵放出）</TM_Mastery_verdant_ley>
+  <TM_Mastery_wild_conduit>ワイルドコンデュイット（CD-15%、ワイルドサージ放出）</TM_Mastery_wild_conduit>
+  <TM_Mastery_solar_sanctuary>ソーラーサンクチュアリ（威力+15%、アニマ恩寵放出）</TM_Mastery_solar_sanctuary>
+  <TM_Mastery_void_dilation>ヴォイドダイレーション（CD-18%、虚空霞放出）</TM_Mastery_void_dilation>
+  <TM_Mastery_abyss_resonance>アビスレゾナンス（威力+15%、虚空霞放出）</TM_Mastery_abyss_resonance>
+  <TM_Mastery_void_beckon>ヴォイドベコン（マナ-18%、虚空霞放出）</TM_Mastery_void_beckon>
+  <TM_Mastery_prismatic_flux>プリズミックフラックス（CD-15%、変動エーテル放出）</TM_Mastery_prismatic_flux>
+  <TM_Mastery_rune_conduit>ルーンコンデュイット（マナ-15%、アニマ恩寵放出）</TM_Mastery_rune_conduit>
+  <TM_Mastery_anima_tempest>アニマテンペスト（CD-15%、広範囲アニマ恩寵）</TM_Mastery_anima_tempest>
+  <TM_Mastery_resonant_anthem>レゾナントアンセム（CD-22%）</TM_Mastery_resonant_anthem>
+  <TM_Mastery_gentle_ballad>ジェントルバラード（マナ-25%）</TM_Mastery_gentle_ballad>
+  <TM_Mastery_anima_chorus>アニマコーラス（CD-15%、アニマ恩寵放出）</TM_Mastery_anima_chorus>
+  <TM_Mastery_wild_hex>ワイルドヘクス（威力+25%）</TM_Mastery_wild_hex>
+  <TM_Mastery_deft_shift>デフトシフト（マナ-15%、CD-22%）</TM_Mastery_deft_shift>
+  <TM_Mastery_void_transmute>ヴォイドトランスミュート（マナ-15%、虚空霞放出）</TM_Mastery_void_transmute>
+  <TM_Mastery_ambush_blade>アンブッシュブレード（威力+25%）</TM_Mastery_ambush_blade>
+  <TM_Mastery_ghost_step>ゴーストステップ（CD-25%、マナ-15%）</TM_Mastery_ghost_step>
+  <TM_Mastery_eclipse_veil>エクリプスヴェール（マナ-15%、虚空霞放出）</TM_Mastery_eclipse_veil>
+  <TM_Mastery_barbed_volley>バーブドボレー（威力+25%）</TM_Mastery_barbed_volley>
+  <TM_Mastery_swift_draw>スウィフトドロー（CD-22%、スタミナ-15%）</TM_Mastery_swift_draw>
+  <TM_Mastery_gale_arrows>ゲイルアロー（スタミナ-10%、ワイルドサージ放出）</TM_Mastery_gale_arrows>
+  <TM_Mastery_iron_palm>アイアンパーム（威力+25%）</TM_Mastery_iron_palm>
+  <TM_Mastery_flowing_stance>フロースタンス（CD-22%、スタミナ-15%）</TM_Mastery_flowing_stance>
+  <TM_Mastery_chi_resonance>気共鳴（スタミナ-12%、高密度エーテルで威力+20%＆還元）</TM_Mastery_chi_resonance>
+  <TM_Mastery_mind_shatter>マインドシャッター（威力+25%）</TM_Mastery_mind_shatter>
+  <TM_Mastery_lucid_pulse>ルーシッドパルス（CD-22%、スタミナ-15%）</TM_Mastery_lucid_pulse>
+  <TM_Mastery_void_surge>ヴォイドサージ（スタミナ-10%、虚空霞放出＆+24%）</TM_Mastery_void_surge>
+  <TM_Mastery_dread_impact>ドレッドインパクト（威力+25%）</TM_Mastery_dread_impact>
+  <TM_Mastery_relentless_march>レレントレスマーチ（CD-22%、スタミナ-15%）</TM_Mastery_relentless_march>
+  <TM_Mastery_grave_miasma>グレイヴミアズマ（スタミナ-10%、ネクロ瘴気放出）</TM_Mastery_grave_miasma>
+  <TM_Mastery_potent_salve>ポテントサルヴ（効果+25%）</TM_Mastery_potent_salve>
+  <TM_Mastery_brisk_triage>ブリスクトリアージ（CD-25%、スタミナ-20%）</TM_Mastery_brisk_triage>
+  <TM_Mastery_anima_poultice>アニマ湿布（スタミナ-15%、アニマ恩寵放出）</TM_Mastery_anima_poultice>
+  <TM_Mastery_lethal_backstab>リーサルバックスタブ（威力+30%）</TM_Mastery_lethal_backstab>
+  <TM_Mastery_silent_step>サイレントステップ（CD-25%、スタミナ-15%）</TM_Mastery_silent_step>
+  <TM_Mastery_void_fang>ヴォイドファング（スタミナ-12%、虚空霞放出＆+25%）</TM_Mastery_void_fang>
+  <TM_Mastery_iron_watch>アイアンウォッチ（効果+20%）</TM_Mastery_iron_watch>
+  <TM_Mastery_crisp_orders>クリスプオーダー（CD-25%、スタミナ-20%）</TM_Mastery_crisp_orders>
+  <TM_Mastery_ley_beacon>レイビーコン（スタミナ-15%、高密度エーテルで還元）</TM_Mastery_ley_beacon>
+  <TM_Mastery_heavy_burst>ヘビーバースト（威力+25%）</TM_Mastery_heavy_burst>
+  <TM_Mastery_tactical_reload>タクティカルリロード（CD-22%、スタミナ-15%）</TM_Mastery_tactical_reload>
+  <TM_Mastery_plasma_jacket>プラズマジャケット（スタミナ-10%、エーテル消費で+22%）</TM_Mastery_plasma_jacket>
+  <TM_Mastery_mirror_edge>ミラーエッジ（威力+25%）</TM_Mastery_mirror_edge>
+  <TM_Mastery_quick_feint>クイックフェイント（CD-25%、スタミナ-15%）</TM_Mastery_quick_feint>
+  <TM_Mastery_phase_echo>フェイズエコー（スタミナ-12%、虚空霞エコー＆+20%）</TM_Mastery_phase_echo>
+  <TM_Mastery_focused_mind>フォーカスドマインド（効果+20%）</TM_Mastery_focused_mind>
+  <TM_Mastery_agile_breath>アジャイルブレス（CD-25%、スタミナ-20%）</TM_Mastery_agile_breath>
+  <TM_Mastery_ley_meditation>レイ瞑想（スタミナ-15%、アニマ恩寵＆スタミナ還元）</TM_Mastery_ley_meditation>
 </LanguageData>

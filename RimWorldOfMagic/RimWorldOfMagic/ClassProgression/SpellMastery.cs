@@ -147,7 +147,80 @@ namespace TorannMagic.ClassProgression
 
             new(50, "heavy_slug", "rwom.tm_headshot", null, "rwom.sniper", "TM_Headshot", damageFactor: 1.30f, domain: DisciplineDomain.Might),
             new(51, "rapid_bolt", "rwom.tm_headshot", null, "rwom.sniper", "TM_Headshot", cooldownFactor: 0.75f, staminaCostFactor: 0.85f, domain: DisciplineDomain.Might),
-            new(52, "leyline_round", "rwom.tm_headshot", null, "rwom.sniper", "TM_Headshot", staminaCostFactor: 0.90f, domain: DisciplineDomain.Might, isAetherBranch: true)
+            new(52, "leyline_round", "rwom.tm_headshot", null, "rwom.sniper", "TM_Headshot", staminaCostFactor: 0.90f, domain: DisciplineDomain.Might, isAetherBranch: true),
+
+            // Stage 2 completion — Aether 3rd branches for all remaining Magic classes & TM_Heal (53..69)
+            new(53, "anima_surge", "rwom.tm_heal", "SpellOf_Heal", null, "TM_Heal", damageFactor: 1.15f, cooldownFactor: 0.90f, isAetherBranch: true),
+            new(54, "void_frost", "rwom.tm_blizzard", null, "rwom.ice", "TM_Blizzard", manaCostFactor: 0.85f, isAetherBranch: true),
+            new(55, "storm_catalyst", "rwom.tm_lightningbolt", null, "rwom.lightning", "TM_LightningBolt", damageFactor: 1.15f, isAetherBranch: true),
+            new(56, "leyline_barrage", "rwom.tm_magicmissile", null, "rwom.arcanist", "TM_MagicMissile", cooldownFactor: 0.85f, isAetherBranch: true),
+            new(57, "seismic_rift", "rwom.tm_meteor", null, "rwom.geomancer", "TM_Meteor", damageFactor: 1.15f, isAetherBranch: true),
+            new(58, "aether_capacitor", "rwom.tm_technoturret", null, "rwom.technomancer", "TM_TechnoTurret", manaCostFactor: 0.80f, cooldownFactor: 0.85f, isAetherBranch: true),
+            new(59, "necrotic_boil", "rwom.tm_igniteblood", null, "rwom.bloodmage", "TM_IgniteBlood", damageFactor: 1.15f, isAetherBranch: true),
+            new(60, "rift_anchor", "rwom.tm_summonelemental", null, "rwom.summoner", "TM_SummonElemental", manaCostFactor: 0.85f, isAetherBranch: true),
+            new(61, "verdant_ley", "rwom.tm_briarpatch", null, "rwom.druid", "TM_BriarPatch", cooldownFactor: 0.85f, isAetherBranch: true),
+            new(62, "wild_conduit", "rwom.tm_chainlightning", null, "rwom.shaman", "TM_ChainLightning", cooldownFactor: 0.85f, isAetherBranch: true),
+            new(63, "solar_sanctuary", "rwom.tm_sunfire", null, "rwom.brightmage", "TM_Sunfire", damageFactor: 1.15f, isAetherBranch: true),
+            new(64, "void_dilation", "rwom.tm_acceleratetime", null, "rwom.chronomancer", "TM_AccelerateTime", cooldownFactor: 0.82f, isAetherBranch: true),
+            new(65, "abyss_resonance", "rwom.tm_shadowbolt", null, "rwom.warlock", "TM_ShadowBolt", damageFactor: 1.15f, isAetherBranch: true),
+            new(66, "void_beckon", "rwom.tm_attraction", null, "rwom.succubus", "TM_Attraction", manaCostFactor: 0.82f, isAetherBranch: true),
+            new(67, "prismatic_flux", "rwom.tm_eyeofthestorm", null, "rwom.chaos", "TM_EyeOfTheStorm", cooldownFactor: 0.85f, isAetherBranch: true),
+            new(68, "rune_conduit", "rwom.tm_livingwall", null, "rwom.golemancer", "TM_LivingWall", manaCostFactor: 0.85f, isAetherBranch: true),
+            new(69, "anima_tempest", "rwom.tm_weatherfertilerain", null, WeatherMageProgression.Id, "TM_WeatherFertileRain", cooldownFactor: 0.85f, isAetherBranch: true),
+
+            // Remaining 3 Magic classes — 3 branches each (70..78)
+            new(70, "resonant_anthem", "rwom.tm_inspire", null, "rwom.bard", "TM_Inspire", cooldownFactor: 0.78f),
+            new(71, "gentle_ballad", "rwom.tm_inspire", null, "rwom.bard", "TM_Inspire", manaCostFactor: 0.75f),
+            new(72, "anima_chorus", "rwom.tm_inspire", null, "rwom.bard", "TM_Inspire", cooldownFactor: 0.85f, isAetherBranch: true),
+
+            new(73, "wild_hex", "rwom.tm_polymorph", null, "rwom.enchanter", "TM_Polymorph", damageFactor: 1.25f),
+            new(74, "deft_shift", "rwom.tm_polymorph", null, "rwom.enchanter", "TM_Polymorph", manaCostFactor: 0.85f, cooldownFactor: 0.78f),
+            new(75, "void_transmute", "rwom.tm_polymorph", null, "rwom.enchanter", "TM_Polymorph", manaCostFactor: 0.85f, isAetherBranch: true),
+
+            new(76, "ambush_blade", "rwom.tm_shadowwalk", null, "rwom.shadow", "TM_ShadowWalk", damageFactor: 1.25f),
+            new(77, "ghost_step", "rwom.tm_shadowwalk", null, "rwom.shadow", "TM_ShadowWalk", manaCostFactor: 0.85f, cooldownFactor: 0.75f),
+            new(78, "eclipse_veil", "rwom.tm_shadowwalk", null, "rwom.shadow", "TM_ShadowWalk", manaCostFactor: 0.85f, isAetherBranch: true),
+
+            // All remaining 10 Might classes — 3 branches each (79..108)
+            new(79, "barbed_volley", "rwom.tm_arrowstorm", null, "rwom.ranger", "TM_ArrowStorm", damageFactor: 1.25f, domain: DisciplineDomain.Might),
+            new(80, "swift_draw", "rwom.tm_arrowstorm", null, "rwom.ranger", "TM_ArrowStorm", cooldownFactor: 0.78f, staminaCostFactor: 0.85f, domain: DisciplineDomain.Might),
+            new(81, "gale_arrows", "rwom.tm_arrowstorm", null, "rwom.ranger", "TM_ArrowStorm", staminaCostFactor: 0.90f, domain: DisciplineDomain.Might, isAetherBranch: true),
+
+            new(82, "iron_palm", "rwom.tm_dragonstrike", null, "rwom.monk", "TM_DragonStrike", damageFactor: 1.25f, domain: DisciplineDomain.Might),
+            new(83, "flowing_stance", "rwom.tm_dragonstrike", null, "rwom.monk", "TM_DragonStrike", cooldownFactor: 0.78f, staminaCostFactor: 0.85f, domain: DisciplineDomain.Might),
+            new(84, "chi_resonance", "rwom.tm_dragonstrike", null, "rwom.monk", "TM_DragonStrike", staminaCostFactor: 0.88f, domain: DisciplineDomain.Might, isAetherBranch: true),
+
+            new(85, "mind_shatter", "rwom.tm_psionicblast", null, "rwom.psionic", "TM_PsionicBlast", damageFactor: 1.25f, domain: DisciplineDomain.Might),
+            new(86, "lucid_pulse", "rwom.tm_psionicblast", null, "rwom.psionic", "TM_PsionicBlast", cooldownFactor: 0.78f, staminaCostFactor: 0.85f, domain: DisciplineDomain.Might),
+            new(87, "void_surge", "rwom.tm_psionicblast", null, "rwom.psionic", "TM_PsionicBlast", staminaCostFactor: 0.90f, domain: DisciplineDomain.Might, isAetherBranch: true),
+
+            new(88, "dread_impact", "rwom.tm_waveoffear", null, "rwom.deathknight", "TM_WaveOfFear", damageFactor: 1.25f, domain: DisciplineDomain.Might),
+            new(89, "relentless_march", "rwom.tm_waveoffear", null, "rwom.deathknight", "TM_WaveOfFear", cooldownFactor: 0.78f, staminaCostFactor: 0.85f, domain: DisciplineDomain.Might),
+            new(90, "grave_miasma", "rwom.tm_waveoffear", null, "rwom.deathknight", "TM_WaveOfFear", staminaCostFactor: 0.90f, domain: DisciplineDomain.Might, isAetherBranch: true),
+
+            new(91, "potent_salve", "rwom.tm_soothingbalm", null, "rwom.apothecary", "TM_SoothingBalm", damageFactor: 1.25f, domain: DisciplineDomain.Might),
+            new(92, "brisk_triage", "rwom.tm_soothingbalm", null, "rwom.apothecary", "TM_SoothingBalm", cooldownFactor: 0.75f, staminaCostFactor: 0.80f, domain: DisciplineDomain.Might),
+            new(93, "anima_poultice", "rwom.tm_soothingbalm", null, "rwom.apothecary", "TM_SoothingBalm", staminaCostFactor: 0.85f, domain: DisciplineDomain.Might, isAetherBranch: true),
+
+            new(94, "lethal_backstab", "rwom.tm_shadowstrike", null, "rwom.shadowwalker", "TM_ShadowStrike", damageFactor: 1.30f, domain: DisciplineDomain.Might),
+            new(95, "silent_step", "rwom.tm_shadowstrike", null, "rwom.shadowwalker", "TM_ShadowStrike", cooldownFactor: 0.75f, staminaCostFactor: 0.85f, domain: DisciplineDomain.Might),
+            new(96, "void_fang", "rwom.tm_shadowstrike", null, "rwom.shadowwalker", "TM_ShadowStrike", staminaCostFactor: 0.88f, domain: DisciplineDomain.Might, isAetherBranch: true),
+
+            new(97, "iron_watch", "rwom.tm_stayalert", null, "rwom.commander", "TM_StayAlert", damageFactor: 1.20f, domain: DisciplineDomain.Might),
+            new(98, "crisp_orders", "rwom.tm_stayalert", null, "rwom.commander", "TM_StayAlert", cooldownFactor: 0.75f, staminaCostFactor: 0.80f, domain: DisciplineDomain.Might),
+            new(99, "ley_beacon", "rwom.tm_stayalert", null, "rwom.commander", "TM_StayAlert", staminaCostFactor: 0.85f, domain: DisciplineDomain.Might, isAetherBranch: true),
+
+            new(100, "heavy_burst", "rwom.tm_suppressingfire", null, "rwom.supersoldier", "TM_SuppressingFire", damageFactor: 1.25f, domain: DisciplineDomain.Might),
+            new(101, "tactical_reload", "rwom.tm_suppressingfire", null, "rwom.supersoldier", "TM_SuppressingFire", cooldownFactor: 0.78f, staminaCostFactor: 0.85f, domain: DisciplineDomain.Might),
+            new(102, "plasma_jacket", "rwom.tm_suppressingfire", null, "rwom.supersoldier", "TM_SuppressingFire", staminaCostFactor: 0.90f, domain: DisciplineDomain.Might, isAetherBranch: true),
+
+            new(103, "mirror_edge", "rwom.tm_reversal", null, "rwom.faceless", "TM_Reversal", damageFactor: 1.25f, domain: DisciplineDomain.Might),
+            new(104, "quick_feint", "rwom.tm_reversal", null, "rwom.faceless", "TM_Reversal", cooldownFactor: 0.75f, staminaCostFactor: 0.85f, domain: DisciplineDomain.Might),
+            new(105, "phase_echo", "rwom.tm_reversal", null, "rwom.faceless", "TM_Reversal", staminaCostFactor: 0.88f, domain: DisciplineDomain.Might, isAetherBranch: true),
+
+            new(106, "focused_mind", "rwom.tm_meditate", null, "rwom.wanderer", "TM_Meditate", damageFactor: 1.20f, domain: DisciplineDomain.Might),
+            new(107, "agile_breath", "rwom.tm_meditate", null, "rwom.wanderer", "TM_Meditate", cooldownFactor: 0.75f, staminaCostFactor: 0.80f, domain: DisciplineDomain.Might),
+            new(108, "ley_meditation", "rwom.tm_meditate", null, "rwom.wanderer", "TM_Meditate", staminaCostFactor: 0.85f, domain: DisciplineDomain.Might, isAetherBranch: true)
         };
 
         private static List<MagicPower> ClassPowerList(MagicData data, string classId)
@@ -175,6 +248,9 @@ namespace TorannMagic.ClassProgression
                 case "rwom.priest": return data.MagicPowersPR;
                 case "rwom.paladin": return data.MagicPowersP;
                 case "rwom.weather": return data.MagicPowersWeather;
+                case "rwom.bard": return data.MagicPowersB;
+                case "rwom.enchanter": return data.MagicPowersE;
+                case "rwom.shadow": return data.MagicPowersShadow;
                 default: return null;
             }
         }

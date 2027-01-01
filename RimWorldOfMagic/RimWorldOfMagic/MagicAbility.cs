@@ -538,6 +538,11 @@ namespace TorannMagic
                 {
                     stringBuilder.AppendLine(text3);
                 }
+                string aetherLine = AetherFlow.AetherClassSynergy.BuildTooltipLine(base.Pawn, magicAbilityDef, isMight: false);
+                if (!string.IsNullOrEmpty(aetherLine))
+                {
+                    stringBuilder.AppendLine(aetherLine);
+                }
                 result = stringBuilder.ToString();
             }
             return result;
@@ -797,9 +802,6 @@ namespace TorannMagic
             StringBuilder stringBuilder = new StringBuilder();
             stringBuilder.AppendLine(magicDef.GetDescription());
             stringBuilder.AppendLine(PostAbilityVerbCompDesc(Verb.UseAbilityProps));
-            string aetherLine = AetherFlow.AetherClassSynergy.BuildTooltipLine(base.Pawn, this.magicDef, isMight: false);
-            if (!string.IsNullOrEmpty(aetherLine))
-                stringBuilder.AppendLine(aetherLine);
             command_PawnAbility.defaultDesc = stringBuilder.ToString();
             stringBuilder = null;
             command_PawnAbility.targetingParams = magicDef.MainVerb.targetParams;

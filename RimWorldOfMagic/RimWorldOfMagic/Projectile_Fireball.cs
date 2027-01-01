@@ -26,7 +26,7 @@ namespace TorannMagic
         }
 
         internal float PrimaryRadius(float radius) => mastery == "reach" ? radius * 1.25f : radius;
-        internal float PrimaryDamage(float damage) => damage * (mastery == "focus" ? 1.25f : 1f) * (1 + infinitePower);
+        internal float PrimaryDamage(float damage) => damage * (mastery == "focus" ? 1.25f : mastery == "wild_ignition" ? 1.15f : 1f) * (1 + infinitePower);
 
         public override void ExposeData()
         {

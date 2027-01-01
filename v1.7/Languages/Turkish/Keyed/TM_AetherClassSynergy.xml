@@ -32,4 +32,65 @@
   <TM_Mastery_heavy_slug>Ağır Mermi (+%30 hasar)</TM_Mastery_heavy_slug>
   <TM_Mastery_rapid_bolt>Hızlı Mekanizma (-%25 bekleme, -%15 dayanıklılık)</TM_Mastery_rapid_bolt>
   <TM_Mastery_leyline_round>Ley Hattı Atışı (-%10 dayanıklılık, yoğun/Vahşi Eterde +%30 hasar)</TM_Mastery_leyline_round>
+  <TM_GrimoirePanel_AetherMastery>Eter ve Ustalık</TM_GrimoirePanel_AetherMastery>
+  <TM_GrimoireAetherStatus>Yerel Eter: %{0} ({1})</TM_GrimoireAetherStatus>
+  <TM_GrimoireOverchannelBtn>Aşırı Yük: {0}</TM_GrimoireOverchannelBtn>
+  <TM_GrimoireMasteryLocked>Ustalık dalları (3'ten 1'i) Usta / Yükselmiş aşamasında açılır.</TM_GrimoireMasteryLocked>
+  <TM_MasteryRitualNeedCircle>5 kare içinde boş bir Büyü Çemberi ve {0} Ham Majisit gerekir.</TM_MasteryRitualNeedCircle>
+  <TM_Mastery_anima_surge>Anima Dalgası (+%15 iyileştirme, -%10 bekleme, Anima patlaması)</TM_Mastery_anima_surge>
+  <TM_Mastery_void_frost>Hiçlik Ayazı (-%15 mana, Hiçlik Sisi patlaması)</TM_Mastery_void_frost>
+  <TM_Mastery_storm_catalyst>Fırtına Katalizörü (+%15 hasar, Vahşi Dalga patlaması)</TM_Mastery_storm_catalyst>
+  <TM_Mastery_leyline_barrage>Ley Hattı Yaylımı (-%15 bekleme, yoğun Eterde %15 mana iadesi)</TM_Mastery_leyline_barrage>
+  <TM_Mastery_seismic_rift>Sismik Yarık (+%15 hasar, Vahşi Dalga patlaması)</TM_Mastery_seismic_rift>
+  <TM_Mastery_aether_capacitor>Eter Kondansatörü (-%20 mana, -%15 bekleme, yerel Eter çeker)</TM_Mastery_aether_capacitor>
+  <TM_Mastery_necrotic_boil>Nekrotik Kaynama (+%15 hasar, Nekrotik Miasma patlaması)</TM_Mastery_necrotic_boil>
+  <TM_Mastery_rift_anchor>Yarık Çapası (-%15 mana, Hiçlik Sisi patlaması)</TM_Mastery_rift_anchor>
+  <TM_Mastery_verdant_ley>Yeşil Ley (-%15 bekleme, Anima patlaması)</TM_Mastery_verdant_ley>
+  <TM_Mastery_wild_conduit>Vahşi İletken (-%15 bekleme, Vahşi Dalga patlaması)</TM_Mastery_wild_conduit>
+  <TM_Mastery_solar_sanctuary>Güneş Mabedi (+%15 hasar, Anima patlaması)</TM_Mastery_solar_sanctuary>
+  <TM_Mastery_void_dilation>Hiçlik Genleşmesi (-%18 bekleme, Hiçlik Sisi patlaması)</TM_Mastery_void_dilation>
+  <TM_Mastery_abyss_resonance>Uçurum Rezonansı (+%15 hasar, Hiçlik Sisi patlaması)</TM_Mastery_abyss_resonance>
+  <TM_Mastery_void_beckon>Hiçlik Çağrısı (-%18 mana, Hiçlik Sisi patlaması)</TM_Mastery_void_beckon>
+  <TM_Mastery_prismatic_flux>Prizmatik Akış (-%15 bekleme, değişken Eter patlaması)</TM_Mastery_prismatic_flux>
+  <TM_Mastery_rune_conduit>Rün İletkeni (-%15 mana, Anima patlaması)</TM_Mastery_rune_conduit>
+  <TM_Mastery_anima_tempest>Anima Fırtınası (-%15 bekleme, geniş Anima patlaması)</TM_Mastery_anima_tempest>
+  <TM_Mastery_resonant_anthem>Rezonans Marşı (-%22 bekleme)</TM_Mastery_resonant_anthem>
+  <TM_Mastery_gentle_ballad>Yumuşak Balad (-%25 mana)</TM_Mastery_gentle_ballad>
+  <TM_Mastery_anima_chorus>Anima Korosu (-%15 bekleme, Anima patlaması)</TM_Mastery_anima_chorus>
+  <TM_Mastery_wild_hex>Vahşi Lanet (+%25 hasar)</TM_Mastery_wild_hex>
+  <TM_Mastery_deft_shift>Çevik Dönüşüm (-%15 mana, -%22 bekleme)</TM_Mastery_deft_shift>
+  <TM_Mastery_void_transmute>Hiçlik Dönüşümü (-%15 mana, Hiçlik Sisi patlaması)</TM_Mastery_void_transmute>
+  <TM_Mastery_ambush_blade>Pusu Bıçağı (+%25 hasar)</TM_Mastery_ambush_blade>
+  <TM_Mastery_ghost_step>Hayalet Adım (-%25 bekleme, -%15 mana)</TM_Mastery_ghost_step>
+  <TM_Mastery_eclipse_veil>Tutulma Peçesi (-%15 mana, Hiçlik Sisi patlaması)</TM_Mastery_eclipse_veil>
+  <TM_Mastery_barbed_volley>Dikenli Yaylım (+%25 hasar)</TM_Mastery_barbed_volley>
+  <TM_Mastery_swift_draw>Hızlı Germe (-%22 bekleme, -%15 dayanıklılık)</TM_Mastery_swift_draw>
+  <TM_Mastery_gale_arrows>Fırtına Okları (-%10 dayanıklılık, Vahşi Dalga patlaması)</TM_Mastery_gale_arrows>
+  <TM_Mastery_iron_palm>Demir Avuç (+%25 hasar)</TM_Mastery_iron_palm>
+  <TM_Mastery_flowing_stance>Akışkan Duruş (-%22 bekleme, -%15 dayanıklılık)</TM_Mastery_flowing_stance>
+  <TM_Mastery_chi_resonance>Chi Rezonansı (-%12 dayanıklılık, yoğun Eterde +%20 hasar)</TM_Mastery_chi_resonance>
+  <TM_Mastery_mind_shatter>Zihin Kırıcı (+%25 hasar)</TM_Mastery_mind_shatter>
+  <TM_Mastery_lucid_pulse>Berrak Nabız (-%22 bekleme, -%15 dayanıklılık)</TM_Mastery_lucid_pulse>
+  <TM_Mastery_void_surge>Hiçlik Dalgası (-%10 dayanıklılık, Hiçlik Sisi ve +%24)</TM_Mastery_void_surge>
+  <TM_Mastery_dread_impact>Dehşet Darbesi (+%25 hasar)</TM_Mastery_dread_impact>
+  <TM_Mastery_relentless_march>Amansız Yürüyüş (-%22 bekleme, -%15 dayanıklılık)</TM_Mastery_relentless_march>
+  <TM_Mastery_grave_miasma>Mezar Miasması (-%10 dayanıklılık, Nekrotik Miasma patlaması)</TM_Mastery_grave_miasma>
+  <TM_Mastery_potent_salve>Güçlü Merhem (+%25 etki)</TM_Mastery_potent_salve>
+  <TM_Mastery_brisk_triage>Hızlı Müdahale (-%25 bekleme, -%20 dayanıklılık)</TM_Mastery_brisk_triage>
+  <TM_Mastery_anima_poultice>Anima Lapası (-%15 dayanıklılık, Anima patlaması)</TM_Mastery_anima_poultice>
+  <TM_Mastery_lethal_backstab>Ölümcül Arkadan Vuruş (+%30 hasar)</TM_Mastery_lethal_backstab>
+  <TM_Mastery_silent_step>Sessiz Adım (-%25 bekleme, -%15 dayanıklılık)</TM_Mastery_silent_step>
+  <TM_Mastery_void_fang>Hiçlik Dişi (-%12 dayanıklılık, Hiçlik Sisi ve +%25)</TM_Mastery_void_fang>
+  <TM_Mastery_iron_watch>Demir Nöbet (+%20 etkinlik)</TM_Mastery_iron_watch>
+  <TM_Mastery_crisp_orders>Net Emirler (-%25 bekleme, -%20 dayanıklılık)</TM_Mastery_crisp_orders>
+  <TM_Mastery_ley_beacon>Ley Feneri (-%15 dayanıklılık, yoğun Eterde iade)</TM_Mastery_ley_beacon>
+  <TM_Mastery_heavy_burst>Ağır Seri (+%25 hasar)</TM_Mastery_heavy_burst>
+  <TM_Mastery_tactical_reload>Taktik Doldurma (-%22 bekleme, -%15 dayanıklılık)</TM_Mastery_tactical_reload>
+  <TM_Mastery_plasma_jacket>Plazma Kılıf (-%10 dayanıklılık, +%22 hasar için Eter)</TM_Mastery_plasma_jacket>
+  <TM_Mastery_mirror_edge>Ayna Kenarı (+%25 hasar)</TM_Mastery_mirror_edge>
+  <TM_Mastery_quick_feint>Hızlı Şaşırtma (-%25 bekleme, -%15 dayanıklılık)</TM_Mastery_quick_feint>
+  <TM_Mastery_phase_echo>Faz Yankısı (-%12 dayanıklılık, Hiçlik yankısı ve +%20)</TM_Mastery_phase_echo>
+  <TM_Mastery_focused_mind>Odaklanmış Zihin (+%20 etkinlik)</TM_Mastery_focused_mind>
+  <TM_Mastery_agile_breath>Çevik Nefes (-%25 bekleme, -%20 dayanıklılık)</TM_Mastery_agile_breath>
+  <TM_Mastery_ley_meditation>Ley Meditasyonu (-%15 dayanıklılık, Anima ve iade)</TM_Mastery_ley_meditation>
 </LanguageData>
