@@ -1295,6 +1295,8 @@ namespace TorannMagic
                 key = key * 31 + (planModeActive ? 1 : 0);
                 key = key * 31 + (showCastHistoryTab ? 1 : 0);
                 key = key * 31 + ((ModOptions.Settings.Instance == null || ModOptions.Settings.Instance.grimoireSkillTreeView) ? 1 : 0);
+                key = key * 31 + StringComparer.Ordinal.GetHashCode(selectedTreeMagicGroupFilter ?? string.Empty);
+                key = key * 31 + StringComparer.Ordinal.GetHashCode(selectedTreeMightGroupFilter ?? string.Empty);
                 key = key * 31 + (castHistoryAllColony ? 1 : 0);
                 key = key * 31 + castHistoryModeFilter;
                 key = key * 31 + (showCastHistoryTab ? TMCastHistory.Revision : 0);

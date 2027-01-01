@@ -124,4 +124,17 @@
   <TM_SkillTree_ShortEff>Эфф.</TM_SkillTree_ShortEff>
   <TM_SkillTree_ShortVer>Унив.</TM_SkillTree_ShortVer>
   <TM_SkillTree_ShortStr>Мощь</TM_SkillTree_ShortStr>
+  <TM_SkillTree_GroupClassTip>Классовая дисциплина: {0}. Способности разложены по этапам (Основа → Вознесение).</TM_SkillTree_GroupClassTip>
+  <TM_SkillTree_GroupChaos>Маг Хаоса</TM_SkillTree_GroupChaos>
+  <TM_SkillTree_GroupChaosTip>Пул Мага Хаоса: «Традиция Хаоса» удерживает сменный набор случайных заклинаний из других дисциплин.</TM_SkillTree_GroupChaosTip>
+  <TM_SkillTree_GroupWanderer>Странник</TM_SkillTree_GroupWanderer>
+  <TM_SkillTree_GroupWandererTip>Путь Странника: фокусы, навыки выживания и уроки, подготавливающие пешку к основным дисциплинам.</TM_SkillTree_GroupWandererTip>
+  <TM_SkillTree_GroupWayfarer>Путник / Странник</TM_SkillTree_GroupWayfarer>
+  <TM_SkillTree_GroupWayfarerTip>Боевой путь Путника: полевые тренировки, уроки и заимствованные приёмы других воинских классов.</TM_SkillTree_GroupWayfarerTip>
+  <TM_SkillTree_GroupScrolls>Свитки и общие</TM_SkillTree_GroupScrolls>
+  <TM_SkillTree_GroupScrollsTip>Способности, выученные из свитков, отдельные фокусы и общие умения вне основных деревьев классов.</TM_SkillTree_GroupScrollsTip>
+  <TM_SkillTree_FilterAll>Все ({0})</TM_SkillTree_FilterAll>
+  <TM_SkillTree_FilterAllTip>Показать все деревья классов, Мага Хаоса, Странника и заклинания со свитков.</TM_SkillTree_FilterAllTip>
+  <TM_SkillTree_ScrollBadge>{0} шт.</TM_SkillTree_ScrollBadge>
+  <TM_SkillTree_ScrollOrigin>Свиток: {0}</TM_SkillTree_ScrollOrigin>
 </LanguageData>

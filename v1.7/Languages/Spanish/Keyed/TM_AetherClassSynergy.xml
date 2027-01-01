@@ -124,4 +124,17 @@
   <TM_SkillTree_ShortEff>Efic.</TM_SkillTree_ShortEff>
   <TM_SkillTree_ShortVer>Vers.</TM_SkillTree_ShortVer>
   <TM_SkillTree_ShortStr>Fza.</TM_SkillTree_ShortStr>
+  <TM_SkillTree_GroupClassTip>Disciplina de clase: {0}. Habilidades agrupadas por etapa (Base → Ascendido).</TM_SkillTree_GroupClassTip>
+  <TM_SkillTree_GroupChaos>Mago del Caos</TM_SkillTree_GroupChaos>
+  <TM_SkillTree_GroupChaosTip>Grupo del Mago del Caos: la Tradición del Caos sostiene hechizos aleatorios cambiantes.</TM_SkillTree_GroupChaosTip>
+  <TM_SkillTree_GroupWanderer>Errante</TM_SkillTree_GroupWanderer>
+  <TM_SkillTree_GroupWandererTip>Senda del Errante: trucos, supervivencia y lecciones flexibles.</TM_SkillTree_GroupWandererTip>
+  <TM_SkillTree_GroupWayfarer>Caminante / Errante</TM_SkillTree_GroupWayfarer>
+  <TM_SkillTree_GroupWayfarerTip>Senda marcial del Caminante: entrenamiento, lecciones y técnicas de otras clases.</TM_SkillTree_GroupWayfarerTip>
+  <TM_SkillTree_GroupScrolls>Pergaminos y Comunes</TM_SkillTree_GroupScrolls>
+  <TM_SkillTree_GroupScrollsTip>Habilidades aprendidas con pergaminos, trucos sueltos o hechizos compartidos.</TM_SkillTree_GroupScrollsTip>
+  <TM_SkillTree_FilterAll>Todos ({0})</TM_SkillTree_FilterAll>
+  <TM_SkillTree_FilterAllTip>Mostrar todos los árboles de clase, Caos, Errante y pergaminos.</TM_SkillTree_FilterAllTip>
+  <TM_SkillTree_ScrollBadge>{0} hab.</TM_SkillTree_ScrollBadge>
+  <TM_SkillTree_ScrollOrigin>Pergamino: {0}</TM_SkillTree_ScrollOrigin>
 </LanguageData>

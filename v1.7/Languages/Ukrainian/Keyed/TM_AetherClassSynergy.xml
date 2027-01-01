@@ -124,4 +124,17 @@
   <TM_SkillTree_ShortEff>Еф.</TM_SkillTree_ShortEff>
   <TM_SkillTree_ShortVer>Унів.</TM_SkillTree_ShortVer>
   <TM_SkillTree_ShortStr>Міць</TM_SkillTree_ShortStr>
+  <TM_SkillTree_GroupClassTip>Класова дисципліна: {0}. Здібності розкладено за етапами (Основа → Вознесіння).</TM_SkillTree_GroupClassTip>
+  <TM_SkillTree_GroupChaos>Маг Хаосу</TM_SkillTree_GroupChaos>
+  <TM_SkillTree_GroupChaosTip>Пул Мага Хаосу: «Традиція Хаосу» утримує змінний набір випадкових заклять з інших дисциплін.</TM_SkillTree_GroupChaosTip>
+  <TM_SkillTree_GroupWanderer>Мандрівник</TM_SkillTree_GroupWanderer>
+  <TM_SkillTree_GroupWandererTip>Шлях Мандрівника: фокуси, навички виживання та уроки, що готують пішака до основних дисциплін.</TM_SkillTree_GroupWandererTip>
+  <TM_SkillTree_GroupWayfarer>Подорожній / Мандрівник</TM_SkillTree_GroupWayfarer>
+  <TM_SkillTree_GroupWayfarerTip>Бойовий шлях Подорожнього: польові тренування, уроки та запозичені прийоми інших класів.</TM_SkillTree_GroupWayfarerTip>
+  <TM_SkillTree_GroupScrolls>Сувої та спільні</TM_SkillTree_GroupScrolls>
+  <TM_SkillTree_GroupScrollsTip>Здібності, вивчені із сувоїв, окремі фокуси та спільні вміння поза основними деревами класів.</TM_SkillTree_GroupScrollsTip>
+  <TM_SkillTree_FilterAll>Усі ({0})</TM_SkillTree_FilterAll>
+  <TM_SkillTree_FilterAllTip>Показати всі дерева класів, Мага Хаосу, Мандрівника та закляття із сувоїв.</TM_SkillTree_FilterAllTip>
+  <TM_SkillTree_ScrollBadge>{0} шт.</TM_SkillTree_ScrollBadge>
+  <TM_SkillTree_ScrollOrigin>Сувій: {0}</TM_SkillTree_ScrollOrigin>
 </LanguageData>

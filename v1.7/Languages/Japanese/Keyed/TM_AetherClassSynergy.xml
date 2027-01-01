@@ -124,4 +124,17 @@
   <TM_SkillTree_ShortEff>効率</TM_SkillTree_ShortEff>
   <TM_SkillTree_ShortVer>汎用</TM_SkillTree_ShortVer>
   <TM_SkillTree_ShortStr>筋力</TM_SkillTree_ShortStr>
+  <TM_SkillTree_GroupClassTip>クラス専門：{0}。能力は段階別（基礎 → 昇華）に並びます。</TM_SkillTree_GroupClassTip>
+  <TM_SkillTree_GroupChaos>カオスメイジ</TM_SkillTree_GroupChaos>
+  <TM_SkillTree_GroupChaosTip>カオスメイジ：混沌の伝統が他学派のランダム呪文を保持します。</TM_SkillTree_GroupChaosTip>
+  <TM_SkillTree_GroupWanderer>放浪者</TM_SkillTree_GroupWanderer>
+  <TM_SkillTree_GroupWandererTip>放浪者の道：手品・生存術・専門職へ備える柔軟な習得。</TM_SkillTree_GroupWandererTip>
+  <TM_SkillTree_GroupWayfarer>旅人／放浪者</TM_SkillTree_GroupWayfarer>
+  <TM_SkillTree_GroupWayfarerTip>旅人の武道：実戦訓練・稽古・他武技クラスから得た技。</TM_SkillTree_GroupWayfarerTip>
+  <TM_SkillTree_GroupScrolls>巻物と共通</TM_SkillTree_GroupScrolls>
+  <TM_SkillTree_GroupScrollsTip>巻物で習得した能力、独立手品、主要クラス外の共通スキル。</TM_SkillTree_GroupScrollsTip>
+  <TM_SkillTree_FilterAll>すべて（{0}）</TM_SkillTree_FilterAll>
+  <TM_SkillTree_FilterAllTip>全クラスツリー・カオス・放浪者・巻物スキルを表示します。</TM_SkillTree_FilterAllTip>
+  <TM_SkillTree_ScrollBadge>{0} 種</TM_SkillTree_ScrollBadge>
+  <TM_SkillTree_ScrollOrigin>巻物：{0}</TM_SkillTree_ScrollOrigin>
 </LanguageData>

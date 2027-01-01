@@ -124,4 +124,17 @@
   <TM_SkillTree_ShortEff>Efic.</TM_SkillTree_ShortEff>
   <TM_SkillTree_ShortVer>Vers.</TM_SkillTree_ShortVer>
   <TM_SkillTree_ShortStr>For.</TM_SkillTree_ShortStr>
+  <TM_SkillTree_GroupClassTip>Disciplina de classe: {0}. Habilidades agrupadas por estágio (Fundação → Ascendido).</TM_SkillTree_GroupClassTip>
+  <TM_SkillTree_GroupChaos>Mago do Caos</TM_SkillTree_GroupChaos>
+  <TM_SkillTree_GroupChaosTip>Conjunto do Mago do Caos: a Tradição do Caos ancora feitiços aleatórios mutáveis.</TM_SkillTree_GroupChaosTip>
+  <TM_SkillTree_GroupWanderer>Andarilho</TM_SkillTree_GroupWanderer>
+  <TM_SkillTree_GroupWandererTip>Caminho do Andarilho: truques, sobrevivência e lições flexíveis.</TM_SkillTree_GroupWandererTip>
+  <TM_SkillTree_GroupWayfarer>Viajante / Andarilho</TM_SkillTree_GroupWayfarer>
+  <TM_SkillTree_GroupWayfarerTip>Caminho marcial do Viajante: treino de campo, lições e golpes de outras classes.</TM_SkillTree_GroupWayfarerTip>
+  <TM_SkillTree_GroupScrolls>Pergaminhos e Comuns</TM_SkillTree_GroupScrolls>
+  <TM_SkillTree_GroupScrollsTip>Habilidades aprendidas por pergaminhos, truques avulsos ou feitiços compartilhados.</TM_SkillTree_GroupScrollsTip>
+  <TM_SkillTree_FilterAll>Todos ({0})</TM_SkillTree_FilterAll>
+  <TM_SkillTree_FilterAllTip>Mostrar todas as árvores de classe, Caos, Andarilho e pergaminhos.</TM_SkillTree_FilterAllTip>
+  <TM_SkillTree_ScrollBadge>{0} itens</TM_SkillTree_ScrollBadge>
+  <TM_SkillTree_ScrollOrigin>Pergaminho: {0}</TM_SkillTree_ScrollOrigin>
 </LanguageData>

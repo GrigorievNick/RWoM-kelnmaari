@@ -124,4 +124,17 @@
   <TM_SkillTree_ShortEff>Ver.</TM_SkillTree_ShortEff>
   <TM_SkillTree_ShortVer>Çeş.</TM_SkillTree_ShortVer>
   <TM_SkillTree_ShortStr>Kuv.</TM_SkillTree_ShortStr>
+  <TM_SkillTree_GroupClassTip>Sınıf disiplini: {0}. Yetenekler aşamaya göre gruplanır (Temel → Yükselmiş).</TM_SkillTree_GroupClassTip>
+  <TM_SkillTree_GroupChaos>Kaotik Büyücü</TM_SkillTree_GroupChaos>
+  <TM_SkillTree_GroupChaosTip>Kaos Büyücüsü havuzu: Kaos Geleneği, diğer disiplinlerden rastgele büyüleri taşır.</TM_SkillTree_GroupChaosTip>
+  <TM_SkillTree_GroupWanderer>Gezgin</TM_SkillTree_GroupWanderer>
+  <TM_SkillTree_GroupWandererTip>Gezgin yolu: el çabukluğu, hayatta kalma ve esnek dersler.</TM_SkillTree_GroupWandererTip>
+  <TM_SkillTree_GroupWayfarer>Yolcu / Gezgin</TM_SkillTree_GroupWayfarer>
+  <TM_SkillTree_GroupWayfarerTip>Yolcu dövüş yolu: saha eğitimi, dersler ve diğer sınıflardan alınan teknikler.</TM_SkillTree_GroupWayfarerTip>
+  <TM_SkillTree_GroupScrolls>Parşömenler ve Ortak</TM_SkillTree_GroupScrolls>
+  <TM_SkillTree_GroupScrollsTip>Parşömenlerden öğrenilenler, bağımsız büyüler veya ortak yetenekler.</TM_SkillTree_GroupScrollsTip>
+  <TM_SkillTree_FilterAll>Tümü ({0})</TM_SkillTree_FilterAll>
+  <TM_SkillTree_FilterAllTip>Tüm sınıf ağaçlarını, Kaos'u, Gezgin'i ve parşömen yeteneklerini göster.</TM_SkillTree_FilterAllTip>
+  <TM_SkillTree_ScrollBadge>{0} yetenek</TM_SkillTree_ScrollBadge>
+  <TM_SkillTree_ScrollOrigin>Parşömen: {0}</TM_SkillTree_ScrollOrigin>
 </LanguageData>

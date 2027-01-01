@@ -124,4 +124,17 @@
   <TM_SkillTree_ShortEff>效率</TM_SkillTree_ShortEff>
   <TM_SkillTree_ShortVer>泛用</TM_SkillTree_ShortVer>
   <TM_SkillTree_ShortStr>力量</TM_SkillTree_ShortStr>
+  <TM_SkillTree_GroupClassTip>职业专修：{0}。技能按阶段分组（基础 → 飞升）。</TM_SkillTree_GroupClassTip>
+  <TM_SkillTree_GroupChaos>混沌法师</TM_SkillTree_GroupChaos>
+  <TM_SkillTree_GroupChaosTip>混沌法师池：混沌传统承载着来自其他学派的随机轮换法术。</TM_SkillTree_GroupChaosTip>
+  <TM_SkillTree_GroupWanderer>流浪者</TM_SkillTree_GroupWanderer>
+  <TM_SkillTree_GroupWandererTip>流浪者之路：戏法、生存技艺与灵活课程，为专精职业做准备。</TM_SkillTree_GroupWandererTip>
+  <TM_SkillTree_GroupWayfarer>行者／流浪者</TM_SkillTree_GroupWayfarer>
+  <TM_SkillTree_GroupWayfarerTip>行者武道：野外训练、课程与从其他武技职业借来的招式。</TM_SkillTree_GroupWayfarerTip>
+  <TM_SkillTree_GroupScrolls>卷轴与通用</TM_SkillTree_GroupScrolls>
+  <TM_SkillTree_GroupScrollsTip>通过卷轴习得的技能、独立戏法或主职业树以外的通用技能。</TM_SkillTree_GroupScrollsTip>
+  <TM_SkillTree_FilterAll>全部（{0}）</TM_SkillTree_FilterAll>
+  <TM_SkillTree_FilterAllTip>显示所有职业树、混沌法师、流浪者及卷轴技能。</TM_SkillTree_FilterAllTip>
+  <TM_SkillTree_ScrollBadge>{0} 项</TM_SkillTree_ScrollBadge>
+  <TM_SkillTree_ScrollOrigin>卷轴：{0}</TM_SkillTree_ScrollOrigin>
 </LanguageData>

@@ -124,4 +124,17 @@
   <TM_SkillTree_ShortEff>Eff.</TM_SkillTree_ShortEff>
   <TM_SkillTree_ShortVer>Vers.</TM_SkillTree_ShortVer>
   <TM_SkillTree_ShortStr>Str.</TM_SkillTree_ShortStr>
+  <TM_SkillTree_GroupClassTip>Class discipline: {0}. Abilities are grouped by progression stage (Foundation → Ascended).</TM_SkillTree_GroupClassTip>
+  <TM_SkillTree_GroupChaos>Chaos Mage</TM_SkillTree_GroupChaos>
+  <TM_SkillTree_GroupChaosTip>Chaos Mage pool: Chaos Tradition anchors an ever-shifting set of randomized spells from other disciplines.</TM_SkillTree_GroupChaosTip>
+  <TM_SkillTree_GroupWanderer>Wanderer</TM_SkillTree_GroupWanderer>
+  <TM_SkillTree_GroupWandererTip>Wanderer path: cantrips, survival arts, and flexible lessons that prepare a pawn for specialized disciplines.</TM_SkillTree_GroupWandererTip>
+  <TM_SkillTree_GroupWayfarer>Wayfarer / Wanderer</TM_SkillTree_GroupWayfarer>
+  <TM_SkillTree_GroupWayfarerTip>Wayfarer martial path: field training, lessons, and borrowed combat picks from other martial classes.</TM_SkillTree_GroupWayfarerTip>
+  <TM_SkillTree_GroupScrolls>Scrolls &amp; Shared</TM_SkillTree_GroupScrolls>
+  <TM_SkillTree_GroupScrollsTip>Abilities learned from scrolls, standalone cantrips, or shared spells outside your primary class tree(s).</TM_SkillTree_GroupScrollsTip>
+  <TM_SkillTree_FilterAll>All ({0})</TM_SkillTree_FilterAll>
+  <TM_SkillTree_FilterAllTip>Show all class trees, Chaos, Wanderer, and scroll-learned spells.</TM_SkillTree_FilterAllTip>
+  <TM_SkillTree_ScrollBadge>{0} spells</TM_SkillTree_ScrollBadge>
+  <TM_SkillTree_ScrollOrigin>Scroll: {0}</TM_SkillTree_ScrollOrigin>
 </LanguageData>
