@@ -32,10 +32,12 @@ namespace TorannMagic
             }
             int power = TM_Calc.GetSkillPowerLevel(owner,TorannMagicDefOf.TM_Enrage);
             int versatility = TM_Calc.GetSkillVersatilityLevel(owner,TorannMagicDefOf.TM_Enrage);
-            HealthUtility.AdjustSeverity(target,TorannMagicDefOf.TM_EnrageHD,(.25f + .05f * power) * magic.arcaneDmg);
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Enrage");
+            float sevMult = mastery == "enrage_fury" ? 1.35f : mastery == "enrage_wild" ? 1.15f : 1f;
+            HealthUtility.AdjustSeverity(target,TorannMagicDefOf.TM_EnrageHD,(.25f + .05f * power) * magic.arcaneDmg * sevMult);
             var effect = target.health.hediffSet.GetFirstHediffOfDef(TorannMagicDefOf.TM_EnrageHD)?.TryGetComp<HediffComp_Enrage>();
             if (effect == null) return false;
-            effect.reductionFactor = 1f - .1f * versatility;
+            effect.reductionFactor = (1f - .1f * versatility) * (mastery == "enrage_calm" ? 0.70f : 1f);
             effect.consumeJoy = versatility >= 3;
             return true;
         }

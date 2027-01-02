@@ -2201,7 +2201,9 @@ namespace TorannMagic
                 mightDef.abilityClass == typeof(ClassProgression.CommanderOperationAbility))
             {
                 float basePayment = mightDef.staminaCost * (Stamina?.MaxLevel ?? 1f);
-                float adjusted = basePayment * ClassProgression.FiniteSkillEffects.CastCost(Pawn, mightDef.defName);
+                float adjusted = basePayment * ClassProgression.FiniteSkillEffects.CastCost(Pawn, mightDef.defName)
+                    * ClassProgression.SpellMastery.GetStaminaCostFactor(Pawn, mightDef)
+                    * AetherFlow.AetherClassSynergy.GetOverchannelStaminaCostFactor(Pawn);
                 return ClassProgression.InfiniteAttributeEffects.ResourceCost(Pawn,false,adjusted,basePayment,0f);
             }
             float adjustedStaminaCost = mightDef.staminaCost;
@@ -2494,7 +2496,12 @@ namespace TorannMagic
             }
 
             float floor = .5f * mightDef.staminaCost;
-            float cost = Mathf.Max(adjustedStaminaCost * ClassProgression.FiniteSkillEffects.CastCost(Pawn, mightDef.defName),floor);
+            float cost = Mathf.Max(
+                adjustedStaminaCost
+                * ClassProgression.FiniteSkillEffects.CastCost(Pawn, mightDef.defName)
+                * ClassProgression.SpellMastery.GetStaminaCostFactor(Pawn, mightDef)
+                * AetherFlow.AetherClassSynergy.GetOverchannelStaminaCostFactor(Pawn),
+                floor);
             return ClassProgression.InfiniteAttributeEffects.ResourceCost(Pawn,false,cost,mightDef.staminaCost,floor);
 
         }
@@ -4835,8 +4842,32 @@ namespace TorannMagic
             spiritRuntimeClock?.ClearCooldownsForEditor();
         }
 
+        public bool aetherOverchannel = false;
+        private Dictionary<string, string> legacyMasteryChoices;
+
+        public string GetLegacyMastery(string spellId)
+        {
+            if (string.IsNullOrEmpty(spellId) || legacyMasteryChoices == null) return null;
+            return legacyMasteryChoices.TryGetValue(spellId, out string id) ? id : null;
+        }
+
+        public void SetLegacyMastery(string spellId, string choiceId)
+        {
+            if (string.IsNullOrEmpty(spellId)) return;
+            if (string.IsNullOrEmpty(choiceId))
+            {
+                legacyMasteryChoices?.Remove(spellId);
+                return;
+            }
+            legacyMasteryChoices ??= new Dictionary<string, string>();
+            legacyMasteryChoices[spellId] = choiceId;
+        }
+
         public override void PostExposeData()
         {
+            Scribe_Values.Look(ref this.aetherOverchannel, "TM_aetherOverchannel", false, false);
+            if (Scribe.mode != LoadSaveMode.Saving || (legacyMasteryChoices != null && legacyMasteryChoices.Count > 0))
+                Scribe_Collections.Look(ref this.legacyMasteryChoices, "TM_legacyMasteryChoices", LookMode.Value, LookMode.Value);
             bool saving = Scribe.mode == LoadSaveMode.Saving;
             bool tracks = saving && TracksAbilityCooldowns;
             if (tracks) spiritRuntimeClock.CaptureCooldowns(this);

@@ -68,7 +68,10 @@ namespace TorannMagic
                 if (!hitPawn.DestroyedOrNull() && !hitPawn.Dead && hitPawn.Spawned && map != null && hitPawn.health != null && hitPawn.health.hediffSet != null)
                 {
                     bool hadElixir = hitPawn.health.hediffSet.HasHediff(TorannMagicDefOf.TM_HerbalElixirHD, false);
-                    HealthUtility.AdjustSeverity(hitPawn, TorannMagicDefOf.TM_HerbalElixirHD, .7f + (.1f * pwrVal));
+                    float elixirSev = .7f + (.1f * pwrVal);
+                    if (ClassProgression.SpellMastery.ActiveIdForDefName(source, "TM_Elixir") == "elixir_potent")
+                        elixirSev *= 1.30f;
+                    HealthUtility.AdjustSeverity(hitPawn, TorannMagicDefOf.TM_HerbalElixirHD, elixirSev);
                     HediffComp_HerbalElixir hdhe = hitPawn.health.hediffSet.GetFirstHediffOfDef(TorannMagicDefOf.TM_HerbalElixirHD, false)?.TryGetComp<HediffComp_HerbalElixir>();
                     if(hdhe != null)
                     {

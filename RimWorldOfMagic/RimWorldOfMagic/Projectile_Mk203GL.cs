@@ -26,6 +26,9 @@ namespace TorannMagic
             if(trainingCaptured) return;
             verVal=TM_Calc.GetSkillVersatilityLevel(source,TorannMagicDefOf.TM_RifleSpec,true);
             primaryFactor = ClassProgression.FiniteSkillEffects.Factor(source, "TM_Mk203GL", 0, .03f);
+            string mkM = ClassProgression.SpellMastery.ActiveIdForDefName(source, "TM_Mk203GL");
+            if (mkM == "mk203_blast") primaryFactor *= 1.30f;
+            else if (mkM == "mk203_wild") primaryFactor *= 1.12f;
             trainingCaptured=true;
         }
 

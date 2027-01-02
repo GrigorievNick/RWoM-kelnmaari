@@ -348,6 +348,8 @@ namespace TorannMagic
             }
 
             dmgNum = Mathf.RoundToInt(dmgNum * (1 + (.08f * pwrVal)));
+            if (ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Whirlwind") == "iron_tempest")
+                dmgNum *= 1.25f;
 
             return (int)Mathf.Max(5, dmgNum);
         }

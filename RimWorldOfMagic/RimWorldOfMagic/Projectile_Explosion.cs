@@ -82,9 +82,10 @@ namespace TorannMagic
                 this.arcaneDmg = comp.arcaneDmg;
                 this.CheckSpawnSustainer();
                 this.strikePos = base.Position;
-                this.duration = 360 - (verVal*3);
-                this.damage = this.DamageAmount * this.arcaneDmg * (1f + (.02f * pwrVal));
-                this.radius = this.def.projectile.explosionRadius + (int)(verVal/10);
+                string explM = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_Explosion");
+                this.duration = Mathf.RoundToInt((360 - (verVal*3)) * (explM == "expl_swift" ? 0.75f : 1f));
+                this.damage = this.DamageAmount * this.arcaneDmg * (1f + (.02f * pwrVal)) * (explM == "expl_nova" ? 1.25f : 1f);
+                this.radius = this.def.projectile.explosionRadius + (int)(verVal/10) + (explM == "expl_nova" ? 2f : 0f);
                 this.initialized = true;
                 this.outerRing = TM_Calc.GetOuterRing(this.strikePos, radius - 1, radius);
                 Color color = colorInt.ToColor;

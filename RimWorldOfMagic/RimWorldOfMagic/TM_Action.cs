@@ -221,6 +221,8 @@ namespace TorannMagic
             var magic = owner?.GetCompAbilityUserMagic();
             if (body?.Spawned != true || body.equipment == null || magic == null || !CanCopyTechnoWeaponInstance(source)) return false;
             int rank = TechnoWeaponRank(magic);
+            if (ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_TechnoWeapon") == "techwpn_overclock")
+                rank += 1;
             var provider = Compatibility.NativeTechnoWeaponCopy.Provider;
             bool useNativeCopy = provider?.Supports(source.def) == true;
             var weapon = useNativeCopy
@@ -1447,13 +1449,16 @@ namespace TorannMagic
             Effecter RecallToEffect = TorannMagicDefOf.TM_RecallToED.Spawn();
             RecallToEffect.Trigger(new TargetInfo(pawn), new TargetInfo(pawn));
             RecallToEffect.Cleanup();
-            HealthUtility.AdjustSeverity(pawn, TorannMagicDefOf.TM_HediffInvulnerable, .02f);
+            string recM = ClassProgression.SpellMastery.ActiveIdForDefName(comp?.Pawn ?? pawn, "TM_Recall");
+            HealthUtility.AdjustSeverity(pawn, TorannMagicDefOf.TM_HediffInvulnerable, recM == "recall_ward" ? 0.04f : .02f);
+            if (recM == "recall_ward")
+                pawn.health?.hediffSet?.hediffs?.OfType<Hediff_Injury>().FirstOrDefault(h => h.CanHealNaturally())?.Heal(4f);
             if (pawn.Dead)
             {
                 ResurrectionUtility.TryResurrect(pawn);
                 deathTrigger = true;
             }
-            if (deathTrigger && Rand.Chance(.5f))
+            if (deathTrigger && recM != "recall_sanity" && Rand.Chance(.5f))
             {
                 pawn.mindState.mentalStateHandler.TryStartMentalState(MentalStateDefOf.Wander_Psychotic);
             }

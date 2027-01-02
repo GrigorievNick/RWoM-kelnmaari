@@ -15,6 +15,7 @@ namespace TorannMagic
 
         private int nextSearch = 0;
         private float range = 5;
+        internal float bonusRange = 0f;
         private bool initialized = false;
         public int pwrVal = 0;
         public int verVal = 0;
@@ -34,7 +35,7 @@ namespace TorannMagic
                 ScanForTarget();
                 if (target != null)
                 {
-                    List<IntVec3> targetCells = GenRadial.RadialCellsAround(this.Position, range, false).ToList();
+                    List<IntVec3> targetCells = GenRadial.RadialCellsAround(this.Position, range + bonusRange, false).ToList();
                     IntVec3 curCell = default(IntVec3);
                     SoundInfo info = SoundInfo.InMap(new TargetInfo(this.Position, this.Map, false), MaintenanceType.None);
                     info.pitchFactor = .5f;
@@ -87,6 +88,7 @@ namespace TorannMagic
             base.ExposeData();
             Scribe_Values.Look(ref nextSearch,"TM_totemNextPulse");
             Scribe_Values.Look(ref initialized,"TM_totemPulseStarted");
+            Scribe_Values.Look(ref bonusRange, "TM_totemBonusRange", 0f);
         }
     }
 }

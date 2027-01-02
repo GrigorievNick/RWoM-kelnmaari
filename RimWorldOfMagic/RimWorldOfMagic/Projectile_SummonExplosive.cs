@@ -77,18 +77,21 @@ namespace TorannMagic
 
             if (!this.primed)
             {
+                string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_SummonExplosive");
+                float durMult = mastery == "mine_long" ? 1.50f : 1f;
+                int effPwr = mastery == "mine_potent" ? UnityEngine.Mathf.Min(3, pwrVal + 1) : pwrVal;
                 duration += (verVal * 7200);
-                duration = (int)(duration * (source?.Scale ?? comp.arcaneDmg));
+                duration = (int)(duration * (source?.Scale ?? comp.arcaneDmg) * durMult);
                 AbilityUser.SpawnThings tempPod = new SpawnThings();
-                if (pwrVal == 1)
+                if (effPwr == 1)
                 {
                     tempPod.def = ThingDef.Named("TM_ManaMine_I");
                 }
-                else if (pwrVal == 2)
+                else if (effPwr == 2)
                 {
                     tempPod.def = ThingDef.Named("TM_ManaMine_II");
                 }
-                else if (pwrVal == 3)
+                else if (effPwr == 3)
                 {
                     tempPod.def = ThingDef.Named("TM_ManaMine_III");
                 }

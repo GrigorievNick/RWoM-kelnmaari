@@ -83,7 +83,8 @@ namespace TorannMagic
                     {
                         if (Rand.Chance(TM_Calc.GetSpellSuccessChance(this.CasterPawn, newPawn, true)))
                         {
-                            TM_Action.DamageEntities(newPawn, null, 30, DamageDefOf.Stun, this.CasterPawn);
+                            float bmStun = ClassProgression.SpellMastery.ActiveIdForDefName(this.CasterPawn, "TM_BlankMind") == "bmind_deep" ? 45f : 30f;
+                            TM_Action.DamageEntities(newPawn, null, bmStun, DamageDefOf.Stun, this.CasterPawn);
                             Effects(newPawn.Position);
                         }
                         else

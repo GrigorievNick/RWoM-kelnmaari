@@ -77,7 +77,7 @@ namespace TorannMagic
                         verVal = pwrVal = 1;
                 }
                 this.angle = Rand.Range(-12f, 12f);
-                this.strikeNum = 5 + pwrVal;
+                this.strikeNum = 5 + pwrVal + (ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_HolyWrath") == "holywrath_smite" ? 2 : 0);
                 IntVec3 curCell = base.Position;
                 this.CheckSpawnSustainer();
                 this.GetSmites(curCell, map);
@@ -116,13 +116,14 @@ namespace TorannMagic
 
         public void GetAffectedPawns(IntVec3 center, Map map)
         {
+            string hwM = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_HolyWrath");
             foreach(Pawn p in map.mapPawns.AllPawnsSpawned)
             {
                 if (p.DestroyedOrNull()) continue;
                 if (p.Dead) continue;
                 if (TM_Calc.IsUndead(p))
                 {
-                    TM_Action.DamageUndead(p, Rand.Range(5f, 12f) * this.arcaneDmg, SpellInstigator);
+                    TM_Action.DamageUndead(p, Rand.Range(5f, 12f) * this.arcaneDmg * (hwM == "holywrath_anima" ? 1.35f : 1f), SpellInstigator);
                     continue;
                 }
                 if (caster == null || p.Faction != caster.Faction) continue;
@@ -135,7 +136,7 @@ namespace TorannMagic
                         HediffComp_Disappears hdc = hd.TryGetComp<HediffComp_Disappears>();
                         if (hdc != null)
                         {
-                            hdc.ticksToDisappear += 360;
+                            hdc.ticksToDisappear += hwM == "holywrath_grace" ? 540 : 360;
                         }
                     }
                     if (verVal >= 2)
@@ -149,7 +150,7 @@ namespace TorannMagic
                                 .Take(3)
                                 .ToList();
 
-                            float healAmount = caster.IsColonist ? 5.0f * arcaneDmg : 20.0f;
+                            float healAmount = (caster.IsColonist ? 5.0f * arcaneDmg : 20.0f) * (hwM == "holywrath_grace" ? 1.35f : 1f);
                             if (injuries.Count > 0) healAmount = HardModeHealing.AdjustHealAmount(p, healAmount, 0.12f);
                             foreach (Hediff_Injury injury in injuries)
                             {

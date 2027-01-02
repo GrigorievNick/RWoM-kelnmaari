@@ -45,6 +45,9 @@ namespace TorannMagic
             {
                 int amountToApply = Properties.baseCount + CountUpgrade;
                 float severity = Properties.baseSeverity + Properties.severityIncreasePerUpgrade * SeverityUpgrade;
+                string cdM = ClassProgression.SpellMastery.ActiveIdForDefName(this.CasterPawn, this.Ability?.Def?.defName);
+                if (cdM == "combatdrug_dose") severity *= 1.35f;
+                else if (cdM == "combatdrug_extra") amountToApply += 1;
 
                 if (Properties.useEachOnceMax)
                 {

@@ -45,7 +45,8 @@ namespace TorannMagic
 
             if (Find.TickManager.TicksGame % Math.Max(1,this.strikeDelay) == 0)
             {
-                int force = Mathf.RoundToInt((10 + (2 * pwrVal) - strikeNum) * casterSensitivity);
+                int force = Mathf.RoundToInt((10 + (2 * pwrVal) - strikeNum) * casterSensitivity
+                    * (ClassProgression.SpellMastery.ActiveIdForDefName(SkillOwner, "TM_Repulsion") == "repulsion_force" ? 1.30f : 1f));
                 IntVec3 curCell;
                 for (int i =0; i < cellList.Count; i++)
                 {

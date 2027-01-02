@@ -59,9 +59,12 @@ namespace TorannMagic
                 trader != null && trader.powerOutputInt != 0;
             bool turret = building is Building_TurretGun gun && gun.gun != null;
             if (!powered && !turret) return false;
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_Overdrive");
+            float outMult = mastery == "overdrive_turbo" ? 1.40f : 1f;
+            float durMult = mastery == "overdrive_turbo" ? 1.40f : mastery == "overdrive_wild" ? 1.20f : 1f;
             comp.overdriveBuilding = building;
-            comp.overdrivePowerOutput = powered ? Mathf.RoundToInt(trader.powerOutputInt * (2 + .6f * pwrVal * comp.arcaneDmg)) : 0;
-            comp.overdriveDuration = Mathf.RoundToInt((turret ? 10 + pwrVal : 20 + 2 * pwrVal) * comp.arcaneDmg);
+            comp.overdrivePowerOutput = powered ? Mathf.RoundToInt(trader.powerOutputInt * (2 + .6f * pwrVal * comp.arcaneDmg) * outMult) : 0;
+            comp.overdriveDuration = Mathf.RoundToInt((turret ? 10 + pwrVal : 20 + 2 * pwrVal) * comp.arcaneDmg * durMult);
             return comp.RefreshTechnomancerOverdrive();
         }
 
@@ -74,22 +77,16 @@ namespace TorannMagic
 
         private void ApplyHediffs(Pawn target)
         {
-            if (this.verVal == 3)
-            {
-                HealthUtility.AdjustSeverity(target, TorannMagicDefOf.TM_OverdriveHD_III, .5f + pwrVal);
-            }
-            else if (this.verVal == 2)
-            {
-                HealthUtility.AdjustSeverity(target, TorannMagicDefOf.TM_OverdriveHD_II, .5f + pwrVal);
-            }
-            else if (this.verVal == 1)
-            {
-                HealthUtility.AdjustSeverity(target, TorannMagicDefOf.TM_OverdriveHD_I, .5f + pwrVal);
-            }
-            else
-            {
-                HealthUtility.AdjustSeverity(target, TorannMagicDefOf.TM_OverdriveHD, .5f + pwrVal);
-            }
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(comp?.Pawn, "TM_Overdrive");
+            float sev = .5f + pwrVal + (mastery == "overdrive_turbo" ? 0.5f : 0f);
+            HediffDef def;
+            if (this.verVal == 3) def = TorannMagicDefOf.TM_OverdriveHD_III;
+            else if (this.verVal == 2) def = TorannMagicDefOf.TM_OverdriveHD_II;
+            else if (this.verVal == 1) def = TorannMagicDefOf.TM_OverdriveHD_I;
+            else def = TorannMagicDefOf.TM_OverdriveHD;
+            HealthUtility.AdjustSeverity(target, def, sev);
+            var od = target.health?.hediffSet?.GetFirstHediffOfDef(def)?.TryGetComp<HediffComp_Overdrive>();
+            if (od != null) od.safeMode = mastery == "overdrive_safe";
         }
     }
 }

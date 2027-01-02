@@ -332,12 +332,32 @@ namespace TorannMagic
             return true;
         }
 
+        private int cachedEligibleFrame = -1;
+        private int cachedEligibleCount;
+        private int cachedHistFrame = -1;
+        private int cachedHistRev = -1;
+        private int cachedHistPawnId = -1;
+        private int cachedHistCount;
+        private int cachedRespecMagicEpoch = -1, cachedRespecMagicTick = -99999, cachedRespecMagicRefund;
+        private bool cachedRespecMagicCan;
+        private string cachedRespecMagicKey;
+        private int cachedRespecMightEpoch = -1, cachedRespecMightTick = -99999, cachedRespecMightRefund;
+        private bool cachedRespecMightCan;
+        private string cachedRespecMightKey;
+
         private void DrawHeaderWithColonistSwitcher(Rect rowRect)
         {
-            var eligible = Current.ProgramState == ProgramState.Playing
-                ? Hud.TMAbilityBarOverlay.EligibleColonistGrimoirePawns()
-                : null;
-            bool canSwitch = eligible != null && eligible.Count > 1;
+            int curFrame = SafeFrameCount();
+            bool canSwitch = false;
+            if (Current.ProgramState == ProgramState.Playing)
+            {
+                if (curFrame < 0 || cachedEligibleFrame < 0 || curFrame - cachedEligibleFrame >= 30 || curFrame < cachedEligibleFrame)
+                {
+                    cachedEligibleFrame = curFrame;
+                    cachedEligibleCount = Hud.TMAbilityBarOverlay.EligibleColonistGrimoirePawns().Count;
+                }
+                canSwitch = cachedEligibleCount > 1;
+            }
 
             float switcherW = canSwitch ? 92f : 30f;
             float brandsW = Brands.BrandsWindow.HeaderButton(rowRect, switcherW, pawn);
@@ -391,7 +411,17 @@ namespace TorannMagic
             Color prevCol = GUI.color;
 
             float clearW = 24f;
-            int pawnHistCount = CountPawnCastHistoryEntries();
+            int curPawnId = pawn?.thingIDNumber ?? -1;
+            int curHistRev = TMCastHistory.Revision;
+            int curHistFrame = SafeFrameCount();
+            if (curHistFrame < 0 || cachedHistPawnId != curPawnId || cachedHistRev != curHistRev || cachedHistFrame != curHistFrame)
+            {
+                cachedHistPawnId = curPawnId;
+                cachedHistRev = curHistRev;
+                cachedHistFrame = curHistFrame;
+                cachedHistCount = CountPawnCastHistoryEntries();
+            }
+            int pawnHistCount = cachedHistCount;
             string histBaseLbl = UxTr("TM_Grimoire_HistoryTab", "History");
             string histBtnLbl = pawnHistCount > 0 ? $"{histBaseLbl} [{pawnHistCount}]" : histBaseLbl;
             float histBtnW = Mathf.Clamp(Text.CalcSize(histBtnLbl).x + 16f, 78f, 118f);
@@ -434,7 +464,15 @@ namespace TorannMagic
                 return;
             }
 
-            // Search box + Clear button
+            // Search box + Clear button + segmented [Tree | List] view toggle
+            bool treeView = ModOptions.Settings.Instance == null || ModOptions.Settings.Instance.grimoireSkillTreeView;
+            string treeLbl = UxTr("TM_SkillTree_ModeTree", "Tree");
+            string listLbl = UxTr("TM_SkillTree_ModeList", "List");
+            Text.Font = GameFont.Tiny;
+            float treeSegW = Mathf.Clamp(Text.CalcSize(treeLbl).x + 18f, 52f, 82f);
+            float listSegW = Mathf.Clamp(Text.CalcSize(listLbl).x + 18f, 52f, 82f);
+            Text.Font = GameFont.Small;
+            float segTotalW = treeSegW + listSegW;
             float learnedBtnW = 84f;
             int savedSteps = TotalSavedPlanStepsCount;
             float planBtnW = savedSteps > 0 ? 106f : 90f;
@@ -442,7 +480,7 @@ namespace TorannMagic
             float confirmBlockW = planModeActive
                 ? (stagedCount > 0 ? 154f : (savedSteps > 0 ? 110f : 70f))
                 : 0f;
-            float searchW = Mathf.Max(68f, bar.width - (clearW + histBtnW + learnedBtnW + planBtnW + confirmBlockW + 39f));
+            float searchW = Mathf.Max(60f, bar.width - (clearW + segTotalW + histBtnW + learnedBtnW + planBtnW + confirmBlockW + 50f));
 
             Rect sRect = new Rect(x, y, searchW, h);
             string nextQuery = Widgets.TextField(sRect, spellSearchQuery ?? string.Empty);
@@ -459,7 +497,55 @@ namespace TorannMagic
 
             if (Widgets.ButtonText(new Rect(x, y, clearW, h), "×") && !string.IsNullOrEmpty(spellSearchQuery))
                 SpellSearchQuery = string.Empty;
-            x += clearW + 6f;
+            x += clearW + 8f;
+
+            // Segmented [ Tree | List ] view toggle
+            Rect segOuter = new Rect(x, y, segTotalW, h);
+            Rect treeRect = new Rect(segOuter.x, segOuter.y, treeSegW, segOuter.height);
+            Rect listRect = new Rect(treeRect.xMax, segOuter.y, listSegW, segOuter.height);
+            Color goldAccent = new Color(0.91f, 0.80f, 0.50f, 0.96f);
+            Color activeBg = new Color(0.36f, 0.28f, 0.11f, 0.96f);
+            Color idleBg = new Color(0.10f, 0.12f, 0.16f, 0.95f);
+
+            Widgets.DrawBoxSolid(segOuter, idleBg);
+            Widgets.DrawBoxSolid(treeView ? treeRect : listRect, activeBg);
+            GUI.color = new Color(0.91f, 0.80f, 0.50f, 0.45f);
+            Widgets.DrawBox(segOuter, 1);
+            GUI.color = goldAccent;
+            Widgets.DrawBox(treeView ? treeRect : listRect, 1);
+            GUI.color = Color.white;
+            Widgets.DrawBoxSolid(new Rect(treeRect.xMax - 0.5f, segOuter.y + 1f, 1f, segOuter.height - 2f), new Color(0.91f, 0.80f, 0.50f, 0.40f));
+
+            if (!treeView && Mouse.IsOver(treeRect)) Widgets.DrawHighlight(treeRect);
+            if (treeView && Mouse.IsOver(listRect)) Widgets.DrawHighlight(listRect);
+
+            Text.Font = GameFont.Tiny;
+            Label(treeRect, treeLbl, TextAnchor.MiddleCenter, treeView ? goldAccent : TextGray);
+            Label(listRect, listLbl, TextAnchor.MiddleCenter, !treeView ? goldAccent : TextGray);
+            Text.Font = GameFont.Small;
+
+            if (ModOptions.Settings.Instance != null)
+            {
+                if (!treeView && Widgets.ButtonInvisible(treeRect))
+                {
+                    ModOptions.Settings.Instance.grimoireSkillTreeView = true;
+                    viewHeightKey = long.MinValue;
+                    SoundDefOf.Tick_High.PlayOneShotOnCamera();
+                }
+                if (treeView && Widgets.ButtonInvisible(listRect))
+                {
+                    ModOptions.Settings.Instance.grimoireSkillTreeView = false;
+                    viewHeightKey = long.MinValue;
+                    SoundDefOf.Tick_High.PlayOneShotOnCamera();
+                }
+            }
+            if (Mouse.IsOver(segOuter))
+            {
+                TooltipHandler.TipRegion(segOuter, UxTr(
+                    "TM_SkillTree_ToggleTip",
+                    "Switch between the branching Skill Tree (grouped by class stage with upgrade sub-branches and 1-of-3 Mastery forks) and the classic vertical list. Progress and ranks are identical in both views."));
+            }
+            x = segOuter.xMax + 7f;
 
             // Cast History mini-tab toggle
             Rect histBtnRect = new Rect(x, y, histBtnW, h);
@@ -704,7 +790,34 @@ namespace TorannMagic
 
         private void DrawBranchRespecButton(Rect rect, bool mage)
         {
-            bool canRespec = ClassProgression.TM_SkillPointRespec.CanRespec(pawn, mage, out int refundable, out string disableKey);
+            int curTick = Find.TickManager?.TicksGame ?? 0;
+            bool canRespec;
+            int refundable;
+            string disableKey;
+            if (mage)
+            {
+                if (cachedRespecMagicEpoch != filterEpoch || curTick - cachedRespecMagicTick >= 30 || curTick < cachedRespecMagicTick)
+                {
+                    cachedRespecMagicEpoch = filterEpoch;
+                    cachedRespecMagicTick = curTick;
+                    cachedRespecMagicCan = ClassProgression.TM_SkillPointRespec.CanRespec(pawn, true, out cachedRespecMagicRefund, out cachedRespecMagicKey);
+                }
+                canRespec = cachedRespecMagicCan;
+                refundable = cachedRespecMagicRefund;
+                disableKey = cachedRespecMagicKey;
+            }
+            else
+            {
+                if (cachedRespecMightEpoch != filterEpoch || curTick - cachedRespecMightTick >= 30 || curTick < cachedRespecMightTick)
+                {
+                    cachedRespecMightEpoch = filterEpoch;
+                    cachedRespecMightTick = curTick;
+                    cachedRespecMightCan = ClassProgression.TM_SkillPointRespec.CanRespec(pawn, false, out cachedRespecMightRefund, out cachedRespecMightKey);
+                }
+                canRespec = cachedRespecMightCan;
+                refundable = cachedRespecMightRefund;
+                disableKey = cachedRespecMightKey;
+            }
             string baseLbl = UxTr("TM_Respec_Btn", "Respec");
             string btnLabel = refundable > 0 ? $"{baseLbl} (+{refundable})" : baseLbl;
             string branchLabel = (mage ? "TM_Header" : "TM_HeaderMight").Translate().ToString();

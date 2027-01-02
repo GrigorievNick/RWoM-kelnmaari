@@ -72,6 +72,23 @@ namespace TorannMagic
 
             if (Find.TickManager.TicksGame % 600 == 0)
             {
+                string lichMastery = ClassProgression.SpellMastery.ActiveIdForDefName(base.Pawn, "TM_LichForm");
+                if (lichMastery == "lich_archmage" && Find.TickManager.TicksGame % 1800 == 0)
+                {
+                    var magic = base.Pawn.GetCompAbilityUserMagic();
+                    if (magic != null && magic.PowerModifier < 2)
+                        magic.PowerModifier += 1;
+                }
+                if (lichMastery == "lich_miasma" && base.Pawn.Spawned && base.Pawn.Map != null)
+                {
+                    var flow = AetherFlow.MapComponent_AetherFlow.For(base.Pawn.Map);
+                    if (flow != null && flow.SampleCell(base.Pawn.Position).Impurity0 >= 0.05f)
+                    {
+                        base.Pawn.GetCompAbilityUserMagic()?.Mana?.GainNeed(0.03f);
+                        var extraInj = base.Pawn.health.hediffSet.hediffs.OfType<Hediff_Injury>().FirstOrDefault();
+                        extraInj?.Heal(1.5f);
+                    }
+                }
                 List<Need> needs = base.Pawn.needs.AllNeeds;
                 for (int i = 0; i < needs.Count; i++)
                 {

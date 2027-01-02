@@ -73,13 +73,14 @@ namespace TorannMagic
                             ClassProgression.DruidTrials.Complete(druidTrial);
                             newPawn.jobs.StopAll();
                             FleckMaker.ThrowMicroSparks(newPawn.Position.ToVector3().normalized, newPawn.Map);
-                            float sev = Rand.Range(pwrVal, 2 * pwrVal);
+                            float sevMult = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_SootheAnimal") == "beguile_domination" ? 1.40f : 1f;
+                            float sev = Rand.Range(pwrVal, 2 * pwrVal) * sevMult;
                             HealthUtility.AdjustSeverity(newPawn, TorannMagicDefOf.TM_AntiManipulation, sev);
-                            sev = Rand.Range(pwrVal, 2 * pwrVal);
+                            sev = Rand.Range(pwrVal, 2 * pwrVal) * sevMult;
                             HealthUtility.AdjustSeverity(newPawn, TorannMagicDefOf.TM_AntiMovement, sev);
-                            sev = Rand.Range(pwrVal, 2 * pwrVal);
+                            sev = Rand.Range(pwrVal, 2 * pwrVal) * sevMult;
                             HealthUtility.AdjustSeverity(newPawn, TorannMagicDefOf.TM_AntiBreathing, sev);
-                            sev = Rand.Range(pwrVal, 2 * pwrVal);
+                            sev = Rand.Range(pwrVal, 2 * pwrVal) * sevMult;
                             HealthUtility.AdjustSeverity(newPawn, TorannMagicDefOf.TM_AntiSight, sev);
                             if (pwrVal > 0)
                             {
@@ -92,13 +93,14 @@ namespace TorannMagic
                         if (newPawn.kindDef.RaceProps.Animal && (this.TargetsAoE[i].Thing.Faction == null || this.TargetsAoE[i].Thing.HostileTo(base.CasterPawn.Faction)))
                         {
                             newPawn.mindState.mentalStateHandler.TryStartMentalState(MentalStateDefOf.ManhunterPermanent, null, true, false, false, null);
-                            float sev = Rand.Range(pwrVal, 2 * pwrVal);
+                            float sevMult = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_SootheAnimal") == "beguile_domination" ? 1.40f : 1f;
+                            float sev = Rand.Range(pwrVal, 2 * pwrVal) * sevMult;
                             HealthUtility.AdjustSeverity(newPawn, TorannMagicDefOf.TM_Manipulation, sev);
-                            sev = Rand.Range(pwrVal, 2 * pwrVal);
+                            sev = Rand.Range(pwrVal, 2 * pwrVal) * sevMult;
                             HealthUtility.AdjustSeverity(newPawn, TorannMagicDefOf.TM_Movement, sev);
-                            sev = Rand.Range(pwrVal, 2 * pwrVal);
+                            sev = Rand.Range(pwrVal, 2 * pwrVal) * sevMult;
                             HealthUtility.AdjustSeverity(newPawn, TorannMagicDefOf.TM_Breathing, sev);
-                            sev = Rand.Range(pwrVal, 2 * pwrVal);
+                            sev = Rand.Range(pwrVal, 2 * pwrVal) * sevMult;
                             HealthUtility.AdjustSeverity(newPawn, TorannMagicDefOf.TM_Sight, sev);
                             FleckMaker.ThrowMicroSparks(newPawn.Position.ToVector3().normalized, newPawn.Map);
                             if (pwrVal > 0)

@@ -2036,9 +2036,11 @@ namespace TorannMagic.AetherFlow
                 }
             }
 
-            // 2. Attacker on-hit Aether triggers (Non-Mage Modular Belt & Fighter Melee Aether Cleave)
+            // 2. Attacker on-hit Aether triggers (Non-Mage Modular Belt, Synergy triangle, Overchannel & Class Reactions)
             if (dinfo.Amount > 0f && dinfo.Instigator is Pawn attacker && attacker != __instance && !attacker.Dead)
             {
+                AetherClassSynergy.ApplyCombatSynergyDamage(attacker, __instance, ref dinfo);
+
                 if (AetherTacticalCombatUtility.IsNonGiftedPawn(attacker) && attacker.apparel?.WornApparel != null)
                 {
                     var worn = attacker.apparel.WornApparel;

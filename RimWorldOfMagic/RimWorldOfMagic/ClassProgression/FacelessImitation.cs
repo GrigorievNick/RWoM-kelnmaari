@@ -144,6 +144,8 @@ namespace TorannMagic.ClassProgression
             int rank=owner.GetCompAbilityUserMight().MightData.MightPowerSkill_Mimic.FirstOrDefault(s=>s.label=="TM_Mimic_pwr")?.level??0;
             float factor=1f+.05f*Mathf.Clamp(rank,0,5)+(path.MartialAlternate ? .2f : 0f)+(d.Virtuoso ? .5f : 0f);
             float echoFactor = FiniteSkillEffects.Factor(owner, FacelessMartialPath.Echo, 0, .03f);
+            if (SpellMastery.ActiveIdForDefName(owner, FacelessMartialPath.Echo) == "faceecho_sharp")
+                echoFactor *= 1.30f;
             if(kind==EchoKind.Remedy)
             {
                 var injury=target.health.hediffSet.hediffs.OfType<Hediff_Injury>().Where(h=>h.CanHealNaturally() && h.Severity>0)

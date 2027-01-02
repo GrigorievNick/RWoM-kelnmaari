@@ -296,9 +296,17 @@ namespace TorannMagic
                     hitThing = pawn2;
                 }
             }        
+            string sbM = ClassProgression.SpellMastery.ActiveIdForDefName(skillOwner ?? pawn, "TM_ShadowBolt");
+            float sbDmgMult = sbM == "abyssal_spike" ? 1.30f : 1f;
             if(hitThing != null)
             {
-                damageEntities(hitThing, Mathf.RoundToInt(Rand.Range(BaseDamage * .8f, BaseDamage * 1.4f) * this.arcaneDmg));
+                damageEntities(hitThing, Mathf.RoundToInt(Rand.Range(BaseDamage * .8f, BaseDamage * 1.4f) * this.arcaneDmg * sbDmgMult));
+            }
+            if (sbM == "void_leech")
+            {
+                var sMagic = (skillOwner ?? pawn)?.GetCompAbilityUserMagic();
+                if (sMagic?.Mana != null)
+                    sMagic.Mana.CurLevel = Mathf.Min(sMagic.Mana.MaxLevel, sMagic.Mana.CurLevel + sMagic.Mana.MaxLevel * 0.06f);
             }
             if (this.Map != null && Visuals.TM_WaylithShaderEngine.UseGpuShaders)
             {
@@ -320,7 +328,7 @@ namespace TorannMagic
             }
             TM_MoteMaker.ThrowShadowCleaveMote(this.ExactPosition, this.Map, 2f + (.4f * pwrVal), .05f, .1f, .3f, 0, (5f+ pwrVal), this.directionAngle);
             TorannMagicDefOf.TM_SoftExplosion.PlayOneShot(new TargetInfo(this.ExactPosition.ToIntVec3(), Map, false));
-            int num = GenRadial.NumCellsInRadius(1+(.4f* pwrVal));
+            int num = GenRadial.NumCellsInRadius(1 + (.4f * pwrVal) + (sbM == "abyss_resonance" ? 0.6f : 0f));
 
             Vector3 cleaveVector;
             IntVec3 intVec;

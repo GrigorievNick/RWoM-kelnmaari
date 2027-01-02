@@ -61,17 +61,21 @@ namespace TorannMagic
             MagicPowerSkill ver = comp.MagicData.MagicPowerSkill_ConsumeCorpse.FirstOrDefault((MagicPowerSkill x) => x.label == "TM_ConsumeCorpse_ver");
             MagicPowerSkill manaRegen = comp.MagicData.MagicPowerSkill_global_regen.FirstOrDefault((MagicPowerSkill x) => x.label == "TM_global_regen_pwr");
 
-            float radius = verbProps.defaultProjectile.projectile.explosionRadius;
+            string m = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_ConsumeCorpse_Mass");
+            float radius = verbProps.defaultProjectile.projectile.explosionRadius * (m == "massconsume_sweep" ? 1.35f : 1f);
+            float manaMult = m == "massconsume_miasma" ? 1.20f : 1f;
+            float decayStep = m == "massconsume_gorge" ? 0.05f : 0.10f;
+            float minRpct = m == "massconsume_gorge" ? 0.35f : 0.10f;
             Pawn filterExclusion = owner == caster ? null : caster;
             var consumeThings = new List<Thing>();
             TM_Calc.CollectThingsInRadius(caster.Map, currentTarget.Cell, radius, consumeThings,
                 t => Verb_ConsumeCorpse.Consumable(t, filterExclusion));
 
             float num = 0;
-            float dmgBonus = 1f + (ver.level * .15f);
+            float dmgBonus = (1f + (ver.level * .15f)) * (m == "massconsume_gorge" ? 1.20f : 1f);
             foreach (Thing t in consumeThings)
             {                
-                float rpct = Mathf.Clamp((1f - (num * .1f)), .1f, 1f);                
+                float rpct = Mathf.Clamp((1f - (num * decayStep)), minRpct, 1f) * manaMult;                
                 if (t is Pawn undead)
                 {
                     if (undead.health.hediffSet.HasHediff(TorannMagicDefOf.TM_UndeadHD))

@@ -38,6 +38,8 @@ namespace TorannMagic
                 RemoveBrandCasterGraphics();
                 RemoveBrandCasterRingGraphics();
             }
+            if (ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_DispelBranding") == "disbrand_refund" && magic.Mana != null)
+                magic.Mana.CurLevel = Mathf.Min(magic.Mana.MaxLevel, magic.Mana.CurLevel + 0.15f);
             return true;
         }
 

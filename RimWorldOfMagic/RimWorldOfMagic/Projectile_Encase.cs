@@ -88,7 +88,8 @@ namespace TorannMagic
                     }
                 }
 
-                if (pwrVal == 3)
+                string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(SpellOwner, "TM_Encase");
+                if (mastery == "encase_granite" || pwrVal == 3)
                 {
                     spawnDef = ThingDef.Named("Granite"); //900
                 }
@@ -104,8 +105,9 @@ namespace TorannMagic
                 {
                     spawnDef = ThingDef.Named("Sandstone"); //400
                 }
-                List<IntVec3> outerCells = GenRadial.RadialCellsAround(base.Position, this.def.projectile.explosionRadius + 1f, true).ToList();
-                List<IntVec3> innerCells = GenRadial.RadialCellsAround(base.Position, this.def.projectile.explosionRadius - 1f, true).ToList();
+                float rad = this.def.projectile.explosionRadius * (mastery == "encase_swift" ? 1.20f : 1f);
+                List<IntVec3> outerCells = GenRadial.RadialCellsAround(base.Position, rad + 1f, true).ToList();
+                List<IntVec3> innerCells = GenRadial.RadialCellsAround(base.Position, rad - 1f, true).ToList();
                 wallPositions = outerCells.Except(innerCells).Where(cell => cell.InBounds(map)).ToList();
                 foreach (var cell in wallPositions)
                     wall.Add(new TMDefs.Encase(cell, cell.GetTerrain(map)));
@@ -184,7 +186,8 @@ namespace TorannMagic
                         }
                     }
                 }
-                this.duration = Mathf.RoundToInt(1800 + (240 * verVal) * potency);
+                float durMult = mastery == "encase_granite" ? 1.30f : mastery == "encase_wild" ? 1.15f : 1f;
+                this.duration = Mathf.RoundToInt((1800 + (240 * verVal) * potency) * durMult);
                 this.initialized = true;
                 this.wallActive = true;
             }

@@ -3739,7 +3739,19 @@ namespace TorannMagic
                 ? this.MagicData.GetSkill_Efficiency(ability)?.level ?? 0
                 : ClassProgression.SpiritRebirthRuntime.SavedRank(this.MagicData, ability, "_eff");
             float multiplier = 1f - ability.upkeepEfficiencyPercent * level;
-            return (ability.upkeepEnergyCost * multiplier, ability.upkeepRegenCost * multiplier);
+            float energyMult = 1f;
+            float regenMult = 1f;
+            if ((ability.defName != null && ability.defName.StartsWith("TM_RayofHope", System.StringComparison.Ordinal)
+                && ClassProgression.SpellMastery.ActiveIdForDefName(Pawn, "TM_RayofHope") == "innerfire_frugal")
+                || (ability.defName != null && ability.defName.StartsWith("TM_Soothe", System.StringComparison.Ordinal)
+                && ClassProgression.SpellMastery.ActiveIdForDefName(Pawn, "TM_Soothe") == "soothe_calm")
+                || (ability.defName != null && ability.defName.StartsWith("TM_Shadow", System.StringComparison.Ordinal)
+                && ClassProgression.SpellMastery.ActiveIdForDefName(Pawn, "TM_Shadow") == "shadow_veil"))
+            {
+                energyMult = 0.75f;
+                regenMult = 0.60f;
+            }
+            return (ability.upkeepEnergyCost * multiplier * energyMult, ability.upkeepRegenCost * multiplier * regenMult);
         }
 
         public float ActualManaCost(TMAbilityDef magicDef)
@@ -3829,6 +3841,15 @@ namespace TorannMagic
             }
             adjustedManaCost *= ClassProgression.FiniteSkillEffects.CastCost(Pawn, magicDef.defName);
             adjustedManaCost *= ClassProgression.SpellMastery.GetManaCostFactor(Pawn, magicDef);
+            if (magicDef.defName != null
+                && (magicDef.defName.StartsWith("TM_DeathBolt", System.StringComparison.Ordinal)
+                    || magicDef.defName.StartsWith("TM_RaiseUndead", System.StringComparison.Ordinal))
+                && Pawn.health?.hediffSet?.HasHediff(TorannMagicDefOf.TM_LichHD) == true
+                && ClassProgression.SpellMastery.ActiveIdForDefName(Pawn, "TM_LichForm") == "lich_fleet")
+            {
+                adjustedManaCost *= 0.70f;
+            }
+            adjustedManaCost *= AetherFlow.AetherClassSynergy.GetOverchannelManaCostFactor(Pawn);
             if (this.Pawn.Map != null && this.Pawn.Map.gameConditionManager.ConditionIsActive(TorannMagicDefOf.TM_ManaStorm))
             {
                 float cost = Mathf.Max(adjustedManaCost *.5f, 0f);
@@ -5560,7 +5581,11 @@ namespace TorannMagic
             earthSprites = cell;
             earthSpriteType = mining ? 1 : 2;
             earthSpritesInArea = TM_Calc.GetSpriteArea(map)?[cell] == true;
-            nextEarthSpriteAction = Find.TickManager.TicksGame + (mining ? 300 : 20000);
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(Pawn, "TM_EarthSprites");
+            int delay = mining
+                ? (mastery == "sprites_delve" ? 180 : 300)
+                : (mastery == "sprites_frugal" ? 12000 : 20000);
+            nextEarthSpriteAction = Find.TickManager.TicksGame + delay;
         }
 
         internal void ClearEarthSprites()
@@ -7174,6 +7199,7 @@ namespace TorannMagic
             _mpRegenRate -= (_mpRegenRateUpkeep);
 
             _arcaneDmg += AetherFlow.AmbientAetherInfluenceUtility.GetMageSpellPowerOffset(this.Pawn);
+            _arcaneDmg += AetherFlow.AetherClassSynergy.GetOverchannelSpellPowerOffset(this.Pawn);
             _arcaneDmg += Golems.Extended.ArcaneBrand.Bonus(this.Pawn);
 
             //finalize (preserve external multipliers such as Isekai RPG Leveling applied in CompTick
@@ -7348,8 +7374,32 @@ namespace TorannMagic
                 unlockedVisualAspects = new List<string>();
         }
 
+        public bool aetherOverchannel = false;
+        private Dictionary<string, string> legacyMasteryChoices;
+
+        public string GetLegacyMastery(string spellId)
+        {
+            if (string.IsNullOrEmpty(spellId) || legacyMasteryChoices == null) return null;
+            return legacyMasteryChoices.TryGetValue(spellId, out string id) ? id : null;
+        }
+
+        public void SetLegacyMastery(string spellId, string choiceId)
+        {
+            if (string.IsNullOrEmpty(spellId)) return;
+            if (string.IsNullOrEmpty(choiceId))
+            {
+                legacyMasteryChoices?.Remove(spellId);
+                return;
+            }
+            legacyMasteryChoices ??= new Dictionary<string, string>();
+            legacyMasteryChoices[spellId] = choiceId;
+        }
+
         public override void PostExposeData()
         {
+            Scribe_Values.Look(ref this.aetherOverchannel, "TM_aetherOverchannel", false, false);
+            if (Scribe.mode != LoadSaveMode.Saving || (legacyMasteryChoices != null && legacyMasteryChoices.Count > 0))
+                Scribe_Collections.Look(ref this.legacyMasteryChoices, "TM_legacyMasteryChoices", LookMode.Value, LookMode.Value);
             ExposeVisualAspects();
             if (Scribe.mode != LoadSaveMode.Saving || (abilityBarProfile != null && !abilityBarProfile.IsEmpty))
                 Scribe_Deep.Look(ref abilityBarProfile, "TM_abilityBarProfile");

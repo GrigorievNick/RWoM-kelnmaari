@@ -11,7 +11,7 @@ namespace TorannMagic
         protected override void Configure(Building totem, Pawn owner, int power, int versatility)
         {
             var structure = (Building_TMTotem_Lightning)totem;
-            structure.pwrVal = power;
+            structure.pwrVal = power + (ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_SummonTotemLightning") == "toteml_volt" ? 1 : 0);
             structure.verVal = versatility;
         }
     }

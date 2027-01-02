@@ -52,7 +52,8 @@ namespace TorannMagic
                     }
                 }                
             }
-            float sev = ((.2f+sevBonus) + (.05f * pwrVal * comp.arcaneDmg)); 
+            float sev = ((.2f+sevBonus) + (.05f * pwrVal * comp.arcaneDmg))
+                * (ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_DistortSpirit") == "distort_potency" ? 1.35f : 1f); 
             foreach(Pawn p in pawnList)
             {
                 HealthUtility.AdjustSeverity(p, TorannMagicDefOf.TM_SpiritDistortionHD, sev);

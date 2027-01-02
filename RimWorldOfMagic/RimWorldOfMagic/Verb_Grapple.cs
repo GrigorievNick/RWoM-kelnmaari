@@ -48,7 +48,8 @@ namespace TorannMagic
                     if (ModCheck.Validate.GiddyUp.Core_IsInitialized()) ModCheck.GiddyUp.ForceDismount(victim);
                     victim.Position=body.Position;
                     victim.Notify_Teleported();
-                    victim.TakeDamage(new DamageInfo(DamageDefOf.Stun,10,10,-1,body,null,null,DamageInfo.SourceCategory.ThingOrUnknown,victim));
+                    float grappleStun = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Grapple") == "grapple_slam" ? 15f : 10f;
+                    victim.TakeDamage(new DamageInfo(DamageDefOf.Stun,grappleStun,10,-1,body,null,null,DamageInfo.SourceCategory.ThingOrUnknown,victim));
                 }
                 else MoteMaker.ThrowText(victim.DrawPos,victim.Map,"TM_ResistedSpell".Translate(),-1);
             }

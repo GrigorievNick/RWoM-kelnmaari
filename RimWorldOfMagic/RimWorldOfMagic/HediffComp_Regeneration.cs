@@ -15,6 +15,7 @@ namespace TorannMagic
         private int regenRate = 300;
         private int lastRegen = 0;
         private int hediffPwr = 0;
+        internal string masteryId;
 
         public string labelCap
         {
@@ -80,7 +81,8 @@ namespace TorannMagic
             this.age++;
             if(!this.Pawn.DestroyedOrNull() && !this.Pawn.Dead)
             {
-                if (age > lastRegen + regenRate)
+                int effRate = masteryId == "regen_rapid" ? 210 : regenRate;
+                if (age > lastRegen + effRate)
                 {
                     HealthUtility.AdjustSeverity(base.Pawn, this.Def, -0.3f);
                     this.lastRegen = this.age;
@@ -91,14 +93,15 @@ namespace TorannMagic
                     if (!TM_Calc.IsUndead(pawn))
                     {
                         
-                        int injuriesToHeal = ModOptions.Settings.Instance.AIHardMode && !pawn.IsColonist ? 2 : 1;
+                        int injuriesToHeal = (ModOptions.Settings.Instance.AIHardMode && !pawn.IsColonist ? 2 : 1) + (masteryId == "regen_vital" ? 1 : 0);
                         IEnumerable<Hediff_Injury> injuries = pawn.health.hediffSet.hediffs
                             .OfType<Hediff_Injury>()
                             .Where(injury => injury.CanHealNaturally())
                             .Take(injuriesToHeal);
 
                         var injuryList = injuries.ToList();
-                        float amountToHeal = pawn.IsColonist ? 4f + .5f * hediffPwr : 10f + 1.5f * hediffPwr;
+                        float healMult = masteryId == "regen_vital" ? 1.30f : masteryId == "regen_anima" ? 1.15f : 1f;
+                        float amountToHeal = (pawn.IsColonist ? 4f + .5f * hediffPwr : 10f + 1.5f * hediffPwr) * healMult;
                         if (injuryList.Count > 0) amountToHeal = HardModeHealing.AdjustHealAmount(pawn, amountToHeal, 0.04f);
                         foreach (Hediff_Injury injury in injuryList)
                         {
@@ -121,6 +124,7 @@ namespace TorannMagic
             Scribe_Values.Look<int>(ref this.regenRate, "regenRate", 300, false);
             Scribe_Values.Look<int>(ref this.lastRegen, "lastRegen", 0, false);
             Scribe_Values.Look<int>(ref this.hediffPwr, "hediffPwr", 0, false);
+            Scribe_Values.Look(ref masteryId, "TM_regenMastery");
         }
 
     }

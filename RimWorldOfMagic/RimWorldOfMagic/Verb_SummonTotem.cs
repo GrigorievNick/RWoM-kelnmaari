@@ -56,9 +56,19 @@ namespace TorannMagic
             var cell = LandingCell(currentTarget.Cell, map);
             int power = Mathf.Clamp(TM_Calc.GetSkillPowerLevel(owner, TorannMagicDefOf.TM_Totems), 0, 5);
             int versatility = Mathf.Clamp(TM_Calc.GetSkillVersatilityLevel(owner, TorannMagicDefOf.TM_Totems), 0, 5);
+            string baseMastery = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Totems");
+            string specificMastery = ClassProgression.SpellMastery.ActiveIdForDefName(owner, (Ability?.Def as TMAbilityDef)?.defName);
+            if (baseMastery == "totems_master") power += 1;
+            float durMult = 1f;
+            if (baseMastery == "totems_artisan") durMult *= 1.35f;
+            else if (baseMastery == "totems_ley") durMult *= 1.15f;
+            if (specificMastery == "toteml_endure" || specificMastery == "toteme_endure" || specificMastery == "totemh_endure") durMult *= 1.40f;
+            else if (specificMastery == "toteml_wild" || specificMastery == "toteme_wild" || specificMastery == "totemh_anima") durMult *= 1.25f;
             var spawned = TM_Action.SingleSpawnLoop(body, new SpawnThings { def = TotemDef, spawnCount = 1 }, cell, map,
-                2500 + 375 * versatility, true, false, body.Faction, false, Material);
+                Mathf.RoundToInt((2500 + 375 * versatility) * durMult), true, false, body.Faction, false, Material);
             if (!(spawned is Building totem) || !totem.Spawned) return false;
+            if (baseMastery == "totems_ley")
+                AetherFlow.MapComponent_AetherFlow.For(map)?.InjectAetherAt(cell, 0.50f, AetherFlow.TMAetherImpurityRegistry.SlotAnimaGrace, 0.65f);
             Configure(totem, owner, power, versatility);
             for (int i = 0; i < 3; i++)
             {

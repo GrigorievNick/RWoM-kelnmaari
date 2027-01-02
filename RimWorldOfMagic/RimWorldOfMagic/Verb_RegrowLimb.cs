@@ -52,7 +52,11 @@ namespace TorannMagic
             if (map == null || !currentTarget.IsValid || !currentTarget.Cell.InBounds(map)) return false;
             var rect = CellRect.CenteredOn(currentTarget.Cell, 1);
             rect.ClipInsideMap(map);
-            return rect.CenterCell.Standable(map) && Place(ThingDef.Named("SeedofRegrowth"), rect.CenterCell, map);
+            var owner = ClassProgression.SpiritRebirthCasting.SkillOwner(CasterPawn, Ability);
+            bool bounty = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_RegrowLimb") == "regrow_bounty";
+            if (!rect.CenterCell.Standable(map) || !Place(ThingDef.Named("SeedofRegrowth"), rect.CenterCell, map)) return false;
+            if (bounty) Place(ThingDef.Named("SeedofRegrowth"), rect.CenterCell, map);
+            return true;
         }
 
         public static void SingleSpawnLoop(SpawnThings spawnables, IntVec3 position, Map map)

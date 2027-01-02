@@ -79,7 +79,9 @@ namespace TorannMagic
                 this.angle = Rand.Range(-3f, 3f);
                 this.CheckSpawnSustainer();
                 this.strikePos = base.Position;
-                this.targettingAge = 300 - (50 * verVal);
+                string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(SourcePawn, "TM_OrbitalStrike");
+                float delayMult = mastery == "orbital_lock" ? 0.55f : mastery == "orbital_void" ? 0.75f : 1f;
+                this.targettingAge = Mathf.RoundToInt((300 - (50 * verVal)) * delayMult);
                 this.initialized = true;
             }
 
@@ -88,8 +90,11 @@ namespace TorannMagic
             if (!detonated && this.age == (this.targettingAge + this.beamDuration))
             {
                 detonated = true;
-                TM_MoteMaker.MakePowerBeamMoteColor(this.strikePos, base.Map, this.radius * 4f, 2f, .5f, .1f, .5f, colorInt.ToColor);                
-                GenExplosion.DoExplosion(this.strikePos, map, this.def.projectile.explosionRadius, DamageDefOf.Bomb, SpellInstigator, Mathf.RoundToInt((25 + 5*pwrVal) * this.arcaneDmg), 0, null, def, this.equipmentDef, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0f, false);
+                string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(SourcePawn, "TM_OrbitalStrike");
+                float dmgMult = mastery == "orbital_annihilation" ? 1.35f : mastery == "orbital_void" ? 1.15f : 1f;
+                float blastRad = this.def.projectile.explosionRadius + (mastery == "orbital_annihilation" ? 1.5f : 0f);
+                TM_MoteMaker.MakePowerBeamMoteColor(this.strikePos, base.Map, blastRad * 4f, 2f, .5f, .1f, .5f, colorInt.ToColor);                
+                GenExplosion.DoExplosion(this.strikePos, map, blastRad, DamageDefOf.Bomb, SpellInstigator, Mathf.RoundToInt((25 + 5*pwrVal) * this.arcaneDmg * dmgMult), 0, null, def, this.equipmentDef, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0f, false);
                 Effecter OSEffect = TorannMagicDefOf.TM_OSExplosion.Spawn();
                 OSEffect.Trigger(new TargetInfo(this.strikePos, this.Map, false), new TargetInfo(this.strikePos, this.Map, false));
                 OSEffect.Cleanup();

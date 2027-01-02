@@ -949,7 +949,7 @@ namespace TorannMagic.AetherFlow
                     {
                         breeze.FlowRotation = initialDir;
                         int pwrLvl = comp.MagicData?.MagicPowerSkill_Cantrips?.FirstOrDefault(x => x.label == "TM_Cantrips_pwr")?.level ?? 0;
-                        breeze.PowerMultiplier = 1.0f + 0.08f * Mathf.Clamp(pwrLvl, 0, 15);
+                        breeze.PowerMultiplier = (1.0f + 0.08f * Mathf.Clamp(pwrLvl, 0, 15)) * (ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_AetherBreeze") == "abreeze_strong" ? 1.30f : 1f);
                     }
 
                     GenSpawn.Spawn(thing, deployPos, map, Rot4.North, WipeMode.Vanish);

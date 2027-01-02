@@ -20,6 +20,8 @@ namespace TorannMagic
 
             Pawn pawn = this.launcher as Pawn;
             Pawn victim = hitThing as Pawn;
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(SpellInstigator as Pawn, "TM_Firebolt");
+            float dmgMult = mastery == "firebolt_magma" ? 1.30f : (mastery == "firebolt_wild" ? 1.15f : 1f);
             if (!projected && pawn != null)
             {
                 CompAbilityUserMagic comp = pawn.GetCompAbilityUserMagic();
@@ -34,19 +36,23 @@ namespace TorannMagic
             }
             
             using (CaptureInfiniteExplosion())
-                GenExplosion.DoExplosion(base.Position, map, 0.4f, TMDamageDefOf.DamageDefOf.Firebolt, SpellInstigator, Mathf.RoundToInt(this.def.projectile.GetDamageAmount(1, null) * arcaneDmg * (1 + infinitePower)), 0, this.def.projectile.soundExplode, def, this.equipmentDef, this.intendedTarget.Thing, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0.6f, false);
+                GenExplosion.DoExplosion(base.Position, map, 0.4f, TMDamageDefOf.DamageDefOf.Firebolt, SpellInstigator, Mathf.RoundToInt(this.def.projectile.GetDamageAmount(1, null) * arcaneDmg * dmgMult * (1 + infinitePower)), 0, this.def.projectile.soundExplode, def, this.equipmentDef, this.intendedTarget.Thing, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0.6f, false);
             CellRect cellRect = CellRect.CenteredOn(base.Position, 3);
             cellRect.ClipInsideMap(map);
 
             victim = base.Position.GetFirstPawn(map);
             if (victim != null)
             {                
-                int dmg = Mathf.RoundToInt(((this.def.projectile.GetDamageAmount(1,null) / 3) * pwrVal)* arcaneDmg);  //projectile = 16
+                int dmg = Mathf.RoundToInt(((this.def.projectile.GetDamageAmount(1,null) / 3) * pwrVal) * arcaneDmg * dmgMult);  //projectile = 16
                 if (!projected && ModOptions.Settings.Instance.AIHardMode && this.launcher is Pawn && !pawn.IsColonist)
                 {
                     dmg += 10;
                 }
                 damageEntities(victim, dmg, TMDamageDefOf.DamageDefOf.Firebolt);
+                if (mastery == "firebolt_wild" && !victim.Dead && Rand.Chance(0.45f))
+                {
+                    RimWorld.FireUtility.TryAttachFire(victim, 0.45f, SpellInstigator);
+                }
             }
         }
 

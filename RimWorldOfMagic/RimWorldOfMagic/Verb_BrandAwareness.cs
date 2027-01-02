@@ -50,6 +50,9 @@ namespace TorannMagic
             var marker = target.health.hediffSet.GetFirstHediffOfDef(Effect)?.TryGetComp<HediffComp_BrandingBase>();
             if (marker == null) return false;
             marker.BranderPawn = owner;
+            string brM = SpellMastery.ActiveIdForDefName(owner, Ability?.Def?.defName);
+            if (brM != null && brM.EndsWith("_potency", System.StringComparison.Ordinal))
+                marker.parent.Severity += 0.5f;
             GolemancerTrials.CompleteBrand(trial);
             if (owner != CasterPawn) GolemancerLifecycle.SyncBrandControl(magic);
             DrawBrand(target);

@@ -63,7 +63,7 @@ namespace TorannMagic.ClassProgression
 
     public sealed class SniperOpeningBullet : SniperWeaponBullet
     {
-        public override int DamageAmount => Mathf.Max(1, Mathf.RoundToInt(base.DamageAmount * 1.2f));
+        public override int DamageAmount => Mathf.Max(1, Mathf.RoundToInt(base.DamageAmount * 1.2f * (SpellMastery.ActiveIdForDefName(TechniqueOwner(launcher), "TM_SniperSingleOpening") == "open_lethal" ? 1.25f : 1f)));
     }
 
     public sealed class JobDriver_SniperSingleOpening : JobDriver

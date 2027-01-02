@@ -13,7 +13,8 @@ namespace TorannMagic
 
         internal static bool Tend(Pawn patient, int power, int versatility)
         {
-            var injuries = EligibleWounds(patient).Take(2 + power).ToList();
+            int bonus = ClassProgression.SpellMastery.ActiveIdForDefName(patient, "TM_FirstAid") == "firstaid_deep" ? 2 : 0;
+            var injuries = EligibleWounds(patient).Take(2 + power + bonus).ToList();
             foreach (var injury in injuries)
                 injury.Tended(Rand.Range(0f, .4f) + .1f * versatility, 1f);
             return injuries.Count > 0;

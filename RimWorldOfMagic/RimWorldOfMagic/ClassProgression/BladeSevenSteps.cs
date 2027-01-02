@@ -178,7 +178,8 @@ namespace TorannMagic.ClassProgression
             if (!Active || lastStep >= step) return;
             lastStep = step;
             if (hitIds.Count >= 7) return;
-            if (!Verb_BladePassage.TryBuildStrikeDamage(pawn, .55f, out var damage)) return;
+            float b7Factor = SpellMastery.ActiveIdForDefName(Source ?? pawn, "TM_BladeSevenSteps") == "b7s_keen" ? .70f : .55f;
+            if (!Verb_BladePassage.TryBuildStrikeDamage(pawn, b7Factor, out var damage)) return;
             var victim = GenAdj.AdjacentCells.Select(offset=>pawn.Position + offset)
                 .Where(cell=>cell.InBounds(pawn.Map)).Select(cell=>cell.GetFirstPawn(pawn.Map))
                 .Where(p=>p != null && p.Spawned && !p.Dead && !p.Downed && !p.IsPrisoner && p.HostileTo(pawn) &&

@@ -20,21 +20,30 @@ namespace TorannMagic
             if (comp == null) return false;
             comp.PruneSentinels();
             bool shattered = false;
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_ShatterSentinel");
             foreach (var sentinel in comp.summonedSentinels.ToArray())
             {
                 if (sentinel?.Spawned != true) continue;
-                ShatterSentinel(sentinel, sentinel.Map, owner);
+                IntVec3 pos = sentinel.Position;
+                Map smap = sentinel.Map;
+                ShatterSentinel(sentinel, smap, owner, mastery);
                 if (!sentinel.Destroyed) sentinel.Destroy(DestroyMode.Vanish);
                 comp.summonedSentinels.Remove(sentinel);
+                if (mastery == "shatter_swift" && comp.Mana != null)
+                    comp.Mana.CurLevel = Mathf.Min(comp.Mana.MaxLevel, comp.Mana.CurLevel + 0.12f);
+                else if (mastery == "shatter_wild" && smap != null && pos.InBounds(smap))
+                    AetherFlow.MapComponent_AetherFlow.For(smap)?.InjectAetherAt(
+                        pos, 0.65f, AetherFlow.TMAetherImpurityRegistry.SlotWildSurge, 0.72f);
                 shattered = true;
             }
             return shattered;
         }
 
-        private void ShatterSentinel(Thing sentinel, Map map, Pawn owner)
+        private void ShatterSentinel(Thing sentinel, Map map, Pawn owner, string mastery = null)
         {
             IntVec3 origin = sentinel.Position;
-            float radius = 4f;
+            float radius = mastery == "shatter_seismic" ? 5.5f : 4f;
+            float dmgMult = mastery == "shatter_seismic" ? 1.35f : mastery == "shatter_wild" ? 1.15f : 1f;
             Vector3 center = sentinel.DrawPos;            
 
             List<IntVec3> damageRing = GenRadial.RadialCellsAround(origin, radius, true).ToList();
@@ -48,11 +57,11 @@ namespace TorannMagic
                     if (allThings[j] is Pawn)
                     {
                         Pawn p = allThings[j] as Pawn;
-                        TM_Action.DamageEntities(p, p.health.hediffSet.GetRandomNotMissingPart(DamageDefOf.Blunt, BodyPartHeight.Undefined, BodyPartDepth.Outside, null), Rand.Range(14, 22), DamageDefOf.Blunt, owner);
+                        TM_Action.DamageEntities(p, p.health.hediffSet.GetRandomNotMissingPart(DamageDefOf.Blunt, BodyPartHeight.Undefined, BodyPartDepth.Outside, null), Rand.Range(14, 22) * dmgMult, DamageDefOf.Blunt, owner);
                     }
                     else if (allThings[j] is Building)
                     {
-                        TM_Action.DamageEntities(allThings[j], null, Rand.Range(56, 88), DamageDefOf.Blunt, owner);
+                        TM_Action.DamageEntities(allThings[j], null, Rand.Range(56, 88) * dmgMult, DamageDefOf.Blunt, owner);
                     }
                     else
                     {

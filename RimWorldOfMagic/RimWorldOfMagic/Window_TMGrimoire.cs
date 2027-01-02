@@ -160,6 +160,19 @@ namespace TorannMagic
             classScroll = Vector2.zero;
             detailsScroll = Vector2.zero;
             filtersBuilt = false;
+            lastFilterCheckFrame = -1;
+            lastFilterCheckTick = -99999;
+            learnedMagicCountSnapshot = -1;
+            learnedMightCountSnapshot = -1;
+            cachedMagicTreeKey = long.MinValue;
+            cachedMightTreeKey = long.MinValue;
+            cachedMagicListKey = long.MinValue;
+            cachedMightListKey = long.MinValue;
+            cachedDetailsKey = long.MinValue;
+            cachedRespecMagicTick = -99999;
+            cachedRespecMightTick = -99999;
+            cachedHistPawnId = -1;
+            cachedEligibleFrame = -1;
             progressionSnapshot = null;
             progressionRevision = 0;
             penalizedWorkSkills = null;
@@ -224,9 +237,13 @@ namespace TorannMagic
             bool hasAuraSelector = Visuals.ClassAuraPreference.HasSelectorFor(pawn);
             float compactAspectH = (hasAspectSelector || hasAuraSelector) ? 58f : 0f;
             Rect view = new Rect(0f, 0f, viewWidth, Mathf.Max(headerH + 40f + compactAspectH + ResourcesPanelHeight(bars.Count) + MeasureViewHeightCached(viewWidth) + InitiationControlsHeight(), inRect.height));
+            activeCenterVisTop = scrollPos.y - 80f;
+            activeCenterVisBottom = scrollPos.y + inRect.height + 80f;
             Widgets.BeginScrollView(inRect, ref scrollPos, view);
             try
             {
+                activeCenterVisTop = scrollPos.y - 80f;
+                activeCenterVisBottom = scrollPos.y + inRect.height + 80f;
                 float y = 0f;
                 DrawHeaderWithColonistSwitcher(new Rect(0f, y, viewWidth, 32f));
                 RenderTexture portrait = PortraitsCache.Get(pawn, new Vector2(72f, 96f), Rot4.South);
@@ -341,6 +358,238 @@ namespace TorannMagic
 
         #region Magic
 
+        private sealed class MagicListCardLayout
+        {
+            public MagicPower Power;
+            public TMAbilityDef Ability;
+            public string Title;
+            public string Desc;
+            public float OffsetY;
+            public float CardHeight;
+            public float HeaderHeight;
+            public float DescHeight;
+            public float DescWidth;
+            public bool ShowAutoBtn;
+            public float ExtraRightW;
+            public bool DirectClassAccess;
+            public List<MagicPowerSkill> Skills;
+            public string FiniteId;
+            public int FiniteLines;
+        }
+
+        private sealed class MightListCardLayout
+        {
+            public MightPower Power;
+            public TMAbilityDef Ability;
+            public string Title;
+            public string Desc;
+            public float OffsetY;
+            public float CardHeight;
+            public float HeaderHeight;
+            public float DescHeight;
+            public float DescWidth;
+            public bool ShowAutoBtn;
+            public float ExtraRightW;
+            public List<MightPowerSkill> Skills;
+            public string FiniteId;
+            public int FiniteLines;
+        }
+
+        private long cachedMagicListKey = long.MinValue;
+        private List<MagicListCardLayout> cachedMagicListCards;
+        private float cachedMagicListHeight;
+        private long cachedMightListKey = long.MinValue;
+        private List<MightListCardLayout> cachedMightListCards;
+        private float cachedMightListHeight;
+        private MagicListCardLayout activeMagicCardLayout;
+        private MightListCardLayout activeMightCardLayout;
+
+        private long ComputeListCacheKey(float width, bool isMagic)
+        {
+            long key = (long)(width * 4f) * 4 + (compactLayout ? 1 : 0) + (DebugSettings.godMode ? 2 : 0);
+            unchecked
+            {
+                key = key * 31 + (isMagic ? 11 : 23);
+                key = key * 31 + (pawn?.thingIDNumber ?? 0);
+                key = key * 31 + filterEpoch;
+                key = key * 31 + progressionRevision;
+                key = key * 31 + (filterLearnedOnly ? 1 : 0);
+                key = key * 31 + (planModeActive ? 1 : 0);
+                key = key * 31 + TotalStagedActionsCount * 97 + TotalSavedPlanStepsCount;
+                key = key * 31 + StringComparer.Ordinal.GetHashCode(spellSearchQuery ?? string.Empty);
+                key = key * 31 + StringComparer.Ordinal.GetHashCode(LanguageDatabase.activeLanguage?.folderName ?? string.Empty);
+                if (isMagic && magic?.MagicData != null)
+                {
+                    var mp = magic.MagicData.AllMagicPowers;
+                    for (int i = 0; i < mp.Count; i++)
+                        if (mp[i] != null) key = key * 31 + mp[i].level + (mp[i].learned ? 7 : 0);
+                    var ms = magic.MagicData.AllMagicPowerSkills;
+                    for (int i = 0; i < ms.Count; i++)
+                        if (ms[i] != null) key = key * 31 + ms[i].level;
+                }
+                else if (!isMagic && might?.MightData != null)
+                {
+                    var wp = might.MightData.AllMightPowers;
+                    for (int i = 0; i < wp.Count; i++)
+                        if (wp[i] != null) key = key * 31 + wp[i].level + (wp[i].learned ? 7 : 0);
+                    var ws = might.MightData.AllMightPowerSkills;
+                    for (int i = 0; i < ws.Count; i++)
+                        if (ws[i] != null) key = key * 31 + ws[i].level;
+                }
+            }
+            return key;
+        }
+
+        private void EnsureMagicListCache(float width)
+        {
+            long key = ComputeListCacheKey(width, isMagic: true);
+            if (cachedMagicListCards != null && cachedMagicListKey == key)
+                return;
+            var list = new List<MagicListCardLayout>();
+            float curY = 0f;
+            if (HasMagicPage && magic?.MagicData != null && magicRenderable != null)
+            {
+                float descWidth = width - 24f - IconSize - 10f;
+                float skillW = width - 16f - 50f;
+                var all = magic.MagicData.AllMagicPowers;
+                for (int i = 0; i < all.Count; i++)
+                {
+                    MagicPower power = all[i];
+                    TMAbilityDef ability = power?.abilityDef as TMAbilityDef;
+                    if (ability == null || !magicRenderable.Contains(power) || !MatchesMagicPowerFilter(power))
+                        continue;
+                    string desc = power.abilityDescDef?.description;
+                    if (power.level > 0 && power.level < power.maxLevel && power.nextLevelAbilityDescDef?.description != null)
+                        desc += "\n\n" + "TM_MCU_NextLevel".Translate() + "\n" + power.nextLevelAbilityDescDef.description;
+                    Text.Font = GameFont.Tiny;
+                    float descHeight = string.IsNullOrEmpty(desc) ? 0f : Text.CalcHeight(desc, descWidth);
+                    string title = MagicTitle(power);
+                    bool showAutoBtn = CanShowMagicAutocastButton(ability, power);
+                    float extraRightW = showAutoBtn ? 64f : 0f;
+                    float headerHeight = PowerHeaderHeight(title, width, extraRightW);
+                    bool directClassAccess = HasClassicClassUpgradeAccess(power);
+                    List<MagicPowerSkill> skills = GetMagicSkills(power, ability, directClassAccess);
+                    float skillRows = 0f;
+                    for (int k = 0; k < skills.Count; k++)
+                    {
+                        MagicPowerSkill sk = skills[k];
+                        int displayLevel = MagicSkillDisplayLevel(ability, sk, directClassAccess) + StagedMagicSkillExtra(ability, sk, power);
+                        int displayMax = MagicSkillDisplayMax(sk, directClassAccess);
+                        int savedPreview = planModeActive ? 0 : SavedMagicSkillCount(power, ability, sk);
+                        string txt = MagicSkillRow(ability, sk, displayLevel, displayMax);
+                        if (savedPreview > 0) txt += $" [→+{savedPreview}]";
+                        skillRows += SkillRowHeight(txt, skillW) + 10f;
+                    }
+                    string finiteId = PrimaryAbilityDefName(power.TMabilityDefs, ability);
+                    int finiteLines = GetInlineFiniteSkillLineCount(finiteId, skills.Count);
+                    for (int fl = 0; fl < finiteLines; fl++)
+                    {
+                        int dispRank = ClassProgression.FiniteSkillTrees.Rank(pawn, finiteId, fl) + StagedFiniteSkillExtra(finiteId, false, fl);
+                        int savedPreview = planModeActive ? 0 : SavedFiniteSkillCount(finiteId, false, fl);
+                        string txt = FiniteSkillRowText(finiteId, fl, dispRank);
+                        if (savedPreview > 0) txt += $" [→+{savedPreview}]";
+                        skillRows += SkillRowHeight(txt, skillW) + 10f;
+                    }
+                    float cardHeight = Mathf.Max(IconSize, headerHeight + descHeight) + skillRows + 16f + 8f;
+                    list.Add(new MagicListCardLayout
+                    {
+                        Power = power,
+                        Ability = ability,
+                        Title = title,
+                        Desc = desc,
+                        OffsetY = curY,
+                        CardHeight = cardHeight,
+                        HeaderHeight = headerHeight,
+                        DescHeight = descHeight,
+                        DescWidth = descWidth,
+                        ShowAutoBtn = showAutoBtn,
+                        ExtraRightW = extraRightW,
+                        DirectClassAccess = directClassAccess,
+                        Skills = skills,
+                        FiniteId = finiteId,
+                        FiniteLines = finiteLines
+                    });
+                    curY += cardHeight + 10f;
+                }
+            }
+            cachedMagicListCards = list;
+            cachedMagicListHeight = curY;
+            cachedMagicListKey = key;
+        }
+
+        private void EnsureMightListCache(float width)
+        {
+            long key = ComputeListCacheKey(width, isMagic: false);
+            if (cachedMightListCards != null && cachedMightListKey == key)
+                return;
+            var list = new List<MightListCardLayout>();
+            float curY = 0f;
+            if (might != null && might.IsMightUser && might.MightData != null && mightRenderable != null)
+            {
+                float descWidth = width - 24f - IconSize - 10f;
+                float skillW = width - 16f - 50f;
+                var all = might.MightData.AllMightPowers;
+                for (int i = 0; i < all.Count; i++)
+                {
+                    MightPower power = all[i];
+                    TMAbilityDef ability = power?.abilityDef as TMAbilityDef;
+                    if (ability == null || !mightRenderable.Contains(power) || !MatchesMightPowerFilter(power))
+                        continue;
+                    string desc = MightPowerDescription(power);
+                    Text.Font = GameFont.Tiny;
+                    float descHeight = string.IsNullOrEmpty(desc) ? 0f : Text.CalcHeight(desc, descWidth);
+                    string title = MightTitle(power);
+                    bool showAutoBtn = CanShowMightAutocastButton(ability, power);
+                    float extraRightW = showAutoBtn ? 64f : 0f;
+                    float headerHeight = PowerHeaderHeight(title, width, extraRightW);
+                    List<MightPowerSkill> skills = GetMightSkills(ability);
+                    float skillRows = 0f;
+                    for (int k = 0; k < skills.Count; k++)
+                    {
+                        MightPowerSkill sk = skills[k];
+                        int stagedExtra = StagedMightSkillExtra(ability, sk, power);
+                        int savedPreview = planModeActive ? 0 : SavedMightSkillCount(power, ability, sk);
+                        string rowText = stagedExtra > 0
+                            ? MightSkillRow(ability, sk) + $" (+{stagedExtra})"
+                            : (savedPreview > 0 ? MightSkillRow(ability, sk) + $" [→+{savedPreview}]" : MightSkillRow(ability, sk));
+                        skillRows += SkillRowHeight(rowText, skillW) + 10f;
+                    }
+                    string finiteId = PrimaryAbilityDefName(power.TMabilityDefs, ability);
+                    int finiteLines = GetInlineFiniteSkillLineCount(finiteId, skills.Count);
+                    for (int fl = 0; fl < finiteLines; fl++)
+                    {
+                        int dispRank = ClassProgression.FiniteSkillTrees.Rank(pawn, finiteId, fl) + StagedFiniteSkillExtra(finiteId, true, fl);
+                        int savedPreview = planModeActive ? 0 : SavedFiniteSkillCount(finiteId, true, fl);
+                        string txt = FiniteSkillRowText(finiteId, fl, dispRank);
+                        if (savedPreview > 0) txt += $" [→+{savedPreview}]";
+                        skillRows += SkillRowHeight(txt, skillW) + 10f;
+                    }
+                    float cardHeight = Mathf.Max(IconSize, headerHeight + descHeight) + skillRows + 16f + 8f;
+                    list.Add(new MightListCardLayout
+                    {
+                        Power = power,
+                        Ability = ability,
+                        Title = title,
+                        Desc = desc,
+                        OffsetY = curY,
+                        CardHeight = cardHeight,
+                        HeaderHeight = headerHeight,
+                        DescHeight = descHeight,
+                        DescWidth = descWidth,
+                        ShowAutoBtn = showAutoBtn,
+                        ExtraRightW = extraRightW,
+                        Skills = skills,
+                        FiniteId = finiteId,
+                        FiniteLines = finiteLines
+                    });
+                    curY += cardHeight + 10f;
+                }
+            }
+            cachedMightListCards = list;
+            cachedMightListHeight = curY;
+            cachedMightListKey = key;
+        }
+
         private float DrawMagicSection(Rect view, float y)
         {
             Text.Font = GameFont.Medium;
@@ -355,55 +604,66 @@ namespace TorannMagic
             y = DrawSpiritWork(view, y);
             y = DrawStatBlock(view, y, "TM_Stats", magicStats);
 
-            foreach (MagicPower power in magic.MagicData.AllMagicPowers)
+            EnsureMagicListCache(view.width);
+            float baseY = y;
+            float extraY = 0f;
+            var cards = cachedMagicListCards;
+            for (int i = 0; i < cards.Count; i++)
             {
-                TMAbilityDef ability = power.abilityDef as TMAbilityDef;
-                if (ability == null || !magicRenderable.Contains(power) || !MatchesMagicPowerFilter(power))
-                {
+                var c = cards[i];
+                float cy = baseY + c.OffsetY + extraY;
+                if (cy + c.CardHeight < activeCenterVisTop || cy > activeCenterVisBottom)
                     continue;
+                float endY;
+                activeMagicCardLayout = c;
+                try
+                {
+                    endY = DrawMagicPowerCard(view, cy, c.Power, points);
                 }
-                y = DrawMagicPowerCard(view, y, power, points);
+                finally
+                {
+                    activeMagicCardLayout = null;
+                }
+                float expectedEnd = cy + c.CardHeight + 10f;
+                if (endY > expectedEnd + 0.01f)
+                    extraY += endY - expectedEnd;
             }
-            return y + 12f;
+            return baseY + cachedMagicListHeight + extraY + 12f;
         }
 
+        // Preserve exact signature (Rect, float, MagicPower, int) for addon Harmony patches (e.g. RWOM-Metamagic).
         private float DrawMagicPowerCard(Rect view, float y, MagicPower power, int points)
         {
-            TMAbilityDef ability = (TMAbilityDef)power.abilityDef;
-            string desc = power.abilityDescDef?.description;
-            if (power.level > 0 && power.level < power.maxLevel && power.nextLevelAbilityDescDef?.description != null)
+            MagicListCardLayout layout = activeMagicCardLayout;
+            if (layout == null || !ReferenceEquals(layout.Power, power))
             {
-                desc += "\n\n" + "TM_MCU_NextLevel".Translate() + "\n" + power.nextLevelAbilityDescDef.description;
+                var cards = cachedMagicListCards;
+                if (cards != null)
+                {
+                    for (int i = 0; i < cards.Count; i++)
+                    {
+                        if (ReferenceEquals(cards[i].Power, power))
+                        {
+                            layout = cards[i];
+                            break;
+                        }
+                    }
+                }
+                if (layout == null) return y;
             }
-            float descWidth = view.width - 24f - IconSize - 10f;
-            float descHeight = PowerDescriptionHeight(power, view.width);
-            string title = MagicTitle(power);
-            bool showAutoBtn = CanShowMagicAutocastButton(ability, power);
-            float extraRightW = showAutoBtn ? 64f : 0f;
-            float headerHeight = PowerHeaderHeight(title, view.width, extraRightW);
-            bool directClassAccess = HasClassicClassUpgradeAccess(power);
-            List<MagicPowerSkill> skills = GetMagicSkills(power, ability, directClassAccess);
-            float skillRows = 0f;
-            foreach (MagicPowerSkill sk in skills)
-            {
-                int displayLevel = MagicSkillDisplayLevel(ability, sk, directClassAccess) + StagedMagicSkillExtra(ability, sk, power);
-                int displayMax = MagicSkillDisplayMax(sk, directClassAccess);
-                int savedPreview = planModeActive ? 0 : SavedMagicSkillCount(power, ability, sk);
-                string txt = MagicSkillRow(ability, sk, displayLevel, displayMax);
-                if (savedPreview > 0) txt += $" [→+{savedPreview}]";
-                skillRows += SkillRowHeight(txt, view.width - 16f - 50f) + 10f;
-            }
-            string finiteId = PrimaryAbilityDefName(power.TMabilityDefs, ability);
-            int finiteLines = GetInlineFiniteSkillLineCount(finiteId, skills.Count);
-            for (int fl = 0; fl < finiteLines; fl++)
-            {
-                int dispRank = ClassProgression.FiniteSkillTrees.Rank(pawn, finiteId, fl) + StagedFiniteSkillExtra(finiteId, false, fl);
-                int savedPreview = planModeActive ? 0 : SavedFiniteSkillCount(finiteId, false, fl);
-                string txt = FiniteSkillRowText(finiteId, fl, dispRank);
-                if (savedPreview > 0) txt += $" [→+{savedPreview}]";
-                skillRows += SkillRowHeight(txt, view.width - 16f - 50f) + 10f;
-            }
-            float cardHeight = Mathf.Max(IconSize, headerHeight + descHeight) + skillRows + 16f + 8f;
+            TMAbilityDef ability = layout.Ability;
+            string desc = layout.Desc;
+            float descWidth = layout.DescWidth;
+            float descHeight = layout.DescHeight;
+            string title = layout.Title;
+            bool showAutoBtn = layout.ShowAutoBtn;
+            float extraRightW = layout.ExtraRightW;
+            float headerHeight = layout.HeaderHeight;
+            bool directClassAccess = layout.DirectClassAccess;
+            List<MagicPowerSkill> skills = layout.Skills;
+            string finiteId = layout.FiniteId;
+            int finiteLines = layout.FiniteLines;
+            float cardHeight = layout.CardHeight;
 
             Rect card = new Rect(0f, y, view.width, cardHeight);
             TorannMagic.Utils.TMIsekaiUI.Panel(card);
@@ -440,7 +700,8 @@ namespace TorannMagic
             }
             if (Widgets.ButtonText(prevBtn, "▶"))
                 TriggerSpellPreview(ability);
-            TooltipHandler.TipRegion(prevBtn, "TM_VfxPreview_Tooltip".CanTranslate() ? "TM_VfxPreview_Tooltip".Translate().ToString() : "Preview ability VFX");
+            if (Mouse.IsOver(prevBtn))
+                TooltipHandler.TipRegion(prevBtn, "TM_VfxPreview_Tooltip".CanTranslate() ? "TM_VfxPreview_Tooltip".Translate().ToString() : "Preview ability VFX");
             DrawMagicPowerAction(action, power, points);
 
             if (!string.IsNullOrEmpty(desc))
@@ -715,50 +976,65 @@ namespace TorannMagic
 
             y = DrawStatBlock(view, y, "TM_StatsMight", mightStats);
 
-            foreach (MightPower power in might.MightData.AllMightPowers)
+            EnsureMightListCache(view.width);
+            float baseY = y;
+            float extraY = 0f;
+            var cards = cachedMightListCards;
+            for (int i = 0; i < cards.Count; i++)
             {
-                TMAbilityDef ability = power.abilityDef as TMAbilityDef;
-                if (ability == null || !mightRenderable.Contains(power) || !MatchesMightPowerFilter(power))
-                {
+                var c = cards[i];
+                float cy = baseY + c.OffsetY + extraY;
+                if (cy + c.CardHeight < activeCenterVisTop || cy > activeCenterVisBottom)
                     continue;
+                float endY;
+                activeMightCardLayout = c;
+                try
+                {
+                    endY = DrawMightPowerCard(view, cy, c.Power, points);
                 }
-                y = DrawMightPowerCard(view, y, power, points);
+                finally
+                {
+                    activeMightCardLayout = null;
+                }
+                float expectedEnd = cy + c.CardHeight + 10f;
+                if (endY > expectedEnd + 0.01f)
+                    extraY += endY - expectedEnd;
             }
-            return y + 12f;
+            return baseY + cachedMightListHeight + extraY + 12f;
         }
 
+        // Preserve exact signature (Rect, float, MightPower, int) for addon Harmony patches (e.g. RWOM-Metamagic).
         private float DrawMightPowerCard(Rect view, float y, MightPower power, int points)
         {
-            TMAbilityDef ability = (TMAbilityDef)power.abilityDef;
-            string desc = MightPowerDescription(power);
-            float descWidth = view.width - 24f - IconSize - 10f;
-            float descHeight = PowerDescriptionHeight(power, view.width);
-            string title = MightTitle(power);
-            bool showAutoBtn = CanShowMightAutocastButton(ability, power);
-            float extraRightW = showAutoBtn ? 64f : 0f;
-            float headerHeight = PowerHeaderHeight(title, view.width, extraRightW);
-            List<MightPowerSkill> skills = GetMightSkills(ability);
-            float skillRows = 0f;
-            foreach (MightPowerSkill sk in skills)
+            MightListCardLayout layout = activeMightCardLayout;
+            if (layout == null || !ReferenceEquals(layout.Power, power))
             {
-                int stagedExtra = StagedMightSkillExtra(ability, sk, power);
-                int savedPreview = planModeActive ? 0 : SavedMightSkillCount(power, ability, sk);
-                string rowText = stagedExtra > 0
-                    ? MightSkillRow(ability, sk) + $" (+{stagedExtra})"
-                    : (savedPreview > 0 ? MightSkillRow(ability, sk) + $" [→+{savedPreview}]" : MightSkillRow(ability, sk));
-                skillRows += SkillRowHeight(rowText, view.width - 16f - 50f) + 10f;
+                var cards = cachedMightListCards;
+                if (cards != null)
+                {
+                    for (int i = 0; i < cards.Count; i++)
+                    {
+                        if (ReferenceEquals(cards[i].Power, power))
+                        {
+                            layout = cards[i];
+                            break;
+                        }
+                    }
+                }
+                if (layout == null) return y;
             }
-            string finiteId = PrimaryAbilityDefName(power.TMabilityDefs, ability);
-            int finiteLines = GetInlineFiniteSkillLineCount(finiteId, skills.Count);
-            for (int fl = 0; fl < finiteLines; fl++)
-            {
-                int dispRank = ClassProgression.FiniteSkillTrees.Rank(pawn, finiteId, fl) + StagedFiniteSkillExtra(finiteId, true, fl);
-                int savedPreview = planModeActive ? 0 : SavedFiniteSkillCount(finiteId, true, fl);
-                string txt = FiniteSkillRowText(finiteId, fl, dispRank);
-                if (savedPreview > 0) txt += $" [→+{savedPreview}]";
-                skillRows += SkillRowHeight(txt, view.width - 16f - 50f) + 10f;
-            }
-            float cardHeight = Mathf.Max(IconSize, headerHeight + descHeight) + skillRows + 16f + 8f;
+            TMAbilityDef ability = layout.Ability;
+            string desc = layout.Desc;
+            float descWidth = layout.DescWidth;
+            float descHeight = layout.DescHeight;
+            string title = layout.Title;
+            bool showAutoBtn = layout.ShowAutoBtn;
+            float extraRightW = layout.ExtraRightW;
+            float headerHeight = layout.HeaderHeight;
+            List<MightPowerSkill> skills = layout.Skills;
+            string finiteId = layout.FiniteId;
+            int finiteLines = layout.FiniteLines;
+            float cardHeight = layout.CardHeight;
 
             Rect card = new Rect(0f, y, view.width, cardHeight);
             TorannMagic.Utils.TMIsekaiUI.Panel(card);
@@ -795,7 +1071,8 @@ namespace TorannMagic
             }
             if (Widgets.ButtonText(prevBtn, "▶"))
                 TriggerSpellPreview(ability);
-            TooltipHandler.TipRegion(prevBtn, "TM_VfxPreview_Tooltip".CanTranslate() ? "TM_VfxPreview_Tooltip".Translate().ToString() : "Preview ability VFX");
+            if (Mouse.IsOver(prevBtn))
+                TooltipHandler.TipRegion(prevBtn, "TM_VfxPreview_Tooltip".CanTranslate() ? "TM_VfxPreview_Tooltip".Translate().ToString() : "Preview ability VFX");
             DrawMightPowerAction(action, power, points);
 
             if (!string.IsNullOrEmpty(desc))
@@ -1274,7 +1551,8 @@ namespace TorannMagic
             if (Event.current != null && GUI.skin?.label != null)
             {
                 GUIStyle style = BuildLabelStyle(TextAnchor.UpperLeft);
-                return Mathf.Max(20f, style.CalcHeight(new GUIContent(text ?? string.Empty), width) + 6f);
+                sharedCalcContent.text = text ?? string.Empty;
+                return Mathf.Max(20f, style.CalcHeight(sharedCalcContent, width) + 6f);
             }
             return Mathf.Max(20f, Text.CalcHeight(text, width) + 6f);
         }
@@ -1294,6 +1572,11 @@ namespace TorannMagic
                 key = key * 31 + (filterLearnedOnly ? 1 : 0);
                 key = key * 31 + (planModeActive ? 1 : 0);
                 key = key * 31 + (showCastHistoryTab ? 1 : 0);
+                key = key * 31 + ((ModOptions.Settings.Instance == null || ModOptions.Settings.Instance.grimoireSkillTreeView) ? 1 : 0);
+                key = key * 31 + StringComparer.Ordinal.GetHashCode(selectedTreeMagicGroupFilter ?? string.Empty);
+                key = key * 31 + StringComparer.Ordinal.GetHashCode(selectedTreeMightGroupFilter ?? string.Empty);
+                key = key * 31 + (selectedTreeMagicAbility?.shortHash ?? 0);
+                key = key * 31 + (selectedTreeMightAbility?.shortHash ?? 0);
                 key = key * 31 + (castHistoryAllColony ? 1 : 0);
                 key = key * 31 + castHistoryModeFilter;
                 key = key * 31 + (showCastHistoryTab ? TMCastHistory.Revision : 0);
@@ -1304,6 +1587,9 @@ namespace TorannMagic
                         key = key * 31 + skill.Level;
                 key = key * 31 + (AbilityKnowledgeComp.ActiveFor(pawn)?.Spells.Count ?? 0);
                 key = key * 31 + (ClassProgression.ClassIdentity.Component(pawn)?.State?.Revision ?? 0);
+                key = key * 31 + ClassProgression.SpellMastery.MasteryRevision;
+                key = key * 31 + filterEpoch;
+                key = key * 31 + StringComparer.Ordinal.GetHashCode(LanguageDatabase.activeLanguage?.folderName ?? string.Empty);
                 key = key * 31 + TotalStagedActionsCount * 97 + TotalSavedPlanStepsCount;
                 if (HasMagicPage && magic.MagicData != null)
                 {
@@ -1343,36 +1629,36 @@ namespace TorannMagic
                 return MeasureCastHistoryHeight(width);
 
             EnsureFilters();
+            if (ModOptions.Settings.Instance == null || ModOptions.Settings.Instance.grimoireSkillTreeView)
+            {
+                float th = 12f;
+                if (HasMagicPage && magic.MagicData != null)
+                    th += MeasureSkillTreeSectionHeight(width, isMagic: true) + 10f;
+                if (might != null && might.IsMightUser && might.MightData != null)
+                    th += MeasureSkillTreeSectionHeight(width, isMagic: false) + 10f;
+                if (magic?.MagicData != null && magicRenderable != null)
+                {
+                    var sleepingTree = GrimoireKnowledge.SleepingSpells(pawn);
+                    if (sleepingTree.Count > 0) th += 42f + sleepingTree.Count * 56f;
+                }
+                return th;
+            }
             float h = 12f;
             if (HasMagicPage && magic.MagicData != null)
             {
                 h += 30f + (compactLayout ? ClassProgressHeight : 0f) + 22f;                       // header + info panel + gap + section label
                 h += SpiritWorkHeight(width);
                 h += StatBlockHeight(magicStats, width);
-                foreach (MagicPower power in magic.MagicData.AllMagicPowers)
-                {
-                    TMAbilityDef ability = power.abilityDef as TMAbilityDef;
-                    if (ability == null || !magicRenderable.Contains(power) || !MatchesMagicPowerFilter(power))
-                    {
-                        continue;
-                    }
-                    h += MagicPowerCardHeight(width, power) + 10f;
-                }
+                EnsureMagicListCache(width);
+                h += cachedMagicListHeight;
                 h += 12f;
             }
             if (might != null && might.IsMightUser && might.MightData != null)
             {
                 h += 30f + (compactLayout ? ClassProgressHeight : 0f) + 22f;
                 h += StatBlockHeight(mightStats, width);
-                foreach (MightPower power in might.MightData.AllMightPowers)
-                {
-                    TMAbilityDef ability = power.abilityDef as TMAbilityDef;
-                    if (ability == null || !mightRenderable.Contains(power) || !MatchesMightPowerFilter(power))
-                    {
-                        continue;
-                    }
-                    h += MightPowerCardHeight(width, power) + 10f;
-                }
+                EnsureMightListCache(width);
+                h += cachedMightListHeight;
                 h += 12f;
             }
             var sleeping = GrimoireKnowledge.SleepingSpells(pawn);
@@ -1389,6 +1675,11 @@ namespace TorannMagic
         private HashSet<MagicPower> magicRenderable;
         private HashSet<MightPower> mightRenderable;
         private bool filtersBuilt;
+        private int filterEpoch;
+        private int lastFilterCheckFrame = -1;
+        private int lastFilterCheckTick = -99999;
+        private int learnedMagicCountSnapshot = -1;
+        private int learnedMightCountSnapshot = -1;
         private ClassProgression.ClassProgressionState progressionSnapshot;
         private int progressionRevision;
         private bool spaceResearchSnapshot;
@@ -1396,22 +1687,95 @@ namespace TorannMagic
         private HashSet<MagicPower> learnedMagicSnapshot = new HashSet<MagicPower>();
         private HashSet<MightPower> learnedMightSnapshot = new HashSet<MightPower>();
 
+        private int CountLearnedMagic()
+        {
+            if (!HasMagicPage || magic?.MagicData == null) return 0;
+            var list = magic.MagicData.AllMagicPowers;
+            int c = 0;
+            for (int i = 0; i < list.Count; i++)
+                if (list[i] != null && list[i].learned) c++;
+            return c;
+        }
+
+        private int CountLearnedMight()
+        {
+            if (might == null || !might.IsMightUser || might.MightData == null) return 0;
+            var list = might.MightData.AllMightPowers;
+            int c = 0;
+            for (int i = 0; i < list.Count; i++)
+                if (list[i] != null && list[i].learned) c++;
+            return c;
+        }
+
+        private static int SafeFrameCount()
+        {
+            try { return UnityData.IsInMainThread ? Time.frameCount : -1; }
+            catch { return -1; }
+        }
+
+        private static int SafeTickCount()
+        {
+            try { return Current.Game?.tickManager?.TicksGame ?? 0; }
+            catch { return 0; }
+        }
+
         private void EnsureFilters()
         {
-            ClassProgression.ClassEnrollment.ReconcileStrandedWandererTraits(pawn);
             var progression = ClassProgression.ClassIdentity.Component(pawn)?.State;
+            int curProgRev = progression?.Revision ?? 0;
+            bool curSpace = Odyssey.SpaceSpellProgression.ResearchComplete;
+            int curFrame = SafeFrameCount();
+            int curTick = SafeTickCount();
+
+            if (curFrame >= 0
+                && filtersBuilt
+                && ReferenceEquals(progressionSnapshot, progression)
+                && progressionRevision == curProgRev
+                && spaceResearchSnapshot == curSpace)
+            {
+                int lm = CountLearnedMagic();
+                int lw = CountLearnedMight();
+                if (lm == learnedMagicCountSnapshot
+                    && lw == learnedMightCountSnapshot
+                    && (lastFilterCheckFrame == curFrame || (curTick - lastFilterCheckTick >= 0 && curTick - lastFilterCheckTick < 30)))
+                {
+                    return;
+                }
+            }
+
+            ClassProgression.ClassEnrollment.ReconcileStrandedWandererTraits(pawn);
             var activeChaos = new HashSet<MagicPower>(TM_ChaosProgression.ActivePowers(magic));
-            var learnedMagic = new HashSet<MagicPower>(HasMagicPage
-                ? magic.MagicData.AllMagicPowers.Where(p => p?.learned == true) : Enumerable.Empty<MagicPower>());
-            var learnedMight = new HashSet<MightPower>(might?.IsMightUser == true
-                ? might.MightData.AllMightPowers.Where(p => p?.learned == true) : Enumerable.Empty<MightPower>());
-            if (filtersBuilt && ReferenceEquals(progressionSnapshot, progression) && progressionRevision == (progression?.Revision ?? 0)
-                && spaceResearchSnapshot == Odyssey.SpaceSpellProgression.ResearchComplete
-                && chaosSnapshot.SetEquals(activeChaos) && learnedMagicSnapshot.SetEquals(learnedMagic)
+            var learnedMagic = new HashSet<MagicPower>();
+            if (HasMagicPage && magic?.MagicData != null)
+            {
+                var mp = magic.MagicData.AllMagicPowers;
+                for (int i = 0; i < mp.Count; i++)
+                    if (mp[i] != null && mp[i].learned) learnedMagic.Add(mp[i]);
+            }
+            var learnedMight = new HashSet<MightPower>();
+            if (might?.IsMightUser == true && might.MightData != null)
+            {
+                var wp = might.MightData.AllMightPowers;
+                for (int i = 0; i < wp.Count; i++)
+                    if (wp[i] != null && wp[i].learned) learnedMight.Add(wp[i]);
+            }
+
+            lastFilterCheckFrame = curFrame;
+            lastFilterCheckTick = curTick;
+
+            if (filtersBuilt
+                && ReferenceEquals(progressionSnapshot, progression)
+                && progressionRevision == curProgRev
+                && spaceResearchSnapshot == curSpace
+                && chaosSnapshot.SetEquals(activeChaos)
+                && learnedMagicSnapshot.SetEquals(learnedMagic)
                 && learnedMightSnapshot.SetEquals(learnedMight))
             {
+                learnedMagicCountSnapshot = learnedMagic.Count;
+                learnedMightCountSnapshot = learnedMight.Count;
                 return;
             }
+
             magicStats = HasMagicPage && magic.MagicData != null
                 ? new List<MagicPowerSkill>
                 {
@@ -1439,11 +1803,14 @@ namespace TorannMagic
             magicRenderable = RenderableMagicPowers();
             mightRenderable = RenderableMightPowers();
             filtersBuilt = true;
+            filterEpoch++;
             progressionSnapshot = progression;
-            progressionRevision = progression?.Revision ?? 0;
-            spaceResearchSnapshot = Odyssey.SpaceSpellProgression.ResearchComplete;
+            progressionRevision = curProgRev;
+            spaceResearchSnapshot = curSpace;
             learnedMagicSnapshot = learnedMagic;
             learnedMightSnapshot = learnedMight;
+            learnedMagicCountSnapshot = learnedMagic.Count;
+            learnedMightCountSnapshot = learnedMight.Count;
         }
 
         // Shared abilities have separate saved owners in different class lists.
@@ -1974,16 +2341,38 @@ namespace TorannMagic
             return null;
         }
 
+        private static GUISkin cachedLabelSkin;
+        private static readonly GUIStyle[] cachedLabelStyles = new GUIStyle[3 * 9];
+        private static readonly GUIContent sharedCalcContent = new GUIContent();
+
         private static GUIStyle BuildLabelStyle(TextAnchor anchor)
         {
-            GUIStyle style = new GUIStyle(GUI.skin.label) { alignment = anchor, wordWrap = true };
-            // match vanilla font metrics, otherwise Text.CalcHeight underestimates
-            // and IMGUI labels clip the text
-            switch (Text.Font)
+            GUISkin skin = GUI.skin;
+            if (skin == null)
+                return new GUIStyle { alignment = anchor, wordWrap = true };
+            if (!ReferenceEquals(cachedLabelSkin, skin))
             {
-                case GameFont.Tiny: style.fontSize = 12; break;
-                case GameFont.Small: style.fontSize = 14; break;
-                case GameFont.Medium: style.fontSize = 16; break;
+                cachedLabelSkin = skin;
+                Array.Clear(cachedLabelStyles, 0, cachedLabelStyles.Length);
+            }
+            int fIdx = (int)Text.Font;
+            if (fIdx < 0 || fIdx > 2) fIdx = 1;
+            int aIdx = (int)anchor;
+            if (aIdx < 0 || aIdx > 8) aIdx = 0;
+            int slot = fIdx * 9 + aIdx;
+            GUIStyle style = cachedLabelStyles[slot];
+            if (style == null)
+            {
+                style = new GUIStyle(skin.label) { alignment = anchor, wordWrap = true };
+                // match vanilla font metrics, otherwise Text.CalcHeight underestimates
+                // and IMGUI labels clip the text
+                switch ((GameFont)fIdx)
+                {
+                    case GameFont.Tiny: style.fontSize = 12; break;
+                    case GameFont.Small: style.fontSize = 14; break;
+                    case GameFont.Medium: style.fontSize = 16; break;
+                }
+                cachedLabelStyles[slot] = style;
             }
             return style;
         }

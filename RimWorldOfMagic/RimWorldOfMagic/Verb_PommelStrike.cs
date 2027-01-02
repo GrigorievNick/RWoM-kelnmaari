@@ -23,7 +23,8 @@ namespace TorannMagic
 
         internal static void Strike(Pawn body, Pawn target, CompAbilityUserMight owner)
         {
-            var damage = new DamageInfo(DamageDefOf.Stun, 10, 0, -1, body);
+            float pommelMult = ClassProgression.SpellMastery.ActiveIdForDefName(owner?.Pawn ?? body, "TM_PommelStrike") == "pommel_heavy" ? 1.35f : 1f;
+            var damage = new DamageInfo(DamageDefOf.Stun, Mathf.RoundToInt(10 * pommelMult), 0, -1, body);
             int power = owner?.MightData.MightPowerSkill_FieldTraining
                 .FirstOrDefault(skill => skill.label == "TM_FieldTraining_pwr")?.level ?? 0;
             float factor = power >= 2 ? 4f : 2f;
@@ -33,7 +34,7 @@ namespace TorannMagic
                 var weapon = body.equipment?.Primary;
                 float amount = part != null && weapon != null ? 3 * factor : 4;
                 float penetration = part == null ? 2 : weapon == null ? 12 : 6 * factor;
-                damage = new DamageInfo(TMDamageDefOf.DamageDefOf.TM_DisablingBlow, amount * ClassProgression.FiniteSkillEffects.Factor(owner?.Pawn, "TM_PommelStrike", 0, .03f), penetration, -1, body,
+                damage = new DamageInfo(TMDamageDefOf.DamageDefOf.TM_DisablingBlow, amount * pommelMult * ClassProgression.FiniteSkillEffects.Factor(owner?.Pawn, "TM_PommelStrike", 0, .03f), penetration, -1, body,
                     part, part != null ? weapon?.def : null, DamageInfo.SourceCategory.ThingOrUnknown, target);
                 var start = body.DrawPos;
                 start.z += .7f;

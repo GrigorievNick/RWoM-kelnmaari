@@ -16,6 +16,8 @@ namespace TorannMagic
             if (oldest == null) return false;
             oldest.Destroy(DestroyMode.Vanish);
             magic.SyncEnchanterStoneControl();
+            if (SpellMastery.ActiveIdForDefName(magic.Pawn, "TM_DismissEnchanterStones") == "disstone_refund" && magic.Mana != null)
+                magic.Mana.CurLevel = UnityEngine.Mathf.Min(magic.Mana.MaxLevel, magic.Mana.CurLevel + 0.15f);
             return true;
         }
     }

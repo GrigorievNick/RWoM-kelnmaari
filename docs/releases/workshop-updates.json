@@ -1,15 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "mods": [
     {
       "id": "content",
       "packageId": "Torann.ARimworldOfMagic",
       "workshopId": 3823345404,
       "name": "A RimWorld of Magic",
-      "version": "1.7.2.143",
-      "updatedDate": "2027-01-01",
+      "version": "1.7.2.144",
+      "updatedDate": "2027-01-02",
       "changelog": [
+        {
+          "version": "1.7.2.144",
+          "date": "2027-01-02",
+          "note": "Aether class synergy tags & soft counter triangle (Pure/Anima/Wild/Necrotic/Void/Might), Overchannel toggle, 996 unique manual 3-branch spell specializations (all Magic, Might, scroll, Odyssey & 59 Kure classes) with legacy-save support, branching Grimoire Skill Tree (stages 1-4, multiclass/Chaos/Wanderer/scroll groups, inline FiniteSkillTrees, upgraded Undead Flesh Evolution tree, bottom mastery fork bar, full tooltips), 64-89x Grimoire perf overhaul, segmented [Tree | List] toggle + DisplayOptions checkbox (9 langs), and fix RWOM-Metamagic Harmony crash by restoring DrawMagicPowerCard/DrawMightPowerCard signatures."
+        },
         {
           "version": "1.7.2.143",
           "date": "2027-01-01",
@@ -64,11 +69,6 @@
           "version": "1.7.2.133",
           "date": "2026-12-30",
           "note": "Bugfix & UX batch: fix Biotech child reading loop with TM_Grimoire/TM_CombatManual (Patch_BookUtility_TryGetRandomBookToRead); fix missing mana bar gizmo when a Mage also gains TM_Gifted; allow RWOM-Race-Support TM_RS_RacialBonus informational hediff during Spirit Rebirth; replace dead-end Spirit Rebirth block on non-transferable hediffs (e.g. Psylink) with a confirmation dialog listing all effects that will be removed (persisted per-job consent); count Commander Work Crew hauls/repairs/emergencies per accepted ally with credited/uncredited feedback and add missing TM_CommanderNoTakers key; add direct Wanderer Survey a waypoint gizmo button on the pawn bar; 9-language Keyed parity; update SpiritRitualJob and IntegrationPackage regression expectations."
-        },
-        {
-          "version": "1.7.2.132",
-          "date": "2026-12-29",
-          "note": "Odyssey V3 visual overhaul (15 DLC-faithful building sprites, 4-direction Small/Large Magical Thrusters, aligned _Core/_Vortex/CrystalGlow layers, refreshed Odyssey item/pawn/mote/UI/world textures — 60 PNGs); Odyssey radius expansion (Mana Beacon, Atmosphere Dome, Combat & Thermal shields to 10 cells, Grav Engine & Extender to 30 cells, Magical Oxygen 0.13 mana/s); AetherFlow integration for Mana Siphon (Both/AetherOnly/MagesOnly source modes, ambient harvest, pipe intake) and Magofuel Reservoir (pure-Aether synthesis: 30 charge -> 1 magofuel, no chemfuel, WorkGiver_LoadSynthChemfuel skip, full legacy fallback when AetherFlow disabled); ScenPart_MagicalShipArrival fix for multi-layer ruins/floors and starter thruster exhaust clearance; 9-language Odyssey localization parity."
         }
       ]
     },

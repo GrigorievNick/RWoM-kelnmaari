@@ -26,7 +26,8 @@ namespace TorannMagic
                         MagicMapComponent mmc = map.GetComponent<MagicMapComponent>();
                         if(mmc != null)
                         {
-                            mmc.weatherControlExpiration = 12000 + Find.TickManager.TicksGame;
+                            int astormExtra = ClassProgression.SpellMastery.ActiveIdForDefName(CasterPawn, "TM_AlterStorm") == "astorm_long" ? 6000 : 0;
+                            mmc.weatherControlExpiration = 12000 + astormExtra + Find.TickManager.TicksGame;
                         }
                         WeatherDef newWeather = TorannMagicDefOf.TM_HailstormWD;
                         map.weatherDecider.DisableRainFor(0);

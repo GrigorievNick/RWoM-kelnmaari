@@ -105,6 +105,9 @@ namespace TorannMagic
             {
                 TMAbilityDef ad = (TMAbilityDef)this.Ability.Def;
                 int dmgNum = Mathf.RoundToInt(ClassProgression.BladeMartialCast.StrikeDamage(body,owner) * ad.weaponDamageFactor * (1 + (.1f * pwrVal)));
+                string seisM = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_SeismicSlash");
+                if (seisM == "seismic_rend") dmgNum = Mathf.RoundToInt(dmgNum * 1.30f);
+                else if (seisM == "seismic_gale") dmgNum = Mathf.RoundToInt(dmgNum * 1.15f);
                 
                 if (!this.CasterPawn.IsColonist && ModOptions.Settings.Instance.AIHardMode)
                 {

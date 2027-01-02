@@ -145,7 +145,12 @@ namespace TorannMagic
                     int verClamped = Mathf.Clamp(VerVal, 0, 8);
                     float effScaled = effClamped * (15f / 8f);
                     float pwrScaled = pwrClamped * (15f / 8f);
-                    int burstShotsForPwr = pwrClamped >= 8 ? 6 : pwrClamped >= 5 ? 5 : pwrClamped >= 3 ? 4 : 3;
+                    string bitMastery = ClassProgression.SpellMastery.ActiveIdForDefName(Pawn, "TM_TechnoBit");
+                    int burstShotsForPwr = (pwrClamped >= 8 ? 6 : pwrClamped >= 5 ? 5 : pwrClamped >= 3 ? 4 : 3)
+                        + (bitMastery == "technobit_barrage" ? 2 : 0);
+                    float repairAmtMult = bitMastery == "technobit_engineer" ? 1.40f : 1f;
+                    float repairCdMult = bitMastery == "technobit_engineer" ? 0.70f : 1f;
+                    float burstCdMult = bitMastery == "technobit_barrage" ? 0.75f : 1f;
 
                     if (Find.TickManager.TicksGame % 600 == 0 && !body.Drafted)
                     {
@@ -159,12 +164,22 @@ namespace TorannMagic
                             comp.Mana.CurLevel -= Math.Max(0f, .05f * (1f - .04f * verClamped));
                             HealthUtility.AdjustSeverity(body, HediffDef.Named("TM_BitAssistHD"), .5f + 2f * verClamped);
                             comp.MagicUserXP += Rand.Range(6,8);
+                            if (bitMastery == "technobit_ley" && body.Map != null)
+                            {
+                                var flow = AetherFlow.MapComponent_AetherFlow.For(body.Map);
+                                if (flow != null)
+                                {
+                                    if (flow.SampleCell(body.Position).Density >= 0.50f)
+                                        comp.Mana.CurLevel = Mathf.Min(comp.Mana.MaxLevel, comp.Mana.CurLevel + 0.008f);
+                                    flow.InjectAetherAt(body.Position, 0.25f, AetherFlow.TMAetherImpurityRegistry.SlotAnimaGrace, 0.55f);
+                                }
+                            }
                             ticksBitWorking = 8;
                             moteLoc = target.DrawPos;
                         }
                     }
 
-                    if(comp.useTechnoBitRepairToggle && Find.TickManager.TicksGame % Math.Max(1, Mathf.RoundToInt(160 - 3 * effScaled)) == 0 && body.Drafted && comp.Mana.CurLevel >= (.03f - .0006f * effScaled))
+                    if(comp.useTechnoBitRepairToggle && Find.TickManager.TicksGame % Math.Max(1, Mathf.RoundToInt((160 - 3 * effScaled) * repairCdMult)) == 0 && body.Drafted && comp.Mana.CurLevel >= (.03f - .0006f * effScaled))
                     {
                         Thing damagedThing = TM_Calc.FindNearbyDamagedThing(body, Mathf.RoundToInt(5 + .33f * effScaled));
                         if (damagedThing != null)
@@ -173,7 +188,7 @@ namespace TorannMagic
                             if (repairBuilding != null)
                             {
                                 var trial = ClassProgression.TechnomancerTrials.CaptureRepair(this, repairBuilding, body);
-                                repairBuilding.HitPoints = Mathf.Min(Mathf.RoundToInt(repairBuilding.HitPoints + (Rand.Range(8, 12) + (.5f * effScaled))), repairBuilding.MaxHitPoints);
+                                repairBuilding.HitPoints = Mathf.Min(Mathf.RoundToInt(repairBuilding.HitPoints + (Rand.Range(8, 12) + (.5f * effScaled)) * repairAmtMult), repairBuilding.MaxHitPoints);
                                 repairBuilding.Map.listerBuildingsRepairable.Notify_BuildingRepaired(repairBuilding);
                                 ClassProgression.TechnomancerTrials.CompleteRepair(trial);
                                 comp.Mana.CurLevel -= Math.Max(0f,.03f - .0006f * effScaled);
@@ -184,7 +199,7 @@ namespace TorannMagic
                             Pawn damagedRobot = damagedThing as Pawn;
                             if (damagedRobot != null)
                             {
-                                TM_Action.DoAction_HealPawn(body, damagedRobot, 1, (4 + .4f * effScaled), applyMagicalFatigue: false);
+                                TM_Action.DoAction_HealPawn(body, damagedRobot, 1, (4 + .4f * effScaled) * repairAmtMult, applyMagicalFatigue: false);
                                 comp.Mana.CurLevel -= Math.Max(0f,.03f - .0006f * effScaled);
                                 comp.MagicUserXP += Rand.Range(4, 6);
                                 this.ticksBitWorking = 5;
@@ -193,14 +208,14 @@ namespace TorannMagic
                         }
                     }
 
-                    if (comp.useTechnoBitRepairToggle && Find.TickManager.TicksGame % Math.Max(1, Mathf.RoundToInt(600 - 6 * effScaled)) == 0 && !body.Drafted && comp.Mana.CurLevel >= .05f)
+                    if (comp.useTechnoBitRepairToggle && Find.TickManager.TicksGame % Math.Max(1, Mathf.RoundToInt((600 - 6 * effScaled) * repairCdMult)) == 0 && !body.Drafted && comp.Mana.CurLevel >= .05f)
                     {
                         Thing damagedThing = TM_Calc.FindNearbyDamagedThing(body, Mathf.RoundToInt(10 + .5f * effScaled));
                         Building repairBuilding = damagedThing as Building;
                         if (repairBuilding != null)
                         {
                             var trial = ClassProgression.TechnomancerTrials.CaptureRepair(this, repairBuilding, body);
-                            repairBuilding.HitPoints = Mathf.Min(repairBuilding.HitPoints + Mathf.RoundToInt(25 + 2f * effScaled), repairBuilding.MaxHitPoints);
+                            repairBuilding.HitPoints = Mathf.Min(repairBuilding.HitPoints + Mathf.RoundToInt((25 + 2f * effScaled) * repairAmtMult), repairBuilding.MaxHitPoints);
                             repairBuilding.Map.listerBuildingsRepairable.Notify_BuildingRepaired(repairBuilding);
                             ClassProgression.TechnomancerTrials.CompleteRepair(trial);
                             comp.Mana.CurLevel -= Math.Max(0f,.05f - .0008f * effScaled);
@@ -211,7 +226,7 @@ namespace TorannMagic
                         Pawn damagedRobot = damagedThing as Pawn;
                         if (damagedRobot != null)
                         {
-                            TM_Action.DoAction_HealPawn(body, damagedRobot, 2, (8+.4f * effScaled), applyMagicalFatigue: false);
+                            TM_Action.DoAction_HealPawn(body, damagedRobot, 2, (8+.4f * effScaled) * repairAmtMult, applyMagicalFatigue: false);
                             comp.Mana.CurLevel -= Math.Max(0f,.05f - .0008f * effScaled);
                             comp.MagicUserXP += Rand.Range(9, 11);
                             this.ticksBitWorking = 5;
@@ -255,7 +270,7 @@ namespace TorannMagic
                                 if (this.bitGrenadeCount == 0)
                                 {
                                     this.bitGrenadeCount = burstShotsForPwr;
-                                    this.nextBitGrenade = Find.TickManager.TicksGame + Mathf.RoundToInt(180 - 3 * pwrScaled);
+                                    this.nextBitGrenade = Find.TickManager.TicksGame + Mathf.RoundToInt((180 - 3 * pwrScaled) * burstCdMult);
                                     comp.Mana.CurLevel -= Math.Max(0f, .06f - (.001f * pwrScaled));
                                     comp.MagicUserXP += Rand.Range(8, 12);
                                 }
@@ -263,7 +278,7 @@ namespace TorannMagic
                             else if (this.nextBitGrenade < Find.TickManager.TicksGame && this.bitGrenadeCount <= 0)
                             {
                                 this.bitGrenadeCount = burstShotsForPwr;
-                                this.nextBitGrenade = Find.TickManager.TicksGame + Mathf.RoundToInt(180 - 3 * pwrScaled);
+                                this.nextBitGrenade = Find.TickManager.TicksGame + Mathf.RoundToInt((180 - 3 * pwrScaled) * burstCdMult);
                             }
                         }                        
                     }

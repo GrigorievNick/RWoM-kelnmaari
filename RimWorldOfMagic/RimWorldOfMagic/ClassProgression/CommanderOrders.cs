@@ -205,8 +205,17 @@ namespace TorannMagic.ClassProgression
                 effect.Rank=data.CrewRank;
                 // A haul includes travel and deposit; ten seconds expired before
                 // ordinary slower workers could complete even a nearby delivery.
-                effect.Until=now+(order==CommanderOrder.Crew ? CareerFiniteSkills.Duration(source, CommanderMartialPath.Crew, 1800) : order==CommanderOrder.Rally ? 480 : CareerFiniteSkills.Duration(source, CommanderMartialPath.Evac, 1200));
-                effect.Guard=order==CommanderOrder.Rally?15:order==CommanderOrder.Evacuate?25:0;
+                int baseDur = order==CommanderOrder.Crew ? CareerFiniteSkills.Duration(source, CommanderMartialPath.Crew, 1800) : order==CommanderOrder.Rally ? 480 : CareerFiniteSkills.Duration(source, CommanderMartialPath.Evac, 1200);
+                if (order == CommanderOrder.Crew && SpellMastery.ActiveIdForDefName(source, CommanderMartialPath.Crew) == "workcrew_drive")
+                    baseDur = Mathf.RoundToInt(baseDur * 1.40f);
+                else if (order == CommanderOrder.Emergency && SpellMastery.ActiveIdForDefName(source, CommanderMartialPath.Aid) == "opaid_long")
+                    baseDur = Mathf.RoundToInt(baseDur * 1.40f);
+                effect.Until = now + baseDur;
+                effect.Guard = order == CommanderOrder.Rally
+                    ? (SpellMastery.ActiveIdForDefName(source, CommanderMartialPath.Rally) == "rally_aegis" ? 22 : 15)
+                    : order == CommanderOrder.Evacuate
+                        ? (SpellMastery.ActiveIdForDefName(source, CommanderMartialPath.Evac) == "opevac_shield" ? 35 : 25)
+                        : 0;
                 if(path.Stage==InitiationStage.Adept)
                     effect.Threat=NearestThreat(ally);
                 CommanderOrderEffects.ClearExpired(ally);

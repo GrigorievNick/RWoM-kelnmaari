@@ -1,0 +1,1050 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Overchannel_Label>以太超频 ({0}%)</TM_Overchannel_Label>
+  <TM_Overchannel_DescMage>抽取周围以太来强化施法：局部密度 &gt;= 35% 时个人法力消耗 -30%、法术强度 +20%，但会加深以太抽取并轻微累积奥术过载。开发者模式下右键可快速预览专精分支。</TM_Overchannel_DescMage>
+  <TM_Overchannel_DescMight>将周围以太注入战斗攻击：局部密度 &gt;= 55% 时耐力消耗 -20%、伤害 +18%，并强化以太斩裂，但会消耗局部以太并轻微累积奥术过载。开发者模式下右键可快速预览专精分支。</TM_Overchannel_DescMight>
+  <TM_Mote_OverchannelOn>以太超频</TM_Mote_OverchannelOn>
+  <TM_Mote_AetherSynergy>共鸣！</TM_Mote_AetherSynergy>
+  <TM_Mote_AetherResisted>削弱</TM_Mote_AetherResisted>
+  <TM_AetherTag_Pure>纯净</TM_AetherTag_Pure>
+  <TM_AetherTag_Anima>灵能</TM_AetherTag_Anima>
+  <TM_AetherTag_Wild>狂野</TM_AetherTag_Wild>
+  <TM_AetherTag_Necrotic>死灵</TM_AetherTag_Necrotic>
+  <TM_AetherTag_Void>虚空</TM_AetherTag_Void>
+  <TM_AetherTag_Physical>物理</TM_AetherTag_Physical>
+  <TM_AetherTagReact_Pure>均衡；在魔力脉线上强化</TM_AetherTagReact_Pure>
+  <TM_AetherTagReact_Anima>对死灵 +35%；在灵能中强化</TM_AetherTagReact_Anima>
+  <TM_AetherTagReact_Wild>对纯净 +35%；在狂野以太中强化</TM_AetherTagReact_Wild>
+  <TM_AetherTagReact_Necrotic>在死灵瘴气中增强；对灵能较弱</TM_AetherTagReact_Necrotic>
+  <TM_AetherTagReact_Void>对狂野 +35%；对物理较弱</TM_AetherTagReact_Void>
+  <TM_AetherTagReact_Physical>对虚空 +25%；命中时驱散以太</TM_AetherTagReact_Physical>
+  <TM_AetherTag_Tooltip>&lt;color=#{0}&gt;以太标签：{1}&lt;/color&gt; — {2}</TM_AetherTag_Tooltip>
+  <TM_AetherMastery_Tooltip>专精：{0}</TM_AetherMastery_Tooltip>
+  <TM_Mastery_wild_ignition>狂野引燃（+15% 伤害，留下狂野以太涌流）</TM_Mastery_wild_ignition>
+  <TM_Mastery_anima_sanctuary>灵能圣所（-15% 冷却，绽放灵能恩典）</TM_Mastery_anima_sanctuary>
+  <TM_Mastery_miasma_siphon>瘴气虹吸（+20% 伤害，在死灵瘴气中返还 15% 法力）</TM_Mastery_miasma_siphon>
+  <TM_Mastery_iron_tempest>钢铁风暴（+25% 伤害）</TM_Mastery_iron_tempest>
+  <TM_Mastery_arena_breaker>斗技破阵（-20% 耐力，-15% 冷却）</TM_Mastery_arena_breaker>
+  <TM_Mastery_void_splitter>虚空裂斩（-10% 耐力，对虚空 +25% 并强化以太斩裂）</TM_Mastery_void_splitter>
+  <TM_Mastery_keen_edge>锋锐之刃（+25% 伤害）</TM_Mastery_keen_edge>
+  <TM_Mastery_swift_steps>疾风步（-25% 冷却，-15% 耐力）</TM_Mastery_swift_steps>
+  <TM_Mastery_gale_ribbon>飓风绸舞（-15% 耐力，释放狂野以太并在狂野中获得加成）</TM_Mastery_gale_ribbon>
+  <TM_Mastery_heavy_slug>重型独头弹（+30% 伤害）</TM_Mastery_heavy_slug>
+  <TM_Mastery_rapid_bolt>速射枪栓（-25% 冷却，-15% 耐力）</TM_Mastery_rapid_bolt>
+  <TM_Mastery_leyline_round>魔脉弹丸（-10% 耐力，在高密度或狂野以太中 +30% 伤害）</TM_Mastery_leyline_round>
+  <TM_GrimoirePanel_AetherMastery>以太与专精</TM_GrimoirePanel_AetherMastery>
+  <TM_GrimoireAetherStatus>局部以太：{0}%（{1}）</TM_GrimoireAetherStatus>
+  <TM_GrimoireOverchannelBtn>过载引导：{0}</TM_GrimoireOverchannelBtn>
+  <TM_GrimoireMasteryLocked>专精分支（三选一）在大师／飞升阶段解锁。</TM_GrimoireMasteryLocked>
+  <TM_MasteryRitualNeedCircle>需要空闲的魔法阵及5格内的 {0} 原生魔石。</TM_MasteryRitualNeedCircle>
+  <TM_Mastery_anima_surge>生机涌动（+15%治疗，-10%冷却，释放生机恩泽）</TM_Mastery_anima_surge>
+  <TM_Mastery_void_frost>虚空寒霜（-15%法力，释放虚空薄雾）</TM_Mastery_void_frost>
+  <TM_Mastery_storm_catalyst>风暴催化（+15%伤害，释放狂野涌动）</TM_Mastery_storm_catalyst>
+  <TM_Mastery_leyline_barrage>灵脉弹幕（-15%冷却，高密度以太返还15%法力）</TM_Mastery_leyline_barrage>
+  <TM_Mastery_seismic_rift>震裂狂涌（+15%伤害，释放狂野涌动）</TM_Mastery_seismic_rift>
+  <TM_Mastery_aether_capacitor>以太电容（-20%法力，-15%冷却，汲取局部以太）</TM_Mastery_aether_capacitor>
+  <TM_Mastery_necrotic_boil>死灵沸腾（+15%伤害，释放死灵瘴气）</TM_Mastery_necrotic_boil>
+  <TM_Mastery_rift_anchor>裂隙之锚（-15%法力，释放虚空薄雾）</TM_Mastery_rift_anchor>
+  <TM_Mastery_verdant_ley>翠绿灵脉（-15%冷却，释放生机恩泽）</TM_Mastery_verdant_ley>
+  <TM_Mastery_wild_conduit>狂野导管（-15%冷却，释放狂野涌动）</TM_Mastery_wild_conduit>
+  <TM_Mastery_solar_sanctuary>烈阳圣所（+15%伤害，释放生机恩泽）</TM_Mastery_solar_sanctuary>
+  <TM_Mastery_void_dilation>虚空延时（-18%冷却，释放虚空薄雾）</TM_Mastery_void_dilation>
+  <TM_Mastery_abyss_resonance>深渊共鸣（+15%伤害，释放虚空薄雾）</TM_Mastery_abyss_resonance>
+  <TM_Mastery_void_beckon>虚空召唤（-18%法力，释放虚空薄雾）</TM_Mastery_void_beckon>
+  <TM_Mastery_prismatic_flux>棱光涌流（-15%冷却，轮换释放以太杂质）</TM_Mastery_prismatic_flux>
+  <TM_Mastery_rune_conduit>符文导管（-15%法力，释放生机恩泽）</TM_Mastery_rune_conduit>
+  <TM_Mastery_anima_tempest>生机风暴（-15%冷却，大范围生机恩泽）</TM_Mastery_anima_tempest>
+  <TM_Mastery_resonant_anthem>共鸣圣歌（-22%冷却）</TM_Mastery_resonant_anthem>
+  <TM_Mastery_gentle_ballad>柔情歌谣（-25%法力）</TM_Mastery_gentle_ballad>
+  <TM_Mastery_anima_chorus>生机合唱（-15%冷却，释放生机恩泽）</TM_Mastery_anima_chorus>
+  <TM_Mastery_wild_hex>狂野妖术（+25%伤害）</TM_Mastery_wild_hex>
+  <TM_Mastery_deft_shift>灵巧变幻（-15%法力，-22%冷却）</TM_Mastery_deft_shift>
+  <TM_Mastery_void_transmute>虚空转化（-15%法力，释放虚空薄雾）</TM_Mastery_void_transmute>
+  <TM_Mastery_ambush_blade>伏击之刃（+25%伤害）</TM_Mastery_ambush_blade>
+  <TM_Mastery_ghost_step>鬼步（-25%冷却，-15%法力）</TM_Mastery_ghost_step>
+  <TM_Mastery_eclipse_veil>蚀影帷幕（-15%法力，释放虚空薄雾）</TM_Mastery_eclipse_veil>
+  <TM_Mastery_barbed_volley>倒刺箭雨（+25%伤害）</TM_Mastery_barbed_volley>
+  <TM_Mastery_swift_draw>疾速拉弓（-22%冷却，-15%耐力）</TM_Mastery_swift_draw>
+  <TM_Mastery_gale_arrows>狂风箭矢（-10%耐力，释放狂野涌动）</TM_Mastery_gale_arrows>
+  <TM_Mastery_iron_palm>铁掌（+25%伤害）</TM_Mastery_iron_palm>
+  <TM_Mastery_flowing_stance>流水式（-22%冷却，-15%耐力）</TM_Mastery_flowing_stance>
+  <TM_Mastery_chi_resonance>气韵共鸣（-12%耐力，高密度以太+20%伤害与回复）</TM_Mastery_chi_resonance>
+  <TM_Mastery_mind_shatter>心灵粉碎（+25%伤害）</TM_Mastery_mind_shatter>
+  <TM_Mastery_lucid_pulse>明晰脉冲（-22%冷却，-15%耐力）</TM_Mastery_lucid_pulse>
+  <TM_Mastery_void_surge>虚空冲击（-10%耐力，释放虚空薄雾并+24%）</TM_Mastery_void_surge>
+  <TM_Mastery_dread_impact>恐惧重击（+25%伤害）</TM_Mastery_dread_impact>
+  <TM_Mastery_relentless_march>无情行军（-22%冷却，-15%耐力）</TM_Mastery_relentless_march>
+  <TM_Mastery_grave_miasma>墓穴瘴气（-10%耐力，释放死灵瘴气）</TM_Mastery_grave_miasma>
+  <TM_Mastery_potent_salve>强效药膏（+25%效能）</TM_Mastery_potent_salve>
+  <TM_Mastery_brisk_triage>敏捷救护（-25%冷却，-20%耐力）</TM_Mastery_brisk_triage>
+  <TM_Mastery_anima_poultice>生机敷料（-15%耐力，释放生机恩泽）</TM_Mastery_anima_poultice>
+  <TM_Mastery_lethal_backstab>致命背刺（+30%伤害）</TM_Mastery_lethal_backstab>
+  <TM_Mastery_silent_step>无声步伐（-25%冷却，-15%耐力）</TM_Mastery_silent_step>
+  <TM_Mastery_void_fang>虚空之牙（-12%耐力，释放虚空薄雾并+25%）</TM_Mastery_void_fang>
+  <TM_Mastery_iron_watch>铁血警戒（+20%效果）</TM_Mastery_iron_watch>
+  <TM_Mastery_crisp_orders>果断号令（-25%冷却，-20%耐力）</TM_Mastery_crisp_orders>
+  <TM_Mastery_ley_beacon>灵脉信标（-15%耐力，高密度以太回复耐力）</TM_Mastery_ley_beacon>
+  <TM_Mastery_heavy_burst>重型点射（+25%伤害）</TM_Mastery_heavy_burst>
+  <TM_Mastery_tactical_reload>战术换弹（-22%冷却，-15%耐力）</TM_Mastery_tactical_reload>
+  <TM_Mastery_plasma_jacket>等离子被甲（-10%耐力，消耗以太+22%伤害）</TM_Mastery_plasma_jacket>
+  <TM_Mastery_mirror_edge>镜锋（+25%伤害）</TM_Mastery_mirror_edge>
+  <TM_Mastery_quick_feint>迅捷佯攻（-25%冷却，-15%耐力）</TM_Mastery_quick_feint>
+  <TM_Mastery_phase_echo>相位回响（-12%耐力，虚空薄雾回响并+20%）</TM_Mastery_phase_echo>
+  <TM_Mastery_focused_mind>专注心神（+20%效果）</TM_Mastery_focused_mind>
+  <TM_Mastery_agile_breath>轻盈吐纳（-25%冷却，-20%耐力）</TM_Mastery_agile_breath>
+  <TM_Mastery_ley_meditation>灵脉冥想（-15%耐力，释放生机恩泽并回复耐力）</TM_Mastery_ley_meditation>
+  <TM_SkillTree_ModeTree>技能树</TM_SkillTree_ModeTree>
+  <TM_SkillTree_ModeList>列表</TM_SkillTree_ModeList>
+  <TM_SkillTree_ToggleTip>在分支技能树（按职业阶段分组，含强化子分支与三选一专精）与经典列表之间切换。两种视图的进度和等级完全一致。</TM_SkillTree_ToggleTip>
+  <TM_SkillTree_TitleSuffix>技能树</TM_SkillTree_TitleSuffix>
+  <TM_SkillTree_StageLine>阶段：{0}（{1}/4）· 等级 {2}</TM_SkillTree_StageLine>
+  <TM_SkillTree_StageTip>当前职业阶段（{0}/4：{1}）。更高阶段会解锁更深分支和专精。</TM_SkillTree_StageTip>
+  <TM_SkillTree_AetherPill>以太：{0}% · {1}</TM_SkillTree_AetherPill>
+  <TM_SkillTree_AetherPillTip>{0} 所在格的以太密度：{1}%（主导：{2}）。匹配技能会触发共鸣加成。</TM_SkillTree_AetherPillTip>
+  <TM_SkillTree_SpPill>技能点：{0}</TM_SkillTree_SpPill>
+  <TM_SkillTree_SpPillTip>{0} 的可用技能点。点击任意节点或子分支即可学习或升级。</TM_SkillTree_SpPillTip>
+  <TM_SkillTree_Empty>没有符合当前筛选条件的技能。</TM_SkillTree_Empty>
+  <TM_SkillTree_ColTip>阶段 {0}：{1}（{2}）。</TM_SkillTree_ColTip>
+  <TM_SkillTree_Unlocked>已解锁</TM_SkillTree_Unlocked>
+  <TM_SkillTree_Locked>锁定 — 请提升职业阶段</TM_SkillTree_Locked>
+  <TM_SkillTree_ForkHeader>分支：{0}（三选一）</TM_SkillTree_ForkHeader>
+  <TM_SkillTree_BranchAether>以太</TM_SkillTree_BranchAether>
+  <TM_SkillTree_BranchClassic>经典</TM_SkillTree_BranchClassic>
+  <TM_SkillTree_BranchTactical>战术</TM_SkillTree_BranchTactical>
+  <TM_SkillTree_MasteryActiveTip>当前已激活该专精。</TM_SkillTree_MasteryActiveTip>
+  <TM_SkillTree_MasteryFreeTip>点击激活此专精（首次选择免费，兼容旧存档）。</TM_SkillTree_MasteryFreeTip>
+  <TM_SkillTree_MasterySwapTip>点击通过魔法阵仪式切换专精（需要 {0} 原生魔石）。</TM_SkillTree_MasterySwapTip>
+  <TM_SkillTree_MasteryChosenMsg>{0}：已选择专精「{1}」。</TM_SkillTree_MasteryChosenMsg>
+  <TM_SkillTree_SubUpgradeTip>点击升级（+1，消耗 1 技能点）。</TM_SkillTree_SubUpgradeTip>
+  <TM_SkillTree_SubMaxTip>已达最高等级。</TM_SkillTree_SubMaxTip>
+  <TM_SkillTree_SubLockedTip>请先学习该技能并获得技能点。</TM_SkillTree_SubLockedTip>
+  <TM_SkillTree_NodeUnlearnedTip>点击选中，并在底部栏学习。</TM_SkillTree_NodeUnlearnedTip>
+  <TM_SkillTree_NodeLockedTip>提升职业阶段即可解锁此技能。</TM_SkillTree_NodeLockedTip>
+  <TM_SkillTree_ShortPwr>威力</TM_SkillTree_ShortPwr>
+  <TM_SkillTree_ShortEff>效率</TM_SkillTree_ShortEff>
+  <TM_SkillTree_ShortVer>泛用</TM_SkillTree_ShortVer>
+  <TM_SkillTree_ShortStr>力量</TM_SkillTree_ShortStr>
+  <TM_SkillTree_GroupClassTip>职业专修：{0}。技能按阶段分组（基础 → 飞升）。</TM_SkillTree_GroupClassTip>
+  <TM_SkillTree_GroupChaos>混沌法师</TM_SkillTree_GroupChaos>
+  <TM_SkillTree_GroupChaosTip>混沌法师池：混沌传统承载着来自其他学派的随机轮换法术。</TM_SkillTree_GroupChaosTip>
+  <TM_SkillTree_GroupWanderer>流浪者</TM_SkillTree_GroupWanderer>
+  <TM_SkillTree_GroupWandererTip>流浪者之路：戏法、生存技艺与灵活课程，为专精职业做准备。</TM_SkillTree_GroupWandererTip>
+  <TM_SkillTree_GroupWayfarer>行者／流浪者</TM_SkillTree_GroupWayfarer>
+  <TM_SkillTree_GroupWayfarerTip>行者武道：野外训练、课程与从其他武技职业借来的招式。</TM_SkillTree_GroupWayfarerTip>
+  <TM_SkillTree_GroupScrolls>卷轴与通用</TM_SkillTree_GroupScrolls>
+  <TM_SkillTree_GroupScrollsTip>通过卷轴习得的技能、独立戏法或主职业树以外的通用技能。</TM_SkillTree_GroupScrollsTip>
+  <TM_SkillTree_FilterAll>全部（{0}）</TM_SkillTree_FilterAll>
+  <TM_SkillTree_FilterAllTip>显示所有职业树、混沌法师、流浪者及卷轴技能。</TM_SkillTree_FilterAllTip>
+  <TM_SkillTree_ScrollBadge>{0} 项</TM_SkillTree_ScrollBadge>
+  <TM_SkillTree_ScrollOrigin>卷轴：{0}</TM_SkillTree_ScrollOrigin>
+  <TM_SkillTree_FullPwr>威力</TM_SkillTree_FullPwr>
+  <TM_SkillTree_FullEff>效率</TM_SkillTree_FullEff>
+  <TM_SkillTree_FullVer>泛用性</TM_SkillTree_FullVer>
+  <TM_SkillTree_FullStr>力量</TM_SkillTree_FullStr>
+  <TM_SkillTree_ForkLockedHeader>学习：{0}（三选一）</TM_SkillTree_ForkLockedHeader>
+  <TM_SkillTree_ForkTip>「{0}」的三选一专精分支。首次选择免费，切换需通过魔法阵仪式。</TM_SkillTree_ForkTip>
+  <TM_SkillTree_ForkLockedTip>「{0}」三选一专精预览。学习「{0}」（并达到大师／飞升阶段）即可解锁。</TM_SkillTree_ForkLockedTip>
+  <TM_FleshTree_ToggleTip>在分支血肉进化树与经典列表之间切换。</TM_FleshTree_ToggleTip>
+  <TM_FleshTree_NecroPill>死灵以太：{0}%</TM_FleshTree_NecroPill>
+  <TM_FleshTree_NecroPillTip>{0} 所在格的死灵瘴气密度：{1}%。亡灵在死灵以太（&gt;= 5%）中会缓慢修复并变强。</TM_FleshTree_NecroPillTip>
+  <TM_FleshTree_Col1>1 · 饥渴</TM_FleshTree_Col1>
+  <TM_FleshTree_Col2>2 · 战斗</TM_FleshTree_Col2>
+  <TM_FleshTree_Col3>3 · 血肉成长</TM_FleshTree_Col3>
+  <TM_FleshTree_Col4>4 · 终极盛宴</TM_FleshTree_Col4>
+  <TM_FleshTree_FeastLockTip>将全部 8 项血肉技能升满（已完成 {0}/8）即可解锁血肉盛宴。</TM_FleshTree_FeastLockTip>
+  <TM_Mastery_uni_power>强化形态（+25%伤害／效能）</TM_Mastery_uni_power>
+  <TM_Mastery_uni_tempo>迅捷节奏（-20%冷却，-15%消耗）</TM_Mastery_uni_tempo>
+  <TM_Mastery_uni_aether>以太灌注（+12%效能，-10%消耗，释放对应以太）</TM_Mastery_uni_aether>
+  <TM_SkillTree_ForkStageLockedHeader>大师阶段：{0} (1/3)</TM_SkillTree_ForkStageLockedHeader>
+  <TM_SkillTree_ForkStageLockedTip>{0} 的三选一专精预览。达到大师/飞升阶段后解锁。</TM_SkillTree_ForkStageLockedTip>
+  <TM_Mastery_innerfire_ember>余烬脉动（光环间隔 -35%）</TM_Mastery_innerfire_ember>
+  <TM_Mastery_innerfire_frugal>节俭之焰（法力保留 -25%，恢复惩罚 -40%）</TM_Mastery_innerfire_frugal>
+  <TM_Mastery_innerfire_ley>地脉壁炉（高密度以太下回复+10%休息/饥饿并释放纯净脉冲）</TM_Mastery_innerfire_ley>
+  <TM_Mastery_firebolt_magma>熔岩弹（爆炸与额外伤害 +30%）</TM_Mastery_firebolt_magma>
+  <TM_Mastery_firebolt_rapid>速射火矢（冷却 -25%，法力 -15%）</TM_Mastery_firebolt_rapid>
+  <TM_Mastery_firebolt_wild>狂野火花（伤害 +15%，45% 点燃，狂野以太爆发）</TM_Mastery_firebolt_wild>
+  <TM_Mastery_fireclaw_searing>灼热之爪（伤害 +25%，起火率 25%）</TM_Mastery_fireclaw_searing>
+  <TM_Mastery_fireclaw_reach>横扫烈焰（爆炸半径 +25%，冷却 -20%）</TM_Mastery_fireclaw_reach>
+  <TM_Mastery_fireclaw_wild>蔓生以太（伤害 +12%，持续 +25%，法力 -15%，狂野爆发）</TM_Mastery_fireclaw_wild>
+  <TM_Mastery_firestorm_cataclysm>灾变（碎片伤害 +30%，大型流星间隔 -30%）</TM_Mastery_firestorm_cataclysm>
+  <TM_Mastery_firestorm_prolonged>持久风暴（持续时间 +35%，冷却 -18%）</TM_Mastery_firestorm_prolonged>
+  <TM_Mastery_firestorm_wild>以太风暴（持续 +15%，小型打击间隔 -25%，法力 -15%）</TM_Mastery_firestorm_wild>
+  <TM_Mastery_raise_robust>强韧亡灵（亡灵等级 +0.5，腐烂惩罚 -50%）</TM_Mastery_raise_robust>
+  <TM_Mastery_raise_mass>广域唤灵（复生半径 +35%，法力 -20%，冷却 -20%）</TM_Mastery_raise_mass>
+  <TM_Mastery_raise_miasma>瘴气束缚（腐烂惩罚 -0.35，法力 -20%，死灵瘴气）</TM_Mastery_raise_miasma>
+  <TM_Mastery_dismiss_reclaim>精华回收（每遣散一名亡灵返还 +12% 法力）</TM_Mastery_dismiss_reclaim>
+  <TM_Mastery_dismiss_swift>瞬息遣散（冷却 -40%，半径 4.5）</TM_Mastery_dismiss_swift>
+  <TM_Mastery_dismiss_miasma>瘴气消散（每名亡灵返还 +8% 法力并释放死灵瘴气）</TM_Mastery_dismiss_miasma>
+  <TM_Mastery_deathmark_doom>厄运印记（诅咒强度 +35%，巫妖额外 +1 充能）</TM_Mastery_deathmark_doom>
+  <TM_Mastery_deathmark_dread>恐惧诅咒（恐惧/狂暴几率翻倍，冷却 -20%）</TM_Mastery_deathmark_dread>
+  <TM_Mastery_deathmark_miasma>瘴气烙印（诅咒强度 +15%，法力 -15%，目标周围释放瘴气）</TM_Mastery_deathmark_miasma>
+  <TM_Mastery_fog_agony>折磨之雾（活体伤害与亡灵治疗 +30%）</TM_Mastery_fog_agony>
+  <TM_Mastery_fog_lingering>持久阴霾（持续时间 +35%，跳伤间隔 -20%）</TM_Mastery_fog_lingering>
+  <TM_Mastery_fog_miasma>浓缩瘴气（半径 +20%，法力 -15%，死灵瘴气）</TM_Mastery_fog_miasma>
+  <TM_Mastery_consume_feast>灵魂盛宴（回复法力与对敌方亡灵伤害 +35%）</TM_Mastery_consume_feast>
+  <TM_Mastery_consume_mend>血肉缝合（无全能也能治疗，治疗 +50%，冷却 -25%）</TM_Mastery_consume_mend>
+  <TM_Mastery_consume_miasma>瘴气收割（法力 +20%，需求回复 +35%，死灵瘴气）</TM_Mastery_consume_miasma>
+  <TM_Mastery_massconsume_gorge>贪婪漩涡（递减降至 5%/具，下限 35%，亡灵伤害 +20%）</TM_Mastery_massconsume_gorge>
+  <TM_Mastery_massconsume_sweep>广域收割（半径 +35%，冷却 -20%）</TM_Mastery_massconsume_sweep>
+  <TM_Mastery_massconsume_miasma>腐朽漩涡（每目标法力 +20%，施法法力 -15%，释放瘴气）</TM_Mastery_massconsume_miasma>
+  <TM_Mastery_corpseexp_volatile>剧烈爆燃（爆炸伤害 +30%）</TM_Mastery_corpseexp_volatile>
+  <TM_Mastery_corpseexp_hairtrigger>短引信（引爆延迟 -45%，爆炸半径 +25%）</TM_Mastery_corpseexp_hairtrigger>
+  <TM_Mastery_corpseexp_miasma>疫病爆裂（伤害 +15%，法力 -18%，释放瘴气云）</TM_Mastery_corpseexp_miasma>
+  <TM_Mastery_lich_archmage>大巫妖（每 30 秒获得 +1 死亡箭充能，上限 2）</TM_Mastery_lich_archmage>
+  <TM_Mastery_lich_fleet>幽影巫妖（死亡箭与唤起亡灵法力消耗 -30%）</TM_Mastery_lich_fleet>
+  <TM_Mastery_lich_miasma>瘴气主宰（瘴气中每 10 秒 +3% 法力与 +1.5 额外治疗）</TM_Mastery_lich_miasma>
+  <TM_SkillTree_NoForkYet>该技能暂无专属三选一专精——其以太标签与共鸣加成已生效。</TM_SkillTree_NoForkYet>
+  <TM_Mastery_soothe_balm>舒缓脉动（光环间隔 -35%）</TM_Mastery_soothe_balm>
+  <TM_Mastery_soothe_calm>宁静保留（法力保留 -25%，恢复惩罚 -40%）</TM_Mastery_soothe_calm>
+  <TM_Mastery_soothe_void>虚空安宁（高密度以太下 +2 治疗、+8% 娱乐与虚空脉冲）</TM_Mastery_soothe_void>
+  <TM_Mastery_frostray_pierce>穿刺寒光（射线伤害 +30%）</TM_Mastery_frostray_pierce>
+  <TM_Mastery_frostray_snap>瞬冻射线（冷却 -25%，法力 -15%）</TM_Mastery_frostray_snap>
+  <TM_Mastery_frostray_void>虚空射线（伤害 +15%，冷却 -10%，虚空薄雾）</TM_Mastery_frostray_void>
+  <TM_Mastery_snowball_glacier>冰川之重（主副爆炸伤害 +30%）</TM_Mastery_snowball_glacier>
+  <TM_Mastery_snowball_avalanche>雪崩（爆炸与积雪半径 +25%，冷却 -20%）</TM_Mastery_snowball_avalanche>
+  <TM_Mastery_snowball_void>虚空雪暴（伤害 +15%，法力 -15%，虚空薄雾）</TM_Mastery_snowball_void>
+  <TM_Mastery_icebolt_razor>剃刀冰棱（主体与碎片伤害 +30%）</TM_Mastery_icebolt_razor>
+  <TM_Mastery_icebolt_shatter>碎裂爆发（碎片数量 +50%，冷却 -20%）</TM_Mastery_icebolt_shatter>
+  <TM_Mastery_icebolt_void>虚空冰刺（伤害 +15%，法力 -15%，虚空薄雾）</TM_Mastery_icebolt_void>
+  <TM_Mastery_rainmaker_monsoon>季风呼唤（无需戏法 14 即可降下暴雨）</TM_Mastery_rainmaker_monsoon>
+  <TM_Mastery_rainmaker_swift>疾风骤雨（冷却 -40%，法力 -30%）</TM_Mastery_rainmaker_swift>
+  <TM_Mastery_rainmaker_void>虚空迷雨（冷却 -25%，施法者周围虚空薄雾）</TM_Mastery_rainmaker_void>
+  <TM_Mastery_amp_surge>过载增幅（冷却 -20%，回复 +15% 休息/耐力）</TM_Mastery_amp_surge>
+  <TM_Mastery_amp_efficient>纯净回路（冷却 -30%，法力 -30%）</TM_Mastery_amp_efficient>
+  <TM_Mastery_amp_wild>狂野导管（冷却 -20%，狂野爆发且返还 15% 法力）</TM_Mastery_amp_wild>
+  <TM_Mastery_lcloud_voltage>高压电云（雷击与眩晕 +30%）</TM_Mastery_lcloud_voltage>
+  <TM_Mastery_lcloud_squall>翻滚雷暴（半径 +25%，持续 +30%，冷却 -20%）</TM_Mastery_lcloud_squall>
+  <TM_Mastery_lcloud_wild>狂野雷云（伤害 +15%，法力 -15%，狂野爆发）</TM_Mastery_lcloud_wild>
+  <TM_Mastery_lstorm_cataclysm>雷霆灾变（EMP/眩晕/爆炸伤害 +30%）</TM_Mastery_lstorm_cataclysm>
+  <TM_Mastery_lstorm_tempest>狂暴风暴（持续 +35%，落雷间隔 -25%，冷却 -20%）</TM_Mastery_lstorm_tempest>
+  <TM_Mastery_lstorm_wild>狂野飙风（伤害 +15%，法力 -15%，狂野爆发）</TM_Mastery_lstorm_wild>
+  <TM_Mastery_shadow_pulse>暗影脉动（光环间隔 -35%）</TM_Mastery_shadow_pulse>
+  <TM_Mastery_shadow_veil>轻盈帷幕（法力保留 -25%，恢复惩罚 -40%）</TM_Mastery_shadow_veil>
+  <TM_Mastery_shadow_ley>虚空裹布（高密度以太下 +10% 休息与虚空脉冲）</TM_Mastery_shadow_ley>
+  <TM_Mastery_teleport_anchor>稳固之门（传送门持续时间 +40%）</TM_Mastery_teleport_anchor>
+  <TM_Mastery_teleport_swift>疾速裂隙（冷却 -30%，法力 -20%）</TM_Mastery_teleport_swift>
+  <TM_Mastery_teleport_ley>平静坍缩（持续 +20%，坍缩半径 -50%，虚空薄雾）</TM_Mastery_teleport_ley>
+  <TM_Mastery_blink_shock>相位震荡（抵达时眩晕周围敌人）</TM_Mastery_blink_shock>
+  <TM_Mastery_blink_phase>相位迈步（冷却 -30%，法力 -20%）</TM_Mastery_blink_phase>
+  <TM_Mastery_blink_void>虚空闪现（冷却 -20%，法力 -15%，虚空薄雾）</TM_Mastery_blink_void>
+  <TM_Mastery_summon_snatch>震荡牵引（眩晕被拉来的敌对单位）</TM_Mastery_summon_snatch>
+  <TM_Mastery_summon_rapid>疾速召唤（冷却 -30%，法力 -20%）</TM_Mastery_summon_rapid>
+  <TM_Mastery_summon_ley>虚空召回（法力 -20%，冷却 -15%，施法者处薄雾）</TM_Mastery_summon_ley>
+  <TM_Mastery_fold_expanse>广域折叠（牵引半径 +35%）</TM_Mastery_fold_expanse>
+  <TM_Mastery_fold_haste>疾速折叠（冷却 -30%，法力 -20%）</TM_Mastery_fold_haste>
+  <TM_Mastery_fold_ley>虚空折叠（半径 +15%，法力 -18%，虚空薄雾）</TM_Mastery_fold_ley>
+  <TM_Mastery_stoneskin_bastion>堡垒石肤（最大层数 +2）</TM_Mastery_stoneskin_bastion>
+  <TM_Mastery_stoneskin_wide>共护壁垒（目标上限 +2，法力 -15%，冷却 -25%）</TM_Mastery_stoneskin_wide>
+  <TM_Mastery_stoneskin_ley>以太石护（高密度以太下充能 2x，灵息爆发）</TM_Mastery_stoneskin_ley>
+  <TM_Mastery_dispel_ward_refund>回收石能（每解除一个护盾回复 10 法力）</TM_Mastery_dispel_ward_refund>
+  <TM_Mastery_dispel_ward_swift>蜕石愈伤（冷却 -50%，解除时治疗 6 HP）</TM_Mastery_dispel_ward_swift>
+  <TM_Mastery_dispel_ward_ley>灵息释能（每个护盾解除释放灵息脉冲）</TM_Mastery_dispel_ward_ley>
+  <TM_Mastery_encase_granite>花岗岩环（强制生成花岗岩，持续 +30%）</TM_Mastery_encase_granite>
+  <TM_Mastery_encase_swift>广域石牢（半径 +20%，法力 -15%，冷却 -25%）</TM_Mastery_encase_swift>
+  <TM_Mastery_encase_wild>狂野石壁（持续 +15%，法力 -15%，狂涌爆发）</TM_Mastery_encase_wild>
+  <TM_Mastery_sprites_delve>深层掘进（采矿快 40%，碎地半径 +1）</TM_Mastery_sprites_delve>
+  <TM_Mastery_sprites_frugal>迅捷地移（法力/冷却 -25%，改土快 40%）</TM_Mastery_sprites_frugal>
+  <TM_Mastery_sprites_ley>地脉精灵（法力 -15%，目标点释放灵息）</TM_Mastery_sprites_ley>
+  <TM_Mastery_dismiss_sprites_refund>魔力回流（遣散精灵回复 25 法力）</TM_Mastery_dismiss_sprites_refund>
+  <TM_Mastery_dismiss_sprites_swift>休憩遣散（冷却 -50%，恢复 8% 精力）</TM_Mastery_dismiss_sprites_swift>
+  <TM_Mastery_dismiss_sprites_ley>灵息归位（遣散位置释放灵息）</TM_Mastery_dismiss_sprites_ley>
+  <TM_Mastery_hammer_colossus>巨岩倾泻（重力点数 +4，冲击力 +20%）</TM_Mastery_hammer_colossus>
+  <TM_Mastery_hammer_rapid>疾速投掷（间隔 -25%，自晕 -50%，冷却 -20%）</TM_Mastery_hammer_rapid>
+  <TM_Mastery_hammer_wild>狂震（重力点数 +2，法力 -15%，狂涌爆发）</TM_Mastery_hammer_wild>
+  <TM_Mastery_sentinel_warden>花岗守卫（哨兵阶位 +1，最高巨型）</TM_Mastery_sentinel_warden>
+  <TM_Mastery_sentinel_legion>石卫军团（上限 +2，法力 -20%，冷却 -25%）</TM_Mastery_sentinel_legion>
+  <TM_Mastery_sentinel_ley>活体石像（石像回血 3x，放置释放灵息）</TM_Mastery_sentinel_ley>
+  <TM_Mastery_shatter_seismic>地震爆裂（伤害 +35%，爆炸半径 +1.5）</TM_Mastery_shatter_seismic>
+  <TM_Mastery_shatter_swift>速爆（冷却 -40%，每个哨兵回复 12 法力）</TM_Mastery_shatter_swift>
+  <TM_Mastery_shatter_wild>狂野破片（伤害 +15%，每个哨兵狂涌爆发）</TM_Mastery_shatter_wild>
+  <TM_Mastery_technobit_barrage>激光阵列（连发 +2，连发冷却 -25%）</TM_Mastery_technobit_barrage>
+  <TM_Mastery_technobit_engineer>维修机（修理量 +40%，间隔 -30%）</TM_Mastery_technobit_engineer>
+  <TM_Mastery_technobit_ley>以太核心（以太内回蓝，辅助释放灵息）</TM_Mastery_technobit_ley>
+  <TM_Mastery_techwpn_overclock>超频蓝图（复制武器等级 +1）</TM_Mastery_techwpn_overclock>
+  <TM_Mastery_techwpn_frugal>快速制造（法力 -25%，冷却 -30%）</TM_Mastery_techwpn_frugal>
+  <TM_Mastery_techwpn_wild>狂涌锻造（法力 -15%，制造释放狂涌）</TM_Mastery_techwpn_wild>
+  <TM_Mastery_nanostim_surge>强化剂量（持续 +35%，结束治疗 +40%）</TM_Mastery_nanostim_surge>
+  <TM_Mastery_nanostim_clean>纯净配方（戒断 -50%，法力 -15%，冷却 -20%）</TM_Mastery_nanostim_clean>
+  <TM_Mastery_nanostim_anima>灵息血清（戒断 -25%，施法者处灵息爆发）</TM_Mastery_nanostim_anima>
+  <TM_Mastery_techshield_heavy>强化力场（动能护盾容量 +30%）</TM_Mastery_techshield_heavy>
+  <TM_Mastery_techshield_grid>节能护盾（法力 -20%，冷却 -25%）</TM_Mastery_techshield_grid>
+  <TM_Mastery_techshield_ley>以太屏障（容量 +15%，目标处灵息爆发）</TM_Mastery_techshield_ley>
+  <TM_Mastery_sabotage_overload>过载破坏（触发/伤害 +25%，半径 +2）</TM_Mastery_sabotage_overload>
+  <TM_Mastery_sabotage_emp>电磁清扫（法力 -20%，冷却 -25%，额外 EMP）</TM_Mastery_sabotage_emp>
+  <TM_Mastery_sabotage_void>虚空故障（触发 +15%，法力 -15%，虚空爆发）</TM_Mastery_sabotage_void>
+  <TM_Mastery_overdrive_turbo>涡轮超频（输出/持续 +40%，机械效果 +0.5）</TM_Mastery_overdrive_turbo>
+  <TM_Mastery_overdrive_safe>热能限流（反噬灼烧 -50%，冷却 -25%）</TM_Mastery_overdrive_safe>
+  <TM_Mastery_overdrive_wild>狂涌超频（持续 +20%，目标处狂涌爆发）</TM_Mastery_overdrive_wild>
+  <TM_Mastery_orbital_annihilation>重型载荷（伤害 +35%，爆炸半径 +1.5）</TM_Mastery_orbital_annihilation>
+  <TM_Mastery_orbital_lock>快速锁定（延迟 -45%，法力 -15%，冷却 -20%）</TM_Mastery_orbital_lock>
+  <TM_Mastery_orbital_void>虚空光束（伤害 +15%，延迟 -25%，虚空爆发）</TM_Mastery_orbital_void>
+  <TM_Mastery_bloodgift_potency>浓稠灵血（血能获取 +40%）</TM_Mastery_bloodgift_potency>
+  <TM_Mastery_bloodgift_harvest>绯红收割（收集半径 +3，自伤 -40%）</TM_Mastery_bloodgift_harvest>
+  <TM_Mastery_bloodgift_miasma>死灵献祭（血能 +20%，死灵爆发）</TM_Mastery_bloodgift_miasma>
+  <TM_Mastery_bfb_drain>深层汲取（诅咒强度 +35%，友军治疗 +40%）</TM_Mastery_bfb_drain>
+  <TM_Mastery_bfb_tether>广域血链（治疗半径 +2，冷却 -25%）</TM_Mastery_bfb_tether>
+  <TM_Mastery_bfb_miasma>瘴气之链（强度 +15%，死灵爆发）</TM_Mastery_bfb_miasma>
+  <TM_Mastery_bloodshield_thick>凝血之盾（血盾容量 +35%）</TM_Mastery_bloodshield_thick>
+  <TM_Mastery_bloodshield_mend>活体外壳（治疗 +40%，衰减/冷却 -20%）</TM_Mastery_bloodshield_mend>
+  <TM_Mastery_bloodshield_miasma>瘴气帷幕（容量 +15%，死灵爆发）</TM_Mastery_bloodshield_miasma>
+  <TM_Mastery_rend_hemorrhage>剧烈出血（流血伤害 +35%，强度 +25%）</TM_Mastery_rend_hemorrhage>
+  <TM_Mastery_rend_spray>动脉喷溅（额外血迹 +2，冷却 -20%）</TM_Mastery_rend_spray>
+  <TM_Mastery_rend_miasma>死灵撕裂（伤害 +15%，死灵爆发）</TM_Mastery_rend_miasma>
+  <TM_Mastery_bloodmoon_frenzy>狂暴狼群（伤害 +30%，攻击间隔 -25%）</TM_Mastery_bloodmoon_frenzy>
+  <TM_Mastery_bloodmoon_eclipse>漫长血蚀（持续 +35%，冷却 -20%）</TM_Mastery_bloodmoon_eclipse>
+  <TM_Mastery_bloodmoon_miasma>瘴气血月（伤害/持续 +15%，死灵爆发）</TM_Mastery_bloodmoon_miasma>
+  <TM_Mastery_minion_brood>仆从集群（每次 +1 仆从，上限 5）</TM_Mastery_minion_brood>
+  <TM_Mastery_minion_eternal>持久役使（持续 +50%，法力 -20%，冷却 -25%）</TM_Mastery_minion_eternal>
+  <TM_Mastery_minion_void>虚空集群（持续 +25%，法力 -15%，虚空爆发）</TM_Mastery_minion_void>
+  <TM_Mastery_dismiss_minion_reclaim>精粹回收（遣散回复 15 法力）</TM_Mastery_dismiss_minion_reclaim>
+  <TM_Mastery_dismiss_minion_purge>全体遣散（冷却 -50%，遣散全部仆从）</TM_Mastery_dismiss_minion_purge>
+  <TM_Mastery_dismiss_minion_void>虚空解绑（遣散处虚空爆发）</TM_Mastery_dismiss_minion_void>
+  <TM_Mastery_pylon_bastion>堡垒晶塔（阶位 +1，持续 +25%）</TM_Mastery_pylon_bastion>
+  <TM_Mastery_pylon_swift>速锚晶塔（持续 +50%，法力 -20%，冷却 -25%）</TM_Mastery_pylon_swift>
+  <TM_Mastery_pylon_void>虚空晶塔（持续 +20%，法力 -15%，虚空）</TM_Mastery_pylon_void>
+  <TM_Mastery_mine_potent>高能装药（法力地雷阶位 +1）</TM_Mastery_mine_potent>
+  <TM_Mastery_mine_long>长效地雷（持续 +50%，法力 -25%，冷却 -25%）</TM_Mastery_mine_long>
+  <TM_Mastery_mine_void>虚空地雷（法力 -15%，放置释放虚空）</TM_Mastery_mine_void>
+  <TM_Mastery_poppi_swarm>波比兽群（额外召唤 +2 只波比）</TM_Mastery_poppi_swarm>
+  <TM_Mastery_poppi_volatile>狂暴核心（爆炸半径加成 +50%，冷却 -20%）</TM_Mastery_poppi_volatile>
+  <TM_Mastery_poppi_wild>狂涌兽群（+1 波比，法力 -15%，狂涌）</TM_Mastery_poppi_wild>
+  <TM_Mastery_poison_venom>蝮蛇剧毒（移动伤害 +35%，强度 +2）</TM_Mastery_poison_venom>
+  <TM_Mastery_poison_lingering>绵延瘟毒（持续 +40%，冷却 -25%）</TM_Mastery_poison_lingering>
+  <TM_Mastery_poison_miasma>死灵毒液（伤害 +15%，法力 -15%，死灵）</TM_Mastery_poison_miasma>
+  <TM_Mastery_beguile_domination>头领之呼（野兽增减益 +40%）</TM_Mastery_beguile_domination>
+  <TM_Mastery_beguile_calm>轻柔低语（法力 -25%，冷却 -25%）</TM_Mastery_beguile_calm>
+  <TM_Mastery_beguile_anima>灵息羁绊（法力 -15%，灵息爆发）</TM_Mastery_beguile_anima>
+  <TM_Mastery_regen_vital>深层绽放（每次 +1 伤口，治疗 +30%）</TM_Mastery_regen_vital>
+  <TM_Mastery_regen_rapid>疾速愈合（间隔 -30%，冷却 -20%）</TM_Mastery_regen_rapid>
+  <TM_Mastery_regen_anima>灵息脉冲（治疗 +15%，灵息爆发）</TM_Mastery_regen_anima>
+  <TM_Mastery_cure_panacea>万灵药（治愈 2 种疾病，免疫 +1）</TM_Mastery_cure_panacea>
+  <TM_Mastery_cure_frugal>快捷疗法（法力 -25%，冷却 -25%）</TM_Mastery_cure_frugal>
+  <TM_Mastery_cure_anima>灵息净化（法力 -15%，灵息爆发）</TM_Mastery_cure_anima>
+  <TM_Mastery_regrow_bounty>双生种子（生成 2 颗再生之种）</TM_Mastery_regrow_bounty>
+  <TM_Mastery_regrow_swift>节俭凝种（法力 -30%，冷却 -30%）</TM_Mastery_regrow_swift>
+  <TM_Mastery_regrow_anima>地脉之种（法力 -15%，灵息爆发）</TM_Mastery_regrow_anima>
+  <TM_Mastery_call_stampede>兽群奔腾（+2 只野兽，战力上限 +25%）</TM_Mastery_call_stampede>
+  <TM_Mastery_call_swift>疾速呼唤（法力 -25%，冷却 -25%）</TM_Mastery_call_swift>
+  <TM_Mastery_call_anima>灵息引兽（+1 野兽，法力 -15%，灵息）</TM_Mastery_call_anima>
+  <TM_Mastery_toteml_volt>高压雷柱（闪电图腾力量 +1）</TM_Mastery_toteml_volt>
+  <TM_Mastery_toteml_endure>风暴之锚（持续 +40%，法力 -20%）</TM_Mastery_toteml_endure>
+  <TM_Mastery_toteml_wild>狂涌尖塔（持续 +25%，狂涌爆发）</TM_Mastery_toteml_wild>
+  <TM_Mastery_toteme_quake>震地石（力量 +1，震撼半径 +1.5）</TM_Mastery_toteme_quake>
+  <TM_Mastery_toteme_endure>深根图腾（持续 +40%，法力 -20%）</TM_Mastery_toteme_endure>
+  <TM_Mastery_toteme_wild>狂涌石柱（持续 +25%，狂涌爆发）</TM_Mastery_toteme_wild>
+  <TM_Mastery_totemh_bloom>生命之泉（力量 +1，治疗 +25%）</TM_Mastery_totemh_bloom>
+  <TM_Mastery_totemh_endure>常青图腾（持续 +40%，法力 -20%）</TM_Mastery_totemh_endure>
+  <TM_Mastery_totemh_anima>灵息神龛（持续 +25%，灵息爆发）</TM_Mastery_totemh_anima>
+  <TM_Mastery_totems_master>塑灵匠人（全部图腾力量 +1）</TM_Mastery_totems_master>
+  <TM_Mastery_totems_artisan>坚韧之木（全部图腾持续 +35%）</TM_Mastery_totems_artisan>
+  <TM_Mastery_totems_ley>地脉图腾（持续 +15%，放置释放灵息）</TM_Mastery_totems_ley>
+  <TM_Mastery_enrage_fury>血怒（狂怒强度 +35%）</TM_Mastery_enrage_fury>
+  <TM_Mastery_enrage_calm>节制之怒（心情消耗 -30%，冷却 -25%）</TM_Mastery_enrage_calm>
+  <TM_Mastery_enrage_wild>狂涌激怒（强度 +15%，狂涌爆发）</TM_Mastery_enrage_wild>
+  <TM_Mastery_hex_potency>深层巫蛊（成功率 +25%）</TM_Mastery_hex_potency>
+  <TM_Mastery_hex_frugal>迅捷巫蛊（法力 -20%，冷却 -25%）</TM_Mastery_hex_frugal>
+  <TM_Mastery_hex_void>虚空巫蛊（成功率 +10%，虚空爆发）</TM_Mastery_hex_void>
+  <TM_Mastery_hexpain_agony>剧痛折磨（痛苦伤害 +40%）</TM_Mastery_hexpain_agony>
+  <TM_Mastery_hexpain_swift>快捷痛击（法力 -30%，冷却 -30%）</TM_Mastery_hexpain_swift>
+  <TM_Mastery_hexpain_void>虚空之痛（伤害 +20%，虚空爆发）</TM_Mastery_hexpain_void>
+  <TM_Mastery_hexcrit_curse>厄运缠身（失误强度 +40%）</TM_Mastery_hexcrit_curse>
+  <TM_Mastery_hexcrit_swift>快捷厄运（法力 -30%，冷却 -30%）</TM_Mastery_hexcrit_swift>
+  <TM_Mastery_hexcrit_void>虚空厄运（强度 +20%，虚空爆发）</TM_Mastery_hexcrit_void>
+  <TM_Mastery_hexmind_break>心智崩溃（崩溃概率 +25%）</TM_Mastery_hexmind_break>
+  <TM_Mastery_hexmind_swift>瞬发恐惧（法力 -30%，冷却 -30%）</TM_Mastery_hexmind_swift>
+  <TM_Mastery_hexmind_void>虚空惊惧（概率 +12%，虚空爆发）</TM_Mastery_hexmind_void>
+  <TM_Mastery_wolves_alpha>头狼之群（+2 灵狼，狂怒 +0.25）</TM_Mastery_wolves_alpha>
+  <TM_Mastery_wolves_endure>漫长狩猎（持续 +40%，冷却 -20%）</TM_Mastery_wolves_endure>
+  <TM_Mastery_wolves_wild>狂野狼群（+1 灵狼，狂涌爆发）</TM_Mastery_wolves_wild>
+  <TM_Mastery_guardian_bond>深厚羁绊（守护灵羁绊 +1.5）</TM_Mastery_guardian_bond>
+  <TM_Mastery_guardian_swift>疾速召唤（法力 -25%，冷却 -25%）</TM_Mastery_guardian_swift>
+  <TM_Mastery_guardian_anima>灵息守护（羁绊 +0.5，灵息爆发）</TM_Mastery_guardian_anima>
+  <TM_Mastery_dismiss_guard_refund>灵力回归（遣散回复 20 法力）</TM_Mastery_dismiss_guard_refund>
+  <TM_Mastery_dismiss_guard_swift>静谧告别（冷却 -50%，精力 +10%）</TM_Mastery_dismiss_guard_swift>
+  <TM_Mastery_dismiss_guard_anima>灵息释放（施法者处灵息爆发）</TM_Mastery_dismiss_guard_anima>
+  <TM_Mastery_lightlance_pierce>穿刺光枪（光枪伤害+30%）</TM_Mastery_lightlance_pierce>
+  <TM_Mastery_lightlance_wide>宽幅光束（光束宽度+0.6，冷却-15%）</TM_Mastery_lightlance_wide>
+  <TM_Mastery_lightlance_anima>灵能光枪（伤害+15%，高以太+5光能，灵能迸发）</TM_Mastery_lightlance_anima>
+  <TM_Mastery_lightburst_flare>致盲耀斑（伤害+25%，致盲效果+35%）</TM_Mastery_lightburst_flare>
+  <TM_Mastery_lightburst_flurry>连环闪光（+1次闪光，法力消耗-15%）</TM_Mastery_lightburst_flurry>
+  <TM_Mastery_lightburst_anima>灵能闪爆（友军致盲减半，灵能迸发）</TM_Mastery_lightburst_anima>
+  <TM_Mastery_lightskip_nimble>灵巧光跃（法力消耗-20%，冷却-25%）</TM_Mastery_lightskip_nimble>
+  <TM_Mastery_lightskip_swift>闪影步（飞行更快，冷却-30%）</TM_Mastery_lightskip_swift>
+  <TM_Mastery_lightskip_ley>灵能光跃（法力-15%，高以太恢复8%休息，灵能迸发）</TM_Mastery_lightskip_ley>
+  <TM_Mastery_lightskipmass_wide>广阔光环（集合半径+3）</TM_Mastery_lightskipmass_wide>
+  <TM_Mastery_lightskipmass_frugal>节流群跃（法力消耗-25%，冷却-20%）</TM_Mastery_lightskipmass_frugal>
+  <TM_Mastery_lightskipmass_ley>灵能群跃（法力-15%，落点灵能迸发）</TM_Mastery_lightskipmass_ley>
+  <TM_Mastery_lightskipglobal_wide>宏伟信标（集合半径+3）</TM_Mastery_lightskipglobal_wide>
+  <TM_Mastery_lightskipglobal_frugal>高效远跃（法力消耗-25%，冷却-20%）</TM_Mastery_lightskipglobal_frugal>
+  <TM_Mastery_lightskipglobal_ley>灵能远跃（法力-15%，出发点灵能迸发）</TM_Mastery_lightskipglobal_ley>
+  <TM_Mastery_refraction_prism>钻石棱镜（折射墙能量+40%）</TM_Mastery_refraction_prism>
+  <TM_Mastery_refraction_endure>持久光墙（持续时间+35%，冷却-20%）</TM_Mastery_refraction_endure>
+  <TM_Mastery_refraction_anima>灵能折射（友军弹药消耗减半，灵能迸发）</TM_Mastery_refraction_anima>
+  <TM_Mastery_sol_radiant>辉光之灵（初始光能+25）</TM_Mastery_sol_radiant>
+  <TM_Mastery_sol_frugal>迅捷召唤（法力消耗-25%，冷却-25%）</TM_Mastery_sol_frugal>
+  <TM_Mastery_sol_anima>灵能之灵（高以太+15光能，灵能迸发）</TM_Mastery_sol_anima>
+  <TM_Mastery_sol_light_beacon>愉悦信标（附近友军娱乐+8%，灵能微光）</TM_Mastery_sol_light_beacon>
+  <TM_Mastery_sol_light_swift>迅捷照明（冷却-40%）</TM_Mastery_sol_light_swift>
+  <TM_Mastery_sol_light_anima>灵能明辉（光源处灵能迸发）</TM_Mastery_sol_light_anima>
+  <TM_Mastery_sol_eq_surge>光能涌动（施法者额外获得+12光能）</TM_Mastery_sol_eq_surge>
+  <TM_Mastery_sol_eq_swift>快速均衡（冷却-35%）</TM_Mastery_sol_eq_swift>
+  <TM_Mastery_sol_eq_anima>灵能均衡（高以太恢复8%法力，灵能迸发）</TM_Mastery_sol_eq_anima>
+  <TM_Mastery_prediction_sharp>锐利预知（预知等级+1）</TM_Mastery_prediction_sharp>
+  <TM_Mastery_prediction_frugal>轻盈预感（法力消耗-25%，冷却-25%）</TM_Mastery_prediction_frugal>
+  <TM_Mastery_prediction_void>虚空预知（高以太恢复8%休息，虚空迸发）</TM_Mastery_prediction_void>
+  <TM_Mastery_alterfate_certain>坚定之手（取消事件几率+15%）</TM_Mastery_alterfate_certain>
+  <TM_Mastery_alterfate_swift>迅捷改写（法力消耗-20%，冷却-25%）</TM_Mastery_alterfate_swift>
+  <TM_Mastery_alterfate_void>虚空改写（成功取消恢复12%法力，虚空迸发）</TM_Mastery_alterfate_void>
+  <TM_Mastery_reversetime_restore>深度回溯（修复、保鲜与友军持续+40%）</TM_Mastery_reversetime_restore>
+  <TM_Mastery_reversetime_reach>迅速倒流（法力消耗-15%，冷却-25%）</TM_Mastery_reversetime_reach>
+  <TM_Mastery_reversetime_void>虚空倒流（敌军减益持续+25%，虚空迸发）</TM_Mastery_reversetime_void>
+  <TM_Mastery_stasis_deep>深层停滞（冻结时间+35%）</TM_Mastery_stasis_deep>
+  <TM_Mastery_stasis_wide>广阔停滞（半径+25%，冷却-20%）</TM_Mastery_stasis_wide>
+  <TM_Mastery_stasis_void>虚空停滞（法术穿透+20%，虚空迸发）</TM_Mastery_stasis_void>
+  <TM_Mastery_timemark_endure>持久锚点（标记持续+40%）</TM_Mastery_timemark_endure>
+  <TM_Mastery_timemark_swift>迅捷锚点（法力消耗-25%，冷却-25%）</TM_Mastery_timemark_swift>
+  <TM_Mastery_timemark_void>虚空锚点（高以太恢复6%休息，虚空迸发）</TM_Mastery_timemark_void>
+  <TM_Mastery_recall_ward>安全回溯（双倍无敌时间，治疗4点伤害）</TM_Mastery_recall_ward>
+  <TM_Mastery_recall_sanity>清明心智（死亡回溯不触发精神崩溃）</TM_Mastery_recall_sanity>
+  <TM_Mastery_recall_void>虚空回溯（高以太恢复10%法力，虚空迸发）</TM_Mastery_recall_void>
+  <TM_Mastery_pray_ardent>炽热希望（光环触发间隔-35%）</TM_Mastery_pray_ardent>
+  <TM_Mastery_pray_frugal>迅捷祈祷（法力消耗-20%，冷却-25%）</TM_Mastery_pray_frugal>
+  <TM_Mastery_pray_anima>灵能希望（高以太恢复8%休息/娱乐，灵能迸发）</TM_Mastery_pray_anima>
+  <TM_Mastery_palshield_bulwark>神圣壁垒（施法时护盾强度+0.20）</TM_Mastery_palshield_bulwark>
+  <TM_Mastery_palshield_endure>持久圣盾（护盾持续+40%，冷却-15%）</TM_Mastery_palshield_endure>
+  <TM_Mastery_palshield_anima>灵能圣盾（高以太治疗4点伤害，灵能迸发）</TM_Mastery_palshield_anima>
+  <TM_Mastery_valiant_impact>碎甲冲锋（伤害+25%，落地+0.15护盾）</TM_Mastery_valiant_impact>
+  <TM_Mastery_valiant_blitz>广域冲锋（半径+25%，冷却-20%）</TM_Mastery_valiant_blitz>
+  <TM_Mastery_valiant_anima>灵能冲锋（伤害+12%，高以太恢复8%法力，灵能迸发）</TM_Mastery_valiant_anima>
+  <TM_Mastery_overwhelm_wrath>正义之怒（伤害+30%，爆炸环+1）</TM_Mastery_overwhelm_wrath>
+  <TM_Mastery_overwhelm_ward>圣盾爆裂（友军无敌时间+40%，冷却-20%）</TM_Mastery_overwhelm_ward>
+  <TM_Mastery_overwhelm_anima>灵能镇压（伤害+15%，高以太治疗友军3点）</TM_Mastery_overwhelm_anima>
+  <TM_Mastery_holywrath_smite>圣雷风暴（伤害+30%，追加2道圣击）</TM_Mastery_holywrath_smite>
+  <TM_Mastery_holywrath_grace>神圣恩典（友军无敌+50%，治疗+35%）</TM_Mastery_holywrath_grace>
+  <TM_Mastery_holywrath_anima>灵能神罚（伤害+15%，对亡灵+35%，灵能迸发）</TM_Mastery_holywrath_anima>
+  <TM_Mastery_advheal_potency>辉光愈合（治疗量+35%，对亡灵+30%）</TM_Mastery_advheal_potency>
+  <TM_Mastery_advheal_triage>快速急救（多治疗2处伤口，冷却-20%）</TM_Mastery_advheal_triage>
+  <TM_Mastery_advheal_anima>灵能愈合（高以太恢复8%休息，灵能迸发）</TM_Mastery_advheal_anima>
+  <TM_Mastery_healcircle_bloom>神圣绽放（每波治疗量+35%）</TM_Mastery_healcircle_bloom>
+  <TM_Mastery_healcircle_endure>持久法阵（持续时间+35%，冷却-15%）</TM_Mastery_healcircle_endure>
+  <TM_Mastery_healcircle_anima>灵能法阵（高以太治疗+15%，灵能迸发）</TM_Mastery_healcircle_anima>
+  <TM_Mastery_bestow_vigour>赐福之力（目标恢复15%休息与10%饱食）</TM_Mastery_bestow_vigour>
+  <TM_Mastery_bestow_swift>迅捷赐福（法力消耗-20%，冷却-25%）</TM_Mastery_bestow_swift>
+  <TM_Mastery_bestow_anima>灵能赐福（高以太治疗目标5点，灵能迸发）</TM_Mastery_bestow_anima>
+  <TM_Mastery_resurrect_pure>纯净复活（技能与缺陷惩罚-50%，移除精神病）</TM_Mastery_resurrect_pure>
+  <TM_Mastery_resurrect_swift>迅捷复活（仪式加快40%，冷却-20%）</TM_Mastery_resurrect_swift>
+  <TM_Mastery_resurrect_anima>灵能复活（目标恢复25%休息/饱食，灵能迸发）</TM_Mastery_resurrect_anima>
+  <TM_Mastery_bardtr_vigor>激昂咏叹（法力消耗-20%）</TM_Mastery_bardtr_vigor>
+  <TM_Mastery_bardtr_tempo>明快节奏（冷却-30%）</TM_Mastery_bardtr_tempo>
+  <TM_Mastery_bardtr_anima>灵能韵律（施法者处灵能迸发）</TM_Mastery_bardtr_anima>
+  <TM_Mastery_entertain_jubilant>欢欣之歌（情绪光环强化）</TM_Mastery_entertain_jubilant>
+  <TM_Mastery_entertain_frugal>轻盈副歌（法力-25%，冷却-25%）</TM_Mastery_entertain_frugal>
+  <TM_Mastery_entertain_anima>灵能民谣（施法者处灵能迸发）</TM_Mastery_entertain_anima>
+  <TM_Mastery_lullaby_deep>沉睡之歌（催眠几率+15%）</TM_Mastery_lullaby_deep>
+  <TM_Mastery_lullaby_soft>轻柔哼唱（法力-20%，冷却-25%）</TM_Mastery_lullaby_soft>
+  <TM_Mastery_lullaby_anima>灵能摇篮曲（目标处灵能迸发）</TM_Mastery_lullaby_anima>
+  <TM_Mastery_battlehymn_fervor>炽烈战歌（战歌增益强化）</TM_Mastery_battlehymn_fervor>
+  <TM_Mastery_battlehymn_frugal>稳健行军（法力-20%，冷却-25%）</TM_Mastery_battlehymn_frugal>
+  <TM_Mastery_battlehymn_anima>灵能战歌（施法者处灵能迸发）</TM_Mastery_battlehymn_anima>
+  <TM_Mastery_enchbody_fortify>坚韧附体（身体附魔强度+0.75）</TM_Mastery_enchbody_fortify>
+  <TM_Mastery_enchbody_swift>迅捷护体（法力-20%，冷却-25%）</TM_Mastery_enchbody_swift>
+  <TM_Mastery_enchbody_ley>灵能之躯（施法者处灵能迸发）</TM_Mastery_enchbody_ley>
+  <TM_Mastery_enchaura_radiant>辉光光环（光环附魔强度+0.75）</TM_Mastery_enchaura_radiant>
+  <TM_Mastery_enchaura_swift>轻盈光环（法力-20%，冷却-25%）</TM_Mastery_enchaura_swift>
+  <TM_Mastery_enchaura_ley>灵能光环（施法者处灵能迸发）</TM_Mastery_enchaura_ley>
+  <TM_Mastery_transmute_bounty>丰饶炼金（强化转化效果）</TM_Mastery_transmute_bounty>
+  <TM_Mastery_transmute_swift>迅捷转化（法力-25%，冷却-25%）</TM_Mastery_transmute_swift>
+  <TM_Mastery_transmute_void>虚空转化（目标处虚空迸发）</TM_Mastery_transmute_void>
+  <TM_Mastery_enchstone_craft>节流雕琢（法力消耗-20%）</TM_Mastery_enchstone_craft>
+  <TM_Mastery_enchstone_swift>疾速雕琢（冷却-30%）</TM_Mastery_enchstone_swift>
+  <TM_Mastery_enchstone_ley>灵能魔石（目标处灵能迸发）</TM_Mastery_enchstone_ley>
+  <TM_Mastery_disstone_refund>魔力回收（解除返还15%法力）</TM_Mastery_disstone_refund>
+  <TM_Mastery_disstone_swift>静默碎石（冷却-50%）</TM_Mastery_disstone_swift>
+  <TM_Mastery_disstone_ley>灵能碎石（施法者处灵能迸发）</TM_Mastery_disstone_ley>
+  <TM_Mastery_enchwpn_keen>锋锐符文（武器附魔强度+0.75）</TM_Mastery_enchwpn_keen>
+  <TM_Mastery_enchwpn_frugal>迅捷符文（法力-25%，冷却-25%）</TM_Mastery_enchwpn_frugal>
+  <TM_Mastery_enchwpn_ley>灵能符文（目标处灵能迸发）</TM_Mastery_enchwpn_ley>
+  <TM_Mastery_diswpn_refund>汲取符文（解除返还15%法力）</TM_Mastery_diswpn_refund>
+  <TM_Mastery_diswpn_swift>迅捷解绑（冷却-50%）</TM_Mastery_diswpn_swift>
+  <TM_Mastery_diswpn_ley>灵能解绑（施法者处灵能迸发）</TM_Mastery_diswpn_ley>
+  <TM_Mastery_shape_endure>持久变形（变形持续时间+35%）</TM_Mastery_shape_endure>
+  <TM_Mastery_shape_swift>迅捷变形（法力-20%，冷却-25%）</TM_Mastery_shape_swift>
+  <TM_Mastery_shape_wild>狂野变形（施法者处狂野迸发）</TM_Mastery_shape_wild>
+  <TM_Mastery_shapedw_feral>凶狼耐力（恐狼持续时间+35%）</TM_Mastery_shapedw_feral>
+  <TM_Mastery_shapedw_swift>迅捷恐狼（法力-20%，冷却-25%）</TM_Mastery_shapedw_swift>
+  <TM_Mastery_shapedw_wild>狂野恐狼（施法者处狂野迸发）</TM_Mastery_shapedw_wild>
+  <TM_Mastery_nightshade_venom>毒蛇涂层（毒素伤害+25%）</TM_Mastery_nightshade_venom>
+  <TM_Mastery_nightshade_light>轻量剂量（耐力-25%，冷却-30%）</TM_Mastery_nightshade_light>
+  <TM_Mastery_nightshade_miasma>死灵涂层（施法者处死灵迸发）</TM_Mastery_nightshade_miasma>
+  <TM_Mastery_veil_endure>深层暗幕（隐身持续时间+35%）</TM_Mastery_veil_endure>
+  <TM_Mastery_veil_wide>广阔暗幕（烟雾半径+30%，冷却-20%）</TM_Mastery_veil_wide>
+  <TM_Mastery_veil_void>虚空暗幕（施法者处虚空迸发）</TM_Mastery_veil_void>
+  <TM_Mastery_soulbond_deep>深层灵魂契约（契约强度+0.75）</TM_Mastery_soulbond_deep>
+  <TM_Mastery_soulbond_frugal>轻盈契约（法力-25%，冷却-25%）</TM_Mastery_soulbond_frugal>
+  <TM_Mastery_soulbond_void>虚空契约（目标处虚空迸发）</TM_Mastery_soulbond_void>
+  <TM_Mastery_shadowcall_swift>迅捷暗召（法力-20%，冷却-30%）</TM_Mastery_shadowcall_swift>
+  <TM_Mastery_shadowcall_ward>帷幕暗召（短暂无敌，冷却-20%）</TM_Mastery_shadowcall_ward>
+  <TM_Mastery_shadowcall_void>虚空暗召（施法者处虚空迸发）</TM_Mastery_shadowcall_void>
+  <TM_Mastery_shadowstep_swift>迅捷暗步（法力-20%，冷却-30%）</TM_Mastery_shadowstep_swift>
+  <TM_Mastery_shadowstep_ward>帷幕暗步（短暂无敌，冷却-20%）</TM_Mastery_shadowstep_ward>
+  <TM_Mastery_shadowstep_void>虚空暗步（施法者处虚空迸发）</TM_Mastery_shadowstep_void>
+  <TM_Mastery_dominate_crush>碾压意志（泛用等级+1）</TM_Mastery_dominate_crush>
+  <TM_Mastery_dominate_swift>迅捷支配（法力-20%，冷却-25%）</TM_Mastery_dominate_swift>
+  <TM_Mastery_dominate_void>虚空支配（目标处虚空迸发）</TM_Mastery_dominate_void>
+  <TM_Mastery_repulsion_force>冲击波（击退+30%，伤害+25%）</TM_Mastery_repulsion_force>
+  <TM_Mastery_repulsion_swift>迅捷排斥（法力-20%，冷却-25%）</TM_Mastery_repulsion_swift>
+  <TM_Mastery_repulsion_void>虚空排斥（目标处虚空迸发）</TM_Mastery_repulsion_void>
+  <TM_Mastery_scorn_bulwark>骇人蔑视（伤害+25%，护盾强度+30）</TM_Mastery_scorn_bulwark>
+  <TM_Mastery_scorn_wide>广阔爆裂（半径+1.5，冷却-20%）</TM_Mastery_scorn_wide>
+  <TM_Mastery_scorn_void>虚空蔑视（落点虚空迸发）</TM_Mastery_scorn_void>
+  <TM_Mastery_psyshock_surge>心智过载（眩晕与冲击伤害+30%）</TM_Mastery_psyshock_surge>
+  <TM_Mastery_psyshock_wide>连锁回响（最大半径+2，冷却-20%）</TM_Mastery_psyshock_wide>
+  <TM_Mastery_psyshock_void>虚空心震（目标处虚空迸发）</TM_Mastery_psyshock_void>
+  <TM_Mastery_summondemon_frugal>轻盈献祭（法力消耗-25%）</TM_Mastery_summondemon_frugal>
+  <TM_Mastery_summondemon_swift>迅捷仪式（冷却-25%）</TM_Mastery_summondemon_swift>
+  <TM_Mastery_summondemon_void>虚空之门（目标处虚空迸发）</TM_Mastery_summondemon_void>
+  <TM_Mastery_spposs_deep>深层附身（法力消耗-20%）</TM_Mastery_spposs_deep>
+  <TM_Mastery_spposs_swift>迅捷附身（冷却-30%）</TM_Mastery_spposs_swift>
+  <TM_Mastery_spposs_void>虚空附身（目标处虚空迸发）</TM_Mastery_spposs_void>
+  <TM_Mastery_spdrain_frugal>轻盈汲取（法力消耗-25%）</TM_Mastery_spdrain_frugal>
+  <TM_Mastery_spdrain_swift>迅捷汲取（冷却-30%）</TM_Mastery_spdrain_swift>
+  <TM_Mastery_spdrain_miasma>死灵汲取（目标处死灵迸发）</TM_Mastery_spdrain_miasma>
+  <TM_Mastery_distort_potency>剧烈扭曲（扭曲强度+35%）</TM_Mastery_distort_potency>
+  <TM_Mastery_distort_wide>广阔脉动（半径+25%，冷却-20%）</TM_Mastery_distort_wide>
+  <TM_Mastery_distort_void>虚空扭曲（目标处虚空迸发）</TM_Mastery_distort_void>
+  <TM_Mastery_spanimal_endure>持久兽灵（召唤持续+40%）</TM_Mastery_spanimal_endure>
+  <TM_Mastery_spanimal_swift>迅捷兽群（法力-20%，冷却-25%）</TM_Mastery_spanimal_swift>
+  <TM_Mastery_spanimal_anima>灵能兽群（目标处灵能迸发）</TM_Mastery_spanimal_anima>
+  <TM_Mastery_sprally_pack>庞大狼群（最大幽灵狼+3）</TM_Mastery_sprally_pack>
+  <TM_Mastery_sprally_wide>广阔号召（半径+3，冷却-20%）</TM_Mastery_sprally_wide>
+  <TM_Mastery_sprally_miasma>死灵集结（施法者处死灵迸发）</TM_Mastery_sprally_miasma>
+  <TM_Mastery_spstorm_fury>咆哮灵暴（风暴伤害+30%）</TM_Mastery_spstorm_fury>
+  <TM_Mastery_spstorm_endure>持久灵暴（持续+35%，冷却-20%）</TM_Mastery_spstorm_endure>
+  <TM_Mastery_spstorm_void>虚空灵暴（目标处虚空迸发）</TM_Mastery_spstorm_void>
+  <TM_Mastery_ctrlstorm_swift>瞬时指令（冷却-50%）</TM_Mastery_ctrlstorm_swift>
+  <TM_Mastery_ctrlstorm_frugal>轻盈指令（法力-30%）</TM_Mastery_ctrlstorm_frugal>
+  <TM_Mastery_ctrlstorm_void>虚空指令（目标处虚空迸发）</TM_Mastery_ctrlstorm_void>
+  <TM_Mastery_golemancy_frugal>节流傀儡术（法力-25%）</TM_Mastery_golemancy_frugal>
+  <TM_Mastery_golemancy_swift>迅捷傀儡术（冷却-30%）</TM_Mastery_golemancy_swift>
+  <TM_Mastery_golemancy_ley>灵能傀儡术（施法者处灵能迸发）</TM_Mastery_golemancy_ley>
+  <TM_Mastery_runecarve_frugal>轻盈刻符（法力-25%）</TM_Mastery_runecarve_frugal>
+  <TM_Mastery_runecarve_swift>迅捷刻符（冷却-30%）</TM_Mastery_runecarve_swift>
+  <TM_Mastery_runecarve_ley>灵能刻符（施法者处灵能迸发）</TM_Mastery_runecarve_ley>
+  <TM_Mastery_branding_frugal>轻盈烙印（法力-25%）</TM_Mastery_branding_frugal>
+  <TM_Mastery_branding_swift>迅捷烙印（冷却-30%）</TM_Mastery_branding_swift>
+  <TM_Mastery_branding_ley>灵能烙印（施法者处灵能迸发）</TM_Mastery_branding_ley>
+  <TM_Mastery_bsiphon_potency>强力虹吸印记（强度+0.5）</TM_Mastery_bsiphon_potency>
+  <TM_Mastery_bsiphon_frugal>迅捷虹吸（法力-25%，冷却-25%）</TM_Mastery_bsiphon_frugal>
+  <TM_Mastery_bsiphon_ley>灵能虹吸（目标处灵能迸发）</TM_Mastery_bsiphon_ley>
+  <TM_Mastery_bfitness_potency>强力体能印记（强度+0.5）</TM_Mastery_bfitness_potency>
+  <TM_Mastery_bfitness_frugal>迅捷体能（法力-25%，冷却-25%）</TM_Mastery_bfitness_frugal>
+  <TM_Mastery_bfitness_ley>灵能体能（目标处灵能迸发）</TM_Mastery_bfitness_ley>
+  <TM_Mastery_bemotion_potency>强力情绪印记（强度+0.5）</TM_Mastery_bemotion_potency>
+  <TM_Mastery_bemotion_frugal>迅捷情绪（法力-25%，冷却-25%）</TM_Mastery_bemotion_frugal>
+  <TM_Mastery_bemotion_ley>灵能情绪（目标处灵能迸发）</TM_Mastery_bemotion_ley>
+  <TM_Mastery_bvital_potency>强力活力印记（强度+0.5）</TM_Mastery_bvital_potency>
+  <TM_Mastery_bvital_frugal>迅捷活力（法力-25%，冷却-25%）</TM_Mastery_bvital_frugal>
+  <TM_Mastery_bvital_ley>灵能活力（目标处灵能迸发）</TM_Mastery_bvital_ley>
+  <TM_Mastery_bprot_potency>强力守护印记（强度+0.5）</TM_Mastery_bprot_potency>
+  <TM_Mastery_bprot_frugal>迅捷守护（法力-25%，冷却-25%）</TM_Mastery_bprot_frugal>
+  <TM_Mastery_bprot_ley>灵能守护（目标处灵能迸发）</TM_Mastery_bprot_ley>
+  <TM_Mastery_baware_potency>强力感知印记（强度+0.5）</TM_Mastery_baware_potency>
+  <TM_Mastery_baware_frugal>迅捷感知（法力-25%，冷却-25%）</TM_Mastery_baware_frugal>
+  <TM_Mastery_baware_ley>灵能感知（目标处灵能迸发）</TM_Mastery_baware_ley>
+  <TM_Mastery_disbrand_refund>回收印记（解除返还15%法力）</TM_Mastery_disbrand_refund>
+  <TM_Mastery_disbrand_swift>迅速清除（冷却-50%）</TM_Mastery_disbrand_swift>
+  <TM_Mastery_disbrand_ley>灵能清除（施法者处灵能迸发）</TM_Mastery_disbrand_ley>
+  <TM_Mastery_sigsurge_frugal>轻盈涌动（法力-25%）</TM_Mastery_sigsurge_frugal>
+  <TM_Mastery_sigsurge_swift>迅捷涌动（冷却-35%）</TM_Mastery_sigsurge_swift>
+  <TM_Mastery_sigsurge_ley>灵能涌动（施法者处灵能迸发）</TM_Mastery_sigsurge_ley>
+  <TM_Mastery_sigdrain_frugal>轻盈汲耗（法力-25%）</TM_Mastery_sigdrain_frugal>
+  <TM_Mastery_sigdrain_swift>迅捷汲耗（冷却-35%）</TM_Mastery_sigdrain_swift>
+  <TM_Mastery_sigdrain_ley>虚空汲耗（施法者处虚空迸发）</TM_Mastery_sigdrain_ley>
+  <TM_Mastery_diswall_refund>回收活墙（解除返还15%法力）</TM_Mastery_diswall_refund>
+  <TM_Mastery_diswall_swift>迅捷解散（冷却-50%）</TM_Mastery_diswall_swift>
+  <TM_Mastery_diswall_ley>灵能解散（施法者处灵能迸发）</TM_Mastery_diswall_ley>
+  <TM_Mastery_empathy_calm>宁静心智（法力-20%）</TM_Mastery_empathy_calm>
+  <TM_Mastery_empathy_swift>迅捷共情（冷却-30%）</TM_Mastery_empathy_swift>
+  <TM_Mastery_empathy_anima>灵能共情（施法者处灵能迸发）</TM_Mastery_empathy_anima>
+  <TM_Mastery_mindkill_dread>恐惧之潮（心情灼烧+35%）</TM_Mastery_mindkill_dread>
+  <TM_Mastery_mindkill_wide>广阔心潮（半径+25%，冷却-20%）</TM_Mastery_mindkill_wide>
+  <TM_Mastery_mindkill_void>虚空心潮（施法者处虚空迸发）</TM_Mastery_mindkill_void>
+  <TM_Mastery_suppaura_calm>轻盈压制（法力-20%）</TM_Mastery_suppaura_calm>
+  <TM_Mastery_suppaura_swift>快速切换（冷却-30%）</TM_Mastery_suppaura_swift>
+  <TM_Mastery_suppaura_void>虚空光环（施法者处虚空迸发）</TM_Mastery_suppaura_void>
+  <TM_Mastery_harvestp_frugal>轻盈采撷（法力-25%）</TM_Mastery_harvestp_frugal>
+  <TM_Mastery_harvestp_swift>迅捷采撷（冷却-30%）</TM_Mastery_harvestp_swift>
+  <TM_Mastery_harvestp_anima>灵能采撷（目标处灵能迸发）</TM_Mastery_harvestp_anima>
+  <TM_Mastery_incitep_frugal>轻盈激发（法力-25%）</TM_Mastery_incitep_frugal>
+  <TM_Mastery_incitep_swift>迅捷激发（冷却-30%）</TM_Mastery_incitep_swift>
+  <TM_Mastery_incitep_anima>灵能激发（目标处灵能迸发）</TM_Mastery_incitep_anima>
+  <TM_Mastery_symbiosis_bond>深层共生（强度+0.75）</TM_Mastery_symbiosis_bond>
+  <TM_Mastery_symbiosis_swift>迅捷连接（法力-20%，冷却-25%）</TM_Mastery_symbiosis_swift>
+  <TM_Mastery_symbiosis_anima>灵能连接（目标处灵能迸发）</TM_Mastery_symbiosis_anima>
+  <TM_Mastery_fadeemo_gentle>柔和消散（心情消耗-35%）</TM_Mastery_fadeemo_gentle>
+  <TM_Mastery_fadeemo_swift>迅捷消散（法力-25%，冷却-25%）</TM_Mastery_fadeemo_swift>
+  <TM_Mastery_fadeemo_void>虚空消散（目标处虚空迸发）</TM_Mastery_fadeemo_void>
+  <TM_Mastery_elemice_razor>锋锐冰箭（伤害+25%）</TM_Mastery_elemice_razor>
+  <TM_Mastery_elemice_rapid>疾速冰箭（冷却-25%）</TM_Mastery_elemice_rapid>
+  <TM_Mastery_elemice_void>虚空冰箭（目标处虚空迸发）</TM_Mastery_elemice_void>
+  <TM_Mastery_elemfire_searing>炽烈火弹（伤害+25%）</TM_Mastery_elemfire_searing>
+  <TM_Mastery_elemfire_rapid>疾速火弹（冷却-25%）</TM_Mastery_elemfire_rapid>
+  <TM_Mastery_elemfire_wild>狂野火弹（目标处狂野迸发）</TM_Mastery_elemfire_wild>
+  <TM_Mastery_chaos_surge>混沌回流（重抽返还15%法力）</TM_Mastery_chaos_surge>
+  <TM_Mastery_chaos_swift>迅捷重抽（法力-25%，冷却-25%）</TM_Mastery_chaos_swift>
+  <TM_Mastery_chaos_wild>狂野混沌（施法者处狂野迸发）</TM_Mastery_chaos_wild>
+  <TM_Mastery_wclear_tailwind>强劲顺风（顺风等级+1）</TM_Mastery_wclear_tailwind>
+  <TM_Mastery_wclear_swift>迅捷放晴（法力-25%，冷却-30%）</TM_Mastery_wclear_swift>
+  <TM_Mastery_wclear_anima>灵能晴空（施法者处灵能迸发）</TM_Mastery_wclear_anima>
+  <TM_Mastery_wwarm_endure>持久暖锋（持续+35%）</TM_Mastery_wwarm_endure>
+  <TM_Mastery_wwarm_swift>迅捷暖锋（法力-20%，冷却-25%）</TM_Mastery_wwarm_swift>
+  <TM_Mastery_wwarm_wild>狂野暖锋（施法者处狂野迸发）</TM_Mastery_wwarm_wild>
+  <TM_Mastery_wcool_endure>持久寒锋（持续+35%）</TM_Mastery_wcool_endure>
+  <TM_Mastery_wcool_swift>迅捷寒锋（法力-20%，冷却-25%）</TM_Mastery_wcool_swift>
+  <TM_Mastery_wcool_void>虚空寒锋（施法者处虚空迸发）</TM_Mastery_wcool_void>
+  <TM_Mastery_wfallout_purge>深度净化（驱散等级+1）</TM_Mastery_wfallout_purge>
+  <TM_Mastery_wfallout_swift>迅捷净化（法力-25%，冷却-25%）</TM_Mastery_wfallout_swift>
+  <TM_Mastery_wfallout_anima>灵能净化（施法者处灵能迸发）</TM_Mastery_wfallout_anima>
+  <TM_Mastery_waurora_endure>持久极光（持续+35%）</TM_Mastery_waurora_endure>
+  <TM_Mastery_waurora_swift>迅捷极光（法力-20%，冷却-25%）</TM_Mastery_waurora_swift>
+  <TM_Mastery_waurora_anima>灵能极光（施法者处灵能迸发）</TM_Mastery_waurora_anima>
+  <TM_Mastery_wsovereign_endure>持久穹顶（持续+35%）</TM_Mastery_wsovereign_endure>
+  <TM_Mastery_wsovereign_swift>迅捷穹顶（法力-20%，冷却-25%）</TM_Mastery_wsovereign_swift>
+  <TM_Mastery_wsovereign_anima>灵能穹顶（施法者处灵能迸发）</TM_Mastery_wsovereign_anima>
+  <TM_Mastery_herbalist_yield>丰收采集（施放+5草药）</TM_Mastery_herbalist_yield>
+  <TM_Mastery_herbalist_brisk>敏捷采集（冷却-25%）</TM_Mastery_herbalist_brisk>
+  <TM_Mastery_herbalist_anima>灵能之根（施法者灵能迸发）</TM_Mastery_herbalist_anima>
+  <TM_Mastery_poisonflask_linger>持久毒雾（毒云持续+35%）</TM_Mastery_poisonflask_linger>
+  <TM_Mastery_poisonflask_wide>扩散毒瓶（范围+25%，冷却-25%）</TM_Mastery_poisonflask_wide>
+  <TM_Mastery_poisonflask_miasma>瘴气毒瓶（命中死灵迸发）</TM_Mastery_poisonflask_miasma>
+  <TM_Mastery_elixir_potent>浓缩灵药（效力+30%）</TM_Mastery_elixir_potent>
+  <TM_Mastery_elixir_brisk>疾速灵药（冷却-30%）</TM_Mastery_elixir_brisk>
+  <TM_Mastery_elixir_anima>灵能灵药（目标灵能迸发）</TM_Mastery_elixir_anima>
+  <TM_Mastery_fireflask_wide>广域灭火（范围+25%）</TM_Mastery_fireflask_wide>
+  <TM_Mastery_fireflask_quick>疾速灭火（冷却-30%）</TM_Mastery_fireflask_quick>
+  <TM_Mastery_fireflask_anima>清凉雾气（命中灵能迸发）</TM_Mastery_fireflask_anima>
+  <TM_Mastery_clarity_lucid>澄明药剂（施法者法力+10%）</TM_Mastery_clarity_lucid>
+  <TM_Mastery_clarity_brisk>疾速澄明（冷却-30%）</TM_Mastery_clarity_brisk>
+  <TM_Mastery_clarity_ley>地脉澄明（目标灵能迸发）</TM_Mastery_clarity_ley>
+  <TM_Mastery_bliss_serene>宁静药剂（耐力+8%）</TM_Mastery_bliss_serene>
+  <TM_Mastery_bliss_brisk>疾速极乐（冷却-30%）</TM_Mastery_bliss_brisk>
+  <TM_Mastery_bliss_anima>灵能极乐（目标灵能迸发）</TM_Mastery_bliss_anima>
+  <TM_Mastery_antitoxin_pure>纯效解毒（解毒效果+40%）</TM_Mastery_antitoxin_pure>
+  <TM_Mastery_antitoxin_swift>疾速解毒（冷却-30%）</TM_Mastery_antitoxin_swift>
+  <TM_Mastery_antitoxin_anima>灵能解毒（目标灵能迸发）</TM_Mastery_antitoxin_anima>
+  <TM_Mastery_goldenhr_triage>深度救治（每跳7生命）</TM_Mastery_goldenhr_triage>
+  <TM_Mastery_goldenhr_swift>疾速急救箱（冷却-20%）</TM_Mastery_goldenhr_swift>
+  <TM_Mastery_goldenhr_anima>灵能急救（施法者灵能迸发）</TM_Mastery_goldenhr_anima>
+  <TM_Mastery_bladefocus_edge>锐锋架势（耐力-20%）</TM_Mastery_bladefocus_edge>
+  <TM_Mastery_bladefocus_swift>疾速剑修（冷却-30%）</TM_Mastery_bladefocus_swift>
+  <TM_Mastery_bladefocus_gale>疾风架势（施法者狂潮迸发）</TM_Mastery_bladefocus_gale>
+  <TM_Mastery_bladeart_vigor>健体架势（耐力-20%）</TM_Mastery_bladeart_vigor>
+  <TM_Mastery_bladeart_swift>疾速体修（冷却-30%）</TM_Mastery_bladeart_swift>
+  <TM_Mastery_bladeart_gale>疾风之躯（施法者狂潮迸发）</TM_Mastery_bladeart_gale>
+  <TM_Mastery_seismic_rend>裂空斩击（伤害+30%）</TM_Mastery_seismic_rend>
+  <TM_Mastery_seismic_swift>疾风斩（耐力-20%，冷却-25%）</TM_Mastery_seismic_swift>
+  <TM_Mastery_seismic_gale>狂风裂斩（伤害+15%，狂潮迸发）</TM_Mastery_seismic_gale>
+  <TM_Mastery_phasestk_crit>致命瞬斩（伤害+30%）</TM_Mastery_phasestk_crit>
+  <TM_Mastery_phasestk_swift>疾速瞬斩（耐力-20%，冷却-25%）</TM_Mastery_phasestk_swift>
+  <TM_Mastery_phasestk_void>虚空瞬斩（伤害+12%，虚空迸发）</TM_Mastery_phasestk_void>
+  <TM_Mastery_prov_aura_firm>稳固后勤（耐力-15%）</TM_Mastery_prov_aura_firm>
+  <TM_Mastery_prov_aura_swift>迅速切换（冷却-30%）</TM_Mastery_prov_aura_swift>
+  <TM_Mastery_prov_aura_anima>灵能后勤（施法者灵能迸发）</TM_Mastery_prov_aura_anima>
+  <TM_Mastery_task_aura_drive>严苛督战（耐力-15%）</TM_Mastery_task_aura_drive>
+  <TM_Mastery_task_aura_swift>迅速切换（冷却-30%）</TM_Mastery_task_aura_swift>
+  <TM_Mastery_task_aura_ley>地脉督战（灵能迸发，地脉回耐+5%）</TM_Mastery_task_aura_ley>
+  <TM_Mastery_cmd_aura_resolve>钢铁意志（耐力-15%）</TM_Mastery_cmd_aura_resolve>
+  <TM_Mastery_cmd_aura_swift>迅速切换（冷却-30%）</TM_Mastery_cmd_aura_swift>
+  <TM_Mastery_cmd_aura_anima>灵能旗帜（施法者灵能迸发）</TM_Mastery_cmd_aura_anima>
+  <TM_Mastery_moveout_surge>急行军（效果+25%）</TM_Mastery_moveout_surge>
+  <TM_Mastery_moveout_crisp>敏捷行军（耐力-20%，冷却-25%）</TM_Mastery_moveout_crisp>
+  <TM_Mastery_moveout_gale>疾风行军（施法者狂潮迸发）</TM_Mastery_moveout_gale>
+  <TM_Mastery_htl_bulwark>钢铁防线（护盾与强度+25%）</TM_Mastery_htl_bulwark>
+  <TM_Mastery_htl_crisp>敏捷固守（耐力-20%，冷却-25%）</TM_Mastery_htl_crisp>
+  <TM_Mastery_htl_ley>地脉防线（灵能迸发，地脉回耐+6%）</TM_Mastery_htl_ley>
+  <TM_Mastery_workcrew_drive>长班督工（持续+40%）</TM_Mastery_workcrew_drive>
+  <TM_Mastery_workcrew_crisp>敏捷工班（耐力-20%，冷却-25%）</TM_Mastery_workcrew_crisp>
+  <TM_Mastery_workcrew_ley>地脉工班（灵能迸发，地脉回耐+5%）</TM_Mastery_workcrew_ley>
+  <TM_Mastery_rally_aegis>集结壁垒（22点护盾）</TM_Mastery_rally_aegis>
+  <TM_Mastery_rally_crisp>敏捷集结（耐力-20%，冷却-25%）</TM_Mastery_rally_crisp>
+  <TM_Mastery_rally_ley>地脉集结（灵能迸发，地脉回耐+6%）</TM_Mastery_rally_ley>
+  <TM_Mastery_opevac_shield>重甲撤离（35点护盾）</TM_Mastery_opevac_shield>
+  <TM_Mastery_opevac_swift>疾速撤离（耐力-15%，冷却-20%）</TM_Mastery_opevac_swift>
+  <TM_Mastery_opevac_ley>地脉撤离（灵能迸发，地脉回耐+8%）</TM_Mastery_opevac_ley>
+  <TM_Mastery_opaid_long>持久援救（持续+40%）</TM_Mastery_opaid_long>
+  <TM_Mastery_opaid_swift>疾速援救（耐力-15%，冷却-20%）</TM_Mastery_opaid_swift>
+  <TM_Mastery_opaid_anima>灵能援救（目标灵能迸发）</TM_Mastery_opaid_anima>
+  <TM_Mastery_shroud_malice>怒火翻涌（施放怒气+8）</TM_Mastery_shroud_malice>
+  <TM_Mastery_shroud_swift>疾速帷幕（冷却-25%）</TM_Mastery_shroud_swift>
+  <TM_Mastery_shroud_miasma>瘴气帷幕（施法者死灵迸发）</TM_Mastery_shroud_miasma>
+  <TM_Mastery_spite_venom>恶毒迸射（伤害+30%）</TM_Mastery_spite_venom>
+  <TM_Mastery_spite_swift>疾速怨念（耐力-20%，冷却-25%）</TM_Mastery_spite_swift>
+  <TM_Mastery_spite_miasma>瘴气怨念（伤害+15%，死灵迸发）</TM_Mastery_spite_miasma>
+  <TM_Mastery_lifesteal_siphon>深渊汲取（施放怒气+6）</TM_Mastery_lifesteal_siphon>
+  <TM_Mastery_lifesteal_swift>疾速切换（冷却-25%）</TM_Mastery_lifesteal_swift>
+  <TM_Mastery_lifesteal_miasma>瘴气吸血（施法者死灵迸发）</TM_Mastery_lifesteal_miasma>
+  <TM_Mastery_graveblade_rend>碎魂墓刃（伤害+30%）</TM_Mastery_graveblade_rend>
+  <TM_Mastery_graveblade_endure>轻盈墓刃（耐力-20%，冷却-20%）</TM_Mastery_graveblade_endure>
+  <TM_Mastery_graveblade_miasma>瘴气墓刃（伤害+12%，死灵迸发）</TM_Mastery_graveblade_miasma>
+  <TM_Mastery_disguise_deep>深度伪装（持续+35%）</TM_Mastery_disguise_deep>
+  <TM_Mastery_disguise_swift>疾速伪装（耐力-25%，冷却-25%）</TM_Mastery_disguise_swift>
+  <TM_Mastery_disguise_void>虚空伪装（施法者虚空迸发）</TM_Mastery_disguise_void>
+  <TM_Mastery_mimic_recall>节约模仿（耐力-20%）</TM_Mastery_mimic_recall>
+  <TM_Mastery_mimic_swift>疾速模仿（冷却-30%）</TM_Mastery_mimic_swift>
+  <TM_Mastery_mimic_void>虚空模仿（目标虚空迸发）</TM_Mastery_mimic_void>
+  <TM_Mastery_transpose_guard>镜像换位（反转持续翻倍）</TM_Mastery_transpose_guard>
+  <TM_Mastery_transpose_swift>疾速换位（耐力-25%，冷却-30%）</TM_Mastery_transpose_swift>
+  <TM_Mastery_transpose_void>虚空换位（目标虚空迸发）</TM_Mastery_transpose_void>
+  <TM_Mastery_possess_long>深度操控（持续+35%）</TM_Mastery_possess_long>
+  <TM_Mastery_possess_swift>疾速操控（耐力-20%，冷却-20%）</TM_Mastery_possess_swift>
+  <TM_Mastery_possess_void>虚空附身（目标虚空迸发）</TM_Mastery_possess_void>
+  <TM_Mastery_faceecho_sharp>锐利回响（伤害/治疗+30%）</TM_Mastery_faceecho_sharp>
+  <TM_Mastery_faceecho_swift>疾速回响（耐力-25%，冷却-25%）</TM_Mastery_faceecho_swift>
+  <TM_Mastery_faceecho_void>虚空回响（目标虚空迸发）</TM_Mastery_faceecho_void>
+  <TM_Mastery_medsup_yield>额外补给（转换量+35%）</TM_Mastery_medsup_yield>
+  <TM_Mastery_medsup_swift>疾速整理（冷却-30%）</TM_Mastery_medsup_swift>
+  <TM_Mastery_medsup_anima>灵能药包（施法者灵能迸发）</TM_Mastery_medsup_anima>
+  <TM_Mastery_emerg_surge>稳健急救（耐力-20%）</TM_Mastery_emerg_surge>
+  <TM_Mastery_emerg_swift>疾速急救（冷却-30%）</TM_Mastery_emerg_swift>
+  <TM_Mastery_emerg_anima>灵能急救（施法者灵能迸发）</TM_Mastery_emerg_anima>
+  <TM_Mastery_medigel_potent>节约凝胶（耐力-20%）</TM_Mastery_medigel_potent>
+  <TM_Mastery_medigel_swift>疾速凝胶（冷却-30%）</TM_Mastery_medigel_swift>
+  <TM_Mastery_medigel_anima>灵能凝胶（目标灵能迸发）</TM_Mastery_medigel_anima>
+  <TM_Mastery_combatdrug_dose>强效剂量（效果+35%）</TM_Mastery_combatdrug_dose>
+  <TM_Mastery_combatdrug_extra>复合针剂（额外+1效果）</TM_Mastery_combatdrug_extra>
+  <TM_Mastery_combatdrug_anima>灵能针剂（目标灵能迸发）</TM_Mastery_combatdrug_anima>
+  <TM_Mastery_sprint_surge>爆发冲刺（效果+30%）</TM_Mastery_sprint_surge>
+  <TM_Mastery_sprint_swift>疾速冲刺（冷却-30%）</TM_Mastery_sprint_swift>
+  <TM_Mastery_sprint_gale>疾风冲刺（施法者狂潮迸发）</TM_Mastery_sprint_gale>
+  <TM_Mastery_fortitude_iron>钢铁呼吸（耐力+5%）</TM_Mastery_fortitude_iron>
+  <TM_Mastery_fortitude_swift>疾速坚韧（冷却-25%）</TM_Mastery_fortitude_swift>
+  <TM_Mastery_fortitude_ley>地脉坚韧（灵能迸发，地脉回耐+6%）</TM_Mastery_fortitude_ley>
+  <TM_Mastery_grapple_slam>重锤铁钩（眩晕伤害+50%）</TM_Mastery_grapple_slam>
+  <TM_Mastery_grapple_swift>疾速铁钩（耐力-25%，冷却-30%）</TM_Mastery_grapple_swift>
+  <TM_Mastery_grapple_void>虚空铁钩（目标虚空迸发）</TM_Mastery_grapple_void>
+  <TM_Mastery_cleave_brutal>残暴顺劈（伤害+30%）</TM_Mastery_cleave_brutal>
+  <TM_Mastery_cleave_swift>疾速顺劈（耐力-25%，冷却-25%）</TM_Mastery_cleave_swift>
+  <TM_Mastery_cleave_gale>疾风顺劈（伤害+12%，狂潮迸发）</TM_Mastery_cleave_gale>
+  <TM_Mastery_gladman_drive>果敢机动（效果+40%）</TM_Mastery_gladman_drive>
+  <TM_Mastery_gladman_swift>疾速机动（耐力-25%，冷却-30%）</TM_Mastery_gladman_swift>
+  <TM_Mastery_gladman_gale>疾风机动（施法者狂潮迸发）</TM_Mastery_gladman_gale>
+  <TM_Mastery_gladsweep_heavy>重击横扫（伤害+30%）</TM_Mastery_gladsweep_heavy>
+  <TM_Mastery_gladsweep_swift>疾速横扫（耐力-25%，冷却-25%）</TM_Mastery_gladsweep_swift>
+  <TM_Mastery_gladsweep_gale>疾风横扫（伤害+15%，狂潮迸发）</TM_Mastery_gladsweep_gale>
+  <TM_Mastery_chi_focus>内息凝聚（施放真气+8）</TM_Mastery_chi_focus>
+  <TM_Mastery_chi_swift>疾速调息（冷却-25%）</TM_Mastery_chi_swift>
+  <TM_Mastery_chi_anima>灵能真气（施法者灵能迸发）</TM_Mastery_chi_anima>
+  <TM_Mastery_chiburst_burn>超载真气（燃烧能量+30%）</TM_Mastery_chiburst_burn>
+  <TM_Mastery_chiburst_wide>广域爆发（范围+25%，冷却-20%）</TM_Mastery_chiburst_wide>
+  <TM_Mastery_chiburst_void>虚空爆发（目标虚空迸发）</TM_Mastery_chiburst_void>
+  <TM_Mastery_mob_temper>百炼之躯（施放真气+6）</TM_Mastery_mob_temper>
+  <TM_Mastery_mob_swift>疾速炼体（冷却-30%）</TM_Mastery_mob_swift>
+  <TM_Mastery_mob_anima>灵能法躯（施法者灵能迸发）</TM_Mastery_mob_anima>
+  <TM_Mastery_tiger_feral>猛虎狂击（伤害+30%）</TM_Mastery_tiger_feral>
+  <TM_Mastery_tiger_flurry>疾速虎击（冷却-25%）</TM_Mastery_tiger_flurry>
+  <TM_Mastery_tiger_gale>疾风虎击（伤害+12%，狂潮迸发）</TM_Mastery_tiger_gale>
+  <TM_Mastery_thunderstk_arc>高压雷击（伤害+30%）</TM_Mastery_thunderstk_arc>
+  <TM_Mastery_thunderstk_swift>疾速雷击（冷却-25%）</TM_Mastery_thunderstk_swift>
+  <TM_Mastery_thunderstk_wild>狂雷击（伤害+15%，狂潮迸发）</TM_Mastery_thunderstk_wild>
+  <TM_Mastery_palmseal_strike>铁掌封脉（伤害+30%）</TM_Mastery_palmseal_strike>
+  <TM_Mastery_palmseal_swift>疾速封脉（冷却-25%）</TM_Mastery_palmseal_swift>
+  <TM_Mastery_palmseal_void>虚空封脉（目标虚空迸发）</TM_Mastery_palmseal_void>
+  <TM_Mastery_meridian_surge>寂灭经脉（脉冲伤害+35%）</TM_Mastery_meridian_surge>
+  <TM_Mastery_meridian_swift>疾速经脉（冷却-20%）</TM_Mastery_meridian_swift>
+  <TM_Mastery_meridian_void>虚空经脉（施法者虚空迸发）</TM_Mastery_meridian_void>
+  <TM_Mastery_psiaug_focus>灵能涌动（施放灵能+8）</TM_Mastery_psiaug_focus>
+  <TM_Mastery_psiaug_swift>疾速强化（冷却-25%）</TM_Mastery_psiaug_swift>
+  <TM_Mastery_psiaug_void>虚空心智（施法者虚空迸发）</TM_Mastery_psiaug_void>
+  <TM_Mastery_psibar_solid>凝实屏障（耐力-20%）</TM_Mastery_psibar_solid>
+  <TM_Mastery_psibar_swift>疾速屏障（冷却-30%）</TM_Mastery_psibar_swift>
+  <TM_Mastery_psibar_void>虚空屏障（施法者虚空迸发）</TM_Mastery_psibar_void>
+  <TM_Mastery_psibarp_solid>凝实穹顶（耐力-20%）</TM_Mastery_psibarp_solid>
+  <TM_Mastery_psibarp_swift>疾速穹顶（冷却-30%）</TM_Mastery_psibarp_swift>
+  <TM_Mastery_psibarp_void>虚空穹顶（目标虚空迸发）</TM_Mastery_psibarp_void>
+  <TM_Mastery_psidash_impact>震波冲刺（伤害+30%）</TM_Mastery_psidash_impact>
+  <TM_Mastery_psidash_swift>疾速冲刺（耐力-25%，冷却-30%）</TM_Mastery_psidash_swift>
+  <TM_Mastery_psidash_void>虚空冲刺（伤害+12%，虚空迸发）</TM_Mastery_psidash_void>
+  <TM_Mastery_psistorm_surge>狂暴风暴（伤害+30%）</TM_Mastery_psistorm_surge>
+  <TM_Mastery_psistorm_swift>疾速风暴（耐力-20%，冷却-20%）</TM_Mastery_psistorm_swift>
+  <TM_Mastery_psistorm_void>虚空风暴（伤害+15%，虚空迸发）</TM_Mastery_psistorm_void>
+  <TM_Mastery_crucible_crush>粉碎坩埚（脉冲伤害+30%）</TM_Mastery_crucible_crush>
+  <TM_Mastery_crucible_ward>壁垒坩埚（80护盾，冷却-20%）</TM_Mastery_crucible_ward>
+  <TM_Mastery_crucible_void>虚空坩埚（目标虚空迸发）</TM_Mastery_crucible_void>
+  <TM_Mastery_rangertr_keen>敏锐直觉（耐力+4%）</TM_Mastery_rangertr_keen>
+  <TM_Mastery_rangertr_swift>疾速训练（冷却-30%）</TM_Mastery_rangertr_swift>
+  <TM_Mastery_rangertr_gale>疾风游侠（施法者狂潮迸发）</TM_Mastery_rangertr_gale>
+  <TM_Mastery_bowtr_draw>稳定拉弓（耐力+4%）</TM_Mastery_bowtr_draw>
+  <TM_Mastery_bowtr_swift>疾速练习（冷却-30%）</TM_Mastery_bowtr_swift>
+  <TM_Mastery_bowtr_gale>疾风之弦（施法者狂潮迸发）</TM_Mastery_bowtr_gale>
+  <TM_Mastery_ptrap_potent>节约陷阱（耐力-20%）</TM_Mastery_ptrap_potent>
+  <TM_Mastery_ptrap_swift>疾速陷阱（冷却-40%）</TM_Mastery_ptrap_swift>
+  <TM_Mastery_ptrap_miasma>瘴气陷阱（目标死灵迸发）</TM_Mastery_ptrap_miasma>
+  <TM_Mastery_afriend_bond>轻松契约（耐力-20%）</TM_Mastery_afriend_bond>
+  <TM_Mastery_afriend_swift>疾速契约（冷却-30%）</TM_Mastery_afriend_swift>
+  <TM_Mastery_afriend_anima>灵能契约（目标灵能迸发）</TM_Mastery_afriend_anima>
+  <TM_Mastery_rbreak_heavy>重矢狩猎（箭伤+25%）</TM_Mastery_rbreak_heavy>
+  <TM_Mastery_rbreak_swift>疾速狩猎（冷却-20%）</TM_Mastery_rbreak_swift>
+  <TM_Mastery_rbreak_gale>疾风狩猎（目标狂潮迸发）</TM_Mastery_rbreak_gale>
+  <TM_Mastery_safetrail_long>持久小径（持续+35%）</TM_Mastery_safetrail_long>
+  <TM_Mastery_safetrail_swift>疾速小径（耐力-25%，冷却-30%）</TM_Mastery_safetrail_swift>
+  <TM_Mastery_safetrail_gale>疾风小径（目标狂潮迸发）</TM_Mastery_safetrail_gale>
+  <TM_Mastery_sniperfocus_aim>稳心瞄准（耐力+4%）</TM_Mastery_sniperfocus_aim>
+  <TM_Mastery_sniperfocus_swift>疾速狙击（冷却-30%）</TM_Mastery_sniperfocus_swift>
+  <TM_Mastery_sniperfocus_ley>地脉瞄准（灵能迸发，地脉回耐+5%）</TM_Mastery_sniperfocus_ley>
+  <TM_Mastery_disshot_shock>强效瘫痪（伤害+40%）</TM_Mastery_disshot_shock>
+  <TM_Mastery_disshot_swift>疾速瘫痪（耐力-25%，冷却-25%）</TM_Mastery_disshot_swift>
+  <TM_Mastery_disshot_void>虚空瘫痪（目标虚空迸发）</TM_Mastery_disshot_void>
+  <TM_Mastery_antiarmor_pierce>穿甲纳米（伤害+30%）</TM_Mastery_antiarmor_pierce>
+  <TM_Mastery_antiarmor_swift>疾速破甲（耐力-20%，冷却-25%）</TM_Mastery_antiarmor_swift>
+  <TM_Mastery_antiarmor_ley>地脉穿甲（伤害+15%，灵能迸发）</TM_Mastery_antiarmor_ley>
+  <TM_Mastery_sslc_endure>持久隐匿（持续+35%）</TM_Mastery_sslc_endure>
+  <TM_Mastery_sslc_swift>疾速隐匿（耐力-25%，冷却-25%）</TM_Mastery_sslc_swift>
+  <TM_Mastery_sslc_void>虚空隐匿（施法者虚空迸发）</TM_Mastery_sslc_void>
+  <TM_Mastery_frac_deep>深度破甲（破甲+1级）</TM_Mastery_frac_deep>
+  <TM_Mastery_frac_swift>疾速破甲（耐力-25%，冷却-25%）</TM_Mastery_frac_swift>
+  <TM_Mastery_frac_ley>地脉破甲（目标灵能迸发）</TM_Mastery_frac_ley>
+  <TM_Mastery_aimed_heavy>重击瞄射（伤害+25%）</TM_Mastery_aimed_heavy>
+  <TM_Mastery_aimed_swift>疾速瞄射（耐力-25%，冷却-25%）</TM_Mastery_aimed_swift>
+  <TM_Mastery_aimed_ley>地脉瞄射（伤害+12%，灵能迸发）</TM_Mastery_aimed_ley>
+  <TM_Mastery_open_lethal>致命窗口（伤害+25%）</TM_Mastery_open_lethal>
+  <TM_Mastery_open_swift>疾速窗口（冷却-20%）</TM_Mastery_open_swift>
+  <TM_Mastery_open_ley>地脉窗口（目标灵能迸发）</TM_Mastery_open_ley>
+  <TM_Mastery_pistolsp_snap>迅捷反应（耐力+4%）</TM_Mastery_pistolsp_snap>
+  <TM_Mastery_pistolsp_swift>疾速手枪（冷却-30%）</TM_Mastery_pistolsp_swift>
+  <TM_Mastery_pistolsp_ley>地脉手枪（灵能迸发，地脉回耐+5%）</TM_Mastery_pistolsp_ley>
+  <TM_Mastery_pwhip_bruise>重击枪托（伤害+35%）</TM_Mastery_pwhip_bruise>
+  <TM_Mastery_pwhip_swift>疾速枪托（耐力-25%，冷却-25%）</TM_Mastery_pwhip_swift>
+  <TM_Mastery_pwhip_void>虚空枪托（目标虚空迸发）</TM_Mastery_pwhip_void>
+  <TM_Mastery_riflesp_steady>稳定握持（耐力+4%）</TM_Mastery_riflesp_steady>
+  <TM_Mastery_riflesp_swift>疾速步枪（冷却-30%）</TM_Mastery_riflesp_swift>
+  <TM_Mastery_riflesp_ley>地脉步枪（灵能迸发，地脉回耐+5%）</TM_Mastery_riflesp_ley>
+  <TM_Mastery_mk203_blast>重型榴弹（伤害+30%）</TM_Mastery_mk203_blast>
+  <TM_Mastery_mk203_swift>疾速榴弹（耐力-20%，冷却-25%）</TM_Mastery_mk203_swift>
+  <TM_Mastery_mk203_wild>狂潮榴弹（伤害+12%，狂潮迸发）</TM_Mastery_mk203_wild>
+  <TM_Mastery_shotgunsp_choke>收束喉管（耐力+4%）</TM_Mastery_shotgunsp_choke>
+  <TM_Mastery_shotgunsp_swift>疾速霰弹（冷却-30%）</TM_Mastery_shotgunsp_swift>
+  <TM_Mastery_shotgunsp_ley>地脉霰弹（灵能迸发，地脉回耐+5%）</TM_Mastery_shotgunsp_ley>
+  <TM_Mastery_buckshot_dense>密集弹丸（额外+2弹片）</TM_Mastery_buckshot_dense>
+  <TM_Mastery_buckshot_swift>疾速霰弹（耐力-25%，冷却-25%）</TM_Mastery_buckshot_swift>
+  <TM_Mastery_buckshot_wild>狂潮霰弹（目标狂潮迸发）</TM_Mastery_buckshot_wild>
+  <TM_Mastery_breach_heavy>高能炸药（伤害+35%）</TM_Mastery_breach_heavy>
+  <TM_Mastery_breach_swift>疾速爆破（耐力-20%，冷却-25%）</TM_Mastery_breach_swift>
+  <TM_Mastery_breach_wild>狂潮爆破（目标狂潮迸发）</TM_Mastery_breach_wild>
+  <TM_Mastery_cqc_brutal>凌厉近战（耐力+5%）</TM_Mastery_cqc_brutal>
+  <TM_Mastery_cqc_swift>疾速近战（冷却-30%）</TM_Mastery_cqc_swift>
+  <TM_Mastery_cqc_void>虚空近战（目标虚空迸发）</TM_Mastery_cqc_void>
+  <TM_Mastery_firstaid_deep>深度急救（多包扎2处伤口）</TM_Mastery_firstaid_deep>
+  <TM_Mastery_firstaid_swift>疾速急救（耐力-25%，冷却-30%）</TM_Mastery_firstaid_swift>
+  <TM_Mastery_firstaid_anima>灵能急救（施法者灵能迸发）</TM_Mastery_firstaid_anima>
+  <TM_Mastery_mortar_salvo>齐射操练（耐力+8%）</TM_Mastery_mortar_salvo>
+  <TM_Mastery_mortar_swift>疾速迫击（冷却-20%）</TM_Mastery_mortar_swift>
+  <TM_Mastery_mortar_wild>狂潮迫击（施法者狂潮迸发）</TM_Mastery_mortar_wild>
+  <TM_Mastery_fdress_sterile>无菌包扎（质量+35%，上限70%）</TM_Mastery_fdress_sterile>
+  <TM_Mastery_fdress_swift>疾速包扎（耐力-25%，冷却-30%）</TM_Mastery_fdress_swift>
+  <TM_Mastery_fdress_anima>灵能包扎（施法者灵能迸发）</TM_Mastery_fdress_anima>
+  <TM_Mastery_wcraft_savvy>机敏旅者（法力-20%）</TM_Mastery_wcraft_savvy>
+  <TM_Mastery_wcraft_swift>疾速旅技（冷却-30%）</TM_Mastery_wcraft_swift>
+  <TM_Mastery_wcraft_ley>地脉旅者（灵能迸发，地脉回蓝25%）</TM_Mastery_wcraft_ley>
+  <TM_Mastery_cantrip_potent>节能戏法（法力-20%）</TM_Mastery_cantrip_potent>
+  <TM_Mastery_cantrip_swift>疾速戏法（冷却-30%）</TM_Mastery_cantrip_swift>
+  <TM_Mastery_cantrip_ley>地脉戏法（灵能迸发，地脉回蓝25%）</TM_Mastery_cantrip_ley>
+  <TM_Mastery_wfcraft_grit>行路坚毅（耐力-20%）</TM_Mastery_wfcraft_grit>
+  <TM_Mastery_wfcraft_swift>疾速行路（冷却-30%）</TM_Mastery_wfcraft_swift>
+  <TM_Mastery_wfcraft_gale>疾风行者（施法者狂潮迸发）</TM_Mastery_wfcraft_gale>
+  <TM_Mastery_ftrain_drill>精简操练（耐力-20%）</TM_Mastery_ftrain_drill>
+  <TM_Mastery_ftrain_swift>疾速操练（冷却-30%）</TM_Mastery_ftrain_swift>
+  <TM_Mastery_ftrain_gale>疾风操练（施法者狂潮迸发）</TM_Mastery_ftrain_gale>
+  <TM_Mastery_convict_surge>绝对信念（成功率+25%）</TM_Mastery_convict_surge>
+  <TM_Mastery_convict_swift>疾速信念（法力-20%，冷却-30%）</TM_Mastery_convict_swift>
+  <TM_Mastery_convict_anima>灵能信念（目标灵能迸发）</TM_Mastery_convict_anima>
+  <TM_Mastery_wfury_deep>漫长凛冬（持续时间+35%）</TM_Mastery_wfury_deep>
+  <TM_Mastery_wfury_swift>疾速冬怒（冷却-25%）</TM_Mastery_wfury_swift>
+  <TM_Mastery_wfury_ley>地脉冬怒（施法者狂潮迸发）</TM_Mastery_wfury_ley>
+  <TM_Mastery_bpass_keen>锋锐穿刃（115%武器伤害）</TM_Mastery_bpass_keen>
+  <TM_Mastery_bpass_swift>疾速穿刃（耐力-20%，冷却-25%）</TM_Mastery_bpass_swift>
+  <TM_Mastery_bpass_gale>疾风穿刃（施法者狂潮迸发）</TM_Mastery_bpass_gale>
+  <TM_Mastery_b7s_keen>锋锐七步（每击70%武器伤害）</TM_Mastery_b7s_keen>
+  <TM_Mastery_b7s_swift>疾速七步（耐力-15%，冷却-20%）</TM_Mastery_b7s_swift>
+  <TM_Mastery_b7s_gale>疾风七步（施法者狂潮迸发）</TM_Mastery_b7s_gale>
+  <TM_Mastery_expl_nova>绯红超新星（伤害+25%，范围+2）</TM_Mastery_expl_nova>
+  <TM_Mastery_expl_swift>急速咏唱（引爆-25%，冷却-20%）</TM_Mastery_expl_swift>
+  <TM_Mastery_expl_wild>狂野爆裂（目标狂潮迸发）</TM_Mastery_expl_wild>
+  <TM_Mastery_taunt_loud>雷霆怒吼（范围+5，目标+3，几率+15%）</TM_Mastery_taunt_loud>
+  <TM_Mastery_taunt_swift>疾速嘲讽（耐力-25%，冷却-30%）</TM_Mastery_taunt_swift>
+  <TM_Mastery_taunt_void>虚空嘲讽（施法者虚空迸发）</TM_Mastery_taunt_void>
+  <TM_Mastery_shieldo_bastion>壁垒护盾（护盾强度+30%）</TM_Mastery_shieldo_bastion>
+  <TM_Mastery_shieldo_swift>疾速护盾（法力-25%，冷却-25%）</TM_Mastery_shieldo_swift>
+  <TM_Mastery_shieldo_anima>灵能护盾（目标灵能迸发）</TM_Mastery_shieldo_anima>
+  <TM_Mastery_grepair_frugal>稳健修补（耐力返还+5%）</TM_Mastery_grepair_frugal>
+  <TM_Mastery_grepair_swift>迅速切换（冷却-40%）</TM_Mastery_grepair_swift>
+  <TM_Mastery_grepair_anima>灵能修补（施法者灵能迸发）</TM_Mastery_grepair_anima>
+  <TM_Mastery_inheal_frugal>舒缓脉息（耐力返还+5%）</TM_Mastery_inheal_frugal>
+  <TM_Mastery_inheal_swift>迅速切换（冷却-40%）</TM_Mastery_inheal_swift>
+  <TM_Mastery_inheal_anima>灵能内愈（施法者灵能迸发）</TM_Mastery_inheal_anima>
+  <TM_Mastery_hblow_frugal>均衡握持（耐力返还+6%）</TM_Mastery_hblow_frugal>
+  <TM_Mastery_hblow_swift>迅速切换（冷却-40%）</TM_Mastery_hblow_swift>
+  <TM_Mastery_hblow_gale>疾风重击（施法者狂潮迸发）</TM_Mastery_hblow_gale>
+  <TM_Mastery_sback_frugal>稳健步伐（耐力返还+5%）</TM_Mastery_sback_frugal>
+  <TM_Mastery_sback_swift>迅速切换（冷却-40%）</TM_Mastery_sback_swift>
+  <TM_Mastery_sback_ley>地脉负重（灵能迸发；地脉+6%）</TM_Mastery_sback_ley>
+  <TM_Mastery_tskin_frugal>淬炼厚皮（耐力返还+6%）</TM_Mastery_tskin_frugal>
+  <TM_Mastery_tskin_swift>迅速切换（冷却-40%）</TM_Mastery_tskin_swift>
+  <TM_Mastery_tskin_void>虚空厚皮（施法者虚空迸发）</TM_Mastery_tskin_void>
+  <TM_Mastery_ffocus_frugal>澄明斗志（耐力返还+5%）</TM_Mastery_ffocus_frugal>
+  <TM_Mastery_ffocus_swift>迅速切换（冷却-40%）</TM_Mastery_ffocus_swift>
+  <TM_Mastery_ffocus_void>虚空专注（施法者虚空迸发）</TM_Mastery_ffocus_void>
+  <TM_Mastery_bfury_frugal>可控烈怒（耐力返还+8%）</TM_Mastery_bfury_frugal>
+  <TM_Mastery_bfury_swift>迅速切换（冷却-40%）</TM_Mastery_bfury_swift>
+  <TM_Mastery_bfury_wild>狂野烈怒（施法者狂潮迸发）</TM_Mastery_bfury_wild>
+  <TM_Mastery_mbrand_frugal>节流印记（施放返还+4%法力）</TM_Mastery_mbrand_frugal>
+  <TM_Mastery_mbrand_swift>疾速印记（法力-20%，冷却-40%）</TM_Mastery_mbrand_swift>
+  <TM_Mastery_mbrand_ley>地脉印记（施法者灵能迸发）</TM_Mastery_mbrand_ley>
+  <TM_Mastery_abrand_frugal>节流奥印（施放返还+4%法力）</TM_Mastery_abrand_frugal>
+  <TM_Mastery_abrand_swift>疾速奥印（法力-20%，冷却-40%）</TM_Mastery_abrand_swift>
+  <TM_Mastery_abrand_ley>地脉奥印（施法者灵能迸发）</TM_Mastery_abrand_ley>
+  <TM_Mastery_heater_def>守卫火炉（默认自动发射火球）</TM_Mastery_heater_def>
+  <TM_Mastery_heater_swift>疾速火炉（法力-20%，冷却-30%）</TM_Mastery_heater_swift>
+  <TM_Mastery_heater_wild>狂野火炉（目标狂潮迸发）</TM_Mastery_heater_wild>
+  <TM_Mastery_disheat_refund>回收热能（解除返还+4%法力）</TM_Mastery_disheat_refund>
+  <TM_Mastery_disheat_swift>迅速解除（冷却-50%）</TM_Mastery_disheat_swift>
+  <TM_Mastery_disheat_wild>释放狂潮（施法者狂潮迸发）</TM_Mastery_disheat_wild>
+  <TM_Mastery_cooler_def>守卫寒炉（默认自动防御）</TM_Mastery_cooler_def>
+  <TM_Mastery_cooler_swift>疾速寒炉（法力-20%，冷却-30%）</TM_Mastery_cooler_swift>
+  <TM_Mastery_cooler_anima>灵能寒炉（目标灵能迸发）</TM_Mastery_cooler_anima>
+  <TM_Mastery_discool_refund>回收寒能（解除返还+4%法力）</TM_Mastery_discool_refund>
+  <TM_Mastery_discool_swift>迅速解除（冷却-50%）</TM_Mastery_discool_swift>
+  <TM_Mastery_discool_anima>释放灵能（施法者灵能迸发）</TM_Mastery_discool_anima>
+  <TM_Mastery_abreeze_strong>强效以太风（风力+30%）</TM_Mastery_abreeze_strong>
+  <TM_Mastery_abreeze_swift>疾速以太风（法力-20%，冷却-30%）</TM_Mastery_abreeze_swift>
+  <TM_Mastery_abreeze_ley>地脉风流（目标灵能迸发）</TM_Mastery_abreeze_ley>
+  <TM_Mastery_disbreeze_refund>回收气流（解除返还+4%法力）</TM_Mastery_disbreeze_refund>
+  <TM_Mastery_disbreeze_swift>迅速解除（冷却-50%）</TM_Mastery_disbreeze_swift>
+  <TM_Mastery_disbreeze_ley>释放地脉（施法者灵能迸发）</TM_Mastery_disbreeze_ley>
+  <TM_Mastery_pnode_surge>过载节点（发电+30%）</TM_Mastery_pnode_surge>
+  <TM_Mastery_pnode_swift>疾速节点（法力-20%，冷却-30%）</TM_Mastery_pnode_swift>
+  <TM_Mastery_pnode_wild>狂野节点（目标狂潮迸发）</TM_Mastery_pnode_wild>
+  <TM_Mastery_disnode_refund>回收电荷（解除返还+4%法力）</TM_Mastery_disnode_refund>
+  <TM_Mastery_disnode_swift>迅速解除（冷却-50%）</TM_Mastery_disnode_swift>
+  <TM_Mastery_disnode_wild>释放狂潮（施法者狂潮迸发）</TM_Mastery_disnode_wild>
+  <TM_Mastery_sunlight_wide>节流日光（施放返还+6%法力）</TM_Mastery_sunlight_wide>
+  <TM_Mastery_sunlight_swift>疾速日光（法力-20%，冷却-30%）</TM_Mastery_sunlight_swift>
+  <TM_Mastery_sunlight_anima>灵能曙光（目标灵能迸发）</TM_Mastery_sunlight_anima>
+  <TM_Mastery_dissun_refund>回收光能（解除返还+4%法力）</TM_Mastery_dissun_refund>
+  <TM_Mastery_dissun_swift>迅速解除（冷却-50%）</TM_Mastery_dissun_swift>
+  <TM_Mastery_dissun_anima>释放灵光（施法者灵能迸发）</TM_Mastery_dissun_anima>
+  <TM_Mastery_dryg_wide>广域烘干（范围+1.5）</TM_Mastery_dryg_wide>
+  <TM_Mastery_dryg_swift>疾速烘干（法力-25%，冷却-35%）</TM_Mastery_dryg_swift>
+  <TM_Mastery_dryg_wild>狂野热浪（目标狂潮迸发）</TM_Mastery_dryg_wild>
+  <TM_Mastery_wetg_wide>广域润泽（范围+1.5）</TM_Mastery_wetg_wide>
+  <TM_Mastery_wetg_swift>疾速润泽（法力-25%，冷却-35%）</TM_Mastery_wetg_swift>
+  <TM_Mastery_wetg_anima>灵能清泉（目标灵能迸发）</TM_Mastery_wetg_anima>
+  <TM_Mastery_chbat_surge>奥术充能（充电+35%）</TM_Mastery_chbat_surge>
+  <TM_Mastery_chbat_swift>疾速充能（法力-25%，冷却-30%）</TM_Mastery_chbat_swift>
+  <TM_Mastery_chbat_wild>狂野火花（目标狂潮迸发）</TM_Mastery_chbat_wild>
+  <TM_Mastery_smoke_wide>浓烟扩散（范围+2）</TM_Mastery_smoke_wide>
+  <TM_Mastery_smoke_swift>疾速烟幕（法力-25%，冷却-30%）</TM_Mastery_smoke_swift>
+  <TM_Mastery_smoke_void>虚空烟幕（目标虚空迸发）</TM_Mastery_smoke_void>
+  <TM_Mastery_ext_wide>广域灭火（范围+2）</TM_Mastery_ext_wide>
+  <TM_Mastery_ext_swift>疾速灭火（法力-25%，冷却-30%）</TM_Mastery_ext_swift>
+  <TM_Mastery_ext_anima>灵能水雾（目标灵能迸发）</TM_Mastery_ext_anima>
+  <TM_Mastery_emp_surge>强效电磁（伤害+30%，范围+1.5）</TM_Mastery_emp_surge>
+  <TM_Mastery_emp_swift>疾速电磁（法力-25%，冷却-25%）</TM_Mastery_emp_swift>
+  <TM_Mastery_emp_wild>狂野脉冲（目标狂潮迸发）</TM_Mastery_emp_wild>
+  <TM_Mastery_xmana_generous>慷慨输能（回复+30%）</TM_Mastery_xmana_generous>
+  <TM_Mastery_xmana_swift>疾速输能（法力-20%，冷却-30%）</TM_Mastery_xmana_swift>
+  <TM_Mastery_xmana_ley>地脉输能（目标灵能迸发）</TM_Mastery_xmana_ley>
+  <TM_Mastery_smana_deep>深层虹吸（吸取+30%）</TM_Mastery_smana_deep>
+  <TM_Mastery_smana_swift>疾速虹吸（法力-25%，冷却-30%）</TM_Mastery_smana_swift>
+  <TM_Mastery_smana_void>虚空虹吸（目标虚空迸发）</TM_Mastery_smana_void>
+  <TM_Mastery_mshield_frugal>节流法盾（切换返还+5%法力）</TM_Mastery_mshield_frugal>
+  <TM_Mastery_mshield_swift>迅速切换（冷却-40%）</TM_Mastery_mshield_swift>
+  <TM_Mastery_mshield_anima>灵能法盾（施法者灵能迸发）</TM_Mastery_mshield_anima>
+  <TM_Mastery_abarrier_fort>强化壁垒（耐久+35%）</TM_Mastery_abarrier_fort>
+  <TM_Mastery_abarrier_swift>疾速壁垒（冷却-25%）</TM_Mastery_abarrier_swift>
+  <TM_Mastery_abarrier_ley>地脉壁垒（目标灵能迸发）</TM_Mastery_abarrier_ley>
+  <TM_Mastery_flight_frugal>轻羽飞行（施放返还+4%法力）</TM_Mastery_flight_frugal>
+  <TM_Mastery_flight_swift>疾速飞行（法力-20%，冷却-25%）</TM_Mastery_flight_swift>
+  <TM_Mastery_flight_wild>疾风飞行（施法者狂潮迸发）</TM_Mastery_flight_wild>
+  <TM_Mastery_flands_wide>广域沃土（半径6增至8）</TM_Mastery_flands_wide>
+  <TM_Mastery_flands_swift>疾速沃土（法力-25%，冷却-30%）</TM_Mastery_flands_swift>
+  <TM_Mastery_flands_anima>灵能沃土（目标灵能迸发）</TM_Mastery_flands_anima>
+  <TM_Mastery_disflands_refund>回收地力（解除返还+4%法力）</TM_Mastery_disflands_refund>
+  <TM_Mastery_disflands_swift>迅速解除（冷却-50%）</TM_Mastery_disflands_swift>
+  <TM_Mastery_disflands_anima>释放生机（施法者灵能迸发）</TM_Mastery_disflands_anima>
+  <TM_Mastery_smend_fast>疾速修补（修复加快，等级+3）</TM_Mastery_smend_fast>
+  <TM_Mastery_smend_swift>疾速施术（法力-20%，冷却-25%）</TM_Mastery_smend_swift>
+  <TM_Mastery_smend_ley>地脉修补（目标灵能迸发）</TM_Mastery_smend_ley>
+  <TM_Mastery_caut_clean>洁净灼合（留疤几率-50%）</TM_Mastery_caut_clean>
+  <TM_Mastery_caut_swift>疾速灼合（法力-25%，冷却-30%）</TM_Mastery_caut_swift>
+  <TM_Mastery_caut_wild>狂野灼合（目标狂潮迸发）</TM_Mastery_caut_wild>
+  <TM_Mastery_teachm_fast>高效授课（时长-30%）</TM_Mastery_teachm_fast>
+  <TM_Mastery_teachm_swift>疾速授课（法力-20%，冷却-25%）</TM_Mastery_teachm_swift>
+  <TM_Mastery_teachm_anima>灵能启迪（施法者灵能迸发）</TM_Mastery_teachm_anima>
+  <TM_Mastery_teachf_fast>高效演练（时长-30%）</TM_Mastery_teachf_fast>
+  <TM_Mastery_teachf_swift>疾速演练（耐力-20%，冷却-25%）</TM_Mastery_teachf_swift>
+  <TM_Mastery_teachf_gale>疾风演练（施法者狂潮迸发）</TM_Mastery_teachf_gale>
+  <TM_Mastery_blur_frugal>节流幻影（切换返还+4%法力）</TM_Mastery_blur_frugal>
+  <TM_Mastery_blur_swift>迅速切换（冷却-40%）</TM_Mastery_blur_swift>
+  <TM_Mastery_blur_void>虚空幻影（施法者虚空迸发）</TM_Mastery_blur_void>
+  <TM_Mastery_bmind_deep>深度空白（敌方眩晕45）</TM_Mastery_bmind_deep>
+  <TM_Mastery_bmind_swift>疾速空白（法力-20%，冷却-25%）</TM_Mastery_bmind_swift>
+  <TM_Mastery_bmind_void>虚空空白（目标虚空迸发）</TM_Mastery_bmind_void>
+  <TM_Mastery_ddevil_frugal>轻巧尘旋（施放返还+6%法力）</TM_Mastery_ddevil_frugal>
+  <TM_Mastery_ddevil_swift>疾速尘旋（法力-25%，冷却-30%）</TM_Mastery_ddevil_swift>
+  <TM_Mastery_ddevil_wild>狂野尘旋（施法者狂潮迸发）</TM_Mastery_ddevil_wild>
+  <TM_Mastery_mreprog_sure>精准重编（概率与削减+25%）</TM_Mastery_mreprog_sure>
+  <TM_Mastery_mreprog_swift>疾速重编（法力-25%，冷却-25%）</TM_Mastery_mreprog_swift>
+  <TM_Mastery_mreprog_anima>灵能调谐（目标灵能迸发）</TM_Mastery_mreprog_anima>
+  <TM_Mastery_abolt_heavy>浓缩奥弹（伤害+30%）</TM_Mastery_abolt_heavy>
+  <TM_Mastery_abolt_swift>疾速奥弹（法力-25%，冷却-25%）</TM_Mastery_abolt_swift>
+  <TM_Mastery_abolt_ley>地脉奥弹（目标狂潮迸发）</TM_Mastery_abolt_ley>
+  <TM_Mastery_tknife_keen>锋锐飞刀（伤害+30%）</TM_Mastery_tknife_keen>
+  <TM_Mastery_tknife_swift>疾速飞刀（耐力-25%，冷却-30%）</TM_Mastery_tknife_swift>
+  <TM_Mastery_tknife_void>虚空飞刀（目标虚空迸发）</TM_Mastery_tknife_void>
+  <TM_Mastery_pommel_heavy>重击柄击（眩晕/伤害+35%）</TM_Mastery_pommel_heavy>
+  <TM_Mastery_pommel_swift>疾速柄击（耐力-25%，冷却-30%）</TM_Mastery_pommel_swift>
+  <TM_Mastery_pommel_gale>疾风柄击（目标狂潮迸发）</TM_Mastery_pommel_gale>
+  <TM_Mastery_ltrap_surge>过载雷阱（雷击威力+35%）</TM_Mastery_ltrap_surge>
+  <TM_Mastery_ltrap_swift>疾速雷阱（法力-20%，冷却-30%）</TM_Mastery_ltrap_swift>
+  <TM_Mastery_ltrap_wild>狂野雷阱（目标狂潮迸发）</TM_Mastery_ltrap_wild>
+  <TM_Mastery_disltrap_refund>回收雷能（解除返还+4%法力）</TM_Mastery_disltrap_refund>
+  <TM_Mastery_disltrap_swift>迅速解除（冷却-50%）</TM_Mastery_disltrap_swift>
+  <TM_Mastery_disltrap_wild>释放狂潮（施法者狂潮迸发）</TM_Mastery_disltrap_wild>
+  <TM_Mastery_invis_long>持久隐身（持续时间+35%）</TM_Mastery_invis_long>
+  <TM_Mastery_invis_swift>疾速隐身（法力-25%，冷却-25%）</TM_Mastery_invis_swift>
+  <TM_Mastery_invis_void>虚空隐身（施法者虚空迸发）</TM_Mastery_invis_void>
+  <TM_Mastery_mlight_frugal>节流魔光（切换返还+4%法力）</TM_Mastery_mlight_frugal>
+  <TM_Mastery_mlight_swift>迅速切换（冷却-40%）</TM_Mastery_mlight_swift>
+  <TM_Mastery_mlight_anima>灵能魔光（施法者灵能迸发）</TM_Mastery_mlight_anima>
+  <TM_Mastery_legion_frugal>熟练模仿（耐力返还+8%）</TM_Mastery_legion_frugal>
+  <TM_Mastery_legion_swift>疾速模仿（耐力-25%，冷却-30%）</TM_Mastery_legion_swift>
+  <TM_Mastery_legion_wild>狂野回响（施法者狂潮迸发）</TM_Mastery_legion_wild>
+  <TM_Mastery_tstk_keen>锋锐疾斩（伤害+25%）</TM_Mastery_tstk_keen>
+  <TM_Mastery_tstk_swift>疾速疾斩（耐力-25%，冷却-25%）</TM_Mastery_tstk_swift>
+  <TM_Mastery_tstk_gale>疾风疾斩（目标狂潮迸发）</TM_Mastery_tstk_gale>
+  <TM_Mastery_ignite_scorch>炽烈引燃（热量+40%）</TM_Mastery_ignite_scorch>
+  <TM_Mastery_ignite_swift>疾速引燃（法力-25%，冷却-30%）</TM_Mastery_ignite_swift>
+  <TM_Mastery_ignite_wild>狂野引燃（目标狂潮迸发）</TM_Mastery_ignite_wild>
+  <TM_Mastery_sfreeze_chill>深寒速冻（寒量+40%，冻伤+25%）</TM_Mastery_sfreeze_chill>
+  <TM_Mastery_sfreeze_swift>疾速速冻（法力-25%，冷却-30%）</TM_Mastery_sfreeze_swift>
+  <TM_Mastery_sfreeze_anima>灵能速冻（目标灵能迸发）</TM_Mastery_sfreeze_anima>
+  <TM_Mastery_discord_frugal>节流噪音（施放返还+5%法力）</TM_Mastery_discord_frugal>
+  <TM_Mastery_discord_swift>疾速噪音（法力-20%，冷却-30%）</TM_Mastery_discord_swift>
+  <TM_Mastery_discord_void>虚空噪音（目标虚空迸发）</TM_Mastery_discord_void>
+  <TM_Mastery_mward_frugal>轻巧衣橱（施放返还+5%法力）</TM_Mastery_mward_frugal>
+  <TM_Mastery_mward_swift>疾速换装（法力-25%，冷却-35%）</TM_Mastery_mward_swift>
+  <TM_Mastery_mward_anima>灵能衣橱（施法者灵能迸发）</TM_Mastery_mward_anima>
+  <TM_Mastery_hshield_long>持久热盾（持续时间+35%）</TM_Mastery_hshield_long>
+  <TM_Mastery_hshield_swift>疾速热盾（法力-25%，冷却-25%）</TM_Mastery_hshield_swift>
+  <TM_Mastery_hshield_anima>灵能热盾（目标灵能迸发）</TM_Mastery_hshield_anima>
+  <TM_Mastery_astorm_long>延展风暴（控制+6000刻）</TM_Mastery_astorm_long>
+  <TM_Mastery_astorm_swift>疾速变天（法力-25%，冷却-25%）</TM_Mastery_astorm_swift>
+  <TM_Mastery_astorm_wild>狂野变天（施法者狂潮迸发）</TM_Mastery_astorm_wild>
+  <TM_Mastery_bseal_frugal>稳固封印 (返还25%法力)</TM_Mastery_bseal_frugal>
+  <TM_Mastery_bseal_swift>迅捷封印 (-22%法力消耗, -25%冷却)</TM_Mastery_bseal_swift>
+  <TM_Mastery_bseal_anima>圣域封印 (释放生灵以太)</TM_Mastery_bseal_anima>
+  <TM_Mastery_eshell_frugal>高效护壳 (返还25%法力)</TM_Mastery_eshell_frugal>
+  <TM_Mastery_eshell_swift>迅捷护壳 (-22%法力消耗, -25%冷却)</TM_Mastery_eshell_swift>
+  <TM_Mastery_eshell_ley>地脉护壳 (以太≥60%时返还25%法力, 释放生灵以太)</TM_Mastery_eshell_ley>
+  <TM_GrimoireSkillTreeView>魔典：按阶段分支的技能树视图（关闭 = 经典列表）</TM_GrimoireSkillTreeView>
+</LanguageData>

@@ -59,18 +59,22 @@ namespace TorannMagic
                 }
             }
 
+            string m = ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_FogOfTorment");
+            float fogRadius = (def.projectile.explosionRadius + verVal) * (m == "fog_miasma" ? 1.20f : 1f);
+            float effMult = m == "fog_agony" ? 1.30f : 1f;
+
             if (!initialized)
             {
-                duration = Duration(verVal);
-                strikeDelay = 120 - 18 * verVal;
+                duration = Mathf.RoundToInt(Duration(verVal) * (m == "fog_lingering" ? 1.35f : 1f));
+                strikeDelay = Mathf.Max(20, Mathf.RoundToInt((120 - 18 * verVal) * (m == "fog_lingering" ? 0.80f : 1f)));
                 initialized = true;
-                GenExplosion.DoExplosion(Position, map, def.projectile.explosionRadius + verVal,
+                GenExplosion.DoExplosion(Position, map, fogRadius,
                     TMDamageDefOf.DamageDefOf.TM_Torment, SpellInstigator, 0, 0, def.projectile.soundExplode, def, equipmentDef);
             }
 
             if (this.age > this.lastStrike + this.strikeDelay)
             {
-                foreach (var curCell in GenRadial.RadialCellsAround(Position, def.projectile.explosionRadius + verVal, true))
+                foreach (var curCell in GenRadial.RadialCellsAround(Position, fogRadius, true))
                 {
                     if (curCell.InBoundsWithNullCheck(map) && curCell.IsValid)
                     {
@@ -83,7 +87,7 @@ namespace TorannMagic
                                 Hediff_Injury injuryToHeal = victim.health.hediffSet.hediffs
                                     .OfType<Hediff_Injury>()
                                     .FirstOrDefault(injury => injury.CanHealNaturally());
-                                injuryToHeal?.Heal(2.0f + pwrVal);
+                                injuryToHeal?.Heal((2.0f + pwrVal) * effMult);
 
                             }
                             else
@@ -92,7 +96,7 @@ namespace TorannMagic
                                 if (Rand.Chance(TM_Calc.GetSpellSuccessChance(pawn, victim) - .4f))
                                 {
                                     float targetMassFactor = victim.def.BaseMass != 0 ? 50f/victim.def.BaseMass : 1f;
-                                    damageEntities(victim, Mathf.RoundToInt(Rand.Range(2f + (1f * pwrVal), 4f + (1f * pwrVal)) * this.arcaneDmg * targetMassFactor), TMDamageDefOf.DamageDefOf.TM_Torment);
+                                    damageEntities(victim, Mathf.RoundToInt(Rand.Range(2f + (1f * pwrVal), 4f + (1f * pwrVal)) * this.arcaneDmg * targetMassFactor * effMult), TMDamageDefOf.DamageDefOf.TM_Torment);
                                 }
                             }
                         }

@@ -40,6 +40,9 @@ namespace TorannMagic
             if (Rand.Chance(shotBound ? accuracy : pawn.GetStatValue(StatDefOf.ShootingAccuracyPawn)))
             {
                 int dmg = shotBound ? shotDamage : GetWeaponDmg(pawn);
+                string aaM = ClassProgression.SpellMastery.ActiveIdForDefName(EffectOwner as Pawn, "TM_AntiArmor");
+                if (aaM == "antiarmor_pierce") dmg = Mathf.RoundToInt(dmg * 1.30f);
+                else if (aaM == "antiarmor_ley") dmg = Mathf.RoundToInt(dmg * 1.15f);
                 bool flagFleshType = victim.RaceProps.FleshType != FleshTypeDefOf.Normal;
                 float num = TM_Calc.GetOverallArmor(victim, StatDefOf.ArmorRating_Sharp);
                 bool flagArmorAmount =  num > 1f;

@@ -139,7 +139,51 @@ namespace TorannMagic
                         else
                         {
                             ClassProgression.PaladinTrials.ApplyAura(this.parent, pawn, this.hediffDef);
-                            this.nextApplyTick = Find.TickManager.TicksGame + Rand.Range(4800, 5600);
+                            string auraMastery = this.parent.def == TorannMagicDefOf.TM_InnerFire_AuraHD
+                                ? ClassProgression.SpellMastery.ActiveIdForDefName(this.Pawn, "TM_RayofHope")
+                                : (this.parent.def == TorannMagicDefOf.TM_RayOfHope_AuraHD
+                                    ? ClassProgression.SpellMastery.ActiveIdForDefName(this.Pawn, "TM_P_RayofHope")
+                                    : (this.parent.def == TorannMagicDefOf.TM_SoothingBreeze_AuraHD
+                                        ? ClassProgression.SpellMastery.ActiveIdForDefName(this.Pawn, "TM_Soothe")
+                                        : (this.parent.def == TorannMagicDefOf.TM_Shadow_AuraHD
+                                            ? ClassProgression.SpellMastery.ActiveIdForDefName(this.Pawn, "TM_Shadow")
+                                            : null)));
+                            int baseDelay = Rand.Range(4800, 5600);
+                            if (auraMastery == "innerfire_ember" || auraMastery == "pray_ardent" || auraMastery == "soothe_balm" || auraMastery == "shadow_pulse")
+                                baseDelay = Mathf.RoundToInt(baseDelay * 0.65f);
+                            if (emitter.Map != null && (auraMastery == "innerfire_ley" || auraMastery == "pray_anima" || auraMastery == "soothe_void" || auraMastery == "shadow_ley"))
+                            {
+                                var flow = AetherFlow.MapComponent_AetherFlow.For(emitter.Map);
+                                if (flow != null && flow.SampleCell(emitter.Position).Density >= 1.05f)
+                                {
+                                    if (auraMastery == "innerfire_ley")
+                                    {
+                                        if (pawn.needs?.rest != null) pawn.needs.rest.CurLevel += 0.10f;
+                                        if (pawn.needs?.food != null) pawn.needs.food.CurLevel += 0.10f;
+                                        flow.InjectAetherAt(pawn.Position, 0.20f, -1, 0f);
+                                    }
+                                    else if (auraMastery == "pray_anima")
+                                    {
+                                        if (pawn.needs?.rest != null) pawn.needs.rest.CurLevel += 0.08f;
+                                        if (pawn.needs?.joy != null) pawn.needs.joy.CurLevel += 0.08f;
+                                        flow.InjectAetherAt(pawn.Position, 0.22f, AetherFlow.TMAetherImpurityRegistry.SlotAnimaGrace, 0.48f);
+                                    }
+                                    else if (auraMastery == "soothe_void")
+                                    {
+                                        var inj = pawn.health?.hediffSet?.hediffs?.OfType<Hediff_Injury>().FirstOrDefault(h => h.CanHealNaturally());
+                                        inj?.Heal(2.0f);
+                                        if (pawn.needs?.joy != null) pawn.needs.joy.CurLevel += 0.08f;
+                                        flow.InjectAetherAt(pawn.Position, 0.22f, AetherFlow.TMAetherImpurityRegistry.SlotVoidHaze, 0.45f);
+                                    }
+                                    else if (auraMastery == "shadow_ley")
+                                    {
+                                        if (pawn.needs?.rest != null) pawn.needs.rest.CurLevel += 0.10f;
+                                        flow.InjectAetherAt(pawn.Position, 0.22f, AetherFlow.TMAetherImpurityRegistry.SlotVoidHaze, 0.45f);
+                                    }
+                                    FleckMaker.ThrowMicroSparks(pawn.DrawPos, pawn.Map);
+                                }
+                            }
+                            this.nextApplyTick = Find.TickManager.TicksGame + baseDelay;
                             FleckMaker.ThrowSmoke(pawn.DrawPos, pawn.Map, 1f);
                             FleckMaker.ThrowLightningGlow(pawn.DrawPos, pawn.Map, .8f);
                             if (this.Pawn.story.traits.HasTrait(TorannMagicDefOf.Faceless))

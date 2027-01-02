@@ -97,10 +97,14 @@ namespace TorannMagic
             string predictionLabel = ownedPrediction?.FiringIncident.def.label;
             if (ownedPrediction != null)
             {
-                if (Rand.Chance((.25f + (.05f * pwrVal))*this.arcaneDmg)) //success end
+                string afM = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_AlterFate");
+                float cancelChance = ((.25f + (.05f * pwrVal)) * this.arcaneDmg) + (afM == "alterfate_certain" ? 0.15f : 0f);
+                if (Rand.Chance(cancelChance)) //success end
                 {
                     if (ChronomancerPrediction.CancelOwned(comp, Find.Storyteller.incidentQueue))
                     {
+                        if (afM == "alterfate_void" && comp.Mana != null)
+                            comp.Mana.CurLevel = Mathf.Min(comp.Mana.MaxLevel, comp.Mana.CurLevel + comp.Mana.MaxLevel * 0.12f);
                         if (Rand.Chance(.6f + (.1f * pwrVal))) this.confident = true;
                         else if (Rand.Chance(.1f)) this.uneasy = true;
                         else this.unsure = true;

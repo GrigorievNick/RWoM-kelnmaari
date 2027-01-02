@@ -10,12 +10,19 @@ namespace TorannMagic
         protected override string SkillStem => "TM_Firestorm";
         protected override List<MagicPowerSkill> Skills(MagicData data) => data.MagicPowerSkill_Firestorm;
         public Projectile_Firestorm() : base(420) { }
-        protected override int ScaledDuration() => (int)((BaseDuration + 60 * verVal) * arcaneDmg);
+        protected override int ScaledDuration()
+        {
+            string m = ClassProgression.SpellMastery.ActiveIdForDefName(SpellInstigator as Pawn, "TM_Firestorm");
+            float durMult = m == "firestorm_prolonged" ? 1.35f : (m == "firestorm_wild" ? 1.15f : 1f);
+            return (int)((BaseDuration + 60 * verVal) * arcaneDmg * durMult);
+        }
         protected override string SavePrefix => "TM_firestormShrapnel";
         protected override void ApplyCellEffect(IntVec3 cell, Map map)
         {
+            string m = ClassProgression.SpellMastery.ActiveIdForDefName(SpellInstigator as Pawn, "TM_Firestorm");
+            float dmgMult = m == "firestorm_cataclysm" ? 1.30f : 1f;
             GenExplosion.DoExplosion(cell, map, .4f, TMDamageDefOf.DamageDefOf.TM_Firestorm_Small, SpellInstigator,
-                Rand.Range(5, def.projectile.GetDamageAmount(1, null)), 0, SoundDefOf.BulletImpact_Ground, def, equipmentDef,
+                UnityEngine.Mathf.RoundToInt(Rand.Range(5, def.projectile.GetDamageAmount(1, null)) * dmgMult), 0, SoundDefOf.BulletImpact_Ground, def, equipmentDef,
                 null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0.2f, false);
         }
 
@@ -28,9 +35,12 @@ namespace TorannMagic
             {
                 Initialize(map);
             }
+            string m = ClassProgression.SpellMastery.ActiveIdForDefName(SpellInstigator as Pawn, "TM_Firestorm");
+            float largeCd = m == "firestorm_cataclysm" ? 0.70f : 1f;
+            float smallCd = m == "firestorm_wild" ? 0.75f : 1f;
 
             impactPos = cellRect.RandomCell;
-            if (this.age > lastStrikeLarge + Rand.Range((200/(1+pwrVal))+20, (duration/(1+pwrVal))+40) && impactPos.InBoundsWithNullCheck(map) && impactPos.Standable(map))
+            if (this.age > lastStrikeLarge + Rand.Range(((200/(1+pwrVal))+20) * largeCd, ((duration/(1+pwrVal))+40) * largeCd) && impactPos.InBoundsWithNullCheck(map) && impactPos.Standable(map))
             {
                 this.lastStrikeLarge = this.age;
                 SpawnStrike(TorannMagicDefOf.TM_Firestorm_Large, impactPos, map);
@@ -41,13 +51,13 @@ namespace TorannMagic
                 }                
             }
             impactPos = cellRect.RandomCell;
-            if (this.age > lastStrikeTiny + Rand.Range(7-pwrVal, 20-pwrVal) && impactPos.InBoundsWithNullCheck(map) && impactPos.Standable(map))
+            if (this.age > lastStrikeTiny + Rand.Range((7-pwrVal) * smallCd, (20-pwrVal) * smallCd) && impactPos.InBoundsWithNullCheck(map) && impactPos.Standable(map))
             {
                 this.lastStrikeTiny = this.age;
                 SpawnStrike(TorannMagicDefOf.TM_Firestorm_Tiny, impactPos, map);
             }
             impactPos = cellRect.RandomCell;
-            if ( this.age > lastStrikeSmall + Rand.Range(18-(2*pwrVal), 42-(2*pwrVal)) && impactPos.InBoundsWithNullCheck(map) && impactPos.Standable(map))
+            if (this.age > lastStrikeSmall + Rand.Range((18-(2*pwrVal)) * smallCd, (42-(2*pwrVal)) * smallCd) && impactPos.InBoundsWithNullCheck(map) && impactPos.Standable(map))
             {
                 this.lastStrikeSmall = this.age;
                 SpawnStrike(TorannMagicDefOf.TM_Firestorm_Small, impactPos, map);

@@ -27,7 +27,10 @@ namespace TorannMagic
             SetRecallPosition();
             comp.recallBodyId = body.thingIDNumber;
             comp.recallSet = true;
-            comp.recallExpiration = Find.TickManager.TicksGame + Mathf.RoundToInt(50000 * (1 + .2f * pwrVal) * ClassProgression.FiniteSkillEffects.Factor(comp.Pawn, "TM_TimeMark", 0, .05f));
+            string tmM = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_TimeMark");
+            comp.recallExpiration = Find.TickManager.TicksGame + Mathf.RoundToInt(50000 * (1 + .2f * pwrVal) * ClassProgression.FiniteSkillEffects.Factor(comp.Pawn, "TM_TimeMark", 0, .05f) * (tmM == "timemark_endure" ? 1.40f : 1f));
+            if (tmM == "timemark_void" && body.Map != null && AetherFlow.MapComponent_AetherFlow.For(body.Map)?.SampleCell(body.Position).Density >= 0.85f && body.needs?.rest != null)
+                body.needs.rest.CurLevel += 0.06f;
             if (owner != body)
             {
                 TM_ClassState.AddRuntimeAbility(comp, TorannMagicDefOf.TM_Recall);

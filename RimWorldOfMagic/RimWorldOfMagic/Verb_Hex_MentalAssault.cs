@@ -16,7 +16,9 @@ namespace TorannMagic
         {
             if (p.mindState != null && p.mindState.mentalStateHandler != null)
             {
-                if (Rand.Chance(TM_Calc.GetSpellSuccessChance(caster, p, true) * (.4f + (.1f * verVal))))
+                string mm = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_Hex_MentalAssault");
+                float mBonus = mm == "hexmind_break" ? 0.25f : mm == "hexmind_void" ? 0.12f : 0f;
+                if (Rand.Chance(TM_Calc.GetSpellSuccessChance(caster, p, true) * (.4f + (.1f * verVal) + mBonus)))
                 {
                     if (Rand.Chance(.3f) || p.RaceProps.Animal)
                     {

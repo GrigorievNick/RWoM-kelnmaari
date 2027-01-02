@@ -1,0 +1,1050 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Overchannel_Label>Eter Aşırı Yükleme ({0}%)</TM_Overchannel_Label>
+  <TM_Overchannel_DescMage>Çevredeki Eteri çekerek büyüleri güçlendirir: yerel yoğunluk &gt;= %35 iken -%30 Mana bedeli ve +%20 büyü gücü sağlar; karşılığında daha derin Eter çekişi ve hafif Büyü Aşırı Yükü biriktirir. Geliştirici Modunda sağ tıklayarak uzmanlıkları önizleyin.</TM_Overchannel_DescMage>
+  <TM_Overchannel_DescMight>Çevredeki Eteri darbelere yönlendirir: yerel yoğunluk &gt;= %55 iken -%20 Dayanıklılık bedeli, +%18 hasar ve daha güçlü Eter Yarma sağlar; karşılığında yerel Eter tüketimi ve hafif Büyü Aşırı Yükü biriktirir. Geliştirici Modunda sağ tıklayarak uzmanlıkları önizleyin.</TM_Overchannel_DescMight>
+  <TM_Mote_OverchannelOn>Eter Aşırı Yükleme</TM_Mote_OverchannelOn>
+  <TM_Mote_AetherSynergy>Rezonans!</TM_Mote_AetherSynergy>
+  <TM_Mote_AetherResisted>Bastırıldı</TM_Mote_AetherResisted>
+  <TM_AetherTag_Pure>Saf</TM_AetherTag_Pure>
+  <TM_AetherTag_Anima>Anima</TM_AetherTag_Anima>
+  <TM_AetherTag_Wild>Vahşi</TM_AetherTag_Wild>
+  <TM_AetherTag_Necrotic>Nekrotik</TM_AetherTag_Necrotic>
+  <TM_AetherTag_Void>Boşluk</TM_AetherTag_Void>
+  <TM_AetherTag_Physical>Fiziksel</TM_AetherTag_Physical>
+  <TM_AetherTagReact_Pure>Dengeli; ley hatlarında güçlenir</TM_AetherTagReact_Pure>
+  <TM_AetherTagReact_Anima>Nekrotiklere +%35; Anima içinde güçlenir</TM_AetherTagReact_Anima>
+  <TM_AetherTagReact_Wild>Safa +%35; Vahşi akışta güçlenir</TM_AetherTagReact_Wild>
+  <TM_AetherTagReact_Necrotic>Nekrotikte güçlenir; Animaya karşı zayıf</TM_AetherTagReact_Necrotic>
+  <TM_AetherTagReact_Void>Vahşiye +%35; Fiziksele karşı zayıf</TM_AetherTagReact_Void>
+  <TM_AetherTagReact_Physical>Boşluğa +%25; vuruşta Eteri dağıtır</TM_AetherTagReact_Physical>
+  <TM_AetherTag_Tooltip>&lt;color=#{0}&gt;Eter Etiketi: {1}&lt;/color&gt; — {2}</TM_AetherTag_Tooltip>
+  <TM_AetherMastery_Tooltip>Uzmanlık: {0}</TM_AetherMastery_Tooltip>
+  <TM_Mastery_wild_ignition>Vahşi Tutuşma (+%15 hasar, Vahşi Eter dalgası bırakır)</TM_Mastery_wild_ignition>
+  <TM_Mastery_anima_sanctuary>Anima Sığınağı (-%15 bekleme, Anima Lütfu yayar)</TM_Mastery_anima_sanctuary>
+  <TM_Mastery_miasma_siphon>Miasma Emici (+%20 hasar, Nekrotik Miasmada %15 mana iadesi)</TM_Mastery_miasma_siphon>
+  <TM_Mastery_iron_tempest>Demir Fırtına (+%25 hasar)</TM_Mastery_iron_tempest>
+  <TM_Mastery_arena_breaker>Arena Kıran (-%20 dayanıklılık, -%15 bekleme)</TM_Mastery_arena_breaker>
+  <TM_Mastery_void_splitter>Boşluk Yaran (-%10 dayanıklılık, Boşluğa +%25 ve geniş Eter yarma)</TM_Mastery_void_splitter>
+  <TM_Mastery_keen_edge>Keskin Ağız (+%25 hasar)</TM_Mastery_keen_edge>
+  <TM_Mastery_swift_steps>Çevik Adımlar (-%25 bekleme, -%15 dayanıklılık)</TM_Mastery_swift_steps>
+  <TM_Mastery_gale_ribbon>Rüzgar Şeridi (-%15 dayanıklılık, Vahşi Eter yayar ve bonus verir)</TM_Mastery_gale_ribbon>
+  <TM_Mastery_heavy_slug>Ağır Mermi (+%30 hasar)</TM_Mastery_heavy_slug>
+  <TM_Mastery_rapid_bolt>Hızlı Mekanizma (-%25 bekleme, -%15 dayanıklılık)</TM_Mastery_rapid_bolt>
+  <TM_Mastery_leyline_round>Ley Hattı Atışı (-%10 dayanıklılık, yoğun/Vahşi Eterde +%30 hasar)</TM_Mastery_leyline_round>
+  <TM_GrimoirePanel_AetherMastery>Eter ve Ustalık</TM_GrimoirePanel_AetherMastery>
+  <TM_GrimoireAetherStatus>Yerel Eter: %{0} ({1})</TM_GrimoireAetherStatus>
+  <TM_GrimoireOverchannelBtn>Aşırı Yük: {0}</TM_GrimoireOverchannelBtn>
+  <TM_GrimoireMasteryLocked>Ustalık dalları (3'ten 1'i) Usta / Yükselmiş aşamasında açılır.</TM_GrimoireMasteryLocked>
+  <TM_MasteryRitualNeedCircle>5 kare içinde boş bir Büyü Çemberi ve {0} Ham Majisit gerekir.</TM_MasteryRitualNeedCircle>
+  <TM_Mastery_anima_surge>Anima Dalgası (+%15 iyileştirme, -%10 bekleme, Anima patlaması)</TM_Mastery_anima_surge>
+  <TM_Mastery_void_frost>Hiçlik Ayazı (-%15 mana, Hiçlik Sisi patlaması)</TM_Mastery_void_frost>
+  <TM_Mastery_storm_catalyst>Fırtına Katalizörü (+%15 hasar, Vahşi Dalga patlaması)</TM_Mastery_storm_catalyst>
+  <TM_Mastery_leyline_barrage>Ley Hattı Yaylımı (-%15 bekleme, yoğun Eterde %15 mana iadesi)</TM_Mastery_leyline_barrage>
+  <TM_Mastery_seismic_rift>Sismik Yarık (+%15 hasar, Vahşi Dalga patlaması)</TM_Mastery_seismic_rift>
+  <TM_Mastery_aether_capacitor>Eter Kondansatörü (-%20 mana, -%15 bekleme, yerel Eter çeker)</TM_Mastery_aether_capacitor>
+  <TM_Mastery_necrotic_boil>Nekrotik Kaynama (+%15 hasar, Nekrotik Miasma patlaması)</TM_Mastery_necrotic_boil>
+  <TM_Mastery_rift_anchor>Yarık Çapası (-%15 mana, Hiçlik Sisi patlaması)</TM_Mastery_rift_anchor>
+  <TM_Mastery_verdant_ley>Yeşil Ley (-%15 bekleme, Anima patlaması)</TM_Mastery_verdant_ley>
+  <TM_Mastery_wild_conduit>Vahşi İletken (-%15 bekleme, Vahşi Dalga patlaması)</TM_Mastery_wild_conduit>
+  <TM_Mastery_solar_sanctuary>Güneş Mabedi (+%15 hasar, Anima patlaması)</TM_Mastery_solar_sanctuary>
+  <TM_Mastery_void_dilation>Hiçlik Genleşmesi (-%18 bekleme, Hiçlik Sisi patlaması)</TM_Mastery_void_dilation>
+  <TM_Mastery_abyss_resonance>Uçurum Rezonansı (+%15 hasar, Hiçlik Sisi patlaması)</TM_Mastery_abyss_resonance>
+  <TM_Mastery_void_beckon>Hiçlik Çağrısı (-%18 mana, Hiçlik Sisi patlaması)</TM_Mastery_void_beckon>
+  <TM_Mastery_prismatic_flux>Prizmatik Akış (-%15 bekleme, değişken Eter patlaması)</TM_Mastery_prismatic_flux>
+  <TM_Mastery_rune_conduit>Rün İletkeni (-%15 mana, Anima patlaması)</TM_Mastery_rune_conduit>
+  <TM_Mastery_anima_tempest>Anima Fırtınası (-%15 bekleme, geniş Anima patlaması)</TM_Mastery_anima_tempest>
+  <TM_Mastery_resonant_anthem>Rezonans Marşı (-%22 bekleme)</TM_Mastery_resonant_anthem>
+  <TM_Mastery_gentle_ballad>Yumuşak Balad (-%25 mana)</TM_Mastery_gentle_ballad>
+  <TM_Mastery_anima_chorus>Anima Korosu (-%15 bekleme, Anima patlaması)</TM_Mastery_anima_chorus>
+  <TM_Mastery_wild_hex>Vahşi Lanet (+%25 hasar)</TM_Mastery_wild_hex>
+  <TM_Mastery_deft_shift>Çevik Dönüşüm (-%15 mana, -%22 bekleme)</TM_Mastery_deft_shift>
+  <TM_Mastery_void_transmute>Hiçlik Dönüşümü (-%15 mana, Hiçlik Sisi patlaması)</TM_Mastery_void_transmute>
+  <TM_Mastery_ambush_blade>Pusu Bıçağı (+%25 hasar)</TM_Mastery_ambush_blade>
+  <TM_Mastery_ghost_step>Hayalet Adım (-%25 bekleme, -%15 mana)</TM_Mastery_ghost_step>
+  <TM_Mastery_eclipse_veil>Tutulma Peçesi (-%15 mana, Hiçlik Sisi patlaması)</TM_Mastery_eclipse_veil>
+  <TM_Mastery_barbed_volley>Dikenli Yaylım (+%25 hasar)</TM_Mastery_barbed_volley>
+  <TM_Mastery_swift_draw>Hızlı Germe (-%22 bekleme, -%15 dayanıklılık)</TM_Mastery_swift_draw>
+  <TM_Mastery_gale_arrows>Fırtına Okları (-%10 dayanıklılık, Vahşi Dalga patlaması)</TM_Mastery_gale_arrows>
+  <TM_Mastery_iron_palm>Demir Avuç (+%25 hasar)</TM_Mastery_iron_palm>
+  <TM_Mastery_flowing_stance>Akışkan Duruş (-%22 bekleme, -%15 dayanıklılık)</TM_Mastery_flowing_stance>
+  <TM_Mastery_chi_resonance>Chi Rezonansı (-%12 dayanıklılık, yoğun Eterde +%20 hasar)</TM_Mastery_chi_resonance>
+  <TM_Mastery_mind_shatter>Zihin Kırıcı (+%25 hasar)</TM_Mastery_mind_shatter>
+  <TM_Mastery_lucid_pulse>Berrak Nabız (-%22 bekleme, -%15 dayanıklılık)</TM_Mastery_lucid_pulse>
+  <TM_Mastery_void_surge>Hiçlik Dalgası (-%10 dayanıklılık, Hiçlik Sisi ve +%24)</TM_Mastery_void_surge>
+  <TM_Mastery_dread_impact>Dehşet Darbesi (+%25 hasar)</TM_Mastery_dread_impact>
+  <TM_Mastery_relentless_march>Amansız Yürüyüş (-%22 bekleme, -%15 dayanıklılık)</TM_Mastery_relentless_march>
+  <TM_Mastery_grave_miasma>Mezar Miasması (-%10 dayanıklılık, Nekrotik Miasma patlaması)</TM_Mastery_grave_miasma>
+  <TM_Mastery_potent_salve>Güçlü Merhem (+%25 etki)</TM_Mastery_potent_salve>
+  <TM_Mastery_brisk_triage>Hızlı Müdahale (-%25 bekleme, -%20 dayanıklılık)</TM_Mastery_brisk_triage>
+  <TM_Mastery_anima_poultice>Anima Lapası (-%15 dayanıklılık, Anima patlaması)</TM_Mastery_anima_poultice>
+  <TM_Mastery_lethal_backstab>Ölümcül Arkadan Vuruş (+%30 hasar)</TM_Mastery_lethal_backstab>
+  <TM_Mastery_silent_step>Sessiz Adım (-%25 bekleme, -%15 dayanıklılık)</TM_Mastery_silent_step>
+  <TM_Mastery_void_fang>Hiçlik Dişi (-%12 dayanıklılık, Hiçlik Sisi ve +%25)</TM_Mastery_void_fang>
+  <TM_Mastery_iron_watch>Demir Nöbet (+%20 etkinlik)</TM_Mastery_iron_watch>
+  <TM_Mastery_crisp_orders>Net Emirler (-%25 bekleme, -%20 dayanıklılık)</TM_Mastery_crisp_orders>
+  <TM_Mastery_ley_beacon>Ley Feneri (-%15 dayanıklılık, yoğun Eterde iade)</TM_Mastery_ley_beacon>
+  <TM_Mastery_heavy_burst>Ağır Seri (+%25 hasar)</TM_Mastery_heavy_burst>
+  <TM_Mastery_tactical_reload>Taktik Doldurma (-%22 bekleme, -%15 dayanıklılık)</TM_Mastery_tactical_reload>
+  <TM_Mastery_plasma_jacket>Plazma Kılıf (-%10 dayanıklılık, +%22 hasar için Eter)</TM_Mastery_plasma_jacket>
+  <TM_Mastery_mirror_edge>Ayna Kenarı (+%25 hasar)</TM_Mastery_mirror_edge>
+  <TM_Mastery_quick_feint>Hızlı Şaşırtma (-%25 bekleme, -%15 dayanıklılık)</TM_Mastery_quick_feint>
+  <TM_Mastery_phase_echo>Faz Yankısı (-%12 dayanıklılık, Hiçlik yankısı ve +%20)</TM_Mastery_phase_echo>
+  <TM_Mastery_focused_mind>Odaklanmış Zihin (+%20 etkinlik)</TM_Mastery_focused_mind>
+  <TM_Mastery_agile_breath>Çevik Nefes (-%25 bekleme, -%20 dayanıklılık)</TM_Mastery_agile_breath>
+  <TM_Mastery_ley_meditation>Ley Meditasyonu (-%15 dayanıklılık, Anima ve iade)</TM_Mastery_ley_meditation>
+  <TM_SkillTree_ModeTree>Ağaç</TM_SkillTree_ModeTree>
+  <TM_SkillTree_ModeList>Liste</TM_SkillTree_ModeList>
+  <TM_SkillTree_ToggleTip>Dallanmış Yetenek Ağacı (sınıf aşamalı, alt dallı ve 3'ten 1'i uzmanlık) ile klasik liste arasında geçiş yapın. İlerleme aynıdır.</TM_SkillTree_ToggleTip>
+  <TM_SkillTree_TitleSuffix>Yetenek Ağacı</TM_SkillTree_TitleSuffix>
+  <TM_SkillTree_StageLine>Aşama: {0} ({1}/4) · Sv {2}</TM_SkillTree_StageLine>
+  <TM_SkillTree_StageTip>Mevcut sınıf aşaması ({0}/4: {1}). Üst aşamalar daha derin dalları ve ustalıkları açar.</TM_SkillTree_StageTip>
+  <TM_SkillTree_AetherPill>Eter: %{0} · {1}</TM_SkillTree_AetherPill>
+  <TM_SkillTree_AetherPillTip>{0} karesindeki yerel Eter yoğunluğu: %{1} (baskın: {2}). Uyumlu yetenekler Rezonans bonusu verir.</TM_SkillTree_AetherPillTip>
+  <TM_SkillTree_SpPill>SP: {0}</TM_SkillTree_SpPill>
+  <TM_SkillTree_SpPillTip>{0} için kullanılabilir puan. Öğrenmek veya yükseltmek için bir düğüme veya alt dala tıklayın.</TM_SkillTree_SpPillTip>
+  <TM_SkillTree_Empty>Mevcut filtreyle eşleşen yetenek yok.</TM_SkillTree_Empty>
+  <TM_SkillTree_ColTip>Aşama {0}: {1} ({2}).</TM_SkillTree_ColTip>
+  <TM_SkillTree_Unlocked>Açık</TM_SkillTree_Unlocked>
+  <TM_SkillTree_Locked>Kilitli — sınıf aşamasını yükseltin</TM_SkillTree_Locked>
+  <TM_SkillTree_ForkHeader>Seçim: {0} (1/3)</TM_SkillTree_ForkHeader>
+  <TM_SkillTree_BranchAether>Eter</TM_SkillTree_BranchAether>
+  <TM_SkillTree_BranchClassic>Klasik</TM_SkillTree_BranchClassic>
+  <TM_SkillTree_BranchTactical>Taktik</TM_SkillTree_BranchTactical>
+  <TM_SkillTree_MasteryActiveTip>Şu anda aktif olan uzmanlık.</TM_SkillTree_MasteryActiveTip>
+  <TM_SkillTree_MasteryFreeTip>Etkinleştirmek için tıklayın (ilk seçim ücretsiz, eski kayıtlarla uyumlu).</TM_SkillTree_MasteryFreeTip>
+  <TM_SkillTree_MasterySwapTip>Büyü Çemberi ritüeliyle değiştirmek için tıklayın ({0} Ham Majisit).</TM_SkillTree_MasterySwapTip>
+  <TM_SkillTree_MasteryChosenMsg>{0}: uzmanlık «{1}» olarak ayarlandı.</TM_SkillTree_MasteryChosenMsg>
+  <TM_SkillTree_SubUpgradeTip>Yükseltmek için tıklayın (+1, 1 SP harcar).</TM_SkillTree_SubUpgradeTip>
+  <TM_SkillTree_SubMaxTip>Maksimum seviyeye ulaşıldı.</TM_SkillTree_SubMaxTip>
+  <TM_SkillTree_SubLockedTip>Yükseltmek için yeteneği öğrenin ve SP kazanın.</TM_SkillTree_SubLockedTip>
+  <TM_SkillTree_NodeUnlearnedTip>Seçip alt çubuktan öğrenmek için tıklayın.</TM_SkillTree_NodeUnlearnedTip>
+  <TM_SkillTree_NodeLockedTip>Bu yeteneği açmak için sınıf aşamasını yükseltin.</TM_SkillTree_NodeLockedTip>
+  <TM_SkillTree_ShortPwr>Güç</TM_SkillTree_ShortPwr>
+  <TM_SkillTree_ShortEff>Ver.</TM_SkillTree_ShortEff>
+  <TM_SkillTree_ShortVer>Çeş.</TM_SkillTree_ShortVer>
+  <TM_SkillTree_ShortStr>Kuv.</TM_SkillTree_ShortStr>
+  <TM_SkillTree_GroupClassTip>Sınıf disiplini: {0}. Yetenekler aşamaya göre gruplanır (Temel → Yükselmiş).</TM_SkillTree_GroupClassTip>
+  <TM_SkillTree_GroupChaos>Kaotik Büyücü</TM_SkillTree_GroupChaos>
+  <TM_SkillTree_GroupChaosTip>Kaos Büyücüsü havuzu: Kaos Geleneği, diğer disiplinlerden rastgele büyüleri taşır.</TM_SkillTree_GroupChaosTip>
+  <TM_SkillTree_GroupWanderer>Gezgin</TM_SkillTree_GroupWanderer>
+  <TM_SkillTree_GroupWandererTip>Gezgin yolu: el çabukluğu, hayatta kalma ve esnek dersler.</TM_SkillTree_GroupWandererTip>
+  <TM_SkillTree_GroupWayfarer>Yolcu / Gezgin</TM_SkillTree_GroupWayfarer>
+  <TM_SkillTree_GroupWayfarerTip>Yolcu dövüş yolu: saha eğitimi, dersler ve diğer sınıflardan alınan teknikler.</TM_SkillTree_GroupWayfarerTip>
+  <TM_SkillTree_GroupScrolls>Parşömenler ve Ortak</TM_SkillTree_GroupScrolls>
+  <TM_SkillTree_GroupScrollsTip>Parşömenlerden öğrenilenler, bağımsız büyüler veya ortak yetenekler.</TM_SkillTree_GroupScrollsTip>
+  <TM_SkillTree_FilterAll>Tümü ({0})</TM_SkillTree_FilterAll>
+  <TM_SkillTree_FilterAllTip>Tüm sınıf ağaçlarını, Kaos'u, Gezgin'i ve parşömen yeteneklerini göster.</TM_SkillTree_FilterAllTip>
+  <TM_SkillTree_ScrollBadge>{0} yetenek</TM_SkillTree_ScrollBadge>
+  <TM_SkillTree_ScrollOrigin>Parşömen: {0}</TM_SkillTree_ScrollOrigin>
+  <TM_SkillTree_FullPwr>Güç</TM_SkillTree_FullPwr>
+  <TM_SkillTree_FullEff>Verimlilik</TM_SkillTree_FullEff>
+  <TM_SkillTree_FullVer>Çeşitlilik</TM_SkillTree_FullVer>
+  <TM_SkillTree_FullStr>Kuvvet</TM_SkillTree_FullStr>
+  <TM_SkillTree_ForkLockedHeader>Öğren: {0} (1/3)</TM_SkillTree_ForkLockedHeader>
+  <TM_SkillTree_ForkTip>{0} için 3'ten 1'i uzmanlık dalı. İlk seçim ücretsiz; değişim Büyü Çemberi ritüeli gerektirir.</TM_SkillTree_ForkTip>
+  <TM_SkillTree_ForkLockedTip>{0} uzmanlık önizlemesi (3'ten 1'i). Açmak için {0} öğrenin (Usta / Yükselmiş aşaması).</TM_SkillTree_ForkLockedTip>
+  <TM_FleshTree_ToggleTip>Dallanmış Et Evrimi ağacı ile klasik liste arasında geçiş yapın.</TM_FleshTree_ToggleTip>
+  <TM_FleshTree_NecroPill>Nekrotik Eter: %{0}</TM_FleshTree_NecroPill>
+  <TM_FleshTree_NecroPillTip>{0} karesindeki Nekrotik Miasma yoğunluğu: %{1}. Ölümsüzler Nekrotik Eterde (&gt;= %5) iyileşir.</TM_FleshTree_NecroPillTip>
+  <TM_FleshTree_Col1>1 · Açlık</TM_FleshTree_Col1>
+  <TM_FleshTree_Col2>2 · Savaş</TM_FleshTree_Col2>
+  <TM_FleshTree_Col3>3 · Et Gelişimi</TM_FleshTree_Col3>
+  <TM_FleshTree_Col4>4 · Ziyafet</TM_FleshTree_Col4>
+  <TM_FleshTree_FeastLockTip>Et Ziyafeti'ni açmak için 8 yeteneğin tamamını maks yapın ({0}/8).</TM_FleshTree_FeastLockTip>
+  <TM_Mastery_uni_power>Güçlendirilmiş Biçim (+%25 hasar / etki)</TM_Mastery_uni_power>
+  <TM_Mastery_uni_tempo>Hızlı Tempo (-%20 bekleme, -%15 bedel)</TM_Mastery_uni_tempo>
+  <TM_Mastery_uni_aether>Eter Aşısı (+%12 etki, -%10 bedel, Eter etiketi patlaması)</TM_Mastery_uni_aether>
+  <TM_SkillTree_ForkStageLockedHeader>Usta aşaması: {0} (1/3)</TM_SkillTree_ForkStageLockedHeader>
+  <TM_SkillTree_ForkStageLockedTip>{0} için 3 seçenekte 1 uzmanlık önizlemesi. Açmak için Usta / Yükselmiş aşamaya ulaşın.</TM_SkillTree_ForkStageLockedTip>
+  <TM_Mastery_innerfire_ember>Kor Nabzı (-%35 aura aralığı)</TM_Mastery_innerfire_ember>
+  <TM_Mastery_innerfire_frugal>Tutumlu Alev (-%25 mana rezervi, -%40 yenilenme cezası)</TM_Mastery_innerfire_frugal>
+  <TM_Mastery_innerfire_ley>Ley Ocağı (yoğun Eterde +%10 dinlenme/yemek ve Saf Eter nabzı)</TM_Mastery_innerfire_ley>
+  <TM_Mastery_firebolt_magma>Magma Oku (+%30 patlama ve ek hasar)</TM_Mastery_firebolt_magma>
+  <TM_Mastery_firebolt_rapid>Seri Atış (-%25 bekleme, -%15 mana)</TM_Mastery_firebolt_rapid>
+  <TM_Mastery_firebolt_wild>Vahşi Kıvılcım (+%15 hasar, %45 tutuşturma, Vahşi patlama)</TM_Mastery_firebolt_wild>
+  <TM_Mastery_fireclaw_searing>Yakıcı Dokunaçlar (+%25 hasar, %25 yangın şansı)</TM_Mastery_fireclaw_searing>
+  <TM_Mastery_fireclaw_reach>Geniş Kırbaç (+%25 patlama yarıçapı, -%20 bekleme)</TM_Mastery_fireclaw_reach>
+  <TM_Mastery_fireclaw_wild>Vahşi Sarmaşık (+%12 hasar, +%25 süre, -%15 mana, Vahşi patlama)</TM_Mastery_fireclaw_wild>
+  <TM_Mastery_firestorm_cataclysm>Felaket (+%30 şarapnel hasarı, -%30 büyük meteor aralığı)</TM_Mastery_firestorm_cataclysm>
+  <TM_Mastery_firestorm_prolonged>Uzayan Fırtına (+%35 süre, -%18 bekleme)</TM_Mastery_firestorm_prolonged>
+  <TM_Mastery_firestorm_wild>Eter Fırtınası (+%15 süre, -%25 küçük darbe aralığı, -%15 mana)</TM_Mastery_firestorm_wild>
+  <TM_Mastery_raise_robust>Dayanıklı Ölü (+0.5 rütbe, -%50 çürüme cezası)</TM_Mastery_raise_robust>
+  <TM_Mastery_raise_mass>Geniş Uyanış (+%35 yarıçap, -%20 mana, -%20 bekleme)</TM_Mastery_raise_mass>
+  <TM_Mastery_raise_miasma>Miasma Bağı (-0.35 çürüme, -%20 mana, Nekrotik Miasma)</TM_Mastery_raise_miasma>
+  <TM_Mastery_dismiss_reclaim>Öz Geri Kazanımı (bırakılan her ölü için +%12 mana)</TM_Mastery_dismiss_reclaim>
+  <TM_Mastery_dismiss_swift>Anında Bırakma (-%40 bekleme, 4.5 yarıçap)</TM_Mastery_dismiss_swift>
+  <TM_Mastery_dismiss_miasma>Miasma Salınımı (her ölü için +%8 mana ve Nekrotik Miasma)</TM_Mastery_dismiss_miasma>
+  <TM_Mastery_deathmark_doom>Kıyamet Mührü (+%35 lanet gücü, +1 ek Lich yükü)</TM_Mastery_deathmark_doom>
+  <TM_Mastery_deathmark_dread>Dehşet Laneti (2x Korku/Çılgınlık şansı, -%20 bekleme)</TM_Mastery_deathmark_dread>
+  <TM_Mastery_deathmark_miasma>Miasma Damgası (+%15 güç, -%15 mana, hedeflere Miasma)</TM_Mastery_deathmark_miasma>
+  <TM_Mastery_fog_agony>Azap Sisi (+%30 canlı hasarı ve ölü iyileştirme)</TM_Mastery_fog_agony>
+  <TM_Mastery_fog_lingering>Kalıcı Örtü (+%35 süre, -%20 vuruş aralığı)</TM_Mastery_fog_lingering>
+  <TM_Mastery_fog_miasma>Yoğun Miasma (+%20 yarıçap, -%15 mana, Nekrotik Miasma)</TM_Mastery_fog_miasma>
+  <TM_Mastery_consume_feast>Ruh Şöleni (+%35 mana ve düşman ölü hasarı)</TM_Mastery_consume_feast>
+  <TM_Mastery_consume_mend>Et Onarımı (Çok yönlülük olmadan iyileştirir, +%50 şifa, -%25 bekleme)</TM_Mastery_consume_mend>
+  <TM_Mastery_consume_miasma>Miasma Hasadı (+%20 mana, +%35 ihtiyaç, Nekrotik Miasma)</TM_Mastery_consume_miasma>
+  <TM_Mastery_massconsume_gorge>Doymaz Girdap (-%5/ceset, en az %35, +%20 ölü hasarı)</TM_Mastery_massconsume_gorge>
+  <TM_Mastery_massconsume_sweep>Geniş Hasat (+%35 yarıçap, -%20 bekleme)</TM_Mastery_massconsume_sweep>
+  <TM_Mastery_massconsume_miasma>Miasma Girdabı (+%20 mana/hedef, -%15 bedel, Miasma)</TM_Mastery_massconsume_miasma>
+  <TM_Mastery_corpseexp_volatile>Şiddetli Patlama (+%30 patlama hasarı)</TM_Mastery_corpseexp_volatile>
+  <TM_Mastery_corpseexp_hairtrigger>Kısa Fitil (-%45 gecikme, +%25 yarıçap)</TM_Mastery_corpseexp_hairtrigger>
+  <TM_Mastery_corpseexp_miasma>Miasma Patlaması (+%15 hasar, -%18 mana, Miasma bulutu)</TM_Mastery_corpseexp_miasma>
+  <TM_Mastery_lich_archmage>Baş Lich (her 30 sn +1 Ölüm Oku yükü, maks 2)</TM_Mastery_lich_archmage>
+  <TM_Mastery_lich_fleet>Çevik Lich (Ölüm Oku ve Ölü Kaldırma -%30 mana)</TM_Mastery_lich_fleet>
+  <TM_Mastery_lich_miasma>Miasma Hükümdarı (Miasmada 10 sn +%3 mana ve +1.5 iyileştirme)</TM_Mastery_lich_miasma>
+  <TM_SkillTree_NoForkYet>Bu yetenek için henüz özel bir uzmanlık dalı yok — Eter etiketi ve rezonans bonusları etkin.</TM_SkillTree_NoForkYet>
+  <TM_Mastery_soothe_balm>Yumuşak Nabız (-%35 aura aralığı)</TM_Mastery_soothe_balm>
+  <TM_Mastery_soothe_calm>Sakin Rezerv (-%25 mana rezervi, -%40 ceza)</TM_Mastery_soothe_calm>
+  <TM_Mastery_soothe_void>Boşluk Huzuru (+2 şifa, +%8 neşe ve Boşluk nabzı)</TM_Mastery_soothe_void>
+  <TM_Mastery_frostray_pierce>Delici Soğuk (+%30 ışın hasarı)</TM_Mastery_frostray_pierce>
+  <TM_Mastery_frostray_snap>Ani Donma (-%25 bekleme, -%15 mana)</TM_Mastery_frostray_snap>
+  <TM_Mastery_frostray_void>Boşluk Işını (+%15 hasar, -%10 bekleme, Boşluk Sisi)</TM_Mastery_frostray_void>
+  <TM_Mastery_snowball_glacier>Buzul Kütlesi (+%30 ana ve ikincil patlama hasarı)</TM_Mastery_snowball_glacier>
+  <TM_Mastery_snowball_avalanche>Çığ (+%25 patlama ve kar yarıçapı, -%20 bekleme)</TM_Mastery_snowball_avalanche>
+  <TM_Mastery_snowball_void>Boşluk Tipisi (+%15 hasar, -%15 mana, Boşluk Sisi)</TM_Mastery_snowball_void>
+  <TM_Mastery_icebolt_razor>Jilet Kıymık (+%30 ana ve şarapnel hasarı)</TM_Mastery_icebolt_razor>
+  <TM_Mastery_icebolt_shatter>Parçalanma (+%50 parça sayısı, -%20 bekleme)</TM_Mastery_icebolt_shatter>
+  <TM_Mastery_icebolt_void>Boşluk Kıymığı (+%15 hasar, -%15 mana, Boşluk Sisi)</TM_Mastery_icebolt_void>
+  <TM_Mastery_rainmaker_monsoon>Muson Çağrısı (Hüner 14 olmadan şiddetli fırtına)</TM_Mastery_rainmaker_monsoon>
+  <TM_Mastery_rainmaker_swift>Hızlı Cephe (-%40 bekleme, -%30 mana)</TM_Mastery_rainmaker_swift>
+  <TM_Mastery_rainmaker_void>Boşluk Pusu (-%25 bekleme, büyücüde Boşluk Sisi)</TM_Mastery_rainmaker_void>
+  <TM_Mastery_amp_surge>Aşırı Yük (-%20 bekleme, +%15 dinlenme/dayanıklılık)</TM_Mastery_amp_surge>
+  <TM_Mastery_amp_efficient>Temiz Devre (-%30 bekleme, -%30 mana)</TM_Mastery_amp_efficient>
+  <TM_Mastery_amp_wild>Vahşi İletken (-%20 bekleme, Vahşi patlama ve %15 mana)</TM_Mastery_amp_wild>
+  <TM_Mastery_lcloud_voltage>Yüksek Voltaj (+%30 hasar ve sersemletme)</TM_Mastery_lcloud_voltage>
+  <TM_Mastery_lcloud_squall>Dönen Sağanak (+%25 yarıçap, +%30 süre, -%20 bekleme)</TM_Mastery_lcloud_squall>
+  <TM_Mastery_lcloud_wild>Vahşi Bulut (+%15 hasar, -%15 mana, Vahşi patlama)</TM_Mastery_lcloud_wild>
+  <TM_Mastery_lstorm_cataclysm>Gök Gürültüsü Felaketi (+%30 EMP/Stun/Bomba hasarı)</TM_Mastery_lstorm_cataclysm>
+  <TM_Mastery_lstorm_tempest>Azgın Fırtına (+%35 süre, -%25 aralık, -%20 bekleme)</TM_Mastery_lstorm_tempest>
+  <TM_Mastery_lstorm_wild>Vahşi Fırtına (+%15 hasar, -%15 mana, Vahşi patlama)</TM_Mastery_lstorm_wild>
+  <TM_Mastery_shadow_pulse>Gölge Nabzı (-%35 aura aralığı)</TM_Mastery_shadow_pulse>
+  <TM_Mastery_shadow_veil>Hafif Örtü (-%25 mana rezervi, -%40 ceza)</TM_Mastery_shadow_veil>
+  <TM_Mastery_shadow_ley>Boşluk Kefeni (+%10 dinlenme ve Boşluk nabzı)</TM_Mastery_shadow_ley>
+  <TM_Mastery_teleport_anchor>Sabit Geçit (+%40 portal ömrü)</TM_Mastery_teleport_anchor>
+  <TM_Mastery_teleport_swift>Hızlı Yarık (-%30 bekleme, -%20 mana)</TM_Mastery_teleport_swift>
+  <TM_Mastery_teleport_ley>Kararlı Çöküş (+%20 ömür, -%50 yarıçap, Boşluk Sisi)</TM_Mastery_teleport_ley>
+  <TM_Mastery_blink_shock>Faz Şoku (varışta yakındaki düşmanları sersemletir)</TM_Mastery_blink_shock>
+  <TM_Mastery_blink_phase>Faz Adımı (-%30 bekleme, -%20 mana)</TM_Mastery_blink_phase>
+  <TM_Mastery_blink_void>Boşluk Adımı (-%20 bekleme, -%15 mana, Boşluk Sisi)</TM_Mastery_blink_void>
+  <TM_Mastery_summon_snatch>Sersemleten Çekiş (çekilen düşmanları sersemletir)</TM_Mastery_summon_snatch>
+  <TM_Mastery_summon_rapid>Hızlı Çağrı (-%30 bekleme, -%20 mana)</TM_Mastery_summon_rapid>
+  <TM_Mastery_summon_ley>Boşluk Çağrısı (-%20 mana, -%15 bekleme, Sis)</TM_Mastery_summon_ley>
+  <TM_Mastery_fold_expanse>Geniş Katlama (+%35 çekim yarıçapı)</TM_Mastery_fold_expanse>
+  <TM_Mastery_fold_haste>Hızlı Katlama (-%30 bekleme, -%20 mana)</TM_Mastery_fold_haste>
+  <TM_Mastery_fold_ley>Boşluk Katlama (+%15 yarıçap, -%18 mana, Boşluk Sisi)</TM_Mastery_fold_ley>
+  <TM_Mastery_stoneskin_bastion>Kale Derisi (+2 maks. Taş Deri yükü)</TM_Mastery_stoneskin_bastion>
+  <TM_Mastery_stoneskin_wide>Ortak Siper (+2 hedef, -%15 mana, -%25 bekleme)</TM_Mastery_stoneskin_wide>
+  <TM_Mastery_stoneskin_ley>Eter Siperi (yoğun eterde 2x yenileme, Anima)</TM_Mastery_stoneskin_ley>
+  <TM_Mastery_dispel_ward_refund>Taş İadesi (kaldırılan koruma başına +10 mana)</TM_Mastery_dispel_ward_refund>
+  <TM_Mastery_dispel_ward_swift>Şifalı Çözülüm (-%50 bekleme, +6 can iyileşme)</TM_Mastery_dispel_ward_swift>
+  <TM_Mastery_dispel_ward_ley>Anima Salınımı (koruma başına Anima patlaması)</TM_Mastery_dispel_ward_ley>
+  <TM_Mastery_encase_granite>Granit Çember (granit duvar, +%30 süre)</TM_Mastery_encase_granite>
+  <TM_Mastery_encase_swift>Geniş Kuşatma (+%20 yarıçap, -%15 mana, -%25 bkl.)</TM_Mastery_encase_swift>
+  <TM_Mastery_encase_wild>Vahşi Sur (+%15 süre, -%15 mana, Vahşi)</TM_Mastery_encase_wild>
+  <TM_Mastery_sprites_delve>Derin Kazı (%40 hızlı kazı, +1 kırma yarıçapı)</TM_Mastery_sprites_delve>
+  <TM_Mastery_sprites_frugal>Hızlı Değişim (-%25 mana/bkl., %40 hızlı arazi)</TM_Mastery_sprites_frugal>
+  <TM_Mastery_sprites_ley>Ley Perileri (-%15 mana, konumda Anima)</TM_Mastery_sprites_ley>
+  <TM_Mastery_dismiss_sprites_refund>Mana İadesi (gönderirken +25 mana)</TM_Mastery_dismiss_sprites_refund>
+  <TM_Mastery_dismiss_sprites_swift>Dinlenme (-%50 bekleme, +%8 dinlenme)</TM_Mastery_dismiss_sprites_swift>
+  <TM_Mastery_dismiss_sprites_ley>Anima Dönüşü (konumda Anima patlaması)</TM_Mastery_dismiss_sprites_ley>
+  <TM_Mastery_hammer_colossus>Dev Yağmur (+4 yerçekimi puanı, +%20 güç)</TM_Mastery_hammer_colossus>
+  <TM_Mastery_hammer_rapid>Hızlı Yaylım (-%25 aralık, -%50 sersemleme)</TM_Mastery_hammer_rapid>
+  <TM_Mastery_hammer_wild>Vahşi Sarsıntı (+2 puan, -%15 mana, Vahşi)</TM_Mastery_hammer_wild>
+  <TM_Mastery_sentinel_warden>Granit Muhafız (+1 Nöbetçi kademesi)</TM_Mastery_sentinel_warden>
+  <TM_Mastery_sentinel_legion>Taş Lejyonu (+2 maks. Nöbetçi, -%20 mana)</TM_Mastery_sentinel_legion>
+  <TM_Mastery_sentinel_ley>Canlı İdol (3x heykel yenileme, Anima)</TM_Mastery_sentinel_ley>
+  <TM_Mastery_shatter_seismic>Sismik Parçalanma (+%35 hasar, +1.5 yarıçap)</TM_Mastery_shatter_seismic>
+  <TM_Mastery_shatter_swift>Hızlı Patlama (-%40 bekleme, +12 mana/nöbetçi)</TM_Mastery_shatter_swift>
+  <TM_Mastery_shatter_wild>Vahşi Şarapnel (+%15 hasar, Vahşi patlama)</TM_Mastery_shatter_wild>
+  <TM_Mastery_technobit_barrage>Lazer Dizisi (+2 seri atış, -%25 seri bkl.)</TM_Mastery_technobit_barrage>
+  <TM_Mastery_technobit_engineer>Bakım Dronu (+%40 onarım, -%30 aralık)</TM_Mastery_technobit_engineer>
+  <TM_Mastery_technobit_ley>Eter Çekirdeği (eterde mana iadesi, Anima)</TM_Mastery_technobit_ley>
+  <TM_Mastery_techwpn_overclock>Hız Aşırtma (+1 kopya silah rütbesi)</TM_Mastery_techwpn_overclock>
+  <TM_Mastery_techwpn_frugal>Hızlı Üretim (-%25 mana, -%30 bekleme)</TM_Mastery_techwpn_frugal>
+  <TM_Mastery_techwpn_wild>Vahşi Ocak (-%15 mana, Vahşi patlama)</TM_Mastery_techwpn_wild>
+  <TM_Mastery_nanostim_surge>Güçlü Doz (+%35 süre, +%40 bitiş iyileşmesi)</TM_Mastery_nanostim_surge>
+  <TM_Mastery_nanostim_clean>Temiz Formül (-%50 yoksunluk, -%15 mana)</TM_Mastery_nanostim_clean>
+  <TM_Mastery_nanostim_anima>Anima Serumu (-%25 yoksunluk, Anima)</TM_Mastery_nanostim_anima>
+  <TM_Mastery_techshield_heavy>Güçlü Alan (+%30 kinetik kalkan kapasitesi)</TM_Mastery_techshield_heavy>
+  <TM_Mastery_techshield_grid>Verimli Ağ (-%20 mana, -%25 bekleme)</TM_Mastery_techshield_grid>
+  <TM_Mastery_techshield_ley>Eter Bariyeri (+%15 kapasite, Anima)</TM_Mastery_techshield_ley>
+  <TM_Mastery_sabotage_overload>Aşırı Yük (+%25 şans/hasar, +2 yarıçap)</TM_Mastery_sabotage_overload>
+  <TM_Mastery_sabotage_emp>EMP Dalgası (-%20 mana, -%25 bkl., ekstra EMP)</TM_Mastery_sabotage_emp>
+  <TM_Mastery_sabotage_void>Boşluk Arızası (+%15 şans, -%15 mana, Boşluk)</TM_Mastery_sabotage_void>
+  <TM_Mastery_overdrive_turbo>Turbo (+%40 güç/süre, +0.5 robot şiddeti)</TM_Mastery_overdrive_turbo>
+  <TM_Mastery_overdrive_safe>Termal Sınır (-%50 yanık, -%25 bekleme)</TM_Mastery_overdrive_safe>
+  <TM_Mastery_overdrive_wild>Vahşi Artış (+%20 süre, Vahşi patlama)</TM_Mastery_overdrive_wild>
+  <TM_Mastery_orbital_annihilation>Ağır Yük (+%35 hasar, +1.5 yarıçap)</TM_Mastery_orbital_annihilation>
+  <TM_Mastery_orbital_lock>Hızlı Kilit (-%45 gecikme, -%15 mana, -%20 bkl.)</TM_Mastery_orbital_lock>
+  <TM_Mastery_orbital_void>Boşluk Işını (+%15 hasar, -%25 gecikme, Boşluk)</TM_Mastery_orbital_void>
+  <TM_Mastery_bloodgift_potency>Yoğun Kan (+%40 kan enerjisi)</TM_Mastery_bloodgift_potency>
+  <TM_Mastery_bloodgift_harvest>Kızıl Hasat (+3 toplama yarıçapı, -%40 öz hasar)</TM_Mastery_bloodgift_harvest>
+  <TM_Mastery_bloodgift_miasma>Nekrotik Adak (+%20 kan, Nekrotik patlama)</TM_Mastery_bloodgift_miasma>
+  <TM_Mastery_bfb_drain>Derin Çekim (+%35 lanet gücü, +%40 şifa)</TM_Mastery_bfb_drain>
+  <TM_Mastery_bfb_tether>Geniş Bağ (+2 şifa yarıçapı, -%25 bekleme)</TM_Mastery_bfb_tether>
+  <TM_Mastery_bfb_miasma>Miasma Bağı (+%15 güç, Nekrotik patlama)</TM_Mastery_bfb_miasma>
+  <TM_Mastery_bloodshield_thick>Pıhtı Kalkan (+%35 kan kalkanı kapasitesi)</TM_Mastery_bloodshield_thick>
+  <TM_Mastery_bloodshield_mend>Canlı Kabuk (+%40 şifa, -%20 azalma/bkl.)</TM_Mastery_bloodshield_mend>
+  <TM_Mastery_bloodshield_miasma>Miasma Örtüsü (+%15 kapasite, Nekrotik)</TM_Mastery_bloodshield_miasma>
+  <TM_Mastery_rend_hemorrhage>Ağır Kanama (+%35 kanama hasarı, +%25 şiddet)</TM_Mastery_rend_hemorrhage>
+  <TM_Mastery_rend_spray>Atardamar Sıçraması (+2 kan lekesi, -%20 bkl.)</TM_Mastery_rend_spray>
+  <TM_Mastery_rend_miasma>Nekrotik Yırtık (+%15 hasar, Nekrotik)</TM_Mastery_rend_miasma>
+  <TM_Mastery_bloodmoon_frenzy>Çılgın Sürü (+%30 hasar, -%25 saldırı aralığı)</TM_Mastery_bloodmoon_frenzy>
+  <TM_Mastery_bloodmoon_eclipse>Uzun Tutulma (+%35 süre, -%20 bekleme)</TM_Mastery_bloodmoon_eclipse>
+  <TM_Mastery_bloodmoon_miasma>Miasma Ayı (+%15 hasar/süre, Nekrotik)</TM_Mastery_bloodmoon_miasma>
+  <TM_Mastery_minion_brood>Sürü (+1 hizmetkâr, maks. 5)</TM_Mastery_minion_brood>
+  <TM_Mastery_minion_eternal>Uzun Hizmet (+%50 süre, -%20 mana, -%25 bkl.)</TM_Mastery_minion_eternal>
+  <TM_Mastery_minion_void>Boşluk Sürüsü (+%25 süre, -%15 mana, Boşluk)</TM_Mastery_minion_void>
+  <TM_Mastery_dismiss_minion_reclaim>Öz İadesi (gönderirken +15 mana)</TM_Mastery_dismiss_minion_reclaim>
+  <TM_Mastery_dismiss_minion_purge>Toplu Gönderim (-%50 bkl., tümünü gönder)</TM_Mastery_dismiss_minion_purge>
+  <TM_Mastery_dismiss_minion_void>Boşluk Çözümü (konumda Boşluk)</TM_Mastery_dismiss_minion_void>
+  <TM_Mastery_pylon_bastion>Kale Pilonu (+1 kademe, +%25 süre)</TM_Mastery_pylon_bastion>
+  <TM_Mastery_pylon_swift>Hızlı Çapa (+%50 süre, -%20 mana, -%25 bkl.)</TM_Mastery_pylon_swift>
+  <TM_Mastery_pylon_void>Boşluk Pilonu (+%20 süre, -%15 mana, Boşluk)</TM_Mastery_pylon_void>
+  <TM_Mastery_mine_potent>Güçlü Yük (+1 Mana Mayını kademesi)</TM_Mastery_mine_potent>
+  <TM_Mastery_mine_long>Uzun Mayın (+%50 süre, -%25 mana, -%25 bkl.)</TM_Mastery_mine_long>
+  <TM_Mastery_mine_void>Boşluk Mayını (-%15 mana, Boşluk patlaması)</TM_Mastery_mine_void>
+  <TM_Mastery_poppi_swarm>Poppi Sürüsü (+2 ekstra Poppi)</TM_Mastery_poppi_swarm>
+  <TM_Mastery_poppi_volatile>Vahşi Çekirdek (+%50 yarıçap, -%20 bkl.)</TM_Mastery_poppi_volatile>
+  <TM_Mastery_poppi_wild>Vahşi Sürü (+1 Poppi, -%15 mana, Vahşi)</TM_Mastery_poppi_wild>
+  <TM_Mastery_poison_venom>Engerek Zehri (+%35 hareket hasarı, +2 şid.)</TM_Mastery_poison_venom>
+  <TM_Mastery_poison_lingering>Yavaş Veba (+%40 süre, -%25 bekleme)</TM_Mastery_poison_lingering>
+  <TM_Mastery_poison_miasma>Nekrotik Öz (+%15 hasar, -%15 mana, Nekr.)</TM_Mastery_poison_miasma>
+  <TM_Mastery_beguile_domination>Alfa Çağrısı (+%40 hayvan etkisi)</TM_Mastery_beguile_domination>
+  <TM_Mastery_beguile_calm>Nazik Fısıltı (-%25 mana, -%25 bekleme)</TM_Mastery_beguile_calm>
+  <TM_Mastery_beguile_anima>Anima Bağı (-%15 mana, Anima patlaması)</TM_Mastery_beguile_anima>
+  <TM_Mastery_regen_vital>Derin Çiçek (+1 yara/tik, +%30 iyileşme)</TM_Mastery_regen_vital>
+  <TM_Mastery_regen_rapid>Hızlı Onarım (-%30 aralık, -%20 bekleme)</TM_Mastery_regen_rapid>
+  <TM_Mastery_regen_anima>Anima Nabzı (+%15 şifa, Anima patlaması)</TM_Mastery_regen_anima>
+  <TM_Mastery_cure_panacea>Panacea (2 hastalık iyileştirir, +1 bağışıklık)</TM_Mastery_cure_panacea>
+  <TM_Mastery_cure_frugal>Hızlı İlaç (-%25 mana, -%25 bekleme)</TM_Mastery_cure_frugal>
+  <TM_Mastery_cure_anima>Anima Arınma (-%15 mana, Anima patlaması)</TM_Mastery_cure_anima>
+  <TM_Mastery_regrow_bounty>İkiz Tohum (2 Yeniden Büyüme Tohumu)</TM_Mastery_regrow_bounty>
+  <TM_Mastery_regrow_swift>Tutumlu Tohum (-%30 mana, -%30 bekleme)</TM_Mastery_regrow_swift>
+  <TM_Mastery_regrow_anima>Ley Tohumu (-%15 mana, Anima patlaması)</TM_Mastery_regrow_anima>
+  <TM_Mastery_call_stampede>İzdiham (+2 hayvan, +%25 maks. güç)</TM_Mastery_call_stampede>
+  <TM_Mastery_call_swift>Hızlı Çağrı (-%25 mana, -%25 bekleme)</TM_Mastery_call_swift>
+  <TM_Mastery_call_anima>Anima Daveti (+1 hayvan, -%15 mana, Anima)</TM_Mastery_call_anima>
+  <TM_Mastery_toteml_volt>Yüksek Voltaj (+1 Yıldırım Totemi gücü)</TM_Mastery_toteml_volt>
+  <TM_Mastery_toteml_endure>Fırtına Çapası (+%40 süre, -%20 mana)</TM_Mastery_toteml_endure>
+  <TM_Mastery_toteml_wild>Vahşi Kule (+%25 süre, Vahşi patlama)</TM_Mastery_toteml_wild>
+  <TM_Mastery_toteme_quake>Deprem Taşı (+1 güç, +1.5 yarıçap)</TM_Mastery_toteme_quake>
+  <TM_Mastery_toteme_endure>Derin Kök (+%40 süre, -%20 mana)</TM_Mastery_toteme_endure>
+  <TM_Mastery_toteme_wild>Vahşi Sütun (+%25 süre, Vahşi patlama)</TM_Mastery_toteme_wild>
+  <TM_Mastery_totemh_bloom>Yaşam Pınarı (+1 güç, +%25 şifa)</TM_Mastery_totemh_bloom>
+  <TM_Mastery_totemh_endure>Herdaim Yeşil (+%40 süre, -%20 mana)</TM_Mastery_totemh_endure>
+  <TM_Mastery_totemh_anima>Anima Tapınağı (+%25 süre, Anima patlama)</TM_Mastery_totemh_anima>
+  <TM_Mastery_totems_master>Ruh Oymacısı (tüm Totemler +1 güç)</TM_Mastery_totems_master>
+  <TM_Mastery_totems_artisan>Sağlam Ahşap (tüm Totemler +%35 süre)</TM_Mastery_totems_artisan>
+  <TM_Mastery_totems_ley>Ley Totemleri (+%15 süre, Anima patlama)</TM_Mastery_totems_ley>
+  <TM_Mastery_enrage_fury>Kan Öfkesi (+%35 şiddet)</TM_Mastery_enrage_fury>
+  <TM_Mastery_enrage_calm>Dengeli Öfke (-%30 moral kaybı, -%25 bkl.)</TM_Mastery_enrage_calm>
+  <TM_Mastery_enrage_wild>Vahşi Cinnet (+%15 şid., Vahşi)</TM_Mastery_enrage_wild>
+  <TM_Mastery_hex_potency>Derin Lanet (+%25 şans)</TM_Mastery_hex_potency>
+  <TM_Mastery_hex_frugal>Hızlı Lanet (-%20 mana, -%25 bekleme)</TM_Mastery_hex_frugal>
+  <TM_Mastery_hex_void>Boşluk Laneti (+%10 şans, Boşluk)</TM_Mastery_hex_void>
+  <TM_Mastery_hexpain_agony>Izdırap (+%40 Acı hasarı)</TM_Mastery_hexpain_agony>
+  <TM_Mastery_hexpain_swift>Hızlı Şok (-%30 mana, -%30 bekleme)</TM_Mastery_hexpain_swift>
+  <TM_Mastery_hexpain_void>Boşluk Acısı (+%20 hasar, Boşluk)</TM_Mastery_hexpain_void>
+  <TM_Mastery_hexcrit_curse>Kötü Kader (+%40 Kritik Hata şiddeti)</TM_Mastery_hexcrit_curse>
+  <TM_Mastery_hexcrit_swift>Hızlı Uğursuzluk (-%30 mana, -%30 bekleme)</TM_Mastery_hexcrit_swift>
+  <TM_Mastery_hexcrit_void>Boşluk Uğursuzluğu (+%20 şid., Boşluk)</TM_Mastery_hexcrit_void>
+  <TM_Mastery_hexmind_break>Zihin Kırılması (+%25 çöküş şansı)</TM_Mastery_hexmind_break>
+  <TM_Mastery_hexmind_swift>Ani Korku (-%30 mana, -%30 bekleme)</TM_Mastery_hexmind_swift>
+  <TM_Mastery_hexmind_void>Boşluk Dehşeti (+%12 şans, Boşluk)</TM_Mastery_hexmind_void>
+  <TM_Mastery_wolves_alpha>Alfa Sürüsü (+2 kurt, +0.25 öfke)</TM_Mastery_wolves_alpha>
+  <TM_Mastery_wolves_endure>Uzun Av (+%40 süre, -%20 bekleme)</TM_Mastery_wolves_endure>
+  <TM_Mastery_wolves_wild>Vahşi Sürü (+1 kurt, Vahşi patlama)</TM_Mastery_wolves_wild>
+  <TM_Mastery_guardian_bond>Derin Bağ (+1.5 Koruyucu bağı)</TM_Mastery_guardian_bond>
+  <TM_Mastery_guardian_swift>Hızlı Çağrı (-%25 mana, -%25 bekleme)</TM_Mastery_guardian_swift>
+  <TM_Mastery_guardian_anima>Anima Koruyucu (+0.5 bağ, Anima)</TM_Mastery_guardian_anima>
+  <TM_Mastery_dismiss_guard_refund>Ruh İadesi (gönderirken +20 mana)</TM_Mastery_dismiss_guard_refund>
+  <TM_Mastery_dismiss_guard_swift>Sessiz Veda (-%50 bekleme, +%10 dinlenme)</TM_Mastery_dismiss_guard_swift>
+  <TM_Mastery_dismiss_guard_anima>Anima Salınımı (büyücüde Anima)</TM_Mastery_dismiss_guard_anima>
+  <TM_Mastery_lightlance_pierce>Delici Mızrak (+%30 hasar)</TM_Mastery_lightlance_pierce>
+  <TM_Mastery_lightlance_wide>Geniş Işın (+0.6 genişlik, -%15 bekleme)</TM_Mastery_lightlance_wide>
+  <TM_Mastery_lightlance_anima>Anima Mızrağı (+%15 hasar, yoğun Eterde +5 Işık, Anima patlaması)</TM_Mastery_lightlance_anima>
+  <TM_Mastery_lightburst_flare>Kör Edici Parlama (+%25 hasar, +%35 körlük)</TM_Mastery_lightburst_flare>
+  <TM_Mastery_lightburst_flurry>Işık Sağanağı (+1 parlama, -%15 mana)</TM_Mastery_lightburst_flurry>
+  <TM_Mastery_lightburst_anima>Anima Parlaması (-%50 dost körlüğü, Anima patlaması)</TM_Mastery_lightburst_anima>
+  <TM_Mastery_lightskip_nimble>Çevik Sıçrama (-%20 mana, -%25 bekleme)</TM_Mastery_lightskip_nimble>
+  <TM_Mastery_lightskip_swift>Yıldırım Adım (daha hızlı uçuş, -%30 bekleme)</TM_Mastery_lightskip_swift>
+  <TM_Mastery_lightskip_ley>Anima Sıçraması (-%15 mana, yoğun Eterde +%8 dinlenme, Anima patlaması)</TM_Mastery_lightskip_ley>
+  <TM_Mastery_lightskipmass_wide>Geniş Hale (+3 toplama yarıçapı)</TM_Mastery_lightskipmass_wide>
+  <TM_Mastery_lightskipmass_frugal>Tasarruflu Sıçrama (-%25 mana, -%20 bekleme)</TM_Mastery_lightskipmass_frugal>
+  <TM_Mastery_lightskipmass_ley>Toplu Anima Sıçraması (-%15 mana, inişte Anima patlaması)</TM_Mastery_lightskipmass_ley>
+  <TM_Mastery_lightskipglobal_wide>Büyük Fener (+3 toplama yarıçapı)</TM_Mastery_lightskipglobal_wide>
+  <TM_Mastery_lightskipglobal_frugal>Verimli Yolculuk (-%25 mana, -%20 bekleme)</TM_Mastery_lightskipglobal_frugal>
+  <TM_Mastery_lightskipglobal_ley>Küresel Anima Sıçraması (-%15 mana, kalkışta Anima patlaması)</TM_Mastery_lightskipglobal_ley>
+  <TM_Mastery_refraction_prism>Elmas Prizma (+%40 bariyer enerjisi)</TM_Mastery_refraction_prism>
+  <TM_Mastery_refraction_endure>Kalıcı Duvar (+%35 süre, -%20 bekleme)</TM_Mastery_refraction_endure>
+  <TM_Mastery_refraction_anima>Anima Kırılması (-%50 dost tüketimi, Anima patlaması)</TM_Mastery_refraction_anima>
+  <TM_Mastery_sol_radiant>Parlak Ruh (+25 başlangıç Işık enerjisi)</TM_Mastery_sol_radiant>
+  <TM_Mastery_sol_frugal>Hızlı Çağrı (-%25 mana, -%25 bekleme)</TM_Mastery_sol_frugal>
+  <TM_Mastery_sol_anima>Anima Ruhu (yoğun Eterde +15 Işık, Anima patlaması)</TM_Mastery_sol_anima>
+  <TM_Mastery_sol_light_beacon>Neşeli Fener (yakındaki dostlara +%8 eğlence, Anima parıltısı)</TM_Mastery_sol_light_beacon>
+  <TM_Mastery_sol_light_swift>Hızlı Işık (-%40 bekleme)</TM_Mastery_sol_light_swift>
+  <TM_Mastery_sol_light_anima>Anima Aydınlatma (ışık merkezinde Anima patlaması)</TM_Mastery_sol_light_anima>
+  <TM_Mastery_sol_eq_surge>Işık Akışı (büyücüye +12 bonus Işık)</TM_Mastery_sol_eq_surge>
+  <TM_Mastery_sol_eq_swift>Hızlı Denge (-%35 bekleme)</TM_Mastery_sol_eq_swift>
+  <TM_Mastery_sol_eq_anima>Anima Dengesi (yoğun Eterde +%8 mana, Anima patlaması)</TM_Mastery_sol_eq_anima>
+  <TM_Mastery_prediction_sharp>Keskin Öngörü (+1 Öngörü seviyesi)</TM_Mastery_prediction_sharp>
+  <TM_Mastery_prediction_frugal>Hafif Sezgi (-%25 mana, -%25 bekleme)</TM_Mastery_prediction_frugal>
+  <TM_Mastery_prediction_void>Hiçlik Öngörüsü (yoğun Eterde +%8 dinlenme, Hiçlik patlaması)</TM_Mastery_prediction_void>
+  <TM_Mastery_alterfate_certain>Sağlam El (+%15 olay iptal şansı)</TM_Mastery_alterfate_certain>
+  <TM_Mastery_alterfate_swift>Hızlı Yazım (-%20 mana, -%25 bekleme)</TM_Mastery_alterfate_swift>
+  <TM_Mastery_alterfate_void>Hiçlik Yazımı (iptalde +%12 mana, Hiçlik patlaması)</TM_Mastery_alterfate_void>
+  <TM_Mastery_reversetime_restore>Derin Onarım (+%40 tamir, tazelik ve dost süresi)</TM_Mastery_reversetime_restore>
+  <TM_Mastery_reversetime_reach>Hızlı Geri Sarma (-%15 mana, -%25 bekleme)</TM_Mastery_reversetime_reach>
+  <TM_Mastery_reversetime_void>Hiçlik Geri Sarma (düşman zayıflatma +%25, Hiçlik patlaması)</TM_Mastery_reversetime_void>
+  <TM_Mastery_stasis_deep>Derin Duraksama (+%35 donma süresi)</TM_Mastery_stasis_deep>
+  <TM_Mastery_stasis_wide>Geniş Duraksama (+%25 yarıçap, -%20 bekleme)</TM_Mastery_stasis_wide>
+  <TM_Mastery_stasis_void>Hiçlik Duraksaması (+%20 büyü delme, Hiçlik patlaması)</TM_Mastery_stasis_void>
+  <TM_Mastery_timemark_endure>Uzun Çapa (+%40 işaret süresi)</TM_Mastery_timemark_endure>
+  <TM_Mastery_timemark_swift>Hızlı Çapa (-%25 mana, -%25 bekleme)</TM_Mastery_timemark_swift>
+  <TM_Mastery_timemark_void>Hiçlik Çapası (yoğun Eterde +%6 dinlenme, Hiçlik patlaması)</TM_Mastery_timemark_void>
+  <TM_Mastery_recall_ward>Güvenli Dönüş (çift dokunulmazlık, 4 iyileşme)</TM_Mastery_recall_ward>
+  <TM_Mastery_recall_sanity>Berrak Zihin (ölümden dönüşte psikozu önler)</TM_Mastery_recall_sanity>
+  <TM_Mastery_recall_void>Hiçlik Dönüşü (yoğun Eterde +%10 mana, Hiçlik patlaması)</TM_Mastery_recall_void>
+  <TM_Mastery_pray_ardent>Ateşli Umut (-%35 aura bekleme)</TM_Mastery_pray_ardent>
+  <TM_Mastery_pray_frugal>Hızlı Dua (-%20 mana, -%25 bekleme)</TM_Mastery_pray_frugal>
+  <TM_Mastery_pray_anima>Anima Umudu (yoğun Eterde +%8 dinlenme/eğlence, Anima patlaması)</TM_Mastery_pray_anima>
+  <TM_Mastery_palshield_bulwark>Kutsal Siper (kullanımda +0.20 kalkan gücü)</TM_Mastery_palshield_bulwark>
+  <TM_Mastery_palshield_endure>Kalıcı Kalkan (+%40 kalkan süresi, -%15 bekleme)</TM_Mastery_palshield_endure>
+  <TM_Mastery_palshield_anima>Anima Kalkanı (yoğun Eterde 4 iyileşme, Anima patlaması)</TM_Mastery_palshield_anima>
+  <TM_Mastery_valiant_impact>Ezici Hücum (+%25 hasar, inişte +0.15 kalkan)</TM_Mastery_valiant_impact>
+  <TM_Mastery_valiant_blitz>Geniş Hücum (+%25 yarıçap, -%20 bekleme)</TM_Mastery_valiant_blitz>
+  <TM_Mastery_valiant_anima>Anima Hücumu (+%12 hasar, yoğun Eterde +%8 mana, Anima patlaması)</TM_Mastery_valiant_anima>
+  <TM_Mastery_overwhelm_wrath>Haklı Gazap (+%30 hasar, +1 patlama halkası)</TM_Mastery_overwhelm_wrath>
+  <TM_Mastery_overwhelm_ward>Kalkan Patlaması (+%40 dost dokunulmazlığı, -%20 bekleme)</TM_Mastery_overwhelm_ward>
+  <TM_Mastery_overwhelm_anima>Anima Ezici (+%15 hasar, yoğun Eterde dostlara 3 iyileşme)</TM_Mastery_overwhelm_anima>
+  <TM_Mastery_holywrath_smite>Ceza Fırtınası (+%30 hasar, +2 kutsal yıldırım)</TM_Mastery_holywrath_smite>
+  <TM_Mastery_holywrath_grace>İlahi Lütuf (+%50 dost dokunulmazlığı, +%35 iyileşme)</TM_Mastery_holywrath_grace>
+  <TM_Mastery_holywrath_anima>Anima Gazabı (+%15 hasar, ölülere +%35, Anima patlaması)</TM_Mastery_holywrath_anima>
+  <TM_Mastery_advheal_potency>Parlak Şifa (+%35 iyileşme, ölülere +%30)</TM_Mastery_advheal_potency>
+  <TM_Mastery_advheal_triage>Hızlı Müdahale (+2 yara iyileştirme, -%20 bekleme)</TM_Mastery_advheal_triage>
+  <TM_Mastery_advheal_anima>Anima Şifası (yoğun Eterde +%8 dinlenme, Anima patlaması)</TM_Mastery_advheal_anima>
+  <TM_Mastery_healcircle_bloom>Kutsal Çiçek (+%35 dalga iyileşmesi)</TM_Mastery_healcircle_bloom>
+  <TM_Mastery_healcircle_endure>Kalıcı Çember (+%35 süre, -%15 bekleme)</TM_Mastery_healcircle_endure>
+  <TM_Mastery_healcircle_anima>Anima Çemberi (yoğun Eterde +%15 iyileşme, Anima patlaması)</TM_Mastery_healcircle_anima>
+  <TM_Mastery_bestow_vigour>Kutsanmış Güç (hedefe +%15 dinlenme ve +%10 açlık)</TM_Mastery_bestow_vigour>
+  <TM_Mastery_bestow_swift>Hızlı Kutsama (-%20 mana, -%25 bekleme)</TM_Mastery_bestow_swift>
+  <TM_Mastery_bestow_anima>Anima Kutsaması (yoğun Eterde hedefe 5 iyileşme, Anima patlaması)</TM_Mastery_bestow_anima>
+  <TM_Mastery_resurrect_pure>Saf Diriliş (-%50 ceza, psikozu giderir)</TM_Mastery_resurrect_pure>
+  <TM_Mastery_resurrect_swift>Hızlı Diriliş (%40 hızlı ritüel, -%20 bekleme)</TM_Mastery_resurrect_swift>
+  <TM_Mastery_resurrect_anima>Anima Dirilişi (+%25 dinlenme/açlık, Anima patlaması)</TM_Mastery_resurrect_anima>
+  <TM_Mastery_bardtr_vigor>Canlı Arya (-%20 mana)</TM_Mastery_bardtr_vigor>
+  <TM_Mastery_bardtr_tempo>Hızlı Tempo (-%30 bekleme)</TM_Mastery_bardtr_tempo>
+  <TM_Mastery_bardtr_anima>Anima Ritim (Anima patlaması)</TM_Mastery_bardtr_anima>
+  <TM_Mastery_entertain_jubilant>Neşeli Şarkı (güçlendirilmiş aura)</TM_Mastery_entertain_jubilant>
+  <TM_Mastery_entertain_frugal>Hafif Nakarat (-%25 mana, -%25 bekleme)</TM_Mastery_entertain_frugal>
+  <TM_Mastery_entertain_anima>Anima Baladı (Anima patlaması)</TM_Mastery_entertain_anima>
+  <TM_Mastery_lullaby_deep>Derin Uyku (+%15 uyutma şansı)</TM_Mastery_lullaby_deep>
+  <TM_Mastery_lullaby_soft>Yumuşak Ninni (-%20 mana, -%25 bekleme)</TM_Mastery_lullaby_soft>
+  <TM_Mastery_lullaby_anima>Anima Ninnisi (hedefte Anima patlaması)</TM_Mastery_lullaby_anima>
+  <TM_Mastery_battlehymn_fervor>Coşkulu Marş (güçlendirilmiş marş)</TM_Mastery_battlehymn_fervor>
+  <TM_Mastery_battlehymn_frugal>Düzenli Yürüyüş (-%20 mana, -%25 bekleme)</TM_Mastery_battlehymn_frugal>
+  <TM_Mastery_battlehymn_anima>Anima Marşı (Anima patlaması)</TM_Mastery_battlehymn_anima>
+  <TM_Mastery_enchbody_fortify>Güçlendirilmiş Beden (+0.75 şiddet)</TM_Mastery_enchbody_fortify>
+  <TM_Mastery_enchbody_swift>Hızlı Koruma (-%20 mana, -%25 bekleme)</TM_Mastery_enchbody_swift>
+  <TM_Mastery_enchbody_ley>Anima Bedeni (Anima patlaması)</TM_Mastery_enchbody_ley>
+  <TM_Mastery_enchaura_radiant>Parlak Aura (+0.75 şiddet)</TM_Mastery_enchaura_radiant>
+  <TM_Mastery_enchaura_swift>Hafif Aura (-%20 mana, -%25 bekleme)</TM_Mastery_enchaura_swift>
+  <TM_Mastery_enchaura_ley>Anima Aurası (Anima patlaması)</TM_Mastery_enchaura_ley>
+  <TM_Mastery_transmute_bounty>Zengin Simya (güçlendirilmiş dönüşüm)</TM_Mastery_transmute_bounty>
+  <TM_Mastery_transmute_swift>Hızlı Dönüşüm (-%25 mana, -%25 bekleme)</TM_Mastery_transmute_swift>
+  <TM_Mastery_transmute_void>Hiçlik Dönüşümü (Hiçlik patlaması)</TM_Mastery_transmute_void>
+  <TM_Mastery_enchstone_craft>Tasarruflu İşleme (-%20 mana)</TM_Mastery_enchstone_craft>
+  <TM_Mastery_enchstone_swift>Hızlı İşleme (-%30 bekleme)</TM_Mastery_enchstone_swift>
+  <TM_Mastery_enchstone_ley>Anima Taşı (Anima patlaması)</TM_Mastery_enchstone_ley>
+  <TM_Mastery_disstone_refund>Mana Geri Kazanım (+%15 mana)</TM_Mastery_disstone_refund>
+  <TM_Mastery_disstone_swift>Hızlı Kırma (-%50 bekleme)</TM_Mastery_disstone_swift>
+  <TM_Mastery_disstone_ley>Anima Kırma (Anima patlaması)</TM_Mastery_disstone_ley>
+  <TM_Mastery_enchwpn_keen>Keskin Rün (+0.75 şiddet)</TM_Mastery_enchwpn_keen>
+  <TM_Mastery_enchwpn_frugal>Hızlı Rün (-%25 mana, -%25 bekleme)</TM_Mastery_enchwpn_frugal>
+  <TM_Mastery_enchwpn_ley>Anima Rünü (Anima patlaması)</TM_Mastery_enchwpn_ley>
+  <TM_Mastery_diswpn_refund>Rün Emme (+%15 mana)</TM_Mastery_diswpn_refund>
+  <TM_Mastery_diswpn_swift>Hızlı Çözme (-%50 bekleme)</TM_Mastery_diswpn_swift>
+  <TM_Mastery_diswpn_ley>Anima Çözme (Anima patlaması)</TM_Mastery_diswpn_ley>
+  <TM_Mastery_shape_endure>Uzun Şekil (+%35 süre)</TM_Mastery_shape_endure>
+  <TM_Mastery_shape_swift>Hızlı Dönüş (-%20 mana, -%25 bekleme)</TM_Mastery_shape_swift>
+  <TM_Mastery_shape_wild>Vahşi Dönüş (Vahşi patlama)</TM_Mastery_shape_wild>
+  <TM_Mastery_shapedw_feral>Vahşi Dayanıklılık (+%35 Kurt süresi)</TM_Mastery_shapedw_feral>
+  <TM_Mastery_shapedw_swift>Hızlı Kurt (-%20 mana, -%25 bekleme)</TM_Mastery_shapedw_swift>
+  <TM_Mastery_shapedw_wild>Vahşi Kurt (Vahşi patlama)</TM_Mastery_shapedw_wild>
+  <TM_Mastery_nightshade_venom>Yılan Zehri (+%25 toksin hasarı)</TM_Mastery_nightshade_venom>
+  <TM_Mastery_nightshade_light>Hafif Doz (-%25 dayanıklılık, -%30 bekleme)</TM_Mastery_nightshade_light>
+  <TM_Mastery_nightshade_miasma>Nekrotik Kaplama (Nekrotik patlama)</TM_Mastery_nightshade_miasma>
+  <TM_Mastery_veil_endure>Derin Peçe (+%35 görünmezlik)</TM_Mastery_veil_endure>
+  <TM_Mastery_veil_wide>Geniş Kefen (+%30 yarıçap, -%20 bekleme)</TM_Mastery_veil_wide>
+  <TM_Mastery_veil_void>Hiçlik Peçesi (Hiçlik patlaması)</TM_Mastery_veil_void>
+  <TM_Mastery_soulbond_deep>Derin Bağ (+0.75 şiddet)</TM_Mastery_soulbond_deep>
+  <TM_Mastery_soulbond_frugal>Hafif Pakt (-%25 mana, -%25 bekleme)</TM_Mastery_soulbond_frugal>
+  <TM_Mastery_soulbond_void>Hiçlik Paktı (Hiçlik patlaması)</TM_Mastery_soulbond_void>
+  <TM_Mastery_shadowcall_swift>Hızlı Çağrı (-%20 mana, -%30 bekleme)</TM_Mastery_shadowcall_swift>
+  <TM_Mastery_shadowcall_ward>Koruyucu Çağrı (kısa dokunulmazlık, -%20 bekleme)</TM_Mastery_shadowcall_ward>
+  <TM_Mastery_shadowcall_void>Hiçlik Çağrısı (Hiçlik patlaması)</TM_Mastery_shadowcall_void>
+  <TM_Mastery_shadowstep_swift>Hızlı Adım (-%20 mana, -%30 bekleme)</TM_Mastery_shadowstep_swift>
+  <TM_Mastery_shadowstep_ward>Koruyucu Adım (kısa dokunulmazlık, -%20 bekleme)</TM_Mastery_shadowstep_ward>
+  <TM_Mastery_shadowstep_void>Hiçlik Adımı (Hiçlik patlaması)</TM_Mastery_shadowstep_void>
+  <TM_Mastery_dominate_crush>Ezici İrade (+1 çok yönlülük)</TM_Mastery_dominate_crush>
+  <TM_Mastery_dominate_swift>Hızlı Emir (-%20 mana, -%25 bekleme)</TM_Mastery_dominate_swift>
+  <TM_Mastery_dominate_void>Hiçlik Emri (Hiçlik patlaması)</TM_Mastery_dominate_void>
+  <TM_Mastery_repulsion_force>Şok Dalgası (+%30 itiş, +%25 hasar)</TM_Mastery_repulsion_force>
+  <TM_Mastery_repulsion_swift>Hızlı İtiş (-%20 mana, -%25 bekleme)</TM_Mastery_repulsion_swift>
+  <TM_Mastery_repulsion_void>Hiçlik İtişi (Hiçlik patlaması)</TM_Mastery_repulsion_void>
+  <TM_Mastery_scorn_bulwark>Korkunç Küçümseme (+%25 hasar, +30 kalkan)</TM_Mastery_scorn_bulwark>
+  <TM_Mastery_scorn_wide>Geniş Patlama (+1.5 yarıçap, -%20 bekleme)</TM_Mastery_scorn_wide>
+  <TM_Mastery_scorn_void>Hiçlik Küçümsemesi (Hiçlik patlaması)</TM_Mastery_scorn_void>
+  <TM_Mastery_psyshock_surge>Zihin Aşırı Yükü (+%30 hasar ve sersemletme)</TM_Mastery_psyshock_surge>
+  <TM_Mastery_psyshock_wide>Zincir Yankı (+2 maks. yarıçap, -%20 bekleme)</TM_Mastery_psyshock_wide>
+  <TM_Mastery_psyshock_void>Hiçlik Şoku (Hiçlik patlaması)</TM_Mastery_psyshock_void>
+  <TM_Mastery_summondemon_frugal>Hafif Adak (-%25 mana)</TM_Mastery_summondemon_frugal>
+  <TM_Mastery_summondemon_swift>Hızlı Ritüel (-%25 bekleme)</TM_Mastery_summondemon_swift>
+  <TM_Mastery_summondemon_void>Hiçlik Kapısı (Hiçlik patlaması)</TM_Mastery_summondemon_void>
+  <TM_Mastery_spposs_deep>Derin Ele Geçirme (-%20 mana)</TM_Mastery_spposs_deep>
+  <TM_Mastery_spposs_swift>Hızlı Ele Geçirme (-%30 bekleme)</TM_Mastery_spposs_swift>
+  <TM_Mastery_spposs_void>Hiçlik Ele Geçirme (Hiçlik patlaması)</TM_Mastery_spposs_void>
+  <TM_Mastery_spdrain_frugal>Hafif Sifon (-%25 mana)</TM_Mastery_spdrain_frugal>
+  <TM_Mastery_spdrain_swift>Hızlı Sifon (-%30 bekleme)</TM_Mastery_spdrain_swift>
+  <TM_Mastery_spdrain_miasma>Nekrotik Sifon (Nekrotik patlama)</TM_Mastery_spdrain_miasma>
+  <TM_Mastery_distort_potency>Şiddetli Çarpıtma (+%35 şiddet)</TM_Mastery_distort_potency>
+  <TM_Mastery_distort_wide>Geniş Nabız (+%25 yarıçap, -%20 bekleme)</TM_Mastery_distort_wide>
+  <TM_Mastery_distort_void>Hiçlik Çarpıtması (Hiçlik patlaması)</TM_Mastery_distort_void>
+  <TM_Mastery_spanimal_endure>Dayanıklı Ruhlar (+%40 süre)</TM_Mastery_spanimal_endure>
+  <TM_Mastery_spanimal_swift>Hızlı Sürü (-%20 mana, -%25 bekleme)</TM_Mastery_spanimal_swift>
+  <TM_Mastery_spanimal_anima>Anima Sürüsü (Anima patlaması)</TM_Mastery_spanimal_anima>
+  <TM_Mastery_sprally_pack>Büyük Sürü (+3 maks. kurt)</TM_Mastery_sprally_pack>
+  <TM_Mastery_sprally_wide>Geniş Çağrı (+3 yarıçap, -%20 bekleme)</TM_Mastery_sprally_wide>
+  <TM_Mastery_sprally_miasma>Nekrotik Toplanma (Nekrotik patlama)</TM_Mastery_sprally_miasma>
+  <TM_Mastery_spstorm_fury>Uluyan Fırtına (+%30 hasar)</TM_Mastery_spstorm_fury>
+  <TM_Mastery_spstorm_endure>Uzun Fırtına (+%35 süre, -%20 bekleme)</TM_Mastery_spstorm_endure>
+  <TM_Mastery_spstorm_void>Hiçlik Fırtınası (Hiçlik patlaması)</TM_Mastery_spstorm_void>
+  <TM_Mastery_ctrlstorm_swift>Anında Emir (-%50 bekleme)</TM_Mastery_ctrlstorm_swift>
+  <TM_Mastery_ctrlstorm_frugal>Hafif Emir (-%30 mana)</TM_Mastery_ctrlstorm_frugal>
+  <TM_Mastery_ctrlstorm_void>Hiçlik Emri (Hiçlik patlaması)</TM_Mastery_ctrlstorm_void>
+  <TM_Mastery_golemancy_frugal>Hafif Zanaat (-%25 mana)</TM_Mastery_golemancy_frugal>
+  <TM_Mastery_golemancy_swift>Hızlı Zanaat (-%30 bekleme)</TM_Mastery_golemancy_swift>
+  <TM_Mastery_golemancy_ley>Anima Zanaatı (Anima patlaması)</TM_Mastery_golemancy_ley>
+  <TM_Mastery_runecarve_frugal>Hafif Rün (-%25 mana)</TM_Mastery_runecarve_frugal>
+  <TM_Mastery_runecarve_swift>Hızlı Rün (-%30 bekleme)</TM_Mastery_runecarve_swift>
+  <TM_Mastery_runecarve_ley>Anima Oyma (Anima patlaması)</TM_Mastery_runecarve_ley>
+  <TM_Mastery_branding_frugal>Hafif Mühür (-%25 mana)</TM_Mastery_branding_frugal>
+  <TM_Mastery_branding_swift>Hızlı Mühür (-%30 bekleme)</TM_Mastery_branding_swift>
+  <TM_Mastery_branding_ley>Anima Mührü (Anima patlaması)</TM_Mastery_branding_ley>
+  <TM_Mastery_bsiphon_potency>Güçlü Sifon Mührü (+0.5 şiddet)</TM_Mastery_bsiphon_potency>
+  <TM_Mastery_bsiphon_frugal>Hızlı Sifon (-%25 mana, -%25 bekleme)</TM_Mastery_bsiphon_frugal>
+  <TM_Mastery_bsiphon_ley>Anima Sifonu (Anima patlaması)</TM_Mastery_bsiphon_ley>
+  <TM_Mastery_bfitness_potency>Güçlü Kondisyon Mührü (+0.5 şiddet)</TM_Mastery_bfitness_potency>
+  <TM_Mastery_bfitness_frugal>Hızlı Kondisyon (-%25 mana, -%25 bekleme)</TM_Mastery_bfitness_frugal>
+  <TM_Mastery_bfitness_ley>Anima Kondisyonu (Anima patlaması)</TM_Mastery_bfitness_ley>
+  <TM_Mastery_bemotion_potency>Güçlü Duygu Mührü (+0.5 şiddet)</TM_Mastery_bemotion_potency>
+  <TM_Mastery_bemotion_frugal>Hızlı Duygu (-%25 mana, -%25 bekleme)</TM_Mastery_bemotion_frugal>
+  <TM_Mastery_bemotion_ley>Anima Duygusu (Anima patlaması)</TM_Mastery_bemotion_ley>
+  <TM_Mastery_bvital_potency>Güçlü Canlılık Mührü (+0.5 şiddet)</TM_Mastery_bvital_potency>
+  <TM_Mastery_bvital_frugal>Hızlı Canlılık (-%25 mana, -%25 bekleme)</TM_Mastery_bvital_frugal>
+  <TM_Mastery_bvital_ley>Anima Canlılığı (Anima patlaması)</TM_Mastery_bvital_ley>
+  <TM_Mastery_bprot_potency>Güçlü Koruma Mührü (+0.5 şiddet)</TM_Mastery_bprot_potency>
+  <TM_Mastery_bprot_frugal>Hızlı Koruma (-%25 mana, -%25 bekleme)</TM_Mastery_bprot_frugal>
+  <TM_Mastery_bprot_ley>Anima Koruması (Anima patlaması)</TM_Mastery_bprot_ley>
+  <TM_Mastery_baware_potency>Güçlü Farkındalık Mührü (+0.5 şiddet)</TM_Mastery_baware_potency>
+  <TM_Mastery_baware_frugal>Hızlı Farkındalık (-%25 mana, -%25 bekleme)</TM_Mastery_baware_frugal>
+  <TM_Mastery_baware_ley>Anima Farkındalığı (Anima patlaması)</TM_Mastery_baware_ley>
+  <TM_Mastery_disbrand_refund>Mühür İadesi (+%15 mana)</TM_Mastery_disbrand_refund>
+  <TM_Mastery_disbrand_swift>Hızlı Temizlik (-%50 bekleme)</TM_Mastery_disbrand_swift>
+  <TM_Mastery_disbrand_ley>Anima Temizliği (Anima patlaması)</TM_Mastery_disbrand_ley>
+  <TM_Mastery_sigsurge_frugal>Hafif Dalga (-%25 mana)</TM_Mastery_sigsurge_frugal>
+  <TM_Mastery_sigsurge_swift>Hızlı Dalga (-%35 bekleme)</TM_Mastery_sigsurge_swift>
+  <TM_Mastery_sigsurge_ley>Anima Dalgası (Anima patlaması)</TM_Mastery_sigsurge_ley>
+  <TM_Mastery_sigdrain_frugal>Hafif Tüketim (-%25 mana)</TM_Mastery_sigdrain_frugal>
+  <TM_Mastery_sigdrain_swift>Hızlı Tüketim (-%35 bekleme)</TM_Mastery_sigdrain_swift>
+  <TM_Mastery_sigdrain_ley>Hiçlik Tüketimi (Hiçlik patlaması)</TM_Mastery_sigdrain_ley>
+  <TM_Mastery_diswall_refund>Duvar İadesi (+%15 mana)</TM_Mastery_diswall_refund>
+  <TM_Mastery_diswall_swift>Hızlı Kaldırma (-%50 bekleme)</TM_Mastery_diswall_swift>
+  <TM_Mastery_diswall_ley>Anima Kaldırma (Anima patlaması)</TM_Mastery_diswall_ley>
+  <TM_Mastery_empathy_calm>Sakin Zihin (-%20 mana)</TM_Mastery_empathy_calm>
+  <TM_Mastery_empathy_swift>Hızlı Empati (-%30 bekleme)</TM_Mastery_empathy_swift>
+  <TM_Mastery_empathy_anima>Anima Empatisi (Anima patlaması)</TM_Mastery_empathy_anima>
+  <TM_Mastery_mindkill_dread>Dehşet Dalgası (+%35 ruh hali kaybı)</TM_Mastery_mindkill_dread>
+  <TM_Mastery_mindkill_wide>Geniş Dalga (+%25 yarıçap, -%20 bekleme)</TM_Mastery_mindkill_wide>
+  <TM_Mastery_mindkill_void>Hiçlik Dalgası (Hiçlik patlaması)</TM_Mastery_mindkill_void>
+  <TM_Mastery_suppaura_calm>Hafif Bastırma (-%20 mana)</TM_Mastery_suppaura_calm>
+  <TM_Mastery_suppaura_swift>Hızlı Geçiş (-%30 bekleme)</TM_Mastery_suppaura_swift>
+  <TM_Mastery_suppaura_void>Hiçlik Aurası (Hiçlik patlaması)</TM_Mastery_suppaura_void>
+  <TM_Mastery_harvestp_frugal>Hafif Hasat (-%25 mana)</TM_Mastery_harvestp_frugal>
+  <TM_Mastery_harvestp_swift>Hızlı Hasat (-%30 bekleme)</TM_Mastery_harvestp_swift>
+  <TM_Mastery_harvestp_anima>Anima Hasadı (Anima patlaması)</TM_Mastery_harvestp_anima>
+  <TM_Mastery_incitep_frugal>Hafif Kışkırtma (-%25 mana)</TM_Mastery_incitep_frugal>
+  <TM_Mastery_incitep_swift>Hızlı Kışkırtma (-%30 bekleme)</TM_Mastery_incitep_swift>
+  <TM_Mastery_incitep_anima>Anima Kıvılcımı (Anima patlaması)</TM_Mastery_incitep_anima>
+  <TM_Mastery_symbiosis_bond>Derin Simbiyoz (+0.75 şiddet)</TM_Mastery_symbiosis_bond>
+  <TM_Mastery_symbiosis_swift>Hızlı Bağ (-%20 mana, -%25 bekleme)</TM_Mastery_symbiosis_swift>
+  <TM_Mastery_symbiosis_anima>Anima Bağı (Anima patlaması)</TM_Mastery_symbiosis_anima>
+  <TM_Mastery_fadeemo_gentle>Nazik Soldurma (-%35 ruh hali bedeli)</TM_Mastery_fadeemo_gentle>
+  <TM_Mastery_fadeemo_swift>Hızlı Soldurma (-%25 mana, -%25 bekleme)</TM_Mastery_fadeemo_swift>
+  <TM_Mastery_fadeemo_void>Hiçlik Soldurması (Hiçlik patlaması)</TM_Mastery_fadeemo_void>
+  <TM_Mastery_elemice_razor>Keskin Buz (+%25 hasar)</TM_Mastery_elemice_razor>
+  <TM_Mastery_elemice_rapid>Hızlı Buz (-%25 bekleme)</TM_Mastery_elemice_rapid>
+  <TM_Mastery_elemice_void>Hiçlik Buzu (Hiçlik patlaması)</TM_Mastery_elemice_void>
+  <TM_Mastery_elemfire_searing>Yakıcı Ateş (+%25 hasar)</TM_Mastery_elemfire_searing>
+  <TM_Mastery_elemfire_rapid>Hızlı Ateş (-%25 bekleme)</TM_Mastery_elemfire_rapid>
+  <TM_Mastery_elemfire_wild>Vahşi Ateş (Vahşi patlama)</TM_Mastery_elemfire_wild>
+  <TM_Mastery_chaos_surge>Kaos İadesi (+%15 mana)</TM_Mastery_chaos_surge>
+  <TM_Mastery_chaos_swift>Hızlı Değişim (-%25 mana, -%25 bekleme)</TM_Mastery_chaos_swift>
+  <TM_Mastery_chaos_wild>Vahşi Kaos (Vahşi patlama)</TM_Mastery_chaos_wild>
+  <TM_Mastery_wclear_tailwind>Güçlü Rüzgar (+1 rüzgar seviyesi)</TM_Mastery_wclear_tailwind>
+  <TM_Mastery_wclear_swift>Hızlı Açılma (-%25 mana, -%30 bekleme)</TM_Mastery_wclear_swift>
+  <TM_Mastery_wclear_anima>Anima Gökyüzü (Anima patlaması)</TM_Mastery_wclear_anima>
+  <TM_Mastery_wwarm_endure>Uzun Sıcak (+%35 süre)</TM_Mastery_wwarm_endure>
+  <TM_Mastery_wwarm_swift>Hızlı Cephe (-%20 mana, -%25 bekleme)</TM_Mastery_wwarm_swift>
+  <TM_Mastery_wwarm_wild>Vahşi Sıcak (Vahşi patlama)</TM_Mastery_wwarm_wild>
+  <TM_Mastery_wcool_endure>Uzun Soğuk (+%35 süre)</TM_Mastery_wcool_endure>
+  <TM_Mastery_wcool_swift>Hızlı Soğuk (-%20 mana, -%25 bekleme)</TM_Mastery_wcool_swift>
+  <TM_Mastery_wcool_void>Hiçlik Soğuğu (Hiçlik patlaması)</TM_Mastery_wcool_void>
+  <TM_Mastery_wfallout_purge>Derin Arındırma (+1 seviye)</TM_Mastery_wfallout_purge>
+  <TM_Mastery_wfallout_swift>Hızlı Arındırma (-%25 mana, -%25 bekleme)</TM_Mastery_wfallout_swift>
+  <TM_Mastery_wfallout_anima>Anima Arındırması (Anima patlaması)</TM_Mastery_wfallout_anima>
+  <TM_Mastery_waurora_endure>Uzun Aurora (+%35 süre)</TM_Mastery_waurora_endure>
+  <TM_Mastery_waurora_swift>Hızlı Aurora (-%20 mana, -%25 bekleme)</TM_Mastery_waurora_swift>
+  <TM_Mastery_waurora_anima>Anima Aurorası (Anima patlaması)</TM_Mastery_waurora_anima>
+  <TM_Mastery_wsovereign_endure>Uzun Sığınak (+%35 süre)</TM_Mastery_wsovereign_endure>
+  <TM_Mastery_wsovereign_swift>Hızlı Sığınak (-%20 mana, -%25 bekleme)</TM_Mastery_wsovereign_swift>
+  <TM_Mastery_wsovereign_anima>Anima Göğü (Anima patlaması)</TM_Mastery_wsovereign_anima>
+  <TM_Mastery_herbalist_yield>Bereketli Hasat (+5 bitki)</TM_Mastery_herbalist_yield>
+  <TM_Mastery_herbalist_brisk>Hızlı Toplama (-%25 bekleme)</TM_Mastery_herbalist_brisk>
+  <TM_Mastery_herbalist_anima>Anima Kökleri (Anima patlaması)</TM_Mastery_herbalist_anima>
+  <TM_Mastery_poisonflask_linger>Kalıcı Zehir (+%35 süre)</TM_Mastery_poisonflask_linger>
+  <TM_Mastery_poisonflask_wide>Geniş Yayılım (+%25 yarıçap, -%25 bekleme)</TM_Mastery_poisonflask_wide>
+  <TM_Mastery_poisonflask_miasma>Miazma Şişesi (Nekrotik patlama)</TM_Mastery_poisonflask_miasma>
+  <TM_Mastery_elixir_potent>Yoğun İksir (+%30 güç)</TM_Mastery_elixir_potent>
+  <TM_Mastery_elixir_brisk>Hızlı Yudum (-%30 bekleme)</TM_Mastery_elixir_brisk>
+  <TM_Mastery_elixir_anima>Anima İksiri (Anima patlaması)</TM_Mastery_elixir_anima>
+  <TM_Mastery_fireflask_wide>Geniş Köpük (+%25 yarıçap)</TM_Mastery_fireflask_wide>
+  <TM_Mastery_fireflask_quick>Hızlı Söndürme (-%30 bekleme)</TM_Mastery_fireflask_quick>
+  <TM_Mastery_fireflask_anima>Serin Sis (Anima patlaması)</TM_Mastery_fireflask_anima>
+  <TM_Mastery_clarity_lucid>Berrak Doz (+%10 mana)</TM_Mastery_clarity_lucid>
+  <TM_Mastery_clarity_brisk>Hızlı Berraklık (-%30 bekleme)</TM_Mastery_clarity_brisk>
+  <TM_Mastery_clarity_ley>Ley Berraklığı (Anima patlaması)</TM_Mastery_clarity_ley>
+  <TM_Mastery_bliss_serene>Sakin Yudum (+%8 dayanıklılık)</TM_Mastery_bliss_serene>
+  <TM_Mastery_bliss_brisk>Hızlı Mutluluk (-%30 bekleme)</TM_Mastery_bliss_brisk>
+  <TM_Mastery_bliss_anima>Anima Mutluluğu (Anima patlaması)</TM_Mastery_bliss_anima>
+  <TM_Mastery_antitoxin_pure>Saf Panzehir (+%40 etki)</TM_Mastery_antitoxin_pure>
+  <TM_Mastery_antitoxin_swift>Hızlı Panzehir (-%30 bekleme)</TM_Mastery_antitoxin_swift>
+  <TM_Mastery_antitoxin_anima>Anima Detoksu (Anima patlaması)</TM_Mastery_antitoxin_anima>
+  <TM_Mastery_goldenhr_triage>Derin Triyaj (darbe başı 7 CP)</TM_Mastery_goldenhr_triage>
+  <TM_Mastery_goldenhr_swift>Hızlı Çanta (-%20 bekleme)</TM_Mastery_goldenhr_swift>
+  <TM_Mastery_goldenhr_anima>Anima Koruması (Anima patlaması)</TM_Mastery_goldenhr_anima>
+  <TM_Mastery_bladefocus_edge>Keskin Duruş (-%20 dayanıklılık)</TM_Mastery_bladefocus_edge>
+  <TM_Mastery_bladefocus_swift>Hızlı Duruş (-%30 bekleme)</TM_Mastery_bladefocus_swift>
+  <TM_Mastery_bladefocus_gale>Fırtına Duruşu (Yabani patlama)</TM_Mastery_bladefocus_gale>
+  <TM_Mastery_bladeart_vigor>Dinç Duruş (-%20 dayanıklılık)</TM_Mastery_bladeart_vigor>
+  <TM_Mastery_bladeart_swift>Hızlı Eğitim (-%30 bekleme)</TM_Mastery_bladeart_swift>
+  <TM_Mastery_bladeart_gale>Fırtına Bedeni (Yabani patlama)</TM_Mastery_bladeart_gale>
+  <TM_Mastery_seismic_rend>Yırtıcı Kesik (+%30 hasar)</TM_Mastery_seismic_rend>
+  <TM_Mastery_seismic_swift>Hızlı Kesik (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_seismic_swift>
+  <TM_Mastery_seismic_gale>Fırtına Kesiği (+%15 hasar, patlama)</TM_Mastery_seismic_gale>
+  <TM_Mastery_phasestk_crit>Ölümcül Faz (+%30 hasar)</TM_Mastery_phasestk_crit>
+  <TM_Mastery_phasestk_swift>Hızlı Faz (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_phasestk_swift>
+  <TM_Mastery_phasestk_void>Hiçlik Fazı (+%12 hasar, patlama)</TM_Mastery_phasestk_void>
+  <TM_Mastery_prov_aura_firm>Sağlam İkmal (-%15 dayanıklılık)</TM_Mastery_prov_aura_firm>
+  <TM_Mastery_prov_aura_swift>Hızlı Geçiş (-%30 bekleme)</TM_Mastery_prov_aura_swift>
+  <TM_Mastery_prov_aura_anima>Anima İkmali (Anima patlaması)</TM_Mastery_prov_aura_anima>
+  <TM_Mastery_task_aura_drive>Amansız Hız (-%15 dayanıklılık)</TM_Mastery_task_aura_drive>
+  <TM_Mastery_task_aura_swift>Hızlı Geçiş (-%30 bekleme)</TM_Mastery_task_aura_swift>
+  <TM_Mastery_task_aura_ley>Ley Hızı (patlama, +%5 dayanıklılık)</TM_Mastery_task_aura_ley>
+  <TM_Mastery_cmd_aura_resolve>Demir İrade (-%15 dayanıklılık)</TM_Mastery_cmd_aura_resolve>
+  <TM_Mastery_cmd_aura_swift>Hızlı Geçiş (-%30 bekleme)</TM_Mastery_cmd_aura_swift>
+  <TM_Mastery_cmd_aura_anima>Anima Sancağı (Anima patlaması)</TM_Mastery_cmd_aura_anima>
+  <TM_Mastery_moveout_surge>Zorlu Yürüyüş (+%25 güç)</TM_Mastery_moveout_surge>
+  <TM_Mastery_moveout_crisp>Çevik İlerleyiş (-%20 day., -%25 bekleme)</TM_Mastery_moveout_crisp>
+  <TM_Mastery_moveout_gale>Fırtına Yürüyüşü (Yabani patlama)</TM_Mastery_moveout_gale>
+  <TM_Mastery_htl_bulwark>Demir Siper (+%25 kalkan)</TM_Mastery_htl_bulwark>
+  <TM_Mastery_htl_crisp>Çevik Savunma (-%20 day., -%25 bekleme)</TM_Mastery_htl_crisp>
+  <TM_Mastery_htl_ley>Ley Siperi (patlama, +%6 day.)</TM_Mastery_htl_ley>
+  <TM_Mastery_workcrew_drive>Uzun Vardiya (+%40 süre)</TM_Mastery_workcrew_drive>
+  <TM_Mastery_workcrew_crisp>Çevik Ekip (-%20 day., -%25 bekleme)</TM_Mastery_workcrew_crisp>
+  <TM_Mastery_workcrew_ley>Ley Ekibi (patlama, +%5 day.)</TM_Mastery_workcrew_ley>
+  <TM_Mastery_rally_aegis>Toplanma Kalkanı (22 kalkan)</TM_Mastery_rally_aegis>
+  <TM_Mastery_rally_crisp>Çevik Toplanma (-%20 day., -%25 bekleme)</TM_Mastery_rally_crisp>
+  <TM_Mastery_rally_ley>Ley Toplanması (patlama, +%6 day.)</TM_Mastery_rally_ley>
+  <TM_Mastery_opevac_shield>Ağır Tahliye (35 kalkan)</TM_Mastery_opevac_shield>
+  <TM_Mastery_opevac_swift>Hızlı Tahliye (-%15 day., -%20 bekleme)</TM_Mastery_opevac_swift>
+  <TM_Mastery_opevac_ley>Ley Tahliyesi (patlama, +%8 day.)</TM_Mastery_opevac_ley>
+  <TM_Mastery_opaid_long>Uzun Yardım (+%40 süre)</TM_Mastery_opaid_long>
+  <TM_Mastery_opaid_swift>Hızlı Yardım (-%15 day., -%20 bekleme)</TM_Mastery_opaid_swift>
+  <TM_Mastery_opaid_anima>Anima Yardımı (Anima patlaması)</TM_Mastery_opaid_anima>
+  <TM_Mastery_shroud_malice>Körüklenen Kin (+8 Nefret)</TM_Mastery_shroud_malice>
+  <TM_Mastery_shroud_swift>Hızlı Örtü (-%25 bekleme)</TM_Mastery_shroud_swift>
+  <TM_Mastery_shroud_miasma>Miazma Örtüsü (Nekrotik patlama)</TM_Mastery_shroud_miasma>
+  <TM_Mastery_spite_venom>Zalim Kin (+%30 hasar)</TM_Mastery_spite_venom>
+  <TM_Mastery_spite_swift>Hızlı Kin (-%20 day., -%25 bekleme)</TM_Mastery_spite_swift>
+  <TM_Mastery_spite_miasma>Miazma Kini (+%15 hasar, patlama)</TM_Mastery_spite_miasma>
+  <TM_Mastery_lifesteal_siphon>Derin Çekim (+6 Nefret)</TM_Mastery_lifesteal_siphon>
+  <TM_Mastery_lifesteal_swift>Hızlı Geçiş (-%25 bekleme)</TM_Mastery_lifesteal_swift>
+  <TM_Mastery_lifesteal_miasma>Miazma Emicisi (Nekrotik patlama)</TM_Mastery_lifesteal_miasma>
+  <TM_Mastery_graveblade_rend>Parçalayan Kılıç (+%30 hasar)</TM_Mastery_graveblade_rend>
+  <TM_Mastery_graveblade_endure>Hafif Kılıç (-%20 day., -%20 bekleme)</TM_Mastery_graveblade_endure>
+  <TM_Mastery_graveblade_miasma>Miazma Kılıcı (+%12 hasar, patlama)</TM_Mastery_graveblade_miasma>
+  <TM_Mastery_disguise_deep>Derin Gizleme (+%35 süre)</TM_Mastery_disguise_deep>
+  <TM_Mastery_disguise_swift>Hızlı Gizleme (-%25 day., -%25 bekleme)</TM_Mastery_disguise_swift>
+  <TM_Mastery_disguise_void>Hiçlik Örtüsü (Hiçlik patlaması)</TM_Mastery_disguise_void>
+  <TM_Mastery_mimic_recall>Tasarruflu Taklit (-%20 day.)</TM_Mastery_mimic_recall>
+  <TM_Mastery_mimic_swift>Hızlı Taklit (-%30 bekleme)</TM_Mastery_mimic_swift>
+  <TM_Mastery_mimic_void>Hiçlik Yankısı (Hiçlik patlaması)</TM_Mastery_mimic_void>
+  <TM_Mastery_transpose_guard>Ayna Değişimi (2x yansıtma)</TM_Mastery_transpose_guard>
+  <TM_Mastery_transpose_swift>Hızlı Değişim (-%25 day., -%30 bekleme)</TM_Mastery_transpose_swift>
+  <TM_Mastery_transpose_void>Hiçlik Değişimi (Hiçlik patlaması)</TM_Mastery_transpose_void>
+  <TM_Mastery_possess_long>Derin Kontrol (+%35 süre)</TM_Mastery_possess_long>
+  <TM_Mastery_possess_swift>Hızlı Kontrol (-%20 day., -%20 bekleme)</TM_Mastery_possess_swift>
+  <TM_Mastery_possess_void>Hiçlik Konağı (Hiçlik patlaması)</TM_Mastery_possess_void>
+  <TM_Mastery_faceecho_sharp>Keskin Yankı (+%30 hasar/iyileştirme)</TM_Mastery_faceecho_sharp>
+  <TM_Mastery_faceecho_swift>Hızlı Yankı (-%25 day., -%25 bekleme)</TM_Mastery_faceecho_swift>
+  <TM_Mastery_faceecho_void>Hiçlik Yankısı (Hiçlik patlaması)</TM_Mastery_faceecho_void>
+  <TM_Mastery_medsup_yield>Ekstra Malzeme (+%35)</TM_Mastery_medsup_yield>
+  <TM_Mastery_medsup_swift>Hızlı Paketleme (-%30 bekleme)</TM_Mastery_medsup_swift>
+  <TM_Mastery_medsup_anima>Anima Kiti (Anima patlaması)</TM_Mastery_medsup_anima>
+  <TM_Mastery_emerg_surge>Sağlam Koşu (-%20 day.)</TM_Mastery_emerg_surge>
+  <TM_Mastery_emerg_swift>Hızlı Koşu (-%30 bekleme)</TM_Mastery_emerg_swift>
+  <TM_Mastery_emerg_anima>Anima Koşusu (Anima patlaması)</TM_Mastery_emerg_anima>
+  <TM_Mastery_medigel_potent>Tasarruflu Jel (-%20 day.)</TM_Mastery_medigel_potent>
+  <TM_Mastery_medigel_swift>Hızlı Jel (-%30 bekleme)</TM_Mastery_medigel_swift>
+  <TM_Mastery_medigel_anima>Anima Jeli (Anima patlaması)</TM_Mastery_medigel_anima>
+  <TM_Mastery_combatdrug_dose>Güçlü Doz (+%35 etki)</TM_Mastery_combatdrug_dose>
+  <TM_Mastery_combatdrug_extra>Kombo Şırınga (+1 etki)</TM_Mastery_combatdrug_extra>
+  <TM_Mastery_combatdrug_anima>Anima Uyarısı (Anima patlaması)</TM_Mastery_combatdrug_anima>
+  <TM_Mastery_sprint_surge>Patlayıcı Depar (+%30)</TM_Mastery_sprint_surge>
+  <TM_Mastery_sprint_swift>Hızlı Depar (-%30 bekleme)</TM_Mastery_sprint_swift>
+  <TM_Mastery_sprint_gale>Fırtına Deparı (Yabani patlama)</TM_Mastery_sprint_gale>
+  <TM_Mastery_fortitude_iron>Demir Nefes (+%5 day.)</TM_Mastery_fortitude_iron>
+  <TM_Mastery_fortitude_swift>Hızlı Koruma (-%25 bekleme)</TM_Mastery_fortitude_swift>
+  <TM_Mastery_fortitude_ley>Ley Koruması (patlama, +%6 day.)</TM_Mastery_fortitude_ley>
+  <TM_Mastery_grapple_slam>Ezici Kanca (+%50 sersemletme)</TM_Mastery_grapple_slam>
+  <TM_Mastery_grapple_swift>Hızlı Kanca (-%25 day., -%30 bekleme)</TM_Mastery_grapple_swift>
+  <TM_Mastery_grapple_void>Hiçlik Kancası (Hiçlik patlaması)</TM_Mastery_grapple_void>
+  <TM_Mastery_cleave_brutal>Vahşi Yarma (+%30 hasar)</TM_Mastery_cleave_brutal>
+  <TM_Mastery_cleave_swift>Hızlı Yarma (-%25 day., -%25 bekleme)</TM_Mastery_cleave_swift>
+  <TM_Mastery_cleave_gale>Fırtına Yarması (+%12 hasar, patlama)</TM_Mastery_cleave_gale>
+  <TM_Mastery_gladman_drive>Cesur Manevra (+%40)</TM_Mastery_gladman_drive>
+  <TM_Mastery_gladman_swift>Hızlı Manevra (-%25 day., -%30 bekleme)</TM_Mastery_gladman_swift>
+  <TM_Mastery_gladman_gale>Fırtına Adımı (Yabani patlama)</TM_Mastery_gladman_gale>
+  <TM_Mastery_gladsweep_heavy>Ağır Süpürme (+%30 hasar)</TM_Mastery_gladsweep_heavy>
+  <TM_Mastery_gladsweep_swift>Hızlı Süpürme (-%25 day., -%25 bekleme)</TM_Mastery_gladsweep_swift>
+  <TM_Mastery_gladsweep_gale>Fırtına Süpürme (+%15 hasar, patlama)</TM_Mastery_gladsweep_gale>
+  <TM_Mastery_chi_focus>İç Odak (+8 Chi)</TM_Mastery_chi_focus>
+  <TM_Mastery_chi_swift>Hızlı Merkez (-%25 bekleme)</TM_Mastery_chi_swift>
+  <TM_Mastery_chi_anima>Anima Chi (Anima patlaması)</TM_Mastery_chi_anima>
+  <TM_Mastery_chiburst_burn>Aşırı Yük (+%30 yakım)</TM_Mastery_chiburst_burn>
+  <TM_Mastery_chiburst_wide>Geniş Patlama (+%25 yarıçap, -%20 bekleme)</TM_Mastery_chiburst_wide>
+  <TM_Mastery_chiburst_void>Hiçlik Patlaması (Hiçlik patlaması)</TM_Mastery_chiburst_void>
+  <TM_Mastery_mob_temper>Pişmiş Beden (+6 Chi)</TM_Mastery_mob_temper>
+  <TM_Mastery_mob_swift>Hızlı Beden (-%30 bekleme)</TM_Mastery_mob_swift>
+  <TM_Mastery_mob_anima>Anima Kabı (Anima patlaması)</TM_Mastery_mob_anima>
+  <TM_Mastery_tiger_feral>Vahşi Kaplan (+%30 hasar)</TM_Mastery_tiger_feral>
+  <TM_Mastery_tiger_flurry>Hızlı Kaplan (-%25 bekleme)</TM_Mastery_tiger_flurry>
+  <TM_Mastery_tiger_gale>Fırtına Kaplanı (+%12 hasar, patlama)</TM_Mastery_tiger_gale>
+  <TM_Mastery_thunderstk_arc>Yüksek Voltaj (+%30 hasar)</TM_Mastery_thunderstk_arc>
+  <TM_Mastery_thunderstk_swift>Hızlı Gök Gürültüsü (-%25 bekleme)</TM_Mastery_thunderstk_swift>
+  <TM_Mastery_thunderstk_wild>Yabani Yıldırım (+%15 hasar, patlama)</TM_Mastery_thunderstk_wild>
+  <TM_Mastery_palmseal_strike>Demir Mühür (+%30 hasar)</TM_Mastery_palmseal_strike>
+  <TM_Mastery_palmseal_swift>Hızlı Mühür (-%25 bekleme)</TM_Mastery_palmseal_swift>
+  <TM_Mastery_palmseal_void>Hiçlik Mührü (Hiçlik patlaması)</TM_Mastery_palmseal_void>
+  <TM_Mastery_meridian_surge>Sessiz Şok (+%35 hasar)</TM_Mastery_meridian_surge>
+  <TM_Mastery_meridian_swift>Hızlı Meridyen (-%20 bekleme)</TM_Mastery_meridian_swift>
+  <TM_Mastery_meridian_void>Hiçlik Meridyeni (Hiçlik patlaması)</TM_Mastery_meridian_void>
+  <TM_Mastery_psiaug_focus>Psi Dalgası (+8 psi)</TM_Mastery_psiaug_focus>
+  <TM_Mastery_psiaug_swift>Hızlı Odak (-%25 bekleme)</TM_Mastery_psiaug_swift>
+  <TM_Mastery_psiaug_void>Hiçlik Zihni (Hiçlik patlaması)</TM_Mastery_psiaug_void>
+  <TM_Mastery_psibar_solid>Yoğun Bariyer (-%20 day.)</TM_Mastery_psibar_solid>
+  <TM_Mastery_psibar_swift>Hızlı Bariyer (-%30 bekleme)</TM_Mastery_psibar_swift>
+  <TM_Mastery_psibar_void>Hiçlik Bariyeri (Hiçlik patlaması)</TM_Mastery_psibar_void>
+  <TM_Mastery_psibarp_solid>Yoğun Kubbe (-%20 day.)</TM_Mastery_psibarp_solid>
+  <TM_Mastery_psibarp_swift>Hızlı Kubbe (-%30 bekleme)</TM_Mastery_psibarp_swift>
+  <TM_Mastery_psibarp_void>Hiçlik Kubbesi (Hiçlik patlaması)</TM_Mastery_psibarp_void>
+  <TM_Mastery_psidash_impact>Şok Atılışı (+%30 hasar)</TM_Mastery_psidash_impact>
+  <TM_Mastery_psidash_swift>Hızlı Atılış (-%25 day., -%30 bekleme)</TM_Mastery_psidash_swift>
+  <TM_Mastery_psidash_void>Hiçlik Atılışı (+%12 hasar, patlama)</TM_Mastery_psidash_void>
+  <TM_Mastery_psistorm_surge>Şiddetli Fırtına (+%30 hasar)</TM_Mastery_psistorm_surge>
+  <TM_Mastery_psistorm_swift>Hızlı Fırtına (-%20 day., -%20 bekleme)</TM_Mastery_psistorm_swift>
+  <TM_Mastery_psistorm_void>Hiçlik Fırtınası (+%15 hasar, patlama)</TM_Mastery_psistorm_void>
+  <TM_Mastery_crucible_crush>Ezici Pota (+%30 hasar)</TM_Mastery_crucible_crush>
+  <TM_Mastery_crucible_ward>Siper Pota (80 kalkan, -%20 bekleme)</TM_Mastery_crucible_ward>
+  <TM_Mastery_crucible_void>Hiçlik Potası (Hiçlik patlaması)</TM_Mastery_crucible_void>
+  <TM_Mastery_rangertr_keen>Keskin İçgüdü (+%4 day.)</TM_Mastery_rangertr_keen>
+  <TM_Mastery_rangertr_swift>Hızlı Talim (-%30 bekleme)</TM_Mastery_rangertr_swift>
+  <TM_Mastery_rangertr_gale>Fırtına İzci (Yabani patlama)</TM_Mastery_rangertr_gale>
+  <TM_Mastery_bowtr_draw>Dengeli Çekiş (+%4 day.)</TM_Mastery_bowtr_draw>
+  <TM_Mastery_bowtr_swift>Hızlı Pratik (-%30 bekleme)</TM_Mastery_bowtr_swift>
+  <TM_Mastery_bowtr_gale>Fırtına Kirişi (Yabani patlama)</TM_Mastery_bowtr_gale>
+  <TM_Mastery_ptrap_potent>Tasarruflu Tuzak (-%20 day.)</TM_Mastery_ptrap_potent>
+  <TM_Mastery_ptrap_swift>Hızlı Tuzak (-%40 bekleme)</TM_Mastery_ptrap_swift>
+  <TM_Mastery_ptrap_miasma>Miazma Tuzağı (Nekrotik patlama)</TM_Mastery_ptrap_miasma>
+  <TM_Mastery_afriend_bond>Kolay Bağ (-%20 day.)</TM_Mastery_afriend_bond>
+  <TM_Mastery_afriend_swift>Hızlı Bağ (-%30 bekleme)</TM_Mastery_afriend_swift>
+  <TM_Mastery_afriend_anima>Anima Bağı (Anima patlaması)</TM_Mastery_afriend_anima>
+  <TM_Mastery_rbreak_heavy>Ağır Av (+%25 hasar)</TM_Mastery_rbreak_heavy>
+  <TM_Mastery_rbreak_swift>Hızlı Av (-%20 bekleme)</TM_Mastery_rbreak_swift>
+  <TM_Mastery_rbreak_gale>Fırtına Avı (Yabani patlama)</TM_Mastery_rbreak_gale>
+  <TM_Mastery_safetrail_long>Uzun İz (+%35 süre)</TM_Mastery_safetrail_long>
+  <TM_Mastery_safetrail_swift>Hızlı İz (-%25 day., -%30 bekleme)</TM_Mastery_safetrail_swift>
+  <TM_Mastery_safetrail_gale>Fırtına İzi (Yabani patlama)</TM_Mastery_safetrail_gale>
+  <TM_Mastery_sniperfocus_aim>Sakin Nefes (+%4 day.)</TM_Mastery_sniperfocus_aim>
+  <TM_Mastery_sniperfocus_swift>Hızlı Talim (-%30 bekleme)</TM_Mastery_sniperfocus_swift>
+  <TM_Mastery_sniperfocus_ley>Ley Görüşü (patlama, +%5 day.)</TM_Mastery_sniperfocus_ley>
+  <TM_Mastery_disshot_shock>Güçlü Şok (+%40 hasar)</TM_Mastery_disshot_shock>
+  <TM_Mastery_disshot_swift>Hızlı Atış (-%25 day., -%25 bekleme)</TM_Mastery_disshot_swift>
+  <TM_Mastery_disshot_void>Hiçlik Atışı (Hiçlik patlaması)</TM_Mastery_disshot_void>
+  <TM_Mastery_antiarmor_pierce>Delici Nanit (+%30 hasar)</TM_Mastery_antiarmor_pierce>
+  <TM_Mastery_antiarmor_swift>Hızlı Dolum (-%20 day., -%25 bekleme)</TM_Mastery_antiarmor_swift>
+  <TM_Mastery_antiarmor_ley>Ley Mermisi (+%15 hasar, patlama)</TM_Mastery_antiarmor_ley>
+  <TM_Mastery_sslc_endure>Uzun Pelerin (+%35 süre)</TM_Mastery_sslc_endure>
+  <TM_Mastery_sslc_swift>Hızlı Pelerin (-%25 day., -%25 bekleme)</TM_Mastery_sslc_swift>
+  <TM_Mastery_sslc_void>Hiçlik Pelerini (Hiçlik patlaması)</TM_Mastery_sslc_void>
+  <TM_Mastery_frac_deep>Derin Çatlak (+1 kademe)</TM_Mastery_frac_deep>
+  <TM_Mastery_frac_swift>Hızlı Çatlak (-%25 day., -%25 bekleme)</TM_Mastery_frac_swift>
+  <TM_Mastery_frac_ley>Ley Çatlağı (Anima patlaması)</TM_Mastery_frac_ley>
+  <TM_Mastery_aimed_heavy>Ağır Nişan (+%25 hasar)</TM_Mastery_aimed_heavy>
+  <TM_Mastery_aimed_swift>Hızlı Nişan (-%25 day., -%25 bekleme)</TM_Mastery_aimed_swift>
+  <TM_Mastery_aimed_ley>Ley Nişanı (+%12 hasar, patlama)</TM_Mastery_aimed_ley>
+  <TM_Mastery_open_lethal>Ölümcül Açıklık (+%25 hasar)</TM_Mastery_open_lethal>
+  <TM_Mastery_open_swift>Hızlı Açıklık (-%20 bekleme)</TM_Mastery_open_swift>
+  <TM_Mastery_open_ley>Ley Açıklığı (Anima patlaması)</TM_Mastery_open_ley>
+  <TM_Mastery_pistolsp_snap>Çevik Refleks (+%4 day.)</TM_Mastery_pistolsp_snap>
+  <TM_Mastery_pistolsp_swift>Hızlı Uzmanlık (-%30 bekleme)</TM_Mastery_pistolsp_swift>
+  <TM_Mastery_pistolsp_ley>Ley Tabanca (patlama, +%5 day.)</TM_Mastery_pistolsp_ley>
+  <TM_Mastery_pwhip_bruise>Ağır Dipçik (+%35 hasar)</TM_Mastery_pwhip_bruise>
+  <TM_Mastery_pwhip_swift>Hızlı Vuruş (-%25 day., -%25 bekleme)</TM_Mastery_pwhip_swift>
+  <TM_Mastery_pwhip_void>Hiçlik Vuruşu (Hiçlik patlaması)</TM_Mastery_pwhip_void>
+  <TM_Mastery_riflesp_steady>Sağlam Kavrayış (+%4 day.)</TM_Mastery_riflesp_steady>
+  <TM_Mastery_riflesp_swift>Hızlı Uzmanlık (-%30 bekleme)</TM_Mastery_riflesp_swift>
+  <TM_Mastery_riflesp_ley>Ley Tüfeği (patlama, +%5 day.)</TM_Mastery_riflesp_ley>
+  <TM_Mastery_mk203_blast>Ağır Bomba (+%30 hasar)</TM_Mastery_mk203_blast>
+  <TM_Mastery_mk203_swift>Hızlı Atış (-%20 day., -%25 bekleme)</TM_Mastery_mk203_swift>
+  <TM_Mastery_mk203_wild>Yabani Bomba (+%12 hasar, patlama)</TM_Mastery_mk203_wild>
+  <TM_Mastery_shotgunsp_choke>Dar Şok (+%4 day.)</TM_Mastery_shotgunsp_choke>
+  <TM_Mastery_shotgunsp_swift>Hızlı Uzmanlık (-%30 bekleme)</TM_Mastery_shotgunsp_swift>
+  <TM_Mastery_shotgunsp_ley>Ley Pompalı (patlama, +%5 day.)</TM_Mastery_shotgunsp_ley>
+  <TM_Mastery_buckshot_dense>Yoğun Saçma (+2 saçma)</TM_Mastery_buckshot_dense>
+  <TM_Mastery_buckshot_swift>Hızlı Saçma (-%25 day., -%25 bekleme)</TM_Mastery_buckshot_swift>
+  <TM_Mastery_buckshot_wild>Yabani Saçma (Yabani patlama)</TM_Mastery_buckshot_wild>
+  <TM_Mastery_breach_heavy>Şekilli Patlayıcı (+%35 hasar)</TM_Mastery_breach_heavy>
+  <TM_Mastery_breach_swift>Hızlı Patlayıcı (-%20 day., -%25 bekleme)</TM_Mastery_breach_swift>
+  <TM_Mastery_breach_wild>Yabani Patlayıcı (Yabani patlama)</TM_Mastery_breach_wild>
+  <TM_Mastery_cqc_brutal>Sert Tempo (+%5 day.)</TM_Mastery_cqc_brutal>
+  <TM_Mastery_cqc_swift>Hızlı Yakın Dövüş (-%30 bekleme)</TM_Mastery_cqc_swift>
+  <TM_Mastery_cqc_void>Hiçlik Dövüşü (Hiçlik patlaması)</TM_Mastery_cqc_void>
+  <TM_Mastery_firstaid_deep>Derin Müdahale (+2 yara)</TM_Mastery_firstaid_deep>
+  <TM_Mastery_firstaid_swift>Hızlı Müdahale (-%25 day., -%30 bekleme)</TM_Mastery_firstaid_swift>
+  <TM_Mastery_firstaid_anima>Anima Yardımı (Anima patlaması)</TM_Mastery_firstaid_anima>
+  <TM_Mastery_mortar_salvo>Salvo Talimi (+%8 day.)</TM_Mastery_mortar_salvo>
+  <TM_Mastery_mortar_swift>Hızlı Havan (-%20 bekleme)</TM_Mastery_mortar_swift>
+  <TM_Mastery_mortar_wild>Yabani Havan (Yabani patlama)</TM_Mastery_mortar_wild>
+  <TM_Mastery_fdress_sterile>Steril Pansuman (+%35, sınır %70)</TM_Mastery_fdress_sterile>
+  <TM_Mastery_fdress_swift>Hızlı Pansuman (-%25 day., -%30 bekleme)</TM_Mastery_fdress_swift>
+  <TM_Mastery_fdress_anima>Anima Pansumanı (Anima patlaması)</TM_Mastery_fdress_anima>
+  <TM_Mastery_wcraft_savvy>Uyanık Gezgin (-%20 mana)</TM_Mastery_wcraft_savvy>
+  <TM_Mastery_wcraft_swift>Hızlı Beceri (-%30 bekleme)</TM_Mastery_wcraft_swift>
+  <TM_Mastery_wcraft_ley>Ley Gezgini (patlama, +%25 mana)</TM_Mastery_wcraft_ley>
+  <TM_Mastery_cantrip_potent>Tasarruflu Numaralar (-%20 mana)</TM_Mastery_cantrip_potent>
+  <TM_Mastery_cantrip_swift>Hızlı Numaralar (-%30 bekleme)</TM_Mastery_cantrip_swift>
+  <TM_Mastery_cantrip_ley>Ley Numaraları (patlama, +%25 mana)</TM_Mastery_cantrip_ley>
+  <TM_Mastery_wfcraft_grit>Yol Azmi (-%20 day.)</TM_Mastery_wfcraft_grit>
+  <TM_Mastery_wfcraft_swift>Hızlı Azim (-%30 bekleme)</TM_Mastery_wfcraft_swift>
+  <TM_Mastery_wfcraft_gale>Fırtına Yolcusu (Yabani patlama)</TM_Mastery_wfcraft_gale>
+  <TM_Mastery_ftrain_drill>Sade Talim (-%20 day.)</TM_Mastery_ftrain_drill>
+  <TM_Mastery_ftrain_swift>Hızlı Talim (-%30 bekleme)</TM_Mastery_ftrain_swift>
+  <TM_Mastery_ftrain_gale>Fırtına Talimi (Yabani patlama)</TM_Mastery_ftrain_gale>
+  <TM_Mastery_convict_surge>Ezici İnanç (+%25 şans)</TM_Mastery_convict_surge>
+  <TM_Mastery_convict_swift>Hızlı İnanç (-%20 mana, -%30 bekleme)</TM_Mastery_convict_swift>
+  <TM_Mastery_convict_anima>Anima İnancı (Anima patlaması)</TM_Mastery_convict_anima>
+  <TM_Mastery_wfury_deep>Uzun Kış (+%35 süre)</TM_Mastery_wfury_deep>
+  <TM_Mastery_wfury_swift>Hızlı Öfke (-%25 bekleme)</TM_Mastery_wfury_swift>
+  <TM_Mastery_wfury_ley>Ley Kışı (Yabani patlama)</TM_Mastery_wfury_ley>
+  <TM_Mastery_bpass_keen>Keskin Geçiş (%115 silah hasarı)</TM_Mastery_bpass_keen>
+  <TM_Mastery_bpass_swift>Hızlı Geçiş (-%20 day., -%25 bekleme)</TM_Mastery_bpass_swift>
+  <TM_Mastery_bpass_gale>Fırtına Geçişi (Yabani patlama)</TM_Mastery_bpass_gale>
+  <TM_Mastery_b7s_keen>Keskin Yedi Adım (%70 hasar)</TM_Mastery_b7s_keen>
+  <TM_Mastery_b7s_swift>Hızlı Yedi Adım (-%15 day., -%20 bekl.)</TM_Mastery_b7s_swift>
+  <TM_Mastery_b7s_gale>Fırtına Yedi Adım (Yabani patlama)</TM_Mastery_b7s_gale>
+  <TM_Mastery_expl_nova>Kızıl Nova (+%25 hasar, +2 yarıçap)</TM_Mastery_expl_nova>
+  <TM_Mastery_expl_swift>Hızlı Ezgi (-%25 süre, -%20 bekleme)</TM_Mastery_expl_swift>
+  <TM_Mastery_expl_wild>Yabani Patlama (Yabani patlama)</TM_Mastery_expl_wild>
+  <TM_Mastery_taunt_loud>Gür Kükreme (+5 yarıçap, +3 hedef)</TM_Mastery_taunt_loud>
+  <TM_Mastery_taunt_swift>Hızlı Kışkırtma (-%25 day., -%30 bekl.)</TM_Mastery_taunt_swift>
+  <TM_Mastery_taunt_void>Hiçlik Kışkırtması (Hiçlik patlaması)</TM_Mastery_taunt_void>
+  <TM_Mastery_shieldo_bastion>Burç Kalkanı (+%30 kalkan gücü)</TM_Mastery_shieldo_bastion>
+  <TM_Mastery_shieldo_swift>Hızlı Kalkan (-%25 mana, -%25 bekleme)</TM_Mastery_shieldo_swift>
+  <TM_Mastery_shieldo_anima>Anima Kalkanı (Anima patlaması)</TM_Mastery_shieldo_anima>
+  <TM_Mastery_grepair_frugal>Düzenli Onarım (+%5 dayanıklılık)</TM_Mastery_grepair_frugal>
+  <TM_Mastery_grepair_swift>Hızlı Geçiş (-%40 bekleme)</TM_Mastery_grepair_swift>
+  <TM_Mastery_grepair_anima>Anima Onarımı (Anima patlaması)</TM_Mastery_grepair_anima>
+  <TM_Mastery_inheal_frugal>Sakin Nabız (+%5 dayanıklılık)</TM_Mastery_inheal_frugal>
+  <TM_Mastery_inheal_swift>Hızlı Geçiş (-%40 bekleme)</TM_Mastery_inheal_swift>
+  <TM_Mastery_inheal_anima>Anima Nabzı (Anima patlaması)</TM_Mastery_inheal_anima>
+  <TM_Mastery_hblow_frugal>Dengeli Kavrayış (+%6 dayanıklılık)</TM_Mastery_hblow_frugal>
+  <TM_Mastery_hblow_swift>Hızlı Geçiş (-%40 bekleme)</TM_Mastery_hblow_swift>
+  <TM_Mastery_hblow_gale>Fırtına Darbesi (Yabani patlama)</TM_Mastery_hblow_gale>
+  <TM_Mastery_sback_frugal>Sağlam Adım (+%5 dayanıklılık)</TM_Mastery_sback_frugal>
+  <TM_Mastery_sback_swift>Hızlı Geçiş (-%40 bekleme)</TM_Mastery_sback_swift>
+  <TM_Mastery_sback_ley>Ley Yükü (Anima; leyde +%6)</TM_Mastery_sback_ley>
+  <TM_Mastery_tskin_frugal>Sert Deri (+%6 dayanıklılık)</TM_Mastery_tskin_frugal>
+  <TM_Mastery_tskin_swift>Hızlı Geçiş (-%40 bekleme)</TM_Mastery_tskin_swift>
+  <TM_Mastery_tskin_void>Hiçlik Derisi (Hiçlik patlaması)</TM_Mastery_tskin_void>
+  <TM_Mastery_ffocus_frugal>Berrak İrade (+%5 dayanıklılık)</TM_Mastery_ffocus_frugal>
+  <TM_Mastery_ffocus_swift>Hızlı Geçiş (-%40 bekleme)</TM_Mastery_ffocus_swift>
+  <TM_Mastery_ffocus_void>Hiçlik Odağı (Hiçlik patlaması)</TM_Mastery_ffocus_void>
+  <TM_Mastery_bfury_frugal>Kontrollü Alev (+%8 dayanıklılık)</TM_Mastery_bfury_frugal>
+  <TM_Mastery_bfury_swift>Hızlı Geçiş (-%40 bekleme)</TM_Mastery_bfury_swift>
+  <TM_Mastery_bfury_wild>Yabani Öfke (Yabani patlama)</TM_Mastery_bfury_wild>
+  <TM_Mastery_mbrand_frugal>Tasarruflu Mühür (+%4 mana)</TM_Mastery_mbrand_frugal>
+  <TM_Mastery_mbrand_swift>Hızlı Mühür (-%20 mana, -%40 bekleme)</TM_Mastery_mbrand_swift>
+  <TM_Mastery_mbrand_ley>Ley Mührü (Anima patlaması)</TM_Mastery_mbrand_ley>
+  <TM_Mastery_abrand_frugal>Tasarruflu Mühür (+%4 mana)</TM_Mastery_abrand_frugal>
+  <TM_Mastery_abrand_swift>Hızlı Mühür (-%20 mana, -%40 bekleme)</TM_Mastery_abrand_swift>
+  <TM_Mastery_abrand_ley>Ley Gizem Mührü (Anima patlaması)</TM_Mastery_abrand_ley>
+  <TM_Mastery_heater_def>Nöbetçi Alev (her zaman savunma)</TM_Mastery_heater_def>
+  <TM_Mastery_heater_swift>Hızlı Ocak (-%20 mana, -%30 bekleme)</TM_Mastery_heater_swift>
+  <TM_Mastery_heater_wild>Yabani Ocak (Yabani patlama)</TM_Mastery_heater_wild>
+  <TM_Mastery_disheat_refund>Isı İadesi (+%4 mana)</TM_Mastery_disheat_refund>
+  <TM_Mastery_disheat_swift>Hızlı Kaldırma (-%50 bekleme)</TM_Mastery_disheat_swift>
+  <TM_Mastery_disheat_wild>Yabani Salım (Yabani patlama)</TM_Mastery_disheat_wild>
+  <TM_Mastery_cooler_def>Nöbetçi Ayaz (her zaman savunma)</TM_Mastery_cooler_def>
+  <TM_Mastery_cooler_swift>Hızlı Soğutma (-%20 mana, -%30 bekleme)</TM_Mastery_cooler_swift>
+  <TM_Mastery_cooler_anima>Anima Ayazı (Anima patlaması)</TM_Mastery_cooler_anima>
+  <TM_Mastery_discool_refund>Soğuk İadesi (+%4 mana)</TM_Mastery_discool_refund>
+  <TM_Mastery_discool_swift>Hızlı Kaldırma (-%50 bekleme)</TM_Mastery_discool_swift>
+  <TM_Mastery_discool_anima>Anima Salımı (Anima patlaması)</TM_Mastery_discool_anima>
+  <TM_Mastery_abreeze_strong>Güçlü Esinti (+%30 güç)</TM_Mastery_abreeze_strong>
+  <TM_Mastery_abreeze_swift>Hızlı Esinti (-%20 mana, -%30 bekleme)</TM_Mastery_abreeze_swift>
+  <TM_Mastery_abreeze_ley>Ley Akımı (Anima patlaması)</TM_Mastery_abreeze_ley>
+  <TM_Mastery_disbreeze_refund>Esinti İadesi (+%4 mana)</TM_Mastery_disbreeze_refund>
+  <TM_Mastery_disbreeze_swift>Hızlı Kaldırma (-%50 bekleme)</TM_Mastery_disbreeze_swift>
+  <TM_Mastery_disbreeze_ley>Anima Salımı (Anima patlaması)</TM_Mastery_disbreeze_ley>
+  <TM_Mastery_pnode_surge>Aşırı Yüklü Düğüm (+%30 güç)</TM_Mastery_pnode_surge>
+  <TM_Mastery_pnode_swift>Hızlı Düğüm (-%20 mana, -%30 bekleme)</TM_Mastery_pnode_swift>
+  <TM_Mastery_pnode_wild>Yabani Düğüm (Yabani patlama)</TM_Mastery_pnode_wild>
+  <TM_Mastery_disnode_refund>Yük İadesi (+%4 mana)</TM_Mastery_disnode_refund>
+  <TM_Mastery_disnode_swift>Hızlı Kaldırma (-%50 bekleme)</TM_Mastery_disnode_swift>
+  <TM_Mastery_disnode_wild>Yabani Boşalım (Yabani patlama)</TM_Mastery_disnode_wild>
+  <TM_Mastery_sunlight_wide>Tasarruflu Fener (+%6 mana)</TM_Mastery_sunlight_wide>
+  <TM_Mastery_sunlight_swift>Hızlı Fener (-%20 mana, -%30 bekleme)</TM_Mastery_sunlight_swift>
+  <TM_Mastery_sunlight_anima>Anima Şafağı (Anima patlaması)</TM_Mastery_sunlight_anima>
+  <TM_Mastery_dissun_refund>Işık İadesi (+%4 mana)</TM_Mastery_dissun_refund>
+  <TM_Mastery_dissun_swift>Hızlı Kaldırma (-%50 bekleme)</TM_Mastery_dissun_swift>
+  <TM_Mastery_dissun_anima>Anima Salımı (Anima patlaması)</TM_Mastery_dissun_anima>
+  <TM_Mastery_dryg_wide>Geniş Kurutma (+1.5 yarıçap)</TM_Mastery_dryg_wide>
+  <TM_Mastery_dryg_swift>Hızlı Kurutma (-%25 mana, -%35 bekl.)</TM_Mastery_dryg_swift>
+  <TM_Mastery_dryg_wild>Yabani Isı (Yabani patlama)</TM_Mastery_dryg_wild>
+  <TM_Mastery_wetg_wide>Geniş Nemlendirme (+1.5 yarıçap)</TM_Mastery_wetg_wide>
+  <TM_Mastery_wetg_swift>Hızlı Nemlendirme (-%25 mana, -%35 bekl.)</TM_Mastery_wetg_swift>
+  <TM_Mastery_wetg_anima>Anima Pınarı (Anima patlaması)</TM_Mastery_wetg_anima>
+  <TM_Mastery_chbat_surge>Gizemli Şarj (+%35 enerji)</TM_Mastery_chbat_surge>
+  <TM_Mastery_chbat_swift>Hızlı Şarj (-%25 mana, -%30 bekleme)</TM_Mastery_chbat_swift>
+  <TM_Mastery_chbat_wild>Yabani Kıvılcım (Yabani patlama)</TM_Mastery_chbat_wild>
+  <TM_Mastery_smoke_wide>Yoğun Duman (+2 yarıçap)</TM_Mastery_smoke_wide>
+  <TM_Mastery_smoke_swift>Hızlı Duman (-%25 mana, -%30 bekleme)</TM_Mastery_smoke_swift>
+  <TM_Mastery_smoke_void>Hiçlik Sisi (Hiçlik patlaması)</TM_Mastery_smoke_void>
+  <TM_Mastery_ext_wide>Geniş Sağanak (+2 yarıçap)</TM_Mastery_ext_wide>
+  <TM_Mastery_ext_swift>Hızlı Söndürme (-%25 mana, -%30 bekl.)</TM_Mastery_ext_swift>
+  <TM_Mastery_ext_anima>Anima Serpintisi (Anima patlaması)</TM_Mastery_ext_anima>
+  <TM_Mastery_emp_surge>Güçlü EMP (+%30 hasar, +1.5 yarıçap)</TM_Mastery_emp_surge>
+  <TM_Mastery_emp_swift>Hızlı EMP (-%25 mana, -%25 bekleme)</TM_Mastery_emp_swift>
+  <TM_Mastery_emp_wild>Yabani Nabız (Yabani patlama)</TM_Mastery_emp_wild>
+  <TM_Mastery_xmana_generous>Cömert Aktarım (+%30 mana)</TM_Mastery_xmana_generous>
+  <TM_Mastery_xmana_swift>Hızlı Aktarım (-%20 mana, -%30 bekl.)</TM_Mastery_xmana_swift>
+  <TM_Mastery_xmana_ley>Ley Aktarımı (Anima patlaması)</TM_Mastery_xmana_ley>
+  <TM_Mastery_smana_deep>Derin Çekim (+%30 mana çekimi)</TM_Mastery_smana_deep>
+  <TM_Mastery_smana_swift>Hızlı Çekim (-%25 mana, -%30 bekleme)</TM_Mastery_smana_swift>
+  <TM_Mastery_smana_void>Hiçlik Çekimi (Hiçlik patlaması)</TM_Mastery_smana_void>
+  <TM_Mastery_mshield_frugal>Tasarruflu Kalkan (+%5 mana)</TM_Mastery_mshield_frugal>
+  <TM_Mastery_mshield_swift>Hızlı Geçiş (-%40 bekleme)</TM_Mastery_mshield_swift>
+  <TM_Mastery_mshield_anima>Anima Kalkanı (Anima patlaması)</TM_Mastery_mshield_anima>
+  <TM_Mastery_abarrier_fort>Güçlü Duvar (+%35 dayanıklılık)</TM_Mastery_abarrier_fort>
+  <TM_Mastery_abarrier_swift>Hızlı Bariyer (-%25 bekleme)</TM_Mastery_abarrier_swift>
+  <TM_Mastery_abarrier_ley>Ley Bariyeri (Anima patlaması)</TM_Mastery_abarrier_ley>
+  <TM_Mastery_flight_frugal>Hafif Kanat (+%4 mana)</TM_Mastery_flight_frugal>
+  <TM_Mastery_flight_swift>Hızlı Uçuş (-%20 mana, -%25 bekleme)</TM_Mastery_flight_swift>
+  <TM_Mastery_flight_wild>Fırtına Uçuşu (Yabani patlama)</TM_Mastery_flight_wild>
+  <TM_Mastery_flands_wide>Geniş Bereket (yarıçap 6→8)</TM_Mastery_flands_wide>
+  <TM_Mastery_flands_swift>Hızlı Bereket (-%25 mana, -%30 bekl.)</TM_Mastery_flands_swift>
+  <TM_Mastery_flands_anima>Anima Hasadı (Anima patlaması)</TM_Mastery_flands_anima>
+  <TM_Mastery_disflands_refund>Toprak İadesi (+%4 mana)</TM_Mastery_disflands_refund>
+  <TM_Mastery_disflands_swift>Hızlı Kaldırma (-%50 bekleme)</TM_Mastery_disflands_swift>
+  <TM_Mastery_disflands_anima>Anima Salımı (Anima patlaması)</TM_Mastery_disflands_anima>
+  <TM_Mastery_smend_fast>Hızlı Dikiş (hızlı onarım, +3)</TM_Mastery_smend_fast>
+  <TM_Mastery_smend_swift>Hızlı Tamir (-%20 mana, -%25 bekleme)</TM_Mastery_smend_swift>
+  <TM_Mastery_smend_ley>Ley Tamiri (Anima patlaması)</TM_Mastery_smend_ley>
+  <TM_Mastery_caut_clean>Temiz Dağlama (-%50 iz şansı)</TM_Mastery_caut_clean>
+  <TM_Mastery_caut_swift>Hızlı Dağlama (-%25 mana, -%30 bekl.)</TM_Mastery_caut_swift>
+  <TM_Mastery_caut_wild>Yabani Dağlama (Yabani patlama)</TM_Mastery_caut_wild>
+  <TM_Mastery_teachm_fast>Odaklı Ders (-%30 süre)</TM_Mastery_teachm_fast>
+  <TM_Mastery_teachm_swift>Hızlı Ders (-%20 mana, -%25 bekleme)</TM_Mastery_teachm_swift>
+  <TM_Mastery_teachm_anima>Anima Sezgisi (Anima patlaması)</TM_Mastery_teachm_anima>
+  <TM_Mastery_teachf_fast>Odaklı Eğitim (-%30 süre)</TM_Mastery_teachf_fast>
+  <TM_Mastery_teachf_swift>Hızlı Eğitim (-%20 day., -%25 bekl.)</TM_Mastery_teachf_swift>
+  <TM_Mastery_teachf_gale>Fırtına Eğitimi (Yabani patlama)</TM_Mastery_teachf_gale>
+  <TM_Mastery_blur_frugal>Hafif Serap (+%4 mana)</TM_Mastery_blur_frugal>
+  <TM_Mastery_blur_swift>Hızlı Geçiş (-%40 bekleme)</TM_Mastery_blur_swift>
+  <TM_Mastery_blur_void>Hiçlik Serabı (Hiçlik patlaması)</TM_Mastery_blur_void>
+  <TM_Mastery_bmind_deep>Derin Boşluk (düşmana 45 sersem.)</TM_Mastery_bmind_deep>
+  <TM_Mastery_bmind_swift>Hızlı Silme (-%20 mana, -%25 bekleme)</TM_Mastery_bmind_swift>
+  <TM_Mastery_bmind_void>Hiçlik Silmesi (Hiçlik patlaması)</TM_Mastery_bmind_void>
+  <TM_Mastery_ddevil_frugal>Hafif Hortum (+%6 mana)</TM_Mastery_ddevil_frugal>
+  <TM_Mastery_ddevil_swift>Hızlı Hortum (-%25 mana, -%30 bekl.)</TM_Mastery_ddevil_swift>
+  <TM_Mastery_ddevil_wild>Yabani Hortum (Yabani patlama)</TM_Mastery_ddevil_wild>
+  <TM_Mastery_mreprog_sure>Keskin Kod (+%25 etki)</TM_Mastery_mreprog_sure>
+  <TM_Mastery_mreprog_swift>Hızlı Kod (-%25 mana, -%25 bekleme)</TM_Mastery_mreprog_swift>
+  <TM_Mastery_mreprog_anima>Anima Ayarı (Anima patlaması)</TM_Mastery_mreprog_anima>
+  <TM_Mastery_abolt_heavy>Yoğun Ok (+%30 hasar)</TM_Mastery_abolt_heavy>
+  <TM_Mastery_abolt_swift>Hızlı Ok (-%25 mana, -%25 bekleme)</TM_Mastery_abolt_swift>
+  <TM_Mastery_abolt_ley>Ley Oku (Yabani patlama)</TM_Mastery_abolt_ley>
+  <TM_Mastery_tknife_keen>Keskin Bıçak (+%30 hasar)</TM_Mastery_tknife_keen>
+  <TM_Mastery_tknife_swift>Hızlı Atış (-%25 day., -%30 bekleme)</TM_Mastery_tknife_swift>
+  <TM_Mastery_tknife_void>Hiçlik Bıçağı (Hiçlik patlaması)</TM_Mastery_tknife_void>
+  <TM_Mastery_pommel_heavy>Ağır Kabza (+%35 sersem./darbe)</TM_Mastery_pommel_heavy>
+  <TM_Mastery_pommel_swift>Hızlı Kabza (-%25 day., -%30 bekleme)</TM_Mastery_pommel_swift>
+  <TM_Mastery_pommel_gale>Fırtına Kabzası (Yabani patlama)</TM_Mastery_pommel_gale>
+  <TM_Mastery_ltrap_surge>Güçlü Tuzak (+%35 yıldırım)</TM_Mastery_ltrap_surge>
+  <TM_Mastery_ltrap_swift>Hızlı Tuzak (-%20 mana, -%30 bekleme)</TM_Mastery_ltrap_swift>
+  <TM_Mastery_ltrap_wild>Yabani Tuzak (Yabani patlama)</TM_Mastery_ltrap_wild>
+  <TM_Mastery_disltrap_refund>Kıvılcım İadesi (+%4 mana)</TM_Mastery_disltrap_refund>
+  <TM_Mastery_disltrap_swift>Hızlı Kaldırma (-%50 bekleme)</TM_Mastery_disltrap_swift>
+  <TM_Mastery_disltrap_wild>Yabani Salım (Yabani patlama)</TM_Mastery_disltrap_wild>
+  <TM_Mastery_invis_long>Derin Perde (+%35 süre)</TM_Mastery_invis_long>
+  <TM_Mastery_invis_swift>Hızlı Perde (-%25 mana, -%25 bekleme)</TM_Mastery_invis_swift>
+  <TM_Mastery_invis_void>Hiçlik Perdesi (Hiçlik patlaması)</TM_Mastery_invis_void>
+  <TM_Mastery_mlight_frugal>Hafif Kor (+%4 mana)</TM_Mastery_mlight_frugal>
+  <TM_Mastery_mlight_swift>Hızlı Geçiş (-%40 bekleme)</TM_Mastery_mlight_swift>
+  <TM_Mastery_mlight_anima>Anima Küresi (Anima patlaması)</TM_Mastery_mlight_anima>
+  <TM_Mastery_legion_frugal>Keskin Taklit (+%8 dayanıklılık)</TM_Mastery_legion_frugal>
+  <TM_Mastery_legion_swift>Hızlı Taklit (-%25 day., -%30 bekl.)</TM_Mastery_legion_swift>
+  <TM_Mastery_legion_wild>Yabani Yankı (Yabani patlama)</TM_Mastery_legion_wild>
+  <TM_Mastery_tstk_keen>Keskin Fırtına (+%25 hasar)</TM_Mastery_tstk_keen>
+  <TM_Mastery_tstk_swift>Hızlı Fırtına (-%25 day., -%25 bekl.)</TM_Mastery_tstk_swift>
+  <TM_Mastery_tstk_gale>Fırtına Saldırısı (Yabani patlama)</TM_Mastery_tstk_gale>
+  <TM_Mastery_ignite_scorch>Kavurucu Alev (+%40 ısı)</TM_Mastery_ignite_scorch>
+  <TM_Mastery_ignite_swift>Hızlı Tutuşturma (-%25 mana, -%30 bekl.)</TM_Mastery_ignite_swift>
+  <TM_Mastery_ignite_wild>Yabani Ateş (Yabani patlama)</TM_Mastery_ignite_wild>
+  <TM_Mastery_sfreeze_chill>Derin Ayaz (+%40 soğuk, +%25 donma)</TM_Mastery_sfreeze_chill>
+  <TM_Mastery_sfreeze_swift>Hızlı Dondurma (-%25 mana, -%30 bekl.)</TM_Mastery_sfreeze_swift>
+  <TM_Mastery_sfreeze_anima>Anima Donu (Anima patlaması)</TM_Mastery_sfreeze_anima>
+  <TM_Mastery_discord_frugal>Tasarruflu Uyumsuzluk (+%5 mana)</TM_Mastery_discord_frugal>
+  <TM_Mastery_discord_swift>Hızlı Uyumsuzluk (-%20 mana, -%30 bekl.)</TM_Mastery_discord_swift>
+  <TM_Mastery_discord_void>Hiçlik Uyumsuzluğu (Hiçlik patlaması)</TM_Mastery_discord_void>
+  <TM_Mastery_mward_frugal>Hafif Cep (+%5 mana)</TM_Mastery_mward_frugal>
+  <TM_Mastery_mward_swift>Hızlı Değişim (-%25 mana, -%35 bekl.)</TM_Mastery_mward_swift>
+  <TM_Mastery_mward_anima>Anima Kıvrımı (Anima patlaması)</TM_Mastery_mward_anima>
+  <TM_Mastery_hshield_long>Kalıcı Isı Kalkanı (+%35 süre)</TM_Mastery_hshield_long>
+  <TM_Mastery_hshield_swift>Hızlı Isı Kalkanı (-%25 mana, -%25 bekl.)</TM_Mastery_hshield_swift>
+  <TM_Mastery_hshield_anima>Anima Kalkanı (Anima patlaması)</TM_Mastery_hshield_anima>
+  <TM_Mastery_astorm_long>Uzun Fırtına (+6000 tik)</TM_Mastery_astorm_long>
+  <TM_Mastery_astorm_swift>Hızlı Değişim (-%25 mana, -%25 bekl.)</TM_Mastery_astorm_swift>
+  <TM_Mastery_astorm_wild>Yabani Fırtına (Yabani patlama)</TM_Mastery_astorm_wild>
+  <TM_Mastery_bseal_frugal>Ölçülü Mühür (%25 mana iadesi)</TM_Mastery_bseal_frugal>
+  <TM_Mastery_bseal_swift>Hızlı Mühür (-%22 mana, -%25 bekleme)</TM_Mastery_bseal_swift>
+  <TM_Mastery_bseal_anima>Tapınak Mührü (Anima Eteri yayar)</TM_Mastery_bseal_anima>
+  <TM_Mastery_eshell_frugal>Verimli Kabuk (%25 mana iadesi)</TM_Mastery_eshell_frugal>
+  <TM_Mastery_eshell_swift>Hızlı Kabuk (-%22 mana, -%25 bekleme)</TM_Mastery_eshell_swift>
+  <TM_Mastery_eshell_ley>Ley Kabuğu (≥%60 Eterde +%25 mana, Anima Eteri yayar)</TM_Mastery_eshell_ley>
+  <TM_GrimoireSkillTreeView>Grimoire: aşamalı yetenek ağacı görünümü (kapalı = klasik liste)</TM_GrimoireSkillTreeView>
+</LanguageData>

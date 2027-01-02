@@ -91,18 +91,21 @@ namespace TorannMagic
 
             if (!this.primed)
             {
+                string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_SummonPylon");
+                float durMult = mastery == "pylon_swift" ? 1.50f : mastery == "pylon_bastion" ? 1.25f : mastery == "pylon_void" ? 1.20f : 1f;
+                int effPwr = mastery == "pylon_bastion" ? UnityEngine.Mathf.Min(3, pwrVal + 1) : pwrVal;
                 duration += (verVal * 7200);
-                duration = (int)(duration * (source?.Scale ?? comp.arcaneDmg));
+                duration = (int)(duration * (source?.Scale ?? comp.arcaneDmg) * durMult);
                 AbilityUser.SpawnThings tempPod = new SpawnThings();
-                if (pwrVal == 1)
+                if (effPwr == 1)
                 {
                     tempPod.def = ThingDef.Named("DefensePylon_I");
                 }
-                else if (pwrVal == 2)
+                else if (effPwr == 2)
                 {
                     tempPod.def = ThingDef.Named("DefensePylon_II");
                 }
-                else if (pwrVal == 3)
+                else if (effPwr == 3)
                 {
                     tempPod.def = ThingDef.Named("DefensePylon_III");
                 }

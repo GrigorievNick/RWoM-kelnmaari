@@ -67,7 +67,8 @@ namespace TorannMagic
                     this.arcaneDmg = comp.arcaneDmg;
                     this.TargetsAoE.Clear();
                     this.FindTargets();
-                    float energy = -125000 * this.arcaneDmg * classBonus;
+                    bool sfChill = ClassProgression.SpellMastery.ActiveIdForDefName(p, "TM_SnapFreeze") == "sfreeze_chill";
+                    float energy = -125000 * this.arcaneDmg * classBonus * (sfChill ? 1.40f : 1f);
                     GenTemperature.PushHeat(this.currentTarget.Cell, p.Map, energy);
                     for (int i = 0; i < pawns.Count; i++)
                     {
@@ -83,7 +84,7 @@ namespace TorannMagic
                             {
                                 if (Rand.Chance(TM_Calc.GetSpellSuccessChance(this.CasterPawn, pawns[i], true)) && Rand.Chance(distanceModifier))
                                 {
-                                    TM_Action.DamageEntities(pawns[i], pawns[i].def.race.body.AllPartsVulnerableToFrostbite.RandomElement(), Rand.Range(10, 20) * distanceModifier * ClassProgression.FiniteSkillEffects.Factor(p, "TM_SnapFreeze", 0, .03f), 1f, TMDamageDefOf.DamageDefOf.TM_FreezingWindsDD, p);
+                                    TM_Action.DamageEntities(pawns[i], pawns[i].def.race.body.AllPartsVulnerableToFrostbite.RandomElement(), Rand.Range(10, 20) * distanceModifier * (sfChill ? 1.25f : 1f) * ClassProgression.FiniteSkillEffects.Factor(p, "TM_SnapFreeze", 0, .03f), 1f, TMDamageDefOf.DamageDefOf.TM_FreezingWindsDD, p);
                                 }
                                 if (Rand.Chance(TM_Calc.GetSpellSuccessChance(this.CasterPawn, pawns[i], true)) && Rand.Chance(distanceModifier))
                                 {

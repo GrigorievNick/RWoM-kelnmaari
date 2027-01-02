@@ -22,11 +22,15 @@ namespace TorannMagic
             ThingDef def = this.def;
             
             if (!projected) ReadCasterStats((Pawn)launcher);
+            string im = ClassProgression.SpellMastery.ActiveIdForDefName(SpellInstigator as Pawn, "TM_Icebolt");
+            float iDmg = im == "icebolt_razor" ? 1.30f : (im == "icebolt_void" ? 1.15f : 1f);
+            float iCount = im == "icebolt_shatter" ? 1.50f : 1f;
             using (ClassProgression.IceTrials.Creating(this.localAbilityDef == TorannMagicDefOf.TM_Icebolt && this.def.defName == "Projectile_Icebolt" ? SpellInstigator as Pawn : null, ClassProgression.IceTrials.Spell.Icebolt))
-                GenExplosion.DoExplosion(base.Position, map, 0.4f, TMDamageDefOf.DamageDefOf.Iceshard, SpellInstigator, Mathf.RoundToInt(this.def.projectile.GetDamageAmount(1,null) * this.arcaneDmg * (1 + infinitePower)), 0, this.def.projectile.soundExplode, def, this.equipmentDef, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0f, false);
+                GenExplosion.DoExplosion(base.Position, map, 0.4f, TMDamageDefOf.DamageDefOf.Iceshard, SpellInstigator, Mathf.RoundToInt(this.def.projectile.GetDamageAmount(1,null) * this.arcaneDmg * iDmg * (1 + infinitePower)), 0, this.def.projectile.soundExplode, def, this.equipmentDef, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0f, false);
             CellRect cellRect = CellRect.CenteredOn(base.Position, 3);
             cellRect.ClipInsideMap(map);
-            for (int i = 0; i < Rand.Range((2 + verVal), (3 + 4*verVal)); i++)
+            int shards = Mathf.RoundToInt(Rand.Range((2 + verVal), (3 + 4 * verVal)) * iCount);
+            for (int i = 0; i < shards; i++)
                 Shrapnel(Mathf.Max(1,pwrVal), cellRect.RandomCell, map, 0.4f);
         }
 
@@ -62,8 +66,10 @@ namespace TorannMagic
         public void Explosion(int pwr, IntVec3 center, Map map, float radius, DamageDef damType, Thing instigator, SoundDef explosionSound = null, ThingDef projectile = null, ThingDef source = null, ThingDef postExplosionSpawnThingDef = null, float postExplosionSpawnChance = 0f, int postExplosionSpawnThingCount = 1, bool applyDamageToExplosionCellsNeighbors = false, ThingDef preExplosionSpawnThingDef = null, float preExplosionSpawnChance = 0f, int preExplosionSpawnThingCount = 1)
         {
             System.Random rnd = new System.Random();
+            string im = ClassProgression.SpellMastery.ActiveIdForDefName(instigator as Pawn, "TM_Icebolt");
+            float iDmg = im == "icebolt_razor" ? 1.30f : (im == "icebolt_void" ? 1.15f : 1f);
             int modDamAmountRand = GenMath.RoundRandom(Rand.Range(2 + pwr * 2, 5 + TMDamageDefOf.DamageDefOf.Iceshard.defaultDamage * pwr));  //4
-            modDamAmountRand = Mathf.RoundToInt(modDamAmountRand * this.arcaneDmg);
+            modDamAmountRand = Mathf.RoundToInt(modDamAmountRand * this.arcaneDmg * iDmg);
             if (map == null)
             {
                 Log.Warning("Tried to do explosion in a null map.");

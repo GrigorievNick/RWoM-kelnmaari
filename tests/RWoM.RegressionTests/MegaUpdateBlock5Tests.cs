@@ -70,9 +70,9 @@ internal static class MegaUpdateBlock5Tests
         FieldInfo idField = choiceType.GetField("Id", Flags)!;
         FieldInfo spellField = choiceType.GetField("Spell", Flags)!;
 
-        // 1. Verify 40 sequential serialized choices and intact 1..4 baseline
+        // 1. Verify 996 sequential serialized choices (1..804 + 805..990 Batch 8 + 991..996 Odyssey DLC)
         Array choices = (Array)masteryType.GetField("Choices", Flags)!.GetValue(null)!;
-        Check.Equal(40, choices.Length, "SpellMastery 2.0 provides 40 choices across 19 disciplines");
+        Check.Equal(996, choices.Length, "SpellMastery provides 996 sequential choices (1..996)");
         object? shatterChoice = null;
         for (int i = 0; i < choices.Length; i++)
         {

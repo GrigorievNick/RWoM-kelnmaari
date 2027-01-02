@@ -95,6 +95,9 @@ namespace TorannMagic.ClassProgression
                 .Where(cell => cell.InBounds(caster.Map) && cell.AdjacentTo8WayOrInside(primary.Position))
                 .Select(cell => cell.GetFirstPawn(caster.Map)).FirstOrDefault(p => p != primary && Victim(caster,p));
             float amount = Mathf.Max(1f, strike.verbProps.AdjustedMeleeDamageAmount(strike, caster) * .65f * FiniteSkillEffects.Factor(Ability?.Pawn ?? caster, "TM_GladiatorSweep", 0, .03f));
+            string gsM = SpellMastery.ActiveIdForDefName(Ability?.Pawn ?? caster, "TM_GladiatorSweep");
+            if (gsM == "gladsweep_heavy") amount *= 1.30f;
+            else if (gsM == "gladsweep_gale") amount *= 1.15f;
             var hit = new DamageInfo(TMDamageDefOf.DamageDefOf.TM_Cleave, amount, 0f, -1f, caster, null, weapon.def);
             InfiniteCombat.Technique(Ability, ref hit);
             primary.TakeDamage(hit);

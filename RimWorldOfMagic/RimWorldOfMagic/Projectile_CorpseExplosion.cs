@@ -43,8 +43,11 @@ namespace TorannMagic
 
         public void Initialize()
         {
-            radius = 3f + (.3f * (verVal+pwrVal));
+            string m = ClassProgression.SpellMastery.ActiveIdForDefName(SourcePawn, "TM_CorpseExplosion");
+            radius = (3f + (.3f * (verVal+pwrVal))) * (m == "corpseexp_hairtrigger" ? 1.25f : 1f);
             age = age - (60 * verVal);
+            if (m == "corpseexp_hairtrigger")
+                age = Mathf.Max(15, Mathf.RoundToInt(age * 0.55f));
             this.initialized = true;
         }
 
@@ -121,7 +124,11 @@ namespace TorannMagic
                             this.targetPawn.Destroy();
                         }
                     }
-                    GenExplosion.DoExplosion(position, map, this.radius, TMDamageDefOf.DamageDefOf.TM_CorpseExplosion, SpellInstigator, Mathf.RoundToInt((Rand.Range(22f, 36f) + (5f * pwrVal)) * this.arcaneDmg), 0, this.def.projectile.soundExplode, def, this.equipmentDef, null, null, 0f, 01, null, null, 0, false, null, 0f, 0, 0.0f, true);
+                    string mExp = ClassProgression.SpellMastery.ActiveIdForDefName(SpellInstigator as Pawn, "TM_CorpseExplosion");
+                    float expDmgMult = mExp == "corpseexp_volatile" ? 1.30f : (mExp == "corpseexp_miasma" ? 1.15f : 1f);
+                    GenExplosion.DoExplosion(position, map, this.radius, TMDamageDefOf.DamageDefOf.TM_CorpseExplosion, SpellInstigator, Mathf.RoundToInt((Rand.Range(22f, 36f) + (5f * pwrVal)) * this.arcaneDmg * expDmgMult), 0, this.def.projectile.soundExplode, def, this.equipmentDef, null, null, 0f, 01, null, null, 0, false, null, 0f, 0, 0.0f, true);
+                    if (mExp == "corpseexp_miasma")
+                        AetherFlow.MapComponent_AetherFlow.For(map)?.InjectAetherAt(position, 0.70f, AetherFlow.TMAetherImpurityRegistry.SlotNecrotic, 0.75f);
 
                 }
             }
@@ -165,7 +172,11 @@ namespace TorannMagic
                         corpsePawn.equipment.DropAllEquipment(this.targetCorpse.Position, false);
                         corpsePawn.apparel.DropAll(this.targetCorpse.Position, false);
                     }
-                    GenExplosion.DoExplosion(this.targetCorpse.Position, map, this.radius, TMDamageDefOf.DamageDefOf.TM_CorpseExplosion, SpellInstigator, Mathf.RoundToInt((Rand.Range(18f, 30f) + (5f * pwrVal))*this.arcaneDmg), 0, this.def.projectile.soundExplode, def, this.equipmentDef, null, null, 0f, 01, null, null, 0, false, null, 0f, 0, 0.0f, true);
+                    string mExp = ClassProgression.SpellMastery.ActiveIdForDefName(SpellInstigator as Pawn, "TM_CorpseExplosion");
+                    float expDmgMult = mExp == "corpseexp_volatile" ? 1.30f : (mExp == "corpseexp_miasma" ? 1.15f : 1f);
+                    GenExplosion.DoExplosion(this.targetCorpse.Position, map, this.radius, TMDamageDefOf.DamageDefOf.TM_CorpseExplosion, SpellInstigator, Mathf.RoundToInt((Rand.Range(18f, 30f) + (5f * pwrVal)) * this.arcaneDmg * expDmgMult), 0, this.def.projectile.soundExplode, def, this.equipmentDef, null, null, 0f, 01, null, null, 0, false, null, 0f, 0, 0.0f, true);
+                    if (mExp == "corpseexp_miasma")
+                        AetherFlow.MapComponent_AetherFlow.For(map)?.InjectAetherAt(this.targetCorpse.Position, 0.70f, AetherFlow.TMAetherImpurityRegistry.SlotNecrotic, 0.75f);
                     if (!this.targetCorpse.Destroyed)
                     {
                         this.targetCorpse.Destroy();

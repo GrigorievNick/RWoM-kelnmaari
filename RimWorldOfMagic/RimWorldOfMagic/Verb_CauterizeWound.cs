@@ -49,7 +49,8 @@ namespace TorannMagic
             {
                 if (!pawn.health.hediffSet.hediffs.Contains(injury)) continue;
 
-                if (Rand.Chance(.25f / comp.arcaneDmg))
+                float scarChance = (.25f / comp.arcaneDmg) * (ClassProgression.SpellMastery.ActiveIdForDefName(CasterPawn, "TM_CauterizeWound") == "caut_clean" ? 0.50f : 1f);
+                if (Rand.Chance(scarChance))
                 {
                     DamageInfo dinfo = new DamageInfo(DamageDefOf.Burn, Mathf.RoundToInt(injury.Severity / 2) * ClassProgression.FiniteSkillEffects.Factor(CasterPawn, "TM_CauterizeWound", 0, -.05f), 0, -1, CasterPawn, injury.Part);
                     dinfo.SetAllowDamagePropagation(false);

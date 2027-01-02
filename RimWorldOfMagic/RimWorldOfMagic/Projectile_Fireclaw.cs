@@ -193,6 +193,8 @@ namespace TorannMagic
             {
                 hyp = Mathf.Sqrt((Mathf.Pow(origin.x - target.x, 2)) + (Mathf.Pow(origin.z - target.z, 2)));
                 duration = (Mathf.RoundToInt(hyp) + 7)*2;
+                if (ClassProgression.SpellMastery.ActiveIdForDefName(SpellInstigator as Pawn, "TM_Fireclaw") == "fireclaw_wild")
+                    duration = Mathf.RoundToInt(duration * 1.25f);
                 angleRad = hyp > 0.001f ? Mathf.Asin(Mathf.Clamp01(Mathf.Abs(origin.x - target.x) / hyp)) : 0f;
                 angleDeg = Mathf.Rad2Deg * angleRad;
                 xProb = hyp > 0.001f ? (angleDeg / 90f) : 0.5f;
@@ -766,9 +768,13 @@ namespace TorannMagic
 
         public void Explosion(int pwr, IntVec3 center, Map map, float radius, DamageDef damType, Thing instigator, SoundDef explosionSound = null, ThingDef projectile = null, ThingDef source = null, ThingDef postExplosionSpawnThingDef = null, float postExplosionSpawnChance = 0f, int postExplosionSpawnThingCount = 1, bool applyDamageToExplosionCellsNeighbors = false, ThingDef preExplosionSpawnThingDef = null, float preExplosionSpawnChance = 0f, int preExplosionSpawnThingCount = 1)
 		{
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(instigator as Pawn, "TM_Fireclaw");
+            float dmgMult = mastery == "fireclaw_searing" ? 1.25f : (mastery == "fireclaw_wild" ? 1.12f : 1f);
+            float radMult = mastery == "fireclaw_reach" ? 1.25f : 1f;
+            float fireChance = mastery == "fireclaw_searing" ? 0.25f : 0.1f;
 			System.Random rnd = new System.Random();
 			int modDamAmountRand = ((pwr * 5)) + GenMath.RoundRandom(rnd.Next(8, projectile.projectile.GetDamageAmount(1,null)));  //36
-            modDamAmountRand = Mathf.RoundToInt(modDamAmountRand * this.arcaneDmg);
+            modDamAmountRand = Mathf.RoundToInt(modDamAmountRand * this.arcaneDmg * dmgMult);
 			if (map == null)
 			{
 				Log.Warning("Tried to do explosion in a null map.");
@@ -776,9 +782,9 @@ namespace TorannMagic
 			}
             Explosion explosion = (Explosion)GenSpawn.Spawn(ThingDefOf.Explosion, center, map);
             explosion.damageFalloff = true;
-            explosion.chanceToStartFire = 0.1f;
+            explosion.chanceToStartFire = fireChance;
             explosion.Position = center;
-			explosion.radius = radius;
+			explosion.radius = radius * radMult;
 			explosion.damType = damType;
 			explosion.instigator = instigator;
 			explosion.damAmount = ((projectile == null) ? GenMath.RoundRandom((float)damType.defaultDamage) : modDamAmountRand);

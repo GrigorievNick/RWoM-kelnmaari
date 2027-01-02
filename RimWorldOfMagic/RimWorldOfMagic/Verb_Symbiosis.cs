@@ -73,7 +73,8 @@ namespace TorannMagic
             sourceLink.originalId = owner != body ? owner.thingIDNumber : 0;
             targetLink.symbiote = body;
             source.Severity = .5f;
-            benefit.Severity = .5f + TM_Calc.GetSkillPowerLevel(owner, TorannMagicDefOf.TM_Symbiosis);
+            benefit.Severity = .5f + TM_Calc.GetSkillPowerLevel(owner, TorannMagicDefOf.TM_Symbiosis)
+                + (ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Symbiosis") == "symbiosis_bond" ? 0.75f : 0f);
             bool linked = false;
             try
             {

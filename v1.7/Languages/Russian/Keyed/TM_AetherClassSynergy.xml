@@ -1,0 +1,1050 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Overchannel_Label>Эфирный форсаж ({0}%)</TM_Overchannel_Label>
+  <TM_Overchannel_DescMage>Тянуть окружающий Эфир для усиления магии: -30% к расходу личной маны и +20% к силе заклинаний (при плотности &gt;= 35%), ценой более глубокого вытягивания Эфира и лёгкой перегрузки. В Dev Mode ПКМ открывает быстрый выбор специализаций.</TM_Overchannel_DescMage>
+  <TM_Overchannel_DescMight>Направлять окружающий Эфир в боевые приёмы: -20% к расходу выносливости, +18% урона и усиленное рассечение Эфира (при плотности &gt;= 55%), ценой расхода локального Эфира и лёгкой перегрузки. В Dev Mode ПКМ открывает быстрый выбор специализаций.</TM_Overchannel_DescMight>
+  <TM_Mote_OverchannelOn>Эфирный форсаж</TM_Mote_OverchannelOn>
+  <TM_Mote_AetherSynergy>Резонанс!</TM_Mote_AetherSynergy>
+  <TM_Mote_AetherResisted>Ослаблено</TM_Mote_AetherResisted>
+  <TM_AetherTag_Pure>Чистый</TM_AetherTag_Pure>
+  <TM_AetherTag_Anima>Анима</TM_AetherTag_Anima>
+  <TM_AetherTag_Wild>Дикий</TM_AetherTag_Wild>
+  <TM_AetherTag_Necrotic>Некротика</TM_AetherTag_Necrotic>
+  <TM_AetherTag_Void>Пустота</TM_AetherTag_Void>
+  <TM_AetherTag_Physical>Физика</TM_AetherTag_Physical>
+  <TM_AetherTagReact_Pure>Баланс; усиление на лей-линиях</TM_AetherTagReact_Pure>
+  <TM_AetherTagReact_Anima>+35% против Некротики; усиление в Аниме</TM_AetherTagReact_Anima>
+  <TM_AetherTagReact_Wild>+35% против Чистого; усиление в Диком потоке</TM_AetherTagReact_Wild>
+  <TM_AetherTagReact_Necrotic>Сильнее в Некротике; слабее против Анимы</TM_AetherTagReact_Necrotic>
+  <TM_AetherTagReact_Void>+35% против Дикого; слабее против Физики</TM_AetherTagReact_Void>
+  <TM_AetherTagReact_Physical>+25% против Пустоты; рассеивает Эфир при ударе</TM_AetherTagReact_Physical>
+  <TM_AetherTag_Tooltip>&lt;color=#{0}&gt;Эфирный тег: {1}&lt;/color&gt; — {2}</TM_AetherTag_Tooltip>
+  <TM_AetherMastery_Tooltip>Специализация: {0}</TM_AetherMastery_Tooltip>
+  <TM_Mastery_wild_ignition>Дикое воспламенение (+15% урона, оставляет всплеск Дикого эфира)</TM_Mastery_wild_ignition>
+  <TM_Mastery_anima_sanctuary>Святилище Анимы (-15% КД, создаёт карман Благодати Анимы)</TM_Mastery_anima_sanctuary>
+  <TM_Mastery_miasma_siphon>Сифон миазм (+20% урона, возвращает 15% маны в Некротической миазме)</TM_Mastery_miasma_siphon>
+  <TM_Mastery_iron_tempest>Железная буря (+25% урона)</TM_Mastery_iron_tempest>
+  <TM_Mastery_arena_breaker>Крушитель арены (-20% выносливости, -15% КД)</TM_Mastery_arena_breaker>
+  <TM_Mastery_void_splitter>Рассекатель Пустоты (-10% выносливости, +25% по Пустоте и широкое рассечение Эфира)</TM_Mastery_void_splitter>
+  <TM_Mastery_keen_edge>Острая кромка (+25% урона)</TM_Mastery_keen_edge>
+  <TM_Mastery_swift_steps>Стремительный шаг (-25% КД, -15% выносливости)</TM_Mastery_swift_steps>
+  <TM_Mastery_gale_ribbon>Лента вихря (-15% выносливости, выброс Дикого эфира и бонус в Диком потоке)</TM_Mastery_gale_ribbon>
+  <TM_Mastery_heavy_slug>Тяжёлая пуля (+30% урона)</TM_Mastery_heavy_slug>
+  <TM_Mastery_rapid_bolt>Быстрый затвор (-25% КД, -15% выносливости)</TM_Mastery_rapid_bolt>
+  <TM_Mastery_leyline_round>Выстрел лей-линии (-10% выносливости, +30% урона из плотного или Дикого эфира)</TM_Mastery_leyline_round>
+  <TM_GrimoirePanel_AetherMastery>Эфир и специализация</TM_GrimoirePanel_AetherMastery>
+  <TM_GrimoireAetherStatus>Эфир рядом: {0}% ({1})</TM_GrimoireAetherStatus>
+  <TM_GrimoireOverchannelBtn>Форсаж: {0}</TM_GrimoireOverchannelBtn>
+  <TM_GrimoireMasteryLocked>Ветки специализации (1 из 3) открываются на стадии Мастера / Вознесения.</TM_GrimoireMasteryLocked>
+  <TM_MasteryRitualNeedCircle>Нужен свободный Магический круг и {0} необработанного магицита в радиусе 5 клеток.</TM_MasteryRitualNeedCircle>
+  <TM_Mastery_anima_surge>Всплеск Анимы (+15% лечения, -10% КД, выброс Благодати Анимы)</TM_Mastery_anima_surge>
+  <TM_Mastery_void_frost>Мороз Пустоты (-15% маны, выброс Дымки Пустоты)</TM_Mastery_void_frost>
+  <TM_Mastery_storm_catalyst>Катализатор бури (+15% урона, выброс Дикого всплеска)</TM_Mastery_storm_catalyst>
+  <TM_Mastery_leyline_barrage>Залп лей-линии (-15% КД, возврат 15% маны в плотном Эфире)</TM_Mastery_leyline_barrage>
+  <TM_Mastery_seismic_rift>Сейсмический разлом (+15% урона, выброс Дикого всплеска)</TM_Mastery_seismic_rift>
+  <TM_Mastery_aether_capacitor>Эфирный конденсатор (-20% маны, -15% КД, подпитка из Эфира)</TM_Mastery_aether_capacitor>
+  <TM_Mastery_necrotic_boil>Некротическое кипение (+15% урона, выброс миазм)</TM_Mastery_necrotic_boil>
+  <TM_Mastery_rift_anchor>Якорь разлома (-15% маны, выброс Дымки Пустоты)</TM_Mastery_rift_anchor>
+  <TM_Mastery_verdant_ley>Зелёная лей-линия (-15% КД, выброс Благодати Анимы)</TM_Mastery_verdant_ley>
+  <TM_Mastery_wild_conduit>Дикий проводник (-15% КД, выброс Дикого всплеска)</TM_Mastery_wild_conduit>
+  <TM_Mastery_solar_sanctuary>Солнечное святилище (+15% урона, выброс Благодати Анимы)</TM_Mastery_solar_sanctuary>
+  <TM_Mastery_void_dilation>Искажение Пустоты (-18% КД, выброс Дымки Пустоты)</TM_Mastery_void_dilation>
+  <TM_Mastery_abyss_resonance>Резонанс бездны (+15% урона, выброс Дымки Пустоты)</TM_Mastery_abyss_resonance>
+  <TM_Mastery_void_beckon>Зов Пустоты (-18% маны, выброс Дымки Пустоты)</TM_Mastery_void_beckon>
+  <TM_Mastery_prismatic_flux>Призматический поток (-15% КД, сменный выброс Эфира)</TM_Mastery_prismatic_flux>
+  <TM_Mastery_rune_conduit>Рунный проводник (-15% маны, выброс Благодати Анимы)</TM_Mastery_rune_conduit>
+  <TM_Mastery_anima_tempest>Буря Анимы (-15% КД, широкий выброс Благодати Анимы)</TM_Mastery_anima_tempest>
+  <TM_Mastery_resonant_anthem>Резонансный гимн (-22% КД)</TM_Mastery_resonant_anthem>
+  <TM_Mastery_gentle_ballad>Тихая баллада (-25% маны)</TM_Mastery_gentle_ballad>
+  <TM_Mastery_anima_chorus>Хор Анимы (-15% КД, выброс Благодати Анимы)</TM_Mastery_anima_chorus>
+  <TM_Mastery_wild_hex>Дикий сглаз (+25% урона)</TM_Mastery_wild_hex>
+  <TM_Mastery_deft_shift>Ловкое превращение (-15% маны, -22% КД)</TM_Mastery_deft_shift>
+  <TM_Mastery_void_transmute>Трансмутация Пустоты (-15% маны, выброс Дымки Пустоты)</TM_Mastery_void_transmute>
+  <TM_Mastery_ambush_blade>Клинок засады (+25% урона)</TM_Mastery_ambush_blade>
+  <TM_Mastery_ghost_step>Шаг призрака (-25% КД, -15% маны)</TM_Mastery_ghost_step>
+  <TM_Mastery_eclipse_veil>Покров затмения (-15% маны, выброс Дымки Пустоты)</TM_Mastery_eclipse_veil>
+  <TM_Mastery_barbed_volley>Колючий залп (+25% урона)</TM_Mastery_barbed_volley>
+  <TM_Mastery_swift_draw>Быстрое натяжение (-22% КД, -15% выносливости)</TM_Mastery_swift_draw>
+  <TM_Mastery_gale_arrows>Штормовые стрелы (-10% выносливости, всплеск Дикого эфира)</TM_Mastery_gale_arrows>
+  <TM_Mastery_iron_palm>Железная ладонь (+25% урона)</TM_Mastery_iron_palm>
+  <TM_Mastery_flowing_stance>Текучая стойка (-22% КД, -15% выносливости)</TM_Mastery_flowing_stance>
+  <TM_Mastery_chi_resonance>Резонанс Ци (-12% выносливости, +20% урона в плотном Эфире)</TM_Mastery_chi_resonance>
+  <TM_Mastery_mind_shatter>Раскол разума (+25% урона)</TM_Mastery_mind_shatter>
+  <TM_Mastery_lucid_pulse>Ясный импульс (-22% КД, -15% выносливости)</TM_Mastery_lucid_pulse>
+  <TM_Mastery_void_surge>Всплеск Пустоты (-10% выносливости, Дымка Пустоты и +24%)</TM_Mastery_void_surge>
+  <TM_Mastery_dread_impact>Удар ужаса (+25% урона)</TM_Mastery_dread_impact>
+  <TM_Mastery_relentless_march>Неумолимый шаг (-22% КД, -15% выносливости)</TM_Mastery_relentless_march>
+  <TM_Mastery_grave_miasma>Могильные миазмы (-10% выносливости, выброс миазм)</TM_Mastery_grave_miasma>
+  <TM_Mastery_potent_salve>Сильная мазь (+25% силы)</TM_Mastery_potent_salve>
+  <TM_Mastery_brisk_triage>Быстрая перевязка (-25% КД, -20% выносливости)</TM_Mastery_brisk_triage>
+  <TM_Mastery_anima_poultice>Припарка Анимы (-15% выносливости, выброс Благодати Анимы)</TM_Mastery_anima_poultice>
+  <TM_Mastery_lethal_backstab>Смертельный удар в спину (+30% урона)</TM_Mastery_lethal_backstab>
+  <TM_Mastery_silent_step>Тихий шаг (-25% КД, -15% выносливости)</TM_Mastery_silent_step>
+  <TM_Mastery_void_fang>Клык Пустоты (-12% выносливости, Дымка Пустоты и +25%)</TM_Mastery_void_fang>
+  <TM_Mastery_iron_watch>Железный дозор (+20% эффективности)</TM_Mastery_iron_watch>
+  <TM_Mastery_crisp_orders>Чёткие приказы (-25% КД, -20% выносливости)</TM_Mastery_crisp_orders>
+  <TM_Mastery_ley_beacon>Маяк лей-линии (-15% выносливости, возврат в плотном Эфире)</TM_Mastery_ley_beacon>
+  <TM_Mastery_heavy_burst>Тяжёлая очередь (+25% урона)</TM_Mastery_heavy_burst>
+  <TM_Mastery_tactical_reload>Тактическая перезарядка (-22% КД, -15% выносливости)</TM_Mastery_tactical_reload>
+  <TM_Mastery_plasma_jacket>Плазменная оболочка (-10% выносливости, Эфир на +22% урона)</TM_Mastery_plasma_jacket>
+  <TM_Mastery_mirror_edge>Зеркальная кромка (+25% урона)</TM_Mastery_mirror_edge>
+  <TM_Mastery_quick_feint>Быстрый финт (-25% КД, -15% выносливости)</TM_Mastery_quick_feint>
+  <TM_Mastery_phase_echo>Фазовое эхо (-12% выносливости, эхо Пустоты и +20%)</TM_Mastery_phase_echo>
+  <TM_Mastery_focused_mind>Собранный разум (+20% эффективности)</TM_Mastery_focused_mind>
+  <TM_Mastery_agile_breath>Лёгкое дыхание (-25% КД, -20% выносливости)</TM_Mastery_agile_breath>
+  <TM_Mastery_ley_meditation>Медитация лей-линии (-15% выносливости, Благодать Анимы и возврат)</TM_Mastery_ley_meditation>
+  <TM_SkillTree_ModeTree>Дерево</TM_SkillTree_ModeTree>
+  <TM_SkillTree_ModeList>Список</TM_SkillTree_ModeList>
+  <TM_SkillTree_ToggleTip>Переключение между деревом способностей (по этапам класса с ответвлениями улучшений и развилкой специализации 1 из 3) и классическим списком. Прогресс и ранги полностью одинаковы.</TM_SkillTree_ToggleTip>
+  <TM_SkillTree_TitleSuffix>Дерево способностей</TM_SkillTree_TitleSuffix>
+  <TM_SkillTree_StageLine>Этап: {0} ({1}/4) · Ур. {2}</TM_SkillTree_StageLine>
+  <TM_SkillTree_StageTip>Текущий этап класса ({0}/4: {1}). Высокие этапы открывают более глубокие ветки и специализации.</TM_SkillTree_StageTip>
+  <TM_SkillTree_AetherPill>Эфир: {0}% · {1}</TM_SkillTree_AetherPill>
+  <TM_SkillTree_AetherPillTip>Плотность окружающего Эфира в клетке {0}: {1}% (преобладает: {2}). Совпадающие способности дают бонус Резонанса.</TM_SkillTree_AetherPillTip>
+  <TM_SkillTree_SpPill>Очки: {0}</TM_SkillTree_SpPill>
+  <TM_SkillTree_SpPillTip>Свободные очки прокачки ({0}). Нажмите на узел или ответвление, чтобы изучить или улучшить.</TM_SkillTree_SpPillTip>
+  <TM_SkillTree_Empty>Нет способностей, подходящих под фильтр.</TM_SkillTree_Empty>
+  <TM_SkillTree_ColTip>Этап {0}: {1} ({2}).</TM_SkillTree_ColTip>
+  <TM_SkillTree_Unlocked>Открыто</TM_SkillTree_Unlocked>
+  <TM_SkillTree_Locked>Закрыто — повысьте этап класса</TM_SkillTree_Locked>
+  <TM_SkillTree_ForkHeader>Развилка: {0} (1/3)</TM_SkillTree_ForkHeader>
+  <TM_SkillTree_BranchAether>Эфир</TM_SkillTree_BranchAether>
+  <TM_SkillTree_BranchClassic>Классика</TM_SkillTree_BranchClassic>
+  <TM_SkillTree_BranchTactical>Тактика</TM_SkillTree_BranchTactical>
+  <TM_SkillTree_MasteryActiveTip>Сейчас выбрана эта специализация.</TM_SkillTree_MasteryActiveTip>
+  <TM_SkillTree_MasteryFreeTip>Нажмите, чтобы активировать специализацию (первый выбор бесплатный, работает и на старых сейвах).</TM_SkillTree_MasteryFreeTip>
+  <TM_SkillTree_MasterySwapTip>Нажмите, чтобы сменить специализацию ритуалом на Магическом круге ({0} необработанного магицита).</TM_SkillTree_MasterySwapTip>
+  <TM_SkillTree_MasteryChosenMsg>{0}: выбрана специализация «{1}».</TM_SkillTree_MasteryChosenMsg>
+  <TM_SkillTree_SubUpgradeTip>Нажмите, чтобы улучшить (+1, стоит 1 очко).</TM_SkillTree_SubUpgradeTip>
+  <TM_SkillTree_SubMaxTip>Достигнут максимальный ранг.</TM_SkillTree_SubMaxTip>
+  <TM_SkillTree_SubLockedTip>Изучите способность и накопите очки для улучшения.</TM_SkillTree_SubLockedTip>
+  <TM_SkillTree_NodeUnlearnedTip>Нажмите, чтобы выбрать и изучить в нижней панели.</TM_SkillTree_NodeUnlearnedTip>
+  <TM_SkillTree_NodeLockedTip>Повысьте этап класса, чтобы открыть эту способность.</TM_SkillTree_NodeLockedTip>
+  <TM_SkillTree_ShortPwr>Сила</TM_SkillTree_ShortPwr>
+  <TM_SkillTree_ShortEff>Эфф.</TM_SkillTree_ShortEff>
+  <TM_SkillTree_ShortVer>Унив.</TM_SkillTree_ShortVer>
+  <TM_SkillTree_ShortStr>Мощь</TM_SkillTree_ShortStr>
+  <TM_SkillTree_GroupClassTip>Классовая дисциплина: {0}. Способности разложены по этапам (Основа → Вознесение).</TM_SkillTree_GroupClassTip>
+  <TM_SkillTree_GroupChaos>Маг Хаоса</TM_SkillTree_GroupChaos>
+  <TM_SkillTree_GroupChaosTip>Пул Мага Хаоса: «Традиция Хаоса» удерживает сменный набор случайных заклинаний из других дисциплин.</TM_SkillTree_GroupChaosTip>
+  <TM_SkillTree_GroupWanderer>Странник</TM_SkillTree_GroupWanderer>
+  <TM_SkillTree_GroupWandererTip>Путь Странника: фокусы, навыки выживания и уроки, подготавливающие пешку к основным дисциплинам.</TM_SkillTree_GroupWandererTip>
+  <TM_SkillTree_GroupWayfarer>Путник / Странник</TM_SkillTree_GroupWayfarer>
+  <TM_SkillTree_GroupWayfarerTip>Боевой путь Путника: полевые тренировки, уроки и заимствованные приёмы других воинских классов.</TM_SkillTree_GroupWayfarerTip>
+  <TM_SkillTree_GroupScrolls>Свитки и общие</TM_SkillTree_GroupScrolls>
+  <TM_SkillTree_GroupScrollsTip>Способности, выученные из свитков, отдельные фокусы и общие умения вне основных деревьев классов.</TM_SkillTree_GroupScrollsTip>
+  <TM_SkillTree_FilterAll>Все ({0})</TM_SkillTree_FilterAll>
+  <TM_SkillTree_FilterAllTip>Показать все деревья классов, Мага Хаоса, Странника и заклинания со свитков.</TM_SkillTree_FilterAllTip>
+  <TM_SkillTree_ScrollBadge>{0} шт.</TM_SkillTree_ScrollBadge>
+  <TM_SkillTree_ScrollOrigin>Свиток: {0}</TM_SkillTree_ScrollOrigin>
+  <TM_SkillTree_FullPwr>Сила</TM_SkillTree_FullPwr>
+  <TM_SkillTree_FullEff>Эффективность</TM_SkillTree_FullEff>
+  <TM_SkillTree_FullVer>Универсальность</TM_SkillTree_FullVer>
+  <TM_SkillTree_FullStr>Мощь</TM_SkillTree_FullStr>
+  <TM_SkillTree_ForkLockedHeader>Изучите: {0} (1/3)</TM_SkillTree_ForkLockedHeader>
+  <TM_SkillTree_ForkTip>Развилка специализации (1 из 3) для «{0}». Первый выбор бесплатный; смена — ритуалом на Магическом круге.</TM_SkillTree_ForkTip>
+  <TM_SkillTree_ForkLockedTip>Предпросмотр специализации (1 из 3) для «{0}». Изучите «{0}» (и достигните стадии Мастера / Вознесения), чтобы открыть выбор.</TM_SkillTree_ForkLockedTip>
+  <TM_FleshTree_ToggleTip>Переключение между деревом Развития Плоти и классическим вертикальным списком.</TM_FleshTree_ToggleTip>
+  <TM_FleshTree_NecroPill>Некро-Эфир: {0}%</TM_FleshTree_NecroPill>
+  <TM_FleshTree_NecroPillTip>Плотность Некротической миазмы в клетке {0}: {1}%. Нежить медленно восстанавливается и усиливается в Некро-Эфире (&gt;= 5%).</TM_FleshTree_NecroPillTip>
+  <TM_FleshTree_Col1>1 · Голод</TM_FleshTree_Col1>
+  <TM_FleshTree_Col2>2 · Бой</TM_FleshTree_Col2>
+  <TM_FleshTree_Col3>3 · Рост плоти</TM_FleshTree_Col3>
+  <TM_FleshTree_Col4>4 · Пир плоти</TM_FleshTree_Col4>
+  <TM_FleshTree_FeastLockTip>Прокачайте все 8 навыков Плоти ({0}/8 готово), чтобы открыть «Пир плоти».</TM_FleshTree_FeastLockTip>
+  <TM_Mastery_uni_power>Усиленная форма (+25% урона / силы)</TM_Mastery_uni_power>
+  <TM_Mastery_uni_tempo>Быстрый ритм (-20% КД, -15% стоимости)</TM_Mastery_uni_tempo>
+  <TM_Mastery_uni_aether>Эфирное насыщение (+12% силы, -10% стоимости, всплеск тега Эфира)</TM_Mastery_uni_aether>
+  <TM_SkillTree_ForkStageLockedHeader>Этап Мастера: {0} (1/3)</TM_SkillTree_ForkStageLockedHeader>
+  <TM_SkillTree_ForkStageLockedTip>Предпросмотр специализации (1 из 3) для «{0}». Достигните стадии Мастера / Вознесения, чтобы открыть выбор.</TM_SkillTree_ForkStageLockedTip>
+  <TM_Mastery_innerfire_ember>Тлеющий пульс (-35% интервал срабатывания ауры)</TM_Mastery_innerfire_ember>
+  <TM_Mastery_innerfire_frugal>Экономное пламя (-25% резерва маны, -40% штрафа регена)</TM_Mastery_innerfire_frugal>
+  <TM_Mastery_innerfire_ley>Лей-очаг (+10% отдыха/еды и импульс Чистого эфира в плотном Эфире)</TM_Mastery_innerfire_ley>
+  <TM_Mastery_firebolt_magma>Магмовый заряд (+30% урона взрыва и доп. попадания)</TM_Mastery_firebolt_magma>
+  <TM_Mastery_firebolt_rapid>Беглый огонь (-25% КД, -15% маны)</TM_Mastery_firebolt_rapid>
+  <TM_Mastery_firebolt_wild>Дикая искра (+15% урона, 45% поджог, Дикий всплеск)</TM_Mastery_firebolt_wild>
+  <TM_Mastery_fireclaw_searing>Раскалённые когти (+25% урона, 25% шанс пожара)</TM_Mastery_fireclaw_searing>
+  <TM_Mastery_fireclaw_reach>Широкий хват (+25% радиуса взрывов, -20% КД)</TM_Mastery_fireclaw_reach>
+  <TM_Mastery_fireclaw_wild>Ветвящийся эфир (+12% урона, +25% длит., -15% маны, Дикий всплеск)</TM_Mastery_fireclaw_wild>
+  <TM_Mastery_firestorm_cataclysm>Катаклизм (+30% урона осколков, -30% пауза крупных метеоров)</TM_Mastery_firestorm_cataclysm>
+  <TM_Mastery_firestorm_prolonged>Затяжной шторм (+35% длительности, -18% КД)</TM_Mastery_firestorm_prolonged>
+  <TM_Mastery_firestorm_wild>Эфирная буря (+15% длит., -25% пауза мелких ударов, -15% маны)</TM_Mastery_firestorm_wild>
+  <TM_Mastery_raise_robust>Крепкая нежить (+0.5 ранга нежити, -50% штрафа гниения)</TM_Mastery_raise_robust>
+  <TM_Mastery_raise_mass>Широкий зов (+35% радиуса подъёма, -20% маны, -20% КД)</TM_Mastery_raise_mass>
+  <TM_Mastery_raise_miasma>Некротический покров (-0.35 штрафа гниения, -20% маны, миазма)</TM_Mastery_raise_miasma>
+  <TM_Mastery_dismiss_reclaim>Возврат эссенции (+12% маны за каждого слугу)</TM_Mastery_dismiss_reclaim>
+  <TM_Mastery_dismiss_swift>Мгновенный роспуск (-40% КД, радиус 4.5)</TM_Mastery_dismiss_swift>
+  <TM_Mastery_dismiss_miasma>Некротический отход (+8% маны и выброс миазмы за слугу)</TM_Mastery_dismiss_miasma>
+  <TM_Mastery_deathmark_doom>Печать погибели (+35% силы проклятия, +1 заряд Лича)</TM_Mastery_deathmark_doom>
+  <TM_Mastery_deathmark_dread>Дар ужаса (x2 шанс Ужаса/Берсерка, -20% КД)</TM_Mastery_deathmark_dread>
+  <TM_Mastery_deathmark_miasma>Тлен метки (+15% силы, -15% маны, миазма по целям)</TM_Mastery_deathmark_miasma>
+  <TM_Mastery_fog_agony>Пытка плоти (+30% урона живым и лечения нежити)</TM_Mastery_fog_agony>
+  <TM_Mastery_fog_lingering>Едкий застой (+35% длительности, -20% задержки тика)</TM_Mastery_fog_lingering>
+  <TM_Mastery_fog_miasma>Сгущённая миазма (+20% радиуса, -15% маны, миазма)</TM_Mastery_fog_miasma>
+  <TM_Mastery_consume_feast>Пир душ (+35% маны и урона враждебной нежити)</TM_Mastery_consume_feast>
+  <TM_Mastery_consume_mend>Жатва плоти (лечит без Унив., +50% лечения, -25% КД)</TM_Mastery_consume_mend>
+  <TM_Mastery_consume_miasma>Осквернение (+20% маны, +35% нужд, выброс миазмы)</TM_Mastery_consume_miasma>
+  <TM_Mastery_massconsume_gorge>Ненасытный вихрь (-5% спад/труп, мин. 35%, +20% урона нежити)</TM_Mastery_massconsume_gorge>
+  <TM_Mastery_massconsume_sweep>Широкая жатва (+35% радиуса, -20% КД)</TM_Mastery_massconsume_sweep>
+  <TM_Mastery_massconsume_miasma>Водоворот тлена (+20% маны/цель, -15% маны, миазма)</TM_Mastery_massconsume_miasma>
+  <TM_Mastery_corpseexp_volatile>Детонация (+30% урона взрыва)</TM_Mastery_corpseexp_volatile>
+  <TM_Mastery_corpseexp_hairtrigger>Короткий фитиль (-45% задержка, +25% радиуса)</TM_Mastery_corpseexp_hairtrigger>
+  <TM_Mastery_corpseexp_miasma>Чумной разрыв (+15% урона, -18% маны, облако миазмы)</TM_Mastery_corpseexp_miasma>
+  <TM_Mastery_lich_archmage>Архилич (+1 заряд Стрелы Смерти каждые 30с, макс. 2)</TM_Mastery_lich_archmage>
+  <TM_Mastery_lich_fleet>Призрачный шаг (-30% маны на Стрелу Смерти и Подъём нежити)</TM_Mastery_lich_fleet>
+  <TM_Mastery_lich_miasma>Повелитель миазм (+3% маны и +1.5 лечения/10с в миазме)</TM_Mastery_lich_miasma>
+  <TM_SkillTree_NoForkYet>Для этой способности пока нет своей развилки — эфирный тег и бонусы резонанса уже работают.</TM_SkillTree_NoForkYet>
+  <TM_Mastery_soothe_balm>Тихий пульс (-35% интервал срабатывания ауры)</TM_Mastery_soothe_balm>
+  <TM_Mastery_soothe_calm>Спокойный резерв (-25% резерва маны, -40% штрафа регена)</TM_Mastery_soothe_calm>
+  <TM_Mastery_soothe_void>Безмятежность Пустоты (+2 лечения, +8% отдыха и импульс Пустоты)</TM_Mastery_soothe_void>
+  <TM_Mastery_frostray_pierce>Пронзающий холод (+30% урона луча)</TM_Mastery_frostray_pierce>
+  <TM_Mastery_frostray_snap>Мгновенный мороз (-25% КД, -15% маны)</TM_Mastery_frostray_snap>
+  <TM_Mastery_frostray_void>Луч Пустоты (+15% урона, -10% КД, Дымка Пустоты)</TM_Mastery_frostray_void>
+  <TM_Mastery_snowball_glacier>Ледниковая масса (+30% урона основного и доп. взрывов)</TM_Mastery_snowball_glacier>
+  <TM_Mastery_snowball_avalanche>Лавина (+25% радиуса взрыва и снега, -20% КД)</TM_Mastery_snowball_avalanche>
+  <TM_Mastery_snowball_void>Вьюга Пустоты (+15% урона, -15% маны, Дымка Пустоты)</TM_Mastery_snowball_void>
+  <TM_Mastery_icebolt_razor>Бритвенный осколок (+30% урона болта и осколков)</TM_Mastery_icebolt_razor>
+  <TM_Mastery_icebolt_shatter>Кристальный разлёт (+50% осколков, -20% КД)</TM_Mastery_icebolt_shatter>
+  <TM_Mastery_icebolt_void>Осколок Пустоты (+15% урона, -15% маны, Дымка Пустоты)</TM_Mastery_icebolt_void>
+  <TM_Mastery_rainmaker_monsoon>Зов муссона (тяжёлая гроза без Фокусов 14)</TM_Mastery_rainmaker_monsoon>
+  <TM_Mastery_rainmaker_swift>Быстрый фронт (-40% КД, -30% маны)</TM_Mastery_rainmaker_swift>
+  <TM_Mastery_rainmaker_void>Дымка дождя (-25% КД, выброс Дымки Пустоты)</TM_Mastery_rainmaker_void>
+  <TM_Mastery_amp_surge>Перегрузка (-20% КД, +15% отдыха/выносливости)</TM_Mastery_amp_surge>
+  <TM_Mastery_amp_efficient>Чистая цепь (-30% КД, -30% маны)</TM_Mastery_amp_efficient>
+  <TM_Mastery_amp_wild>Дикий разряд (-20% КД, Дикий всплеск и возврат 15% маны)</TM_Mastery_amp_wild>
+  <TM_Mastery_lcloud_voltage>Высокий вольтаж (+30% урона молний и оглушения)</TM_Mastery_lcloud_voltage>
+  <TM_Mastery_lcloud_squall>Катящийся шквал (+25% радиуса, +30% длит., -20% КД)</TM_Mastery_lcloud_squall>
+  <TM_Mastery_lcloud_wild>Дикая туча (+15% урона, -15% маны, Дикий всплеск)</TM_Mastery_lcloud_wild>
+  <TM_Mastery_lstorm_cataclysm>Грозовой катаклизм (+30% урона ЭМИ/оглушения/взрыва)</TM_Mastery_lstorm_cataclysm>
+  <TM_Mastery_lstorm_tempest>Ярость бури (+35% длит., -25% пауза ударов, -20% КД)</TM_Mastery_lstorm_tempest>
+  <TM_Mastery_lstorm_wild>Дикий шквал (+15% урона, -15% маны, Дикий всплеск)</TM_Mastery_lstorm_wild>
+  <TM_Mastery_shadow_pulse>Теневой пульс (-35% интервал срабатывания ауры)</TM_Mastery_shadow_pulse>
+  <TM_Mastery_shadow_veil>Лёгкая завеса (-25% резерва маны, -40% штрафа регена)</TM_Mastery_shadow_veil>
+  <TM_Mastery_shadow_ley>Покров Пустоты (+10% отдыха и импульс Пустоты)</TM_Mastery_shadow_ley>
+  <TM_Mastery_teleport_anchor>Якорь врат (+40% времени жизни портала)</TM_Mastery_teleport_anchor>
+  <TM_Mastery_teleport_swift>Быстрый разлом (-30% КД, -20% маны)</TM_Mastery_teleport_swift>
+  <TM_Mastery_teleport_ley>Тихий коллапс (+20% длит., -50% радиуса взрыва, Пустота)</TM_Mastery_teleport_ley>
+  <TM_Mastery_blink_shock>Фазовый шок (оглушает врагов рядом при появлении)</TM_Mastery_blink_shock>
+  <TM_Mastery_blink_phase>Фазовый шаг (-30% КД, -20% маны)</TM_Mastery_blink_phase>
+  <TM_Mastery_blink_void>Шаг Пустоты (-20% КД, -15% маны, Дымка Пустоты)</TM_Mastery_blink_void>
+  <TM_Mastery_summon_snatch>Рывок с оглушением (оглушает притянутых врагов)</TM_Mastery_summon_snatch>
+  <TM_Mastery_summon_rapid>Быстрый призыв (-30% КД, -20% маны)</TM_Mastery_summon_rapid>
+  <TM_Mastery_summon_ley>Зов Пустоты (-20% маны, -15% КД, Дымка у мага)</TM_Mastery_summon_ley>
+  <TM_Mastery_fold_expanse>Широкая складка (+35% радиуса переноса)</TM_Mastery_fold_expanse>
+  <TM_Mastery_fold_haste>Быстрая складка (-30% КД, -20% маны)</TM_Mastery_fold_haste>
+  <TM_Mastery_fold_ley>Складка Пустоты (+15% радиуса, -18% маны, Дымка Пустоты)</TM_Mastery_fold_ley>
+  <TM_Mastery_stoneskin_bastion>Панцирь бастиона (+2 макс. заряда Каменной кожи)</TM_Mastery_stoneskin_bastion>
+  <TM_Mastery_stoneskin_wide>Общий оплот (+2 цели, -15% маны, -25% КД)</TM_Mastery_stoneskin_wide>
+  <TM_Mastery_stoneskin_ley>Эфирный покров (2x регенерация зарядов в эфире, Анима)</TM_Mastery_stoneskin_ley>
+  <TM_Mastery_dispel_ward_refund>Возврат камня (+10 маны за снятый покров)</TM_Mastery_dispel_ward_refund>
+  <TM_Mastery_dispel_ward_swift>Сброс ран (-50% КД, лечит 6 ОЗ снятой цели)</TM_Mastery_dispel_ward_swift>
+  <TM_Mastery_dispel_ward_ley>Выброс Анимы (импульс Анимы за снятый покров)</TM_Mastery_dispel_ward_ley>
+  <TM_Mastery_encase_granite>Гранитное кольцо (стены из гранита, +30% длит.)</TM_Mastery_encase_granite>
+  <TM_Mastery_encase_swift>Широкий охват (+20% радиуса, -15% маны, -25% КД)</TM_Mastery_encase_swift>
+  <TM_Mastery_encase_wild>Дикий вал (+15% длит., -15% маны, Дикий выброс)</TM_Mastery_encase_wild>
+  <TM_Mastery_sprites_delve>Глубокая добыча (копают на 40% быстрее, +1 рад. разлома)</TM_Mastery_sprites_delve>
+  <TM_Mastery_sprites_frugal>Быстрый сдвиг (-25% маны/КД, сдвиг почвы на 40% быстрее)</TM_Mastery_sprites_frugal>
+  <TM_Mastery_sprites_ley>Духи лей-линии (-15% маны, Анима в точке)</TM_Mastery_sprites_ley>
+  <TM_Mastery_dismiss_sprites_refund>Возврат маны (+25 маны при отзыве духов)</TM_Mastery_dismiss_sprites_refund>
+  <TM_Mastery_dismiss_sprites_swift>Передышка (-50% КД, +8% отдыха при отзыве)</TM_Mastery_dismiss_sprites_swift>
+  <TM_Mastery_dismiss_sprites_ley>Дар Анимы (выброс Анимы в точке духов)</TM_Mastery_dismiss_sprites_ley>
+  <TM_Mastery_hammer_colossus>Колоссальный град (+4 очка гравитации, +20% силы)</TM_Mastery_hammer_colossus>
+  <TM_Mastery_hammer_rapid>Беглый залп (-25% интервал, -50% самооглушения, -20% КД)</TM_Mastery_hammer_rapid>
+  <TM_Mastery_hammer_wild>Дикий толчок (+2 очка гравитации, -15% маны, Дикий)</TM_Mastery_hammer_wild>
+  <TM_Mastery_sentinel_warden>Гранитный страж (+1 ранг стража, до Великого)</TM_Mastery_sentinel_warden>
+  <TM_Mastery_sentinel_legion>Каменный легион (+2 макс. стража, -20% маны, -25% КД)</TM_Mastery_sentinel_legion>
+  <TM_Mastery_sentinel_ley>Живой идол (3x реген статуй, Анима при установке)</TM_Mastery_sentinel_ley>
+  <TM_Mastery_shatter_seismic>Сейсмический раскол (+35% урона, +1.5 рад. взрыва)</TM_Mastery_shatter_seismic>
+  <TM_Mastery_shatter_swift>Быстрый подрыв (-40% КД, +12 маны за стража)</TM_Mastery_shatter_swift>
+  <TM_Mastery_shatter_wild>Дикие осколки (+15% урона, Дикий выброс от стража)</TM_Mastery_shatter_wild>
+  <TM_Mastery_technobit_barrage>Лазерный блок (+2 выстрела в очереди, -25% КД очереди)</TM_Mastery_technobit_barrage>
+  <TM_Mastery_technobit_engineer>Ремонтный дрон (+40% починки, -30% интервал)</TM_Mastery_technobit_engineer>
+  <TM_Mastery_technobit_ley>Эфирное ядро (возврат маны в эфире, импульс Анимы)</TM_Mastery_technobit_ley>
+  <TM_Mastery_techwpn_overclock>Разогнанный чертёж (+1 ранг копии оружия)</TM_Mastery_techwpn_overclock>
+  <TM_Mastery_techwpn_frugal>Быстрая сборка (-25% маны, -30% КД)</TM_Mastery_techwpn_frugal>
+  <TM_Mastery_techwpn_wild>Дикая кузня (-15% маны, Дикий выброс при сборке)</TM_Mastery_techwpn_wild>
+  <TM_Mastery_nanostim_surge>Усиленная доза (+35% длит., +40% лечения в конце)</TM_Mastery_nanostim_surge>
+  <TM_Mastery_nanostim_clean>Чистая формула (-50% ломки, -15% маны, -20% КД)</TM_Mastery_nanostim_clean>
+  <TM_Mastery_nanostim_anima>Сыворотка Анимы (-25% ломки, выброс Анимы)</TM_Mastery_nanostim_anima>
+  <TM_Mastery_techshield_heavy>Усиленное поле (+30% ёмкости кинетич. щита)</TM_Mastery_techshield_heavy>
+  <TM_Mastery_techshield_grid>Экономная сеть (-20% маны, -25% КД)</TM_Mastery_techshield_grid>
+  <TM_Mastery_techshield_ley>Эфирный барьер (+15% ёмкости, выброс Анимы)</TM_Mastery_techshield_ley>
+  <TM_Mastery_sabotage_overload>Перегрузка (+25% шанс/урон, +2 рад. взрыва)</TM_Mastery_sabotage_overload>
+  <TM_Mastery_sabotage_emp>ЭМИ-волна (-20% маны, -25% КД, доп. ЭМИ-импульс)</TM_Mastery_sabotage_emp>
+  <TM_Mastery_sabotage_void>Сбой Пустоты (+15% шанс, -15% маны, Пустота)</TM_Mastery_sabotage_void>
+  <TM_Mastery_overdrive_turbo>Турборежим (+40% мощности/длит., +0.5 силы роботу)</TM_Mastery_overdrive_turbo>
+  <TM_Mastery_overdrive_safe>Термолимитер (-50% урона от перегрева, -25% КД)</TM_Mastery_overdrive_safe>
+  <TM_Mastery_overdrive_wild>Дикий разгон (+20% длит., Дикий выброс у цели)</TM_Mastery_overdrive_wild>
+  <TM_Mastery_orbital_annihilation>Тяжёлый заряд (+35% урона, +1.5 рад. взрыва)</TM_Mastery_orbital_annihilation>
+  <TM_Mastery_orbital_lock>Быстрый захват (-45% задержки, -15% маны, -20% КД)</TM_Mastery_orbital_lock>
+  <TM_Mastery_orbital_void>Луч Пустоты (+15% урона, -25% задержки, Пустота)</TM_Mastery_orbital_void>
+  <TM_Mastery_bloodgift_potency>Густой ихор (+40% получаемой энергии крови)</TM_Mastery_bloodgift_potency>
+  <TM_Mastery_bloodgift_harvest>Багровая жатва (+3 рад. сбора, -40% урона себе)</TM_Mastery_bloodgift_harvest>
+  <TM_Mastery_bloodgift_miasma>Некро-оброк (+20% крови, выброс Некротики)</TM_Mastery_bloodgift_miasma>
+  <TM_Mastery_bfb_drain>Глубокий отток (+35% силы проклятия, +40% лечения)</TM_Mastery_bfb_drain>
+  <TM_Mastery_bfb_tether>Широкая связь (+2 рад. лечения союзников, -25% КД)</TM_Mastery_bfb_tether>
+  <TM_Mastery_bfb_miasma>Узы Миазмы (+15% силы, выброс Некротики)</TM_Mastery_bfb_miasma>
+  <TM_Mastery_bloodshield_thick>Свёрнутый щит (+35% ёмкости кровавого щита)</TM_Mastery_bloodshield_thick>
+  <TM_Mastery_bloodshield_mend>Живая оболочка (+40% лечения, -20% спада/КД)</TM_Mastery_bloodshield_mend>
+  <TM_Mastery_bloodshield_miasma>Покров Миазмы (+15% ёмкости, выброс Некротики)</TM_Mastery_bloodshield_miasma>
+  <TM_Mastery_rend_hemorrhage>Тяжёлое кровотеч. (+35% урона, +25% тяжести)</TM_Mastery_rend_hemorrhage>
+  <TM_Mastery_rend_spray>Артериальный всплеск (+2 брызг крови, -20% КД)</TM_Mastery_rend_spray>
+  <TM_Mastery_rend_miasma>Некро-разрыв (+15% урона, выброс Некротики)</TM_Mastery_rend_miasma>
+  <TM_Mastery_bloodmoon_frenzy>Бешеная стая (+30% урона волков, -25% интервал атак)</TM_Mastery_bloodmoon_frenzy>
+  <TM_Mastery_bloodmoon_eclipse>Долгое затмение (+35% длит., -20% КД)</TM_Mastery_bloodmoon_eclipse>
+  <TM_Mastery_bloodmoon_miasma>Луна Миазмы (+15% урона/длит., выброс Некротики)</TM_Mastery_bloodmoon_miasma>
+  <TM_Mastery_minion_brood>Выводок слуг (+1 слуга за каст, макс. 5)</TM_Mastery_minion_brood>
+  <TM_Mastery_minion_eternal>Долгая служба (+50% длит., -20% маны, -25% КД)</TM_Mastery_minion_eternal>
+  <TM_Mastery_minion_void>Выводок Пустоты (+25% длит., -15% маны, Пустота)</TM_Mastery_minion_void>
+  <TM_Mastery_dismiss_minion_reclaim>Возврат эссенции (+15 маны при отзыве)</TM_Mastery_dismiss_minion_reclaim>
+  <TM_Mastery_dismiss_minion_purge>Массовый отзыв (-50% КД, отзывает всех слуг)</TM_Mastery_dismiss_minion_purge>
+  <TM_Mastery_dismiss_minion_void>Разрыв Пустоты (Пустота в точке слуги)</TM_Mastery_dismiss_minion_void>
+  <TM_Mastery_pylon_bastion>Бастионный пилон (+1 ранг, +25% длит.)</TM_Mastery_pylon_bastion>
+  <TM_Mastery_pylon_swift>Быстрый якорь (+50% длит., -20% маны, -25% КД)</TM_Mastery_pylon_swift>
+  <TM_Mastery_pylon_void>Пилон Пустоты (+20% длит., -15% маны, Пустота)</TM_Mastery_pylon_void>
+  <TM_Mastery_mine_potent>Мощный заряд (+1 ранг мана-мины)</TM_Mastery_mine_potent>
+  <TM_Mastery_mine_long>Долгая мина (+50% длит., -25% маны, -25% КД)</TM_Mastery_mine_long>
+  <TM_Mastery_mine_void>Мина Пустоты (-15% маны, Пустота при установке)</TM_Mastery_mine_void>
+  <TM_Mastery_poppi_swarm>Рой Поппи (+2 доп. Поппи за каст)</TM_Mastery_poppi_swarm>
+  <TM_Mastery_poppi_volatile>Дикое ядро (+50% бонуса радиуса, -20% КД)</TM_Mastery_poppi_volatile>
+  <TM_Mastery_poppi_wild>Дикий рой (+1 Поппи, -15% маны, Дикий выброс)</TM_Mastery_poppi_wild>
+  <TM_Mastery_poison_venom>Яд гадюки (+35% урона от движения, +2 тяжести)</TM_Mastery_poison_venom>
+  <TM_Mastery_poison_lingering>Медленная хворь (+40% длит., -25% КД)</TM_Mastery_poison_lingering>
+  <TM_Mastery_poison_miasma>Некро-сок (+15% урона, -15% маны, Некротика)</TM_Mastery_poison_miasma>
+  <TM_Mastery_beguile_domination>Зов вожака (+40% силы баффа/дебаффа зверям)</TM_Mastery_beguile_domination>
+  <TM_Mastery_beguile_calm>Тихий шёпот (-25% маны, -25% КД)</TM_Mastery_beguile_calm>
+  <TM_Mastery_beguile_anima>Узы Анимы (-15% маны, выброс Анимы)</TM_Mastery_beguile_anima>
+  <TM_Mastery_regen_vital>Глубокий цвет (+1 рана за тик, +30% лечения)</TM_Mastery_regen_vital>
+  <TM_Mastery_regen_rapid>Быстрое заживл. (-30% интервал тиков, -20% КД)</TM_Mastery_regen_rapid>
+  <TM_Mastery_regen_anima>Пульс Анимы (+15% лечения, выброс Анимы)</TM_Mastery_regen_anima>
+  <TM_Mastery_cure_panacea>Панацея (лечит 2 болезни, +1 иммунитет)</TM_Mastery_cure_panacea>
+  <TM_Mastery_cure_frugal>Быстрое зелье (-25% маны, -25% КД)</TM_Mastery_cure_frugal>
+  <TM_Mastery_cure_anima>Очистка Анимой (-15% маны, выброс Анимы)</TM_Mastery_cure_anima>
+  <TM_Mastery_regrow_bounty>Двойное семя (создаёт 2 Семени возрождения)</TM_Mastery_regrow_bounty>
+  <TM_Mastery_regrow_swift>Экономное семя (-30% маны, -30% КД)</TM_Mastery_regrow_swift>
+  <TM_Mastery_regrow_anima>Семя лей-линии (-15% маны, выброс Анимы)</TM_Mastery_regrow_anima>
+  <TM_Mastery_call_stampede>Табун (+2 зверя, +25% макс. боевой мощи)</TM_Mastery_call_stampede>
+  <TM_Mastery_call_swift>Быстрый зов (-25% маны, -25% КД)</TM_Mastery_call_swift>
+  <TM_Mastery_call_anima>Зов Анимы (+1 зверь, -15% маны, Анима)</TM_Mastery_call_anima>
+  <TM_Mastery_toteml_volt>Высокое напряж. (+1 ранг силы тотема молний)</TM_Mastery_toteml_volt>
+  <TM_Mastery_toteml_endure>Якорь бури (+40% длит., -20% маны)</TM_Mastery_toteml_endure>
+  <TM_Mastery_toteml_wild>Дикий шпиль (+25% длит., Дикий выброс)</TM_Mastery_toteml_wild>
+  <TM_Mastery_toteme_quake>Камень толчков (+1 ранг силы, +1.5 рад. удара)</TM_Mastery_toteme_quake>
+  <TM_Mastery_toteme_endure>Глубокий корень (+40% длит., -20% маны)</TM_Mastery_toteme_endure>
+  <TM_Mastery_toteme_wild>Дикий столп (+25% длит., Дикий выброс)</TM_Mastery_toteme_wild>
+  <TM_Mastery_totemh_bloom>Источник жизни (+1 ранг силы, +25% лечения)</TM_Mastery_totemh_bloom>
+  <TM_Mastery_totemh_endure>Вечнозелёный (+40% длит., -20% маны)</TM_Mastery_totemh_endure>
+  <TM_Mastery_totemh_anima>Храм Анимы (+25% длит., выброс Анимы)</TM_Mastery_totemh_anima>
+  <TM_Mastery_totems_master>Резчик духов (+1 к силе всех 3 тотемов)</TM_Mastery_totems_master>
+  <TM_Mastery_totems_artisan>Крепкое дерево (+35% к длит. всех 3 тотемов)</TM_Mastery_totems_artisan>
+  <TM_Mastery_totems_ley>Тотемы лей-линий (+15% длит., выброс Анимы)</TM_Mastery_totems_ley>
+  <TM_Mastery_enrage_fury>Кровавая ярость (+35% силы Ярости)</TM_Mastery_enrage_fury>
+  <TM_Mastery_enrage_calm>Умеренный гнев (-30% траты настроя, -25% КД)</TM_Mastery_enrage_calm>
+  <TM_Mastery_enrage_wild>Дикое неистовство (+15% силы, Дикий)</TM_Mastery_enrage_wild>
+  <TM_Mastery_hex_potency>Глубокая порча (+25% шанса Сглаза)</TM_Mastery_hex_potency>
+  <TM_Mastery_hex_frugal>Быстрый сглаз (-20% маны, -25% КД)</TM_Mastery_hex_frugal>
+  <TM_Mastery_hex_void>Сглаз Пустоты (+10% шанса, Пустота)</TM_Mastery_hex_void>
+  <TM_Mastery_hexpain_agony>Мучительная боль (+40% урона Боли)</TM_Mastery_hexpain_agony>
+  <TM_Mastery_hexpain_swift>Быстрый удар (-30% маны, -30% КД)</TM_Mastery_hexpain_swift>
+  <TM_Mastery_hexpain_void>Боль Пустоты (+20% урона, выброс Пустоты)</TM_Mastery_hexpain_void>
+  <TM_Mastery_hexcrit_curse>Злой рок (+40% тяжести Крит. провала)</TM_Mastery_hexcrit_curse>
+  <TM_Mastery_hexcrit_swift>Быстрый сбой (-30% маны, -30% КД)</TM_Mastery_hexcrit_swift>
+  <TM_Mastery_hexcrit_void>Сбой Пустоты (+20% тяжести, Пустота)</TM_Mastery_hexcrit_void>
+  <TM_Mastery_hexmind_break>Слом рассудка (+25% шанса срыва)</TM_Mastery_hexmind_break>
+  <TM_Mastery_hexmind_swift>Быстрый страх (-30% маны, -30% КД)</TM_Mastery_hexmind_swift>
+  <TM_Mastery_hexmind_void>Ужас Пустоты (+12% шанса, Пустота)</TM_Mastery_hexmind_void>
+  <TM_Mastery_wolves_alpha>Стая вожака (+2 волка духа, +0.25 ярости)</TM_Mastery_wolves_alpha>
+  <TM_Mastery_wolves_endure>Долгая охота (+40% длит. стаи, -20% КД)</TM_Mastery_wolves_endure>
+  <TM_Mastery_wolves_wild>Дикая стая (+1 волк, Дикий выброс)</TM_Mastery_wolves_wild>
+  <TM_Mastery_guardian_bond>Крепкая связь (+1.5 силы связи Стража)</TM_Mastery_guardian_bond>
+  <TM_Mastery_guardian_swift>Быстрый зов (-25% маны, -25% КД)</TM_Mastery_guardian_swift>
+  <TM_Mastery_guardian_anima>Страж Анимы (+0.5 связи, выброс Анимы)</TM_Mastery_guardian_anima>
+  <TM_Mastery_dismiss_guard_refund>Возврат духа (+20 маны при отзыве)</TM_Mastery_dismiss_guard_refund>
+  <TM_Mastery_dismiss_guard_swift>Тихое прощание (-50% КД, +10% отдыха)</TM_Mastery_dismiss_guard_swift>
+  <TM_Mastery_dismiss_guard_anima>Дар Анимы (выброс Анимы у мага)</TM_Mastery_dismiss_guard_anima>
+  <TM_Mastery_lightlance_pierce>Пронзающее копьё (+30% урона Копья света)</TM_Mastery_lightlance_pierce>
+  <TM_Mastery_lightlance_wide>Широкий луч (+0.6 ширины луча, -15% перезарядки)</TM_Mastery_lightlance_wide>
+  <TM_Mastery_lightlance_anima>Копьё Анимы (+15% урона, +5 Света в плотном эфире, всплеск Анимы)</TM_Mastery_lightlance_anima>
+  <TM_Mastery_lightburst_flare>Ослепительная вспышка (+25% урона, +35% слепоты)</TM_Mastery_lightburst_flare>
+  <TM_Mastery_lightburst_flurry>Шквал вспышек (+1 вспышка, -15% маны)</TM_Mastery_lightburst_flurry>
+  <TM_Mastery_lightburst_anima>Всплеск Анимы (-50% ослепления союзников, всплеск Анимы)</TM_Mastery_lightburst_anima>
+  <TM_Mastery_lightskip_nimble>Ловкий скачок (-20% маны, -25% перезарядки)</TM_Mastery_lightskip_nimble>
+  <TM_Mastery_lightskip_swift>Молниеносный шаг (быстрее полёт, -30% перезарядки)</TM_Mastery_lightskip_swift>
+  <TM_Mastery_lightskip_ley>Скачок Анимы (-15% маны, +8% отдыха в плотном эфире, всплеск Анимы)</TM_Mastery_lightskip_ley>
+  <TM_Mastery_lightskipmass_wide>Широкий ореол (+3 радиус сбора)</TM_Mastery_lightskipmass_wide>
+  <TM_Mastery_lightskipmass_frugal>Экономный перенос (-25% маны, -20% перезарядки)</TM_Mastery_lightskipmass_frugal>
+  <TM_Mastery_lightskipmass_ley>Массовый скачок Анимы (-15% маны, всплеск Анимы на посадке)</TM_Mastery_lightskipmass_ley>
+  <TM_Mastery_lightskipglobal_wide>Великий маяк (+3 радиус сбора)</TM_Mastery_lightskipglobal_wide>
+  <TM_Mastery_lightskipglobal_frugal>Экономный перелёт (-25% маны, -20% перезарядки)</TM_Mastery_lightskipglobal_frugal>
+  <TM_Mastery_lightskipglobal_ley>Глобальный скачок Анимы (-15% маны, всплеск Анимы на вылете)</TM_Mastery_lightskipglobal_ley>
+  <TM_Mastery_refraction_prism>Алмазная призма (+40% энергии преломляющей стены)</TM_Mastery_refraction_prism>
+  <TM_Mastery_refraction_endure>Стойкая стена (+35% длительности, -20% перезарядки)</TM_Mastery_refraction_endure>
+  <TM_Mastery_refraction_anima>Преломление Анимы (-50% расхода на союзников, всплеск Анимы)</TM_Mastery_refraction_anima>
+  <TM_Mastery_sol_radiant>Лучезарный дух (+25 стартовой энергии Света)</TM_Mastery_sol_radiant>
+  <TM_Mastery_sol_frugal>Быстрый призыв (-25% маны, -25% перезарядки)</TM_Mastery_sol_frugal>
+  <TM_Mastery_sol_anima>Дух Анимы (+15 Света в плотном эфире, всплеск Анимы)</TM_Mastery_sol_anima>
+  <TM_Mastery_sol_light_beacon>Радостный маяк (+8% отдыха/радости союзникам, сияние Анимы)</TM_Mastery_sol_light_beacon>
+  <TM_Mastery_sol_light_swift>Быстрое сияние (-40% перезарядки)</TM_Mastery_sol_light_swift>
+  <TM_Mastery_sol_light_anima>Свет Анимы (всплеск Анимы в центре света)</TM_Mastery_sol_light_anima>
+  <TM_Mastery_sol_eq_surge>Приток света (+12 бонусной энергии Света магу)</TM_Mastery_sol_eq_surge>
+  <TM_Mastery_sol_eq_swift>Быстрое выравнивание (-35% перезарядки)</TM_Mastery_sol_eq_swift>
+  <TM_Mastery_sol_eq_anima>Баланс Анимы (+8% маны в плотном эфире, всплеск Анимы)</TM_Mastery_sol_eq_anima>
+  <TM_Mastery_prediction_sharp>Острое предвидение (+1 ранг Предвидения)</TM_Mastery_prediction_sharp>
+  <TM_Mastery_prediction_frugal>Лёгкая прозорливость (-25% маны, -25% перезарядки)</TM_Mastery_prediction_frugal>
+  <TM_Mastery_prediction_void>Предвидение Пустоты (+8% отдыха в плотном эфире, всплеск Пустоты)</TM_Mastery_prediction_void>
+  <TM_Mastery_alterfate_certain>Твёрдая рука (+15% шанс отмены события)</TM_Mastery_alterfate_certain>
+  <TM_Mastery_alterfate_swift>Быстрая правка (-20% маны, -25% перезарядки)</TM_Mastery_alterfate_swift>
+  <TM_Mastery_alterfate_void>Правка Пустоты (+12% маны при отмене, всплеск Пустоты)</TM_Mastery_alterfate_void>
+  <TM_Mastery_reversetime_restore>Глубокое восстановление (+40% починки, свежести и длит. союзникам)</TM_Mastery_reversetime_restore>
+  <TM_Mastery_reversetime_reach>Быстрый откат (-15% маны, -25% перезарядки)</TM_Mastery_reversetime_reach>
+  <TM_Mastery_reversetime_void>Откат Пустоты (+25% длит. ослабления врагам, всплеск Пустоты)</TM_Mastery_reversetime_void>
+  <TM_Mastery_stasis_deep>Глубокий стазис (+35% длительности заморозки)</TM_Mastery_stasis_deep>
+  <TM_Mastery_stasis_wide>Широкий стазис (+25% радиуса, -20% перезарядки)</TM_Mastery_stasis_wide>
+  <TM_Mastery_stasis_void>Стазис Пустоты (+20% пробития заклинаний, всплеск Пустоты)</TM_Mastery_stasis_void>
+  <TM_Mastery_timemark_endure>Долгий якорь (+40% длительности метки)</TM_Mastery_timemark_endure>
+  <TM_Mastery_timemark_swift>Быстрый якорь (-25% маны, -25% перезарядки)</TM_Mastery_timemark_swift>
+  <TM_Mastery_timemark_void>Якорь Пустоты (+6% отдыха в плотном эфире, всплеск Пустоты)</TM_Mastery_timemark_void>
+  <TM_Mastery_recall_ward>Безопасный возврат (двойная неуязвимость, лечение 4 урона)</TM_Mastery_recall_ward>
+  <TM_Mastery_recall_sanity>Ясный разум (без психоза при посмертном возврате)</TM_Mastery_recall_sanity>
+  <TM_Mastery_recall_void>Возврат Пустоты (+10% маны в плотном эфире, всплеск Пустоты)</TM_Mastery_recall_void>
+  <TM_Mastery_pray_ardent>Пылкая надежда (-35% интервал пульсации ауры)</TM_Mastery_pray_ardent>
+  <TM_Mastery_pray_frugal>Быстрая молитва (-20% маны, -25% перезарядки)</TM_Mastery_pray_frugal>
+  <TM_Mastery_pray_anima>Надежда Анимы (+8% отдыха/радости в плотном эфире, всплеск Анимы)</TM_Mastery_pray_anima>
+  <TM_Mastery_palshield_bulwark>Священный оплот (+0.20 прочности щита при применении)</TM_Mastery_palshield_bulwark>
+  <TM_Mastery_palshield_endure>Стойкая эгида (+40% длительности щита, -15% перезарядки)</TM_Mastery_palshield_endure>
+  <TM_Mastery_palshield_anima>Щит Анимы (лечит 4 урона в плотном эфире, всплеск Анимы)</TM_Mastery_palshield_anima>
+  <TM_Mastery_valiant_impact>Сокрушительный рывок (+25% урона, +0.15 щита при приземлении)</TM_Mastery_valiant_impact>
+  <TM_Mastery_valiant_blitz>Широкий рывок (+25% радиуса, -20% перезарядки)</TM_Mastery_valiant_blitz>
+  <TM_Mastery_valiant_anima>Рывок Анимы (+12% урона, +8% маны в плотном эфире, всплеск Анимы)</TM_Mastery_valiant_anima>
+  <TM_Mastery_overwhelm_wrath>Праведный гнев (+30% урона, +1 кольцо взрыва)</TM_Mastery_overwhelm_wrath>
+  <TM_Mastery_overwhelm_ward>Вспышка эгиды (+40% неуязвимости союзникам, -20% перезарядки)</TM_Mastery_overwhelm_ward>
+  <TM_Mastery_overwhelm_anima>Сокрушение Анимы (+15% урона, лечит союзников на 3 в плотном эфире)</TM_Mastery_overwhelm_anima>
+  <TM_Mastery_holywrath_smite>Буря кар (+30% урона, +2 удара светом)</TM_Mastery_holywrath_smite>
+  <TM_Mastery_holywrath_grace>Божья милость (+50% неуязвимости союзникам, +35% лечения)</TM_Mastery_holywrath_grace>
+  <TM_Mastery_holywrath_anima>Гнев Анимы (+15% урона, +35% по нежити, всплеск Анимы)</TM_Mastery_holywrath_anima>
+  <TM_Mastery_advheal_potency>Сияющее исцеление (+35% лечения, +30% по нежити)</TM_Mastery_advheal_potency>
+  <TM_Mastery_advheal_triage>Быстрая помощь (+2 раны за каст, -20% перезарядки)</TM_Mastery_advheal_triage>
+  <TM_Mastery_advheal_anima>Исцеление Анимы (+8% отдыха в плотном эфире, всплеск Анимы)</TM_Mastery_advheal_anima>
+  <TM_Mastery_healcircle_bloom>Священное цветение (+35% лечения за волну)</TM_Mastery_healcircle_bloom>
+  <TM_Mastery_healcircle_endure>Долгий круг (+35% длительности, -15% перезарядки)</TM_Mastery_healcircle_endure>
+  <TM_Mastery_healcircle_anima>Круг Анимы (+15% лечения в плотном эфире, всплеск Анимы)</TM_Mastery_healcircle_anima>
+  <TM_Mastery_bestow_vigour>Благодатная сила (+15% отдыха и +10% сытости цели)</TM_Mastery_bestow_vigour>
+  <TM_Mastery_bestow_swift>Быстрое благословение (-20% маны, -25% перезарядки)</TM_Mastery_bestow_swift>
+  <TM_Mastery_bestow_anima>Сила Анимы (лечит цель на 5 в плотном эфире, всплеск Анимы)</TM_Mastery_bestow_anima>
+  <TM_Mastery_resurrect_pure>Чистое воскрешение (-50% штрафов навыков/здоровья, снимает психоз)</TM_Mastery_resurrect_pure>
+  <TM_Mastery_resurrect_swift>Быстрое воскрешение (на 40% быстрее ритуал, -20% перезарядки)</TM_Mastery_resurrect_swift>
+  <TM_Mastery_resurrect_anima>Воскрешение Анимы (+25% отдыха/сытости цели, всплеск Анимы)</TM_Mastery_resurrect_anima>
+  <TM_Mastery_bardtr_vigor>Бодрая ария (-20% маны)</TM_Mastery_bardtr_vigor>
+  <TM_Mastery_bardtr_tempo>Быстрый темп (-30% перезарядки)</TM_Mastery_bardtr_tempo>
+  <TM_Mastery_bardtr_anima>Каденция Анимы (всплеск Анимы у барда)</TM_Mastery_bardtr_anima>
+  <TM_Mastery_entertain_jubilant>Ликующая песня (усиленная аура настроения)</TM_Mastery_entertain_jubilant>
+  <TM_Mastery_entertain_frugal>Лёгкий напев (-25% маны, -25% перезарядки)</TM_Mastery_entertain_frugal>
+  <TM_Mastery_entertain_anima>Баллада Анимы (всплеск Анимы у барда)</TM_Mastery_entertain_anima>
+  <TM_Mastery_lullaby_deep>Глубокий сон (+15% шанс усыпления)</TM_Mastery_lullaby_deep>
+  <TM_Mastery_lullaby_soft>Тихое пение (-20% маны, -25% перезарядки)</TM_Mastery_lullaby_soft>
+  <TM_Mastery_lullaby_anima>Колыбельная Анимы (всплеск Анимы у цели)</TM_Mastery_lullaby_anima>
+  <TM_Mastery_battlehymn_fervor>Яростный гимн (усиленный боевой гимн)</TM_Mastery_battlehymn_fervor>
+  <TM_Mastery_battlehymn_frugal>Ровный марш (-20% маны, -25% перезарядки)</TM_Mastery_battlehymn_frugal>
+  <TM_Mastery_battlehymn_anima>Гимн Анимы (всплеск Анимы у барда)</TM_Mastery_battlehymn_anima>
+  <TM_Mastery_enchbody_fortify>Укреплённое тело (+0.75 силы чар тела)</TM_Mastery_enchbody_fortify>
+  <TM_Mastery_enchbody_swift>Быстрая защита (-20% маны, -25% перезарядки)</TM_Mastery_enchbody_swift>
+  <TM_Mastery_enchbody_ley>Тело Анимы (всплеск Анимы у мага)</TM_Mastery_enchbody_ley>
+  <TM_Mastery_enchaura_radiant>Сияющая аура (+0.75 силы чар ауры)</TM_Mastery_enchaura_radiant>
+  <TM_Mastery_enchaura_swift>Лёгкая аура (-20% маны, -25% перезарядки)</TM_Mastery_enchaura_swift>
+  <TM_Mastery_enchaura_ley>Аура Анимы (всплеск Анимы у мага)</TM_Mastery_enchaura_ley>
+  <TM_Mastery_transmute_bounty>Богатая алхимия (усиленная трансмутация)</TM_Mastery_transmute_bounty>
+  <TM_Mastery_transmute_swift>Быстрая трансмутация (-25% маны, -25% перезарядки)</TM_Mastery_transmute_swift>
+  <TM_Mastery_transmute_void>Трансмутация Пустоты (всплеск Пустоты у цели)</TM_Mastery_transmute_void>
+  <TM_Mastery_enchstone_craft>Экономная огранка (-20% маны)</TM_Mastery_enchstone_craft>
+  <TM_Mastery_enchstone_swift>Быстрая огранка (-30% перезарядки)</TM_Mastery_enchstone_swift>
+  <TM_Mastery_enchstone_ley>Камень Анимы (всплеск Анимы у цели)</TM_Mastery_enchstone_ley>
+  <TM_Mastery_disstone_refund>Возврат маны (+15% маны при снятии)</TM_Mastery_disstone_refund>
+  <TM_Mastery_disstone_swift>Тихий раскол (-50% перезарядки)</TM_Mastery_disstone_swift>
+  <TM_Mastery_disstone_ley>Раскол Анимы (всплеск Анимы у мага)</TM_Mastery_disstone_ley>
+  <TM_Mastery_enchwpn_keen>Острая руна (+0.75 силы чар оружия)</TM_Mastery_enchwpn_keen>
+  <TM_Mastery_enchwpn_frugal>Быстрая руна (-25% маны, -25% перезарядки)</TM_Mastery_enchwpn_frugal>
+  <TM_Mastery_enchwpn_ley>Руна Анимы (всплеск Анимы у цели)</TM_Mastery_enchwpn_ley>
+  <TM_Mastery_diswpn_refund>Поглощение руны (+15% маны при снятии)</TM_Mastery_diswpn_refund>
+  <TM_Mastery_diswpn_swift>Быстрое снятие (-50% перезарядки)</TM_Mastery_diswpn_swift>
+  <TM_Mastery_diswpn_ley>Снятие Анимы (всплеск Анимы у мага)</TM_Mastery_diswpn_ley>
+  <TM_Mastery_shape_endure>Долгий облик (+35% длительности превращения)</TM_Mastery_shape_endure>
+  <TM_Mastery_shape_swift>Быстрое превращение (-20% маны, -25% перезарядки)</TM_Mastery_shape_swift>
+  <TM_Mastery_shape_wild>Дикий облик (Дикий всплеск у мага)</TM_Mastery_shape_wild>
+  <TM_Mastery_shapedw_feral>Лютая выносливость (+35% длит. лютоволка)</TM_Mastery_shapedw_feral>
+  <TM_Mastery_shapedw_swift>Быстрый волк (-20% маны, -25% перезарядки)</TM_Mastery_shapedw_swift>
+  <TM_Mastery_shapedw_wild>Дикий волк (Дикий всплеск у мага)</TM_Mastery_shapedw_wild>
+  <TM_Mastery_nightshade_venom>Змеиный яд (+25% урона токсина)</TM_Mastery_nightshade_venom>
+  <TM_Mastery_nightshade_light>Лёгкая доза (-25% выносл., -30% перезарядки)</TM_Mastery_nightshade_light>
+  <TM_Mastery_nightshade_miasma>Некротический покров (всплеск Некротики у бойца)</TM_Mastery_nightshade_miasma>
+  <TM_Mastery_veil_endure>Глубокая вуаль (+35% длит. невидимости)</TM_Mastery_veil_endure>
+  <TM_Mastery_veil_wide>Широкий покров (+30% радиус дымки, -20% перезарядки)</TM_Mastery_veil_wide>
+  <TM_Mastery_veil_void>Вуаль Пустоты (всплеск Пустоты у бойца)</TM_Mastery_veil_void>
+  <TM_Mastery_soulbond_deep>Глубокая связь (+0.75 силы связи душ)</TM_Mastery_soulbond_deep>
+  <TM_Mastery_soulbond_frugal>Лёгкий пакт (-25% маны, -25% перезарядки)</TM_Mastery_soulbond_frugal>
+  <TM_Mastery_soulbond_void>Пакт Пустоты (всплеск Пустоты у цели)</TM_Mastery_soulbond_void>
+  <TM_Mastery_shadowcall_swift>Быстрый зов (-20% маны, -30% перезарядки)</TM_Mastery_shadowcall_swift>
+  <TM_Mastery_shadowcall_ward>Защитный зов (краткая неуязвимость, -20% перезарядки)</TM_Mastery_shadowcall_ward>
+  <TM_Mastery_shadowcall_void>Зов Пустоты (всплеск Пустоты у мага)</TM_Mastery_shadowcall_void>
+  <TM_Mastery_shadowstep_swift>Быстрый шаг (-20% маны, -30% перезарядки)</TM_Mastery_shadowstep_swift>
+  <TM_Mastery_shadowstep_ward>Защитный шаг (краткая неуязвимость, -20% перезарядки)</TM_Mastery_shadowstep_ward>
+  <TM_Mastery_shadowstep_void>Шаг Пустоты (всплеск Пустоты у мага)</TM_Mastery_shadowstep_void>
+  <TM_Mastery_dominate_crush>Сокрушительная воля (+1 ранг универсальности)</TM_Mastery_dominate_crush>
+  <TM_Mastery_dominate_swift>Быстрый приказ (-20% маны, -25% перезарядки)</TM_Mastery_dominate_swift>
+  <TM_Mastery_dominate_void>Приказ Пустоты (всплеск Пустоты у цели)</TM_Mastery_dominate_void>
+  <TM_Mastery_repulsion_force>Ударная волна (+30% силы отброса, +25% урона)</TM_Mastery_repulsion_force>
+  <TM_Mastery_repulsion_swift>Быстрый импульс (-20% маны, -25% перезарядки)</TM_Mastery_repulsion_swift>
+  <TM_Mastery_repulsion_void>Импульс Пустоты (всплеск Пустоты у цели)</TM_Mastery_repulsion_void>
+  <TM_Mastery_scorn_bulwark>Грозное презрение (+25% урона, +30 к щиту)</TM_Mastery_scorn_bulwark>
+  <TM_Mastery_scorn_wide>Широкий взрыв (+1.5 радиуса, -20% перезарядки)</TM_Mastery_scorn_wide>
+  <TM_Mastery_scorn_void>Презрение Пустоты (всплеск Пустоты на посадке)</TM_Mastery_scorn_void>
+  <TM_Mastery_psyshock_surge>Перегрузка разума (+30% урона и оглушения)</TM_Mastery_psyshock_surge>
+  <TM_Mastery_psyshock_wide>Цепное эхо (+2 макс. радиус, -20% перезарядки)</TM_Mastery_psyshock_wide>
+  <TM_Mastery_psyshock_void>Шок Пустоты (всплеск Пустоты у цели)</TM_Mastery_psyshock_void>
+  <TM_Mastery_summondemon_frugal>Лёгкая жертва (-25% маны)</TM_Mastery_summondemon_frugal>
+  <TM_Mastery_summondemon_swift>Быстрый ритуал (-25% перезарядки)</TM_Mastery_summondemon_swift>
+  <TM_Mastery_summondemon_void>Врата Пустоты (всплеск Пустоты у цели)</TM_Mastery_summondemon_void>
+  <TM_Mastery_spposs_deep>Глубокое вселение (-20% маны)</TM_Mastery_spposs_deep>
+  <TM_Mastery_spposs_swift>Быстрое вселение (-30% перезарядки)</TM_Mastery_spposs_swift>
+  <TM_Mastery_spposs_void>Вселение Пустоты (всплеск Пустоты у цели)</TM_Mastery_spposs_void>
+  <TM_Mastery_spdrain_frugal>Лёгкий сифон (-25% маны)</TM_Mastery_spdrain_frugal>
+  <TM_Mastery_spdrain_swift>Быстрый сифон (-30% перезарядки)</TM_Mastery_spdrain_swift>
+  <TM_Mastery_spdrain_miasma>Некротический сифон (всплеск Некротики у цели)</TM_Mastery_spdrain_miasma>
+  <TM_Mastery_distort_potency>Сильное искажение (+35% силы искажения)</TM_Mastery_distort_potency>
+  <TM_Mastery_distort_wide>Широкий импульс (+25% радиуса, -20% перезарядки)</TM_Mastery_distort_wide>
+  <TM_Mastery_distort_void>Искажение Пустоты (всплеск Пустоты у цели)</TM_Mastery_distort_void>
+  <TM_Mastery_spanimal_endure>Стойкие духи (+40% длительности призыва)</TM_Mastery_spanimal_endure>
+  <TM_Mastery_spanimal_swift>Быстрая стая (-20% маны, -25% перезарядки)</TM_Mastery_spanimal_swift>
+  <TM_Mastery_spanimal_anima>Стая Анимы (всплеск Анимы у цели)</TM_Mastery_spanimal_anima>
+  <TM_Mastery_sprally_pack>Великая стая (+3 макс. волков-духов)</TM_Mastery_sprally_pack>
+  <TM_Mastery_sprally_wide>Широкий зов (+3 радиуса, -20% перезарядки)</TM_Mastery_sprally_wide>
+  <TM_Mastery_sprally_miasma>Некротический сбор (всплеск Некротики у мага)</TM_Mastery_sprally_miasma>
+  <TM_Mastery_spstorm_fury>Бушующая буря (+30% урона бури)</TM_Mastery_spstorm_fury>
+  <TM_Mastery_spstorm_endure>Долгая буря (+35% длительности, -20% перезарядки)</TM_Mastery_spstorm_endure>
+  <TM_Mastery_spstorm_void>Буря Пустоты (всплеск Пустоты у цели)</TM_Mastery_spstorm_void>
+  <TM_Mastery_ctrlstorm_swift>Мгновенный приказ (-50% перезарядки)</TM_Mastery_ctrlstorm_swift>
+  <TM_Mastery_ctrlstorm_frugal>Лёгкий приказ (-30% маны)</TM_Mastery_ctrlstorm_frugal>
+  <TM_Mastery_ctrlstorm_void>Приказ Пустоты (всплеск Пустоты у цели)</TM_Mastery_ctrlstorm_void>
+  <TM_Mastery_golemancy_frugal>Лёгкое ремесло (-25% маны)</TM_Mastery_golemancy_frugal>
+  <TM_Mastery_golemancy_swift>Быстрое ремесло (-30% перезарядки)</TM_Mastery_golemancy_swift>
+  <TM_Mastery_golemancy_ley>Ремесло Анимы (всплеск Анимы у мага)</TM_Mastery_golemancy_ley>
+  <TM_Mastery_runecarve_frugal>Лёгкая руна (-25% маны)</TM_Mastery_runecarve_frugal>
+  <TM_Mastery_runecarve_swift>Быстрая руна (-30% перезарядки)</TM_Mastery_runecarve_swift>
+  <TM_Mastery_runecarve_ley>Резьба Анимы (всплеск Анимы у мага)</TM_Mastery_runecarve_ley>
+  <TM_Mastery_branding_frugal>Лёгкая метка (-25% маны)</TM_Mastery_branding_frugal>
+  <TM_Mastery_branding_swift>Быстрая метка (-30% перезарядки)</TM_Mastery_branding_swift>
+  <TM_Mastery_branding_ley>Метка Анимы (всплеск Анимы у мага)</TM_Mastery_branding_ley>
+  <TM_Mastery_bsiphon_potency>Сильная метка сифона (+0.5 силы)</TM_Mastery_bsiphon_potency>
+  <TM_Mastery_bsiphon_frugal>Быстрый сифон (-25% маны, -25% перезарядки)</TM_Mastery_bsiphon_frugal>
+  <TM_Mastery_bsiphon_ley>Сифон Анимы (всплеск Анимы у цели)</TM_Mastery_bsiphon_ley>
+  <TM_Mastery_bfitness_potency>Сильная метка выносливости (+0.5 силы)</TM_Mastery_bfitness_potency>
+  <TM_Mastery_bfitness_frugal>Быстрая выносливость (-25% маны, -25% перезарядки)</TM_Mastery_bfitness_frugal>
+  <TM_Mastery_bfitness_ley>Выносливость Анимы (всплеск Анимы у цели)</TM_Mastery_bfitness_ley>
+  <TM_Mastery_bemotion_potency>Сильная метка эмоций (+0.5 силы)</TM_Mastery_bemotion_potency>
+  <TM_Mastery_bemotion_frugal>Быстрые эмоции (-25% маны, -25% перезарядки)</TM_Mastery_bemotion_frugal>
+  <TM_Mastery_bemotion_ley>Эмоции Анимы (всплеск Анимы у цели)</TM_Mastery_bemotion_ley>
+  <TM_Mastery_bvital_potency>Сильная метка живучести (+0.5 силы)</TM_Mastery_bvital_potency>
+  <TM_Mastery_bvital_frugal>Быстрая живучесть (-25% маны, -25% перезарядки)</TM_Mastery_bvital_frugal>
+  <TM_Mastery_bvital_ley>Живучесть Анимы (всплеск Анимы у цели)</TM_Mastery_bvital_ley>
+  <TM_Mastery_bprot_potency>Сильная метка защиты (+0.5 силы)</TM_Mastery_bprot_potency>
+  <TM_Mastery_bprot_frugal>Быстрая защита (-25% маны, -25% перезарядки)</TM_Mastery_bprot_frugal>
+  <TM_Mastery_bprot_ley>Защита Анимы (всплеск Анимы у цели)</TM_Mastery_bprot_ley>
+  <TM_Mastery_baware_potency>Сильная метка чутья (+0.5 силы)</TM_Mastery_baware_potency>
+  <TM_Mastery_baware_frugal>Быстрое чутьё (-25% маны, -25% перезарядки)</TM_Mastery_baware_frugal>
+  <TM_Mastery_baware_ley>Чутьё Анимы (всплеск Анимы у цели)</TM_Mastery_baware_ley>
+  <TM_Mastery_disbrand_refund>Возврат метки (+15% маны при снятии)</TM_Mastery_disbrand_refund>
+  <TM_Mastery_disbrand_swift>Быстрая очистка (-50% перезарядки)</TM_Mastery_disbrand_swift>
+  <TM_Mastery_disbrand_ley>Очистка Анимы (всплеск Анимы у мага)</TM_Mastery_disbrand_ley>
+  <TM_Mastery_sigsurge_frugal>Лёгкий всплеск (-25% маны)</TM_Mastery_sigsurge_frugal>
+  <TM_Mastery_sigsurge_swift>Быстрый всплеск (-35% перезарядки)</TM_Mastery_sigsurge_swift>
+  <TM_Mastery_sigsurge_ley>Сигил Анимы (всплеск Анимы у мага)</TM_Mastery_sigsurge_ley>
+  <TM_Mastery_sigdrain_frugal>Лёгкое истощение (-25% маны)</TM_Mastery_sigdrain_frugal>
+  <TM_Mastery_sigdrain_swift>Быстрое истощение (-35% перезарядки)</TM_Mastery_sigdrain_swift>
+  <TM_Mastery_sigdrain_ley>Истощение Пустоты (всплеск Пустоты у мага)</TM_Mastery_sigdrain_ley>
+  <TM_Mastery_diswall_refund>Возврат стены (+15% маны при снятии)</TM_Mastery_diswall_refund>
+  <TM_Mastery_diswall_swift>Быстрое снятие (-50% перезарядки)</TM_Mastery_diswall_swift>
+  <TM_Mastery_diswall_ley>Снятие Анимы (всплеск Анимы у мага)</TM_Mastery_diswall_ley>
+  <TM_Mastery_empathy_calm>Спокойный разум (-20% маны)</TM_Mastery_empathy_calm>
+  <TM_Mastery_empathy_swift>Быстрая эмпатия (-30% перезарядки)</TM_Mastery_empathy_swift>
+  <TM_Mastery_empathy_anima>Эмпатия Анимы (всплеск Анимы у мага)</TM_Mastery_empathy_anima>
+  <TM_Mastery_mindkill_dread>Волна ужаса (+35% сжигания настроения)</TM_Mastery_mindkill_dread>
+  <TM_Mastery_mindkill_wide>Широкая волна (+25% радиуса, -20% перезарядки)</TM_Mastery_mindkill_wide>
+  <TM_Mastery_mindkill_void>Волна Пустоты (всплеск Пустоты у мага)</TM_Mastery_mindkill_void>
+  <TM_Mastery_suppaura_calm>Лёгкое подавление (-20% маны)</TM_Mastery_suppaura_calm>
+  <TM_Mastery_suppaura_swift>Быстрое переключение (-30% перезарядки)</TM_Mastery_suppaura_swift>
+  <TM_Mastery_suppaura_void>Аура Пустоты (всплеск Пустоты у мага)</TM_Mastery_suppaura_void>
+  <TM_Mastery_harvestp_frugal>Лёгкая жатва (-25% маны)</TM_Mastery_harvestp_frugal>
+  <TM_Mastery_harvestp_swift>Быстрая жатва (-30% перезарядки)</TM_Mastery_harvestp_swift>
+  <TM_Mastery_harvestp_anima>Жатва Анимы (всплеск Анимы у цели)</TM_Mastery_harvestp_anima>
+  <TM_Mastery_incitep_frugal>Лёгкое вдохновение (-25% маны)</TM_Mastery_incitep_frugal>
+  <TM_Mastery_incitep_swift>Быстрое вдохновение (-30% перезарядки)</TM_Mastery_incitep_swift>
+  <TM_Mastery_incitep_anima>Искра Анимы (всплеск Анимы у цели)</TM_Mastery_incitep_anima>
+  <TM_Mastery_symbiosis_bond>Глубокий симбиоз (+0.75 силы связи)</TM_Mastery_symbiosis_bond>
+  <TM_Mastery_symbiosis_swift>Быстрая связь (-20% маны, -25% перезарядки)</TM_Mastery_symbiosis_swift>
+  <TM_Mastery_symbiosis_anima>Связь Анимы (всплеск Анимы у цели)</TM_Mastery_symbiosis_anima>
+  <TM_Mastery_fadeemo_gentle>Мягкое угасание (-35% цены настроения)</TM_Mastery_fadeemo_gentle>
+  <TM_Mastery_fadeemo_swift>Быстрое угасание (-25% маны, -25% перезарядки)</TM_Mastery_fadeemo_swift>
+  <TM_Mastery_fadeemo_void>Угасание Пустоты (всплеск Пустоты у цели)</TM_Mastery_fadeemo_void>
+  <TM_Mastery_elemice_razor>Острый лёд (+25% урона)</TM_Mastery_elemice_razor>
+  <TM_Mastery_elemice_rapid>Быстрый лёд (-25% перезарядки)</TM_Mastery_elemice_rapid>
+  <TM_Mastery_elemice_void>Лёд Пустоты (всплеск Пустоты у цели)</TM_Mastery_elemice_void>
+  <TM_Mastery_elemfire_searing>Жгучий огонь (+25% урона)</TM_Mastery_elemfire_searing>
+  <TM_Mastery_elemfire_rapid>Быстрый огонь (-25% перезарядки)</TM_Mastery_elemfire_rapid>
+  <TM_Mastery_elemfire_wild>Дикий огонь (Дикий всплеск у цели)</TM_Mastery_elemfire_wild>
+  <TM_Mastery_chaos_surge>Отток хаоса (+15% маны при смене)</TM_Mastery_chaos_surge>
+  <TM_Mastery_chaos_swift>Быстрая смена (-25% маны, -25% перезарядки)</TM_Mastery_chaos_swift>
+  <TM_Mastery_chaos_wild>Дикий хаос (Дикий всплеск у мага)</TM_Mastery_chaos_wild>
+  <TM_Mastery_wclear_tailwind>Сильный ветер (+1 ранг ветра)</TM_Mastery_wclear_tailwind>
+  <TM_Mastery_wclear_swift>Быстрое прояснение (-25% маны, -30% перезарядки)</TM_Mastery_wclear_swift>
+  <TM_Mastery_wclear_anima>Небеса Анимы (всплеск Анимы у мага)</TM_Mastery_wclear_anima>
+  <TM_Mastery_wwarm_endure>Долгое тепло (+35% длительности фронта)</TM_Mastery_wwarm_endure>
+  <TM_Mastery_wwarm_swift>Быстрый фронт (-20% маны, -25% перезарядки)</TM_Mastery_wwarm_swift>
+  <TM_Mastery_wwarm_wild>Дикий зной (Дикий всплеск у мага)</TM_Mastery_wwarm_wild>
+  <TM_Mastery_wcool_endure>Долгий холод (+35% длительности фронта)</TM_Mastery_wcool_endure>
+  <TM_Mastery_wcool_swift>Быстрый холод (-20% маны, -25% перезарядки)</TM_Mastery_wcool_swift>
+  <TM_Mastery_wcool_void>Холод Пустоты (всплеск Пустоты у мага)</TM_Mastery_wcool_void>
+  <TM_Mastery_wfallout_purge>Глубокое очищение (+1 ранг рассеивания)</TM_Mastery_wfallout_purge>
+  <TM_Mastery_wfallout_swift>Быстрое очищение (-25% маны, -25% перезарядки)</TM_Mastery_wfallout_swift>
+  <TM_Mastery_wfallout_anima>Очищение Анимы (всплеск Анимы у мага)</TM_Mastery_wfallout_anima>
+  <TM_Mastery_waurora_endure>Долгое сияние (+35% длительности)</TM_Mastery_waurora_endure>
+  <TM_Mastery_waurora_swift>Быстрое сияние (-20% маны, -25% перезарядки)</TM_Mastery_waurora_swift>
+  <TM_Mastery_waurora_anima>Сияние Анимы (всплеск Анимы у мага)</TM_Mastery_waurora_anima>
+  <TM_Mastery_wsovereign_endure>Долгое святилище (+35% длительности)</TM_Mastery_wsovereign_endure>
+  <TM_Mastery_wsovereign_swift>Быстрое святилище (-20% маны, -25% перезарядки)</TM_Mastery_wsovereign_swift>
+  <TM_Mastery_wsovereign_anima>Небо Анимы (всплеск Анимы у мага)</TM_Mastery_wsovereign_anima>
+  <TM_Mastery_herbalist_yield>Богатый сбор (+5 трав при касте)</TM_Mastery_herbalist_yield>
+  <TM_Mastery_herbalist_brisk>Быстрый сбор (-25% перезарядки)</TM_Mastery_herbalist_brisk>
+  <TM_Mastery_herbalist_anima>Корни Анимы (всплеск Анимы)</TM_Mastery_herbalist_anima>
+  <TM_Mastery_poisonflask_linger>Стойкий яд (+35% длительности облака)</TM_Mastery_poisonflask_linger>
+  <TM_Mastery_poisonflask_wide>Широкое облако (+25% радиус, -25% КД)</TM_Mastery_poisonflask_wide>
+  <TM_Mastery_poisonflask_miasma>Флакон миазмов (всплеск Некротики)</TM_Mastery_poisonflask_miasma>
+  <TM_Mastery_elixir_potent>Концентрированный эликсир (+30% силы)</TM_Mastery_elixir_potent>
+  <TM_Mastery_elixir_brisk>Быстрый глоток (-30% перезарядки)</TM_Mastery_elixir_brisk>
+  <TM_Mastery_elixir_anima>Эликсир Анимы (всплеск Анимы)</TM_Mastery_elixir_anima>
+  <TM_Mastery_fireflask_wide>Широкая пена (+25% радиуса тушения)</TM_Mastery_fireflask_wide>
+  <TM_Mastery_fireflask_quick>Быстрое тушение (-30% перезарядки)</TM_Mastery_fireflask_quick>
+  <TM_Mastery_fireflask_anima>Охлаждающая дымка (всплеск Анимы)</TM_Mastery_fireflask_anima>
+  <TM_Mastery_clarity_lucid>Ясная доза (+10% маны заклинателю)</TM_Mastery_clarity_lucid>
+  <TM_Mastery_clarity_brisk>Быстрая ясность (-30% перезарядки)</TM_Mastery_clarity_brisk>
+  <TM_Mastery_clarity_ley>Ясность лей-линий (всплеск Анимы)</TM_Mastery_clarity_ley>
+  <TM_Mastery_bliss_serene>Спокойный глоток (+8% выносливости)</TM_Mastery_bliss_serene>
+  <TM_Mastery_bliss_brisk>Быстрое блаженство (-30% перезарядки)</TM_Mastery_bliss_brisk>
+  <TM_Mastery_bliss_anima>Блаженство Анимы (всплеск Анимы)</TM_Mastery_bliss_anima>
+  <TM_Mastery_antitoxin_pure>Чистый антитоксин (+40% к очищению)</TM_Mastery_antitoxin_pure>
+  <TM_Mastery_antitoxin_swift>Быстрый антитоксин (-30% перезарядки)</TM_Mastery_antitoxin_swift>
+  <TM_Mastery_antitoxin_anima>Детокс Анимы (всплеск Анимы)</TM_Mastery_antitoxin_anima>
+  <TM_Mastery_goldenhr_triage>Глубокий триаж (7 ОЗ за импульс)</TM_Mastery_goldenhr_triage>
+  <TM_Mastery_goldenhr_swift>Быстрый набор (-20% перезарядки)</TM_Mastery_goldenhr_swift>
+  <TM_Mastery_goldenhr_anima>Оберег Анимы (всплеск Анимы)</TM_Mastery_goldenhr_anima>
+  <TM_Mastery_bladefocus_edge>Отточенная стойка (-20% выносливости)</TM_Mastery_bladefocus_edge>
+  <TM_Mastery_bladefocus_swift>Быстрая стойка (-30% перезарядки)</TM_Mastery_bladefocus_swift>
+  <TM_Mastery_bladefocus_gale>Стойка бури (всплеск Дикого порыва)</TM_Mastery_bladefocus_gale>
+  <TM_Mastery_bladeart_vigor>Бодрая форма (-20% выносливости)</TM_Mastery_bladeart_vigor>
+  <TM_Mastery_bladeart_swift>Быстрая тренировка (-30% перезарядки)</TM_Mastery_bladeart_swift>
+  <TM_Mastery_bladeart_gale>Тело бури (всплеск Дикого порыва)</TM_Mastery_bladeart_gale>
+  <TM_Mastery_seismic_rend>Разрывающий разрез (+30% урона)</TM_Mastery_seismic_rend>
+  <TM_Mastery_seismic_swift>Быстрый разрез (-20% выносл., -25% КД)</TM_Mastery_seismic_swift>
+  <TM_Mastery_seismic_gale>Разрез бури (+15% урона, всплеск)</TM_Mastery_seismic_gale>
+  <TM_Mastery_phasestk_crit>Смертельная фаза (+30% урона)</TM_Mastery_phasestk_crit>
+  <TM_Mastery_phasestk_swift>Быстрая фаза (-20% выносл., -25% КД)</TM_Mastery_phasestk_swift>
+  <TM_Mastery_phasestk_void>Фаза Пустоты (+12% урона, всплеск)</TM_Mastery_phasestk_void>
+  <TM_Mastery_prov_aura_firm>Устойчивое снабжение (-15% выносл.)</TM_Mastery_prov_aura_firm>
+  <TM_Mastery_prov_aura_swift>Быстрый приказ (-30% перезарядки)</TM_Mastery_prov_aura_swift>
+  <TM_Mastery_prov_aura_anima>Снабжение Анимой (всплеск Анимы)</TM_Mastery_prov_aura_anima>
+  <TM_Mastery_task_aura_drive>Неутомимый напор (-15% выносл.)</TM_Mastery_task_aura_drive>
+  <TM_Mastery_task_aura_swift>Быстрый приказ (-30% перезарядки)</TM_Mastery_task_aura_swift>
+  <TM_Mastery_task_aura_ley>Лей-напор (всплеск, +5% выносл.)</TM_Mastery_task_aura_ley>
+  <TM_Mastery_cmd_aura_resolve>Железная воля (-15% выносл.)</TM_Mastery_cmd_aura_resolve>
+  <TM_Mastery_cmd_aura_swift>Быстрый приказ (-30% перезарядки)</TM_Mastery_cmd_aura_swift>
+  <TM_Mastery_cmd_aura_anima>Знамя Анимы (всплеск Анимы)</TM_Mastery_cmd_aura_anima>
+  <TM_Mastery_moveout_surge>Форсированный марш (+25% к силе)</TM_Mastery_moveout_surge>
+  <TM_Mastery_moveout_crisp>Чёткий приказ (-20% выносл., -25% КД)</TM_Mastery_moveout_crisp>
+  <TM_Mastery_moveout_gale>Марш бури (всплеск Дикого порыва)</TM_Mastery_moveout_gale>
+  <TM_Mastery_htl_bulwark>Железный бастион (+25% щит и сила)</TM_Mastery_htl_bulwark>
+  <TM_Mastery_htl_crisp>Чёткая оборона (-20% выносл., -25% КД)</TM_Mastery_htl_crisp>
+  <TM_Mastery_htl_ley>Лей-бастион (всплеск, +6% выносл.)</TM_Mastery_htl_ley>
+  <TM_Mastery_workcrew_drive>Длинная смена (+40% длительности)</TM_Mastery_workcrew_drive>
+  <TM_Mastery_workcrew_crisp>Чёткая бригада (-20% выносл., -25% КД)</TM_Mastery_workcrew_crisp>
+  <TM_Mastery_workcrew_ley>Лей-бригада (всплеск, +5% выносл.)</TM_Mastery_workcrew_ley>
+  <TM_Mastery_rally_aegis>Щит сбора (22 защиты)</TM_Mastery_rally_aegis>
+  <TM_Mastery_rally_crisp>Чёткий сбор (-20% выносл., -25% КД)</TM_Mastery_rally_crisp>
+  <TM_Mastery_rally_ley>Лей-сбор (всплеск, +6% выносл.)</TM_Mastery_rally_ley>
+  <TM_Mastery_opevac_shield>Плотная эвакуация (35 защиты)</TM_Mastery_opevac_shield>
+  <TM_Mastery_opevac_swift>Быстрая эвакуация (-15% вын., -20% КД)</TM_Mastery_opevac_swift>
+  <TM_Mastery_opevac_ley>Лей-эвакуация (всплеск, +8% выносл.)</TM_Mastery_opevac_ley>
+  <TM_Mastery_opaid_long>Долгая помощь (+40% длительности)</TM_Mastery_opaid_long>
+  <TM_Mastery_opaid_swift>Быстрая помощь (-15% вын., -20% КД)</TM_Mastery_opaid_swift>
+  <TM_Mastery_opaid_anima>Помощь Анимы (всплеск Анимы)</TM_Mastery_opaid_anima>
+  <TM_Mastery_shroud_malice>Пылающая злоба (+8 ярости)</TM_Mastery_shroud_malice>
+  <TM_Mastery_shroud_swift>Быстрый покров (-25% перезарядки)</TM_Mastery_shroud_swift>
+  <TM_Mastery_shroud_miasma>Покров миазмов (всплеск Некротики)</TM_Mastery_shroud_miasma>
+  <TM_Mastery_spite_venom>Жестокая злоба (+30% урона)</TM_Mastery_spite_venom>
+  <TM_Mastery_spite_swift>Быстрая злоба (-20% выносл., -25% КД)</TM_Mastery_spite_swift>
+  <TM_Mastery_spite_miasma>Злоба миазмов (+15% урона, всплеск)</TM_Mastery_spite_miasma>
+  <TM_Mastery_lifesteal_siphon>Глубокий сифон (+6 ярости)</TM_Mastery_lifesteal_siphon>
+  <TM_Mastery_lifesteal_swift>Быстрый режим (-25% перезарядки)</TM_Mastery_lifesteal_swift>
+  <TM_Mastery_lifesteal_miasma>Вытягивание миазмов (всплеск Некротики)</TM_Mastery_lifesteal_miasma>
+  <TM_Mastery_graveblade_rend>Карающие клинки (+30% урона)</TM_Mastery_graveblade_rend>
+  <TM_Mastery_graveblade_endure>Лёгкий каст (-20% выносл., -20% КД)</TM_Mastery_graveblade_endure>
+  <TM_Mastery_graveblade_miasma>Клинки миазмов (+12% урона, всплеск)</TM_Mastery_graveblade_miasma>
+  <TM_Mastery_disguise_deep>Глубокая маскировка (+35% длительности)</TM_Mastery_disguise_deep>
+  <TM_Mastery_disguise_swift>Быстрая маскировка (-25% вын., -25% КД)</TM_Mastery_disguise_swift>
+  <TM_Mastery_disguise_void>Завеса Пустоты (всплеск Пустоты)</TM_Mastery_disguise_void>
+  <TM_Mastery_mimic_recall>Экономное изучение (-20% выносл.)</TM_Mastery_mimic_recall>
+  <TM_Mastery_mimic_swift>Быстрое копирование (-30% КД)</TM_Mastery_mimic_swift>
+  <TM_Mastery_mimic_void>Эхо Пустоты (всплеск Пустоты)</TM_Mastery_mimic_void>
+  <TM_Mastery_transpose_guard>Зеркальный обмен (x2 реверса)</TM_Mastery_transpose_guard>
+  <TM_Mastery_transpose_swift>Быстрый обмен (-25% выносл., -30% КД)</TM_Mastery_transpose_swift>
+  <TM_Mastery_transpose_void>Обмен Пустоты (всплеск Пустоты)</TM_Mastery_transpose_void>
+  <TM_Mastery_possess_long>Глубокий контроль (+35% длительности)</TM_Mastery_possess_long>
+  <TM_Mastery_possess_swift>Быстрый контроль (-20% вын., -20% КД)</TM_Mastery_possess_swift>
+  <TM_Mastery_possess_void>Сосуд Пустоты (всплеск Пустоты)</TM_Mastery_possess_void>
+  <TM_Mastery_faceecho_sharp>Острое эхо (+30% урона / лечения)</TM_Mastery_faceecho_sharp>
+  <TM_Mastery_faceecho_swift>Быстрое эхо (-25% выносл., -25% КД)</TM_Mastery_faceecho_swift>
+  <TM_Mastery_faceecho_void>Эхо Пустоты (всплеск Пустоты)</TM_Mastery_faceecho_void>
+  <TM_Mastery_medsup_yield>Богатый запас (+35% материалов)</TM_Mastery_medsup_yield>
+  <TM_Mastery_medsup_swift>Быстрая сборка (-30% перезарядки)</TM_Mastery_medsup_swift>
+  <TM_Mastery_medsup_anima>Набор Анимы (всплеск Анимы)</TM_Mastery_medsup_anima>
+  <TM_Mastery_emerg_surge>Ровный рывок (-20% выносл.)</TM_Mastery_emerg_surge>
+  <TM_Mastery_emerg_swift>Быстрый рывок (-30% перезарядки)</TM_Mastery_emerg_swift>
+  <TM_Mastery_emerg_anima>Рывок Анимы (всплеск Анимы)</TM_Mastery_emerg_anima>
+  <TM_Mastery_medigel_potent>Экономный гель (-20% выносл.)</TM_Mastery_medigel_potent>
+  <TM_Mastery_medigel_swift>Быстрый гель (-30% перезарядки)</TM_Mastery_medigel_swift>
+  <TM_Mastery_medigel_anima>Гель Анимы (всплеск Анимы)</TM_Mastery_medigel_anima>
+  <TM_Mastery_combatdrug_dose>Усиленная доза (+35% к силе стима)</TM_Mastery_combatdrug_dose>
+  <TM_Mastery_combatdrug_extra>Комбо-шприц (+1 случайный стим)</TM_Mastery_combatdrug_extra>
+  <TM_Mastery_combatdrug_anima>Стим Анимы (всплеск Анимы)</TM_Mastery_combatdrug_anima>
+  <TM_Mastery_sprint_surge>Взрывной спринт (+30% к силе)</TM_Mastery_sprint_surge>
+  <TM_Mastery_sprint_swift>Быстрый спринт (-30% перезарядки)</TM_Mastery_sprint_swift>
+  <TM_Mastery_sprint_gale>Спринт бури (всплеск Дикого порыва)</TM_Mastery_sprint_gale>
+  <TM_Mastery_fortitude_iron>Железное дыхание (+5% выносл.)</TM_Mastery_fortitude_iron>
+  <TM_Mastery_fortitude_swift>Быстрая защита (-25% перезарядки)</TM_Mastery_fortitude_swift>
+  <TM_Mastery_fortitude_ley>Лей-защита (всплеск, +6% выносл.)</TM_Mastery_fortitude_ley>
+  <TM_Mastery_grapple_slam>Сокрушающий крюк (+50% оглушения)</TM_Mastery_grapple_slam>
+  <TM_Mastery_grapple_swift>Быстрый крюк (-25% выносл., -30% КД)</TM_Mastery_grapple_swift>
+  <TM_Mastery_grapple_void>Крюк Пустоты (всплеск Пустоты)</TM_Mastery_grapple_void>
+  <TM_Mastery_cleave_brutal>Жестокое рассечение (+30% урона)</TM_Mastery_cleave_brutal>
+  <TM_Mastery_cleave_swift>Быстрое рассечение (-25% вын., -25% КД)</TM_Mastery_cleave_swift>
+  <TM_Mastery_cleave_gale>Рассечение бури (+12% урона, всплеск)</TM_Mastery_cleave_gale>
+  <TM_Mastery_gladman_drive>Смелый манёвр (+40% к силе)</TM_Mastery_gladman_drive>
+  <TM_Mastery_gladman_swift>Быстрый манёвр (-25% вын., -30% КД)</TM_Mastery_gladman_swift>
+  <TM_Mastery_gladman_gale>Шаг бури (всплеск Дикого порыва)</TM_Mastery_gladman_gale>
+  <TM_Mastery_gladsweep_heavy>Тяжёлый взмах (+30% урона)</TM_Mastery_gladsweep_heavy>
+  <TM_Mastery_gladsweep_swift>Быстрый взмах (-25% вын., -25% КД)</TM_Mastery_gladsweep_swift>
+  <TM_Mastery_gladsweep_gale>Взмах бури (+15% урона, всплеск)</TM_Mastery_gladsweep_gale>
+  <TM_Mastery_chi_focus>Внутренний фокус (+8 Ци при касте)</TM_Mastery_chi_focus>
+  <TM_Mastery_chi_swift>Быстрый центр (-25% перезарядки)</TM_Mastery_chi_swift>
+  <TM_Mastery_chi_anima>Ци Анимы (всплеск Анимы)</TM_Mastery_chi_anima>
+  <TM_Mastery_chiburst_burn>Перегрузка Ци (+30% выжигания)</TM_Mastery_chiburst_burn>
+  <TM_Mastery_chiburst_wide>Широкий выброс (+25% радиус, -20% КД)</TM_Mastery_chiburst_wide>
+  <TM_Mastery_chiburst_void>Выброс Пустоты (всплеск Пустоты)</TM_Mastery_chiburst_void>
+  <TM_Mastery_mob_temper>Закалённое тело (+6 Ци при касте)</TM_Mastery_mob_temper>
+  <TM_Mastery_mob_swift>Быстрый настрой (-30% перезарядки)</TM_Mastery_mob_swift>
+  <TM_Mastery_mob_anima>Сосуд Анимы (всплеск Анимы)</TM_Mastery_mob_anima>
+  <TM_Mastery_tiger_feral>Свирепый тигр (+30% урона)</TM_Mastery_tiger_feral>
+  <TM_Mastery_tiger_flurry>Быстрый тигр (-25% перезарядки)</TM_Mastery_tiger_flurry>
+  <TM_Mastery_tiger_gale>Тигр бури (+12% урона, всплеск)</TM_Mastery_tiger_gale>
+  <TM_Mastery_thunderstk_arc>Высокий разряд (+30% урона)</TM_Mastery_thunderstk_arc>
+  <TM_Mastery_thunderstk_swift>Быстрый гром (-25% перезарядки)</TM_Mastery_thunderstk_swift>
+  <TM_Mastery_thunderstk_wild>Дикий гром (+15% урона, всплеск)</TM_Mastery_thunderstk_wild>
+  <TM_Mastery_palmseal_strike>Железная печать (+30% урона)</TM_Mastery_palmseal_strike>
+  <TM_Mastery_palmseal_swift>Быстрая печать (-25% перезарядки)</TM_Mastery_palmseal_swift>
+  <TM_Mastery_palmseal_void>Печать Пустоты (всплеск Пустоты)</TM_Mastery_palmseal_void>
+  <TM_Mastery_meridian_surge>Тихий шок (+35% урона импульсов)</TM_Mastery_meridian_surge>
+  <TM_Mastery_meridian_swift>Быстрый меридиан (-20% перезарядки)</TM_Mastery_meridian_swift>
+  <TM_Mastery_meridian_void>Меридиан Пустоты (всплеск Пустоты)</TM_Mastery_meridian_void>
+  <TM_Mastery_psiaug_focus>Всплеск пси (+8 пси-энергии)</TM_Mastery_psiaug_focus>
+  <TM_Mastery_psiaug_swift>Быстрый фокус (-25% перезарядки)</TM_Mastery_psiaug_swift>
+  <TM_Mastery_psiaug_void>Разум Пустоты (всплеск Пустоты)</TM_Mastery_psiaug_void>
+  <TM_Mastery_psibar_solid>Плотный барьер (-20% выносл.)</TM_Mastery_psibar_solid>
+  <TM_Mastery_psibar_swift>Быстрый барьер (-30% перезарядки)</TM_Mastery_psibar_swift>
+  <TM_Mastery_psibar_void>Барьер Пустоты (всплеск Пустоты)</TM_Mastery_psibar_void>
+  <TM_Mastery_psibarp_solid>Плотный купол (-20% выносл.)</TM_Mastery_psibarp_solid>
+  <TM_Mastery_psibarp_swift>Быстрый купол (-30% перезарядки)</TM_Mastery_psibarp_swift>
+  <TM_Mastery_psibarp_void>Купол Пустоты (всплеск Пустоты)</TM_Mastery_psibarp_void>
+  <TM_Mastery_psidash_impact>Ударный рывок (+30% урона)</TM_Mastery_psidash_impact>
+  <TM_Mastery_psidash_swift>Быстрый рывок (-25% вын., -30% КД)</TM_Mastery_psidash_swift>
+  <TM_Mastery_psidash_void>Рывок Пустоты (+12% урона, всплеск)</TM_Mastery_psidash_void>
+  <TM_Mastery_psistorm_surge>Яростный шторм (+30% урона)</TM_Mastery_psistorm_surge>
+  <TM_Mastery_psistorm_swift>Быстрый шторм (-20% вын., -20% КД)</TM_Mastery_psistorm_swift>
+  <TM_Mastery_psistorm_void>Шторм Пустоты (+15% урона, всплеск)</TM_Mastery_psistorm_void>
+  <TM_Mastery_crucible_crush>Сокрушающее горнило (+30% урона)</TM_Mastery_crucible_crush>
+  <TM_Mastery_crucible_ward>Бастион горнила (80 щит, -20% КД)</TM_Mastery_crucible_ward>
+  <TM_Mastery_crucible_void>Горнило Пустоты (всплеск Пустоты)</TM_Mastery_crucible_void>
+  <TM_Mastery_rangertr_keen>Острое чутьё (+4% выносливости)</TM_Mastery_rangertr_keen>
+  <TM_Mastery_rangertr_swift>Быстрая тренировка (-30% КД)</TM_Mastery_rangertr_swift>
+  <TM_Mastery_rangertr_gale>Следопыт бури (всплеск Дикого порыва)</TM_Mastery_rangertr_gale>
+  <TM_Mastery_bowtr_draw>Ровный натяг (+4% выносливости)</TM_Mastery_bowtr_draw>
+  <TM_Mastery_bowtr_swift>Быстрая практика (-30% перезарядки)</TM_Mastery_bowtr_swift>
+  <TM_Mastery_bowtr_gale>Тетива бури (всплеск Дикого порыва)</TM_Mastery_bowtr_gale>
+  <TM_Mastery_ptrap_potent>Экономный капкан (-20% выносл.)</TM_Mastery_ptrap_potent>
+  <TM_Mastery_ptrap_swift>Быстрый капкан (-40% перезарядки)</TM_Mastery_ptrap_swift>
+  <TM_Mastery_ptrap_miasma>Капкан миазмов (всплеск Некротики)</TM_Mastery_ptrap_miasma>
+  <TM_Mastery_afriend_bond>Лёгкая связь (-20% выносливости)</TM_Mastery_afriend_bond>
+  <TM_Mastery_afriend_swift>Быстрая связь (-30% перезарядки)</TM_Mastery_afriend_swift>
+  <TM_Mastery_afriend_anima>Связь Анимы (всплеск Анимы)</TM_Mastery_afriend_anima>
+  <TM_Mastery_rbreak_heavy>Тяжёлая охота (+25% урона стрел)</TM_Mastery_rbreak_heavy>
+  <TM_Mastery_rbreak_swift>Быстрая охота (-20% перезарядки)</TM_Mastery_rbreak_swift>
+  <TM_Mastery_rbreak_gale>Охота бури (всплеск Дикого порыва)</TM_Mastery_rbreak_gale>
+  <TM_Mastery_safetrail_long>Долгая тропа (+35% длительности)</TM_Mastery_safetrail_long>
+  <TM_Mastery_safetrail_swift>Быстрая тропа (-25% вын., -30% КД)</TM_Mastery_safetrail_swift>
+  <TM_Mastery_safetrail_gale>Тропа бури (всплеск Дикого порыва)</TM_Mastery_safetrail_gale>
+  <TM_Mastery_sniperfocus_aim>Ровное дыхание (+4% выносл.)</TM_Mastery_sniperfocus_aim>
+  <TM_Mastery_sniperfocus_swift>Быстрая тренировка (-30% КД)</TM_Mastery_sniperfocus_swift>
+  <TM_Mastery_sniperfocus_ley>Лей-прицел (всплеск, +5% выносл.)</TM_Mastery_sniperfocus_ley>
+  <TM_Mastery_disshot_shock>Мощный шокер (+40% урона)</TM_Mastery_disshot_shock>
+  <TM_Mastery_disshot_swift>Быстрый выстрел (-25% вын., -25% КД)</TM_Mastery_disshot_swift>
+  <TM_Mastery_disshot_void>Выстрел Пустоты (всплеск Пустоты)</TM_Mastery_disshot_void>
+  <TM_Mastery_antiarmor_pierce>Бронебойные наниты (+30% урона)</TM_Mastery_antiarmor_pierce>
+  <TM_Mastery_antiarmor_swift>Быстрая зарядка (-20% вын., -25% КД)</TM_Mastery_antiarmor_swift>
+  <TM_Mastery_antiarmor_ley>Лей-патрон (+15% урона, всплеск)</TM_Mastery_antiarmor_ley>
+  <TM_Mastery_sslc_endure>Долгий покров (+35% длительности)</TM_Mastery_sslc_endure>
+  <TM_Mastery_sslc_swift>Быстрый покров (-25% вын., -25% КД)</TM_Mastery_sslc_swift>
+  <TM_Mastery_sslc_void>Покров Пустоты (всплеск Пустоты)</TM_Mastery_sslc_void>
+  <TM_Mastery_frac_deep>Глубокий пролом (+1 ранг пробоя)</TM_Mastery_frac_deep>
+  <TM_Mastery_frac_swift>Быстрый пролом (-25% вын., -25% КД)</TM_Mastery_frac_swift>
+  <TM_Mastery_frac_ley>Лей-пролом (всплеск Анимы)</TM_Mastery_frac_ley>
+  <TM_Mastery_aimed_heavy>Тяжёлый прицел (+25% урона)</TM_Mastery_aimed_heavy>
+  <TM_Mastery_aimed_swift>Быстрый прицел (-25% вын., -25% КД)</TM_Mastery_aimed_swift>
+  <TM_Mastery_aimed_ley>Лей-прицел (+12% урона, всплеск)</TM_Mastery_aimed_ley>
+  <TM_Mastery_open_lethal>Смертельный просвет (+25% урона)</TM_Mastery_open_lethal>
+  <TM_Mastery_open_swift>Быстрый просвет (-20% перезарядки)</TM_Mastery_open_swift>
+  <TM_Mastery_open_ley>Лей-просвет (всплеск Анимы)</TM_Mastery_open_ley>
+  <TM_Mastery_pistolsp_snap>Быстрый рефлекс (+4% выносл.)</TM_Mastery_pistolsp_snap>
+  <TM_Mastery_pistolsp_swift>Быстрая переключка (-30% КД)</TM_Mastery_pistolsp_swift>
+  <TM_Mastery_pistolsp_ley>Лей-пистолет (всплеск, +5% выносл.)</TM_Mastery_pistolsp_ley>
+  <TM_Mastery_pwhip_bruise>Тяжёлый приклад (+35% урона)</TM_Mastery_pwhip_bruise>
+  <TM_Mastery_pwhip_swift>Быстрый удар (-25% вын., -25% КД)</TM_Mastery_pwhip_swift>
+  <TM_Mastery_pwhip_void>Удар Пустоты (всплеск Пустоты)</TM_Mastery_pwhip_void>
+  <TM_Mastery_riflesp_steady>Твёрдый хват (+4% выносливости)</TM_Mastery_riflesp_steady>
+  <TM_Mastery_riflesp_swift>Быстрая переключка (-30% КД)</TM_Mastery_riflesp_swift>
+  <TM_Mastery_riflesp_ley>Лей-винтовка (всплеск, +5% выносл.)</TM_Mastery_riflesp_ley>
+  <TM_Mastery_mk203_blast>Тяжёлый снаряд (+30% урона)</TM_Mastery_mk203_blast>
+  <TM_Mastery_mk203_swift>Быстрый пуск (-20% вын., -25% КД)</TM_Mastery_mk203_swift>
+  <TM_Mastery_mk203_wild>Дикий снаряд (+12% урона, всплеск)</TM_Mastery_mk203_wild>
+  <TM_Mastery_shotgunsp_choke>Узкий чок (+4% выносливости)</TM_Mastery_shotgunsp_choke>
+  <TM_Mastery_shotgunsp_swift>Быстрая переключка (-30% КД)</TM_Mastery_shotgunsp_swift>
+  <TM_Mastery_shotgunsp_ley>Лей-дробовик (всплеск, +5% выносл.)</TM_Mastery_shotgunsp_ley>
+  <TM_Mastery_buckshot_dense>Плотный заряд (+2 дробины)</TM_Mastery_buckshot_dense>
+  <TM_Mastery_buckshot_swift>Быстрый залп (-25% вын., -25% КД)</TM_Mastery_buckshot_swift>
+  <TM_Mastery_buckshot_wild>Дикая картечь (всплеск Дикого порыва)</TM_Mastery_buckshot_wild>
+  <TM_Mastery_breach_heavy>Кумулятивный заряд (+35% урона)</TM_Mastery_breach_heavy>
+  <TM_Mastery_breach_swift>Быстрый заряд (-20% вын., -25% КД)</TM_Mastery_breach_swift>
+  <TM_Mastery_breach_wild>Дикий заряд (всплеск Дикого порыва)</TM_Mastery_breach_wild>
+  <TM_Mastery_cqc_brutal>Жестокий темп (+5% выносл.)</TM_Mastery_cqc_brutal>
+  <TM_Mastery_cqc_swift>Быстрый бой (-30% перезарядки)</TM_Mastery_cqc_swift>
+  <TM_Mastery_cqc_void>Ближний бой Пустоты (всплеск)</TM_Mastery_cqc_void>
+  <TM_Mastery_firstaid_deep>Глубокая помощь (+2 раны)</TM_Mastery_firstaid_deep>
+  <TM_Mastery_firstaid_swift>Быстрая помощь (-25% вын., -30% КД)</TM_Mastery_firstaid_swift>
+  <TM_Mastery_firstaid_anima>Помощь Анимы (всплеск Анимы)</TM_Mastery_firstaid_anima>
+  <TM_Mastery_mortar_salvo>Залповый расчёт (+8% выносл.)</TM_Mastery_mortar_salvo>
+  <TM_Mastery_mortar_swift>Быстрый миномёт (-20% перезарядки)</TM_Mastery_mortar_swift>
+  <TM_Mastery_mortar_wild>Дикий миномёт (всплеск Дикого порыва)</TM_Mastery_mortar_wild>
+  <TM_Mastery_fdress_sterile>Стерильная повязка (+35% кач., до 70%)</TM_Mastery_fdress_sterile>
+  <TM_Mastery_fdress_swift>Быстрая повязка (-25% вын., -30% КД)</TM_Mastery_fdress_swift>
+  <TM_Mastery_fdress_anima>Повязка Анимы (всплеск Анимы)</TM_Mastery_fdress_anima>
+  <TM_Mastery_wcraft_savvy>Находчивость (-20% маны)</TM_Mastery_wcraft_savvy>
+  <TM_Mastery_wcraft_swift>Быстрая смекалка (-30% перезарядки)</TM_Mastery_wcraft_swift>
+  <TM_Mastery_wcraft_ley>Лей-странник (всплеск, +25% маны)</TM_Mastery_wcraft_ley>
+  <TM_Mastery_cantrip_potent>Экономные фокусы (-20% маны)</TM_Mastery_cantrip_potent>
+  <TM_Mastery_cantrip_swift>Быстрые фокусы (-30% перезарядки)</TM_Mastery_cantrip_swift>
+  <TM_Mastery_cantrip_ley>Лей-фокусы (всплеск, +25% маны)</TM_Mastery_cantrip_ley>
+  <TM_Mastery_wfcraft_grit>Дорожная закалка (-20% выносл.)</TM_Mastery_wfcraft_grit>
+  <TM_Mastery_wfcraft_swift>Быстрый настрой (-30% перезарядки)</TM_Mastery_wfcraft_swift>
+  <TM_Mastery_wfcraft_gale>Путник бури (всплеск Дикого порыва)</TM_Mastery_wfcraft_gale>
+  <TM_Mastery_ftrain_drill>Экономная муштра (-20% выносл.)</TM_Mastery_ftrain_drill>
+  <TM_Mastery_ftrain_swift>Быстрая муштра (-30% перезарядки)</TM_Mastery_ftrain_swift>
+  <TM_Mastery_ftrain_gale>Муштра бури (всплеск Дикого порыва)</TM_Mastery_ftrain_gale>
+  <TM_Mastery_convict_surge>Непреклонное убеждение (+25% шанс)</TM_Mastery_convict_surge>
+  <TM_Mastery_convict_swift>Быстрое убеждение (-20% маны, -30% КД)</TM_Mastery_convict_swift>
+  <TM_Mastery_convict_anima>Убеждение Анимы (всплеск Анимы)</TM_Mastery_convict_anima>
+  <TM_Mastery_wfury_deep>Затяжная зима (+35% длительности)</TM_Mastery_wfury_deep>
+  <TM_Mastery_wfury_swift>Быстрая ярость (-25% перезарядки)</TM_Mastery_wfury_swift>
+  <TM_Mastery_wfury_ley>Зима лей-линий (всплеск Дикого порыва)</TM_Mastery_wfury_ley>
+  <TM_Mastery_bpass_keen>Острый проход (115% урона оружия)</TM_Mastery_bpass_keen>
+  <TM_Mastery_bpass_swift>Быстрый проход (-20% выносл., -25% КД)</TM_Mastery_bpass_swift>
+  <TM_Mastery_bpass_gale>Проход бури (всплеск Дикого порыва)</TM_Mastery_bpass_gale>
+  <TM_Mastery_b7s_keen>Острые семь шагов (70% урона/удар)</TM_Mastery_b7s_keen>
+  <TM_Mastery_b7s_swift>Быстрые семь шагов (-15% выносл., -20% КД)</TM_Mastery_b7s_swift>
+  <TM_Mastery_b7s_gale>Семь шагов бури (всплеск Дикого порыва)</TM_Mastery_b7s_gale>
+  <TM_Mastery_expl_nova>Багровая сверхновая (+25% урон, +2 рад.)</TM_Mastery_expl_nova>
+  <TM_Mastery_expl_swift>Ускоренный напев (-25% задержка, -20% КД)</TM_Mastery_expl_swift>
+  <TM_Mastery_expl_wild>Дикий взрыв (всплеск Дикого порыва)</TM_Mastery_expl_wild>
+  <TM_Mastery_taunt_loud>Громовой рёв (+5 рад., +3 цели, +15%)</TM_Mastery_taunt_loud>
+  <TM_Mastery_taunt_swift>Быстрая насмешка (-25% выносл., -30% КД)</TM_Mastery_taunt_swift>
+  <TM_Mastery_taunt_void>Насмешка Пустоты (всплеск Пустоты)</TM_Mastery_taunt_void>
+  <TM_Mastery_shieldo_bastion>Оплот (+30% прочности щита)</TM_Mastery_shieldo_bastion>
+  <TM_Mastery_shieldo_swift>Быстрый щит (-25% маны, -25% КД)</TM_Mastery_shieldo_swift>
+  <TM_Mastery_shieldo_anima>Щит Анимы (всплеск Анимы)</TM_Mastery_shieldo_anima>
+  <TM_Mastery_grepair_frugal>Экономный ремонт (+5% выносл.)</TM_Mastery_grepair_frugal>
+  <TM_Mastery_grepair_swift>Быстрое переключение (-40% КД)</TM_Mastery_grepair_swift>
+  <TM_Mastery_grepair_anima>Ремонт Анимы (всплеск Анимы)</TM_Mastery_grepair_anima>
+  <TM_Mastery_inheal_frugal>Ровный пульс (+5% выносл.)</TM_Mastery_inheal_frugal>
+  <TM_Mastery_inheal_swift>Быстрое переключение (-40% КД)</TM_Mastery_inheal_swift>
+  <TM_Mastery_inheal_anima>Пульс Анимы (всплеск Анимы)</TM_Mastery_inheal_anima>
+  <TM_Mastery_hblow_frugal>Выверенный хват (+6% выносл.)</TM_Mastery_hblow_frugal>
+  <TM_Mastery_hblow_swift>Быстрое переключение (-40% КД)</TM_Mastery_hblow_swift>
+  <TM_Mastery_hblow_gale>Удар бури (всплеск Дикого порыва)</TM_Mastery_hblow_gale>
+  <TM_Mastery_sback_frugal>Уверенный шаг (+5% выносл.)</TM_Mastery_sback_frugal>
+  <TM_Mastery_sback_swift>Быстрое переключение (-40% КД)</TM_Mastery_sback_swift>
+  <TM_Mastery_sback_ley>Ноша лей-линий (всплеск Анимы; +6%)</TM_Mastery_sback_ley>
+  <TM_Mastery_tskin_frugal>Закалённая кожа (+6% выносл.)</TM_Mastery_tskin_frugal>
+  <TM_Mastery_tskin_swift>Быстрое переключение (-40% КД)</TM_Mastery_tskin_swift>
+  <TM_Mastery_tskin_void>Кожа Пустоты (всплеск Пустоты)</TM_Mastery_tskin_void>
+  <TM_Mastery_ffocus_frugal>Ясная решимость (+5% выносл.)</TM_Mastery_ffocus_frugal>
+  <TM_Mastery_ffocus_swift>Быстрое переключение (-40% КД)</TM_Mastery_ffocus_swift>
+  <TM_Mastery_ffocus_void>Фокус Пустоты (всплеск Пустоты)</TM_Mastery_ffocus_void>
+  <TM_Mastery_bfury_frugal>Укрощённое пламя (+8% выносл.)</TM_Mastery_bfury_frugal>
+  <TM_Mastery_bfury_swift>Быстрое переключение (-40% КД)</TM_Mastery_bfury_swift>
+  <TM_Mastery_bfury_wild>Дикая ярость (всплеск Дикого порыва)</TM_Mastery_bfury_wild>
+  <TM_Mastery_mbrand_frugal>Экономная печать (+4% маны)</TM_Mastery_mbrand_frugal>
+  <TM_Mastery_mbrand_swift>Быстрая печать (-20% маны, -40% КД)</TM_Mastery_mbrand_swift>
+  <TM_Mastery_mbrand_ley>Печать лей-линий (всплеск Анимы)</TM_Mastery_mbrand_ley>
+  <TM_Mastery_abrand_frugal>Экономная печать (+4% маны)</TM_Mastery_abrand_frugal>
+  <TM_Mastery_abrand_swift>Быстрая печать (-20% маны, -40% КД)</TM_Mastery_abrand_swift>
+  <TM_Mastery_abrand_ley>Тайная печать лей-линий (всплеск Анимы)</TM_Mastery_abrand_ley>
+  <TM_Mastery_heater_def>Охранный огонь (всегда атакует врагов)</TM_Mastery_heater_def>
+  <TM_Mastery_heater_swift>Быстрый очаг (-20% маны, -30% КД)</TM_Mastery_heater_swift>
+  <TM_Mastery_heater_wild>Дикий очаг (всплеск Дикого порыва)</TM_Mastery_heater_wild>
+  <TM_Mastery_disheat_refund>Возврат тепла (+4% маны)</TM_Mastery_disheat_refund>
+  <TM_Mastery_disheat_swift>Быстрый отзыв (-50% перезарядки)</TM_Mastery_disheat_swift>
+  <TM_Mastery_disheat_wild>Сброс порыва (всплеск Дикого порыва)</TM_Mastery_disheat_wild>
+  <TM_Mastery_cooler_def>Охранный холод (всегда атакует врагов)</TM_Mastery_cooler_def>
+  <TM_Mastery_cooler_swift>Быстрое охлаждение (-20% маны, -30% КД)</TM_Mastery_cooler_swift>
+  <TM_Mastery_cooler_anima>Мороз Анимы (всплеск Анимы)</TM_Mastery_cooler_anima>
+  <TM_Mastery_discool_refund>Возврат холода (+4% маны)</TM_Mastery_discool_refund>
+  <TM_Mastery_discool_swift>Быстрый отзыв (-50% перезарядки)</TM_Mastery_discool_swift>
+  <TM_Mastery_discool_anima>Сброс дымки (всплеск Анимы)</TM_Mastery_discool_anima>
+  <TM_Mastery_abreeze_strong>Сильный поток (+30% силы циркуляции)</TM_Mastery_abreeze_strong>
+  <TM_Mastery_abreeze_swift>Быстрый бриз (-20% маны, -30% КД)</TM_Mastery_abreeze_swift>
+  <TM_Mastery_abreeze_ley>Поток лей-линий (всплеск Анимы)</TM_Mastery_abreeze_ley>
+  <TM_Mastery_disbreeze_refund>Возврат бриза (+4% маны)</TM_Mastery_disbreeze_refund>
+  <TM_Mastery_disbreeze_swift>Быстрый отзыв (-50% перезарядки)</TM_Mastery_disbreeze_swift>
+  <TM_Mastery_disbreeze_ley>Сброс потока (всплеск Анимы)</TM_Mastery_disbreeze_ley>
+  <TM_Mastery_pnode_surge>Перегруженный узел (+30% выработки)</TM_Mastery_pnode_surge>
+  <TM_Mastery_pnode_swift>Быстрый узел (-20% маны, -30% КД)</TM_Mastery_pnode_swift>
+  <TM_Mastery_pnode_wild>Дикий узел (всплеск Дикого порыва)</TM_Mastery_pnode_wild>
+  <TM_Mastery_disnode_refund>Возврат заряда (+4% маны)</TM_Mastery_disnode_refund>
+  <TM_Mastery_disnode_swift>Быстрый отзыв (-50% перезарядки)</TM_Mastery_disnode_swift>
+  <TM_Mastery_disnode_wild>Разряд порыва (всплеск Дикого порыва)</TM_Mastery_disnode_wild>
+  <TM_Mastery_sunlight_wide>Экономный свет (+6% маны при касте)</TM_Mastery_sunlight_wide>
+  <TM_Mastery_sunlight_swift>Быстрый маяк (-20% маны, -30% КД)</TM_Mastery_sunlight_swift>
+  <TM_Mastery_sunlight_anima>Рассвет Анимы (всплеск Анимы)</TM_Mastery_sunlight_anima>
+  <TM_Mastery_dissun_refund>Возврат света (+4% маны)</TM_Mastery_dissun_refund>
+  <TM_Mastery_dissun_swift>Быстрый отзыв (-50% перезарядки)</TM_Mastery_dissun_swift>
+  <TM_Mastery_dissun_anima>Сброс сияния (всплеск Анимы)</TM_Mastery_dissun_anima>
+  <TM_Mastery_dryg_wide>Широкое осушение (+1.5 радиуса)</TM_Mastery_dryg_wide>
+  <TM_Mastery_dryg_swift>Быстрое осушение (-25% маны, -35% КД)</TM_Mastery_dryg_swift>
+  <TM_Mastery_dryg_wild>Дикий жар (всплеск Дикого порыва)</TM_Mastery_dryg_wild>
+  <TM_Mastery_wetg_wide>Широкое увлажнение (+1.5 радиуса)</TM_Mastery_wetg_wide>
+  <TM_Mastery_wetg_swift>Быстрое увлажнение (-25% маны, -35% КД)</TM_Mastery_wetg_swift>
+  <TM_Mastery_wetg_anima>Ключ Анимы (всплеск Анимы)</TM_Mastery_wetg_anima>
+  <TM_Mastery_chbat_surge>Дуга заряда (+35% энергии)</TM_Mastery_chbat_surge>
+  <TM_Mastery_chbat_swift>Быстрый заряд (-25% маны, -30% КД)</TM_Mastery_chbat_swift>
+  <TM_Mastery_chbat_wild>Дикая искра (всплеск Дикого порыва)</TM_Mastery_chbat_wild>
+  <TM_Mastery_smoke_wide>Густое облако (+2 радиуса)</TM_Mastery_smoke_wide>
+  <TM_Mastery_smoke_swift>Быстрый дым (-25% маны, -30% КД)</TM_Mastery_smoke_swift>
+  <TM_Mastery_smoke_void>Покров Пустоты (всплеск Пустоты)</TM_Mastery_smoke_void>
+  <TM_Mastery_ext_wide>Широкий ливень (+2 радиуса)</TM_Mastery_ext_wide>
+  <TM_Mastery_ext_swift>Быстрое тушение (-25% маны, -30% КД)</TM_Mastery_ext_swift>
+  <TM_Mastery_ext_anima>Брызги Анимы (всплеск Анимы)</TM_Mastery_ext_anima>
+  <TM_Mastery_emp_surge>Мощный ЭМИ (+30% урон, +1.5 рад.)</TM_Mastery_emp_surge>
+  <TM_Mastery_emp_swift>Быстрый ЭМИ (-25% маны, -25% КД)</TM_Mastery_emp_swift>
+  <TM_Mastery_emp_wild>Дикий импульс (всплеск Дикого порыва)</TM_Mastery_emp_wild>
+  <TM_Mastery_xmana_generous>Щедрый канал (+30% восстановлено маны)</TM_Mastery_xmana_generous>
+  <TM_Mastery_xmana_swift>Быстрая передача (-20% маны, -30% КД)</TM_Mastery_xmana_swift>
+  <TM_Mastery_xmana_ley>Канал лей-линий (всплеск Анимы)</TM_Mastery_xmana_ley>
+  <TM_Mastery_smana_deep>Глубокий сифон (+30% вытянутой маны)</TM_Mastery_smana_deep>
+  <TM_Mastery_smana_swift>Быстрый сифон (-25% маны, -30% КД)</TM_Mastery_smana_swift>
+  <TM_Mastery_smana_void>Сифон Пустоты (всплеск Пустоты)</TM_Mastery_smana_void>
+  <TM_Mastery_mshield_frugal>Экономный барьер (+5% маны)</TM_Mastery_mshield_frugal>
+  <TM_Mastery_mshield_swift>Быстрое переключение (-40% КД)</TM_Mastery_mshield_swift>
+  <TM_Mastery_mshield_anima>Щит Анимы (всплеск Анимы)</TM_Mastery_mshield_anima>
+  <TM_Mastery_abarrier_fort>Усиленная стена (+35% прочности)</TM_Mastery_abarrier_fort>
+  <TM_Mastery_abarrier_swift>Быстрый барьер (-25% перезарядки)</TM_Mastery_abarrier_swift>
+  <TM_Mastery_abarrier_ley>Барьер лей-линий (всплеск Анимы)</TM_Mastery_abarrier_ley>
+  <TM_Mastery_flight_frugal>Лёгкое крыло (+4% маны при касте)</TM_Mastery_flight_frugal>
+  <TM_Mastery_flight_swift>Быстрый полёт (-20% маны, -25% КД)</TM_Mastery_flight_swift>
+  <TM_Mastery_flight_wild>Полёт бури (всплеск Дикого порыва)</TM_Mastery_flight_wild>
+  <TM_Mastery_flands_wide>Широкое благословение (радиус 6 → 8)</TM_Mastery_flands_wide>
+  <TM_Mastery_flands_swift>Быстрое благословение (-25% маны, -30% КД)</TM_Mastery_flands_swift>
+  <TM_Mastery_flands_anima>Урожай Анимы (всплеск Анимы)</TM_Mastery_flands_anima>
+  <TM_Mastery_disflands_refund>Возврат силы (+4% маны)</TM_Mastery_disflands_refund>
+  <TM_Mastery_disflands_swift>Быстрый отзыв (-50% перезарядки)</TM_Mastery_disflands_swift>
+  <TM_Mastery_disflands_anima>Сброс цветения (всплеск Анимы)</TM_Mastery_disflands_anima>
+  <TM_Mastery_smend_fast>Быстрый шов (быстрее ремонт, +3 ранг)</TM_Mastery_smend_fast>
+  <TM_Mastery_smend_swift>Быстрое латание (-20% маны, -25% КД)</TM_Mastery_smend_swift>
+  <TM_Mastery_smend_ley>Латание лей-линий (всплеск Анимы)</TM_Mastery_smend_ley>
+  <TM_Mastery_caut_clean>Чистое прижигание (-50% шанс шрама)</TM_Mastery_caut_clean>
+  <TM_Mastery_caut_swift>Быстрое прижигание (-25% маны, -30% КД)</TM_Mastery_caut_swift>
+  <TM_Mastery_caut_wild>Дикое прижигание (всплеск Дикого порыва)</TM_Mastery_caut_wild>
+  <TM_Mastery_teachm_fast>Собранный урок (-30% времени)</TM_Mastery_teachm_fast>
+  <TM_Mastery_teachm_swift>Быстрый урок (-20% маны, -25% КД)</TM_Mastery_teachm_swift>
+  <TM_Mastery_teachm_anima>Озарение Анимы (всплеск Анимы)</TM_Mastery_teachm_anima>
+  <TM_Mastery_teachf_fast>Собранная тренировка (-30% времени)</TM_Mastery_teachf_fast>
+  <TM_Mastery_teachf_swift>Быстрая тренировка (-20% выносл., -25% КД)</TM_Mastery_teachf_swift>
+  <TM_Mastery_teachf_gale>Урок бури (всплеск Дикого порыва)</TM_Mastery_teachf_gale>
+  <TM_Mastery_blur_frugal>Лёгкий мираж (+4% маны)</TM_Mastery_blur_frugal>
+  <TM_Mastery_blur_swift>Быстрое переключение (-40% КД)</TM_Mastery_blur_swift>
+  <TM_Mastery_blur_void>Мираж Пустоты (всплеск Пустоты)</TM_Mastery_blur_void>
+  <TM_Mastery_bmind_deep>Глубокий ступор (45 оглуш. врагам)</TM_Mastery_bmind_deep>
+  <TM_Mastery_bmind_swift>Быстрое стирание (-20% маны, -25% КД)</TM_Mastery_bmind_swift>
+  <TM_Mastery_bmind_void>Стирание Пустоты (всплеск Пустоты)</TM_Mastery_bmind_void>
+  <TM_Mastery_ddevil_frugal>Лёгкий вихрь (+6% маны при касте)</TM_Mastery_ddevil_frugal>
+  <TM_Mastery_ddevil_swift>Быстрый вихрь (-25% маны, -30% КД)</TM_Mastery_ddevil_swift>
+  <TM_Mastery_ddevil_wild>Дикий вихрь (всплеск Дикого порыва)</TM_Mastery_ddevil_wild>
+  <TM_Mastery_mreprog_sure>Точный код (+25% шанс/снижение)</TM_Mastery_mreprog_sure>
+  <TM_Mastery_mreprog_swift>Быстрый код (-25% маны, -25% КД)</TM_Mastery_mreprog_swift>
+  <TM_Mastery_mreprog_anima>Настройка Анимы (всплеск Анимы)</TM_Mastery_mreprog_anima>
+  <TM_Mastery_abolt_heavy>Плотная стрела (+30% урона)</TM_Mastery_abolt_heavy>
+  <TM_Mastery_abolt_swift>Быстрая стрела (-25% маны, -25% КД)</TM_Mastery_abolt_swift>
+  <TM_Mastery_abolt_ley>Стрела лей-линий (всплеск Дикого порыва)</TM_Mastery_abolt_ley>
+  <TM_Mastery_tknife_keen>Острый клинок (+30% урона)</TM_Mastery_tknife_keen>
+  <TM_Mastery_tknife_swift>Быстрый бросок (-25% выносл., -30% КД)</TM_Mastery_tknife_swift>
+  <TM_Mastery_tknife_void>Нож Пустоты (всплеск Пустоты)</TM_Mastery_tknife_void>
+  <TM_Mastery_pommel_heavy>Сокруш. навершие (+35% оглуш./удар)</TM_Mastery_pommel_heavy>
+  <TM_Mastery_pommel_swift>Быстрое навершие (-25% выносл., -30% КД)</TM_Mastery_pommel_swift>
+  <TM_Mastery_pommel_gale>Навершие бури (всплеск Дикого порыва)</TM_Mastery_pommel_gale>
+  <TM_Mastery_ltrap_surge>Заряж. ловушка (+35% силы молнии)</TM_Mastery_ltrap_surge>
+  <TM_Mastery_ltrap_swift>Быстрая ловушка (-20% маны, -30% КД)</TM_Mastery_ltrap_swift>
+  <TM_Mastery_ltrap_wild>Дикая ловушка (всплеск Дикого порыва)</TM_Mastery_ltrap_wild>
+  <TM_Mastery_disltrap_refund>Возврат искры (+4% маны)</TM_Mastery_disltrap_refund>
+  <TM_Mastery_disltrap_swift>Быстрый отзыв (-50% перезарядки)</TM_Mastery_disltrap_swift>
+  <TM_Mastery_disltrap_wild>Сброс дуги (всплеск Дикого порыва)</TM_Mastery_disltrap_wild>
+  <TM_Mastery_invis_long>Глубокий покров (+35% длительности)</TM_Mastery_invis_long>
+  <TM_Mastery_invis_swift>Быстрый покров (-25% маны, -25% КД)</TM_Mastery_invis_swift>
+  <TM_Mastery_invis_void>Покров Пустоты (всплеск Пустоты)</TM_Mastery_invis_void>
+  <TM_Mastery_mlight_frugal>Тихий огонёк (+4% маны)</TM_Mastery_mlight_frugal>
+  <TM_Mastery_mlight_swift>Быстрое переключение (-40% КД)</TM_Mastery_mlight_swift>
+  <TM_Mastery_mlight_anima>Сфера Анимы (всплеск Анимы)</TM_Mastery_mlight_anima>
+  <TM_Mastery_legion_frugal>Чёткая копия (+8% выносл.)</TM_Mastery_legion_frugal>
+  <TM_Mastery_legion_swift>Быстрая копия (-25% выносл., -30% КД)</TM_Mastery_legion_swift>
+  <TM_Mastery_legion_wild>Дикое эхо (всплеск Дикого порыва)</TM_Mastery_legion_wild>
+  <TM_Mastery_tstk_keen>Острый шквал (+25% урона)</TM_Mastery_tstk_keen>
+  <TM_Mastery_tstk_swift>Быстрый шквал (-25% выносл., -25% КД)</TM_Mastery_tstk_swift>
+  <TM_Mastery_tstk_gale>Шквал бури (всплеск Дикого порыва)</TM_Mastery_tstk_gale>
+  <TM_Mastery_ignite_scorch>Испепеляющий жар (+40% тепла)</TM_Mastery_ignite_scorch>
+  <TM_Mastery_ignite_swift>Быстрый поджог (-25% маны, -30% КД)</TM_Mastery_ignite_swift>
+  <TM_Mastery_ignite_wild>Дикий поджог (всплеск Дикого порыва)</TM_Mastery_ignite_wild>
+  <TM_Mastery_sfreeze_chill>Лютый холод (+40% холода, +25% обмор.)</TM_Mastery_sfreeze_chill>
+  <TM_Mastery_sfreeze_swift>Быстрая стужа (-25% маны, -30% КД)</TM_Mastery_sfreeze_swift>
+  <TM_Mastery_sfreeze_anima>Стужа Анимы (всплеск Анимы)</TM_Mastery_sfreeze_anima>
+  <TM_Mastery_discord_frugal>Ровный канал (+5% маны при касте)</TM_Mastery_discord_frugal>
+  <TM_Mastery_discord_swift>Быстрый раздор (-20% маны, -30% КД)</TM_Mastery_discord_swift>
+  <TM_Mastery_discord_void>Раздор Пустоты (всплеск Пустоты)</TM_Mastery_discord_void>
+  <TM_Mastery_mward_frugal>Лёгкий карман (+5% маны при касте)</TM_Mastery_mward_frugal>
+  <TM_Mastery_mward_swift>Быстрая смена (-25% маны, -35% КД)</TM_Mastery_mward_swift>
+  <TM_Mastery_mward_anima>Складка Анимы (всплеск Анимы)</TM_Mastery_mward_anima>
+  <TM_Mastery_hshield_long>Стойкий щит (+35% длительности)</TM_Mastery_hshield_long>
+  <TM_Mastery_hshield_swift>Быстрый щит (-25% маны, -25% КД)</TM_Mastery_hshield_swift>
+  <TM_Mastery_hshield_anima>Щит Анимы (всплеск Анимы)</TM_Mastery_hshield_anima>
+  <TM_Mastery_astorm_long>Долгая буря (+6000 тиков контроля)</TM_Mastery_astorm_long>
+  <TM_Mastery_astorm_swift>Быстрая перемена (-25% маны, -25% КД)</TM_Mastery_astorm_swift>
+  <TM_Mastery_astorm_wild>Дикая буря (всплеск Дикого порыва)</TM_Mastery_astorm_wild>
+  <TM_Mastery_bseal_frugal>Выверенная печать (возврат 25% маны)</TM_Mastery_bseal_frugal>
+  <TM_Mastery_bseal_swift>Быстрая печать (-22% маны, -25% перезарядки)</TM_Mastery_bseal_swift>
+  <TM_Mastery_bseal_anima>Печать святилища (всплеск: Анима-эфир)</TM_Mastery_bseal_anima>
+  <TM_Mastery_eshell_frugal>Экономная оболочка (возврат 25% маны)</TM_Mastery_eshell_frugal>
+  <TM_Mastery_eshell_swift>Быстрая оболочка (-22% маны, -25% перезарядки)</TM_Mastery_eshell_swift>
+  <TM_Mastery_eshell_ley>Лей-оболочка (возврат 25% маны при эфире ≥60%, всплеск: Анима-эфир)</TM_Mastery_eshell_ley>
+  <TM_GrimoireSkillTreeView>Гримуар: дерево способностей по этапам (выкл = классический список)</TM_GrimoireSkillTreeView>
+</LanguageData>

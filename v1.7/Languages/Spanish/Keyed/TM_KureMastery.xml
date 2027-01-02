@@ -1,0 +1,2007 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Mastery_k_mpossess_deep>Enfoque Profundo (devuelve 15% maná)</TM_Mastery_k_mpossess_deep>
+  <TM_Mastery_k_mpossess_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_mpossess_swift>
+  <TM_Mastery_k_mpossess_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_mpossess_void>
+  <TM_Mastery_k_imbuee_gen>Flujo Generoso (devuelve 25% maná)</TM_Mastery_k_imbuee_gen>
+  <TM_Mastery_k_imbuee_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_imbuee_swift>
+  <TM_Mastery_k_imbuee_ley>Resonancia Ley (+25% maná con Éter ≥60%, libera Éter Ánima)</TM_Mastery_k_imbuee_ley>
+  <TM_Mastery_k_bark_firm>Firmeza Guardiana (devuelve 18% maná)</TM_Mastery_k_bark_firm>
+  <TM_Mastery_k_bark_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_bark_swift>
+  <TM_Mastery_k_bark_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_bark_anima>
+  <TM_Mastery_k_mnat_wide>Alcance Amplio (+25% radio)</TM_Mastery_k_mnat_wide>
+  <TM_Mastery_k_mnat_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_mnat_swift>
+  <TM_Mastery_k_mnat_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_mnat_anima>
+  <TM_Mastery_k_infur_deep>Enfoque Profundo (devuelve 18% maná)</TM_Mastery_k_infur_deep>
+  <TM_Mastery_k_infur_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_infur_swift>
+  <TM_Mastery_k_infur_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_infur_void>
+  <TM_Mastery_k_bramble_wide>Alcance Amplio (+25% daño, +20% radio)</TM_Mastery_k_bramble_wide>
+  <TM_Mastery_k_bramble_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_bramble_swift>
+  <TM_Mastery_k_bramble_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_bramble_anima>
+  <TM_Mastery_k_awall_firm>Firmeza Guardiana (devuelve 20% maná)</TM_Mastery_k_awall_firm>
+  <TM_Mastery_k_awall_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_awall_swift>
+  <TM_Mastery_k_awall_ley>Resonancia Ley (+25% maná con Éter ≥60%, libera Éter Ánima)</TM_Mastery_k_awall_ley>
+  <TM_Mastery_k_clrmind_lucid>Mente Lúcida (devuelve 30% maná)</TM_Mastery_k_clrmind_lucid>
+  <TM_Mastery_k_clrmind_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_clrmind_swift>
+  <TM_Mastery_k_clrmind_ley>Resonancia Ley (+30% maná con Éter ≥55%, libera Éter Ánima)</TM_Mastery_k_clrmind_ley>
+  <TM_Mastery_k_twind_surge>Pulso Vital (devuelve 20% maná)</TM_Mastery_k_twind_surge>
+  <TM_Mastery_k_twind_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_twind_swift>
+  <TM_Mastery_k_twind_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_twind_gale>
+  <TM_Mastery_k_gfinale_grand>Gran Maestría (devuelve 22% maná)</TM_Mastery_k_gfinale_grand>
+  <TM_Mastery_k_gfinale_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_gfinale_swift>
+  <TM_Mastery_k_gfinale_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_gfinale_anima>
+  <TM_Mastery_k_diffract_veil>Velo de Bruma (devuelve 20% maná)</TM_Mastery_k_diffract_veil>
+  <TM_Mastery_k_diffract_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_diffract_swift>
+  <TM_Mastery_k_diffract_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_diffract_void>
+  <TM_Mastery_k_shadsong_hush>Sello Silencioso (devuelve 20% maná)</TM_Mastery_k_shadsong_hush>
+  <TM_Mastery_k_shadsong_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_shadsong_swift>
+  <TM_Mastery_k_shadsong_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_shadsong_void>
+  <TM_Mastery_k_sclone_echo>Pulso Ecoante (devuelve 18% maná)</TM_Mastery_k_sclone_echo>
+  <TM_Mastery_k_sclone_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_sclone_swift>
+  <TM_Mastery_k_sclone_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_sclone_void>
+  <TM_Mastery_k_sshur_keen>Filo Agudo (+30% daño)</TM_Mastery_k_sshur_keen>
+  <TM_Mastery_k_sshur_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_sshur_swift>
+  <TM_Mastery_k_sshur_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_sshur_void>
+  <TM_Mastery_k_hyoton_frost>Helado (+25% daño)</TM_Mastery_k_hyoton_frost>
+  <TM_Mastery_k_hyoton_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_hyoton_swift>
+  <TM_Mastery_k_hyoton_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_hyoton_anima>
+  <TM_Mastery_k_katon_scorch>Fuerza Abrasadora (+30% daño)</TM_Mastery_k_katon_scorch>
+  <TM_Mastery_k_katon_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_katon_wide>
+  <TM_Mastery_k_katon_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_katon_wild>
+  <TM_Mastery_k_ketsueki_blast>Explosión Brutal (+30% daño)</TM_Mastery_k_ketsueki_blast>
+  <TM_Mastery_k_ketsueki_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_ketsueki_swift>
+  <TM_Mastery_k_ketsueki_miasma>Nube Miasmática (libera Éter Necrótico)</TM_Mastery_k_ketsueki_miasma>
+  <TM_Mastery_k_dispel_clean>Canal Limpio (devuelve 25% maná)</TM_Mastery_k_dispel_clean>
+  <TM_Mastery_k_dispel_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_dispel_swift>
+  <TM_Mastery_k_dispel_ley>Resonancia Ley (consume Éter, libera Éter Ánima)</TM_Mastery_k_dispel_ley>
+  <TM_Mastery_k_fheal_potent>Forma Potente (devuelve 18% maná)</TM_Mastery_k_fheal_potent>
+  <TM_Mastery_k_fheal_swift>Ritmo Ágil (-22% maná, -30% recarga)</TM_Mastery_k_fheal_swift>
+  <TM_Mastery_k_fheal_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_fheal_anima>
+  <TM_Mastery_k_protect_ward>Amparo Firme (devuelve 20% maná)</TM_Mastery_k_protect_ward>
+  <TM_Mastery_k_protect_swift>Ritmo Ágil (-22% maná, -30% recarga)</TM_Mastery_k_protect_swift>
+  <TM_Mastery_k_protect_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_protect_anima>
+  <TM_Mastery_k_sap_pierce>Perforación (+28% daño)</TM_Mastery_k_sap_pierce>
+  <TM_Mastery_k_sap_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_sap_swift>
+  <TM_Mastery_k_sap_void>Bruma del Vacío (+10% daño, libera Éter del Vacío)</TM_Mastery_k_sap_void>
+  <TM_Mastery_k_lumen_beam>Haz Enfocado (+25% daño, +20% radio)</TM_Mastery_k_lumen_beam>
+  <TM_Mastery_k_lumen_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_lumen_swift>
+  <TM_Mastery_k_lumen_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_lumen_anima>
+  <TM_Mastery_k_mshock_deep>Enfoque Profundo (devuelve 20% maná)</TM_Mastery_k_mshock_deep>
+  <TM_Mastery_k_mshock_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_mshock_swift>
+  <TM_Mastery_k_mshock_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_mshock_void>
+  <TM_Mastery_k_gdispel_pure>Vaso Puro (devuelve 25% maná)</TM_Mastery_k_gdispel_pure>
+  <TM_Mastery_k_gdispel_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_gdispel_swift>
+  <TM_Mastery_k_gdispel_ley>Resonancia Ley (consume Éter, libera Éter Ánima)</TM_Mastery_k_gdispel_ley>
+  <TM_Mastery_k_nzone_deep>Enfoque Profundo (devuelve 20% maná)</TM_Mastery_k_nzone_deep>
+  <TM_Mastery_k_nzone_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_nzone_swift>
+  <TM_Mastery_k_nzone_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_nzone_void>
+  <TM_Mastery_k_dflight_light>Paso Ligero (devuelve 20% maná)</TM_Mastery_k_dflight_light>
+  <TM_Mastery_k_dflight_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_dflight_swift>
+  <TM_Mastery_k_dflight_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_dflight_void>
+  <TM_Mastery_k_aflight_light>Paso Ligero (devuelve 20% maná)</TM_Mastery_k_aflight_light>
+  <TM_Mastery_k_aflight_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_aflight_swift>
+  <TM_Mastery_k_aflight_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_aflight_gale>
+  <TM_Mastery_k_stifle_choke>Agarre Asfixiante (devuelve 18% maná)</TM_Mastery_k_stifle_choke>
+  <TM_Mastery_k_stifle_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_stifle_swift>
+  <TM_Mastery_k_stifle_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_stifle_void>
+  <TM_Mastery_k_updraft_pull>Tirón Enfocado (devuelve 20% maná)</TM_Mastery_k_updraft_pull>
+  <TM_Mastery_k_updraft_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_updraft_swift>
+  <TM_Mastery_k_updraft_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_updraft_gale>
+  <TM_Mastery_k_wstep_surge>Pulso Vital (devuelve 20% maná)</TM_Mastery_k_wstep_surge>
+  <TM_Mastery_k_wstep_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_wstep_swift>
+  <TM_Mastery_k_wstep_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_wstep_gale>
+  <TM_Mastery_k_gust_blast>Explosión Brutal (+25% daño)</TM_Mastery_k_gust_blast>
+  <TM_Mastery_k_gust_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_gust_swift>
+  <TM_Mastery_k_gust_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_gust_gale>
+  <TM_Mastery_k_feyw_calm>Cadencia Serena (devuelve 22% maná)</TM_Mastery_k_feyw_calm>
+  <TM_Mastery_k_feyw_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_feyw_swift>
+  <TM_Mastery_k_feyw_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_feyw_gale>
+  <TM_Mastery_k_feywl_calm>Cadencia Serena (devuelve 22% maná)</TM_Mastery_k_feywl_calm>
+  <TM_Mastery_k_feywl_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_feywl_swift>
+  <TM_Mastery_k_feywl_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_feywl_gale>
+  <TM_Mastery_k_gale_tempest>Flujo Tempestuoso (+25% daño)</TM_Mastery_k_gale_tempest>
+  <TM_Mastery_k_gale_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_gale_swift>
+  <TM_Mastery_k_gale_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_gale_wild>
+  <TM_Mastery_k_pbile_vile>Potencia Vil (devuelve 18% maná)</TM_Mastery_k_pbile_vile>
+  <TM_Mastery_k_pbile_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_pbile_swift>
+  <TM_Mastery_k_pbile_miasma>Nube Miasmática (libera Éter Necrótico)</TM_Mastery_k_pbile_miasma>
+  <TM_Mastery_k_sfetter_bind>Vínculo Firme (devuelve 18% maná)</TM_Mastery_k_sfetter_bind>
+  <TM_Mastery_k_sfetter_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_sfetter_swift>
+  <TM_Mastery_k_sfetter_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_sfetter_void>
+  <TM_Mastery_k_paranoia_dread>Potencia Terrible (devuelve 18% maná)</TM_Mastery_k_paranoia_dread>
+  <TM_Mastery_k_paranoia_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_paranoia_swift>
+  <TM_Mastery_k_paranoia_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_paranoia_void>
+  <TM_Mastery_k_bcurse_bleed>Herida Profunda (devuelve 18% maná)</TM_Mastery_k_bcurse_bleed>
+  <TM_Mastery_k_bcurse_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_bcurse_swift>
+  <TM_Mastery_k_bcurse_miasma>Nube Miasmática (libera Éter Necrótico)</TM_Mastery_k_bcurse_miasma>
+  <TM_Mastery_k_rsoul_doom>Presagio Fatal (devuelve 20% maná)</TM_Mastery_k_rsoul_doom>
+  <TM_Mastery_k_rsoul_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_rsoul_swift>
+  <TM_Mastery_k_rsoul_miasma>Nube Miasmática (libera Éter Necrótico)</TM_Mastery_k_rsoul_miasma>
+  <TM_Mastery_k_wail_shriek>Grito Penetrante (devuelve 22% maná)</TM_Mastery_k_wail_shriek>
+  <TM_Mastery_k_wail_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_wail_swift>
+  <TM_Mastery_k_wail_miasma>Nube Miasmática (libera Éter Necrótico)</TM_Mastery_k_wail_miasma>
+  <TM_Mastery_k_zdev_fury>Furia Intensa (+30% daño)</TM_Mastery_k_zdev_fury>
+  <TM_Mastery_k_zdev_calm>Cadencia Serena (+5 maná)</TM_Mastery_k_zdev_calm>
+  <TM_Mastery_k_zdev_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_zdev_anima>
+  <TM_Mastery_k_bfaith_firm>Firmeza Guardiana (+5 maná)</TM_Mastery_k_bfaith_firm>
+  <TM_Mastery_k_bfaith_swift>Ritmo Ágil (-30% recarga)</TM_Mastery_k_bfaith_swift>
+  <TM_Mastery_k_bfaith_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_bfaith_anima>
+  <TM_Mastery_k_tbolt_arc>Arco Impetuoso (+30% daño)</TM_Mastery_k_tbolt_arc>
+  <TM_Mastery_k_tbolt_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_tbolt_swift>
+  <TM_Mastery_k_tbolt_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_tbolt_wild>
+  <TM_Mastery_k_mmine_prime>Carga Refinada (+25% daño)</TM_Mastery_k_mmine_prime>
+  <TM_Mastery_k_mmine_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_mmine_swift>
+  <TM_Mastery_k_mmine_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_mmine_wild>
+  <TM_Mastery_k_oshield_fort>Postura de Bastión (+6 maná)</TM_Mastery_k_oshield_fort>
+  <TM_Mastery_k_oshield_wide>Alcance Amplio (+25% radio)</TM_Mastery_k_oshield_wide>
+  <TM_Mastery_k_oshield_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_oshield_anima>
+  <TM_Mastery_k_chantam_calm>Cadencia Serena (+6 maná)</TM_Mastery_k_chantam_calm>
+  <TM_Mastery_k_chantam_ley>Resonancia Ley (-22% recarga, +4 maná, consume Éter)</TM_Mastery_k_chantam_ley>
+  <TM_Mastery_k_chantam_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_chantam_anima>
+  <TM_Mastery_k_vtrav_light>Paso Ligero (devuelve 25% maná)</TM_Mastery_k_vtrav_light>
+  <TM_Mastery_k_vtrav_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_vtrav_swift>
+  <TM_Mastery_k_vtrav_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_vtrav_anima>
+  <TM_Mastery_k_vtravb_light>Paso Ligero (devuelve 25% maná)</TM_Mastery_k_vtravb_light>
+  <TM_Mastery_k_vtravb_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_vtravb_swift>
+  <TM_Mastery_k_vtravb_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_vtravb_anima>
+  <TM_Mastery_k_eorig_frugal>Forma Medida (devuelve 20% maná)</TM_Mastery_k_eorig_frugal>
+  <TM_Mastery_k_eorig_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_eorig_swift>
+  <TM_Mastery_k_eorig_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_eorig_wild>
+  <TM_Mastery_k_hberry_bloom>Flor Vibrante (devuelve 20% maná)</TM_Mastery_k_hberry_bloom>
+  <TM_Mastery_k_hberry_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_hberry_swift>
+  <TM_Mastery_k_hberry_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_hberry_anima>
+  <TM_Mastery_k_htrap_lure>Atracción Firme (+25% radio)</TM_Mastery_k_htrap_lure>
+  <TM_Mastery_k_htrap_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_htrap_swift>
+  <TM_Mastery_k_htrap_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_htrap_anima>
+  <TM_Mastery_k_suncall_wide>Alcance Amplio (+20% radio)</TM_Mastery_k_suncall_wide>
+  <TM_Mastery_k_suncall_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_suncall_swift>
+  <TM_Mastery_k_suncall_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_suncall_anima>
+  <TM_Mastery_k_bsoak_rich>Retorno Rico (devuelve 22% maná)</TM_Mastery_k_bsoak_rich>
+  <TM_Mastery_k_bsoak_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_bsoak_swift>
+  <TM_Mastery_k_bsoak_miasma>Nube Miasmática (libera Éter Necrótico)</TM_Mastery_k_bsoak_miasma>
+  <TM_Mastery_k_combust_blast>Explosión Brutal (+30% daño)</TM_Mastery_k_combust_blast>
+  <TM_Mastery_k_combust_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_combust_wide>
+  <TM_Mastery_k_combust_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_combust_wild>
+  <TM_Mastery_k_tprac_frugal>Forma Medida (devuelve 20% maná)</TM_Mastery_k_tprac_frugal>
+  <TM_Mastery_k_tprac_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_tprac_swift>
+  <TM_Mastery_k_tprac_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_tprac_wild>
+  <TM_Mastery_k_sgaze_dread>Potencia Terrible (devuelve 20% maná)</TM_Mastery_k_sgaze_dread>
+  <TM_Mastery_k_sgaze_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_sgaze_swift>
+  <TM_Mastery_k_sgaze_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_sgaze_void>
+  <TM_Mastery_k_echan_prime>Carga Refinada (+25% daño)</TM_Mastery_k_echan_prime>
+  <TM_Mastery_k_echan_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_echan_swift>
+  <TM_Mastery_k_echan_ley>Resonancia Ley (consume Éter, libera Éter Salvaje)</TM_Mastery_k_echan_ley>
+  <TM_Mastery_k_ghands_deft>Mano Hábil (devuelve 22% maná)</TM_Mastery_k_ghands_deft>
+  <TM_Mastery_k_ghands_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_ghands_swift>
+  <TM_Mastery_k_ghands_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_ghands_anima>
+  <TM_Mastery_k_csup_frugal>Forma Medida (devuelve 20% maná)</TM_Mastery_k_csup_frugal>
+  <TM_Mastery_k_csup_swift>Ritmo Ágil (-20% maná, -30% recarga)</TM_Mastery_k_csup_swift>
+  <TM_Mastery_k_csup_ley>Resonancia Ley (+25% maná con Éter ≥60%, libera Éter Ánima)</TM_Mastery_k_csup_ley>
+  <TM_Mastery_k_cwall_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_cwall_frugal>
+  <TM_Mastery_k_cwall_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_cwall_swift>
+  <TM_Mastery_k_cwall_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_cwall_ley>
+  <TM_Mastery_k_cdoor_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_cdoor_frugal>
+  <TM_Mastery_k_cdoor_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_cdoor_swift>
+  <TM_Mastery_k_cdoor_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_cdoor_ley>
+  <TM_Mastery_k_clight_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_clight_frugal>
+  <TM_Mastery_k_clight_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_clight_swift>
+  <TM_Mastery_k_clight_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_clight_anima>
+  <TM_Mastery_k_demo_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_demo_heavy>
+  <TM_Mastery_k_demo_wide>Alcance Amplio (+30% radio, -25% recarga)</TM_Mastery_k_demo_wide>
+  <TM_Mastery_k_demo_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_demo_wild>
+  <TM_Mastery_k_cmine_prime>Carga Refinada (+25% daño)</TM_Mastery_k_cmine_prime>
+  <TM_Mastery_k_cmine_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_cmine_swift>
+  <TM_Mastery_k_cmine_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_cmine_wild>
+  <TM_Mastery_k_cturret_prime>Carga Refinada (devuelve 18% maná)</TM_Mastery_k_cturret_prime>
+  <TM_Mastery_k_cturret_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_cturret_swift>
+  <TM_Mastery_k_cturret_ley>Resonancia Ley (libera Éter Salvaje)</TM_Mastery_k_cturret_ley>
+  <TM_Mastery_k_rvines_sharp>Filo de Navaja (+30% daño)</TM_Mastery_k_rvines_sharp>
+  <TM_Mastery_k_rvines_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_rvines_wide>
+  <TM_Mastery_k_rvines_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_rvines_wild>
+  <TM_Mastery_k_enflame_scorch>Fuerza Abrasadora (+30% daño)</TM_Mastery_k_enflame_scorch>
+  <TM_Mastery_k_enflame_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_enflame_wide>
+  <TM_Mastery_k_enflame_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_enflame_wild>
+  <TM_Mastery_k_wdrop_heavy>Impacto Pesado (+25% daño, +15% radio)</TM_Mastery_k_wdrop_heavy>
+  <TM_Mastery_k_wdrop_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_wdrop_swift>
+  <TM_Mastery_k_wdrop_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_wdrop_ley>
+  <TM_Mastery_k_destab_deep>Enfoque Profundo (devuelve 18% maná)</TM_Mastery_k_destab_deep>
+  <TM_Mastery_k_destab_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_destab_swift>
+  <TM_Mastery_k_destab_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_destab_void>
+  <TM_Mastery_k_fort_wide>Alcance Amplio (+20% radio)</TM_Mastery_k_fort_wide>
+  <TM_Mastery_k_fort_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_fort_swift>
+  <TM_Mastery_k_fort_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_fort_anima>
+  <TM_Mastery_k_aminef_wide>Alcance Amplio (+25% radio)</TM_Mastery_k_aminef_wide>
+  <TM_Mastery_k_aminef_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_aminef_swift>
+  <TM_Mastery_k_aminef_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_aminef_wild>
+  <TM_Mastery_k_erift_frugal>Forma Medida (devuelve 22% maná)</TM_Mastery_k_erift_frugal>
+  <TM_Mastery_k_erift_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_erift_swift>
+  <TM_Mastery_k_erift_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_erift_wild>
+  <TM_Mastery_k_ecchan_frugal>Forma Medida (devuelve 20% maná)</TM_Mastery_k_ecchan_frugal>
+  <TM_Mastery_k_ecchan_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_ecchan_swift>
+  <TM_Mastery_k_ecchan_ley>Resonancia Ley (+22% maná con Éter ≥60%, libera Éter Salvaje)</TM_Mastery_k_ecchan_ley>
+  <TM_Mastery_k_aschan_frugal>Forma Medida (devuelve 20% maná)</TM_Mastery_k_aschan_frugal>
+  <TM_Mastery_k_aschan_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_aschan_swift>
+  <TM_Mastery_k_aschan_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_aschan_wild>
+  <TM_Mastery_k_lshow_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_lshow_frugal>
+  <TM_Mastery_k_lshow_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_lshow_swift>
+  <TM_Mastery_k_lshow_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_lshow_wild>
+  <TM_Mastery_k_ptrick_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_ptrick_frugal>
+  <TM_Mastery_k_ptrick_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_ptrick_swift>
+  <TM_Mastery_k_ptrick_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_ptrick_void>
+  <TM_Mastery_k_owchant_frugal>Forma Medida (devuelve 22% maná)</TM_Mastery_k_owchant_frugal>
+  <TM_Mastery_k_owchant_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_owchant_swift>
+  <TM_Mastery_k_owchant_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_owchant_anima>
+  <TM_Mastery_k_llfb_spark>Chispa Ardiente (+40% daño)</TM_Mastery_k_llfb_spark>
+  <TM_Mastery_k_llfb_swift>Ritmo Ágil (-30% maná, -30% recarga)</TM_Mastery_k_llfb_swift>
+  <TM_Mastery_k_llfb_wild>Oleada Salvaje (+15% daño, libera Éter Salvaje)</TM_Mastery_k_llfb_wild>
+  <TM_Mastery_k_whiteout_chill>Frío Cortante (+4 maná)</TM_Mastery_k_whiteout_chill>
+  <TM_Mastery_k_whiteout_swift>Ritmo Ágil (-30% recarga)</TM_Mastery_k_whiteout_swift>
+  <TM_Mastery_k_whiteout_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_whiteout_void>
+  <TM_Mastery_k_sshock_zap>Descarga de Arco (+50% daño)</TM_Mastery_k_sshock_zap>
+  <TM_Mastery_k_sshock_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_sshock_swift>
+  <TM_Mastery_k_sshock_wild>Oleada Salvaje (+20% daño, libera Éter Salvaje)</TM_Mastery_k_sshock_wild>
+  <TM_Mastery_k_ddream_lucid>Mente Lúcida (+5 maná)</TM_Mastery_k_ddream_lucid>
+  <TM_Mastery_k_ddream_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_ddream_swift>
+  <TM_Mastery_k_ddream_ley>Resonancia Ley (+3 maná, libera Éter Ánima)</TM_Mastery_k_ddream_ley>
+  <TM_Mastery_k_mdrain_deep>Enfoque Profundo (devuelve 30% maná)</TM_Mastery_k_mdrain_deep>
+  <TM_Mastery_k_mdrain_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_mdrain_swift>
+  <TM_Mastery_k_mdrain_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_mdrain_void>
+  <TM_Mastery_k_atouch_siphon>Sifón Vital (+6 maná)</TM_Mastery_k_atouch_siphon>
+  <TM_Mastery_k_atouch_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_atouch_swift>
+  <TM_Mastery_k_atouch_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_atouch_void>
+  <TM_Mastery_k_gritual_harvest>Cosecha Vital (+8 maná)</TM_Mastery_k_gritual_harvest>
+  <TM_Mastery_k_gritual_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_gritual_swift>
+  <TM_Mastery_k_gritual_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_gritual_necro>
+  <TM_Mastery_k_ovmana_blast>Explosión Brutal (+25% daño)</TM_Mastery_k_ovmana_blast>
+  <TM_Mastery_k_ovmana_wide>Alcance Amplio (+22% radio, -20% recarga)</TM_Mastery_k_ovmana_wide>
+  <TM_Mastery_k_ovmana_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_ovmana_wild>
+  <TM_Mastery_k_cotro_deep>Enfoque Profundo (devuelve 22% maná)</TM_Mastery_k_cotro_deep>
+  <TM_Mastery_k_cotro_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_cotro_swift>
+  <TM_Mastery_k_cotro_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_cotro_void>
+  <TM_Mastery_k_cleanse_pure>Vaso Puro (devuelve 25% maná)</TM_Mastery_k_cleanse_pure>
+  <TM_Mastery_k_cleanse_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_cleanse_swift>
+  <TM_Mastery_k_cleanse_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_cleanse_anima>
+  <TM_Mastery_k_ashstep_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_ashstep_frugal>
+  <TM_Mastery_k_ashstep_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_ashstep_swift>
+  <TM_Mastery_k_ashstep_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_ashstep_void>
+  <TM_Mastery_k_mblast_rend>Fuerza Desgarradora (+28% daño)</TM_Mastery_k_mblast_rend>
+  <TM_Mastery_k_mblast_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_mblast_swift>
+  <TM_Mastery_k_mblast_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_mblast_void>
+  <TM_Mastery_k_ebarr_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_ebarr_heavy>
+  <TM_Mastery_k_ebarr_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_ebarr_wide>
+  <TM_Mastery_k_ebarr_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_ebarr_void>
+  <TM_Mastery_k_ocharge_frugal>Forma Medida (devuelve 22% maná)</TM_Mastery_k_ocharge_frugal>
+  <TM_Mastery_k_ocharge_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_ocharge_swift>
+  <TM_Mastery_k_ocharge_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_ocharge_wild>
+  <TM_Mastery_k_farmor_firm>Firmeza Guardiana (devuelve 20% maná)</TM_Mastery_k_farmor_firm>
+  <TM_Mastery_k_farmor_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_farmor_swift>
+  <TM_Mastery_k_farmor_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_farmor_void>
+  <TM_Mastery_k_incin_sear>Calor Abrasador (+28% daño)</TM_Mastery_k_incin_sear>
+  <TM_Mastery_k_incin_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_incin_swift>
+  <TM_Mastery_k_incin_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_incin_wild>
+  <TM_Mastery_k_mtrain_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_mtrain_frugal>
+  <TM_Mastery_k_mtrain_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_mtrain_swift>
+  <TM_Mastery_k_mtrain_ley>Resonancia Ley (+25% maná con Éter ≥60%, libera Éter Ánima)</TM_Mastery_k_mtrain_ley>
+  <TM_Mastery_k_cflash_frugal>Forma Medida (devuelve 22% maná)</TM_Mastery_k_cflash_frugal>
+  <TM_Mastery_k_cflash_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_cflash_swift>
+  <TM_Mastery_k_cflash_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_cflash_wild>
+  <TM_Mastery_k_effulg_surge>Pulso Vital (+12 maná)</TM_Mastery_k_effulg_surge>
+  <TM_Mastery_k_effulg_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_effulg_swift>
+  <TM_Mastery_k_effulg_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_effulg_anima>
+  <TM_Mastery_k_aflames_sear>Calor Abrasador (+30% daño)</TM_Mastery_k_aflames_sear>
+  <TM_Mastery_k_aflames_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_aflames_wide>
+  <TM_Mastery_k_aflames_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_aflames_wild>
+  <TM_Mastery_k_bstar_deep>Enfoque Profundo (devuelve 22% maná)</TM_Mastery_k_bstar_deep>
+  <TM_Mastery_k_bstar_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_bstar_swift>
+  <TM_Mastery_k_bstar_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_bstar_void>
+  <TM_Mastery_k_hseal_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_hseal_heavy>
+  <TM_Mastery_k_hseal_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_hseal_swift>
+  <TM_Mastery_k_hseal_anima>Gracia Ánima (+10% daño, libera Éter Ánima)</TM_Mastery_k_hseal_anima>
+  <TM_Mastery_k_horo_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_horo_frugal>
+  <TM_Mastery_k_horo_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_horo_swift>
+  <TM_Mastery_k_horo_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_horo_anima>
+  <TM_Mastery_k_divin_frugal>Forma Medida (devuelve 22% maná)</TM_Mastery_k_divin_frugal>
+  <TM_Mastery_k_divin_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_divin_swift>
+  <TM_Mastery_k_divin_ley>Resonancia Ley (+25% maná con Éter ≥60%, libera Éter Ánima)</TM_Mastery_k_divin_ley>
+  <TM_Mastery_k_cguid_pure>Vaso Puro (devuelve 22% maná)</TM_Mastery_k_cguid_pure>
+  <TM_Mastery_k_cguid_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_cguid_swift>
+  <TM_Mastery_k_cguid_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_cguid_anima>
+  <TM_Mastery_k_pforce_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_pforce_frugal>
+  <TM_Mastery_k_pforce_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_pforce_swift>
+  <TM_Mastery_k_pforce_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_pforce_anima>
+  <TM_Mastery_k_gexp_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_gexp_frugal>
+  <TM_Mastery_k_gexp_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_gexp_swift>
+  <TM_Mastery_k_gexp_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_gexp_anima>
+  <TM_Mastery_k_disarm_deft>Mano Hábil (devuelve 25% maná)</TM_Mastery_k_disarm_deft>
+  <TM_Mastery_k_disarm_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_disarm_swift>
+  <TM_Mastery_k_disarm_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_disarm_void>
+  <TM_Mastery_k_spact_deep>Enfoque Profundo (devuelve 25% maná)</TM_Mastery_k_spact_deep>
+  <TM_Mastery_k_spact_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_spact_swift>
+  <TM_Mastery_k_spact_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_spact_necro>
+  <TM_Mastery_k_flheal_pure>Vaso Puro (devuelve 22% maná)</TM_Mastery_k_flheal_pure>
+  <TM_Mastery_k_flheal_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_flheal_swift>
+  <TM_Mastery_k_flheal_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_flheal_anima>
+  <TM_Mastery_k_flight_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_flight_frugal>
+  <TM_Mastery_k_flight_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_flight_swift>
+  <TM_Mastery_k_flight_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_flight_anima>
+  <TM_Mastery_k_radi_flare>Destello Radiante (+30% daño)</TM_Mastery_k_radi_flare>
+  <TM_Mastery_k_radi_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_radi_swift>
+  <TM_Mastery_k_radi_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_radi_anima>
+  <TM_Mastery_k_refulg_beam>Haz Enfocado (+28% daño)</TM_Mastery_k_refulg_beam>
+  <TM_Mastery_k_refulg_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_refulg_swift>
+  <TM_Mastery_k_refulg_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_refulg_wild>
+  <TM_Mastery_k_dbreak_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_dbreak_heavy>
+  <TM_Mastery_k_dbreak_wide>Alcance Amplio (+22% radio, -20% recarga)</TM_Mastery_k_dbreak_wide>
+  <TM_Mastery_k_dbreak_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_dbreak_anima>
+  <TM_Mastery_k_renew_frugal>Forma Medida (devuelve 28% maná)</TM_Mastery_k_renew_frugal>
+  <TM_Mastery_k_renew_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_renew_swift>
+  <TM_Mastery_k_renew_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_renew_anima>
+  <TM_Mastery_k_bitem_frugal>Forma Medida (devuelve 28% maná)</TM_Mastery_k_bitem_frugal>
+  <TM_Mastery_k_bitem_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_bitem_swift>
+  <TM_Mastery_k_bitem_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_bitem_anima>
+  <TM_Mastery_k_fmiss_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_fmiss_heavy>
+  <TM_Mastery_k_fmiss_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_fmiss_swift>
+  <TM_Mastery_k_fmiss_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_fmiss_wild>
+  <TM_Mastery_k_3rburst_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_3rburst_heavy>
+  <TM_Mastery_k_3rburst_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_3rburst_swift>
+  <TM_Mastery_k_3rburst_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_3rburst_void>
+  <TM_Mastery_k_gshot_pierce>Perforación (+28% daño)</TM_Mastery_k_gshot_pierce>
+  <TM_Mastery_k_gshot_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_gshot_swift>
+  <TM_Mastery_k_gshot_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_gshot_void>
+  <TM_Mastery_k_tmark_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_tmark_heavy>
+  <TM_Mastery_k_tmark_wide>Alcance Amplio (+30% radio, -20% recarga)</TM_Mastery_k_tmark_wide>
+  <TM_Mastery_k_tmark_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_tmark_wild>
+  <TM_Mastery_k_pshot_volt>Alto Voltaje (+25% daño)</TM_Mastery_k_pshot_volt>
+  <TM_Mastery_k_pshot_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_pshot_swift>
+  <TM_Mastery_k_pshot_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_pshot_wild>
+  <TM_Mastery_k_btime_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_btime_frugal>
+  <TM_Mastery_k_btime_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_btime_swift>
+  <TM_Mastery_k_btime_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_btime_ley>
+  <TM_Mastery_k_imbue_deep>Enfoque Profundo (+10 maná)</TM_Mastery_k_imbue_deep>
+  <TM_Mastery_k_imbue_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_imbue_swift>
+  <TM_Mastery_k_imbue_ley>Resonancia Ley (+5 maná, libera Éter Ánima)</TM_Mastery_k_imbue_ley>
+  <TM_Mastery_k_iopain_deep>Enfoque Profundo (devuelve 22% maná)</TM_Mastery_k_iopain_deep>
+  <TM_Mastery_k_iopain_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_iopain_swift>
+  <TM_Mastery_k_iopain_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_iopain_void>
+  <TM_Mastery_k_aovld_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_aovld_frugal>
+  <TM_Mastery_k_aovld_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_aovld_swift>
+  <TM_Mastery_k_aovld_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_aovld_void>
+  <TM_Mastery_k_sblade_keen>Filo Agudo (+28% daño)</TM_Mastery_k_sblade_keen>
+  <TM_Mastery_k_sblade_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_sblade_wide>
+  <TM_Mastery_k_sblade_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_sblade_void>
+  <TM_Mastery_k_bkout_deep>Enfoque Profundo (devuelve 22% maná)</TM_Mastery_k_bkout_deep>
+  <TM_Mastery_k_bkout_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_bkout_swift>
+  <TM_Mastery_k_bkout_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_bkout_void>
+  <TM_Mastery_k_distort_frugal>Forma Medida (devuelve 22% maná)</TM_Mastery_k_distort_frugal>
+  <TM_Mastery_k_distort_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_distort_swift>
+  <TM_Mastery_k_distort_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_distort_void>
+  <TM_Mastery_k_doton_wide>Alcance Amplio (+25% radio)</TM_Mastery_k_doton_wide>
+  <TM_Mastery_k_doton_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_doton_swift>
+  <TM_Mastery_k_doton_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_doton_anima>
+  <TM_Mastery_k_bbliz_chill>Frío Cortante (+30% daño)</TM_Mastery_k_bbliz_chill>
+  <TM_Mastery_k_bbliz_wide>Alcance Amplio (+28% radio, -20% maná)</TM_Mastery_k_bbliz_wide>
+  <TM_Mastery_k_bbliz_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_bbliz_void>
+  <TM_Mastery_k_bfire_sear>Calor Abrasador (+28% daño)</TM_Mastery_k_bfire_sear>
+  <TM_Mastery_k_bfire_wide>Alcance Amplio (+25% radio, -20% maná)</TM_Mastery_k_bfire_wide>
+  <TM_Mastery_k_bfire_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_bfire_wild>
+  <TM_Mastery_k_bthun_bolt>Rayo Condensado (+28% daño)</TM_Mastery_k_bthun_bolt>
+  <TM_Mastery_k_bthun_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_bthun_swift>
+  <TM_Mastery_k_bthun_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_bthun_wild>
+  <TM_Mastery_k_blizga_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_blizga_heavy>
+  <TM_Mastery_k_blizga_wide>Alcance Amplio (+22% radio, -20% recarga)</TM_Mastery_k_blizga_wide>
+  <TM_Mastery_k_blizga_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_blizga_void>
+  <TM_Mastery_k_firga_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_firga_heavy>
+  <TM_Mastery_k_firga_wide>Alcance Amplio (+22% radio, -20% recarga)</TM_Mastery_k_firga_wide>
+  <TM_Mastery_k_firga_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_firga_wild>
+  <TM_Mastery_k_thunga_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_thunga_heavy>
+  <TM_Mastery_k_thunga_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_thunga_swift>
+  <TM_Mastery_k_thunga_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_thunga_wild>
+  <TM_Mastery_k_flare_nova>Supernova (+25% daño)</TM_Mastery_k_flare_nova>
+  <TM_Mastery_k_flare_wide>Alcance Amplio (+20% radio, -20% recarga)</TM_Mastery_k_flare_wide>
+  <TM_Mastery_k_flare_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_flare_wild>
+  <TM_Mastery_k_usoul_chill>Frío Cortante (+8 maná)</TM_Mastery_k_usoul_chill>
+  <TM_Mastery_k_usoul_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_usoul_swift>
+  <TM_Mastery_k_usoul_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_usoul_void>
+  <TM_Mastery_k_amanip_frugal>Forma Medida (+5 maná)</TM_Mastery_k_amanip_frugal>
+  <TM_Mastery_k_amanip_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_amanip_swift>
+  <TM_Mastery_k_amanip_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_amanip_ley>
+  <TM_Mastery_k_mward_firm>Firmeza Guardiana (devuelve 22% maná)</TM_Mastery_k_mward_firm>
+  <TM_Mastery_k_mward_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_mward_swift>
+  <TM_Mastery_k_mward_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_mward_ley>
+  <TM_Mastery_k_despair_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_despair_heavy>
+  <TM_Mastery_k_despair_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_despair_swift>
+  <TM_Mastery_k_despair_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_despair_wild>
+  <TM_Mastery_k_scast_frugal>Forma Medida (devuelve 30% maná)</TM_Mastery_k_scast_frugal>
+  <TM_Mastery_k_scast_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_scast_swift>
+  <TM_Mastery_k_scast_ley>Resonancia Ley (libera Éter Salvaje)</TM_Mastery_k_scast_ley>
+  <TM_Mastery_k_xeno_catac>Fuerza Cataclísmica (+25% daño)</TM_Mastery_k_xeno_catac>
+  <TM_Mastery_k_xeno_wide>Alcance Amplio (+20% radio, -20% recarga)</TM_Mastery_k_xeno_wide>
+  <TM_Mastery_k_xeno_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_xeno_void>
+  <TM_Mastery_k_csixte_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_csixte_heavy>
+  <TM_Mastery_k_csixte_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_csixte_swift>
+  <TM_Mastery_k_csixte_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_csixte_wild>
+  <TM_Mastery_k_adloq_firm>Firmeza Guardiana (devuelve 22% maná)</TM_Mastery_k_adloq_firm>
+  <TM_Mastery_k_adloq_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_adloq_swift>
+  <TM_Mastery_k_adloq_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_adloq_anima>
+  <TM_Mastery_k_deptac_firm>Firmeza Guardiana (devuelve 22% maná)</TM_Mastery_k_deptac_firm>
+  <TM_Mastery_k_deptac_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_deptac_swift>
+  <TM_Mastery_k_deptac_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_deptac_anima>
+  <TM_Mastery_k_sshield_firm>Firmeza Guardiana (devuelve 22% maná)</TM_Mastery_k_sshield_firm>
+  <TM_Mastery_k_sshield_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_sshield_swift>
+  <TM_Mastery_k_sshield_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_sshield_anima>
+  <TM_Mastery_k_lumin_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_lumin_frugal>
+  <TM_Mastery_k_lumin_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_lumin_swift>
+  <TM_Mastery_k_lumin_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_lumin_anima>
+  <TM_Mastery_k_bio_deep>Enfoque Profundo (devuelve 25% maná)</TM_Mastery_k_bio_deep>
+  <TM_Mastery_k_bio_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_bio_swift>
+  <TM_Mastery_k_bio_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_bio_necro>
+  <TM_Mastery_k_broil_sear>Calor Abrasador (+30% daño)</TM_Mastery_k_broil_sear>
+  <TM_Mastery_k_broil_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_broil_swift>
+  <TM_Mastery_k_broil_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_broil_wild>
+  <TM_Mastery_k_cstrat_frugal>Forma Medida (devuelve 28% maná)</TM_Mastery_k_cstrat_frugal>
+  <TM_Mastery_k_cstrat_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_cstrat_swift>
+  <TM_Mastery_k_cstrat_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_cstrat_void>
+  <TM_Mastery_k_sseraph_frugal>Forma Medida (+8 maná)</TM_Mastery_k_sseraph_frugal>
+  <TM_Mastery_k_sseraph_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_sseraph_swift>
+  <TM_Mastery_k_sseraph_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_sseraph_anima>
+  <TM_Mastery_k_feybl_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_feybl_frugal>
+  <TM_Mastery_k_feybl_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_feybl_swift>
+  <TM_Mastery_k_feybl_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_feybl_anima>
+  <TM_Mastery_k_glight_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_glight_frugal>
+  <TM_Mastery_k_glight_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_glight_swift>
+  <TM_Mastery_k_glight_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_glight_anima>
+  <TM_Mastery_k_soath_frugal>Forma Medida (devuelve 22% maná)</TM_Mastery_k_soath_frugal>
+  <TM_Mastery_k_soath_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_soath_swift>
+  <TM_Mastery_k_soath_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_soath_anima>
+  <TM_Mastery_k_gheart_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_gheart_heavy>
+  <TM_Mastery_k_gheart_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_gheart_wide>
+  <TM_Mastery_k_gheart_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_gheart_void>
+  <TM_Mastery_k_bulwark_firm>Firmeza Guardiana (devuelve 22% maná)</TM_Mastery_k_bulwark_firm>
+  <TM_Mastery_k_bulwark_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_bulwark_swift>
+  <TM_Mastery_k_bulwark_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_bulwark_anima>
+  <TM_Mastery_k_ovwhg_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_ovwhg_heavy>
+  <TM_Mastery_k_ovwhg_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_ovwhg_swift>
+  <TM_Mastery_k_ovwhg_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_ovwhg_anima>
+  <TM_Mastery_k_coscorn_deep>Enfoque Profundo (devuelve 22% maná)</TM_Mastery_k_coscorn_deep>
+  <TM_Mastery_k_coscorn_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_coscorn_swift>
+  <TM_Mastery_k_coscorn_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_coscorn_wild>
+  <TM_Mastery_k_pperf_frugal>Forma Medida (devuelve 22% maná)</TM_Mastery_k_pperf_frugal>
+  <TM_Mastery_k_pperf_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_pperf_swift>
+  <TM_Mastery_k_pperf_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_pperf_ley>
+  <TM_Mastery_k_sbite_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_sbite_heavy>
+  <TM_Mastery_k_sbite_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_sbite_swift>
+  <TM_Mastery_k_sbite_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_sbite_void>
+  <TM_Mastery_k_rodeath_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_rodeath_heavy>
+  <TM_Mastery_k_rodeath_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_rodeath_swift>
+  <TM_Mastery_k_rodeath_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_rodeath_void>
+  <TM_Mastery_k_seren_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_seren_frugal>
+  <TM_Mastery_k_seren_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_seren_swift>
+  <TM_Mastery_k_seren_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_seren_anima>
+  <TM_Mastery_k_wpaean_firm>Firmeza Guardiana (devuelve 22% maná)</TM_Mastery_k_wpaean_firm>
+  <TM_Mastery_k_wpaean_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_wpaean_swift>
+  <TM_Mastery_k_wpaean_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_wpaean_anima>
+  <TM_Mastery_k_improm_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_improm_frugal>
+  <TM_Mastery_k_improm_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_improm_swift>
+  <TM_Mastery_k_improm_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_improm_ley>
+  <TM_Mastery_k_tewer_frugal>Forma Medida (devuelve 30% maná)</TM_Mastery_k_tewer_frugal>
+  <TM_Mastery_k_tewer_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_tewer_swift>
+  <TM_Mastery_k_tewer_ley>Resonancia Ley (+25% maná con Éter ≥60%, libera Éter Ánima)</TM_Mastery_k_tewer_ley>
+  <TM_Mastery_k_locrowns_pure>Vaso Puro (devuelve 22% maná)</TM_Mastery_k_locrowns_pure>
+  <TM_Mastery_k_locrowns_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_locrowns_swift>
+  <TM_Mastery_k_locrowns_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_locrowns_anima>
+  <TM_Mastery_k_holdem_wide>Alcance Amplio (+25% radio)</TM_Mastery_k_holdem_wide>
+  <TM_Mastery_k_holdem_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_holdem_swift>
+  <TM_Mastery_k_holdem_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_holdem_anima>
+  <TM_Mastery_k_sohand_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_sohand_frugal>
+  <TM_Mastery_k_sohand_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_sohand_swift>
+  <TM_Mastery_k_sohand_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_sohand_wild>
+  <TM_Mastery_k_spread_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_spread_heavy>
+  <TM_Mastery_k_spread_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_spread_wide>
+  <TM_Mastery_k_spread_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_spread_wild>
+  <TM_Mastery_k_destiny_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_destiny_frugal>
+  <TM_Mastery_k_destiny_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_destiny_swift>
+  <TM_Mastery_k_destiny_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_destiny_void>
+  <TM_Mastery_k_sdraw_surge>Pulso Vital (+10 maná)</TM_Mastery_k_sdraw_surge>
+  <TM_Mastery_k_sdraw_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_sdraw_swift>
+  <TM_Mastery_k_sdraw_ley>Resonancia Ley (+5 maná, libera Éter Ánima)</TM_Mastery_k_sdraw_ley>
+  <TM_Mastery_k_erase_pure>Vaso Puro (devuelve 25% maná)</TM_Mastery_k_erase_pure>
+  <TM_Mastery_k_erase_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_erase_swift>
+  <TM_Mastery_k_erase_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_erase_anima>
+  <TM_Mastery_k_hyosho_keen>Filo Agudo (+28% daño)</TM_Mastery_k_hyosho_keen>
+  <TM_Mastery_k_hyosho_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_hyosho_swift>
+  <TM_Mastery_k_hyosho_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_hyosho_void>
+  <TM_Mastery_k_using_deep>Enfoque Profundo (devuelve 22% maná)</TM_Mastery_k_using_deep>
+  <TM_Mastery_k_using_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_using_swift>
+  <TM_Mastery_k_using_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_using_void>
+  <TM_Mastery_k_crune_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_crune_frugal>
+  <TM_Mastery_k_crune_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_crune_swift>
+  <TM_Mastery_k_crune_ley>Resonancia Ley (+25% maná con Éter ≥60%, libera Éter Ánima)</TM_Mastery_k_crune_ley>
+  <TM_Mastery_k_rkblink_surge>Pulso Vital (+4 maná)</TM_Mastery_k_rkblink_surge>
+  <TM_Mastery_k_rkblink_swift>Ritmo Ágil (-30% recarga)</TM_Mastery_k_rkblink_swift>
+  <TM_Mastery_k_rkblink_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_rkblink_anima>
+  <TM_Mastery_k_rkchain_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_rkchain_heavy>
+  <TM_Mastery_k_rkchain_swift>Ritmo Ágil (-30% recarga, +3 maná)</TM_Mastery_k_rkchain_swift>
+  <TM_Mastery_k_rkchain_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_rkchain_anima>
+  <TM_Mastery_k_rkbest_surge>Pulso Vital (+6 maná)</TM_Mastery_k_rkbest_surge>
+  <TM_Mastery_k_rkbest_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_rkbest_swift>
+  <TM_Mastery_k_rkbest_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_rkbest_anima>
+  <TM_Mastery_k_rkdrain_surge>Pulso Vital (+8 maná)</TM_Mastery_k_rkdrain_surge>
+  <TM_Mastery_k_rkdrain_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_rkdrain_swift>
+  <TM_Mastery_k_rkdrain_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_rkdrain_void>
+  <TM_Mastery_k_rkbfury_surge>Pulso Vital (+6 maná)</TM_Mastery_k_rkbfury_surge>
+  <TM_Mastery_k_rkbfury_swift>Ritmo Ágil (-30% recarga, +3 maná)</TM_Mastery_k_rkbfury_swift>
+  <TM_Mastery_k_rkbfury_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_rkbfury_wild>
+  <TM_Mastery_k_rkblight_surge>Pulso Vital (+6 maná)</TM_Mastery_k_rkblight_surge>
+  <TM_Mastery_k_rkblight_swift>Ritmo Ágil (-30% recarga, +3 maná)</TM_Mastery_k_rkblight_swift>
+  <TM_Mastery_k_rkblight_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_rkblight_anima>
+  <TM_Mastery_k_rkbcour_surge>Pulso Vital (+6 maná)</TM_Mastery_k_rkbcour_surge>
+  <TM_Mastery_k_rkbcour_swift>Ritmo Ágil (-30% recarga, +3 maná)</TM_Mastery_k_rkbcour_swift>
+  <TM_Mastery_k_rkbcour_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_rkbcour_anima>
+  <TM_Mastery_k_rkorb_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_rkorb_heavy>
+  <TM_Mastery_k_rkorb_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_rkorb_wide>
+  <TM_Mastery_k_rkorb_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_rkorb_anima>
+  <TM_Mastery_k_rkrefl_surge>Pulso Vital (+8 maná)</TM_Mastery_k_rkrefl_surge>
+  <TM_Mastery_k_rkrefl_swift>Ritmo Ágil (-30% recarga, +4 maná)</TM_Mastery_k_rkrefl_swift>
+  <TM_Mastery_k_rkrefl_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_rkrefl_anima>
+  <TM_Mastery_k_rkbale_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_rkbale_heavy>
+  <TM_Mastery_k_rkbale_wide>Alcance Amplio (+25% radio, -25% recarga)</TM_Mastery_k_rkbale_wide>
+  <TM_Mastery_k_rkbale_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_rkbale_wild>
+  <TM_Mastery_k_devc_harvest>Cosecha Vital (+8 maná)</TM_Mastery_k_devc_harvest>
+  <TM_Mastery_k_devc_swift>Ritmo Ágil (-30% recarga, +4 maná)</TM_Mastery_k_devc_swift>
+  <TM_Mastery_k_devc_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_devc_necro>
+  <TM_Mastery_k_devm_siphon>Sifón Vital (devuelve 30% maná)</TM_Mastery_k_devm_siphon>
+  <TM_Mastery_k_devm_swift>Ritmo Ágil (-25% maná, -25% recarga)</TM_Mastery_k_devm_swift>
+  <TM_Mastery_k_devm_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_devm_necro>
+  <TM_Mastery_k_devcr_rend>Fuerza Desgarradora (+6 maná)</TM_Mastery_k_devcr_rend>
+  <TM_Mastery_k_devcr_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_devcr_swift>
+  <TM_Mastery_k_devcr_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_devcr_necro>
+  <TM_Mastery_k_barkc_firm>Firmeza Guardiana (devuelve 22% maná)</TM_Mastery_k_barkc_firm>
+  <TM_Mastery_k_barkc_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_barkc_swift>
+  <TM_Mastery_k_barkc_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_barkc_anima>
+  <TM_Mastery_k_twindc_surge>Pulso Vital (devuelve 22% maná)</TM_Mastery_k_twindc_surge>
+  <TM_Mastery_k_twindc_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_twindc_swift>
+  <TM_Mastery_k_twindc_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_twindc_wild>
+  <TM_Mastery_k_awallc_firm>Firmeza Guardiana (devuelve 25% maná)</TM_Mastery_k_awallc_firm>
+  <TM_Mastery_k_awallc_swift>Ritmo Ágil (-25% maná, -28% recarga)</TM_Mastery_k_awallc_swift>
+  <TM_Mastery_k_awallc_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_awallc_ley>
+  <TM_Mastery_k_clrmc_lucid>Mente Lúcida (+8 maná)</TM_Mastery_k_clrmc_lucid>
+  <TM_Mastery_k_clrmc_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_clrmc_swift>
+  <TM_Mastery_k_clrmc_ley>Resonancia Ley (+4 maná, libera Éter Ánima)</TM_Mastery_k_clrmc_ley>
+  <TM_Mastery_k_lstar_draw>Tiro Firme (+8 maná)</TM_Mastery_k_lstar_draw>
+  <TM_Mastery_k_lstar_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_lstar_swift>
+  <TM_Mastery_k_lstar_ley>Resonancia Ley (+4 maná, libera Éter Ánima)</TM_Mastery_k_lstar_ley>
+  <TM_Mastery_k_hboltc_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_hboltc_heavy>
+  <TM_Mastery_k_hboltc_swift>Ritmo Ágil (-25% maná, -28% recarga)</TM_Mastery_k_hboltc_swift>
+  <TM_Mastery_k_hboltc_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_hboltc_anima>
+  <TM_Mastery_k_retribc_firm>Firmeza Guardiana (devuelve 22% maná)</TM_Mastery_k_retribc_firm>
+  <TM_Mastery_k_retribc_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_retribc_swift>
+  <TM_Mastery_k_retribc_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_retribc_anima>
+  <TM_Mastery_k_tauntc_frugal>Forma Medida (devuelve 25% maná)</TM_Mastery_k_tauntc_frugal>
+  <TM_Mastery_k_tauntc_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_tauntc_swift>
+  <TM_Mastery_k_tauntc_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_tauntc_wild>
+  <TM_Mastery_k_fshad_cleave>Tajo Amplio (+28% daño)</TM_Mastery_k_fshad_cleave>
+  <TM_Mastery_k_fshad_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_fshad_swift>
+  <TM_Mastery_k_fshad_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_fshad_necro>
+  <TM_Mastery_k_delir_deep>Enfoque Profundo (devuelve 22% maná)</TM_Mastery_k_delir_deep>
+  <TM_Mastery_k_delir_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_delir_swift>
+  <TM_Mastery_k_delir_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_delir_necro>
+  <TM_Mastery_k_bsiph_drain>Drenaje Etéreo (devuelve 25% maná)</TM_Mastery_k_bsiph_drain>
+  <TM_Mastery_k_bsiph_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_bsiph_swift>
+  <TM_Mastery_k_bsiph_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_bsiph_necro>
+  <TM_Mastery_k_dnova_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_dnova_heavy>
+  <TM_Mastery_k_dnova_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_dnova_wide>
+  <TM_Mastery_k_dnova_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_dnova_necro>
+  <TM_Mastery_k_ssurv_harvest>Cosecha Vital (devuelve 35% maná)</TM_Mastery_k_ssurv_harvest>
+  <TM_Mastery_k_ssurv_swift>Ritmo Ágil (-25% maná, -30% recarga)</TM_Mastery_k_ssurv_swift>
+  <TM_Mastery_k_ssurv_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_ssurv_necro>
+  <TM_Mastery_k_dmind_firm>Firmeza Guardiana (devuelve 25% maná)</TM_Mastery_k_dmind_firm>
+  <TM_Mastery_k_dmind_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_dmind_swift>
+  <TM_Mastery_k_dmind_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_dmind_necro>
+  <TM_Mastery_k_codark_frugal>Forma Medida (devuelve 28% maná)</TM_Mastery_k_codark_frugal>
+  <TM_Mastery_k_codark_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_codark_swift>
+  <TM_Mastery_k_codark_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_codark_necro>
+  <TM_Mastery_k_oblat_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_oblat_heavy>
+  <TM_Mastery_k_oblat_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_oblat_wide>
+  <TM_Mastery_k_oblat_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_oblat_necro>
+  <TM_Mastery_k_ssheath_firm>Firmeza Guardiana (devuelve 22% maná)</TM_Mastery_k_ssheath_firm>
+  <TM_Mastery_k_ssheath_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_ssheath_swift>
+  <TM_Mastery_k_ssheath_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_ssheath_anima>
+  <TM_Mastery_k_mwave_wide>Alcance Amplio (+25% radio)</TM_Mastery_k_mwave_wide>
+  <TM_Mastery_k_mwave_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_mwave_swift>
+  <TM_Mastery_k_mwave_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_mwave_wild>
+  <TM_Mastery_k_msurge_wide>Alcance Amplio (+22% radio)</TM_Mastery_k_msurge_wide>
+  <TM_Mastery_k_msurge_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_msurge_swift>
+  <TM_Mastery_k_msurge_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_msurge_wild>
+  <TM_Mastery_k_pdriv_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_pdriv_heavy>
+  <TM_Mastery_k_pdriv_swift>Ritmo Ágil (-20% maná, -25% recarga)</TM_Mastery_k_pdriv_swift>
+  <TM_Mastery_k_pdriv_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_pdriv_wild>
+  <TM_Mastery_k_maura_firm>Firmeza Guardiana (devuelve 25% maná)</TM_Mastery_k_maura_firm>
+  <TM_Mastery_k_maura_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_maura_swift>
+  <TM_Mastery_k_maura_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_maura_anima>
+  <TM_Mastery_k_erupt_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_erupt_heavy>
+  <TM_Mastery_k_erupt_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_erupt_wide>
+  <TM_Mastery_k_erupt_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_erupt_wild>
+  <TM_Mastery_k_cearth_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_cearth_heavy>
+  <TM_Mastery_k_cearth_wide>Alcance Amplio (+22% radio, -20% recarga)</TM_Mastery_k_cearth_wide>
+  <TM_Mastery_k_cearth_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_cearth_wild>
+  <TM_Mastery_k_flightw_frugal>Forma Medida (devuelve 28% maná)</TM_Mastery_k_flightw_frugal>
+  <TM_Mastery_k_flightw_swift>Ritmo Ágil (-25% maná, -28% recarga)</TM_Mastery_k_flightw_swift>
+  <TM_Mastery_k_flightw_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_flightw_wild>
+  <TM_Mastery_k_scat_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_scat_heavy>
+  <TM_Mastery_k_scat_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_scat_swift>
+  <TM_Mastery_k_scat_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_scat_wild>
+  <TM_Mastery_k_pblank_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_pblank_heavy>
+  <TM_Mastery_k_pblank_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_pblank_swift>
+  <TM_Mastery_k_pblank_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_pblank_wild>
+  <TM_Mastery_k_fpsh_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_fpsh_heavy>
+  <TM_Mastery_k_fpsh_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_fpsh_wide>
+  <TM_Mastery_k_fpsh_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_fpsh_wild>
+  <TM_Mastery_k_dbsh_scorch>Fuerza Abrasadora (+28% daño)</TM_Mastery_k_dbsh_scorch>
+  <TM_Mastery_k_dbsh_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_dbsh_wide>
+  <TM_Mastery_k_dbsh_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_dbsh_wild>
+  <TM_Mastery_k_hesh_blast>Explosión Brutal (+28% daño)</TM_Mastery_k_hesh_blast>
+  <TM_Mastery_k_hesh_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_hesh_wide>
+  <TM_Mastery_k_hesh_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_hesh_wild>
+  <TM_Mastery_k_mgel1_frugal>Forma Medida (+16 energía)</TM_Mastery_k_mgel1_frugal>
+  <TM_Mastery_k_mgel1_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_mgel1_swift>
+  <TM_Mastery_k_mgel1_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_mgel1_anima>
+  <TM_Mastery_k_emerg1_frugal>Forma Medida (+16 energía)</TM_Mastery_k_emerg1_frugal>
+  <TM_Mastery_k_emerg1_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_emerg1_swift>
+  <TM_Mastery_k_emerg1_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_emerg1_anima>
+  <TM_Mastery_k_cdpain_frugal>Forma Medida (+10 energía)</TM_Mastery_k_cdpain_frugal>
+  <TM_Mastery_k_cdpain_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_cdpain_swift>
+  <TM_Mastery_k_cdpain_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_cdpain_anima>
+  <TM_Mastery_k_cdmov_frugal>Forma Medida (+10 energía)</TM_Mastery_k_cdmov_frugal>
+  <TM_Mastery_k_cdmov_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_cdmov_swift>
+  <TM_Mastery_k_cdmov_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_cdmov_wild>
+  <TM_Mastery_k_cdawa_frugal>Forma Medida (+10 energía)</TM_Mastery_k_cdawa_frugal>
+  <TM_Mastery_k_cdawa_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_cdawa_swift>
+  <TM_Mastery_k_cdawa_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_cdawa_ley>
+  <TM_Mastery_k_cdacc_frugal>Forma Medida (+10 energía)</TM_Mastery_k_cdacc_frugal>
+  <TM_Mastery_k_cdacc_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_cdacc_swift>
+  <TM_Mastery_k_cdacc_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_cdacc_ley>
+  <TM_Mastery_k_purity_firm>Firmeza Guardiana (+18 energía)</TM_Mastery_k_purity_firm>
+  <TM_Mastery_k_purity_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_purity_swift>
+  <TM_Mastery_k_purity_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_purity_anima>
+  <TM_Mastery_k_equal_firm>Firmeza Guardiana (+18 energía)</TM_Mastery_k_equal_firm>
+  <TM_Mastery_k_equal_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_equal_swift>
+  <TM_Mastery_k_equal_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_equal_anima>
+  <TM_Mastery_k_malice_rend>Fuerza Desgarradora (+25% daño)</TM_Mastery_k_malice_rend>
+  <TM_Mastery_k_malice_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_malice_swift>
+  <TM_Mastery_k_malice_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_malice_necro>
+  <TM_Mastery_k_mbomb_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_mbomb_heavy>
+  <TM_Mastery_k_mbomb_wide>Alcance Amplio (+28% radio, -22% recarga)</TM_Mastery_k_mbomb_wide>
+  <TM_Mastery_k_mbomb_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_mbomb_wild>
+  <TM_Mastery_k_cchg_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_cchg_heavy>
+  <TM_Mastery_k_cchg_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_cchg_wide>
+  <TM_Mastery_k_cchg_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_cchg_wild>
+  <TM_Mastery_k_ichg_scorch>Fuerza Abrasadora (+28% daño)</TM_Mastery_k_ichg_scorch>
+  <TM_Mastery_k_ichg_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_ichg_wide>
+  <TM_Mastery_k_ichg_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_ichg_wild>
+  <TM_Mastery_k_fchg_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_fchg_heavy>
+  <TM_Mastery_k_fchg_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_fchg_wide>
+  <TM_Mastery_k_fchg_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_fchg_wild>
+  <TM_Mastery_k_empchg_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_empchg_heavy>
+  <TM_Mastery_k_empchg_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_empchg_wide>
+  <TM_Mastery_k_empchg_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_empchg_wild>
+  <TM_Mastery_k_siege_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_siege_heavy>
+  <TM_Mastery_k_siege_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_siege_wide>
+  <TM_Mastery_k_siege_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_siege_wild>
+  <TM_Mastery_k_cbomb_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_cbomb_heavy>
+  <TM_Mastery_k_cbomb_wide>Alcance Amplio (+22% radio, -20% recarga)</TM_Mastery_k_cbomb_wide>
+  <TM_Mastery_k_cbomb_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_cbomb_wild>
+  <TM_Mastery_k_somnol_deep>Enfoque Profundo (+10 energía)</TM_Mastery_k_somnol_deep>
+  <TM_Mastery_k_somnol_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_somnol_swift>
+  <TM_Mastery_k_somnol_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_somnol_void>
+  <TM_Mastery_k_dement_deep>Enfoque Profundo (+10 energía)</TM_Mastery_k_dement_deep>
+  <TM_Mastery_k_dement_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_dement_swift>
+  <TM_Mastery_k_dement_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_dement_void>
+  <TM_Mastery_k_pshape_frugal>Forma Medida (+10 energía)</TM_Mastery_k_pshape_frugal>
+  <TM_Mastery_k_pshape_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_pshape_swift>
+  <TM_Mastery_k_pshape_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_pshape_wild>
+  <TM_Mastery_k_antid_frugal>Forma Medida (+14 energía)</TM_Mastery_k_antid_frugal>
+  <TM_Mastery_k_antid_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_antid_swift>
+  <TM_Mastery_k_antid_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_antid_anima>
+  <TM_Mastery_k_tpills_frugal>Forma Medida (+10 energía)</TM_Mastery_k_tpills_frugal>
+  <TM_Mastery_k_tpills_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_tpills_swift>
+  <TM_Mastery_k_tpills_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_tpills_anima>
+  <TM_Mastery_k_iai_keen>Filo Agudo (+28% daño)</TM_Mastery_k_iai_keen>
+  <TM_Mastery_k_iai_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_iai_swift>
+  <TM_Mastery_k_iai_gale>Oleada de Vendaval (+12% daño, libera Éter Salvaje)</TM_Mastery_k_iai_gale>
+  <TM_Mastery_k_bshot_frugal>Forma Medida (+18 energía)</TM_Mastery_k_bshot_frugal>
+  <TM_Mastery_k_bshot_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_bshot_swift>
+  <TM_Mastery_k_bshot_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_bshot_ley>
+  <TM_Mastery_k_btrans_frugal>Forma Medida (+10 energía)</TM_Mastery_k_btrans_frugal>
+  <TM_Mastery_k_btrans_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_btrans_swift>
+  <TM_Mastery_k_btrans_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_btrans_anima>
+  <TM_Mastery_k_atox_frugal>Forma Medida (+10 energía)</TM_Mastery_k_atox_frugal>
+  <TM_Mastery_k_atox_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_atox_swift>
+  <TM_Mastery_k_atox_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_atox_anima>
+  <TM_Mastery_k_bgren_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_bgren_heavy>
+  <TM_Mastery_k_bgren_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_bgren_wide>
+  <TM_Mastery_k_bgren_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_bgren_wild>
+  <TM_Mastery_k_empb_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_empb_heavy>
+  <TM_Mastery_k_empb_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_empb_wide>
+  <TM_Mastery_k_empb_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_empb_wild>
+  <TM_Mastery_k_ssatch_wide>Alcance Amplio (+28% radio)</TM_Mastery_k_ssatch_wide>
+  <TM_Mastery_k_ssatch_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_ssatch_swift>
+  <TM_Mastery_k_ssatch_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_ssatch_anima>
+  <TM_Mastery_k_rejuv_frugal>Forma Medida (+12 energía)</TM_Mastery_k_rejuv_frugal>
+  <TM_Mastery_k_rejuv_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_rejuv_swift>
+  <TM_Mastery_k_rejuv_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_rejuv_anima>
+  <TM_Mastery_k_serenm_calm>Cadencia Serena (+8 energía)</TM_Mastery_k_serenm_calm>
+  <TM_Mastery_k_serenm_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_serenm_swift>
+  <TM_Mastery_k_serenm_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_serenm_anima>
+  <TM_Mastery_k_glare_frugal>Forma Medida (+6 energía)</TM_Mastery_k_glare_frugal>
+  <TM_Mastery_k_glare_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_glare_swift>
+  <TM_Mastery_k_glare_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_glare_void>
+  <TM_Mastery_k_tod_surge>Pulso Vital (+8 energía)</TM_Mastery_k_tod_surge>
+  <TM_Mastery_k_tod_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_tod_swift>
+  <TM_Mastery_k_tod_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_tod_necro>
+  <TM_Mastery_k_bers_frugal>Forma Medida (+10 energía)</TM_Mastery_k_bers_frugal>
+  <TM_Mastery_k_bers_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_bers_swift>
+  <TM_Mastery_k_bers_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_bers_wild>
+  <TM_Mastery_k_throb_frugal>Forma Medida (+10 energía)</TM_Mastery_k_throb_frugal>
+  <TM_Mastery_k_throb_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_throb_swift>
+  <TM_Mastery_k_throb_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_throb_wild>
+  <TM_Mastery_k_rchg_frugal>Forma Medida (+10 energía)</TM_Mastery_k_rchg_frugal>
+  <TM_Mastery_k_rchg_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_rchg_swift>
+  <TM_Mastery_k_rchg_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_rchg_wild>
+  <TM_Mastery_k_provk_frugal>Forma Medida (+12 energía)</TM_Mastery_k_provk_frugal>
+  <TM_Mastery_k_provk_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_provk_swift>
+  <TM_Mastery_k_provk_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_provk_void>
+  <TM_Mastery_k_eleap_frugal>Forma Medida (+8 energía)</TM_Mastery_k_eleap_frugal>
+  <TM_Mastery_k_eleap_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_eleap_swift>
+  <TM_Mastery_k_eleap_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_eleap_gale>
+  <TM_Mastery_k_haste_frugal>Forma Medida (+12 energía)</TM_Mastery_k_haste_frugal>
+  <TM_Mastery_k_haste_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_haste_swift>
+  <TM_Mastery_k_haste_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_haste_wild>
+  <TM_Mastery_k_faw_frugal>Forma Medida (+18 energía)</TM_Mastery_k_faw_frugal>
+  <TM_Mastery_k_faw_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_faw_swift>
+  <TM_Mastery_k_faw_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_faw_wild>
+  <TM_Mastery_k_eincis_frugal>Forma Medida (+8 energía)</TM_Mastery_k_eincis_frugal>
+  <TM_Mastery_k_eincis_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_eincis_swift>
+  <TM_Mastery_k_eincis_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_eincis_necro>
+  <TM_Mastery_k_iinoc_frugal>Forma Medida (+8 energía)</TM_Mastery_k_iinoc_frugal>
+  <TM_Mastery_k_iinoc_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_iinoc_swift>
+  <TM_Mastery_k_iinoc_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_iinoc_necro>
+  <TM_Mastery_k_csurg_frugal>Forma Medida (+8 energía)</TM_Mastery_k_csurg_frugal>
+  <TM_Mastery_k_csurg_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_csurg_swift>
+  <TM_Mastery_k_csurg_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_csurg_anima>
+  <TM_Mastery_k_vtrans_frugal>Forma Medida (+8 energía)</TM_Mastery_k_vtrans_frugal>
+  <TM_Mastery_k_vtrans_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_vtrans_swift>
+  <TM_Mastery_k_vtrans_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_vtrans_necro>
+  <TM_Mastery_k_blet_frugal>Forma Medida (+8 energía)</TM_Mastery_k_blet_frugal>
+  <TM_Mastery_k_blet_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_blet_swift>
+  <TM_Mastery_k_blet_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_blet_necro>
+  <TM_Mastery_k_pknife_frugal>Forma Medida (+8 energía)</TM_Mastery_k_pknife_frugal>
+  <TM_Mastery_k_pknife_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_pknife_swift>
+  <TM_Mastery_k_pknife_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_pknife_necro>
+  <TM_Mastery_k_gbutch_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_gbutch_heavy>
+  <TM_Mastery_k_gbutch_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_gbutch_swift>
+  <TM_Mastery_k_gbutch_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_gbutch_necro>
+  <TM_Mastery_k_ffumes_frugal>Forma Medida (+10 energía)</TM_Mastery_k_ffumes_frugal>
+  <TM_Mastery_k_ffumes_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_ffumes_swift>
+  <TM_Mastery_k_ffumes_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_ffumes_necro>
+  <TM_Mastery_k_pdisp_frugal>Forma Medida (+6 energía)</TM_Mastery_k_pdisp_frugal>
+  <TM_Mastery_k_pdisp_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_pdisp_swift>
+  <TM_Mastery_k_pdisp_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_pdisp_wild>
+  <TM_Mastery_k_psyb_firm>Firmeza Guardiana (+10 energía)</TM_Mastery_k_psyb_firm>
+  <TM_Mastery_k_psyb_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_psyb_swift>
+  <TM_Mastery_k_psyb_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_psyb_void>
+  <TM_Mastery_k_dchg_frugal>Forma Medida (+8 energía)</TM_Mastery_k_dchg_frugal>
+  <TM_Mastery_k_dchg_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_dchg_swift>
+  <TM_Mastery_k_dchg_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_dchg_void>
+  <TM_Mastery_k_evisc_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_evisc_heavy>
+  <TM_Mastery_k_evisc_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_evisc_swift>
+  <TM_Mastery_k_evisc_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_evisc_void>
+  <TM_Mastery_k_cloak_frugal>Forma Medida (+10 energía)</TM_Mastery_k_cloak_frugal>
+  <TM_Mastery_k_cloak_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_cloak_swift>
+  <TM_Mastery_k_cloak_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_cloak_void>
+  <TM_Mastery_k_ccloak_ease>Retorno Suave (+5 energía)</TM_Mastery_k_ccloak_ease>
+  <TM_Mastery_k_ccloak_swift>Ritmo Ágil (-30% recarga)</TM_Mastery_k_ccloak_swift>
+  <TM_Mastery_k_ccloak_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_ccloak_void>
+  <TM_Mastery_k_intentb_frugal>Forma Medida (+12 energía)</TM_Mastery_k_intentb_frugal>
+  <TM_Mastery_k_intentb_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_intentb_swift>
+  <TM_Mastery_k_intentb_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_intentb_ley>
+  <TM_Mastery_k_flowb_firm>Firmeza Guardiana (+14 energía)</TM_Mastery_k_flowb_firm>
+  <TM_Mastery_k_flowb_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_flowb_swift>
+  <TM_Mastery_k_flowb_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_flowb_anima>
+  <TM_Mastery_k_larcb_heavy>Impacto Pesado (+14 energía)</TM_Mastery_k_larcb_heavy>
+  <TM_Mastery_k_larcb_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_larcb_swift>
+  <TM_Mastery_k_larcb_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_larcb_gale>
+  <TM_Mastery_k_yukik_keen>Filo Agudo (+28% daño)</TM_Mastery_k_yukik_keen>
+  <TM_Mastery_k_yukik_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_yukik_swift>
+  <TM_Mastery_k_yukik_gale>Oleada de Vendaval (+12% daño, libera Éter Salvaje)</TM_Mastery_k_yukik_gale>
+  <TM_Mastery_k_temper_frugal>Forma Medida (+10 energía)</TM_Mastery_k_temper_frugal>
+  <TM_Mastery_k_temper_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_temper_swift>
+  <TM_Mastery_k_temper_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_temper_anima>
+  <TM_Mastery_k_bparry_firm>Firmeza Guardiana (+15 energía)</TM_Mastery_k_bparry_firm>
+  <TM_Mastery_k_bparry_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_bparry_swift>
+  <TM_Mastery_k_bparry_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_bparry_gale>
+  <TM_Mastery_k_dtap_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_dtap_heavy>
+  <TM_Mastery_k_dtap_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_dtap_swift>
+  <TM_Mastery_k_dtap_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_dtap_void>
+  <TM_Mastery_k_ishot_scorch>Fuerza Abrasadora (+28% daño)</TM_Mastery_k_ishot_scorch>
+  <TM_Mastery_k_ishot_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_ishot_swift>
+  <TM_Mastery_k_ishot_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_ishot_wild>
+  <TM_Mastery_k_fshot_chill>Frío Cortante (+28% daño)</TM_Mastery_k_fshot_chill>
+  <TM_Mastery_k_fshot_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_fshot_swift>
+  <TM_Mastery_k_fshot_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_fshot_void>
+  <TM_Mastery_k_lshot_volt>Alto Voltaje (+28% daño)</TM_Mastery_k_lshot_volt>
+  <TM_Mastery_k_lshot_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_lshot_swift>
+  <TM_Mastery_k_lshot_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_lshot_wild>
+  <TM_Mastery_k_lucsh_flare>Destello Radiante (+28% daño)</TM_Mastery_k_lucsh_flare>
+  <TM_Mastery_k_lucsh_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_lucsh_wide>
+  <TM_Mastery_k_lucsh_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_lucsh_anima>
+  <TM_Mastery_k_eent_heavy>Impacto Pesado (+8 energía)</TM_Mastery_k_eent_heavy>
+  <TM_Mastery_k_eent_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_eent_swift>
+  <TM_Mastery_k_eent_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_eent_wild>
+  <TM_Mastery_k_bdrft_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_bdrft_heavy>
+  <TM_Mastery_k_bdrft_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_bdrft_wide>
+  <TM_Mastery_k_bdrft_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_bdrft_wild>
+  <TM_Mastery_k_szone_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_szone_heavy>
+  <TM_Mastery_k_szone_wide>Alcance Amplio (+22% radio, -22% recarga)</TM_Mastery_k_szone_wide>
+  <TM_Mastery_k_szone_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_szone_wild>
+  <TM_Mastery_k_ibrek_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_ibrek_heavy>
+  <TM_Mastery_k_ibrek_wide>Alcance Amplio (+22% radio, -20% recarga)</TM_Mastery_k_ibrek_wide>
+  <TM_Mastery_k_ibrek_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_ibrek_wild>
+  <TM_Mastery_k_redpt_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_redpt_heavy>
+  <TM_Mastery_k_redpt_wide>Alcance Amplio (+20% radio, -22% recarga)</TM_Mastery_k_redpt_wide>
+  <TM_Mastery_k_redpt_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_redpt_wild>
+  <TM_Mastery_k_bchgr_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_bchgr_heavy>
+  <TM_Mastery_k_bchgr_wide>Alcance Amplio (+22% radio, -20% recarga)</TM_Mastery_k_bchgr_wide>
+  <TM_Mastery_k_bchgr_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_bchgr_wild>
+  <TM_Mastery_k_bshld_firm>Firmeza Guardiana (+14 energía)</TM_Mastery_k_bshld_firm>
+  <TM_Mastery_k_bshld_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_bshld_swift>
+  <TM_Mastery_k_bshld_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_bshld_wild>
+  <TM_Mastery_k_qilin_frugal>Forma Medida (+12 energía)</TM_Mastery_k_qilin_frugal>
+  <TM_Mastery_k_qilin_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_qilin_swift>
+  <TM_Mastery_k_qilin_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_qilin_anima>
+  <TM_Mastery_k_turtle_firm>Firmeza Guardiana (+12 energía)</TM_Mastery_k_turtle_firm>
+  <TM_Mastery_k_turtle_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_turtle_swift>
+  <TM_Mastery_k_turtle_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_turtle_anima>
+  <TM_Mastery_k_phoen_frugal>Forma Medida (+12 energía)</TM_Mastery_k_phoen_frugal>
+  <TM_Mastery_k_phoen_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_phoen_swift>
+  <TM_Mastery_k_phoen_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_phoen_wild>
+  <TM_Mastery_k_drags_firm>Firmeza Guardiana (+12 energía)</TM_Mastery_k_drags_firm>
+  <TM_Mastery_k_drags_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_drags_swift>
+  <TM_Mastery_k_drags_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_drags_void>
+  <TM_Mastery_k_ascst_frugal>Forma Medida (+25 energía)</TM_Mastery_k_ascst_frugal>
+  <TM_Mastery_k_ascst_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_ascst_swift>
+  <TM_Mastery_k_ascst_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_ascst_anima>
+  <TM_Mastery_k_cstnc_ease>Retorno Suave (+5 energía)</TM_Mastery_k_cstnc_ease>
+  <TM_Mastery_k_cstnc_swift>Ritmo Ágil (-30% recarga)</TM_Mastery_k_cstnc_swift>
+  <TM_Mastery_k_cstnc_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_cstnc_anima>
+  <TM_Mastery_k_scan_frugal>Forma Medida (+6 energía)</TM_Mastery_k_scan_frugal>
+  <TM_Mastery_k_scan_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_scan_swift>
+  <TM_Mastery_k_scan_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_scan_void>
+  <TM_Mastery_k_hwater_wide>Alcance Amplio (+25% radio)</TM_Mastery_k_hwater_wide>
+  <TM_Mastery_k_hwater_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_hwater_swift>
+  <TM_Mastery_k_hwater_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_hwater_anima>
+  <TM_Mastery_k_psand_wide>Alcance Amplio (+25% radio)</TM_Mastery_k_psand_wide>
+  <TM_Mastery_k_psand_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_psand_swift>
+  <TM_Mastery_k_psand_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_psand_wild>
+  <TM_Mastery_k_sbatt_frugal>Forma Medida (+10 energía)</TM_Mastery_k_sbatt_frugal>
+  <TM_Mastery_k_sbatt_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_sbatt_swift>
+  <TM_Mastery_k_sbatt_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_sbatt_wild>
+  <TM_Mastery_k_ohlight_wide>Alcance Amplio (+20% radio)</TM_Mastery_k_ohlight_wide>
+  <TM_Mastery_k_ohlight_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_ohlight_swift>
+  <TM_Mastery_k_ohlight_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_ohlight_anima>
+  <TM_Mastery_k_aspan_frugal>Forma Medida (+18 energía)</TM_Mastery_k_aspan_frugal>
+  <TM_Mastery_k_aspan_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_aspan_swift>
+  <TM_Mastery_k_aspan_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_aspan_anima>
+  <TM_Mastery_k_mamul_frugal>Forma Medida (+20 energía)</TM_Mastery_k_mamul_frugal>
+  <TM_Mastery_k_mamul_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_mamul_swift>
+  <TM_Mastery_k_mamul_ley>Resonancia Ley (+15 energía con Éter ≥60%, libera Éter Ánima)</TM_Mastery_k_mamul_ley>
+  <TM_Mastery_k_dkit_frugal>Forma Medida (+6 energía)</TM_Mastery_k_dkit_frugal>
+  <TM_Mastery_k_dkit_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_dkit_swift>
+  <TM_Mastery_k_dkit_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_dkit_void>
+  <TM_Mastery_k_sbombs_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_sbombs_heavy>
+  <TM_Mastery_k_sbombs_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_sbombs_wide>
+  <TM_Mastery_k_sbombs_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_sbombs_wild>
+  <TM_Mastery_k_c45_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_c45_heavy>
+  <TM_Mastery_k_c45_wide>Alcance Amplio (+22% radio, -20% recarga)</TM_Mastery_k_c45_wide>
+  <TM_Mastery_k_c45_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_c45_wild>
+  <TM_Mastery_k_tchg_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_tchg_heavy>
+  <TM_Mastery_k_tchg_wide>Alcance Amplio (+22% radio, -20% recarga)</TM_Mastery_k_tchg_wide>
+  <TM_Mastery_k_tchg_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_tchg_wild>
+  <TM_Mastery_k_fbang_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_fbang_heavy>
+  <TM_Mastery_k_fbang_wide>Alcance Amplio (+20% radio, -20% recarga)</TM_Mastery_k_fbang_wide>
+  <TM_Mastery_k_fbang_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_fbang_wild>
+  <TM_Mastery_k_cdev_frugal>Forma Medida (+10 energía)</TM_Mastery_k_cdev_frugal>
+  <TM_Mastery_k_cdev_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_cdev_swift>
+  <TM_Mastery_k_cdev_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_cdev_void>
+  <TM_Mastery_k_buheat_frugal>Forma Medida (+6 energía)</TM_Mastery_k_buheat_frugal>
+  <TM_Mastery_k_buheat_swift>Ritmo Ágil (-25% energía)</TM_Mastery_k_buheat_swift>
+  <TM_Mastery_k_buheat_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_buheat_wild>
+  <TM_Mastery_k_rustac_frugal>Forma Medida (+6 energía)</TM_Mastery_k_rustac_frugal>
+  <TM_Mastery_k_rustac_swift>Ritmo Ágil (-25% energía)</TM_Mastery_k_rustac_swift>
+  <TM_Mastery_k_rustac_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_rustac_anima>
+  <TM_Mastery_k_flamp_frugal>Forma Medida (+4 energía)</TM_Mastery_k_flamp_frugal>
+  <TM_Mastery_k_flamp_swift>Ritmo Ágil (-25% energía, -30% recarga)</TM_Mastery_k_flamp_swift>
+  <TM_Mastery_k_flamp_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_flamp_anima>
+  <TM_Mastery_k_pext_wide>Alcance Amplio (+22% radio)</TM_Mastery_k_pext_wide>
+  <TM_Mastery_k_pext_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_pext_swift>
+  <TM_Mastery_k_pext_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_pext_anima>
+  <TM_Mastery_k_gmagn_frugal>Forma Medida (+8 energía)</TM_Mastery_k_gmagn_frugal>
+  <TM_Mastery_k_gmagn_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_gmagn_swift>
+  <TM_Mastery_k_gmagn_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_gmagn_wild>
+  <TM_Mastery_k_sgram_tune>Ajuste Fino (+4 energía)</TM_Mastery_k_sgram_tune>
+  <TM_Mastery_k_sgram_swift>Ritmo Ágil (-30% recarga)</TM_Mastery_k_sgram_swift>
+  <TM_Mastery_k_sgram_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_sgram_anima>
+  <TM_Mastery_k_bwatch_frugal>Forma Medida (+12 energía)</TM_Mastery_k_bwatch_frugal>
+  <TM_Mastery_k_bwatch_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_bwatch_swift>
+  <TM_Mastery_k_bwatch_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_bwatch_ley>
+  <TM_Mastery_k_rboots_frugal>Forma Medida (+12 energía)</TM_Mastery_k_rboots_frugal>
+  <TM_Mastery_k_rboots_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_rboots_swift>
+  <TM_Mastery_k_rboots_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_rboots_wild>
+  <TM_Mastery_k_dgog_frugal>Forma Medida (+12 energía)</TM_Mastery_k_dgog_frugal>
+  <TM_Mastery_k_dgog_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_dgog_swift>
+  <TM_Mastery_k_dgog_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_dgog_ley>
+  <TM_Mastery_k_djudg_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_djudg_heavy>
+  <TM_Mastery_k_djudg_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_djudg_swift>
+  <TM_Mastery_k_djudg_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_djudg_void>
+  <TM_Mastery_k_hpier_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_hpier_heavy>
+  <TM_Mastery_k_hpier_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_hpier_swift>
+  <TM_Mastery_k_hpier_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_hpier_void>
+  <TM_Mastery_k_stimsh_frugal>Forma Medida (+12 energía)</TM_Mastery_k_stimsh_frugal>
+  <TM_Mastery_k_stimsh_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_stimsh_swift>
+  <TM_Mastery_k_stimsh_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_stimsh_anima>
+  <TM_Mastery_k_iwall_frugal>Forma Medida (+10 energía)</TM_Mastery_k_iwall_frugal>
+  <TM_Mastery_k_iwall_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_iwall_swift>
+  <TM_Mastery_k_iwall_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_iwall_anima>
+  <TM_Mastery_k_bbram_wide>Alcance Amplio (+25% radio)</TM_Mastery_k_bbram_wide>
+  <TM_Mastery_k_bbram_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_bbram_swift>
+  <TM_Mastery_k_bbram_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_bbram_anima>
+  <TM_Mastery_k_jpack_frugal>Forma Medida (+8 energía)</TM_Mastery_k_jpack_frugal>
+  <TM_Mastery_k_jpack_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_jpack_swift>
+  <TM_Mastery_k_jpack_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_jpack_wild>
+  <TM_Mastery_k_spbat_frugal>Forma Medida (+6 energía)</TM_Mastery_k_spbat_frugal>
+  <TM_Mastery_k_spbat_swift>Ritmo Ágil (-25% energía)</TM_Mastery_k_spbat_swift>
+  <TM_Mastery_k_spbat_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_spbat_wild>
+  <TM_Mastery_k_hsnow_frugal>Forma Medida (+10 energía)</TM_Mastery_k_hsnow_frugal>
+  <TM_Mastery_k_hsnow_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_hsnow_swift>
+  <TM_Mastery_k_hsnow_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_hsnow_void>
+  <TM_Mastery_k_gmag_frugal>Forma Medida (+12 energía)</TM_Mastery_k_gmag_frugal>
+  <TM_Mastery_k_gmag_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_gmag_swift>
+  <TM_Mastery_k_gmag_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_gmag_wild>
+  <TM_Mastery_k_taser_volt>Alto Voltaje (+40% daño)</TM_Mastery_k_taser_volt>
+  <TM_Mastery_k_taser_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_taser_swift>
+  <TM_Mastery_k_taser_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_taser_wild>
+  <TM_Mastery_k_dburst_frugal>Forma Medida (+5 energía)</TM_Mastery_k_dburst_frugal>
+  <TM_Mastery_k_dburst_swift>Ritmo Ágil (-25% energía)</TM_Mastery_k_dburst_swift>
+  <TM_Mastery_k_dburst_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_dburst_void>
+  <TM_Mastery_k_chan_frugal>Forma Medida (+14 energía)</TM_Mastery_k_chan_frugal>
+  <TM_Mastery_k_chan_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_chan_swift>
+  <TM_Mastery_k_chan_ley>Resonancia Ley (+12 energía con Éter ≥60%, libera Éter Ánima)</TM_Mastery_k_chan_ley>
+  <TM_Mastery_k_coupe_keen>Filo Agudo (+35% daño)</TM_Mastery_k_coupe_keen>
+  <TM_Mastery_k_coupe_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_coupe_swift>
+  <TM_Mastery_k_coupe_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_coupe_void>
+  <TM_Mastery_k_fleche_keen>Filo Agudo (+30% daño)</TM_Mastery_k_fleche_keen>
+  <TM_Mastery_k_fleche_swift>Ritmo Ágil (-22% energía, -30% recarga)</TM_Mastery_k_fleche_swift>
+  <TM_Mastery_k_fleche_gale>Oleada de Vendaval (+12% daño, libera Éter Salvaje)</TM_Mastery_k_fleche_gale>
+  <TM_Mastery_k_engage_keen>Filo Agudo (+35% daño)</TM_Mastery_k_engage_keen>
+  <TM_Mastery_k_engage_swift>Ritmo Ágil (-22% energía, -30% recarga)</TM_Mastery_k_engage_swift>
+  <TM_Mastery_k_engage_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_engage_gale>
+  <TM_Mastery_k_parry_firm>Firmeza Guardiana (+12 energía)</TM_Mastery_k_parry_firm>
+  <TM_Mastery_k_parry_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_parry_swift>
+  <TM_Mastery_k_parry_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_parry_gale>
+  <TM_Mastery_k_garr_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_garr_heavy>
+  <TM_Mastery_k_garr_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_garr_swift>
+  <TM_Mastery_k_garr_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_garr_void>
+  <TM_Mastery_k_jagg_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_jagg_heavy>
+  <TM_Mastery_k_jagg_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_jagg_swift>
+  <TM_Mastery_k_jagg_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_jagg_necro>
+  <TM_Mastery_k_venom_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_venom_heavy>
+  <TM_Mastery_k_venom_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_venom_swift>
+  <TM_Mastery_k_venom_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_venom_necro>
+  <TM_Mastery_k_chst_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_chst_heavy>
+  <TM_Mastery_k_chst_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_chst_swift>
+  <TM_Mastery_k_chst_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_chst_wild>
+  <TM_Mastery_k_chdsh_frugal>Forma Medida (+10 energía)</TM_Mastery_k_chdsh_frugal>
+  <TM_Mastery_k_chdsh_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_chdsh_swift>
+  <TM_Mastery_k_chdsh_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_chdsh_gale>
+  <TM_Mastery_k_chcl_frugal>Forma Medida (+10 energía)</TM_Mastery_k_chcl_frugal>
+  <TM_Mastery_k_chcl_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_chcl_swift>
+  <TM_Mastery_k_chcl_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_chcl_gale>
+  <TM_Mastery_k_chjl_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_chjl_heavy>
+  <TM_Mastery_k_chjl_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_chjl_swift>
+  <TM_Mastery_k_chjl_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_chjl_void>
+  <TM_Mastery_k_cond_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_cond_heavy>
+  <TM_Mastery_k_cond_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_cond_swift>
+  <TM_Mastery_k_cond_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_cond_void>
+  <TM_Mastery_k_chfl_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_chfl_heavy>
+  <TM_Mastery_k_chfl_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_chfl_swift>
+  <TM_Mastery_k_chfl_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_chfl_wild>
+  <TM_Mastery_k_chwd_firm>Firmeza Guardiana (+8 energía)</TM_Mastery_k_chwd_firm>
+  <TM_Mastery_k_chwd_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_chwd_swift>
+  <TM_Mastery_k_chwd_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_chwd_anima>
+  <TM_Mastery_k_mgelw_frugal>Forma Medida (+16 energía)</TM_Mastery_k_mgelw_frugal>
+  <TM_Mastery_k_mgelw_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_mgelw_swift>
+  <TM_Mastery_k_mgelw_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_mgelw_anima>
+  <TM_Mastery_k_cdpw_frugal>Forma Medida (+10 energía)</TM_Mastery_k_cdpw_frugal>
+  <TM_Mastery_k_cdpw_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_cdpw_swift>
+  <TM_Mastery_k_cdpw_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_cdpw_anima>
+  <TM_Mastery_k_tpilw_frugal>Forma Medida (+10 energía)</TM_Mastery_k_tpilw_frugal>
+  <TM_Mastery_k_tpilw_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_tpilw_swift>
+  <TM_Mastery_k_tpilw_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_tpilw_anima>
+  <TM_Mastery_k_cdevw_frugal>Forma Medida (+10 energía)</TM_Mastery_k_cdevw_frugal>
+  <TM_Mastery_k_cdevw_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_cdevw_swift>
+  <TM_Mastery_k_cdevw_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_cdevw_void>
+  <TM_Mastery_k_rexp_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_rexp_heavy>
+  <TM_Mastery_k_rexp_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_rexp_wide>
+  <TM_Mastery_k_rexp_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_rexp_wild>
+  <TM_Mastery_k_ftrap_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_ftrap_heavy>
+  <TM_Mastery_k_ftrap_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_ftrap_wide>
+  <TM_Mastery_k_ftrap_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_ftrap_wild>
+  <TM_Mastery_k_etrap_frugal>Forma Medida (+14 energía)</TM_Mastery_k_etrap_frugal>
+  <TM_Mastery_k_etrap_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_etrap_swift>
+  <TM_Mastery_k_etrap_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_etrap_wild>
+  <TM_Mastery_k_fltrp_frugal>Forma Medida (+14 energía)</TM_Mastery_k_fltrp_frugal>
+  <TM_Mastery_k_fltrp_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_fltrp_swift>
+  <TM_Mastery_k_fltrp_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_fltrp_wild>
+  <TM_Mastery_k_strp_frugal>Forma Medida (+14 energía)</TM_Mastery_k_strp_frugal>
+  <TM_Mastery_k_strp_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_strp_swift>
+  <TM_Mastery_k_strp_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_strp_wild>
+  <TM_Mastery_k_mnmine_frugal>Forma Medida (+8 energía)</TM_Mastery_k_mnmine_frugal>
+  <TM_Mastery_k_mnmine_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_mnmine_swift>
+  <TM_Mastery_k_mnmine_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_mnmine_wild>
+  <TM_Mastery_k_ghook_frugal>Forma Medida (+8 energía)</TM_Mastery_k_ghook_frugal>
+  <TM_Mastery_k_ghook_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_ghook_swift>
+  <TM_Mastery_k_ghook_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_ghook_gale>
+  <TM_Mastery_k_assas_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_assas_heavy>
+  <TM_Mastery_k_assas_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_assas_swift>
+  <TM_Mastery_k_assas_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_assas_void>
+  <TM_Mastery_k_clarn_frugal>Forma Medida (+10 energía)</TM_Mastery_k_clarn_frugal>
+  <TM_Mastery_k_clarn_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_clarn_swift>
+  <TM_Mastery_k_clarn_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_clarn_anima>
+  <TM_Mastery_k_barba_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_barba_heavy>
+  <TM_Mastery_k_barba_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_barba_swift>
+  <TM_Mastery_k_barba_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_barba_necro>
+  <TM_Mastery_k_poisa_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_poisa_heavy>
+  <TM_Mastery_k_poisa_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_poisa_swift>
+  <TM_Mastery_k_poisa_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_poisa_necro>
+  <TM_Mastery_k_firea_scorch>Fuerza Abrasadora (+28% daño)</TM_Mastery_k_firea_scorch>
+  <TM_Mastery_k_firea_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_firea_swift>
+  <TM_Mastery_k_firea_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_firea_wild>
+  <TM_Mastery_k_arca_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_arca_heavy>
+  <TM_Mastery_k_arca_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_arca_swift>
+  <TM_Mastery_k_arca_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_arca_wild>
+  <TM_Mastery_k_cgas_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_cgas_heavy>
+  <TM_Mastery_k_cgas_wide>Alcance Amplio (+28% radio, -20% recarga)</TM_Mastery_k_cgas_wide>
+  <TM_Mastery_k_cgas_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_cgas_necro>
+  <TM_Mastery_k_needl_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_needl_heavy>
+  <TM_Mastery_k_needl_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_needl_swift>
+  <TM_Mastery_k_needl_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_needl_void>
+  <TM_Mastery_k_calld_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_calld_heavy>
+  <TM_Mastery_k_calld_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_calld_swift>
+  <TM_Mastery_k_calld_ley>Resonancia Ley (+12% daño, libera Éter Ánima)</TM_Mastery_k_calld_ley>
+  <TM_Mastery_k_cripp_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_cripp_heavy>
+  <TM_Mastery_k_cripp_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_cripp_swift>
+  <TM_Mastery_k_cripp_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_cripp_void>
+  <TM_Mastery_k_qshot_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_qshot_heavy>
+  <TM_Mastery_k_qshot_swift>Ritmo Ágil (-25% energía, -30% recarga)</TM_Mastery_k_qshot_swift>
+  <TM_Mastery_k_qshot_gale>Oleada de Vendaval (+12% daño, libera Éter Salvaje)</TM_Mastery_k_qshot_gale>
+  <TM_Mastery_k_mshot_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_mshot_heavy>
+  <TM_Mastery_k_mshot_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_mshot_swift>
+  <TM_Mastery_k_mshot_gale>Oleada de Vendaval (+12% daño, libera Éter Salvaje)</TM_Mastery_k_mshot_gale>
+  <TM_Mastery_k_barrg_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_barrg_heavy>
+  <TM_Mastery_k_barrg_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_barrg_swift>
+  <TM_Mastery_k_barrg_gale>Oleada de Vendaval (+12% daño, libera Éter Salvaje)</TM_Mastery_k_barrg_gale>
+  <TM_Mastery_k_garrw_frugal>Forma Medida (+5 energía)</TM_Mastery_k_garrw_frugal>
+  <TM_Mastery_k_garrw_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_garrw_swift>
+  <TM_Mastery_k_garrw_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_garrw_gale>
+  <TM_Mastery_k_mvow_frugal>Forma Medida (+8 energía)</TM_Mastery_k_mvow_frugal>
+  <TM_Mastery_k_mvow_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_mvow_swift>
+  <TM_Mastery_k_mvow_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_mvow_ley>
+  <TM_Mastery_k_thwak_heavy>Impacto Pesado (+50% daño)</TM_Mastery_k_thwak_heavy>
+  <TM_Mastery_k_thwak_swift>Ritmo Ágil (-25% energía, -30% recarga)</TM_Mastery_k_thwak_swift>
+  <TM_Mastery_k_thwak_wild>Oleada Salvaje (+20% daño, libera Éter Salvaje)</TM_Mastery_k_thwak_wild>
+  <TM_Mastery_k_tstep_heavy>Impacto Pesado (+50% daño)</TM_Mastery_k_tstep_heavy>
+  <TM_Mastery_k_tstep_swift>Ritmo Ágil (-25% energía, -30% recarga)</TM_Mastery_k_tstep_swift>
+  <TM_Mastery_k_tstep_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_tstep_gale>
+  <TM_Mastery_k_ptoss_heavy>Impacto Pesado (+50% daño)</TM_Mastery_k_ptoss_heavy>
+  <TM_Mastery_k_ptoss_swift>Ritmo Ágil (-25% energía, -30% recarga)</TM_Mastery_k_ptoss_swift>
+  <TM_Mastery_k_ptoss_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_ptoss_wild>
+  <TM_Mastery_k_kword_frugal>Forma Medida (+10 energía)</TM_Mastery_k_kword_frugal>
+  <TM_Mastery_k_kword_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_kword_swift>
+  <TM_Mastery_k_kword_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_kword_anima>
+  <TM_Mastery_k_mword_frugal>Forma Medida (+10 energía)</TM_Mastery_k_mword_frugal>
+  <TM_Mastery_k_mword_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_mword_swift>
+  <TM_Mastery_k_mword_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_mword_void>
+  <TM_Mastery_k_fpose_frugal>Forma Medida (+18 energía)</TM_Mastery_k_fpose_frugal>
+  <TM_Mastery_k_fpose_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_fpose_swift>
+  <TM_Mastery_k_fpose_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_fpose_anima>
+  <TM_Mastery_k_tband_frugal>Forma Medida (+8 energía)</TM_Mastery_k_tband_frugal>
+  <TM_Mastery_k_tband_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_tband_swift>
+  <TM_Mastery_k_tband_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_tband_anima>
+  <TM_Mastery_k_bblk_firm>Firmeza Guardiana (+8 energía)</TM_Mastery_k_bblk_firm>
+  <TM_Mastery_k_bblk_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_bblk_swift>
+  <TM_Mastery_k_bblk_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_bblk_anima>
+  <TM_Mastery_k_jab_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_jab_heavy>
+  <TM_Mastery_k_jab_swift>Ritmo Ágil (-25% energía, -30% recarga)</TM_Mastery_k_jab_swift>
+  <TM_Mastery_k_jab_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_jab_wild>
+  <TM_Mastery_k_lhook_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_lhook_heavy>
+  <TM_Mastery_k_lhook_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_lhook_swift>
+  <TM_Mastery_k_lhook_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_lhook_wild>
+  <TM_Mastery_k_ucut_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_ucut_heavy>
+  <TM_Mastery_k_ucut_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_ucut_swift>
+  <TM_Mastery_k_ucut_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_ucut_wild>
+  <TM_Mastery_k_bslam_heavy>Impacto Pesado (+14 energía)</TM_Mastery_k_bslam_heavy>
+  <TM_Mastery_k_bslam_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_bslam_swift>
+  <TM_Mastery_k_bslam_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_bslam_wild>
+  <TM_Mastery_k_hbutt_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_hbutt_heavy>
+  <TM_Mastery_k_hbutt_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_hbutt_swift>
+  <TM_Mastery_k_hbutt_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_hbutt_wild>
+  <TM_Mastery_k_hmak_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_hmak_heavy>
+  <TM_Mastery_k_hmak_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_hmak_swift>
+  <TM_Mastery_k_hmak_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_hmak_wild>
+  <TM_Mastery_k_cblow_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_cblow_heavy>
+  <TM_Mastery_k_cblow_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_cblow_swift>
+  <TM_Mastery_k_cblow_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_cblow_void>
+  <TM_Mastery_k_rthrw_heavy>Impacto Pesado (+35% daño)</TM_Mastery_k_rthrw_heavy>
+  <TM_Mastery_k_rthrw_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_rthrw_swift>
+  <TM_Mastery_k_rthrw_wild>Oleada Salvaje (+15% daño, libera Éter Salvaje)</TM_Mastery_k_rthrw_wild>
+  <TM_Mastery_k_spnch_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_spnch_heavy>
+  <TM_Mastery_k_spnch_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_spnch_swift>
+  <TM_Mastery_k_spnch_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_spnch_void>
+  <TM_Mastery_k_tkdwn_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_tkdwn_heavy>
+  <TM_Mastery_k_tkdwn_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_tkdwn_swift>
+  <TM_Mastery_k_tkdwn_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_tkdwn_wild>
+  <TM_Mastery_k_fpnch_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_fpnch_heavy>
+  <TM_Mastery_k_fpnch_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_fpnch_swift>
+  <TM_Mastery_k_fpnch_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_fpnch_wild>
+  <TM_Mastery_k_sovld_frugal>Forma Medida (+14 energía)</TM_Mastery_k_sovld_frugal>
+  <TM_Mastery_k_sovld_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_sovld_swift>
+  <TM_Mastery_k_sovld_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_sovld_wild>
+  <TM_Mastery_k_dneg_frugal>Forma Medida (+22 energía)</TM_Mastery_k_dneg_frugal>
+  <TM_Mastery_k_dneg_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_dneg_swift>
+  <TM_Mastery_k_dneg_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_dneg_anima>
+  <TM_Mastery_k_gchal_frugal>Forma Medida (+10 energía)</TM_Mastery_k_gchal_frugal>
+  <TM_Mastery_k_gchal_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_gchal_swift>
+  <TM_Mastery_k_gchal_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_gchal_void>
+  <TM_Mastery_k_shst_firm>Firmeza Guardiana (+8 energía)</TM_Mastery_k_shst_firm>
+  <TM_Mastery_k_shst_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_shst_swift>
+  <TM_Mastery_k_shst_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_shst_anima>
+  <TM_Mastery_k_hshot_heavy>Impacto Pesado (+40% daño)</TM_Mastery_k_hshot_heavy>
+  <TM_Mastery_k_hshot_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_hshot_swift>
+  <TM_Mastery_k_hshot_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_hshot_void>
+  <TM_Mastery_k_tung_frugal>Forma Medida (+14 energía)</TM_Mastery_k_tung_frugal>
+  <TM_Mastery_k_tung_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_tung_swift>
+  <TM_Mastery_k_tung_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_tung_anima>
+  <TM_Mastery_k_pvol_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_pvol_heavy>
+  <TM_Mastery_k_pvol_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_pvol_wide>
+  <TM_Mastery_k_pvol_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_pvol_necro>
+  <TM_Mastery_k_bedge_frugal>Forma Medida (+6 energía)</TM_Mastery_k_bedge_frugal>
+  <TM_Mastery_k_bedge_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_bedge_swift>
+  <TM_Mastery_k_bedge_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_bedge_gale>
+  <TM_Mastery_k_mtrn_frugal>Forma Medida (+14 energía)</TM_Mastery_k_mtrn_frugal>
+  <TM_Mastery_k_mtrn_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_mtrn_swift>
+  <TM_Mastery_k_mtrn_ley>Resonancia Ley (+12 energía con Éter ≥60%, libera Éter Ánima)</TM_Mastery_k_mtrn_ley>
+  <TM_Mastery_k_veng_surge>Pulso Vital (+18 energía)</TM_Mastery_k_veng_surge>
+  <TM_Mastery_k_veng_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_veng_swift>
+  <TM_Mastery_k_veng_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_veng_wild>
+  <TM_Mastery_k_hbolt_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_hbolt_heavy>
+  <TM_Mastery_k_hbolt_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_hbolt_swift>
+  <TM_Mastery_k_hbolt_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_hbolt_anima>
+  <TM_Mastery_k_retrib_firm>Firmeza Guardiana (+18 energía)</TM_Mastery_k_retrib_firm>
+  <TM_Mastery_k_retrib_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_retrib_swift>
+  <TM_Mastery_k_retrib_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_retrib_anima>
+  <TM_Mastery_k_ohaj_heavy>Impacto Pesado (+35% daño)</TM_Mastery_k_ohaj_heavy>
+  <TM_Mastery_k_ohaj_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_ohaj_swift>
+  <TM_Mastery_k_ohaj_anima>Gracia Ánima (+15% daño, libera Éter Ánima)</TM_Mastery_k_ohaj_anima>
+  <TM_Mastery_k_shizu_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_shizu_heavy>
+  <TM_Mastery_k_shizu_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_shizu_swift>
+  <TM_Mastery_k_shizu_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_shizu_anima>
+  <TM_Mastery_k_exorc_pure>Vaso Puro (+10 energía)</TM_Mastery_k_exorc_pure>
+  <TM_Mastery_k_exorc_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_exorc_swift>
+  <TM_Mastery_k_exorc_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_exorc_anima>
+  <TM_Mastery_k_ssalt_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_ssalt_heavy>
+  <TM_Mastery_k_ssalt_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_ssalt_wide>
+  <TM_Mastery_k_ssalt_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_ssalt_anima>
+  <TM_Mastery_k_wdeval_firm>Firmeza Guardiana (+8 energía)</TM_Mastery_k_wdeval_firm>
+  <TM_Mastery_k_wdeval_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_wdeval_swift>
+  <TM_Mastery_k_wdeval_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_wdeval_anima>
+  <TM_Mastery_k_sealp_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_sealp_heavy>
+  <TM_Mastery_k_sealp_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_sealp_wide>
+  <TM_Mastery_k_sealp_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_sealp_anima>
+  <TM_Mastery_k_expsl_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_expsl_heavy>
+  <TM_Mastery_k_expsl_wide>Alcance Amplio (+25% radio, -25% recarga)</TM_Mastery_k_expsl_wide>
+  <TM_Mastery_k_expsl_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_expsl_wild>
+  <TM_Mastery_k_absol_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_absol_heavy>
+  <TM_Mastery_k_absol_wide>Alcance Amplio (+22% radio, -20% recarga)</TM_Mastery_k_absol_wide>
+  <TM_Mastery_k_absol_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_absol_anima>
+  <TM_Mastery_k_ofuda_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_ofuda_heavy>
+  <TM_Mastery_k_ofuda_wide>Alcance Amplio (+22% radio, -20% recarga)</TM_Mastery_k_ofuda_wide>
+  <TM_Mastery_k_ofuda_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_ofuda_anima>
+  <TM_Mastery_k_darmsh_heavy>Impacto Pesado (+40% daño)</TM_Mastery_k_darmsh_heavy>
+  <TM_Mastery_k_darmsh_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_darmsh_swift>
+  <TM_Mastery_k_darmsh_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_darmsh_void>
+  <TM_Mastery_k_vowsil_ease>Retorno Suave (+6 energía)</TM_Mastery_k_vowsil_ease>
+  <TM_Mastery_k_vowsil_swift>Ritmo Ágil (-30% recarga)</TM_Mastery_k_vowsil_swift>
+  <TM_Mastery_k_vowsil_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_vowsil_void>
+  <TM_Mastery_k_shbind_frugal>Forma Medida (+8 energía)</TM_Mastery_k_shbind_frugal>
+  <TM_Mastery_k_shbind_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_shbind_swift>
+  <TM_Mastery_k_shbind_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_shbind_void>
+  <TM_Mastery_k_darmbl_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_darmbl_heavy>
+  <TM_Mastery_k_darmbl_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_darmbl_swift>
+  <TM_Mastery_k_darmbl_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_darmbl_void>
+  <TM_Mastery_k_chpsht_heavy>Impacto Pesado (+40% daño)</TM_Mastery_k_chpsht_heavy>
+  <TM_Mastery_k_chpsht_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_chpsht_swift>
+  <TM_Mastery_k_chpsht_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_chpsht_void>
+  <TM_Mastery_k_mbane_frugal>Forma Medida (+8 energía)</TM_Mastery_k_mbane_frugal>
+  <TM_Mastery_k_mbane_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_mbane_swift>
+  <TM_Mastery_k_mbane_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_mbane_void>
+  <TM_Mastery_k_repos_frugal>Forma Medida (+8 energía)</TM_Mastery_k_repos_frugal>
+  <TM_Mastery_k_repos_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_repos_swift>
+  <TM_Mastery_k_repos_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_repos_void>
+  <TM_Mastery_k_ddagg_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_ddagg_heavy>
+  <TM_Mastery_k_ddagg_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_ddagg_swift>
+  <TM_Mastery_k_ddagg_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_ddagg_void>
+  <TM_Mastery_k_esurge_frugal>Forma Medida (+14 energía)</TM_Mastery_k_esurge_frugal>
+  <TM_Mastery_k_esurge_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_esurge_swift>
+  <TM_Mastery_k_esurge_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_esurge_void>
+  <TM_Mastery_k_expen_frugal>Forma Medida (+20 energía)</TM_Mastery_k_expen_frugal>
+  <TM_Mastery_k_expen_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_expen_swift>
+  <TM_Mastery_k_expen_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_expen_ley>
+  <TM_Mastery_k_aolgt_surge>Pulso Vital (+6 energía)</TM_Mastery_k_aolgt_surge>
+  <TM_Mastery_k_aolgt_swift>Ritmo Ágil (-30% recarga)</TM_Mastery_k_aolgt_swift>
+  <TM_Mastery_k_aolgt_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_aolgt_anima>
+  <TM_Mastery_k_wdark_surge>Pulso Vital (+6 energía)</TM_Mastery_k_wdark_surge>
+  <TM_Mastery_k_wdark_swift>Ritmo Ágil (-30% recarga)</TM_Mastery_k_wdark_swift>
+  <TM_Mastery_k_wdark_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_wdark_void>
+  <TM_Mastery_k_twil_surge>Pulso Vital (+10 energía)</TM_Mastery_k_twil_surge>
+  <TM_Mastery_k_twil_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_twil_swift>
+  <TM_Mastery_k_twil_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_twil_ley>
+  <TM_Mastery_k_dskst_frugal>Forma Medida (+8 energía)</TM_Mastery_k_dskst_frugal>
+  <TM_Mastery_k_dskst_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_dskst_swift>
+  <TM_Mastery_k_dskst_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_dskst_void>
+  <TM_Mastery_k_eclip_wide>Alcance Amplio (+20% radio)</TM_Mastery_k_eclip_wide>
+  <TM_Mastery_k_eclip_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_eclip_swift>
+  <TM_Mastery_k_eclip_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_eclip_void>
+  <TM_Mastery_k_umbra_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_umbra_heavy>
+  <TM_Mastery_k_umbra_swift>Ritmo Ágil (-22% energía, -30% recarga)</TM_Mastery_k_umbra_swift>
+  <TM_Mastery_k_umbra_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_umbra_void>
+  <TM_Mastery_k_nfall_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_nfall_heavy>
+  <TM_Mastery_k_nfall_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_nfall_swift>
+  <TM_Mastery_k_nfall_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_nfall_void>
+  <TM_Mastery_k_labond_frugal>Forma Medida (+6 energía)</TM_Mastery_k_labond_frugal>
+  <TM_Mastery_k_labond_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_labond_swift>
+  <TM_Mastery_k_labond_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_labond_anima>
+  <TM_Mastery_k_astorm_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_astorm_heavy>
+  <TM_Mastery_k_astorm_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_astorm_wide>
+  <TM_Mastery_k_astorm_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_astorm_wild>
+  <TM_Mastery_k_disch_volt>Alto Voltaje (+28% daño)</TM_Mastery_k_disch_volt>
+  <TM_Mastery_k_disch_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_disch_swift>
+  <TM_Mastery_k_disch_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_disch_wild>
+  <TM_Mastery_k_levfl_frugal>Forma Medida (+12 energía)</TM_Mastery_k_levfl_frugal>
+  <TM_Mastery_k_levfl_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_levfl_swift>
+  <TM_Mastery_k_levfl_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_levfl_wild>
+  <TM_Mastery_k_tcall_volt>Alto Voltaje (+30% daño)</TM_Mastery_k_tcall_volt>
+  <TM_Mastery_k_tcall_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_tcall_swift>
+  <TM_Mastery_k_tcall_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_tcall_wild>
+  <TM_Mastery_k_fulmi_volt>Alto Voltaje (+28% daño)</TM_Mastery_k_fulmi_volt>
+  <TM_Mastery_k_fulmi_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_fulmi_swift>
+  <TM_Mastery_k_fulmi_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_fulmi_wild>
+  <TM_Mastery_k_taegs_firm>Firmeza Guardiana (+14 energía)</TM_Mastery_k_taegs_firm>
+  <TM_Mastery_k_taegs_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_taegs_swift>
+  <TM_Mastery_k_taegs_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_taegs_wild>
+  <TM_Mastery_k_chrsh_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_chrsh_heavy>
+  <TM_Mastery_k_chrsh_swift>Ritmo Ágil (-22% maná, -25% recarga)</TM_Mastery_k_chrsh_swift>
+  <TM_Mastery_k_chrsh_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_chrsh_void>
+  <TM_Mastery_k_kneel_frugal>Forma Medida (+8 energía)</TM_Mastery_k_kneel_frugal>
+  <TM_Mastery_k_kneel_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_kneel_swift>
+  <TM_Mastery_k_kneel_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_kneel_ley>
+  <TM_Mastery_k_fact_ease>Retorno Suave (+5 energía)</TM_Mastery_k_fact_ease>
+  <TM_Mastery_k_fact_swift>Ritmo Ágil (-30% recarga)</TM_Mastery_k_fact_swift>
+  <TM_Mastery_k_fact_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_fact_gale>
+  <TM_Mastery_k_drnsh_frugal>Forma Medida (+12 energía)</TM_Mastery_k_drnsh_frugal>
+  <TM_Mastery_k_drnsh_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_drnsh_swift>
+  <TM_Mastery_k_drnsh_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_drnsh_void>
+  <TM_Mastery_k_hfire_heavy>Impacto Pesado (+40% daño)</TM_Mastery_k_hfire_heavy>
+  <TM_Mastery_k_hfire_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_hfire_swift>
+  <TM_Mastery_k_hfire_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_hfire_wild>
+  <TM_Mastery_k_unld_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_unld_heavy>
+  <TM_Mastery_k_unld_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_unld_swift>
+  <TM_Mastery_k_unld_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_unld_wild>
+  <TM_Mastery_k_djudgd_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_djudgd_heavy>
+  <TM_Mastery_k_djudgd_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_djudgd_swift>
+  <TM_Mastery_k_djudgd_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_djudgd_void>
+  <TM_Mastery_k_oitc_frugal>Forma Medida (+14 energía)</TM_Mastery_k_oitc_frugal>
+  <TM_Mastery_k_oitc_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_oitc_swift>
+  <TM_Mastery_k_oitc_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_oitc_ley>
+  <TM_Mastery_k_ghookd_frugal>Forma Medida (+8 energía)</TM_Mastery_k_ghookd_frugal>
+  <TM_Mastery_k_ghookd_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_ghookd_swift>
+  <TM_Mastery_k_ghookd_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_ghookd_gale>
+  <TM_Mastery_k_ssteal_frugal>Forma Medida (+4 energía)</TM_Mastery_k_ssteal_frugal>
+  <TM_Mastery_k_ssteal_swift>Ritmo Ágil (-25% energía)</TM_Mastery_k_ssteal_swift>
+  <TM_Mastery_k_ssteal_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_ssteal_void>
+  <TM_Mastery_k_absorb_frugal>Forma Medida (+10 energía)</TM_Mastery_k_absorb_frugal>
+  <TM_Mastery_k_absorb_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_absorb_swift>
+  <TM_Mastery_k_absorb_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_absorb_void>
+  <TM_Mastery_k_tease_frugal>Forma Medida (+12 energía)</TM_Mastery_k_tease_frugal>
+  <TM_Mastery_k_tease_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_tease_swift>
+  <TM_Mastery_k_tease_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_tease_void>
+  <TM_Mastery_k_scloak_frugal>Forma Medida (+10 energía)</TM_Mastery_k_scloak_frugal>
+  <TM_Mastery_k_scloak_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_scloak_swift>
+  <TM_Mastery_k_scloak_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_scloak_void>
+  <TM_Mastery_k_jump_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_jump_heavy>
+  <TM_Mastery_k_jump_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_jump_swift>
+  <TM_Mastery_k_jump_gale>Oleada de Vendaval (+12% daño, libera Éter Salvaje)</TM_Mastery_k_jump_gale>
+  <TM_Mastery_k_spine_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_spine_heavy>
+  <TM_Mastery_k_spine_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_spine_swift>
+  <TM_Mastery_k_spine_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_spine_wild>
+  <TM_Mastery_k_dfdive_scorch>Fuerza Abrasadora (+28% daño)</TM_Mastery_k_dfdive_scorch>
+  <TM_Mastery_k_dfdive_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_dfdive_wide>
+  <TM_Mastery_k_dfdive_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_dfdive_wild>
+  <TM_Mastery_k_spdive_frugal>Forma Medida (+14 energía)</TM_Mastery_k_spdive_frugal>
+  <TM_Mastery_k_spdive_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_spdive_swift>
+  <TM_Mastery_k_spdive_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_spdive_wild>
+  <TM_Mastery_k_mirdve_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_mirdve_heavy>
+  <TM_Mastery_k_mirdve_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_mirdve_wide>
+  <TM_Mastery_k_mirdve_gale>Oleada de Vendaval (+12% daño, libera Éter Salvaje)</TM_Mastery_k_mirdve_gale>
+  <TM_Mastery_k_sthrst_heavy>Impacto Pesado (+35% daño)</TM_Mastery_k_sthrst_heavy>
+  <TM_Mastery_k_sthrst_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_sthrst_swift>
+  <TM_Mastery_k_sthrst_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_sthrst_gale>
+  <TM_Mastery_k_disemb_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_disemb_heavy>
+  <TM_Mastery_k_disemb_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_disemb_swift>
+  <TM_Mastery_k_disemb_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_disemb_necro>
+  <TM_Mastery_k_geirs_frugal>Forma Medida (+10 energía)</TM_Mastery_k_geirs_frugal>
+  <TM_Mastery_k_geirs_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_geirs_swift>
+  <TM_Mastery_k_geirs_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_geirs_wild>
+  <TM_Mastery_k_ejump_frugal>Forma Medida (+5 energía)</TM_Mastery_k_ejump_frugal>
+  <TM_Mastery_k_ejump_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_ejump_swift>
+  <TM_Mastery_k_ejump_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_ejump_gale>
+  <TM_Mastery_k_botd_frugal>Forma Medida (+10 energía)</TM_Mastery_k_botd_frugal>
+  <TM_Mastery_k_botd_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_botd_swift>
+  <TM_Mastery_k_botd_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_botd_wild>
+  <TM_Mastery_k_sdive_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_sdive_heavy>
+  <TM_Mastery_k_sdive_wide>Alcance Amplio (+22% radio, -20% recarga)</TM_Mastery_k_sdive_wide>
+  <TM_Mastery_k_sdive_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_sdive_wild>
+  <TM_Mastery_k_pickp_frugal>Forma Medida (+8 energía)</TM_Mastery_k_pickp_frugal>
+  <TM_Mastery_k_pickp_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_pickp_swift>
+  <TM_Mastery_k_pickp_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_pickp_void>
+  <TM_Mastery_k_reld_frugal>Forma Medida (+12 energía)</TM_Mastery_k_reld_frugal>
+  <TM_Mastery_k_reld_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_reld_swift>
+  <TM_Mastery_k_reld_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_reld_wild>
+  <TM_Mastery_k_acall_surge>Pulso Vital (+10 energía)</TM_Mastery_k_acall_surge>
+  <TM_Mastery_k_acall_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_acall_swift>
+  <TM_Mastery_k_acall_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_acall_ley>
+  <TM_Mastery_k_dzone_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_dzone_heavy>
+  <TM_Mastery_k_dzone_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_dzone_swift>
+  <TM_Mastery_k_dzone_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_dzone_wild>
+  <TM_Mastery_k_brsh_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_brsh_heavy>
+  <TM_Mastery_k_brsh_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_brsh_swift>
+  <TM_Mastery_k_brsh_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_brsh_wild>
+  <TM_Mastery_k_rdiv_frugal>Forma Medida (+8 energía)</TM_Mastery_k_rdiv_frugal>
+  <TM_Mastery_k_rdiv_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_rdiv_swift>
+  <TM_Mastery_k_rdiv_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_rdiv_wild>
+  <TM_Mastery_k_sbrk_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_sbrk_heavy>
+  <TM_Mastery_k_sbrk_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_sbrk_wide>
+  <TM_Mastery_k_sbrk_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_sbrk_wild>
+  <TM_Mastery_k_bshk_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_bshk_heavy>
+  <TM_Mastery_k_bshk_wide>Alcance Amplio (+25% radio, -25% recarga)</TM_Mastery_k_bshk_wide>
+  <TM_Mastery_k_bshk_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_bshk_wild>
+  <TM_Mastery_k_jrip_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_jrip_heavy>
+  <TM_Mastery_k_jrip_swift>Ritmo Ágil (-30% recarga, +5 energía)</TM_Mastery_k_jrip_swift>
+  <TM_Mastery_k_jrip_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_jrip_wild>
+  <TM_Mastery_k_nebula_firm>Firmeza Guardiana (+8 energía)</TM_Mastery_k_nebula_firm>
+  <TM_Mastery_k_nebula_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_nebula_swift>
+  <TM_Mastery_k_nebula_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_nebula_anima>
+  <TM_Mastery_k_hvel_surge>Pulso Vital (+6 energía)</TM_Mastery_k_hvel_surge>
+  <TM_Mastery_k_hvel_swift>Ritmo Ágil (-30% recarga)</TM_Mastery_k_hvel_swift>
+  <TM_Mastery_k_hvel_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_hvel_wild>
+  <TM_Mastery_k_contin_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_contin_heavy>
+  <TM_Mastery_k_contin_wide>Alcance Amplio (+25% radio, -25% energía)</TM_Mastery_k_contin_wide>
+  <TM_Mastery_k_contin_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_contin_wild>
+  <TM_Mastery_k_sbol_surge>Pulso Vital (+14 energía)</TM_Mastery_k_sbol_surge>
+  <TM_Mastery_k_sbol_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_sbol_swift>
+  <TM_Mastery_k_sbol_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_sbol_anima>
+  <TM_Mastery_k_ddown_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_ddown_heavy>
+  <TM_Mastery_k_ddown_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_ddown_wide>
+  <TM_Mastery_k_ddown_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_ddown_wild>
+  <TM_Mastery_k_hksht_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_hksht_heavy>
+  <TM_Mastery_k_hksht_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_hksht_swift>
+  <TM_Mastery_k_hksht_gale>Oleada de Vendaval (+12% daño, libera Éter Salvaje)</TM_Mastery_k_hksht_gale>
+  <TM_Mastery_k_sndst_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_sndst_heavy>
+  <TM_Mastery_k_sndst_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_sndst_swift>
+  <TM_Mastery_k_sndst_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_sndst_wild>
+  <TM_Mastery_k_ngrit_firm>Firmeza Guardiana (+8 energía)</TM_Mastery_k_ngrit_firm>
+  <TM_Mastery_k_ngrit_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_ngrit_swift>
+  <TM_Mastery_k_ngrit_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_ngrit_anima>
+  <TM_Mastery_k_offst_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_offst_heavy>
+  <TM_Mastery_k_offst_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_offst_swift>
+  <TM_Mastery_k_offst_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_offst_void>
+  <TM_Mastery_k_hstabs_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_hstabs_heavy>
+  <TM_Mastery_k_hstabs_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_hstabs_swift>
+  <TM_Mastery_k_hstabs_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_hstabs_void>
+  <TM_Mastery_k_pbshn_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_pbshn_heavy>
+  <TM_Mastery_k_pbshn_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_pbshn_swift>
+  <TM_Mastery_k_pbshn_gale>Oleada de Vendaval (+12% daño, libera Éter Salvaje)</TM_Mastery_k_pbshn_gale>
+  <TM_Mastery_k_hobl_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_hobl_heavy>
+  <TM_Mastery_k_hobl_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_hobl_swift>
+  <TM_Mastery_k_hobl_gale>Oleada de Vendaval (+12% daño, libera Éter Salvaje)</TM_Mastery_k_hobl_gale>
+  <TM_Mastery_k_brarr_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_brarr_heavy>
+  <TM_Mastery_k_brarr_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_brarr_swift>
+  <TM_Mastery_k_brarr_gale>Oleada de Vendaval (+12% daño, libera Éter Salvaje)</TM_Mastery_k_brarr_gale>
+  <TM_Mastery_k_shsht_heavy>Impacto Pesado (+35% daño)</TM_Mastery_k_shsht_heavy>
+  <TM_Mastery_k_shsht_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_shsht_swift>
+  <TM_Mastery_k_shsht_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_shsht_void>
+  <TM_Mastery_k_suns_scorch>Fuerza Abrasadora (+28% daño)</TM_Mastery_k_suns_scorch>
+  <TM_Mastery_k_suns_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_suns_wide>
+  <TM_Mastery_k_suns_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_suns_wild>
+  <TM_Mastery_k_combs_scorch>Fuerza Abrasadora (+25% daño)</TM_Mastery_k_combs_scorch>
+  <TM_Mastery_k_combs_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_combs_wide>
+  <TM_Mastery_k_combs_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_combs_wild>
+  <TM_Mastery_k_gusta_surge>Pulso Vital (+6 energía)</TM_Mastery_k_gusta_surge>
+  <TM_Mastery_k_gusta_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_gusta_swift>
+  <TM_Mastery_k_gusta_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_gusta_gale>
+  <TM_Mastery_k_skirm_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_skirm_heavy>
+  <TM_Mastery_k_skirm_swift>Ritmo Ágil (-30% recarga)</TM_Mastery_k_skirm_swift>
+  <TM_Mastery_k_skirm_gale>Oleada de Vendaval (+12% daño, libera Éter Salvaje)</TM_Mastery_k_skirm_gale>
+  <TM_Mastery_k_rflame_surge>Pulso Vital (+10 energía)</TM_Mastery_k_rflame_surge>
+  <TM_Mastery_k_rflame_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_rflame_swift>
+  <TM_Mastery_k_rflame_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_rflame_wild>
+  <TM_Mastery_k_larrw_flare>Destello Radiante (+25% daño)</TM_Mastery_k_larrw_flare>
+  <TM_Mastery_k_larrw_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_larrw_wide>
+  <TM_Mastery_k_larrw_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_larrw_anima>
+  <TM_Mastery_k_hotsh_volt>Alto Voltaje (+30% daño)</TM_Mastery_k_hotsh_volt>
+  <TM_Mastery_k_hotsh_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_hotsh_swift>
+  <TM_Mastery_k_hotsh_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_hotsh_wild>
+  <TM_Mastery_k_hblst_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_hblst_heavy>
+  <TM_Mastery_k_hblst_swift>Ritmo Ágil (-25% energía)</TM_Mastery_k_hblst_swift>
+  <TM_Mastery_k_hblst_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_hblst_wild>
+  <TM_Mastery_k_gauss_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_gauss_heavy>
+  <TM_Mastery_k_gauss_swift>Ritmo Ágil (-25% energía)</TM_Mastery_k_gauss_swift>
+  <TM_Mastery_k_gauss_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_gauss_void>
+  <TM_Mastery_k_drill_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_drill_heavy>
+  <TM_Mastery_k_drill_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_drill_swift>
+  <TM_Mastery_k_drill_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_drill_wild>
+  <TM_Mastery_k_dril2_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_dril2_heavy>
+  <TM_Mastery_k_dril2_wide>Alcance Amplio (+28% radio, -20% recarga)</TM_Mastery_k_dril2_wide>
+  <TM_Mastery_k_dril2_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_dril2_wild>
+  <TM_Mastery_k_splsh_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_splsh_heavy>
+  <TM_Mastery_k_splsh_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_splsh_swift>
+  <TM_Mastery_k_splsh_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_splsh_wild>
+  <TM_Mastery_k_reass_surge>Pulso Vital (+10 energía)</TM_Mastery_k_reass_surge>
+  <TM_Mastery_k_reass_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_reass_swift>
+  <TM_Mastery_k_reass_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_reass_wild>
+  <TM_Mastery_k_creld_surge>Pulso Vital (+8 energía)</TM_Mastery_k_creld_surge>
+  <TM_Mastery_k_creld_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_creld_swift>
+  <TM_Mastery_k_creld_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_creld_wild>
+  <TM_Mastery_k_hgrz_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_hgrz_heavy>
+  <TM_Mastery_k_hgrz_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_hgrz_swift>
+  <TM_Mastery_k_hgrz_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_hgrz_void>
+  <TM_Mastery_k_deton_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_deton_heavy>
+  <TM_Mastery_k_deton_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_deton_wide>
+  <TM_Mastery_k_deton_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_deton_wild>
+  <TM_Mastery_k_nansht_surge>Pulso Vital (+8 energía)</TM_Mastery_k_nansht_surge>
+  <TM_Mastery_k_nansht_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_nansht_swift>
+  <TM_Mastery_k_nansht_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_nansht_anima>
+  <TM_Mastery_k_flspl_scorch>Fuerza Abrasadora (+28% daño)</TM_Mastery_k_flspl_scorch>
+  <TM_Mastery_k_flspl_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_flspl_swift>
+  <TM_Mastery_k_flspl_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_flspl_wild>
+  <TM_Mastery_k_bstab_surge>Pulso Vital (+10 energía)</TM_Mastery_k_bstab_surge>
+  <TM_Mastery_k_bstab_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_bstab_swift>
+  <TM_Mastery_k_bstab_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_bstab_wild>
+  <TM_Mastery_k_orit_frugal>Forma Medida (+10 energía)</TM_Mastery_k_orit_frugal>
+  <TM_Mastery_k_orit_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_orit_swift>
+  <TM_Mastery_k_orit_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_orit_necro>
+  <TM_Mastery_k_dgrsp_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_dgrsp_heavy>
+  <TM_Mastery_k_dgrsp_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_dgrsp_swift>
+  <TM_Mastery_k_dgrsp_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_dgrsp_necro>
+  <TM_Mastery_k_adran_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_adran_heavy>
+  <TM_Mastery_k_adran_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_adran_wide>
+  <TM_Mastery_k_adran_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_adran_necro>
+  <TM_Mastery_k_tbn_firm>Firmeza Guardiana (+16 energía)</TM_Mastery_k_tbn_firm>
+  <TM_Mastery_k_tbn_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_tbn_swift>
+  <TM_Mastery_k_tbn_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_tbn_necro>
+  <TM_Mastery_k_wwind_frugal>Forma Medida (+14 energía)</TM_Mastery_k_wwind_frugal>
+  <TM_Mastery_k_wwind_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_wwind_swift>
+  <TM_Mastery_k_wwind_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_wwind_gale>
+  <TM_Mastery_k_tomah_heavy>Impacto Pesado (+32% daño)</TM_Mastery_k_tomah_heavy>
+  <TM_Mastery_k_tomah_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_tomah_swift>
+  <TM_Mastery_k_tomah_wild>Oleada Salvaje (+15% daño, libera Éter Salvaje)</TM_Mastery_k_tomah_wild>
+  <TM_Mastery_k_steye_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_steye_heavy>
+  <TM_Mastery_k_steye_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_steye_swift>
+  <TM_Mastery_k_steye_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_steye_wild>
+  <TM_Mastery_k_holmg_firm>Firmeza Guardiana (+8 energía)</TM_Mastery_k_holmg_firm>
+  <TM_Mastery_k_holmg_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_holmg_swift>
+  <TM_Mastery_k_holmg_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_holmg_anima>
+  <TM_Mastery_k_cfury_frugal>Forma Medida (+12 energía)</TM_Mastery_k_cfury_frugal>
+  <TM_Mastery_k_cfury_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_cfury_swift>
+  <TM_Mastery_k_cfury_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_cfury_void>
+  <TM_Mastery_k_equil_frugal>Forma Medida (+14 energía)</TM_Mastery_k_equil_frugal>
+  <TM_Mastery_k_equil_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_equil_swift>
+  <TM_Mastery_k_equil_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_equil_anima>
+  <TM_Mastery_k_rawin_firm>Firmeza Guardiana (+8 energía)</TM_Mastery_k_rawin_firm>
+  <TM_Mastery_k_rawin_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_rawin_swift>
+  <TM_Mastery_k_rawin_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_rawin_anima>
+  <TM_Mastery_k_repri_firm>Firmeza Guardiana (+8 energía)</TM_Mastery_k_repri_firm>
+  <TM_Mastery_k_repri_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_repri_swift>
+  <TM_Mastery_k_repri_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_repri_anima>
+  <TM_Mastery_k_fclv_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_fclv_heavy>
+  <TM_Mastery_k_fclv_swift>Ritmo Ágil (-25% recarga, +5 energía)</TM_Mastery_k_fclv_swift>
+  <TM_Mastery_k_fclv_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_fclv_wild>
+  <TM_Mastery_k_upheav_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_upheav_heavy>
+  <TM_Mastery_k_upheav_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_upheav_wide>
+  <TM_Mastery_k_upheav_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_upheav_wild>
+  <TM_Mastery_k_shelt_firm>Firmeza Guardiana (+8 energía)</TM_Mastery_k_shelt_firm>
+  <TM_Mastery_k_shelt_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_shelt_swift>
+  <TM_Mastery_k_shelt_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_shelt_anima>
+  <TM_Mastery_k_onslt_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_onslt_heavy>
+  <TM_Mastery_k_onslt_wide>Alcance Amplio (+25% radio, -28% recarga)</TM_Mastery_k_onslt_wide>
+  <TM_Mastery_k_onslt_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_onslt_wild>
+  <TM_Mastery_k_infurw_surge>Pulso Vital (+10 energía)</TM_Mastery_k_infurw_surge>
+  <TM_Mastery_k_infurw_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_infurw_swift>
+  <TM_Mastery_k_infurw_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_infurw_wild>
+  <TM_Mastery_k_ichaos_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_ichaos_heavy>
+  <TM_Mastery_k_ichaos_wide>Alcance Amplio (+25% radio, -25% recarga)</TM_Mastery_k_ichaos_wide>
+  <TM_Mastery_k_ichaos_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_ichaos_wild>
+  <TM_Mastery_k_sioff_surge>Pulso Vital (+12 energía)</TM_Mastery_k_sioff_surge>
+  <TM_Mastery_k_sioff_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_sioff_swift>
+  <TM_Mastery_k_sioff_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_sioff_anima>
+  <TM_Mastery_k_interv_frugal>Forma Medida (+6 energía)</TM_Mastery_k_interv_frugal>
+  <TM_Mastery_k_interv_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_interv_swift>
+  <TM_Mastery_k_interv_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_interv_anima>
+  <TM_Mastery_k_clem_pure>Vaso Puro (+14 energía)</TM_Mastery_k_clem_pure>
+  <TM_Mastery_k_clem_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_clem_swift>
+  <TM_Mastery_k_clem_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_clem_anima>
+  <TM_Mastery_k_sentg_firm>Firmeza Guardiana (+16 energía)</TM_Mastery_k_sentg_firm>
+  <TM_Mastery_k_sentg_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_sentg_swift>
+  <TM_Mastery_k_sentg_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_sentg_anima>
+  <TM_Mastery_k_atone_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_atone_heavy>
+  <TM_Mastery_k_atone_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_atone_swift>
+  <TM_Mastery_k_atone_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_atone_anima>
+  <TM_Mastery_k_dveil_firm>Firmeza Guardiana (+4 energía)</TM_Mastery_k_dveil_firm>
+  <TM_Mastery_k_dveil_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_dveil_swift>
+  <TM_Mastery_k_dveil_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_dveil_anima>
+  <TM_Mastery_k_twill_surge>Pulso Vital (+10 energía)</TM_Mastery_k_twill_surge>
+  <TM_Mastery_k_twill_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_twill_swift>
+  <TM_Mastery_k_twill_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_twill_anima>
+  <TM_Mastery_k_requi_frugal>Forma Medida (+16 energía)</TM_Mastery_k_requi_frugal>
+  <TM_Mastery_k_requi_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_requi_swift>
+  <TM_Mastery_k_requi_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_requi_ley>
+  <TM_Mastery_k_confi_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_confi_heavy>
+  <TM_Mastery_k_confi_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_confi_wide>
+  <TM_Mastery_k_confi_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_confi_anima>
+  <TM_Mastery_k_epfrg_surge>Pulso Vital (+12 energía)</TM_Mastery_k_epfrg_surge>
+  <TM_Mastery_k_epfrg_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_epfrg_swift>
+  <TM_Mastery_k_epfrg_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_epfrg_wild>
+  <TM_Mastery_k_flcut_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_flcut_heavy>
+  <TM_Mastery_k_flcut_swift>Ritmo Ágil (-25% energía)</TM_Mastery_k_flcut_swift>
+  <TM_Mastery_k_flcut_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_flcut_wild>
+  <TM_Mastery_k_hlp_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_hlp_heavy>
+  <TM_Mastery_k_hlp_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_hlp_swift>
+  <TM_Mastery_k_hlp_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_hlp_wild>
+  <TM_Mastery_k_cburst_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_cburst_heavy>
+  <TM_Mastery_k_cburst_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_cburst_wide>
+  <TM_Mastery_k_cburst_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_cburst_wild>
+  <TM_Mastery_k_pblitz_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_pblitz_heavy>
+  <TM_Mastery_k_pblitz_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_pblitz_swift>
+  <TM_Mastery_k_pblitz_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_pblitz_wild>
+  <TM_Mastery_k_hshock_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_hshock_heavy>
+  <TM_Mastery_k_hshock_wide>Alcance Amplio (+22% radio, -20% recarga)</TM_Mastery_k_hshock_wide>
+  <TM_Mastery_k_hshock_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_hshock_wild>
+  <TM_Mastery_k_ldisk_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_ldisk_heavy>
+  <TM_Mastery_k_ldisk_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_ldisk_swift>
+  <TM_Mastery_k_ldisk_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_ldisk_wild>
+  <TM_Mastery_k_coolb_frugal>Forma Medida (+12 energía)</TM_Mastery_k_coolb_frugal>
+  <TM_Mastery_k_coolb_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_coolb_swift>
+  <TM_Mastery_k_coolb_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_coolb_anima>
+  <TM_Mastery_k_copen_surge>Pulso Vital (+10 energía)</TM_Mastery_k_copen_surge>
+  <TM_Mastery_k_copen_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_copen_swift>
+  <TM_Mastery_k_copen_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_copen_wild>
+  <TM_Mastery_k_pwall_firm>Firmeza Guardiana (+8 energía)</TM_Mastery_k_pwall_firm>
+  <TM_Mastery_k_pwall_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_pwall_swift>
+  <TM_Mastery_k_pwall_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_pwall_anima>
+  <TM_Mastery_k_plcan_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_plcan_heavy>
+  <TM_Mastery_k_plcan_wide>Alcance Amplio (+22% radio, -20% recarga)</TM_Mastery_k_plcan_wide>
+  <TM_Mastery_k_plcan_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_plcan_wild>
+  <TM_Mastery_k_apae_frugal>Forma Medida (+10 energía)</TM_Mastery_k_apae_frugal>
+  <TM_Mastery_k_apae_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_apae_swift>
+  <TM_Mastery_k_apae_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_apae_anima>
+  <TM_Mastery_k_mball_frugal>Forma Medida (+20 energía)</TM_Mastery_k_mball_frugal>
+  <TM_Mastery_k_mball_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_mball_swift>
+  <TM_Mastery_k_mball_ley>Resonancia Ley (+15 energía con Éter ≥60%, libera Éter Ánima)</TM_Mastery_k_mball_ley>
+  <TM_Mastery_k_wmin_frugal>Forma Medida (+20 energía)</TM_Mastery_k_wmin_frugal>
+  <TM_Mastery_k_wmin_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_wmin_swift>
+  <TM_Mastery_k_wmin_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_wmin_gale>
+  <TM_Mastery_k_nminn_pure>Vaso Puro (+12 energía)</TM_Mastery_k_nminn_pure>
+  <TM_Mastery_k_nminn_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_nminn_swift>
+  <TM_Mastery_k_nminn_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_nminn_anima>
+  <TM_Mastery_k_empa_frugal>Forma Medida (+10 energía)</TM_Mastery_k_empa_frugal>
+  <TM_Mastery_k_empa_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_empa_swift>
+  <TM_Mastery_k_empa_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_empa_anima>
+  <TM_Mastery_k_swsng_frugal>Forma Medida (+12 energía)</TM_Mastery_k_swsng_frugal>
+  <TM_Mastery_k_swsng_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_swsng_swift>
+  <TM_Mastery_k_swsng_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_swsng_gale>
+  <TM_Mastery_k_misry_frugal>Forma Medida (+4 energía)</TM_Mastery_k_misry_frugal>
+  <TM_Mastery_k_misry_swift>Ritmo Ágil (-25% energía)</TM_Mastery_k_misry_swift>
+  <TM_Mastery_k_misry_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_misry_void>
+  <TM_Mastery_k_bursht_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_bursht_heavy>
+  <TM_Mastery_k_bursht_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_bursht_swift>
+  <TM_Mastery_k_bursht_gale>Oleada de Vendaval (+12% daño, libera Éter Salvaje)</TM_Mastery_k_bursht_gale>
+  <TM_Mastery_k_apexa_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_apexa_heavy>
+  <TM_Mastery_k_apexa_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_apexa_wide>
+  <TM_Mastery_k_apexa_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_apexa_anima>
+  <TM_Mastery_k_draw_surge>Pulso Vital (+8 energía)</TM_Mastery_k_draw_surge>
+  <TM_Mastery_k_draw_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_draw_swift>
+  <TM_Mastery_k_draw_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_draw_ley>
+  <TM_Mastery_k_spire_surge>Pulso Vital (+8 energía)</TM_Mastery_k_spire_surge>
+  <TM_Mastery_k_spire_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_spire_swift>
+  <TM_Mastery_k_spire_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_spire_wild>
+  <TM_Mastery_k_joker_surge>Pulso Vital (+8 energía)</TM_Mastery_k_joker_surge>
+  <TM_Mastery_k_joker_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_joker_swift>
+  <TM_Mastery_k_joker_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_joker_void>
+  <TM_Mastery_k_vcard_surge>Pulso Vital (+8 energía)</TM_Mastery_k_vcard_surge>
+  <TM_Mastery_k_vcard_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_vcard_swift>
+  <TM_Mastery_k_vcard_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_vcard_void>
+  <TM_Mastery_k_tbole_firm>Firmeza Guardiana (+12 energía)</TM_Mastery_k_tbole_firm>
+  <TM_Mastery_k_tbole_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_tbole_swift>
+  <TM_Mastery_k_tbole_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_tbole_anima>
+  <TM_Mastery_k_locr_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_locr_heavy>
+  <TM_Mastery_k_locr_wide>Alcance Amplio (+28% radio, -20% energía)</TM_Mastery_k_locr_wide>
+  <TM_Mastery_k_locr_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_locr_necro>
+  <TM_Mastery_k_rroad_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_rroad_heavy>
+  <TM_Mastery_k_rroad_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_rroad_wide>
+  <TM_Mastery_k_rroad_ley>Resonancia Ley (+12% daño, libera Éter Ánima)</TM_Mastery_k_rroad_ley>
+  <TM_Mastery_k_dblst_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_dblst_heavy>
+  <TM_Mastery_k_dblst_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_dblst_wide>
+  <TM_Mastery_k_dblst_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_dblst_wild>
+  <TM_Mastery_k_jsht_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_jsht_heavy>
+  <TM_Mastery_k_jsht_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_jsht_wide>
+  <TM_Mastery_k_jsht_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_jsht_wild>
+  <TM_Mastery_k_hrock_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_hrock_heavy>
+  <TM_Mastery_k_hrock_wide>Alcance Amplio (+28% radio, -20% recarga)</TM_Mastery_k_hrock_wide>
+  <TM_Mastery_k_hrock_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_hrock_wild>
+  <TM_Mastery_k_stifw_frugal>Forma Medida (+16 energía)</TM_Mastery_k_stifw_frugal>
+  <TM_Mastery_k_stifw_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_stifw_swift>
+  <TM_Mastery_k_stifw_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_stifw_void>
+  <TM_Mastery_k_hcook_warm>Calor Reconfortante (+5 energía)</TM_Mastery_k_hcook_warm>
+  <TM_Mastery_k_hcook_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_hcook_swift>
+  <TM_Mastery_k_hcook_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_hcook_anima>
+  <TM_Mastery_k_mcook_frugal>Forma Medida (+10 energía)</TM_Mastery_k_mcook_frugal>
+  <TM_Mastery_k_mcook_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_mcook_swift>
+  <TM_Mastery_k_mcook_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_mcook_anima>
+  <TM_Mastery_k_hroast_warm>Calor Reconfortante (+5 energía)</TM_Mastery_k_hroast_warm>
+  <TM_Mastery_k_hroast_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_hroast_swift>
+  <TM_Mastery_k_hroast_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_hroast_anima>
+  <TM_Mastery_k_coffee_perk>Impulso Vivaz (+6 energía)</TM_Mastery_k_coffee_perk>
+  <TM_Mastery_k_coffee_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_coffee_swift>
+  <TM_Mastery_k_coffee_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_coffee_ley>
+  <TM_Mastery_k_sich_frugal>Forma Medida (+8 energía)</TM_Mastery_k_sich_frugal>
+  <TM_Mastery_k_sich_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_sich_swift>
+  <TM_Mastery_k_sich_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_sich_wild>
+  <TM_Mastery_k_ktoss_frugal>Forma Medida (+8 energía)</TM_Mastery_k_ktoss_frugal>
+  <TM_Mastery_k_ktoss_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_ktoss_swift>
+  <TM_Mastery_k_ktoss_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_ktoss_necro>
+  <TM_Mastery_k_scook_frugal>Forma Medida (+12 energía)</TM_Mastery_k_scook_frugal>
+  <TM_Mastery_k_scook_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_scook_swift>
+  <TM_Mastery_k_scook_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_scook_wild>
+  <TM_Mastery_k_bpros_frugal>Forma Medida (+14 energía)</TM_Mastery_k_bpros_frugal>
+  <TM_Mastery_k_bpros_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_bpros_swift>
+  <TM_Mastery_k_bpros_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_bpros_wild>
+  <TM_Mastery_k_llant_frugal>Forma Medida (+10 energía)</TM_Mastery_k_llant_frugal>
+  <TM_Mastery_k_llant_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_llant_swift>
+  <TM_Mastery_k_llant_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_llant_anima>
+  <TM_Mastery_k_mexp_frugal>Forma Medida (+10 energía)</TM_Mastery_k_mexp_frugal>
+  <TM_Mastery_k_mexp_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_mexp_swift>
+  <TM_Mastery_k_mexp_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_mexp_wild>
+  <TM_Mastery_k_ssupp_frugal>Forma Medida (+10 energía)</TM_Mastery_k_ssupp_frugal>
+  <TM_Mastery_k_ssupp_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_ssupp_swift>
+  <TM_Mastery_k_ssupp_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_ssupp_anima>
+  <TM_Mastery_k_caltr_heavy>Impacto Pesado (+35% daño)</TM_Mastery_k_caltr_heavy>
+  <TM_Mastery_k_caltr_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_caltr_wide>
+  <TM_Mastery_k_caltr_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_caltr_void>
+  <TM_Mastery_k_fsttr_scorch>Fuerza Abrasadora (+30% daño)</TM_Mastery_k_fsttr_scorch>
+  <TM_Mastery_k_fsttr_wide>Alcance Amplio (+28% radio, -22% recarga)</TM_Mastery_k_fsttr_wide>
+  <TM_Mastery_k_fsttr_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_fsttr_wild>
+  <TM_Mastery_k_pclean_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_pclean_heavy>
+  <TM_Mastery_k_pclean_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_pclean_swift>
+  <TM_Mastery_k_pclean_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_pclean_void>
+  <TM_Mastery_k_calst_scorch>Fuerza Abrasadora (+28% daño)</TM_Mastery_k_calst_scorch>
+  <TM_Mastery_k_calst_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_calst_swift>
+  <TM_Mastery_k_calst_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_calst_wild>
+  <TM_Mastery_k_ambush_frugal>Forma Medida (+22 energía)</TM_Mastery_k_ambush_frugal>
+  <TM_Mastery_k_ambush_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_ambush_swift>
+  <TM_Mastery_k_ambush_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_ambush_void>
+  <TM_Mastery_k_ccol_frugal>Forma Medida (+10 energía)</TM_Mastery_k_ccol_frugal>
+  <TM_Mastery_k_ccol_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_ccol_swift>
+  <TM_Mastery_k_ccol_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_ccol_wild>
+  <TM_Mastery_k_tomnt_frugal>Forma Medida (+16 energía)</TM_Mastery_k_tomnt_frugal>
+  <TM_Mastery_k_tomnt_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_tomnt_swift>
+  <TM_Mastery_k_tomnt_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_tomnt_anima>
+  <TM_Mastery_k_rolgt_frugal>Forma Medida (+16 energía)</TM_Mastery_k_rolgt_frugal>
+  <TM_Mastery_k_rolgt_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_rolgt_swift>
+  <TM_Mastery_k_rolgt_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_rolgt_wild>
+  <TM_Mastery_k_pchg_frugal>Forma Medida (+8 energía)</TM_Mastery_k_pchg_frugal>
+  <TM_Mastery_k_pchg_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_pchg_swift>
+  <TM_Mastery_k_pchg_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_pchg_wild>
+  <TM_Mastery_k_aptrp_frugal>Forma Medida (+8 energía)</TM_Mastery_k_aptrp_frugal>
+  <TM_Mastery_k_aptrp_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_aptrp_swift>
+  <TM_Mastery_k_aptrp_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_aptrp_necro>
+  <TM_Mastery_k_bigone_frugal>Forma Medida (+20 energía)</TM_Mastery_k_bigone_frugal>
+  <TM_Mastery_k_bigone_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_bigone_swift>
+  <TM_Mastery_k_bigone_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_bigone_wild>
+  <TM_Mastery_k_ambushc_frugal>Forma Medida (+16 energía)</TM_Mastery_k_ambushc_frugal>
+  <TM_Mastery_k_ambushc_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_ambushc_swift>
+  <TM_Mastery_k_ambushc_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_ambushc_void>
+  <TM_Mastery_k_mspirt_frugal>Forma Medida (+14 energía)</TM_Mastery_k_mspirt_frugal>
+  <TM_Mastery_k_mspirt_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_mspirt_swift>
+  <TM_Mastery_k_mspirt_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_mspirt_anima>
+  <TM_Mastery_k_dmost_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_dmost_heavy>
+  <TM_Mastery_k_dmost_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_dmost_swift>
+  <TM_Mastery_k_dmost_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_dmost_wild>
+  <TM_Mastery_k_flup_scorch>Fuerza Abrasadora (+28% daño)</TM_Mastery_k_flup_scorch>
+  <TM_Mastery_k_flup_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_flup_swift>
+  <TM_Mastery_k_flup_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_flup_wild>
+  <TM_Mastery_k_lkick_volt>Alto Voltaje (+28% daño)</TM_Mastery_k_lkick_volt>
+  <TM_Mastery_k_lkick_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_lkick_swift>
+  <TM_Mastery_k_lkick_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_lkick_wild>
+  <TM_Mastery_k_tclap_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_tclap_heavy>
+  <TM_Mastery_k_tclap_wide>Alcance Amplio (+25% radio, -25% recarga)</TM_Mastery_k_tclap_wide>
+  <TM_Mastery_k_tclap_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_tclap_wild>
+  <TM_Mastery_k_dwave_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_dwave_heavy>
+  <TM_Mastery_k_dwave_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_dwave_wide>
+  <TM_Mastery_k_dwave_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_dwave_wild>
+  <TM_Mastery_k_broth_surge>Pulso Vital (+8 energía)</TM_Mastery_k_broth_surge>
+  <TM_Mastery_k_broth_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_broth_swift>
+  <TM_Mastery_k_broth_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_broth_anima>
+  <TM_Mastery_k_hfist_surge>Pulso Vital (+8 energía)</TM_Mastery_k_hfist_surge>
+  <TM_Mastery_k_hfist_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_hfist_swift>
+  <TM_Mastery_k_hfist_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_hfist_gale>
+  <TM_Mastery_k_rbrk_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_rbrk_heavy>
+  <TM_Mastery_k_rbrk_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_rbrk_wide>
+  <TM_Mastery_k_rbrk_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_rbrk_wild>
+  <TM_Mastery_k_lancet_frugal>Forma Medida (+8 energía)</TM_Mastery_k_lancet_frugal>
+  <TM_Mastery_k_lancet_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_lancet_swift>
+  <TM_Mastery_k_lancet_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_lancet_necro>
+  <TM_Mastery_k_hstng_surge>Pulso Vital (+6 energía)</TM_Mastery_k_hstng_surge>
+  <TM_Mastery_k_hstng_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_hstng_swift>
+  <TM_Mastery_k_hstng_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_hstng_necro>
+  <TM_Mastery_k_darc_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_darc_heavy>
+  <TM_Mastery_k_darc_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_darc_swift>
+  <TM_Mastery_k_darc_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_darc_necro>
+  <TM_Mastery_k_gvine_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_gvine_heavy>
+  <TM_Mastery_k_gvine_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_gvine_swift>
+  <TM_Mastery_k_gvine_anima>Gracia Ánima (+12% daño, libera Éter Ánima)</TM_Mastery_k_gvine_anima>
+  <TM_Mastery_k_fleaf_surge>Pulso Vital (+6 energía)</TM_Mastery_k_fleaf_surge>
+  <TM_Mastery_k_fleaf_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_fleaf_swift>
+  <TM_Mastery_k_fleaf_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_fleaf_anima>
+  <TM_Mastery_k_aswal_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_aswal_heavy>
+  <TM_Mastery_k_aswal_wide>Alcance Amplio (+25% radio, -25% recarga)</TM_Mastery_k_aswal_wide>
+  <TM_Mastery_k_aswal_gale>Oleada de Vendaval (+12% daño, libera Éter Salvaje)</TM_Mastery_k_aswal_gale>
+  <TM_Mastery_k_vsurg_wide>Alcance Amplio (+20% radio)</TM_Mastery_k_vsurg_wide>
+  <TM_Mastery_k_vsurg_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_vsurg_swift>
+  <TM_Mastery_k_vsurg_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_vsurg_anima>
+  <TM_Mastery_k_slife_surge>Pulso Vital (+8 energía)</TM_Mastery_k_slife_surge>
+  <TM_Mastery_k_slife_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_slife_swift>
+  <TM_Mastery_k_slife_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_slife_anima>
+  <TM_Mastery_k_bpch_surge>Pulso Vital (+8 energía)</TM_Mastery_k_bpch_surge>
+  <TM_Mastery_k_bpch_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_bpch_swift>
+  <TM_Mastery_k_bpch_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_bpch_anima>
+  <TM_Mastery_k_bstrm_frugal>Forma Medida (+14 energía)</TM_Mastery_k_bstrm_frugal>
+  <TM_Mastery_k_bstrm_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_bstrm_swift>
+  <TM_Mastery_k_bstrm_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_bstrm_gale>
+  <TM_Mastery_k_flnlf_surge>Pulso Vital (+8 energía)</TM_Mastery_k_flnlf_surge>
+  <TM_Mastery_k_flnlf_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_flnlf_swift>
+  <TM_Mastery_k_flnlf_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_flnlf_gale>
+  <TM_Mastery_k_rmpot_surge>Pulso Vital (+12 energía)</TM_Mastery_k_rmpot_surge>
+  <TM_Mastery_k_rmpot_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_rmpot_swift>
+  <TM_Mastery_k_rmpot_ley>Resonancia Ley (libera Éter Ánima)</TM_Mastery_k_rmpot_ley>
+  <TM_Mastery_k_cplant_frugal>Forma Medida (+8 energía)</TM_Mastery_k_cplant_frugal>
+  <TM_Mastery_k_cplant_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_cplant_swift>
+  <TM_Mastery_k_cplant_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_cplant_necro>
+  <TM_Mastery_k_cbldg_frugal>Forma Medida (+8 energía)</TM_Mastery_k_cbldg_frugal>
+  <TM_Mastery_k_cbldg_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_cbldg_swift>
+  <TM_Mastery_k_cbldg_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_cbldg_necro>
+  <TM_Mastery_k_digst_surge>Pulso Vital (+8 energía)</TM_Mastery_k_digst_surge>
+  <TM_Mastery_k_digst_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_digst_swift>
+  <TM_Mastery_k_digst_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_digst_necro>
+  <TM_Mastery_k_regur_surge>Pulso Vital (+6 energía)</TM_Mastery_k_regur_surge>
+  <TM_Mastery_k_regur_swift>Ritmo Ágil (-30% recarga)</TM_Mastery_k_regur_swift>
+  <TM_Mastery_k_regur_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_regur_necro>
+  <TM_Mastery_k_liqf_surge>Pulso Vital (+6 energía)</TM_Mastery_k_liqf_surge>
+  <TM_Mastery_k_liqf_swift>Ritmo Ágil (-30% recarga)</TM_Mastery_k_liqf_swift>
+  <TM_Mastery_k_liqf_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_liqf_necro>
+  <TM_Mastery_k_cspit_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_cspit_heavy>
+  <TM_Mastery_k_cspit_wide>Alcance Amplio (+25% radio, -28% recarga)</TM_Mastery_k_cspit_wide>
+  <TM_Mastery_k_cspit_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_cspit_necro>
+  <TM_Mastery_k_2stom_surge>Pulso Vital (+8 energía)</TM_Mastery_k_2stom_surge>
+  <TM_Mastery_k_2stom_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_2stom_swift>
+  <TM_Mastery_k_2stom_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_2stom_necro>
+  <TM_Mastery_k_lart_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_lart_heavy>
+  <TM_Mastery_k_lart_wide>Alcance Amplio (+22% radio, -22% recarga)</TM_Mastery_k_lart_wide>
+  <TM_Mastery_k_lart_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_lart_necro>
+  <TM_Mastery_k_toglut_surge>Pulso Vital (+5 energía)</TM_Mastery_k_toglut_surge>
+  <TM_Mastery_k_toglut_swift>Ritmo Ágil (-30% recarga)</TM_Mastery_k_toglut_swift>
+  <TM_Mastery_k_toglut_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_toglut_necro>
+  <TM_Mastery_k_eaps_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_eaps_heavy>
+  <TM_Mastery_k_eaps_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_eaps_swift>
+  <TM_Mastery_k_eaps_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_eaps_void>
+  <TM_Mastery_k_fshotm_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_fshotm_heavy>
+  <TM_Mastery_k_fshotm_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_fshotm_wide>
+  <TM_Mastery_k_fshotm_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_fshotm_wild>
+  <TM_Mastery_k_strsh_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_strsh_heavy>
+  <TM_Mastery_k_strsh_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_strsh_wide>
+  <TM_Mastery_k_strsh_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_strsh_wild>
+  <TM_Mastery_k_dstab_frugal>Forma Medida (+8 energía)</TM_Mastery_k_dstab_frugal>
+  <TM_Mastery_k_dstab_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_dstab_swift>
+  <TM_Mastery_k_dstab_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_dstab_void>
+  <TM_Mastery_k_hkshtb_frugal>Forma Medida (+8 energía)</TM_Mastery_k_hkshtb_frugal>
+  <TM_Mastery_k_hkshtb_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_hkshtb_swift>
+  <TM_Mastery_k_hkshtb_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_hkshtb_gale>
+  <TM_Mastery_k_nbull_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_nbull_heavy>
+  <TM_Mastery_k_nbull_swift>Ritmo Ágil (-30% recarga, +6 energía)</TM_Mastery_k_nbull_swift>
+  <TM_Mastery_k_nbull_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_nbull_void>
+  <TM_Mastery_k_blkpwd_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_blkpwd_heavy>
+  <TM_Mastery_k_blkpwd_wide>Alcance Amplio (+25% radio, -25% recarga)</TM_Mastery_k_blkpwd_wide>
+  <TM_Mastery_k_blkpwd_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_blkpwd_wild>
+  <TM_Mastery_k_fsalvo_surge>Pulso Vital (+14 energía)</TM_Mastery_k_fsalvo_surge>
+  <TM_Mastery_k_fsalvo_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_fsalvo_swift>
+  <TM_Mastery_k_fsalvo_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_fsalvo_wild>
+  <TM_Mastery_k_oemp_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_oemp_heavy>
+  <TM_Mastery_k_oemp_wide>Alcance Amplio (+18% radio, -20% recarga)</TM_Mastery_k_oemp_wide>
+  <TM_Mastery_k_oemp_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_oemp_wild>
+  <TM_Mastery_k_qreld_frugal>Forma Medida (+10 energía)</TM_Mastery_k_qreld_frugal>
+  <TM_Mastery_k_qreld_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_qreld_swift>
+  <TM_Mastery_k_qreld_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_qreld_gale>
+  <TM_Mastery_k_tdive_frugal>Forma Medida (+10 energía)</TM_Mastery_k_tdive_frugal>
+  <TM_Mastery_k_tdive_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_tdive_swift>
+  <TM_Mastery_k_tdive_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_tdive_gale>
+  <TM_Mastery_k_ggren_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_ggren_heavy>
+  <TM_Mastery_k_ggren_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_ggren_wide>
+  <TM_Mastery_k_ggren_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_ggren_necro>
+  <TM_Mastery_k_fmj_surge>Pulso Vital (+6 energía)</TM_Mastery_k_fmj_surge>
+  <TM_Mastery_k_fmj_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_fmj_swift>
+  <TM_Mastery_k_fmj_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_fmj_void>
+  <TM_Mastery_k_volley_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_volley_heavy>
+  <TM_Mastery_k_volley_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_volley_swift>
+  <TM_Mastery_k_volley_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_volley_wild>
+  <TM_Mastery_k_bstrmg_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_bstrmg_heavy>
+  <TM_Mastery_k_bstrmg_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_bstrmg_swift>
+  <TM_Mastery_k_bstrmg_void>Bruma del Vacío (+12% daño, libera Éter del Vacío)</TM_Mastery_k_bstrmg_void>
+  <TM_Mastery_k_bzone_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_bzone_heavy>
+  <TM_Mastery_k_bzone_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_bzone_swift>
+  <TM_Mastery_k_bzone_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_bzone_wild>
+  <TM_Mastery_k_cfire_frugal>Forma Medida (+10 energía)</TM_Mastery_k_cfire_frugal>
+  <TM_Mastery_k_cfire_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_cfire_swift>
+  <TM_Mastery_k_cfire_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_cfire_wild>
+  <TM_Mastery_k_nseek_frugal>Forma Medida (+10 energía)</TM_Mastery_k_nseek_frugal>
+  <TM_Mastery_k_nseek_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_nseek_swift>
+  <TM_Mastery_k_nseek_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_nseek_void>
+  <TM_Mastery_k_gflm_scorch>Fuerza Abrasadora (+30% daño)</TM_Mastery_k_gflm_scorch>
+  <TM_Mastery_k_gflm_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_gflm_wide>
+  <TM_Mastery_k_gflm_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_gflm_wild>
+  <TM_Mastery_k_brkstp_surge>Pulso Vital (+5 energía)</TM_Mastery_k_brkstp_surge>
+  <TM_Mastery_k_brkstp_swift>Ritmo Ágil (-30% recarga)</TM_Mastery_k_brkstp_swift>
+  <TM_Mastery_k_brkstp_gale>Oleada de Vendaval (libera Éter Salvaje)</TM_Mastery_k_brkstp_gale>
+  <TM_Mastery_k_brchfr_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_brchfr_heavy>
+  <TM_Mastery_k_brchfr_wide>Alcance Amplio (+25% radio, -20% recarga)</TM_Mastery_k_brchfr_wide>
+  <TM_Mastery_k_brchfr_wild>Oleada Salvaje (+12% daño, libera Éter Salvaje)</TM_Mastery_k_brchfr_wild>
+  <TM_Mastery_k_todc_surge>Pulso Vital (+8 energía)</TM_Mastery_k_todc_surge>
+  <TM_Mastery_k_todc_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_todc_swift>
+  <TM_Mastery_k_todc_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_todc_necro>
+  <TM_Mastery_k_serenc_calm>Cadencia Serena (+8 energía)</TM_Mastery_k_serenc_calm>
+  <TM_Mastery_k_serenc_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_serenc_swift>
+  <TM_Mastery_k_serenc_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_serenc_anima>
+  <TM_Mastery_k_fawc_frugal>Forma Medida (+18 energía)</TM_Mastery_k_fawc_frugal>
+  <TM_Mastery_k_fawc_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_fawc_swift>
+  <TM_Mastery_k_fawc_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_fawc_wild>
+  <TM_Mastery_k_provkc_frugal>Forma Medida (+12 energía)</TM_Mastery_k_provkc_frugal>
+  <TM_Mastery_k_provkc_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_provkc_swift>
+  <TM_Mastery_k_provkc_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_provkc_void>
+  <TM_Mastery_k_dnegc_frugal>Forma Medida (+22 energía)</TM_Mastery_k_dnegc_frugal>
+  <TM_Mastery_k_dnegc_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_dnegc_swift>
+  <TM_Mastery_k_dnegc_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_dnegc_anima>
+  <TM_Mastery_k_hastec_frugal>Forma Medida (+10 energía)</TM_Mastery_k_hastec_frugal>
+  <TM_Mastery_k_hastec_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_hastec_swift>
+  <TM_Mastery_k_hastec_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_hastec_wild>
+  <TM_Mastery_k_shroud_firm>Firmeza Guardiana (+5 energía)</TM_Mastery_k_shroud_firm>
+  <TM_Mastery_k_shroud_drain>Drenaje Etéreo (+6 energía, consume Éter)</TM_Mastery_k_shroud_drain>
+  <TM_Mastery_k_shroud_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_shroud_necro>
+  <TM_Mastery_k_cspitb_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_cspitb_heavy>
+  <TM_Mastery_k_cspitb_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_cspitb_swift>
+  <TM_Mastery_k_cspitb_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_cspitb_necro>
+  <TM_Mastery_k_unmend_surge>Pulso Vital (+8 energía)</TM_Mastery_k_unmend_surge>
+  <TM_Mastery_k_unmend_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_unmend_swift>
+  <TM_Mastery_k_unmend_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_unmend_necro>
+  <TM_Mastery_k_seatr_surge>Pulso Vital (+8 energía)</TM_Mastery_k_seatr_surge>
+  <TM_Mastery_k_seatr_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_seatr_swift>
+  <TM_Mastery_k_seatr_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_seatr_necro>
+  <TM_Mastery_k_plunge_heavy>Impacto Pesado (+30% daño)</TM_Mastery_k_plunge_heavy>
+  <TM_Mastery_k_plunge_wide>Alcance Amplio (+28% radio, -25% recarga)</TM_Mastery_k_plunge_wide>
+  <TM_Mastery_k_plunge_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_plunge_necro>
+  <TM_Mastery_k_bweap_surge>Pulso Vital (+8 energía)</TM_Mastery_k_bweap_surge>
+  <TM_Mastery_k_bweap_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_bweap_swift>
+  <TM_Mastery_k_bweap_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_bweap_necro>
+  <TM_Mastery_k_syphs_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_syphs_heavy>
+  <TM_Mastery_k_syphs_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_syphs_wide>
+  <TM_Mastery_k_syphs_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_syphs_necro>
+  <TM_Mastery_k_ldead_firm>Firmeza Guardiana (+12 energía)</TM_Mastery_k_ldead_firm>
+  <TM_Mastery_k_ldead_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_ldead_swift>
+  <TM_Mastery_k_ldead_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_ldead_necro>
+  <TM_Mastery_k_quiet_wide>Alcance Amplio (+30% radio)</TM_Mastery_k_quiet_wide>
+  <TM_Mastery_k_quiet_swift>Ritmo Ágil (-28% recarga)</TM_Mastery_k_quiet_swift>
+  <TM_Mastery_k_quiet_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_quiet_necro>
+  <TM_Mastery_k_rfist_frugal>Forma Medida (+8 energía)</TM_Mastery_k_rfist_frugal>
+  <TM_Mastery_k_rfist_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_rfist_swift>
+  <TM_Mastery_k_rfist_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_rfist_wild>
+  <TM_Mastery_k_geart_frugal>Forma Medida (+8 energía)</TM_Mastery_k_geart_frugal>
+  <TM_Mastery_k_geart_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_geart_swift>
+  <TM_Mastery_k_geart_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_geart_wild>
+  <TM_Mastery_k_erush_wide>Alcance Amplio (+25% radio)</TM_Mastery_k_erush_wide>
+  <TM_Mastery_k_erush_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_erush_swift>
+  <TM_Mastery_k_erush_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_erush_anima>
+  <TM_Mastery_k_aoert_firm>Firmeza Guardiana (+12 energía)</TM_Mastery_k_aoert_firm>
+  <TM_Mastery_k_aoert_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_aoert_swift>
+  <TM_Mastery_k_aoert_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_aoert_anima>
+  <TM_Mastery_k_mshld_firm>Firmeza Guardiana (+4 energía)</TM_Mastery_k_mshld_firm>
+  <TM_Mastery_k_mshld_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_mshld_swift>
+  <TM_Mastery_k_mshld_wild>Oleada Salvaje (libera Éter Salvaje)</TM_Mastery_k_mshld_wild>
+  <TM_Mastery_k_mgelc_frugal>Forma Medida (+14 energía)</TM_Mastery_k_mgelc_frugal>
+  <TM_Mastery_k_mgelc_swift>Ritmo Ágil (-20% energía, -25% recarga)</TM_Mastery_k_mgelc_swift>
+  <TM_Mastery_k_mgelc_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_mgelc_anima>
+  <TM_Mastery_k_vexh_surge>Pulso Vital (+8 energía)</TM_Mastery_k_vexh_surge>
+  <TM_Mastery_k_vexh_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_vexh_swift>
+  <TM_Mastery_k_vexh_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_vexh_necro>
+  <TM_Mastery_k_inj_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_inj_heavy>
+  <TM_Mastery_k_inj_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_inj_swift>
+  <TM_Mastery_k_inj_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_inj_necro>
+  <TM_Mastery_k_mhook_frugal>Forma Medida (+8 energía)</TM_Mastery_k_mhook_frugal>
+  <TM_Mastery_k_mhook_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_mhook_swift>
+  <TM_Mastery_k_mhook_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_mhook_necro>
+  <TM_Mastery_k_fumig_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_fumig_heavy>
+  <TM_Mastery_k_fumig_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_fumig_wide>
+  <TM_Mastery_k_fumig_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_fumig_necro>
+  <TM_Mastery_k_tbarr_frugal>Forma Medida (+14 energía)</TM_Mastery_k_tbarr_frugal>
+  <TM_Mastery_k_tbarr_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_tbarr_swift>
+  <TM_Mastery_k_tbarr_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_tbarr_necro>
+  <TM_Mastery_k_gcan_heavy>Impacto Pesado (+28% daño)</TM_Mastery_k_gcan_heavy>
+  <TM_Mastery_k_gcan_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_gcan_wide>
+  <TM_Mastery_k_gcan_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_gcan_necro>
+  <TM_Mastery_k_cchg_heavy_ch>Impacto Pesado (+28% daño)</TM_Mastery_k_cchg_heavy_ch>
+  <TM_Mastery_k_cchg_wide_ch>Alcance Amplio (+25% radio, -25% recarga)</TM_Mastery_k_cchg_wide_ch>
+  <TM_Mastery_k_cchg_necro_ch>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_cchg_necro_ch>
+  <TM_Mastery_k_shim_frugal>Forma Medida (+8 energía)</TM_Mastery_k_shim_frugal>
+  <TM_Mastery_k_shim_swift>Ritmo Ágil (-25% energía, -25% recarga)</TM_Mastery_k_shim_swift>
+  <TM_Mastery_k_shim_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_shim_necro>
+  <TM_Mastery_k_qvent_surge>Pulso Vital (+8 energía)</TM_Mastery_k_qvent_surge>
+  <TM_Mastery_k_qvent_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_qvent_swift>
+  <TM_Mastery_k_qvent_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_qvent_necro>
+  <TM_Mastery_k_regul_surge>Pulso Vital (+10 energía)</TM_Mastery_k_regul_surge>
+  <TM_Mastery_k_regul_swift>Ritmo Ágil (-25% recarga)</TM_Mastery_k_regul_swift>
+  <TM_Mastery_k_regul_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_regul_anima>
+  <TM_Mastery_k_noxbl_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_noxbl_heavy>
+  <TM_Mastery_k_noxbl_wide>Alcance Amplio (+22% radio, -22% recarga)</TM_Mastery_k_noxbl_wide>
+  <TM_Mastery_k_noxbl_necro>Miasma Necrótico (+12% daño, libera Éter Necrótico)</TM_Mastery_k_noxbl_necro>
+  <TM_Mastery_k_juggr_firm>Firmeza Guardiana (+14 energía)</TM_Mastery_k_juggr_firm>
+  <TM_Mastery_k_juggr_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_juggr_swift>
+  <TM_Mastery_k_juggr_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_juggr_necro>
+  <TM_Mastery_k_rolgt_exp_f>Forma Medida (+12 energía)</TM_Mastery_k_rolgt_exp_f>
+  <TM_Mastery_k_rolgt_exp_s>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_rolgt_exp_s>
+  <TM_Mastery_k_rolgt_exp_a>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_rolgt_exp_a>
+  <TM_Mastery_k_cure_frugal>Forma Medida (+14 energía)</TM_Mastery_k_cure_frugal>
+  <TM_Mastery_k_cure_swift>Ritmo Ágil (-22% energía, -25% recarga)</TM_Mastery_k_cure_swift>
+  <TM_Mastery_k_cure_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_cure_anima>
+  <TM_Mastery_k_rodrk_frugal>Forma Medida (+12 energía)</TM_Mastery_k_rodrk_frugal>
+  <TM_Mastery_k_rodrk_drain>Drenaje Etéreo (-25% energía, consume Éter)</TM_Mastery_k_rodrk_drain>
+  <TM_Mastery_k_rodrk_necro>Miasma Necrótico (libera Éter Necrótico)</TM_Mastery_k_rodrk_necro>
+  <TM_Mastery_k_srush_frugal>Forma Medida (+10 energía)</TM_Mastery_k_srush_frugal>
+  <TM_Mastery_k_srush_swift>Ritmo Ágil (-25% energía, -28% recarga)</TM_Mastery_k_srush_swift>
+  <TM_Mastery_k_srush_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_srush_void>
+  <TM_Mastery_k_forag_ease>Retorno Suave (+5 energía)</TM_Mastery_k_forag_ease>
+  <TM_Mastery_k_forag_swift>Ritmo Ágil (-30% recarga)</TM_Mastery_k_forag_swift>
+  <TM_Mastery_k_forag_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_forag_anima>
+  <TM_Mastery_k_sdrop_heavy>Impacto Pesado (+25% daño)</TM_Mastery_k_sdrop_heavy>
+  <TM_Mastery_k_sdrop_wide>Alcance Amplio (+25% radio, -25% recarga)</TM_Mastery_k_sdrop_wide>
+  <TM_Mastery_k_sdrop_anima>Gracia Ánima (libera Éter Ánima)</TM_Mastery_k_sdrop_anima>
+  <TM_Mastery_k_caltr2_heavy>Impacto Pesado (+35% daño)</TM_Mastery_k_caltr2_heavy>
+  <TM_Mastery_k_caltr2_wide>Alcance Amplio (+25% radio, -22% recarga)</TM_Mastery_k_caltr2_wide>
+  <TM_Mastery_k_caltr2_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_caltr2_void>
+  <TM_Mastery_k_kshstep_frugal>Forma Medida (+8 energía)</TM_Mastery_k_kshstep_frugal>
+  <TM_Mastery_k_kshstep_swift>Ritmo Ágil (-22% energía, -28% recarga)</TM_Mastery_k_kshstep_swift>
+  <TM_Mastery_k_kshstep_void>Bruma del Vacío (libera Éter del Vacío)</TM_Mastery_k_kshstep_void>
+</LanguageData>

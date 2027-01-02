@@ -99,10 +99,13 @@ namespace TorannMagic
         {
             if(this.Pawn != null && this.Pawn.Map != null)
             { 
-                TM_Action.DamageEntities(this.Pawn, null, Mathf.RoundToInt(2f * (this.arcaneDmg + (.15f * this.rendPwr))), TMDamageDefOf.DamageDefOf.TM_BloodyCut, this.linkedPawn);
+                string rendMastery = ClassProgression.SpellMastery.ActiveIdForDefName(this.linkedPawn, "TM_Rend");
+                float dmgMult = rendMastery == "rend_hemorrhage" ? 1.35f : rendMastery == "rend_miasma" ? 1.15f : 1f;
+                int extraSplats = rendMastery == "rend_spray" ? 2 : 0;
+                TM_Action.DamageEntities(this.Pawn, null, Mathf.RoundToInt(2f * (this.arcaneDmg + (.15f * this.rendPwr)) * dmgMult), TMDamageDefOf.DamageDefOf.TM_BloodyCut, this.linkedPawn);
 
                 TM_MoteMaker.ThrowGenericMote(TorannMagicDefOf.Mote_CrossStrike, this.Pawn.DrawPos, this.Pawn.Map, Rand.Range(.3f, 0.45f), .45f, .05f, .20f, 0, 0, 0, Rand.Range(0, 360));
-                for (int j = 0; j < (1 + rendVer); j++)
+                for (int j = 0; j < (1 + rendVer + extraSplats); j++)
                 {
                     IntVec3 rndPos = this.Pawn.Position;
                     rndPos.x += Mathf.RoundToInt(Rand.Range(-2f, 2f));

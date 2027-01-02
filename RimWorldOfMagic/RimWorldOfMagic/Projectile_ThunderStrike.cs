@@ -107,7 +107,11 @@ namespace TorannMagic
                     IntVec3 rndCell = cellRect.RandomCell;
                     if (rndCell != default(IntVec3) && rndCell.IsValid && rndCell.InBoundsWithNullCheck(base.Map) && rndCell.Walkable(base.Map) && rndCell.DistanceToEdge(base.Map) > 3)
                     {
-                        Map.weatherManager.eventHandler.AddEvent(new TM_WeatherEvent_MeshFlash(base.Map, rndCell, TM_MatPool.chiLightning, TMDamageDefOf.DamageDefOf.TM_ChiBurn, this.launcher, Mathf.RoundToInt(Rand.Range(8, 14) * (1 +(.12f * pwrVal)) * this.arcaneDmg), Rand.Range(1.5f, 2f)));
+                        float tsDmg = Rand.Range(8, 14) * (1 +(.12f * pwrVal)) * this.arcaneDmg;
+                        string tsM = ClassProgression.SpellMastery.ActiveIdForDefName(this.launcher as Pawn, "TM_ThunderStrike");
+                        if (tsM == "thunderstk_arc") tsDmg *= 1.30f;
+                        else if (tsM == "thunderstk_wild") tsDmg *= 1.15f;
+                        Map.weatherManager.eventHandler.AddEvent(new TM_WeatherEvent_MeshFlash(base.Map, rndCell, TM_MatPool.chiLightning, TMDamageDefOf.DamageDefOf.TM_ChiBurn, this.launcher, Mathf.RoundToInt(tsDmg), Rand.Range(1.5f, 2f)));
                     }
                 }
             }

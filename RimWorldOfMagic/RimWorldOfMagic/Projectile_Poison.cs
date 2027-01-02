@@ -61,11 +61,14 @@ namespace TorannMagic
                 hitPawn = hitThing as Pawn;
                 if (hitPawn?.needs?.food != null && !hitPawn.Dead)
                 {
-                    duration += (verVal * 180);                    
+                    string pMastery = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_Poison");
+                    duration += (verVal * 180);
+                    if (pMastery == "poison_lingering") duration = Mathf.RoundToInt(duration * 1.40f);
                     Initialize(hitPawn);
                     oldPosition = hitPawn.Position;
                     damageEntities(hitPawn, null, 4 , TMDamageDefOf.DamageDefOf.TM_Poison);
-                    HealthUtility.AdjustSeverity(hitPawn, TorannMagicDefOf.TM_Poisoned_HD, Rand.Range(1f + verVal, 4f + (2f * verVal)));                    
+                    float bonusSev = pMastery == "poison_venom" ? 2f : 0f;
+                    HealthUtility.AdjustSeverity(hitPawn, TorannMagicDefOf.TM_Poisoned_HD, Rand.Range(1f + verVal, 4f + (2f * verVal)) + bonusSev);                    
                     initialized = true;
                     TM_MoteMaker.ThrowPoisonMote(hitPawn.Position.ToVector3(), map, 2.2f);
                     if (hitPawn.IsColonist && !caster.IsColonist)
@@ -90,7 +93,9 @@ namespace TorannMagic
                     {
                         if (hitPawn.health.hediffSet.HasHediff(TorannMagicDefOf.TM_Poisoned_HD, false))
                         {
-                            int dmg = (int)(((hitPawn.Position - oldPosition).LengthHorizontal) * (1 + (.25f * pwrVal)));
+                            string pm = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_Poison");
+                            float pmMult = pm == "poison_venom" ? 1.35f : pm == "poison_miasma" ? 1.15f : 1f;
+                            int dmg = (int)(((hitPawn.Position - oldPosition).LengthHorizontal) * (1 + (.25f * pwrVal)) * pmMult);
                             int rndPart = (int)Rand.RangeInclusive(0, 4);
                             damageEntities(hitPawn, vulnerableParts[rndPart], dmg, TMDamageDefOf.DamageDefOf.TM_Poison);
                             TM_MoteMaker.ThrowPoisonMote(hitPawn.Position.ToVector3(), map, 1f);

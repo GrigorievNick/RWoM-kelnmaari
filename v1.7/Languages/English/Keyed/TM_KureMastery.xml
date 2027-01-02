@@ -1,0 +1,2007 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Mastery_k_mpossess_deep>Deep Focus (refunds 15% mana)</TM_Mastery_k_mpossess_deep>
+  <TM_Mastery_k_mpossess_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_mpossess_swift>
+  <TM_Mastery_k_mpossess_void>Void Haze (releases Void Haze)</TM_Mastery_k_mpossess_void>
+  <TM_Mastery_k_imbuee_gen>Generous Flow (refunds 25% mana)</TM_Mastery_k_imbuee_gen>
+  <TM_Mastery_k_imbuee_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_imbuee_swift>
+  <TM_Mastery_k_imbuee_ley>Leyline Resonance (+25% mana refund at ≥60% Aether, releases Anima Grace)</TM_Mastery_k_imbuee_ley>
+  <TM_Mastery_k_bark_firm>Fortified Hold (refunds 18% mana)</TM_Mastery_k_bark_firm>
+  <TM_Mastery_k_bark_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_bark_swift>
+  <TM_Mastery_k_bark_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_bark_anima>
+  <TM_Mastery_k_mnat_wide>Wide Reach (+25% radius)</TM_Mastery_k_mnat_wide>
+  <TM_Mastery_k_mnat_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_mnat_swift>
+  <TM_Mastery_k_mnat_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_mnat_anima>
+  <TM_Mastery_k_infur_deep>Deep Focus (refunds 18% mana)</TM_Mastery_k_infur_deep>
+  <TM_Mastery_k_infur_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_infur_swift>
+  <TM_Mastery_k_infur_void>Void Haze (releases Void Haze)</TM_Mastery_k_infur_void>
+  <TM_Mastery_k_bramble_wide>Wide Reach (+25% dmg, +20% radius)</TM_Mastery_k_bramble_wide>
+  <TM_Mastery_k_bramble_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_bramble_swift>
+  <TM_Mastery_k_bramble_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_bramble_anima>
+  <TM_Mastery_k_awall_firm>Fortified Hold (refunds 20% mana)</TM_Mastery_k_awall_firm>
+  <TM_Mastery_k_awall_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_awall_swift>
+  <TM_Mastery_k_awall_ley>Leyline Resonance (+25% mana refund at ≥60% Aether, releases Anima Grace)</TM_Mastery_k_awall_ley>
+  <TM_Mastery_k_clrmind_lucid>Lucid Mind (refunds 30% mana)</TM_Mastery_k_clrmind_lucid>
+  <TM_Mastery_k_clrmind_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_clrmind_swift>
+  <TM_Mastery_k_clrmind_ley>Leyline Resonance (+30% mana refund at ≥55% Aether, releases Anima Grace)</TM_Mastery_k_clrmind_ley>
+  <TM_Mastery_k_twind_surge>Vital Surge (refunds 20% mana)</TM_Mastery_k_twind_surge>
+  <TM_Mastery_k_twind_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_twind_swift>
+  <TM_Mastery_k_twind_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_twind_gale>
+  <TM_Mastery_k_gfinale_grand>Grand Mastery (refunds 22% mana)</TM_Mastery_k_gfinale_grand>
+  <TM_Mastery_k_gfinale_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_gfinale_swift>
+  <TM_Mastery_k_gfinale_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_gfinale_anima>
+  <TM_Mastery_k_diffract_veil>Mist Veil (refunds 20% mana)</TM_Mastery_k_diffract_veil>
+  <TM_Mastery_k_diffract_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_diffract_swift>
+  <TM_Mastery_k_diffract_void>Void Haze (releases Void Haze)</TM_Mastery_k_diffract_void>
+  <TM_Mastery_k_shadsong_hush>Hushed Seal (refunds 20% mana)</TM_Mastery_k_shadsong_hush>
+  <TM_Mastery_k_shadsong_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_shadsong_swift>
+  <TM_Mastery_k_shadsong_void>Void Haze (releases Void Haze)</TM_Mastery_k_shadsong_void>
+  <TM_Mastery_k_sclone_echo>Echoing Pulse (refunds 18% mana)</TM_Mastery_k_sclone_echo>
+  <TM_Mastery_k_sclone_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_sclone_swift>
+  <TM_Mastery_k_sclone_void>Void Haze (releases Void Haze)</TM_Mastery_k_sclone_void>
+  <TM_Mastery_k_sshur_keen>Keen Edge (+30% dmg)</TM_Mastery_k_sshur_keen>
+  <TM_Mastery_k_sshur_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_sshur_swift>
+  <TM_Mastery_k_sshur_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_sshur_void>
+  <TM_Mastery_k_hyoton_frost>Frostbound (+25% dmg)</TM_Mastery_k_hyoton_frost>
+  <TM_Mastery_k_hyoton_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_hyoton_swift>
+  <TM_Mastery_k_hyoton_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_hyoton_anima>
+  <TM_Mastery_k_katon_scorch>Scorched Force (+30% dmg)</TM_Mastery_k_katon_scorch>
+  <TM_Mastery_k_katon_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_katon_wide>
+  <TM_Mastery_k_katon_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_katon_wild>
+  <TM_Mastery_k_ketsueki_blast>Concussive Blast (+30% dmg)</TM_Mastery_k_ketsueki_blast>
+  <TM_Mastery_k_ketsueki_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_ketsueki_swift>
+  <TM_Mastery_k_ketsueki_miasma>Miasma Cloud (releases Necrotic Aether)</TM_Mastery_k_ketsueki_miasma>
+  <TM_Mastery_k_dispel_clean>Clean Channel (refunds 25% mana)</TM_Mastery_k_dispel_clean>
+  <TM_Mastery_k_dispel_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_dispel_swift>
+  <TM_Mastery_k_dispel_ley>Leyline Resonance (draws Aether, releases Anima Grace)</TM_Mastery_k_dispel_ley>
+  <TM_Mastery_k_fheal_potent>Potent Form (refunds 18% mana)</TM_Mastery_k_fheal_potent>
+  <TM_Mastery_k_fheal_swift>Swift Rhythm (-22% mana, -30% CD)</TM_Mastery_k_fheal_swift>
+  <TM_Mastery_k_fheal_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_fheal_anima>
+  <TM_Mastery_k_protect_ward>Steadfast Ward (refunds 20% mana)</TM_Mastery_k_protect_ward>
+  <TM_Mastery_k_protect_swift>Swift Rhythm (-22% mana, -30% CD)</TM_Mastery_k_protect_swift>
+  <TM_Mastery_k_protect_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_protect_anima>
+  <TM_Mastery_k_sap_pierce>Armor Pierce (+28% dmg)</TM_Mastery_k_sap_pierce>
+  <TM_Mastery_k_sap_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_sap_swift>
+  <TM_Mastery_k_sap_void>Void Haze (+10% dmg, releases Void Haze)</TM_Mastery_k_sap_void>
+  <TM_Mastery_k_lumen_beam>Focused Beam (+25% dmg, +20% radius)</TM_Mastery_k_lumen_beam>
+  <TM_Mastery_k_lumen_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_lumen_swift>
+  <TM_Mastery_k_lumen_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_lumen_anima>
+  <TM_Mastery_k_mshock_deep>Deep Focus (refunds 20% mana)</TM_Mastery_k_mshock_deep>
+  <TM_Mastery_k_mshock_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_mshock_swift>
+  <TM_Mastery_k_mshock_void>Void Haze (releases Void Haze)</TM_Mastery_k_mshock_void>
+  <TM_Mastery_k_gdispel_pure>Pure Vessel (refunds 25% mana)</TM_Mastery_k_gdispel_pure>
+  <TM_Mastery_k_gdispel_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_gdispel_swift>
+  <TM_Mastery_k_gdispel_ley>Leyline Resonance (draws Aether, releases Anima Grace)</TM_Mastery_k_gdispel_ley>
+  <TM_Mastery_k_nzone_deep>Deep Focus (refunds 20% mana)</TM_Mastery_k_nzone_deep>
+  <TM_Mastery_k_nzone_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_nzone_swift>
+  <TM_Mastery_k_nzone_void>Void Haze (releases Void Haze)</TM_Mastery_k_nzone_void>
+  <TM_Mastery_k_dflight_light>Light Step (refunds 20% mana)</TM_Mastery_k_dflight_light>
+  <TM_Mastery_k_dflight_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_dflight_swift>
+  <TM_Mastery_k_dflight_void>Void Haze (releases Void Haze)</TM_Mastery_k_dflight_void>
+  <TM_Mastery_k_aflight_light>Light Step (refunds 20% mana)</TM_Mastery_k_aflight_light>
+  <TM_Mastery_k_aflight_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_aflight_swift>
+  <TM_Mastery_k_aflight_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_aflight_gale>
+  <TM_Mastery_k_stifle_choke>Choking Grip (refunds 18% mana)</TM_Mastery_k_stifle_choke>
+  <TM_Mastery_k_stifle_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_stifle_swift>
+  <TM_Mastery_k_stifle_void>Void Haze (releases Void Haze)</TM_Mastery_k_stifle_void>
+  <TM_Mastery_k_updraft_pull>Focused Pull (refunds 20% mana)</TM_Mastery_k_updraft_pull>
+  <TM_Mastery_k_updraft_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_updraft_swift>
+  <TM_Mastery_k_updraft_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_updraft_gale>
+  <TM_Mastery_k_wstep_surge>Vital Surge (refunds 20% mana)</TM_Mastery_k_wstep_surge>
+  <TM_Mastery_k_wstep_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_wstep_swift>
+  <TM_Mastery_k_wstep_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_wstep_gale>
+  <TM_Mastery_k_gust_blast>Concussive Blast (+25% dmg)</TM_Mastery_k_gust_blast>
+  <TM_Mastery_k_gust_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_gust_swift>
+  <TM_Mastery_k_gust_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_gust_gale>
+  <TM_Mastery_k_feyw_calm>Calm Cadence (refunds 22% mana)</TM_Mastery_k_feyw_calm>
+  <TM_Mastery_k_feyw_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_feyw_swift>
+  <TM_Mastery_k_feyw_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_feyw_gale>
+  <TM_Mastery_k_feywl_calm>Calm Cadence (refunds 22% mana)</TM_Mastery_k_feywl_calm>
+  <TM_Mastery_k_feywl_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_feywl_swift>
+  <TM_Mastery_k_feywl_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_feywl_gale>
+  <TM_Mastery_k_gale_tempest>Tempest Flow (+25% dmg)</TM_Mastery_k_gale_tempest>
+  <TM_Mastery_k_gale_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_gale_swift>
+  <TM_Mastery_k_gale_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_gale_wild>
+  <TM_Mastery_k_pbile_vile>Vile Potency (refunds 18% mana)</TM_Mastery_k_pbile_vile>
+  <TM_Mastery_k_pbile_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_pbile_swift>
+  <TM_Mastery_k_pbile_miasma>Miasma Cloud (releases Necrotic Aether)</TM_Mastery_k_pbile_miasma>
+  <TM_Mastery_k_sfetter_bind>Tight Bind (refunds 18% mana)</TM_Mastery_k_sfetter_bind>
+  <TM_Mastery_k_sfetter_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_sfetter_swift>
+  <TM_Mastery_k_sfetter_void>Void Haze (releases Void Haze)</TM_Mastery_k_sfetter_void>
+  <TM_Mastery_k_paranoia_dread>Dread Potency (refunds 18% mana)</TM_Mastery_k_paranoia_dread>
+  <TM_Mastery_k_paranoia_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_paranoia_swift>
+  <TM_Mastery_k_paranoia_void>Void Haze (releases Void Haze)</TM_Mastery_k_paranoia_void>
+  <TM_Mastery_k_bcurse_bleed>Deep Wound (refunds 18% mana)</TM_Mastery_k_bcurse_bleed>
+  <TM_Mastery_k_bcurse_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_bcurse_swift>
+  <TM_Mastery_k_bcurse_miasma>Miasma Cloud (releases Necrotic Aether)</TM_Mastery_k_bcurse_miasma>
+  <TM_Mastery_k_rsoul_doom>Doomed Omen (refunds 20% mana)</TM_Mastery_k_rsoul_doom>
+  <TM_Mastery_k_rsoul_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_rsoul_swift>
+  <TM_Mastery_k_rsoul_miasma>Miasma Cloud (releases Necrotic Aether)</TM_Mastery_k_rsoul_miasma>
+  <TM_Mastery_k_wail_shriek>Piercing Shriek (refunds 22% mana)</TM_Mastery_k_wail_shriek>
+  <TM_Mastery_k_wail_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_wail_swift>
+  <TM_Mastery_k_wail_miasma>Miasma Cloud (releases Necrotic Aether)</TM_Mastery_k_wail_miasma>
+  <TM_Mastery_k_zdev_fury>Fierce Surge (+30% dmg)</TM_Mastery_k_zdev_fury>
+  <TM_Mastery_k_zdev_calm>Calm Cadence (+5 mana)</TM_Mastery_k_zdev_calm>
+  <TM_Mastery_k_zdev_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_zdev_anima>
+  <TM_Mastery_k_bfaith_firm>Fortified Hold (+5 mana)</TM_Mastery_k_bfaith_firm>
+  <TM_Mastery_k_bfaith_swift>Swift Rhythm (-30% CD)</TM_Mastery_k_bfaith_swift>
+  <TM_Mastery_k_bfaith_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_bfaith_anima>
+  <TM_Mastery_k_tbolt_arc>Surging Arc (+30% dmg)</TM_Mastery_k_tbolt_arc>
+  <TM_Mastery_k_tbolt_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_tbolt_swift>
+  <TM_Mastery_k_tbolt_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_tbolt_wild>
+  <TM_Mastery_k_mmine_prime>Primed Charge (+25% dmg)</TM_Mastery_k_mmine_prime>
+  <TM_Mastery_k_mmine_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_mmine_swift>
+  <TM_Mastery_k_mmine_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_mmine_wild>
+  <TM_Mastery_k_oshield_fort>Bastion Hold (+6 mana)</TM_Mastery_k_oshield_fort>
+  <TM_Mastery_k_oshield_wide>Wide Reach (+25% radius)</TM_Mastery_k_oshield_wide>
+  <TM_Mastery_k_oshield_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_oshield_anima>
+  <TM_Mastery_k_chantam_calm>Calm Cadence (+6 mana)</TM_Mastery_k_chantam_calm>
+  <TM_Mastery_k_chantam_ley>Leyline Resonance (-22% CD, +4 mana, draws Aether)</TM_Mastery_k_chantam_ley>
+  <TM_Mastery_k_chantam_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_chantam_anima>
+  <TM_Mastery_k_vtrav_light>Light Step (refunds 25% mana)</TM_Mastery_k_vtrav_light>
+  <TM_Mastery_k_vtrav_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_vtrav_swift>
+  <TM_Mastery_k_vtrav_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_vtrav_anima>
+  <TM_Mastery_k_vtravb_light>Light Step (refunds 25% mana)</TM_Mastery_k_vtravb_light>
+  <TM_Mastery_k_vtravb_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_vtravb_swift>
+  <TM_Mastery_k_vtravb_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_vtravb_anima>
+  <TM_Mastery_k_eorig_frugal>Measured Form (refunds 20% mana)</TM_Mastery_k_eorig_frugal>
+  <TM_Mastery_k_eorig_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_eorig_swift>
+  <TM_Mastery_k_eorig_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_eorig_wild>
+  <TM_Mastery_k_hberry_bloom>Vibrant Bloom (refunds 20% mana)</TM_Mastery_k_hberry_bloom>
+  <TM_Mastery_k_hberry_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_hberry_swift>
+  <TM_Mastery_k_hberry_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_hberry_anima>
+  <TM_Mastery_k_htrap_lure>Drawn Hold (+25% radius)</TM_Mastery_k_htrap_lure>
+  <TM_Mastery_k_htrap_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_htrap_swift>
+  <TM_Mastery_k_htrap_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_htrap_anima>
+  <TM_Mastery_k_suncall_wide>Wide Reach (+20% radius)</TM_Mastery_k_suncall_wide>
+  <TM_Mastery_k_suncall_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_suncall_swift>
+  <TM_Mastery_k_suncall_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_suncall_anima>
+  <TM_Mastery_k_bsoak_rich>Rich Return (refunds 22% mana)</TM_Mastery_k_bsoak_rich>
+  <TM_Mastery_k_bsoak_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_bsoak_swift>
+  <TM_Mastery_k_bsoak_miasma>Miasma Cloud (releases Necrotic Aether)</TM_Mastery_k_bsoak_miasma>
+  <TM_Mastery_k_combust_blast>Concussive Blast (+30% dmg)</TM_Mastery_k_combust_blast>
+  <TM_Mastery_k_combust_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_combust_wide>
+  <TM_Mastery_k_combust_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_combust_wild>
+  <TM_Mastery_k_tprac_frugal>Measured Form (refunds 20% mana)</TM_Mastery_k_tprac_frugal>
+  <TM_Mastery_k_tprac_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_tprac_swift>
+  <TM_Mastery_k_tprac_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_tprac_wild>
+  <TM_Mastery_k_sgaze_dread>Dread Potency (refunds 20% mana)</TM_Mastery_k_sgaze_dread>
+  <TM_Mastery_k_sgaze_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_sgaze_swift>
+  <TM_Mastery_k_sgaze_void>Void Haze (releases Void Haze)</TM_Mastery_k_sgaze_void>
+  <TM_Mastery_k_echan_prime>Primed Charge (+25% dmg)</TM_Mastery_k_echan_prime>
+  <TM_Mastery_k_echan_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_echan_swift>
+  <TM_Mastery_k_echan_ley>Leyline Resonance (draws Aether, releases Wild Surge)</TM_Mastery_k_echan_ley>
+  <TM_Mastery_k_ghands_deft>Deft Hand (refunds 22% mana)</TM_Mastery_k_ghands_deft>
+  <TM_Mastery_k_ghands_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_ghands_swift>
+  <TM_Mastery_k_ghands_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_ghands_anima>
+  <TM_Mastery_k_csup_frugal>Measured Form (refunds 20% mana)</TM_Mastery_k_csup_frugal>
+  <TM_Mastery_k_csup_swift>Swift Rhythm (-20% mana, -30% CD)</TM_Mastery_k_csup_swift>
+  <TM_Mastery_k_csup_ley>Leyline Resonance (+25% mana refund at ≥60% Aether, releases Anima Grace)</TM_Mastery_k_csup_ley>
+  <TM_Mastery_k_cwall_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_cwall_frugal>
+  <TM_Mastery_k_cwall_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_cwall_swift>
+  <TM_Mastery_k_cwall_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_cwall_ley>
+  <TM_Mastery_k_cdoor_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_cdoor_frugal>
+  <TM_Mastery_k_cdoor_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_cdoor_swift>
+  <TM_Mastery_k_cdoor_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_cdoor_ley>
+  <TM_Mastery_k_clight_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_clight_frugal>
+  <TM_Mastery_k_clight_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_clight_swift>
+  <TM_Mastery_k_clight_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_clight_anima>
+  <TM_Mastery_k_demo_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_demo_heavy>
+  <TM_Mastery_k_demo_wide>Wide Reach (+30% radius, -25% CD)</TM_Mastery_k_demo_wide>
+  <TM_Mastery_k_demo_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_demo_wild>
+  <TM_Mastery_k_cmine_prime>Primed Charge (+25% dmg)</TM_Mastery_k_cmine_prime>
+  <TM_Mastery_k_cmine_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_cmine_swift>
+  <TM_Mastery_k_cmine_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_cmine_wild>
+  <TM_Mastery_k_cturret_prime>Primed Charge (refunds 18% mana)</TM_Mastery_k_cturret_prime>
+  <TM_Mastery_k_cturret_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_cturret_swift>
+  <TM_Mastery_k_cturret_ley>Leyline Resonance (releases Wild Surge)</TM_Mastery_k_cturret_ley>
+  <TM_Mastery_k_rvines_sharp>Razor Edge (+30% dmg)</TM_Mastery_k_rvines_sharp>
+  <TM_Mastery_k_rvines_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_rvines_wide>
+  <TM_Mastery_k_rvines_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_rvines_wild>
+  <TM_Mastery_k_enflame_scorch>Scorched Force (+30% dmg)</TM_Mastery_k_enflame_scorch>
+  <TM_Mastery_k_enflame_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_enflame_wide>
+  <TM_Mastery_k_enflame_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_enflame_wild>
+  <TM_Mastery_k_wdrop_heavy>Heavy Impact (+25% dmg, +15% radius)</TM_Mastery_k_wdrop_heavy>
+  <TM_Mastery_k_wdrop_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_wdrop_swift>
+  <TM_Mastery_k_wdrop_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_wdrop_ley>
+  <TM_Mastery_k_destab_deep>Deep Focus (refunds 18% mana)</TM_Mastery_k_destab_deep>
+  <TM_Mastery_k_destab_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_destab_swift>
+  <TM_Mastery_k_destab_void>Void Haze (releases Void Haze)</TM_Mastery_k_destab_void>
+  <TM_Mastery_k_fort_wide>Wide Reach (+20% radius)</TM_Mastery_k_fort_wide>
+  <TM_Mastery_k_fort_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_fort_swift>
+  <TM_Mastery_k_fort_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_fort_anima>
+  <TM_Mastery_k_aminef_wide>Wide Reach (+25% radius)</TM_Mastery_k_aminef_wide>
+  <TM_Mastery_k_aminef_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_aminef_swift>
+  <TM_Mastery_k_aminef_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_aminef_wild>
+  <TM_Mastery_k_erift_frugal>Measured Form (refunds 22% mana)</TM_Mastery_k_erift_frugal>
+  <TM_Mastery_k_erift_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_erift_swift>
+  <TM_Mastery_k_erift_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_erift_wild>
+  <TM_Mastery_k_ecchan_frugal>Measured Form (refunds 20% mana)</TM_Mastery_k_ecchan_frugal>
+  <TM_Mastery_k_ecchan_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_ecchan_swift>
+  <TM_Mastery_k_ecchan_ley>Leyline Resonance (+22% mana refund at ≥60% Aether, releases Wild Surge)</TM_Mastery_k_ecchan_ley>
+  <TM_Mastery_k_aschan_frugal>Measured Form (refunds 20% mana)</TM_Mastery_k_aschan_frugal>
+  <TM_Mastery_k_aschan_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_aschan_swift>
+  <TM_Mastery_k_aschan_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_aschan_wild>
+  <TM_Mastery_k_lshow_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_lshow_frugal>
+  <TM_Mastery_k_lshow_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_lshow_swift>
+  <TM_Mastery_k_lshow_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_lshow_wild>
+  <TM_Mastery_k_ptrick_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_ptrick_frugal>
+  <TM_Mastery_k_ptrick_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_ptrick_swift>
+  <TM_Mastery_k_ptrick_void>Void Haze (releases Void Haze)</TM_Mastery_k_ptrick_void>
+  <TM_Mastery_k_owchant_frugal>Measured Form (refunds 22% mana)</TM_Mastery_k_owchant_frugal>
+  <TM_Mastery_k_owchant_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_owchant_swift>
+  <TM_Mastery_k_owchant_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_owchant_anima>
+  <TM_Mastery_k_llfb_spark>Hot Spark (+40% dmg)</TM_Mastery_k_llfb_spark>
+  <TM_Mastery_k_llfb_swift>Swift Rhythm (-30% mana, -30% CD)</TM_Mastery_k_llfb_swift>
+  <TM_Mastery_k_llfb_wild>Wild Surge (+15% dmg, releases Wild Surge)</TM_Mastery_k_llfb_wild>
+  <TM_Mastery_k_whiteout_chill>Biting Chill (+4 mana)</TM_Mastery_k_whiteout_chill>
+  <TM_Mastery_k_whiteout_swift>Swift Rhythm (-30% CD)</TM_Mastery_k_whiteout_swift>
+  <TM_Mastery_k_whiteout_void>Void Haze (releases Void Haze)</TM_Mastery_k_whiteout_void>
+  <TM_Mastery_k_sshock_zap>Arc Jolt (+50% dmg)</TM_Mastery_k_sshock_zap>
+  <TM_Mastery_k_sshock_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_sshock_swift>
+  <TM_Mastery_k_sshock_wild>Wild Surge (+20% dmg, releases Wild Surge)</TM_Mastery_k_sshock_wild>
+  <TM_Mastery_k_ddream_lucid>Lucid Mind (+5 mana)</TM_Mastery_k_ddream_lucid>
+  <TM_Mastery_k_ddream_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_ddream_swift>
+  <TM_Mastery_k_ddream_ley>Leyline Resonance (+3 mana, releases Anima Grace)</TM_Mastery_k_ddream_ley>
+  <TM_Mastery_k_mdrain_deep>Deep Focus (refunds 30% mana)</TM_Mastery_k_mdrain_deep>
+  <TM_Mastery_k_mdrain_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_mdrain_swift>
+  <TM_Mastery_k_mdrain_void>Void Haze (releases Void Haze)</TM_Mastery_k_mdrain_void>
+  <TM_Mastery_k_atouch_siphon>Vital Siphon (+6 mana)</TM_Mastery_k_atouch_siphon>
+  <TM_Mastery_k_atouch_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_atouch_swift>
+  <TM_Mastery_k_atouch_void>Void Haze (releases Void Haze)</TM_Mastery_k_atouch_void>
+  <TM_Mastery_k_gritual_harvest>Soul Harvest (+8 mana)</TM_Mastery_k_gritual_harvest>
+  <TM_Mastery_k_gritual_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_gritual_swift>
+  <TM_Mastery_k_gritual_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_gritual_necro>
+  <TM_Mastery_k_ovmana_blast>Concussive Blast (+25% dmg)</TM_Mastery_k_ovmana_blast>
+  <TM_Mastery_k_ovmana_wide>Wide Reach (+22% radius, -20% CD)</TM_Mastery_k_ovmana_wide>
+  <TM_Mastery_k_ovmana_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_ovmana_wild>
+  <TM_Mastery_k_cotro_deep>Deep Focus (refunds 22% mana)</TM_Mastery_k_cotro_deep>
+  <TM_Mastery_k_cotro_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_cotro_swift>
+  <TM_Mastery_k_cotro_void>Void Haze (releases Void Haze)</TM_Mastery_k_cotro_void>
+  <TM_Mastery_k_cleanse_pure>Pure Vessel (refunds 25% mana)</TM_Mastery_k_cleanse_pure>
+  <TM_Mastery_k_cleanse_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_cleanse_swift>
+  <TM_Mastery_k_cleanse_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_cleanse_anima>
+  <TM_Mastery_k_ashstep_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_ashstep_frugal>
+  <TM_Mastery_k_ashstep_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_ashstep_swift>
+  <TM_Mastery_k_ashstep_void>Void Haze (releases Void Haze)</TM_Mastery_k_ashstep_void>
+  <TM_Mastery_k_mblast_rend>Rending Force (+28% dmg)</TM_Mastery_k_mblast_rend>
+  <TM_Mastery_k_mblast_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_mblast_swift>
+  <TM_Mastery_k_mblast_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_mblast_void>
+  <TM_Mastery_k_ebarr_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_ebarr_heavy>
+  <TM_Mastery_k_ebarr_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_ebarr_wide>
+  <TM_Mastery_k_ebarr_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_ebarr_void>
+  <TM_Mastery_k_ocharge_frugal>Measured Form (refunds 22% mana)</TM_Mastery_k_ocharge_frugal>
+  <TM_Mastery_k_ocharge_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_ocharge_swift>
+  <TM_Mastery_k_ocharge_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_ocharge_wild>
+  <TM_Mastery_k_farmor_firm>Fortified Hold (refunds 20% mana)</TM_Mastery_k_farmor_firm>
+  <TM_Mastery_k_farmor_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_farmor_swift>
+  <TM_Mastery_k_farmor_void>Void Haze (releases Void Haze)</TM_Mastery_k_farmor_void>
+  <TM_Mastery_k_incin_sear>Searing Heat (+28% dmg)</TM_Mastery_k_incin_sear>
+  <TM_Mastery_k_incin_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_incin_swift>
+  <TM_Mastery_k_incin_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_incin_wild>
+  <TM_Mastery_k_mtrain_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_mtrain_frugal>
+  <TM_Mastery_k_mtrain_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_mtrain_swift>
+  <TM_Mastery_k_mtrain_ley>Leyline Resonance (+25% mana refund at ≥60% Aether, releases Anima Grace)</TM_Mastery_k_mtrain_ley>
+  <TM_Mastery_k_cflash_frugal>Measured Form (refunds 22% mana)</TM_Mastery_k_cflash_frugal>
+  <TM_Mastery_k_cflash_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_cflash_swift>
+  <TM_Mastery_k_cflash_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_cflash_wild>
+  <TM_Mastery_k_effulg_surge>Vital Surge (+12 mana)</TM_Mastery_k_effulg_surge>
+  <TM_Mastery_k_effulg_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_effulg_swift>
+  <TM_Mastery_k_effulg_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_effulg_anima>
+  <TM_Mastery_k_aflames_sear>Searing Heat (+30% dmg)</TM_Mastery_k_aflames_sear>
+  <TM_Mastery_k_aflames_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_aflames_wide>
+  <TM_Mastery_k_aflames_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_aflames_wild>
+  <TM_Mastery_k_bstar_deep>Deep Focus (refunds 22% mana)</TM_Mastery_k_bstar_deep>
+  <TM_Mastery_k_bstar_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_bstar_swift>
+  <TM_Mastery_k_bstar_void>Void Haze (releases Void Haze)</TM_Mastery_k_bstar_void>
+  <TM_Mastery_k_hseal_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_hseal_heavy>
+  <TM_Mastery_k_hseal_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_hseal_swift>
+  <TM_Mastery_k_hseal_anima>Anima Grace (+10% dmg, releases Anima Grace)</TM_Mastery_k_hseal_anima>
+  <TM_Mastery_k_horo_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_horo_frugal>
+  <TM_Mastery_k_horo_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_horo_swift>
+  <TM_Mastery_k_horo_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_horo_anima>
+  <TM_Mastery_k_divin_frugal>Measured Form (refunds 22% mana)</TM_Mastery_k_divin_frugal>
+  <TM_Mastery_k_divin_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_divin_swift>
+  <TM_Mastery_k_divin_ley>Leyline Resonance (+25% mana refund at ≥60% Aether, releases Anima Grace)</TM_Mastery_k_divin_ley>
+  <TM_Mastery_k_cguid_pure>Pure Vessel (refunds 22% mana)</TM_Mastery_k_cguid_pure>
+  <TM_Mastery_k_cguid_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_cguid_swift>
+  <TM_Mastery_k_cguid_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_cguid_anima>
+  <TM_Mastery_k_pforce_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_pforce_frugal>
+  <TM_Mastery_k_pforce_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_pforce_swift>
+  <TM_Mastery_k_pforce_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_pforce_anima>
+  <TM_Mastery_k_gexp_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_gexp_frugal>
+  <TM_Mastery_k_gexp_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_gexp_swift>
+  <TM_Mastery_k_gexp_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_gexp_anima>
+  <TM_Mastery_k_disarm_deft>Deft Hand (refunds 25% mana)</TM_Mastery_k_disarm_deft>
+  <TM_Mastery_k_disarm_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_disarm_swift>
+  <TM_Mastery_k_disarm_void>Void Haze (releases Void Haze)</TM_Mastery_k_disarm_void>
+  <TM_Mastery_k_spact_deep>Deep Focus (refunds 25% mana)</TM_Mastery_k_spact_deep>
+  <TM_Mastery_k_spact_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_spact_swift>
+  <TM_Mastery_k_spact_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_spact_necro>
+  <TM_Mastery_k_flheal_pure>Pure Vessel (refunds 22% mana)</TM_Mastery_k_flheal_pure>
+  <TM_Mastery_k_flheal_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_flheal_swift>
+  <TM_Mastery_k_flheal_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_flheal_anima>
+  <TM_Mastery_k_flight_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_flight_frugal>
+  <TM_Mastery_k_flight_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_flight_swift>
+  <TM_Mastery_k_flight_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_flight_anima>
+  <TM_Mastery_k_radi_flare>Radiant Flare (+30% dmg)</TM_Mastery_k_radi_flare>
+  <TM_Mastery_k_radi_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_radi_swift>
+  <TM_Mastery_k_radi_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_radi_anima>
+  <TM_Mastery_k_refulg_beam>Focused Beam (+28% dmg)</TM_Mastery_k_refulg_beam>
+  <TM_Mastery_k_refulg_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_refulg_swift>
+  <TM_Mastery_k_refulg_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_refulg_wild>
+  <TM_Mastery_k_dbreak_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_dbreak_heavy>
+  <TM_Mastery_k_dbreak_wide>Wide Reach (+22% radius, -20% CD)</TM_Mastery_k_dbreak_wide>
+  <TM_Mastery_k_dbreak_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_dbreak_anima>
+  <TM_Mastery_k_renew_frugal>Measured Form (refunds 28% mana)</TM_Mastery_k_renew_frugal>
+  <TM_Mastery_k_renew_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_renew_swift>
+  <TM_Mastery_k_renew_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_renew_anima>
+  <TM_Mastery_k_bitem_frugal>Measured Form (refunds 28% mana)</TM_Mastery_k_bitem_frugal>
+  <TM_Mastery_k_bitem_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_bitem_swift>
+  <TM_Mastery_k_bitem_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_bitem_anima>
+  <TM_Mastery_k_fmiss_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_fmiss_heavy>
+  <TM_Mastery_k_fmiss_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_fmiss_swift>
+  <TM_Mastery_k_fmiss_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_fmiss_wild>
+  <TM_Mastery_k_3rburst_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_3rburst_heavy>
+  <TM_Mastery_k_3rburst_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_3rburst_swift>
+  <TM_Mastery_k_3rburst_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_3rburst_void>
+  <TM_Mastery_k_gshot_pierce>Armor Pierce (+28% dmg)</TM_Mastery_k_gshot_pierce>
+  <TM_Mastery_k_gshot_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_gshot_swift>
+  <TM_Mastery_k_gshot_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_gshot_void>
+  <TM_Mastery_k_tmark_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_tmark_heavy>
+  <TM_Mastery_k_tmark_wide>Wide Reach (+30% radius, -20% CD)</TM_Mastery_k_tmark_wide>
+  <TM_Mastery_k_tmark_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_tmark_wild>
+  <TM_Mastery_k_pshot_volt>High Voltage (+25% dmg)</TM_Mastery_k_pshot_volt>
+  <TM_Mastery_k_pshot_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_pshot_swift>
+  <TM_Mastery_k_pshot_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_pshot_wild>
+  <TM_Mastery_k_btime_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_btime_frugal>
+  <TM_Mastery_k_btime_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_btime_swift>
+  <TM_Mastery_k_btime_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_btime_ley>
+  <TM_Mastery_k_imbue_deep>Deep Focus (+10 mana)</TM_Mastery_k_imbue_deep>
+  <TM_Mastery_k_imbue_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_imbue_swift>
+  <TM_Mastery_k_imbue_ley>Leyline Resonance (+5 mana, releases Anima Grace)</TM_Mastery_k_imbue_ley>
+  <TM_Mastery_k_iopain_deep>Deep Focus (refunds 22% mana)</TM_Mastery_k_iopain_deep>
+  <TM_Mastery_k_iopain_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_iopain_swift>
+  <TM_Mastery_k_iopain_void>Void Haze (releases Void Haze)</TM_Mastery_k_iopain_void>
+  <TM_Mastery_k_aovld_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_aovld_frugal>
+  <TM_Mastery_k_aovld_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_aovld_swift>
+  <TM_Mastery_k_aovld_void>Void Haze (releases Void Haze)</TM_Mastery_k_aovld_void>
+  <TM_Mastery_k_sblade_keen>Keen Edge (+28% dmg)</TM_Mastery_k_sblade_keen>
+  <TM_Mastery_k_sblade_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_sblade_wide>
+  <TM_Mastery_k_sblade_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_sblade_void>
+  <TM_Mastery_k_bkout_deep>Deep Focus (refunds 22% mana)</TM_Mastery_k_bkout_deep>
+  <TM_Mastery_k_bkout_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_bkout_swift>
+  <TM_Mastery_k_bkout_void>Void Haze (releases Void Haze)</TM_Mastery_k_bkout_void>
+  <TM_Mastery_k_distort_frugal>Measured Form (refunds 22% mana)</TM_Mastery_k_distort_frugal>
+  <TM_Mastery_k_distort_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_distort_swift>
+  <TM_Mastery_k_distort_void>Void Haze (releases Void Haze)</TM_Mastery_k_distort_void>
+  <TM_Mastery_k_doton_wide>Wide Reach (+25% radius)</TM_Mastery_k_doton_wide>
+  <TM_Mastery_k_doton_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_doton_swift>
+  <TM_Mastery_k_doton_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_doton_anima>
+  <TM_Mastery_k_bbliz_chill>Biting Chill (+30% dmg)</TM_Mastery_k_bbliz_chill>
+  <TM_Mastery_k_bbliz_wide>Wide Reach (+28% radius, -20% mana)</TM_Mastery_k_bbliz_wide>
+  <TM_Mastery_k_bbliz_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_bbliz_void>
+  <TM_Mastery_k_bfire_sear>Searing Heat (+28% dmg)</TM_Mastery_k_bfire_sear>
+  <TM_Mastery_k_bfire_wide>Wide Reach (+25% radius, -20% mana)</TM_Mastery_k_bfire_wide>
+  <TM_Mastery_k_bfire_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_bfire_wild>
+  <TM_Mastery_k_bthun_bolt>Condensed Bolt (+28% dmg)</TM_Mastery_k_bthun_bolt>
+  <TM_Mastery_k_bthun_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_bthun_swift>
+  <TM_Mastery_k_bthun_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_bthun_wild>
+  <TM_Mastery_k_blizga_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_blizga_heavy>
+  <TM_Mastery_k_blizga_wide>Wide Reach (+22% radius, -20% CD)</TM_Mastery_k_blizga_wide>
+  <TM_Mastery_k_blizga_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_blizga_void>
+  <TM_Mastery_k_firga_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_firga_heavy>
+  <TM_Mastery_k_firga_wide>Wide Reach (+22% radius, -20% CD)</TM_Mastery_k_firga_wide>
+  <TM_Mastery_k_firga_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_firga_wild>
+  <TM_Mastery_k_thunga_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_thunga_heavy>
+  <TM_Mastery_k_thunga_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_thunga_swift>
+  <TM_Mastery_k_thunga_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_thunga_wild>
+  <TM_Mastery_k_flare_nova>Supernova (+25% dmg)</TM_Mastery_k_flare_nova>
+  <TM_Mastery_k_flare_wide>Wide Reach (+20% radius, -20% CD)</TM_Mastery_k_flare_wide>
+  <TM_Mastery_k_flare_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_flare_wild>
+  <TM_Mastery_k_usoul_chill>Biting Chill (+8 mana)</TM_Mastery_k_usoul_chill>
+  <TM_Mastery_k_usoul_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_usoul_swift>
+  <TM_Mastery_k_usoul_void>Void Haze (releases Void Haze)</TM_Mastery_k_usoul_void>
+  <TM_Mastery_k_amanip_frugal>Measured Form (+5 mana)</TM_Mastery_k_amanip_frugal>
+  <TM_Mastery_k_amanip_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_amanip_swift>
+  <TM_Mastery_k_amanip_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_amanip_ley>
+  <TM_Mastery_k_mward_firm>Fortified Hold (refunds 22% mana)</TM_Mastery_k_mward_firm>
+  <TM_Mastery_k_mward_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_mward_swift>
+  <TM_Mastery_k_mward_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_mward_ley>
+  <TM_Mastery_k_despair_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_despair_heavy>
+  <TM_Mastery_k_despair_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_despair_swift>
+  <TM_Mastery_k_despair_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_despair_wild>
+  <TM_Mastery_k_scast_frugal>Measured Form (refunds 30% mana)</TM_Mastery_k_scast_frugal>
+  <TM_Mastery_k_scast_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_scast_swift>
+  <TM_Mastery_k_scast_ley>Leyline Resonance (releases Wild Surge)</TM_Mastery_k_scast_ley>
+  <TM_Mastery_k_xeno_catac>Cataclysmic Force (+25% dmg)</TM_Mastery_k_xeno_catac>
+  <TM_Mastery_k_xeno_wide>Wide Reach (+20% radius, -20% CD)</TM_Mastery_k_xeno_wide>
+  <TM_Mastery_k_xeno_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_xeno_void>
+  <TM_Mastery_k_csixte_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_csixte_heavy>
+  <TM_Mastery_k_csixte_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_csixte_swift>
+  <TM_Mastery_k_csixte_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_csixte_wild>
+  <TM_Mastery_k_adloq_firm>Fortified Hold (refunds 22% mana)</TM_Mastery_k_adloq_firm>
+  <TM_Mastery_k_adloq_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_adloq_swift>
+  <TM_Mastery_k_adloq_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_adloq_anima>
+  <TM_Mastery_k_deptac_firm>Fortified Hold (refunds 22% mana)</TM_Mastery_k_deptac_firm>
+  <TM_Mastery_k_deptac_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_deptac_swift>
+  <TM_Mastery_k_deptac_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_deptac_anima>
+  <TM_Mastery_k_sshield_firm>Fortified Hold (refunds 22% mana)</TM_Mastery_k_sshield_firm>
+  <TM_Mastery_k_sshield_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_sshield_swift>
+  <TM_Mastery_k_sshield_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_sshield_anima>
+  <TM_Mastery_k_lumin_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_lumin_frugal>
+  <TM_Mastery_k_lumin_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_lumin_swift>
+  <TM_Mastery_k_lumin_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_lumin_anima>
+  <TM_Mastery_k_bio_deep>Deep Focus (refunds 25% mana)</TM_Mastery_k_bio_deep>
+  <TM_Mastery_k_bio_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_bio_swift>
+  <TM_Mastery_k_bio_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_bio_necro>
+  <TM_Mastery_k_broil_sear>Searing Heat (+30% dmg)</TM_Mastery_k_broil_sear>
+  <TM_Mastery_k_broil_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_broil_swift>
+  <TM_Mastery_k_broil_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_broil_wild>
+  <TM_Mastery_k_cstrat_frugal>Measured Form (refunds 28% mana)</TM_Mastery_k_cstrat_frugal>
+  <TM_Mastery_k_cstrat_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_cstrat_swift>
+  <TM_Mastery_k_cstrat_void>Void Haze (releases Void Haze)</TM_Mastery_k_cstrat_void>
+  <TM_Mastery_k_sseraph_frugal>Measured Form (+8 mana)</TM_Mastery_k_sseraph_frugal>
+  <TM_Mastery_k_sseraph_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_sseraph_swift>
+  <TM_Mastery_k_sseraph_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_sseraph_anima>
+  <TM_Mastery_k_feybl_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_feybl_frugal>
+  <TM_Mastery_k_feybl_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_feybl_swift>
+  <TM_Mastery_k_feybl_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_feybl_anima>
+  <TM_Mastery_k_glight_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_glight_frugal>
+  <TM_Mastery_k_glight_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_glight_swift>
+  <TM_Mastery_k_glight_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_glight_anima>
+  <TM_Mastery_k_soath_frugal>Measured Form (refunds 22% mana)</TM_Mastery_k_soath_frugal>
+  <TM_Mastery_k_soath_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_soath_swift>
+  <TM_Mastery_k_soath_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_soath_anima>
+  <TM_Mastery_k_gheart_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_gheart_heavy>
+  <TM_Mastery_k_gheart_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_gheart_wide>
+  <TM_Mastery_k_gheart_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_gheart_void>
+  <TM_Mastery_k_bulwark_firm>Fortified Hold (refunds 22% mana)</TM_Mastery_k_bulwark_firm>
+  <TM_Mastery_k_bulwark_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_bulwark_swift>
+  <TM_Mastery_k_bulwark_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_bulwark_anima>
+  <TM_Mastery_k_ovwhg_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_ovwhg_heavy>
+  <TM_Mastery_k_ovwhg_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_ovwhg_swift>
+  <TM_Mastery_k_ovwhg_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_ovwhg_anima>
+  <TM_Mastery_k_coscorn_deep>Deep Focus (refunds 22% mana)</TM_Mastery_k_coscorn_deep>
+  <TM_Mastery_k_coscorn_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_coscorn_swift>
+  <TM_Mastery_k_coscorn_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_coscorn_wild>
+  <TM_Mastery_k_pperf_frugal>Measured Form (refunds 22% mana)</TM_Mastery_k_pperf_frugal>
+  <TM_Mastery_k_pperf_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_pperf_swift>
+  <TM_Mastery_k_pperf_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_pperf_ley>
+  <TM_Mastery_k_sbite_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_sbite_heavy>
+  <TM_Mastery_k_sbite_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_sbite_swift>
+  <TM_Mastery_k_sbite_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_sbite_void>
+  <TM_Mastery_k_rodeath_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_rodeath_heavy>
+  <TM_Mastery_k_rodeath_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_rodeath_swift>
+  <TM_Mastery_k_rodeath_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_rodeath_void>
+  <TM_Mastery_k_seren_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_seren_frugal>
+  <TM_Mastery_k_seren_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_seren_swift>
+  <TM_Mastery_k_seren_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_seren_anima>
+  <TM_Mastery_k_wpaean_firm>Fortified Hold (refunds 22% mana)</TM_Mastery_k_wpaean_firm>
+  <TM_Mastery_k_wpaean_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_wpaean_swift>
+  <TM_Mastery_k_wpaean_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_wpaean_anima>
+  <TM_Mastery_k_improm_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_improm_frugal>
+  <TM_Mastery_k_improm_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_improm_swift>
+  <TM_Mastery_k_improm_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_improm_ley>
+  <TM_Mastery_k_tewer_frugal>Measured Form (refunds 30% mana)</TM_Mastery_k_tewer_frugal>
+  <TM_Mastery_k_tewer_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_tewer_swift>
+  <TM_Mastery_k_tewer_ley>Leyline Resonance (+25% mana refund at ≥60% Aether, releases Anima Grace)</TM_Mastery_k_tewer_ley>
+  <TM_Mastery_k_locrowns_pure>Pure Vessel (refunds 22% mana)</TM_Mastery_k_locrowns_pure>
+  <TM_Mastery_k_locrowns_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_locrowns_swift>
+  <TM_Mastery_k_locrowns_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_locrowns_anima>
+  <TM_Mastery_k_holdem_wide>Wide Reach (+25% radius)</TM_Mastery_k_holdem_wide>
+  <TM_Mastery_k_holdem_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_holdem_swift>
+  <TM_Mastery_k_holdem_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_holdem_anima>
+  <TM_Mastery_k_sohand_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_sohand_frugal>
+  <TM_Mastery_k_sohand_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_sohand_swift>
+  <TM_Mastery_k_sohand_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_sohand_wild>
+  <TM_Mastery_k_spread_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_spread_heavy>
+  <TM_Mastery_k_spread_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_spread_wide>
+  <TM_Mastery_k_spread_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_spread_wild>
+  <TM_Mastery_k_destiny_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_destiny_frugal>
+  <TM_Mastery_k_destiny_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_destiny_swift>
+  <TM_Mastery_k_destiny_void>Void Haze (releases Void Haze)</TM_Mastery_k_destiny_void>
+  <TM_Mastery_k_sdraw_surge>Vital Surge (+10 mana)</TM_Mastery_k_sdraw_surge>
+  <TM_Mastery_k_sdraw_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_sdraw_swift>
+  <TM_Mastery_k_sdraw_ley>Leyline Resonance (+5 mana, releases Anima Grace)</TM_Mastery_k_sdraw_ley>
+  <TM_Mastery_k_erase_pure>Pure Vessel (refunds 25% mana)</TM_Mastery_k_erase_pure>
+  <TM_Mastery_k_erase_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_erase_swift>
+  <TM_Mastery_k_erase_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_erase_anima>
+  <TM_Mastery_k_hyosho_keen>Keen Edge (+28% dmg)</TM_Mastery_k_hyosho_keen>
+  <TM_Mastery_k_hyosho_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_hyosho_swift>
+  <TM_Mastery_k_hyosho_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_hyosho_void>
+  <TM_Mastery_k_using_deep>Deep Focus (refunds 22% mana)</TM_Mastery_k_using_deep>
+  <TM_Mastery_k_using_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_using_swift>
+  <TM_Mastery_k_using_void>Void Haze (releases Void Haze)</TM_Mastery_k_using_void>
+  <TM_Mastery_k_crune_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_crune_frugal>
+  <TM_Mastery_k_crune_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_crune_swift>
+  <TM_Mastery_k_crune_ley>Leyline Resonance (+25% mana refund at ≥60% Aether, releases Anima Grace)</TM_Mastery_k_crune_ley>
+  <TM_Mastery_k_rkblink_surge>Vital Surge (+4 mana)</TM_Mastery_k_rkblink_surge>
+  <TM_Mastery_k_rkblink_swift>Swift Rhythm (-30% CD)</TM_Mastery_k_rkblink_swift>
+  <TM_Mastery_k_rkblink_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_rkblink_anima>
+  <TM_Mastery_k_rkchain_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_rkchain_heavy>
+  <TM_Mastery_k_rkchain_swift>Swift Rhythm (-30% CD, +3 mana)</TM_Mastery_k_rkchain_swift>
+  <TM_Mastery_k_rkchain_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_rkchain_anima>
+  <TM_Mastery_k_rkbest_surge>Vital Surge (+6 mana)</TM_Mastery_k_rkbest_surge>
+  <TM_Mastery_k_rkbest_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_rkbest_swift>
+  <TM_Mastery_k_rkbest_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_rkbest_anima>
+  <TM_Mastery_k_rkdrain_surge>Vital Surge (+8 mana)</TM_Mastery_k_rkdrain_surge>
+  <TM_Mastery_k_rkdrain_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_rkdrain_swift>
+  <TM_Mastery_k_rkdrain_void>Void Haze (releases Void Haze)</TM_Mastery_k_rkdrain_void>
+  <TM_Mastery_k_rkbfury_surge>Vital Surge (+6 mana)</TM_Mastery_k_rkbfury_surge>
+  <TM_Mastery_k_rkbfury_swift>Swift Rhythm (-30% CD, +3 mana)</TM_Mastery_k_rkbfury_swift>
+  <TM_Mastery_k_rkbfury_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_rkbfury_wild>
+  <TM_Mastery_k_rkblight_surge>Vital Surge (+6 mana)</TM_Mastery_k_rkblight_surge>
+  <TM_Mastery_k_rkblight_swift>Swift Rhythm (-30% CD, +3 mana)</TM_Mastery_k_rkblight_swift>
+  <TM_Mastery_k_rkblight_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_rkblight_anima>
+  <TM_Mastery_k_rkbcour_surge>Vital Surge (+6 mana)</TM_Mastery_k_rkbcour_surge>
+  <TM_Mastery_k_rkbcour_swift>Swift Rhythm (-30% CD, +3 mana)</TM_Mastery_k_rkbcour_swift>
+  <TM_Mastery_k_rkbcour_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_rkbcour_anima>
+  <TM_Mastery_k_rkorb_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_rkorb_heavy>
+  <TM_Mastery_k_rkorb_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_rkorb_wide>
+  <TM_Mastery_k_rkorb_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_rkorb_anima>
+  <TM_Mastery_k_rkrefl_surge>Vital Surge (+8 mana)</TM_Mastery_k_rkrefl_surge>
+  <TM_Mastery_k_rkrefl_swift>Swift Rhythm (-30% CD, +4 mana)</TM_Mastery_k_rkrefl_swift>
+  <TM_Mastery_k_rkrefl_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_rkrefl_anima>
+  <TM_Mastery_k_rkbale_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_rkbale_heavy>
+  <TM_Mastery_k_rkbale_wide>Wide Reach (+25% radius, -25% CD)</TM_Mastery_k_rkbale_wide>
+  <TM_Mastery_k_rkbale_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_rkbale_wild>
+  <TM_Mastery_k_devc_harvest>Soul Harvest (+8 mana)</TM_Mastery_k_devc_harvest>
+  <TM_Mastery_k_devc_swift>Swift Rhythm (-30% CD, +4 mana)</TM_Mastery_k_devc_swift>
+  <TM_Mastery_k_devc_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_devc_necro>
+  <TM_Mastery_k_devm_siphon>Vital Siphon (refunds 30% mana)</TM_Mastery_k_devm_siphon>
+  <TM_Mastery_k_devm_swift>Swift Rhythm (-25% mana, -25% CD)</TM_Mastery_k_devm_swift>
+  <TM_Mastery_k_devm_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_devm_necro>
+  <TM_Mastery_k_devcr_rend>Rending Force (+6 mana)</TM_Mastery_k_devcr_rend>
+  <TM_Mastery_k_devcr_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_devcr_swift>
+  <TM_Mastery_k_devcr_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_devcr_necro>
+  <TM_Mastery_k_barkc_firm>Fortified Hold (refunds 22% mana)</TM_Mastery_k_barkc_firm>
+  <TM_Mastery_k_barkc_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_barkc_swift>
+  <TM_Mastery_k_barkc_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_barkc_anima>
+  <TM_Mastery_k_twindc_surge>Vital Surge (refunds 22% mana)</TM_Mastery_k_twindc_surge>
+  <TM_Mastery_k_twindc_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_twindc_swift>
+  <TM_Mastery_k_twindc_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_twindc_wild>
+  <TM_Mastery_k_awallc_firm>Fortified Hold (refunds 25% mana)</TM_Mastery_k_awallc_firm>
+  <TM_Mastery_k_awallc_swift>Swift Rhythm (-25% mana, -28% CD)</TM_Mastery_k_awallc_swift>
+  <TM_Mastery_k_awallc_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_awallc_ley>
+  <TM_Mastery_k_clrmc_lucid>Lucid Mind (+8 mana)</TM_Mastery_k_clrmc_lucid>
+  <TM_Mastery_k_clrmc_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_clrmc_swift>
+  <TM_Mastery_k_clrmc_ley>Leyline Resonance (+4 mana, releases Anima Grace)</TM_Mastery_k_clrmc_ley>
+  <TM_Mastery_k_lstar_draw>Steady Draw (+8 mana)</TM_Mastery_k_lstar_draw>
+  <TM_Mastery_k_lstar_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_lstar_swift>
+  <TM_Mastery_k_lstar_ley>Leyline Resonance (+4 mana, releases Anima Grace)</TM_Mastery_k_lstar_ley>
+  <TM_Mastery_k_hboltc_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_hboltc_heavy>
+  <TM_Mastery_k_hboltc_swift>Swift Rhythm (-25% mana, -28% CD)</TM_Mastery_k_hboltc_swift>
+  <TM_Mastery_k_hboltc_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_hboltc_anima>
+  <TM_Mastery_k_retribc_firm>Fortified Hold (refunds 22% mana)</TM_Mastery_k_retribc_firm>
+  <TM_Mastery_k_retribc_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_retribc_swift>
+  <TM_Mastery_k_retribc_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_retribc_anima>
+  <TM_Mastery_k_tauntc_frugal>Measured Form (refunds 25% mana)</TM_Mastery_k_tauntc_frugal>
+  <TM_Mastery_k_tauntc_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_tauntc_swift>
+  <TM_Mastery_k_tauntc_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_tauntc_wild>
+  <TM_Mastery_k_fshad_cleave>Sweeping Cleave (+28% dmg)</TM_Mastery_k_fshad_cleave>
+  <TM_Mastery_k_fshad_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_fshad_swift>
+  <TM_Mastery_k_fshad_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_fshad_necro>
+  <TM_Mastery_k_delir_deep>Deep Focus (refunds 22% mana)</TM_Mastery_k_delir_deep>
+  <TM_Mastery_k_delir_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_delir_swift>
+  <TM_Mastery_k_delir_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_delir_necro>
+  <TM_Mastery_k_bsiph_drain>Aether Draw (refunds 25% mana)</TM_Mastery_k_bsiph_drain>
+  <TM_Mastery_k_bsiph_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_bsiph_swift>
+  <TM_Mastery_k_bsiph_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_bsiph_necro>
+  <TM_Mastery_k_dnova_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_dnova_heavy>
+  <TM_Mastery_k_dnova_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_dnova_wide>
+  <TM_Mastery_k_dnova_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_dnova_necro>
+  <TM_Mastery_k_ssurv_harvest>Soul Harvest (refunds 35% mana)</TM_Mastery_k_ssurv_harvest>
+  <TM_Mastery_k_ssurv_swift>Swift Rhythm (-25% mana, -30% CD)</TM_Mastery_k_ssurv_swift>
+  <TM_Mastery_k_ssurv_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_ssurv_necro>
+  <TM_Mastery_k_dmind_firm>Fortified Hold (refunds 25% mana)</TM_Mastery_k_dmind_firm>
+  <TM_Mastery_k_dmind_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_dmind_swift>
+  <TM_Mastery_k_dmind_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_dmind_necro>
+  <TM_Mastery_k_codark_frugal>Measured Form (refunds 28% mana)</TM_Mastery_k_codark_frugal>
+  <TM_Mastery_k_codark_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_codark_swift>
+  <TM_Mastery_k_codark_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_codark_necro>
+  <TM_Mastery_k_oblat_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_oblat_heavy>
+  <TM_Mastery_k_oblat_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_oblat_wide>
+  <TM_Mastery_k_oblat_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_oblat_necro>
+  <TM_Mastery_k_ssheath_firm>Fortified Hold (refunds 22% mana)</TM_Mastery_k_ssheath_firm>
+  <TM_Mastery_k_ssheath_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_ssheath_swift>
+  <TM_Mastery_k_ssheath_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_ssheath_anima>
+  <TM_Mastery_k_mwave_wide>Wide Reach (+25% radius)</TM_Mastery_k_mwave_wide>
+  <TM_Mastery_k_mwave_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_mwave_swift>
+  <TM_Mastery_k_mwave_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_mwave_wild>
+  <TM_Mastery_k_msurge_wide>Wide Reach (+22% radius)</TM_Mastery_k_msurge_wide>
+  <TM_Mastery_k_msurge_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_msurge_swift>
+  <TM_Mastery_k_msurge_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_msurge_wild>
+  <TM_Mastery_k_pdriv_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_pdriv_heavy>
+  <TM_Mastery_k_pdriv_swift>Swift Rhythm (-20% mana, -25% CD)</TM_Mastery_k_pdriv_swift>
+  <TM_Mastery_k_pdriv_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_pdriv_wild>
+  <TM_Mastery_k_maura_firm>Fortified Hold (refunds 25% mana)</TM_Mastery_k_maura_firm>
+  <TM_Mastery_k_maura_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_maura_swift>
+  <TM_Mastery_k_maura_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_maura_anima>
+  <TM_Mastery_k_erupt_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_erupt_heavy>
+  <TM_Mastery_k_erupt_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_erupt_wide>
+  <TM_Mastery_k_erupt_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_erupt_wild>
+  <TM_Mastery_k_cearth_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_cearth_heavy>
+  <TM_Mastery_k_cearth_wide>Wide Reach (+22% radius, -20% CD)</TM_Mastery_k_cearth_wide>
+  <TM_Mastery_k_cearth_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_cearth_wild>
+  <TM_Mastery_k_flightw_frugal>Measured Form (refunds 28% mana)</TM_Mastery_k_flightw_frugal>
+  <TM_Mastery_k_flightw_swift>Swift Rhythm (-25% mana, -28% CD)</TM_Mastery_k_flightw_swift>
+  <TM_Mastery_k_flightw_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_flightw_wild>
+  <TM_Mastery_k_scat_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_scat_heavy>
+  <TM_Mastery_k_scat_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_scat_swift>
+  <TM_Mastery_k_scat_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_scat_wild>
+  <TM_Mastery_k_pblank_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_pblank_heavy>
+  <TM_Mastery_k_pblank_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_pblank_swift>
+  <TM_Mastery_k_pblank_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_pblank_wild>
+  <TM_Mastery_k_fpsh_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_fpsh_heavy>
+  <TM_Mastery_k_fpsh_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_fpsh_wide>
+  <TM_Mastery_k_fpsh_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_fpsh_wild>
+  <TM_Mastery_k_dbsh_scorch>Scorched Force (+28% dmg)</TM_Mastery_k_dbsh_scorch>
+  <TM_Mastery_k_dbsh_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_dbsh_wide>
+  <TM_Mastery_k_dbsh_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_dbsh_wild>
+  <TM_Mastery_k_hesh_blast>Concussive Blast (+28% dmg)</TM_Mastery_k_hesh_blast>
+  <TM_Mastery_k_hesh_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_hesh_wide>
+  <TM_Mastery_k_hesh_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_hesh_wild>
+  <TM_Mastery_k_mgel1_frugal>Measured Form (+16 stamina)</TM_Mastery_k_mgel1_frugal>
+  <TM_Mastery_k_mgel1_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_mgel1_swift>
+  <TM_Mastery_k_mgel1_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_mgel1_anima>
+  <TM_Mastery_k_emerg1_frugal>Measured Form (+16 stamina)</TM_Mastery_k_emerg1_frugal>
+  <TM_Mastery_k_emerg1_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_emerg1_swift>
+  <TM_Mastery_k_emerg1_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_emerg1_anima>
+  <TM_Mastery_k_cdpain_frugal>Measured Form (+10 stamina)</TM_Mastery_k_cdpain_frugal>
+  <TM_Mastery_k_cdpain_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_cdpain_swift>
+  <TM_Mastery_k_cdpain_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_cdpain_anima>
+  <TM_Mastery_k_cdmov_frugal>Measured Form (+10 stamina)</TM_Mastery_k_cdmov_frugal>
+  <TM_Mastery_k_cdmov_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_cdmov_swift>
+  <TM_Mastery_k_cdmov_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_cdmov_wild>
+  <TM_Mastery_k_cdawa_frugal>Measured Form (+10 stamina)</TM_Mastery_k_cdawa_frugal>
+  <TM_Mastery_k_cdawa_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_cdawa_swift>
+  <TM_Mastery_k_cdawa_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_cdawa_ley>
+  <TM_Mastery_k_cdacc_frugal>Measured Form (+10 stamina)</TM_Mastery_k_cdacc_frugal>
+  <TM_Mastery_k_cdacc_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_cdacc_swift>
+  <TM_Mastery_k_cdacc_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_cdacc_ley>
+  <TM_Mastery_k_purity_firm>Fortified Hold (+18 stamina)</TM_Mastery_k_purity_firm>
+  <TM_Mastery_k_purity_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_purity_swift>
+  <TM_Mastery_k_purity_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_purity_anima>
+  <TM_Mastery_k_equal_firm>Fortified Hold (+18 stamina)</TM_Mastery_k_equal_firm>
+  <TM_Mastery_k_equal_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_equal_swift>
+  <TM_Mastery_k_equal_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_equal_anima>
+  <TM_Mastery_k_malice_rend>Rending Force (+25% dmg)</TM_Mastery_k_malice_rend>
+  <TM_Mastery_k_malice_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_malice_swift>
+  <TM_Mastery_k_malice_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_malice_necro>
+  <TM_Mastery_k_mbomb_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_mbomb_heavy>
+  <TM_Mastery_k_mbomb_wide>Wide Reach (+28% radius, -22% CD)</TM_Mastery_k_mbomb_wide>
+  <TM_Mastery_k_mbomb_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_mbomb_wild>
+  <TM_Mastery_k_cchg_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_cchg_heavy>
+  <TM_Mastery_k_cchg_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_cchg_wide>
+  <TM_Mastery_k_cchg_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_cchg_wild>
+  <TM_Mastery_k_ichg_scorch>Scorched Force (+28% dmg)</TM_Mastery_k_ichg_scorch>
+  <TM_Mastery_k_ichg_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_ichg_wide>
+  <TM_Mastery_k_ichg_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_ichg_wild>
+  <TM_Mastery_k_fchg_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_fchg_heavy>
+  <TM_Mastery_k_fchg_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_fchg_wide>
+  <TM_Mastery_k_fchg_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_fchg_wild>
+  <TM_Mastery_k_empchg_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_empchg_heavy>
+  <TM_Mastery_k_empchg_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_empchg_wide>
+  <TM_Mastery_k_empchg_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_empchg_wild>
+  <TM_Mastery_k_siege_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_siege_heavy>
+  <TM_Mastery_k_siege_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_siege_wide>
+  <TM_Mastery_k_siege_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_siege_wild>
+  <TM_Mastery_k_cbomb_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_cbomb_heavy>
+  <TM_Mastery_k_cbomb_wide>Wide Reach (+22% radius, -20% CD)</TM_Mastery_k_cbomb_wide>
+  <TM_Mastery_k_cbomb_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_cbomb_wild>
+  <TM_Mastery_k_somnol_deep>Deep Focus (+10 stamina)</TM_Mastery_k_somnol_deep>
+  <TM_Mastery_k_somnol_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_somnol_swift>
+  <TM_Mastery_k_somnol_void>Void Haze (releases Void Haze)</TM_Mastery_k_somnol_void>
+  <TM_Mastery_k_dement_deep>Deep Focus (+10 stamina)</TM_Mastery_k_dement_deep>
+  <TM_Mastery_k_dement_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_dement_swift>
+  <TM_Mastery_k_dement_void>Void Haze (releases Void Haze)</TM_Mastery_k_dement_void>
+  <TM_Mastery_k_pshape_frugal>Measured Form (+10 stamina)</TM_Mastery_k_pshape_frugal>
+  <TM_Mastery_k_pshape_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_pshape_swift>
+  <TM_Mastery_k_pshape_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_pshape_wild>
+  <TM_Mastery_k_antid_frugal>Measured Form (+14 stamina)</TM_Mastery_k_antid_frugal>
+  <TM_Mastery_k_antid_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_antid_swift>
+  <TM_Mastery_k_antid_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_antid_anima>
+  <TM_Mastery_k_tpills_frugal>Measured Form (+10 stamina)</TM_Mastery_k_tpills_frugal>
+  <TM_Mastery_k_tpills_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_tpills_swift>
+  <TM_Mastery_k_tpills_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_tpills_anima>
+  <TM_Mastery_k_iai_keen>Keen Edge (+28% dmg)</TM_Mastery_k_iai_keen>
+  <TM_Mastery_k_iai_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_iai_swift>
+  <TM_Mastery_k_iai_gale>Gale Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_iai_gale>
+  <TM_Mastery_k_bshot_frugal>Measured Form (+18 stamina)</TM_Mastery_k_bshot_frugal>
+  <TM_Mastery_k_bshot_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_bshot_swift>
+  <TM_Mastery_k_bshot_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_bshot_ley>
+  <TM_Mastery_k_btrans_frugal>Measured Form (+10 stamina)</TM_Mastery_k_btrans_frugal>
+  <TM_Mastery_k_btrans_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_btrans_swift>
+  <TM_Mastery_k_btrans_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_btrans_anima>
+  <TM_Mastery_k_atox_frugal>Measured Form (+10 stamina)</TM_Mastery_k_atox_frugal>
+  <TM_Mastery_k_atox_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_atox_swift>
+  <TM_Mastery_k_atox_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_atox_anima>
+  <TM_Mastery_k_bgren_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_bgren_heavy>
+  <TM_Mastery_k_bgren_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_bgren_wide>
+  <TM_Mastery_k_bgren_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_bgren_wild>
+  <TM_Mastery_k_empb_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_empb_heavy>
+  <TM_Mastery_k_empb_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_empb_wide>
+  <TM_Mastery_k_empb_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_empb_wild>
+  <TM_Mastery_k_ssatch_wide>Wide Reach (+28% radius)</TM_Mastery_k_ssatch_wide>
+  <TM_Mastery_k_ssatch_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_ssatch_swift>
+  <TM_Mastery_k_ssatch_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_ssatch_anima>
+  <TM_Mastery_k_rejuv_frugal>Measured Form (+12 stamina)</TM_Mastery_k_rejuv_frugal>
+  <TM_Mastery_k_rejuv_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_rejuv_swift>
+  <TM_Mastery_k_rejuv_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_rejuv_anima>
+  <TM_Mastery_k_serenm_calm>Calm Cadence (+8 stamina)</TM_Mastery_k_serenm_calm>
+  <TM_Mastery_k_serenm_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_serenm_swift>
+  <TM_Mastery_k_serenm_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_serenm_anima>
+  <TM_Mastery_k_glare_frugal>Measured Form (+6 stamina)</TM_Mastery_k_glare_frugal>
+  <TM_Mastery_k_glare_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_glare_swift>
+  <TM_Mastery_k_glare_void>Void Haze (releases Void Haze)</TM_Mastery_k_glare_void>
+  <TM_Mastery_k_tod_surge>Vital Surge (+8 stamina)</TM_Mastery_k_tod_surge>
+  <TM_Mastery_k_tod_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_tod_swift>
+  <TM_Mastery_k_tod_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_tod_necro>
+  <TM_Mastery_k_bers_frugal>Measured Form (+10 stamina)</TM_Mastery_k_bers_frugal>
+  <TM_Mastery_k_bers_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_bers_swift>
+  <TM_Mastery_k_bers_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_bers_wild>
+  <TM_Mastery_k_throb_frugal>Measured Form (+10 stamina)</TM_Mastery_k_throb_frugal>
+  <TM_Mastery_k_throb_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_throb_swift>
+  <TM_Mastery_k_throb_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_throb_wild>
+  <TM_Mastery_k_rchg_frugal>Measured Form (+10 stamina)</TM_Mastery_k_rchg_frugal>
+  <TM_Mastery_k_rchg_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_rchg_swift>
+  <TM_Mastery_k_rchg_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_rchg_wild>
+  <TM_Mastery_k_provk_frugal>Measured Form (+12 stamina)</TM_Mastery_k_provk_frugal>
+  <TM_Mastery_k_provk_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_provk_swift>
+  <TM_Mastery_k_provk_void>Void Haze (releases Void Haze)</TM_Mastery_k_provk_void>
+  <TM_Mastery_k_eleap_frugal>Measured Form (+8 stamina)</TM_Mastery_k_eleap_frugal>
+  <TM_Mastery_k_eleap_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_eleap_swift>
+  <TM_Mastery_k_eleap_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_eleap_gale>
+  <TM_Mastery_k_haste_frugal>Measured Form (+12 stamina)</TM_Mastery_k_haste_frugal>
+  <TM_Mastery_k_haste_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_haste_swift>
+  <TM_Mastery_k_haste_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_haste_wild>
+  <TM_Mastery_k_faw_frugal>Measured Form (+18 stamina)</TM_Mastery_k_faw_frugal>
+  <TM_Mastery_k_faw_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_faw_swift>
+  <TM_Mastery_k_faw_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_faw_wild>
+  <TM_Mastery_k_eincis_frugal>Measured Form (+8 stamina)</TM_Mastery_k_eincis_frugal>
+  <TM_Mastery_k_eincis_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_eincis_swift>
+  <TM_Mastery_k_eincis_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_eincis_necro>
+  <TM_Mastery_k_iinoc_frugal>Measured Form (+8 stamina)</TM_Mastery_k_iinoc_frugal>
+  <TM_Mastery_k_iinoc_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_iinoc_swift>
+  <TM_Mastery_k_iinoc_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_iinoc_necro>
+  <TM_Mastery_k_csurg_frugal>Measured Form (+8 stamina)</TM_Mastery_k_csurg_frugal>
+  <TM_Mastery_k_csurg_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_csurg_swift>
+  <TM_Mastery_k_csurg_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_csurg_anima>
+  <TM_Mastery_k_vtrans_frugal>Measured Form (+8 stamina)</TM_Mastery_k_vtrans_frugal>
+  <TM_Mastery_k_vtrans_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_vtrans_swift>
+  <TM_Mastery_k_vtrans_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_vtrans_necro>
+  <TM_Mastery_k_blet_frugal>Measured Form (+8 stamina)</TM_Mastery_k_blet_frugal>
+  <TM_Mastery_k_blet_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_blet_swift>
+  <TM_Mastery_k_blet_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_blet_necro>
+  <TM_Mastery_k_pknife_frugal>Measured Form (+8 stamina)</TM_Mastery_k_pknife_frugal>
+  <TM_Mastery_k_pknife_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_pknife_swift>
+  <TM_Mastery_k_pknife_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_pknife_necro>
+  <TM_Mastery_k_gbutch_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_gbutch_heavy>
+  <TM_Mastery_k_gbutch_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_gbutch_swift>
+  <TM_Mastery_k_gbutch_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_gbutch_necro>
+  <TM_Mastery_k_ffumes_frugal>Measured Form (+10 stamina)</TM_Mastery_k_ffumes_frugal>
+  <TM_Mastery_k_ffumes_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_ffumes_swift>
+  <TM_Mastery_k_ffumes_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_ffumes_necro>
+  <TM_Mastery_k_pdisp_frugal>Measured Form (+6 stamina)</TM_Mastery_k_pdisp_frugal>
+  <TM_Mastery_k_pdisp_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_pdisp_swift>
+  <TM_Mastery_k_pdisp_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_pdisp_wild>
+  <TM_Mastery_k_psyb_firm>Fortified Hold (+10 stamina)</TM_Mastery_k_psyb_firm>
+  <TM_Mastery_k_psyb_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_psyb_swift>
+  <TM_Mastery_k_psyb_void>Void Haze (releases Void Haze)</TM_Mastery_k_psyb_void>
+  <TM_Mastery_k_dchg_frugal>Measured Form (+8 stamina)</TM_Mastery_k_dchg_frugal>
+  <TM_Mastery_k_dchg_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_dchg_swift>
+  <TM_Mastery_k_dchg_void>Void Haze (releases Void Haze)</TM_Mastery_k_dchg_void>
+  <TM_Mastery_k_evisc_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_evisc_heavy>
+  <TM_Mastery_k_evisc_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_evisc_swift>
+  <TM_Mastery_k_evisc_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_evisc_void>
+  <TM_Mastery_k_cloak_frugal>Measured Form (+10 stamina)</TM_Mastery_k_cloak_frugal>
+  <TM_Mastery_k_cloak_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_cloak_swift>
+  <TM_Mastery_k_cloak_void>Void Haze (releases Void Haze)</TM_Mastery_k_cloak_void>
+  <TM_Mastery_k_ccloak_ease>Smooth Recovery (+5 stamina)</TM_Mastery_k_ccloak_ease>
+  <TM_Mastery_k_ccloak_swift>Swift Rhythm (-30% CD)</TM_Mastery_k_ccloak_swift>
+  <TM_Mastery_k_ccloak_void>Void Haze (releases Void Haze)</TM_Mastery_k_ccloak_void>
+  <TM_Mastery_k_intentb_frugal>Measured Form (+12 stamina)</TM_Mastery_k_intentb_frugal>
+  <TM_Mastery_k_intentb_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_intentb_swift>
+  <TM_Mastery_k_intentb_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_intentb_ley>
+  <TM_Mastery_k_flowb_firm>Fortified Hold (+14 stamina)</TM_Mastery_k_flowb_firm>
+  <TM_Mastery_k_flowb_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_flowb_swift>
+  <TM_Mastery_k_flowb_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_flowb_anima>
+  <TM_Mastery_k_larcb_heavy>Heavy Impact (+14 stamina)</TM_Mastery_k_larcb_heavy>
+  <TM_Mastery_k_larcb_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_larcb_swift>
+  <TM_Mastery_k_larcb_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_larcb_gale>
+  <TM_Mastery_k_yukik_keen>Keen Edge (+28% dmg)</TM_Mastery_k_yukik_keen>
+  <TM_Mastery_k_yukik_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_yukik_swift>
+  <TM_Mastery_k_yukik_gale>Gale Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_yukik_gale>
+  <TM_Mastery_k_temper_frugal>Measured Form (+10 stamina)</TM_Mastery_k_temper_frugal>
+  <TM_Mastery_k_temper_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_temper_swift>
+  <TM_Mastery_k_temper_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_temper_anima>
+  <TM_Mastery_k_bparry_firm>Fortified Hold (+15 stamina)</TM_Mastery_k_bparry_firm>
+  <TM_Mastery_k_bparry_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_bparry_swift>
+  <TM_Mastery_k_bparry_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_bparry_gale>
+  <TM_Mastery_k_dtap_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_dtap_heavy>
+  <TM_Mastery_k_dtap_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_dtap_swift>
+  <TM_Mastery_k_dtap_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_dtap_void>
+  <TM_Mastery_k_ishot_scorch>Scorched Force (+28% dmg)</TM_Mastery_k_ishot_scorch>
+  <TM_Mastery_k_ishot_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_ishot_swift>
+  <TM_Mastery_k_ishot_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_ishot_wild>
+  <TM_Mastery_k_fshot_chill>Biting Chill (+28% dmg)</TM_Mastery_k_fshot_chill>
+  <TM_Mastery_k_fshot_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_fshot_swift>
+  <TM_Mastery_k_fshot_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_fshot_void>
+  <TM_Mastery_k_lshot_volt>High Voltage (+28% dmg)</TM_Mastery_k_lshot_volt>
+  <TM_Mastery_k_lshot_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_lshot_swift>
+  <TM_Mastery_k_lshot_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_lshot_wild>
+  <TM_Mastery_k_lucsh_flare>Radiant Flare (+28% dmg)</TM_Mastery_k_lucsh_flare>
+  <TM_Mastery_k_lucsh_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_lucsh_wide>
+  <TM_Mastery_k_lucsh_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_lucsh_anima>
+  <TM_Mastery_k_eent_heavy>Heavy Impact (+8 stamina)</TM_Mastery_k_eent_heavy>
+  <TM_Mastery_k_eent_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_eent_swift>
+  <TM_Mastery_k_eent_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_eent_wild>
+  <TM_Mastery_k_bdrft_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_bdrft_heavy>
+  <TM_Mastery_k_bdrft_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_bdrft_wide>
+  <TM_Mastery_k_bdrft_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_bdrft_wild>
+  <TM_Mastery_k_szone_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_szone_heavy>
+  <TM_Mastery_k_szone_wide>Wide Reach (+22% radius, -22% CD)</TM_Mastery_k_szone_wide>
+  <TM_Mastery_k_szone_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_szone_wild>
+  <TM_Mastery_k_ibrek_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_ibrek_heavy>
+  <TM_Mastery_k_ibrek_wide>Wide Reach (+22% radius, -20% CD)</TM_Mastery_k_ibrek_wide>
+  <TM_Mastery_k_ibrek_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_ibrek_wild>
+  <TM_Mastery_k_redpt_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_redpt_heavy>
+  <TM_Mastery_k_redpt_wide>Wide Reach (+20% radius, -22% CD)</TM_Mastery_k_redpt_wide>
+  <TM_Mastery_k_redpt_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_redpt_wild>
+  <TM_Mastery_k_bchgr_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_bchgr_heavy>
+  <TM_Mastery_k_bchgr_wide>Wide Reach (+22% radius, -20% CD)</TM_Mastery_k_bchgr_wide>
+  <TM_Mastery_k_bchgr_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_bchgr_wild>
+  <TM_Mastery_k_bshld_firm>Fortified Hold (+14 stamina)</TM_Mastery_k_bshld_firm>
+  <TM_Mastery_k_bshld_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_bshld_swift>
+  <TM_Mastery_k_bshld_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_bshld_wild>
+  <TM_Mastery_k_qilin_frugal>Measured Form (+12 stamina)</TM_Mastery_k_qilin_frugal>
+  <TM_Mastery_k_qilin_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_qilin_swift>
+  <TM_Mastery_k_qilin_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_qilin_anima>
+  <TM_Mastery_k_turtle_firm>Fortified Hold (+12 stamina)</TM_Mastery_k_turtle_firm>
+  <TM_Mastery_k_turtle_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_turtle_swift>
+  <TM_Mastery_k_turtle_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_turtle_anima>
+  <TM_Mastery_k_phoen_frugal>Measured Form (+12 stamina)</TM_Mastery_k_phoen_frugal>
+  <TM_Mastery_k_phoen_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_phoen_swift>
+  <TM_Mastery_k_phoen_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_phoen_wild>
+  <TM_Mastery_k_drags_firm>Fortified Hold (+12 stamina)</TM_Mastery_k_drags_firm>
+  <TM_Mastery_k_drags_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_drags_swift>
+  <TM_Mastery_k_drags_void>Void Haze (releases Void Haze)</TM_Mastery_k_drags_void>
+  <TM_Mastery_k_ascst_frugal>Measured Form (+25 stamina)</TM_Mastery_k_ascst_frugal>
+  <TM_Mastery_k_ascst_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_ascst_swift>
+  <TM_Mastery_k_ascst_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_ascst_anima>
+  <TM_Mastery_k_cstnc_ease>Smooth Recovery (+5 stamina)</TM_Mastery_k_cstnc_ease>
+  <TM_Mastery_k_cstnc_swift>Swift Rhythm (-30% CD)</TM_Mastery_k_cstnc_swift>
+  <TM_Mastery_k_cstnc_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_cstnc_anima>
+  <TM_Mastery_k_scan_frugal>Measured Form (+6 stamina)</TM_Mastery_k_scan_frugal>
+  <TM_Mastery_k_scan_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_scan_swift>
+  <TM_Mastery_k_scan_void>Void Haze (releases Void Haze)</TM_Mastery_k_scan_void>
+  <TM_Mastery_k_hwater_wide>Wide Reach (+25% radius)</TM_Mastery_k_hwater_wide>
+  <TM_Mastery_k_hwater_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_hwater_swift>
+  <TM_Mastery_k_hwater_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_hwater_anima>
+  <TM_Mastery_k_psand_wide>Wide Reach (+25% radius)</TM_Mastery_k_psand_wide>
+  <TM_Mastery_k_psand_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_psand_swift>
+  <TM_Mastery_k_psand_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_psand_wild>
+  <TM_Mastery_k_sbatt_frugal>Measured Form (+10 stamina)</TM_Mastery_k_sbatt_frugal>
+  <TM_Mastery_k_sbatt_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_sbatt_swift>
+  <TM_Mastery_k_sbatt_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_sbatt_wild>
+  <TM_Mastery_k_ohlight_wide>Wide Reach (+20% radius)</TM_Mastery_k_ohlight_wide>
+  <TM_Mastery_k_ohlight_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_ohlight_swift>
+  <TM_Mastery_k_ohlight_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_ohlight_anima>
+  <TM_Mastery_k_aspan_frugal>Measured Form (+18 stamina)</TM_Mastery_k_aspan_frugal>
+  <TM_Mastery_k_aspan_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_aspan_swift>
+  <TM_Mastery_k_aspan_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_aspan_anima>
+  <TM_Mastery_k_mamul_frugal>Measured Form (+20 stamina)</TM_Mastery_k_mamul_frugal>
+  <TM_Mastery_k_mamul_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_mamul_swift>
+  <TM_Mastery_k_mamul_ley>Leyline Resonance (+15 stamina at ≥60% Aether, releases Anima Grace)</TM_Mastery_k_mamul_ley>
+  <TM_Mastery_k_dkit_frugal>Measured Form (+6 stamina)</TM_Mastery_k_dkit_frugal>
+  <TM_Mastery_k_dkit_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_dkit_swift>
+  <TM_Mastery_k_dkit_void>Void Haze (releases Void Haze)</TM_Mastery_k_dkit_void>
+  <TM_Mastery_k_sbombs_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_sbombs_heavy>
+  <TM_Mastery_k_sbombs_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_sbombs_wide>
+  <TM_Mastery_k_sbombs_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_sbombs_wild>
+  <TM_Mastery_k_c45_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_c45_heavy>
+  <TM_Mastery_k_c45_wide>Wide Reach (+22% radius, -20% CD)</TM_Mastery_k_c45_wide>
+  <TM_Mastery_k_c45_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_c45_wild>
+  <TM_Mastery_k_tchg_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_tchg_heavy>
+  <TM_Mastery_k_tchg_wide>Wide Reach (+22% radius, -20% CD)</TM_Mastery_k_tchg_wide>
+  <TM_Mastery_k_tchg_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_tchg_wild>
+  <TM_Mastery_k_fbang_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_fbang_heavy>
+  <TM_Mastery_k_fbang_wide>Wide Reach (+20% radius, -20% CD)</TM_Mastery_k_fbang_wide>
+  <TM_Mastery_k_fbang_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_fbang_wild>
+  <TM_Mastery_k_cdev_frugal>Measured Form (+10 stamina)</TM_Mastery_k_cdev_frugal>
+  <TM_Mastery_k_cdev_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_cdev_swift>
+  <TM_Mastery_k_cdev_void>Void Haze (releases Void Haze)</TM_Mastery_k_cdev_void>
+  <TM_Mastery_k_buheat_frugal>Measured Form (+6 stamina)</TM_Mastery_k_buheat_frugal>
+  <TM_Mastery_k_buheat_swift>Swift Rhythm (-25% stamina)</TM_Mastery_k_buheat_swift>
+  <TM_Mastery_k_buheat_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_buheat_wild>
+  <TM_Mastery_k_rustac_frugal>Measured Form (+6 stamina)</TM_Mastery_k_rustac_frugal>
+  <TM_Mastery_k_rustac_swift>Swift Rhythm (-25% stamina)</TM_Mastery_k_rustac_swift>
+  <TM_Mastery_k_rustac_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_rustac_anima>
+  <TM_Mastery_k_flamp_frugal>Measured Form (+4 stamina)</TM_Mastery_k_flamp_frugal>
+  <TM_Mastery_k_flamp_swift>Swift Rhythm (-25% stamina, -30% CD)</TM_Mastery_k_flamp_swift>
+  <TM_Mastery_k_flamp_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_flamp_anima>
+  <TM_Mastery_k_pext_wide>Wide Reach (+22% radius)</TM_Mastery_k_pext_wide>
+  <TM_Mastery_k_pext_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_pext_swift>
+  <TM_Mastery_k_pext_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_pext_anima>
+  <TM_Mastery_k_gmagn_frugal>Measured Form (+8 stamina)</TM_Mastery_k_gmagn_frugal>
+  <TM_Mastery_k_gmagn_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_gmagn_swift>
+  <TM_Mastery_k_gmagn_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_gmagn_wild>
+  <TM_Mastery_k_sgram_tune>Fine Tune (+4 stamina)</TM_Mastery_k_sgram_tune>
+  <TM_Mastery_k_sgram_swift>Swift Rhythm (-30% CD)</TM_Mastery_k_sgram_swift>
+  <TM_Mastery_k_sgram_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_sgram_anima>
+  <TM_Mastery_k_bwatch_frugal>Measured Form (+12 stamina)</TM_Mastery_k_bwatch_frugal>
+  <TM_Mastery_k_bwatch_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_bwatch_swift>
+  <TM_Mastery_k_bwatch_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_bwatch_ley>
+  <TM_Mastery_k_rboots_frugal>Measured Form (+12 stamina)</TM_Mastery_k_rboots_frugal>
+  <TM_Mastery_k_rboots_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_rboots_swift>
+  <TM_Mastery_k_rboots_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_rboots_wild>
+  <TM_Mastery_k_dgog_frugal>Measured Form (+12 stamina)</TM_Mastery_k_dgog_frugal>
+  <TM_Mastery_k_dgog_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_dgog_swift>
+  <TM_Mastery_k_dgog_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_dgog_ley>
+  <TM_Mastery_k_djudg_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_djudg_heavy>
+  <TM_Mastery_k_djudg_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_djudg_swift>
+  <TM_Mastery_k_djudg_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_djudg_void>
+  <TM_Mastery_k_hpier_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_hpier_heavy>
+  <TM_Mastery_k_hpier_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_hpier_swift>
+  <TM_Mastery_k_hpier_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_hpier_void>
+  <TM_Mastery_k_stimsh_frugal>Measured Form (+12 stamina)</TM_Mastery_k_stimsh_frugal>
+  <TM_Mastery_k_stimsh_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_stimsh_swift>
+  <TM_Mastery_k_stimsh_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_stimsh_anima>
+  <TM_Mastery_k_iwall_frugal>Measured Form (+10 stamina)</TM_Mastery_k_iwall_frugal>
+  <TM_Mastery_k_iwall_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_iwall_swift>
+  <TM_Mastery_k_iwall_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_iwall_anima>
+  <TM_Mastery_k_bbram_wide>Wide Reach (+25% radius)</TM_Mastery_k_bbram_wide>
+  <TM_Mastery_k_bbram_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_bbram_swift>
+  <TM_Mastery_k_bbram_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_bbram_anima>
+  <TM_Mastery_k_jpack_frugal>Measured Form (+8 stamina)</TM_Mastery_k_jpack_frugal>
+  <TM_Mastery_k_jpack_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_jpack_swift>
+  <TM_Mastery_k_jpack_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_jpack_wild>
+  <TM_Mastery_k_spbat_frugal>Measured Form (+6 stamina)</TM_Mastery_k_spbat_frugal>
+  <TM_Mastery_k_spbat_swift>Swift Rhythm (-25% stamina)</TM_Mastery_k_spbat_swift>
+  <TM_Mastery_k_spbat_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_spbat_wild>
+  <TM_Mastery_k_hsnow_frugal>Measured Form (+10 stamina)</TM_Mastery_k_hsnow_frugal>
+  <TM_Mastery_k_hsnow_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_hsnow_swift>
+  <TM_Mastery_k_hsnow_void>Void Haze (releases Void Haze)</TM_Mastery_k_hsnow_void>
+  <TM_Mastery_k_gmag_frugal>Measured Form (+12 stamina)</TM_Mastery_k_gmag_frugal>
+  <TM_Mastery_k_gmag_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_gmag_swift>
+  <TM_Mastery_k_gmag_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_gmag_wild>
+  <TM_Mastery_k_taser_volt>High Voltage (+40% dmg)</TM_Mastery_k_taser_volt>
+  <TM_Mastery_k_taser_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_taser_swift>
+  <TM_Mastery_k_taser_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_taser_wild>
+  <TM_Mastery_k_dburst_frugal>Measured Form (+5 stamina)</TM_Mastery_k_dburst_frugal>
+  <TM_Mastery_k_dburst_swift>Swift Rhythm (-25% stamina)</TM_Mastery_k_dburst_swift>
+  <TM_Mastery_k_dburst_void>Void Haze (releases Void Haze)</TM_Mastery_k_dburst_void>
+  <TM_Mastery_k_chan_frugal>Measured Form (+14 stamina)</TM_Mastery_k_chan_frugal>
+  <TM_Mastery_k_chan_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_chan_swift>
+  <TM_Mastery_k_chan_ley>Leyline Resonance (+12 stamina at ≥60% Aether, releases Anima Grace)</TM_Mastery_k_chan_ley>
+  <TM_Mastery_k_coupe_keen>Keen Edge (+35% dmg)</TM_Mastery_k_coupe_keen>
+  <TM_Mastery_k_coupe_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_coupe_swift>
+  <TM_Mastery_k_coupe_void>Void Haze (releases Void Haze)</TM_Mastery_k_coupe_void>
+  <TM_Mastery_k_fleche_keen>Keen Edge (+30% dmg)</TM_Mastery_k_fleche_keen>
+  <TM_Mastery_k_fleche_swift>Swift Rhythm (-22% stamina, -30% CD)</TM_Mastery_k_fleche_swift>
+  <TM_Mastery_k_fleche_gale>Gale Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_fleche_gale>
+  <TM_Mastery_k_engage_keen>Keen Edge (+35% dmg)</TM_Mastery_k_engage_keen>
+  <TM_Mastery_k_engage_swift>Swift Rhythm (-22% stamina, -30% CD)</TM_Mastery_k_engage_swift>
+  <TM_Mastery_k_engage_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_engage_gale>
+  <TM_Mastery_k_parry_firm>Fortified Hold (+12 stamina)</TM_Mastery_k_parry_firm>
+  <TM_Mastery_k_parry_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_parry_swift>
+  <TM_Mastery_k_parry_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_parry_gale>
+  <TM_Mastery_k_garr_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_garr_heavy>
+  <TM_Mastery_k_garr_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_garr_swift>
+  <TM_Mastery_k_garr_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_garr_void>
+  <TM_Mastery_k_jagg_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_jagg_heavy>
+  <TM_Mastery_k_jagg_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_jagg_swift>
+  <TM_Mastery_k_jagg_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_jagg_necro>
+  <TM_Mastery_k_venom_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_venom_heavy>
+  <TM_Mastery_k_venom_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_venom_swift>
+  <TM_Mastery_k_venom_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_venom_necro>
+  <TM_Mastery_k_chst_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_chst_heavy>
+  <TM_Mastery_k_chst_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_chst_swift>
+  <TM_Mastery_k_chst_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_chst_wild>
+  <TM_Mastery_k_chdsh_frugal>Measured Form (+10 stamina)</TM_Mastery_k_chdsh_frugal>
+  <TM_Mastery_k_chdsh_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_chdsh_swift>
+  <TM_Mastery_k_chdsh_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_chdsh_gale>
+  <TM_Mastery_k_chcl_frugal>Measured Form (+10 stamina)</TM_Mastery_k_chcl_frugal>
+  <TM_Mastery_k_chcl_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_chcl_swift>
+  <TM_Mastery_k_chcl_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_chcl_gale>
+  <TM_Mastery_k_chjl_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_chjl_heavy>
+  <TM_Mastery_k_chjl_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_chjl_swift>
+  <TM_Mastery_k_chjl_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_chjl_void>
+  <TM_Mastery_k_cond_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_cond_heavy>
+  <TM_Mastery_k_cond_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_cond_swift>
+  <TM_Mastery_k_cond_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_cond_void>
+  <TM_Mastery_k_chfl_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_chfl_heavy>
+  <TM_Mastery_k_chfl_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_chfl_swift>
+  <TM_Mastery_k_chfl_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_chfl_wild>
+  <TM_Mastery_k_chwd_firm>Fortified Hold (+8 stamina)</TM_Mastery_k_chwd_firm>
+  <TM_Mastery_k_chwd_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_chwd_swift>
+  <TM_Mastery_k_chwd_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_chwd_anima>
+  <TM_Mastery_k_mgelw_frugal>Measured Form (+16 stamina)</TM_Mastery_k_mgelw_frugal>
+  <TM_Mastery_k_mgelw_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_mgelw_swift>
+  <TM_Mastery_k_mgelw_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_mgelw_anima>
+  <TM_Mastery_k_cdpw_frugal>Measured Form (+10 stamina)</TM_Mastery_k_cdpw_frugal>
+  <TM_Mastery_k_cdpw_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_cdpw_swift>
+  <TM_Mastery_k_cdpw_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_cdpw_anima>
+  <TM_Mastery_k_tpilw_frugal>Measured Form (+10 stamina)</TM_Mastery_k_tpilw_frugal>
+  <TM_Mastery_k_tpilw_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_tpilw_swift>
+  <TM_Mastery_k_tpilw_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_tpilw_anima>
+  <TM_Mastery_k_cdevw_frugal>Measured Form (+10 stamina)</TM_Mastery_k_cdevw_frugal>
+  <TM_Mastery_k_cdevw_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_cdevw_swift>
+  <TM_Mastery_k_cdevw_void>Void Haze (releases Void Haze)</TM_Mastery_k_cdevw_void>
+  <TM_Mastery_k_rexp_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_rexp_heavy>
+  <TM_Mastery_k_rexp_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_rexp_wide>
+  <TM_Mastery_k_rexp_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_rexp_wild>
+  <TM_Mastery_k_ftrap_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_ftrap_heavy>
+  <TM_Mastery_k_ftrap_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_ftrap_wide>
+  <TM_Mastery_k_ftrap_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_ftrap_wild>
+  <TM_Mastery_k_etrap_frugal>Measured Form (+14 stamina)</TM_Mastery_k_etrap_frugal>
+  <TM_Mastery_k_etrap_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_etrap_swift>
+  <TM_Mastery_k_etrap_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_etrap_wild>
+  <TM_Mastery_k_fltrp_frugal>Measured Form (+14 stamina)</TM_Mastery_k_fltrp_frugal>
+  <TM_Mastery_k_fltrp_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_fltrp_swift>
+  <TM_Mastery_k_fltrp_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_fltrp_wild>
+  <TM_Mastery_k_strp_frugal>Measured Form (+14 stamina)</TM_Mastery_k_strp_frugal>
+  <TM_Mastery_k_strp_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_strp_swift>
+  <TM_Mastery_k_strp_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_strp_wild>
+  <TM_Mastery_k_mnmine_frugal>Measured Form (+8 stamina)</TM_Mastery_k_mnmine_frugal>
+  <TM_Mastery_k_mnmine_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_mnmine_swift>
+  <TM_Mastery_k_mnmine_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_mnmine_wild>
+  <TM_Mastery_k_ghook_frugal>Measured Form (+8 stamina)</TM_Mastery_k_ghook_frugal>
+  <TM_Mastery_k_ghook_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_ghook_swift>
+  <TM_Mastery_k_ghook_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_ghook_gale>
+  <TM_Mastery_k_assas_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_assas_heavy>
+  <TM_Mastery_k_assas_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_assas_swift>
+  <TM_Mastery_k_assas_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_assas_void>
+  <TM_Mastery_k_clarn_frugal>Measured Form (+10 stamina)</TM_Mastery_k_clarn_frugal>
+  <TM_Mastery_k_clarn_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_clarn_swift>
+  <TM_Mastery_k_clarn_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_clarn_anima>
+  <TM_Mastery_k_barba_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_barba_heavy>
+  <TM_Mastery_k_barba_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_barba_swift>
+  <TM_Mastery_k_barba_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_barba_necro>
+  <TM_Mastery_k_poisa_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_poisa_heavy>
+  <TM_Mastery_k_poisa_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_poisa_swift>
+  <TM_Mastery_k_poisa_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_poisa_necro>
+  <TM_Mastery_k_firea_scorch>Scorched Force (+28% dmg)</TM_Mastery_k_firea_scorch>
+  <TM_Mastery_k_firea_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_firea_swift>
+  <TM_Mastery_k_firea_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_firea_wild>
+  <TM_Mastery_k_arca_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_arca_heavy>
+  <TM_Mastery_k_arca_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_arca_swift>
+  <TM_Mastery_k_arca_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_arca_wild>
+  <TM_Mastery_k_cgas_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_cgas_heavy>
+  <TM_Mastery_k_cgas_wide>Wide Reach (+28% radius, -20% CD)</TM_Mastery_k_cgas_wide>
+  <TM_Mastery_k_cgas_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_cgas_necro>
+  <TM_Mastery_k_needl_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_needl_heavy>
+  <TM_Mastery_k_needl_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_needl_swift>
+  <TM_Mastery_k_needl_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_needl_void>
+  <TM_Mastery_k_calld_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_calld_heavy>
+  <TM_Mastery_k_calld_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_calld_swift>
+  <TM_Mastery_k_calld_ley>Leyline Resonance (+12% dmg, releases Anima Grace)</TM_Mastery_k_calld_ley>
+  <TM_Mastery_k_cripp_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_cripp_heavy>
+  <TM_Mastery_k_cripp_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_cripp_swift>
+  <TM_Mastery_k_cripp_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_cripp_void>
+  <TM_Mastery_k_qshot_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_qshot_heavy>
+  <TM_Mastery_k_qshot_swift>Swift Rhythm (-25% stamina, -30% CD)</TM_Mastery_k_qshot_swift>
+  <TM_Mastery_k_qshot_gale>Gale Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_qshot_gale>
+  <TM_Mastery_k_mshot_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_mshot_heavy>
+  <TM_Mastery_k_mshot_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_mshot_swift>
+  <TM_Mastery_k_mshot_gale>Gale Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_mshot_gale>
+  <TM_Mastery_k_barrg_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_barrg_heavy>
+  <TM_Mastery_k_barrg_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_barrg_swift>
+  <TM_Mastery_k_barrg_gale>Gale Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_barrg_gale>
+  <TM_Mastery_k_garrw_frugal>Measured Form (+5 stamina)</TM_Mastery_k_garrw_frugal>
+  <TM_Mastery_k_garrw_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_garrw_swift>
+  <TM_Mastery_k_garrw_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_garrw_gale>
+  <TM_Mastery_k_mvow_frugal>Measured Form (+8 stamina)</TM_Mastery_k_mvow_frugal>
+  <TM_Mastery_k_mvow_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_mvow_swift>
+  <TM_Mastery_k_mvow_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_mvow_ley>
+  <TM_Mastery_k_thwak_heavy>Heavy Impact (+50% dmg)</TM_Mastery_k_thwak_heavy>
+  <TM_Mastery_k_thwak_swift>Swift Rhythm (-25% stamina, -30% CD)</TM_Mastery_k_thwak_swift>
+  <TM_Mastery_k_thwak_wild>Wild Surge (+20% dmg, releases Wild Surge)</TM_Mastery_k_thwak_wild>
+  <TM_Mastery_k_tstep_heavy>Heavy Impact (+50% dmg)</TM_Mastery_k_tstep_heavy>
+  <TM_Mastery_k_tstep_swift>Swift Rhythm (-25% stamina, -30% CD)</TM_Mastery_k_tstep_swift>
+  <TM_Mastery_k_tstep_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_tstep_gale>
+  <TM_Mastery_k_ptoss_heavy>Heavy Impact (+50% dmg)</TM_Mastery_k_ptoss_heavy>
+  <TM_Mastery_k_ptoss_swift>Swift Rhythm (-25% stamina, -30% CD)</TM_Mastery_k_ptoss_swift>
+  <TM_Mastery_k_ptoss_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_ptoss_wild>
+  <TM_Mastery_k_kword_frugal>Measured Form (+10 stamina)</TM_Mastery_k_kword_frugal>
+  <TM_Mastery_k_kword_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_kword_swift>
+  <TM_Mastery_k_kword_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_kword_anima>
+  <TM_Mastery_k_mword_frugal>Measured Form (+10 stamina)</TM_Mastery_k_mword_frugal>
+  <TM_Mastery_k_mword_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_mword_swift>
+  <TM_Mastery_k_mword_void>Void Haze (releases Void Haze)</TM_Mastery_k_mword_void>
+  <TM_Mastery_k_fpose_frugal>Measured Form (+18 stamina)</TM_Mastery_k_fpose_frugal>
+  <TM_Mastery_k_fpose_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_fpose_swift>
+  <TM_Mastery_k_fpose_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_fpose_anima>
+  <TM_Mastery_k_tband_frugal>Measured Form (+8 stamina)</TM_Mastery_k_tband_frugal>
+  <TM_Mastery_k_tband_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_tband_swift>
+  <TM_Mastery_k_tband_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_tband_anima>
+  <TM_Mastery_k_bblk_firm>Fortified Hold (+8 stamina)</TM_Mastery_k_bblk_firm>
+  <TM_Mastery_k_bblk_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_bblk_swift>
+  <TM_Mastery_k_bblk_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_bblk_anima>
+  <TM_Mastery_k_jab_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_jab_heavy>
+  <TM_Mastery_k_jab_swift>Swift Rhythm (-25% stamina, -30% CD)</TM_Mastery_k_jab_swift>
+  <TM_Mastery_k_jab_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_jab_wild>
+  <TM_Mastery_k_lhook_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_lhook_heavy>
+  <TM_Mastery_k_lhook_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_lhook_swift>
+  <TM_Mastery_k_lhook_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_lhook_wild>
+  <TM_Mastery_k_ucut_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_ucut_heavy>
+  <TM_Mastery_k_ucut_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_ucut_swift>
+  <TM_Mastery_k_ucut_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_ucut_wild>
+  <TM_Mastery_k_bslam_heavy>Heavy Impact (+14 stamina)</TM_Mastery_k_bslam_heavy>
+  <TM_Mastery_k_bslam_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_bslam_swift>
+  <TM_Mastery_k_bslam_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_bslam_wild>
+  <TM_Mastery_k_hbutt_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_hbutt_heavy>
+  <TM_Mastery_k_hbutt_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_hbutt_swift>
+  <TM_Mastery_k_hbutt_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_hbutt_wild>
+  <TM_Mastery_k_hmak_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_hmak_heavy>
+  <TM_Mastery_k_hmak_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_hmak_swift>
+  <TM_Mastery_k_hmak_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_hmak_wild>
+  <TM_Mastery_k_cblow_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_cblow_heavy>
+  <TM_Mastery_k_cblow_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_cblow_swift>
+  <TM_Mastery_k_cblow_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_cblow_void>
+  <TM_Mastery_k_rthrw_heavy>Heavy Impact (+35% dmg)</TM_Mastery_k_rthrw_heavy>
+  <TM_Mastery_k_rthrw_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_rthrw_swift>
+  <TM_Mastery_k_rthrw_wild>Wild Surge (+15% dmg, releases Wild Surge)</TM_Mastery_k_rthrw_wild>
+  <TM_Mastery_k_spnch_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_spnch_heavy>
+  <TM_Mastery_k_spnch_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_spnch_swift>
+  <TM_Mastery_k_spnch_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_spnch_void>
+  <TM_Mastery_k_tkdwn_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_tkdwn_heavy>
+  <TM_Mastery_k_tkdwn_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_tkdwn_swift>
+  <TM_Mastery_k_tkdwn_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_tkdwn_wild>
+  <TM_Mastery_k_fpnch_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_fpnch_heavy>
+  <TM_Mastery_k_fpnch_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_fpnch_swift>
+  <TM_Mastery_k_fpnch_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_fpnch_wild>
+  <TM_Mastery_k_sovld_frugal>Measured Form (+14 stamina)</TM_Mastery_k_sovld_frugal>
+  <TM_Mastery_k_sovld_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_sovld_swift>
+  <TM_Mastery_k_sovld_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_sovld_wild>
+  <TM_Mastery_k_dneg_frugal>Measured Form (+22 stamina)</TM_Mastery_k_dneg_frugal>
+  <TM_Mastery_k_dneg_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_dneg_swift>
+  <TM_Mastery_k_dneg_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_dneg_anima>
+  <TM_Mastery_k_gchal_frugal>Measured Form (+10 stamina)</TM_Mastery_k_gchal_frugal>
+  <TM_Mastery_k_gchal_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_gchal_swift>
+  <TM_Mastery_k_gchal_void>Void Haze (releases Void Haze)</TM_Mastery_k_gchal_void>
+  <TM_Mastery_k_shst_firm>Fortified Hold (+8 stamina)</TM_Mastery_k_shst_firm>
+  <TM_Mastery_k_shst_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_shst_swift>
+  <TM_Mastery_k_shst_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_shst_anima>
+  <TM_Mastery_k_hshot_heavy>Heavy Impact (+40% dmg)</TM_Mastery_k_hshot_heavy>
+  <TM_Mastery_k_hshot_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_hshot_swift>
+  <TM_Mastery_k_hshot_void>Void Haze (releases Void Haze)</TM_Mastery_k_hshot_void>
+  <TM_Mastery_k_tung_frugal>Measured Form (+14 stamina)</TM_Mastery_k_tung_frugal>
+  <TM_Mastery_k_tung_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_tung_swift>
+  <TM_Mastery_k_tung_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_tung_anima>
+  <TM_Mastery_k_pvol_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_pvol_heavy>
+  <TM_Mastery_k_pvol_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_pvol_wide>
+  <TM_Mastery_k_pvol_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_pvol_necro>
+  <TM_Mastery_k_bedge_frugal>Measured Form (+6 stamina)</TM_Mastery_k_bedge_frugal>
+  <TM_Mastery_k_bedge_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_bedge_swift>
+  <TM_Mastery_k_bedge_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_bedge_gale>
+  <TM_Mastery_k_mtrn_frugal>Measured Form (+14 stamina)</TM_Mastery_k_mtrn_frugal>
+  <TM_Mastery_k_mtrn_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_mtrn_swift>
+  <TM_Mastery_k_mtrn_ley>Leyline Resonance (+12 stamina at ≥60% Aether, releases Anima Grace)</TM_Mastery_k_mtrn_ley>
+  <TM_Mastery_k_veng_surge>Vital Surge (+18 stamina)</TM_Mastery_k_veng_surge>
+  <TM_Mastery_k_veng_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_veng_swift>
+  <TM_Mastery_k_veng_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_veng_wild>
+  <TM_Mastery_k_hbolt_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_hbolt_heavy>
+  <TM_Mastery_k_hbolt_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_hbolt_swift>
+  <TM_Mastery_k_hbolt_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_hbolt_anima>
+  <TM_Mastery_k_retrib_firm>Fortified Hold (+18 stamina)</TM_Mastery_k_retrib_firm>
+  <TM_Mastery_k_retrib_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_retrib_swift>
+  <TM_Mastery_k_retrib_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_retrib_anima>
+  <TM_Mastery_k_ohaj_heavy>Heavy Impact (+35% dmg)</TM_Mastery_k_ohaj_heavy>
+  <TM_Mastery_k_ohaj_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_ohaj_swift>
+  <TM_Mastery_k_ohaj_anima>Anima Grace (+15% dmg, releases Anima Grace)</TM_Mastery_k_ohaj_anima>
+  <TM_Mastery_k_shizu_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_shizu_heavy>
+  <TM_Mastery_k_shizu_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_shizu_swift>
+  <TM_Mastery_k_shizu_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_shizu_anima>
+  <TM_Mastery_k_exorc_pure>Pure Vessel (+10 stamina)</TM_Mastery_k_exorc_pure>
+  <TM_Mastery_k_exorc_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_exorc_swift>
+  <TM_Mastery_k_exorc_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_exorc_anima>
+  <TM_Mastery_k_ssalt_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_ssalt_heavy>
+  <TM_Mastery_k_ssalt_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_ssalt_wide>
+  <TM_Mastery_k_ssalt_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_ssalt_anima>
+  <TM_Mastery_k_wdeval_firm>Fortified Hold (+8 stamina)</TM_Mastery_k_wdeval_firm>
+  <TM_Mastery_k_wdeval_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_wdeval_swift>
+  <TM_Mastery_k_wdeval_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_wdeval_anima>
+  <TM_Mastery_k_sealp_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_sealp_heavy>
+  <TM_Mastery_k_sealp_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_sealp_wide>
+  <TM_Mastery_k_sealp_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_sealp_anima>
+  <TM_Mastery_k_expsl_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_expsl_heavy>
+  <TM_Mastery_k_expsl_wide>Wide Reach (+25% radius, -25% CD)</TM_Mastery_k_expsl_wide>
+  <TM_Mastery_k_expsl_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_expsl_wild>
+  <TM_Mastery_k_absol_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_absol_heavy>
+  <TM_Mastery_k_absol_wide>Wide Reach (+22% radius, -20% CD)</TM_Mastery_k_absol_wide>
+  <TM_Mastery_k_absol_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_absol_anima>
+  <TM_Mastery_k_ofuda_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_ofuda_heavy>
+  <TM_Mastery_k_ofuda_wide>Wide Reach (+22% radius, -20% CD)</TM_Mastery_k_ofuda_wide>
+  <TM_Mastery_k_ofuda_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_ofuda_anima>
+  <TM_Mastery_k_darmsh_heavy>Heavy Impact (+40% dmg)</TM_Mastery_k_darmsh_heavy>
+  <TM_Mastery_k_darmsh_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_darmsh_swift>
+  <TM_Mastery_k_darmsh_void>Void Haze (releases Void Haze)</TM_Mastery_k_darmsh_void>
+  <TM_Mastery_k_vowsil_ease>Smooth Recovery (+6 stamina)</TM_Mastery_k_vowsil_ease>
+  <TM_Mastery_k_vowsil_swift>Swift Rhythm (-30% CD)</TM_Mastery_k_vowsil_swift>
+  <TM_Mastery_k_vowsil_void>Void Haze (releases Void Haze)</TM_Mastery_k_vowsil_void>
+  <TM_Mastery_k_shbind_frugal>Measured Form (+8 stamina)</TM_Mastery_k_shbind_frugal>
+  <TM_Mastery_k_shbind_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_shbind_swift>
+  <TM_Mastery_k_shbind_void>Void Haze (releases Void Haze)</TM_Mastery_k_shbind_void>
+  <TM_Mastery_k_darmbl_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_darmbl_heavy>
+  <TM_Mastery_k_darmbl_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_darmbl_swift>
+  <TM_Mastery_k_darmbl_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_darmbl_void>
+  <TM_Mastery_k_chpsht_heavy>Heavy Impact (+40% dmg)</TM_Mastery_k_chpsht_heavy>
+  <TM_Mastery_k_chpsht_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_chpsht_swift>
+  <TM_Mastery_k_chpsht_void>Void Haze (releases Void Haze)</TM_Mastery_k_chpsht_void>
+  <TM_Mastery_k_mbane_frugal>Measured Form (+8 stamina)</TM_Mastery_k_mbane_frugal>
+  <TM_Mastery_k_mbane_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_mbane_swift>
+  <TM_Mastery_k_mbane_void>Void Haze (releases Void Haze)</TM_Mastery_k_mbane_void>
+  <TM_Mastery_k_repos_frugal>Measured Form (+8 stamina)</TM_Mastery_k_repos_frugal>
+  <TM_Mastery_k_repos_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_repos_swift>
+  <TM_Mastery_k_repos_void>Void Haze (releases Void Haze)</TM_Mastery_k_repos_void>
+  <TM_Mastery_k_ddagg_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_ddagg_heavy>
+  <TM_Mastery_k_ddagg_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_ddagg_swift>
+  <TM_Mastery_k_ddagg_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_ddagg_void>
+  <TM_Mastery_k_esurge_frugal>Measured Form (+14 stamina)</TM_Mastery_k_esurge_frugal>
+  <TM_Mastery_k_esurge_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_esurge_swift>
+  <TM_Mastery_k_esurge_void>Void Haze (releases Void Haze)</TM_Mastery_k_esurge_void>
+  <TM_Mastery_k_expen_frugal>Measured Form (+20 stamina)</TM_Mastery_k_expen_frugal>
+  <TM_Mastery_k_expen_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_expen_swift>
+  <TM_Mastery_k_expen_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_expen_ley>
+  <TM_Mastery_k_aolgt_surge>Vital Surge (+6 stamina)</TM_Mastery_k_aolgt_surge>
+  <TM_Mastery_k_aolgt_swift>Swift Rhythm (-30% CD)</TM_Mastery_k_aolgt_swift>
+  <TM_Mastery_k_aolgt_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_aolgt_anima>
+  <TM_Mastery_k_wdark_surge>Vital Surge (+6 stamina)</TM_Mastery_k_wdark_surge>
+  <TM_Mastery_k_wdark_swift>Swift Rhythm (-30% CD)</TM_Mastery_k_wdark_swift>
+  <TM_Mastery_k_wdark_void>Void Haze (releases Void Haze)</TM_Mastery_k_wdark_void>
+  <TM_Mastery_k_twil_surge>Vital Surge (+10 stamina)</TM_Mastery_k_twil_surge>
+  <TM_Mastery_k_twil_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_twil_swift>
+  <TM_Mastery_k_twil_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_twil_ley>
+  <TM_Mastery_k_dskst_frugal>Measured Form (+8 stamina)</TM_Mastery_k_dskst_frugal>
+  <TM_Mastery_k_dskst_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_dskst_swift>
+  <TM_Mastery_k_dskst_void>Void Haze (releases Void Haze)</TM_Mastery_k_dskst_void>
+  <TM_Mastery_k_eclip_wide>Wide Reach (+20% radius)</TM_Mastery_k_eclip_wide>
+  <TM_Mastery_k_eclip_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_eclip_swift>
+  <TM_Mastery_k_eclip_void>Void Haze (releases Void Haze)</TM_Mastery_k_eclip_void>
+  <TM_Mastery_k_umbra_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_umbra_heavy>
+  <TM_Mastery_k_umbra_swift>Swift Rhythm (-22% stamina, -30% CD)</TM_Mastery_k_umbra_swift>
+  <TM_Mastery_k_umbra_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_umbra_void>
+  <TM_Mastery_k_nfall_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_nfall_heavy>
+  <TM_Mastery_k_nfall_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_nfall_swift>
+  <TM_Mastery_k_nfall_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_nfall_void>
+  <TM_Mastery_k_labond_frugal>Measured Form (+6 stamina)</TM_Mastery_k_labond_frugal>
+  <TM_Mastery_k_labond_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_labond_swift>
+  <TM_Mastery_k_labond_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_labond_anima>
+  <TM_Mastery_k_astorm_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_astorm_heavy>
+  <TM_Mastery_k_astorm_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_astorm_wide>
+  <TM_Mastery_k_astorm_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_astorm_wild>
+  <TM_Mastery_k_disch_volt>High Voltage (+28% dmg)</TM_Mastery_k_disch_volt>
+  <TM_Mastery_k_disch_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_disch_swift>
+  <TM_Mastery_k_disch_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_disch_wild>
+  <TM_Mastery_k_levfl_frugal>Measured Form (+12 stamina)</TM_Mastery_k_levfl_frugal>
+  <TM_Mastery_k_levfl_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_levfl_swift>
+  <TM_Mastery_k_levfl_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_levfl_wild>
+  <TM_Mastery_k_tcall_volt>High Voltage (+30% dmg)</TM_Mastery_k_tcall_volt>
+  <TM_Mastery_k_tcall_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_tcall_swift>
+  <TM_Mastery_k_tcall_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_tcall_wild>
+  <TM_Mastery_k_fulmi_volt>High Voltage (+28% dmg)</TM_Mastery_k_fulmi_volt>
+  <TM_Mastery_k_fulmi_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_fulmi_swift>
+  <TM_Mastery_k_fulmi_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_fulmi_wild>
+  <TM_Mastery_k_taegs_firm>Fortified Hold (+14 stamina)</TM_Mastery_k_taegs_firm>
+  <TM_Mastery_k_taegs_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_taegs_swift>
+  <TM_Mastery_k_taegs_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_taegs_wild>
+  <TM_Mastery_k_chrsh_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_chrsh_heavy>
+  <TM_Mastery_k_chrsh_swift>Swift Rhythm (-22% mana, -25% CD)</TM_Mastery_k_chrsh_swift>
+  <TM_Mastery_k_chrsh_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_chrsh_void>
+  <TM_Mastery_k_kneel_frugal>Measured Form (+8 stamina)</TM_Mastery_k_kneel_frugal>
+  <TM_Mastery_k_kneel_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_kneel_swift>
+  <TM_Mastery_k_kneel_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_kneel_ley>
+  <TM_Mastery_k_fact_ease>Smooth Recovery (+5 stamina)</TM_Mastery_k_fact_ease>
+  <TM_Mastery_k_fact_swift>Swift Rhythm (-30% CD)</TM_Mastery_k_fact_swift>
+  <TM_Mastery_k_fact_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_fact_gale>
+  <TM_Mastery_k_drnsh_frugal>Measured Form (+12 stamina)</TM_Mastery_k_drnsh_frugal>
+  <TM_Mastery_k_drnsh_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_drnsh_swift>
+  <TM_Mastery_k_drnsh_void>Void Haze (releases Void Haze)</TM_Mastery_k_drnsh_void>
+  <TM_Mastery_k_hfire_heavy>Heavy Impact (+40% dmg)</TM_Mastery_k_hfire_heavy>
+  <TM_Mastery_k_hfire_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_hfire_swift>
+  <TM_Mastery_k_hfire_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_hfire_wild>
+  <TM_Mastery_k_unld_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_unld_heavy>
+  <TM_Mastery_k_unld_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_unld_swift>
+  <TM_Mastery_k_unld_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_unld_wild>
+  <TM_Mastery_k_djudgd_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_djudgd_heavy>
+  <TM_Mastery_k_djudgd_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_djudgd_swift>
+  <TM_Mastery_k_djudgd_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_djudgd_void>
+  <TM_Mastery_k_oitc_frugal>Measured Form (+14 stamina)</TM_Mastery_k_oitc_frugal>
+  <TM_Mastery_k_oitc_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_oitc_swift>
+  <TM_Mastery_k_oitc_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_oitc_ley>
+  <TM_Mastery_k_ghookd_frugal>Measured Form (+8 stamina)</TM_Mastery_k_ghookd_frugal>
+  <TM_Mastery_k_ghookd_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_ghookd_swift>
+  <TM_Mastery_k_ghookd_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_ghookd_gale>
+  <TM_Mastery_k_ssteal_frugal>Measured Form (+4 stamina)</TM_Mastery_k_ssteal_frugal>
+  <TM_Mastery_k_ssteal_swift>Swift Rhythm (-25% stamina)</TM_Mastery_k_ssteal_swift>
+  <TM_Mastery_k_ssteal_void>Void Haze (releases Void Haze)</TM_Mastery_k_ssteal_void>
+  <TM_Mastery_k_absorb_frugal>Measured Form (+10 stamina)</TM_Mastery_k_absorb_frugal>
+  <TM_Mastery_k_absorb_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_absorb_swift>
+  <TM_Mastery_k_absorb_void>Void Haze (releases Void Haze)</TM_Mastery_k_absorb_void>
+  <TM_Mastery_k_tease_frugal>Measured Form (+12 stamina)</TM_Mastery_k_tease_frugal>
+  <TM_Mastery_k_tease_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_tease_swift>
+  <TM_Mastery_k_tease_void>Void Haze (releases Void Haze)</TM_Mastery_k_tease_void>
+  <TM_Mastery_k_scloak_frugal>Measured Form (+10 stamina)</TM_Mastery_k_scloak_frugal>
+  <TM_Mastery_k_scloak_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_scloak_swift>
+  <TM_Mastery_k_scloak_void>Void Haze (releases Void Haze)</TM_Mastery_k_scloak_void>
+  <TM_Mastery_k_jump_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_jump_heavy>
+  <TM_Mastery_k_jump_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_jump_swift>
+  <TM_Mastery_k_jump_gale>Gale Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_jump_gale>
+  <TM_Mastery_k_spine_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_spine_heavy>
+  <TM_Mastery_k_spine_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_spine_swift>
+  <TM_Mastery_k_spine_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_spine_wild>
+  <TM_Mastery_k_dfdive_scorch>Scorched Force (+28% dmg)</TM_Mastery_k_dfdive_scorch>
+  <TM_Mastery_k_dfdive_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_dfdive_wide>
+  <TM_Mastery_k_dfdive_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_dfdive_wild>
+  <TM_Mastery_k_spdive_frugal>Measured Form (+14 stamina)</TM_Mastery_k_spdive_frugal>
+  <TM_Mastery_k_spdive_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_spdive_swift>
+  <TM_Mastery_k_spdive_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_spdive_wild>
+  <TM_Mastery_k_mirdve_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_mirdve_heavy>
+  <TM_Mastery_k_mirdve_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_mirdve_wide>
+  <TM_Mastery_k_mirdve_gale>Gale Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_mirdve_gale>
+  <TM_Mastery_k_sthrst_heavy>Heavy Impact (+35% dmg)</TM_Mastery_k_sthrst_heavy>
+  <TM_Mastery_k_sthrst_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_sthrst_swift>
+  <TM_Mastery_k_sthrst_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_sthrst_gale>
+  <TM_Mastery_k_disemb_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_disemb_heavy>
+  <TM_Mastery_k_disemb_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_disemb_swift>
+  <TM_Mastery_k_disemb_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_disemb_necro>
+  <TM_Mastery_k_geirs_frugal>Measured Form (+10 stamina)</TM_Mastery_k_geirs_frugal>
+  <TM_Mastery_k_geirs_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_geirs_swift>
+  <TM_Mastery_k_geirs_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_geirs_wild>
+  <TM_Mastery_k_ejump_frugal>Measured Form (+5 stamina)</TM_Mastery_k_ejump_frugal>
+  <TM_Mastery_k_ejump_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_ejump_swift>
+  <TM_Mastery_k_ejump_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_ejump_gale>
+  <TM_Mastery_k_botd_frugal>Measured Form (+10 stamina)</TM_Mastery_k_botd_frugal>
+  <TM_Mastery_k_botd_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_botd_swift>
+  <TM_Mastery_k_botd_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_botd_wild>
+  <TM_Mastery_k_sdive_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_sdive_heavy>
+  <TM_Mastery_k_sdive_wide>Wide Reach (+22% radius, -20% CD)</TM_Mastery_k_sdive_wide>
+  <TM_Mastery_k_sdive_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_sdive_wild>
+  <TM_Mastery_k_pickp_frugal>Measured Form (+8 stamina)</TM_Mastery_k_pickp_frugal>
+  <TM_Mastery_k_pickp_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_pickp_swift>
+  <TM_Mastery_k_pickp_void>Void Haze (releases Void Haze)</TM_Mastery_k_pickp_void>
+  <TM_Mastery_k_reld_frugal>Measured Form (+12 stamina)</TM_Mastery_k_reld_frugal>
+  <TM_Mastery_k_reld_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_reld_swift>
+  <TM_Mastery_k_reld_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_reld_wild>
+  <TM_Mastery_k_acall_surge>Vital Surge (+10 stamina)</TM_Mastery_k_acall_surge>
+  <TM_Mastery_k_acall_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_acall_swift>
+  <TM_Mastery_k_acall_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_acall_ley>
+  <TM_Mastery_k_dzone_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_dzone_heavy>
+  <TM_Mastery_k_dzone_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_dzone_swift>
+  <TM_Mastery_k_dzone_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_dzone_wild>
+  <TM_Mastery_k_brsh_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_brsh_heavy>
+  <TM_Mastery_k_brsh_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_brsh_swift>
+  <TM_Mastery_k_brsh_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_brsh_wild>
+  <TM_Mastery_k_rdiv_frugal>Measured Form (+8 stamina)</TM_Mastery_k_rdiv_frugal>
+  <TM_Mastery_k_rdiv_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_rdiv_swift>
+  <TM_Mastery_k_rdiv_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_rdiv_wild>
+  <TM_Mastery_k_sbrk_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_sbrk_heavy>
+  <TM_Mastery_k_sbrk_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_sbrk_wide>
+  <TM_Mastery_k_sbrk_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_sbrk_wild>
+  <TM_Mastery_k_bshk_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_bshk_heavy>
+  <TM_Mastery_k_bshk_wide>Wide Reach (+25% radius, -25% CD)</TM_Mastery_k_bshk_wide>
+  <TM_Mastery_k_bshk_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_bshk_wild>
+  <TM_Mastery_k_jrip_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_jrip_heavy>
+  <TM_Mastery_k_jrip_swift>Swift Rhythm (-30% CD, +5 stamina)</TM_Mastery_k_jrip_swift>
+  <TM_Mastery_k_jrip_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_jrip_wild>
+  <TM_Mastery_k_nebula_firm>Fortified Hold (+8 stamina)</TM_Mastery_k_nebula_firm>
+  <TM_Mastery_k_nebula_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_nebula_swift>
+  <TM_Mastery_k_nebula_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_nebula_anima>
+  <TM_Mastery_k_hvel_surge>Vital Surge (+6 stamina)</TM_Mastery_k_hvel_surge>
+  <TM_Mastery_k_hvel_swift>Swift Rhythm (-30% CD)</TM_Mastery_k_hvel_swift>
+  <TM_Mastery_k_hvel_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_hvel_wild>
+  <TM_Mastery_k_contin_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_contin_heavy>
+  <TM_Mastery_k_contin_wide>Wide Reach (+25% radius, -25% stamina)</TM_Mastery_k_contin_wide>
+  <TM_Mastery_k_contin_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_contin_wild>
+  <TM_Mastery_k_sbol_surge>Vital Surge (+14 stamina)</TM_Mastery_k_sbol_surge>
+  <TM_Mastery_k_sbol_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_sbol_swift>
+  <TM_Mastery_k_sbol_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_sbol_anima>
+  <TM_Mastery_k_ddown_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_ddown_heavy>
+  <TM_Mastery_k_ddown_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_ddown_wide>
+  <TM_Mastery_k_ddown_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_ddown_wild>
+  <TM_Mastery_k_hksht_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_hksht_heavy>
+  <TM_Mastery_k_hksht_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_hksht_swift>
+  <TM_Mastery_k_hksht_gale>Gale Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_hksht_gale>
+  <TM_Mastery_k_sndst_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_sndst_heavy>
+  <TM_Mastery_k_sndst_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_sndst_swift>
+  <TM_Mastery_k_sndst_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_sndst_wild>
+  <TM_Mastery_k_ngrit_firm>Fortified Hold (+8 stamina)</TM_Mastery_k_ngrit_firm>
+  <TM_Mastery_k_ngrit_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_ngrit_swift>
+  <TM_Mastery_k_ngrit_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_ngrit_anima>
+  <TM_Mastery_k_offst_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_offst_heavy>
+  <TM_Mastery_k_offst_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_offst_swift>
+  <TM_Mastery_k_offst_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_offst_void>
+  <TM_Mastery_k_hstabs_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_hstabs_heavy>
+  <TM_Mastery_k_hstabs_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_hstabs_swift>
+  <TM_Mastery_k_hstabs_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_hstabs_void>
+  <TM_Mastery_k_pbshn_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_pbshn_heavy>
+  <TM_Mastery_k_pbshn_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_pbshn_swift>
+  <TM_Mastery_k_pbshn_gale>Gale Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_pbshn_gale>
+  <TM_Mastery_k_hobl_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_hobl_heavy>
+  <TM_Mastery_k_hobl_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_hobl_swift>
+  <TM_Mastery_k_hobl_gale>Gale Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_hobl_gale>
+  <TM_Mastery_k_brarr_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_brarr_heavy>
+  <TM_Mastery_k_brarr_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_brarr_swift>
+  <TM_Mastery_k_brarr_gale>Gale Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_brarr_gale>
+  <TM_Mastery_k_shsht_heavy>Heavy Impact (+35% dmg)</TM_Mastery_k_shsht_heavy>
+  <TM_Mastery_k_shsht_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_shsht_swift>
+  <TM_Mastery_k_shsht_void>Void Haze (releases Void Haze)</TM_Mastery_k_shsht_void>
+  <TM_Mastery_k_suns_scorch>Scorched Force (+28% dmg)</TM_Mastery_k_suns_scorch>
+  <TM_Mastery_k_suns_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_suns_wide>
+  <TM_Mastery_k_suns_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_suns_wild>
+  <TM_Mastery_k_combs_scorch>Scorched Force (+25% dmg)</TM_Mastery_k_combs_scorch>
+  <TM_Mastery_k_combs_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_combs_wide>
+  <TM_Mastery_k_combs_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_combs_wild>
+  <TM_Mastery_k_gusta_surge>Vital Surge (+6 stamina)</TM_Mastery_k_gusta_surge>
+  <TM_Mastery_k_gusta_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_gusta_swift>
+  <TM_Mastery_k_gusta_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_gusta_gale>
+  <TM_Mastery_k_skirm_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_skirm_heavy>
+  <TM_Mastery_k_skirm_swift>Swift Rhythm (-30% CD)</TM_Mastery_k_skirm_swift>
+  <TM_Mastery_k_skirm_gale>Gale Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_skirm_gale>
+  <TM_Mastery_k_rflame_surge>Vital Surge (+10 stamina)</TM_Mastery_k_rflame_surge>
+  <TM_Mastery_k_rflame_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_rflame_swift>
+  <TM_Mastery_k_rflame_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_rflame_wild>
+  <TM_Mastery_k_larrw_flare>Radiant Flare (+25% dmg)</TM_Mastery_k_larrw_flare>
+  <TM_Mastery_k_larrw_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_larrw_wide>
+  <TM_Mastery_k_larrw_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_larrw_anima>
+  <TM_Mastery_k_hotsh_volt>High Voltage (+30% dmg)</TM_Mastery_k_hotsh_volt>
+  <TM_Mastery_k_hotsh_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_hotsh_swift>
+  <TM_Mastery_k_hotsh_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_hotsh_wild>
+  <TM_Mastery_k_hblst_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_hblst_heavy>
+  <TM_Mastery_k_hblst_swift>Swift Rhythm (-25% stamina)</TM_Mastery_k_hblst_swift>
+  <TM_Mastery_k_hblst_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_hblst_wild>
+  <TM_Mastery_k_gauss_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_gauss_heavy>
+  <TM_Mastery_k_gauss_swift>Swift Rhythm (-25% stamina)</TM_Mastery_k_gauss_swift>
+  <TM_Mastery_k_gauss_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_gauss_void>
+  <TM_Mastery_k_drill_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_drill_heavy>
+  <TM_Mastery_k_drill_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_drill_swift>
+  <TM_Mastery_k_drill_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_drill_wild>
+  <TM_Mastery_k_dril2_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_dril2_heavy>
+  <TM_Mastery_k_dril2_wide>Wide Reach (+28% radius, -20% CD)</TM_Mastery_k_dril2_wide>
+  <TM_Mastery_k_dril2_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_dril2_wild>
+  <TM_Mastery_k_splsh_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_splsh_heavy>
+  <TM_Mastery_k_splsh_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_splsh_swift>
+  <TM_Mastery_k_splsh_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_splsh_wild>
+  <TM_Mastery_k_reass_surge>Vital Surge (+10 stamina)</TM_Mastery_k_reass_surge>
+  <TM_Mastery_k_reass_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_reass_swift>
+  <TM_Mastery_k_reass_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_reass_wild>
+  <TM_Mastery_k_creld_surge>Vital Surge (+8 stamina)</TM_Mastery_k_creld_surge>
+  <TM_Mastery_k_creld_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_creld_swift>
+  <TM_Mastery_k_creld_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_creld_wild>
+  <TM_Mastery_k_hgrz_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_hgrz_heavy>
+  <TM_Mastery_k_hgrz_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_hgrz_swift>
+  <TM_Mastery_k_hgrz_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_hgrz_void>
+  <TM_Mastery_k_deton_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_deton_heavy>
+  <TM_Mastery_k_deton_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_deton_wide>
+  <TM_Mastery_k_deton_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_deton_wild>
+  <TM_Mastery_k_nansht_surge>Vital Surge (+8 stamina)</TM_Mastery_k_nansht_surge>
+  <TM_Mastery_k_nansht_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_nansht_swift>
+  <TM_Mastery_k_nansht_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_nansht_anima>
+  <TM_Mastery_k_flspl_scorch>Scorched Force (+28% dmg)</TM_Mastery_k_flspl_scorch>
+  <TM_Mastery_k_flspl_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_flspl_swift>
+  <TM_Mastery_k_flspl_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_flspl_wild>
+  <TM_Mastery_k_bstab_surge>Vital Surge (+10 stamina)</TM_Mastery_k_bstab_surge>
+  <TM_Mastery_k_bstab_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_bstab_swift>
+  <TM_Mastery_k_bstab_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_bstab_wild>
+  <TM_Mastery_k_orit_frugal>Measured Form (+10 stamina)</TM_Mastery_k_orit_frugal>
+  <TM_Mastery_k_orit_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_orit_swift>
+  <TM_Mastery_k_orit_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_orit_necro>
+  <TM_Mastery_k_dgrsp_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_dgrsp_heavy>
+  <TM_Mastery_k_dgrsp_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_dgrsp_swift>
+  <TM_Mastery_k_dgrsp_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_dgrsp_necro>
+  <TM_Mastery_k_adran_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_adran_heavy>
+  <TM_Mastery_k_adran_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_adran_wide>
+  <TM_Mastery_k_adran_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_adran_necro>
+  <TM_Mastery_k_tbn_firm>Fortified Hold (+16 stamina)</TM_Mastery_k_tbn_firm>
+  <TM_Mastery_k_tbn_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_tbn_swift>
+  <TM_Mastery_k_tbn_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_tbn_necro>
+  <TM_Mastery_k_wwind_frugal>Measured Form (+14 stamina)</TM_Mastery_k_wwind_frugal>
+  <TM_Mastery_k_wwind_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_wwind_swift>
+  <TM_Mastery_k_wwind_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_wwind_gale>
+  <TM_Mastery_k_tomah_heavy>Heavy Impact (+32% dmg)</TM_Mastery_k_tomah_heavy>
+  <TM_Mastery_k_tomah_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_tomah_swift>
+  <TM_Mastery_k_tomah_wild>Wild Surge (+15% dmg, releases Wild Surge)</TM_Mastery_k_tomah_wild>
+  <TM_Mastery_k_steye_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_steye_heavy>
+  <TM_Mastery_k_steye_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_steye_swift>
+  <TM_Mastery_k_steye_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_steye_wild>
+  <TM_Mastery_k_holmg_firm>Fortified Hold (+8 stamina)</TM_Mastery_k_holmg_firm>
+  <TM_Mastery_k_holmg_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_holmg_swift>
+  <TM_Mastery_k_holmg_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_holmg_anima>
+  <TM_Mastery_k_cfury_frugal>Measured Form (+12 stamina)</TM_Mastery_k_cfury_frugal>
+  <TM_Mastery_k_cfury_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_cfury_swift>
+  <TM_Mastery_k_cfury_void>Void Haze (releases Void Haze)</TM_Mastery_k_cfury_void>
+  <TM_Mastery_k_equil_frugal>Measured Form (+14 stamina)</TM_Mastery_k_equil_frugal>
+  <TM_Mastery_k_equil_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_equil_swift>
+  <TM_Mastery_k_equil_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_equil_anima>
+  <TM_Mastery_k_rawin_firm>Fortified Hold (+8 stamina)</TM_Mastery_k_rawin_firm>
+  <TM_Mastery_k_rawin_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_rawin_swift>
+  <TM_Mastery_k_rawin_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_rawin_anima>
+  <TM_Mastery_k_repri_firm>Fortified Hold (+8 stamina)</TM_Mastery_k_repri_firm>
+  <TM_Mastery_k_repri_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_repri_swift>
+  <TM_Mastery_k_repri_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_repri_anima>
+  <TM_Mastery_k_fclv_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_fclv_heavy>
+  <TM_Mastery_k_fclv_swift>Swift Rhythm (-25% CD, +5 stamina)</TM_Mastery_k_fclv_swift>
+  <TM_Mastery_k_fclv_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_fclv_wild>
+  <TM_Mastery_k_upheav_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_upheav_heavy>
+  <TM_Mastery_k_upheav_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_upheav_wide>
+  <TM_Mastery_k_upheav_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_upheav_wild>
+  <TM_Mastery_k_shelt_firm>Fortified Hold (+8 stamina)</TM_Mastery_k_shelt_firm>
+  <TM_Mastery_k_shelt_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_shelt_swift>
+  <TM_Mastery_k_shelt_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_shelt_anima>
+  <TM_Mastery_k_onslt_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_onslt_heavy>
+  <TM_Mastery_k_onslt_wide>Wide Reach (+25% radius, -28% CD)</TM_Mastery_k_onslt_wide>
+  <TM_Mastery_k_onslt_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_onslt_wild>
+  <TM_Mastery_k_infurw_surge>Vital Surge (+10 stamina)</TM_Mastery_k_infurw_surge>
+  <TM_Mastery_k_infurw_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_infurw_swift>
+  <TM_Mastery_k_infurw_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_infurw_wild>
+  <TM_Mastery_k_ichaos_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_ichaos_heavy>
+  <TM_Mastery_k_ichaos_wide>Wide Reach (+25% radius, -25% CD)</TM_Mastery_k_ichaos_wide>
+  <TM_Mastery_k_ichaos_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_ichaos_wild>
+  <TM_Mastery_k_sioff_surge>Vital Surge (+12 stamina)</TM_Mastery_k_sioff_surge>
+  <TM_Mastery_k_sioff_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_sioff_swift>
+  <TM_Mastery_k_sioff_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_sioff_anima>
+  <TM_Mastery_k_interv_frugal>Measured Form (+6 stamina)</TM_Mastery_k_interv_frugal>
+  <TM_Mastery_k_interv_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_interv_swift>
+  <TM_Mastery_k_interv_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_interv_anima>
+  <TM_Mastery_k_clem_pure>Pure Vessel (+14 stamina)</TM_Mastery_k_clem_pure>
+  <TM_Mastery_k_clem_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_clem_swift>
+  <TM_Mastery_k_clem_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_clem_anima>
+  <TM_Mastery_k_sentg_firm>Fortified Hold (+16 stamina)</TM_Mastery_k_sentg_firm>
+  <TM_Mastery_k_sentg_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_sentg_swift>
+  <TM_Mastery_k_sentg_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_sentg_anima>
+  <TM_Mastery_k_atone_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_atone_heavy>
+  <TM_Mastery_k_atone_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_atone_swift>
+  <TM_Mastery_k_atone_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_atone_anima>
+  <TM_Mastery_k_dveil_firm>Fortified Hold (+4 stamina)</TM_Mastery_k_dveil_firm>
+  <TM_Mastery_k_dveil_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_dveil_swift>
+  <TM_Mastery_k_dveil_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_dveil_anima>
+  <TM_Mastery_k_twill_surge>Vital Surge (+10 stamina)</TM_Mastery_k_twill_surge>
+  <TM_Mastery_k_twill_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_twill_swift>
+  <TM_Mastery_k_twill_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_twill_anima>
+  <TM_Mastery_k_requi_frugal>Measured Form (+16 stamina)</TM_Mastery_k_requi_frugal>
+  <TM_Mastery_k_requi_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_requi_swift>
+  <TM_Mastery_k_requi_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_requi_ley>
+  <TM_Mastery_k_confi_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_confi_heavy>
+  <TM_Mastery_k_confi_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_confi_wide>
+  <TM_Mastery_k_confi_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_confi_anima>
+  <TM_Mastery_k_epfrg_surge>Vital Surge (+12 stamina)</TM_Mastery_k_epfrg_surge>
+  <TM_Mastery_k_epfrg_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_epfrg_swift>
+  <TM_Mastery_k_epfrg_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_epfrg_wild>
+  <TM_Mastery_k_flcut_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_flcut_heavy>
+  <TM_Mastery_k_flcut_swift>Swift Rhythm (-25% stamina)</TM_Mastery_k_flcut_swift>
+  <TM_Mastery_k_flcut_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_flcut_wild>
+  <TM_Mastery_k_hlp_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_hlp_heavy>
+  <TM_Mastery_k_hlp_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_hlp_swift>
+  <TM_Mastery_k_hlp_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_hlp_wild>
+  <TM_Mastery_k_cburst_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_cburst_heavy>
+  <TM_Mastery_k_cburst_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_cburst_wide>
+  <TM_Mastery_k_cburst_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_cburst_wild>
+  <TM_Mastery_k_pblitz_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_pblitz_heavy>
+  <TM_Mastery_k_pblitz_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_pblitz_swift>
+  <TM_Mastery_k_pblitz_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_pblitz_wild>
+  <TM_Mastery_k_hshock_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_hshock_heavy>
+  <TM_Mastery_k_hshock_wide>Wide Reach (+22% radius, -20% CD)</TM_Mastery_k_hshock_wide>
+  <TM_Mastery_k_hshock_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_hshock_wild>
+  <TM_Mastery_k_ldisk_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_ldisk_heavy>
+  <TM_Mastery_k_ldisk_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_ldisk_swift>
+  <TM_Mastery_k_ldisk_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_ldisk_wild>
+  <TM_Mastery_k_coolb_frugal>Measured Form (+12 stamina)</TM_Mastery_k_coolb_frugal>
+  <TM_Mastery_k_coolb_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_coolb_swift>
+  <TM_Mastery_k_coolb_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_coolb_anima>
+  <TM_Mastery_k_copen_surge>Vital Surge (+10 stamina)</TM_Mastery_k_copen_surge>
+  <TM_Mastery_k_copen_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_copen_swift>
+  <TM_Mastery_k_copen_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_copen_wild>
+  <TM_Mastery_k_pwall_firm>Fortified Hold (+8 stamina)</TM_Mastery_k_pwall_firm>
+  <TM_Mastery_k_pwall_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_pwall_swift>
+  <TM_Mastery_k_pwall_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_pwall_anima>
+  <TM_Mastery_k_plcan_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_plcan_heavy>
+  <TM_Mastery_k_plcan_wide>Wide Reach (+22% radius, -20% CD)</TM_Mastery_k_plcan_wide>
+  <TM_Mastery_k_plcan_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_plcan_wild>
+  <TM_Mastery_k_apae_frugal>Measured Form (+10 stamina)</TM_Mastery_k_apae_frugal>
+  <TM_Mastery_k_apae_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_apae_swift>
+  <TM_Mastery_k_apae_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_apae_anima>
+  <TM_Mastery_k_mball_frugal>Measured Form (+20 stamina)</TM_Mastery_k_mball_frugal>
+  <TM_Mastery_k_mball_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_mball_swift>
+  <TM_Mastery_k_mball_ley>Leyline Resonance (+15 stamina at ≥60% Aether, releases Anima Grace)</TM_Mastery_k_mball_ley>
+  <TM_Mastery_k_wmin_frugal>Measured Form (+20 stamina)</TM_Mastery_k_wmin_frugal>
+  <TM_Mastery_k_wmin_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_wmin_swift>
+  <TM_Mastery_k_wmin_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_wmin_gale>
+  <TM_Mastery_k_nminn_pure>Pure Vessel (+12 stamina)</TM_Mastery_k_nminn_pure>
+  <TM_Mastery_k_nminn_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_nminn_swift>
+  <TM_Mastery_k_nminn_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_nminn_anima>
+  <TM_Mastery_k_empa_frugal>Measured Form (+10 stamina)</TM_Mastery_k_empa_frugal>
+  <TM_Mastery_k_empa_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_empa_swift>
+  <TM_Mastery_k_empa_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_empa_anima>
+  <TM_Mastery_k_swsng_frugal>Measured Form (+12 stamina)</TM_Mastery_k_swsng_frugal>
+  <TM_Mastery_k_swsng_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_swsng_swift>
+  <TM_Mastery_k_swsng_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_swsng_gale>
+  <TM_Mastery_k_misry_frugal>Measured Form (+4 stamina)</TM_Mastery_k_misry_frugal>
+  <TM_Mastery_k_misry_swift>Swift Rhythm (-25% stamina)</TM_Mastery_k_misry_swift>
+  <TM_Mastery_k_misry_void>Void Haze (releases Void Haze)</TM_Mastery_k_misry_void>
+  <TM_Mastery_k_bursht_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_bursht_heavy>
+  <TM_Mastery_k_bursht_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_bursht_swift>
+  <TM_Mastery_k_bursht_gale>Gale Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_bursht_gale>
+  <TM_Mastery_k_apexa_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_apexa_heavy>
+  <TM_Mastery_k_apexa_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_apexa_wide>
+  <TM_Mastery_k_apexa_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_apexa_anima>
+  <TM_Mastery_k_draw_surge>Vital Surge (+8 stamina)</TM_Mastery_k_draw_surge>
+  <TM_Mastery_k_draw_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_draw_swift>
+  <TM_Mastery_k_draw_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_draw_ley>
+  <TM_Mastery_k_spire_surge>Vital Surge (+8 stamina)</TM_Mastery_k_spire_surge>
+  <TM_Mastery_k_spire_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_spire_swift>
+  <TM_Mastery_k_spire_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_spire_wild>
+  <TM_Mastery_k_joker_surge>Vital Surge (+8 stamina)</TM_Mastery_k_joker_surge>
+  <TM_Mastery_k_joker_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_joker_swift>
+  <TM_Mastery_k_joker_void>Void Haze (releases Void Haze)</TM_Mastery_k_joker_void>
+  <TM_Mastery_k_vcard_surge>Vital Surge (+8 stamina)</TM_Mastery_k_vcard_surge>
+  <TM_Mastery_k_vcard_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_vcard_swift>
+  <TM_Mastery_k_vcard_void>Void Haze (releases Void Haze)</TM_Mastery_k_vcard_void>
+  <TM_Mastery_k_tbole_firm>Fortified Hold (+12 stamina)</TM_Mastery_k_tbole_firm>
+  <TM_Mastery_k_tbole_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_tbole_swift>
+  <TM_Mastery_k_tbole_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_tbole_anima>
+  <TM_Mastery_k_locr_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_locr_heavy>
+  <TM_Mastery_k_locr_wide>Wide Reach (+28% radius, -20% stamina)</TM_Mastery_k_locr_wide>
+  <TM_Mastery_k_locr_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_locr_necro>
+  <TM_Mastery_k_rroad_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_rroad_heavy>
+  <TM_Mastery_k_rroad_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_rroad_wide>
+  <TM_Mastery_k_rroad_ley>Leyline Resonance (+12% dmg, releases Anima Grace)</TM_Mastery_k_rroad_ley>
+  <TM_Mastery_k_dblst_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_dblst_heavy>
+  <TM_Mastery_k_dblst_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_dblst_wide>
+  <TM_Mastery_k_dblst_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_dblst_wild>
+  <TM_Mastery_k_jsht_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_jsht_heavy>
+  <TM_Mastery_k_jsht_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_jsht_wide>
+  <TM_Mastery_k_jsht_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_jsht_wild>
+  <TM_Mastery_k_hrock_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_hrock_heavy>
+  <TM_Mastery_k_hrock_wide>Wide Reach (+28% radius, -20% CD)</TM_Mastery_k_hrock_wide>
+  <TM_Mastery_k_hrock_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_hrock_wild>
+  <TM_Mastery_k_stifw_frugal>Measured Form (+16 stamina)</TM_Mastery_k_stifw_frugal>
+  <TM_Mastery_k_stifw_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_stifw_swift>
+  <TM_Mastery_k_stifw_void>Void Haze (releases Void Haze)</TM_Mastery_k_stifw_void>
+  <TM_Mastery_k_hcook_warm>Warm Comfort (+5 stamina)</TM_Mastery_k_hcook_warm>
+  <TM_Mastery_k_hcook_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_hcook_swift>
+  <TM_Mastery_k_hcook_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_hcook_anima>
+  <TM_Mastery_k_mcook_frugal>Measured Form (+10 stamina)</TM_Mastery_k_mcook_frugal>
+  <TM_Mastery_k_mcook_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_mcook_swift>
+  <TM_Mastery_k_mcook_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_mcook_anima>
+  <TM_Mastery_k_hroast_warm>Warm Comfort (+5 stamina)</TM_Mastery_k_hroast_warm>
+  <TM_Mastery_k_hroast_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_hroast_swift>
+  <TM_Mastery_k_hroast_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_hroast_anima>
+  <TM_Mastery_k_coffee_perk>Brisk Boost (+6 stamina)</TM_Mastery_k_coffee_perk>
+  <TM_Mastery_k_coffee_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_coffee_swift>
+  <TM_Mastery_k_coffee_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_coffee_ley>
+  <TM_Mastery_k_sich_frugal>Measured Form (+8 stamina)</TM_Mastery_k_sich_frugal>
+  <TM_Mastery_k_sich_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_sich_swift>
+  <TM_Mastery_k_sich_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_sich_wild>
+  <TM_Mastery_k_ktoss_frugal>Measured Form (+8 stamina)</TM_Mastery_k_ktoss_frugal>
+  <TM_Mastery_k_ktoss_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_ktoss_swift>
+  <TM_Mastery_k_ktoss_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_ktoss_necro>
+  <TM_Mastery_k_scook_frugal>Measured Form (+12 stamina)</TM_Mastery_k_scook_frugal>
+  <TM_Mastery_k_scook_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_scook_swift>
+  <TM_Mastery_k_scook_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_scook_wild>
+  <TM_Mastery_k_bpros_frugal>Measured Form (+14 stamina)</TM_Mastery_k_bpros_frugal>
+  <TM_Mastery_k_bpros_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_bpros_swift>
+  <TM_Mastery_k_bpros_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_bpros_wild>
+  <TM_Mastery_k_llant_frugal>Measured Form (+10 stamina)</TM_Mastery_k_llant_frugal>
+  <TM_Mastery_k_llant_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_llant_swift>
+  <TM_Mastery_k_llant_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_llant_anima>
+  <TM_Mastery_k_mexp_frugal>Measured Form (+10 stamina)</TM_Mastery_k_mexp_frugal>
+  <TM_Mastery_k_mexp_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_mexp_swift>
+  <TM_Mastery_k_mexp_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_mexp_wild>
+  <TM_Mastery_k_ssupp_frugal>Measured Form (+10 stamina)</TM_Mastery_k_ssupp_frugal>
+  <TM_Mastery_k_ssupp_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_ssupp_swift>
+  <TM_Mastery_k_ssupp_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_ssupp_anima>
+  <TM_Mastery_k_caltr_heavy>Heavy Impact (+35% dmg)</TM_Mastery_k_caltr_heavy>
+  <TM_Mastery_k_caltr_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_caltr_wide>
+  <TM_Mastery_k_caltr_void>Void Haze (releases Void Haze)</TM_Mastery_k_caltr_void>
+  <TM_Mastery_k_fsttr_scorch>Scorched Force (+30% dmg)</TM_Mastery_k_fsttr_scorch>
+  <TM_Mastery_k_fsttr_wide>Wide Reach (+28% radius, -22% CD)</TM_Mastery_k_fsttr_wide>
+  <TM_Mastery_k_fsttr_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_fsttr_wild>
+  <TM_Mastery_k_pclean_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_pclean_heavy>
+  <TM_Mastery_k_pclean_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_pclean_swift>
+  <TM_Mastery_k_pclean_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_pclean_void>
+  <TM_Mastery_k_calst_scorch>Scorched Force (+28% dmg)</TM_Mastery_k_calst_scorch>
+  <TM_Mastery_k_calst_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_calst_swift>
+  <TM_Mastery_k_calst_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_calst_wild>
+  <TM_Mastery_k_ambush_frugal>Measured Form (+22 stamina)</TM_Mastery_k_ambush_frugal>
+  <TM_Mastery_k_ambush_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_ambush_swift>
+  <TM_Mastery_k_ambush_void>Void Haze (releases Void Haze)</TM_Mastery_k_ambush_void>
+  <TM_Mastery_k_ccol_frugal>Measured Form (+10 stamina)</TM_Mastery_k_ccol_frugal>
+  <TM_Mastery_k_ccol_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_ccol_swift>
+  <TM_Mastery_k_ccol_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_ccol_wild>
+  <TM_Mastery_k_tomnt_frugal>Measured Form (+16 stamina)</TM_Mastery_k_tomnt_frugal>
+  <TM_Mastery_k_tomnt_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_tomnt_swift>
+  <TM_Mastery_k_tomnt_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_tomnt_anima>
+  <TM_Mastery_k_rolgt_frugal>Measured Form (+16 stamina)</TM_Mastery_k_rolgt_frugal>
+  <TM_Mastery_k_rolgt_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_rolgt_swift>
+  <TM_Mastery_k_rolgt_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_rolgt_wild>
+  <TM_Mastery_k_pchg_frugal>Measured Form (+8 stamina)</TM_Mastery_k_pchg_frugal>
+  <TM_Mastery_k_pchg_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_pchg_swift>
+  <TM_Mastery_k_pchg_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_pchg_wild>
+  <TM_Mastery_k_aptrp_frugal>Measured Form (+8 stamina)</TM_Mastery_k_aptrp_frugal>
+  <TM_Mastery_k_aptrp_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_aptrp_swift>
+  <TM_Mastery_k_aptrp_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_aptrp_necro>
+  <TM_Mastery_k_bigone_frugal>Measured Form (+20 stamina)</TM_Mastery_k_bigone_frugal>
+  <TM_Mastery_k_bigone_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_bigone_swift>
+  <TM_Mastery_k_bigone_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_bigone_wild>
+  <TM_Mastery_k_ambushc_frugal>Measured Form (+16 stamina)</TM_Mastery_k_ambushc_frugal>
+  <TM_Mastery_k_ambushc_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_ambushc_swift>
+  <TM_Mastery_k_ambushc_void>Void Haze (releases Void Haze)</TM_Mastery_k_ambushc_void>
+  <TM_Mastery_k_mspirt_frugal>Measured Form (+14 stamina)</TM_Mastery_k_mspirt_frugal>
+  <TM_Mastery_k_mspirt_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_mspirt_swift>
+  <TM_Mastery_k_mspirt_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_mspirt_anima>
+  <TM_Mastery_k_dmost_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_dmost_heavy>
+  <TM_Mastery_k_dmost_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_dmost_swift>
+  <TM_Mastery_k_dmost_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_dmost_wild>
+  <TM_Mastery_k_flup_scorch>Scorched Force (+28% dmg)</TM_Mastery_k_flup_scorch>
+  <TM_Mastery_k_flup_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_flup_swift>
+  <TM_Mastery_k_flup_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_flup_wild>
+  <TM_Mastery_k_lkick_volt>High Voltage (+28% dmg)</TM_Mastery_k_lkick_volt>
+  <TM_Mastery_k_lkick_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_lkick_swift>
+  <TM_Mastery_k_lkick_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_lkick_wild>
+  <TM_Mastery_k_tclap_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_tclap_heavy>
+  <TM_Mastery_k_tclap_wide>Wide Reach (+25% radius, -25% CD)</TM_Mastery_k_tclap_wide>
+  <TM_Mastery_k_tclap_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_tclap_wild>
+  <TM_Mastery_k_dwave_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_dwave_heavy>
+  <TM_Mastery_k_dwave_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_dwave_wide>
+  <TM_Mastery_k_dwave_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_dwave_wild>
+  <TM_Mastery_k_broth_surge>Vital Surge (+8 stamina)</TM_Mastery_k_broth_surge>
+  <TM_Mastery_k_broth_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_broth_swift>
+  <TM_Mastery_k_broth_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_broth_anima>
+  <TM_Mastery_k_hfist_surge>Vital Surge (+8 stamina)</TM_Mastery_k_hfist_surge>
+  <TM_Mastery_k_hfist_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_hfist_swift>
+  <TM_Mastery_k_hfist_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_hfist_gale>
+  <TM_Mastery_k_rbrk_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_rbrk_heavy>
+  <TM_Mastery_k_rbrk_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_rbrk_wide>
+  <TM_Mastery_k_rbrk_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_rbrk_wild>
+  <TM_Mastery_k_lancet_frugal>Measured Form (+8 stamina)</TM_Mastery_k_lancet_frugal>
+  <TM_Mastery_k_lancet_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_lancet_swift>
+  <TM_Mastery_k_lancet_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_lancet_necro>
+  <TM_Mastery_k_hstng_surge>Vital Surge (+6 stamina)</TM_Mastery_k_hstng_surge>
+  <TM_Mastery_k_hstng_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_hstng_swift>
+  <TM_Mastery_k_hstng_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_hstng_necro>
+  <TM_Mastery_k_darc_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_darc_heavy>
+  <TM_Mastery_k_darc_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_darc_swift>
+  <TM_Mastery_k_darc_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_darc_necro>
+  <TM_Mastery_k_gvine_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_gvine_heavy>
+  <TM_Mastery_k_gvine_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_gvine_swift>
+  <TM_Mastery_k_gvine_anima>Anima Grace (+12% dmg, releases Anima Grace)</TM_Mastery_k_gvine_anima>
+  <TM_Mastery_k_fleaf_surge>Vital Surge (+6 stamina)</TM_Mastery_k_fleaf_surge>
+  <TM_Mastery_k_fleaf_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_fleaf_swift>
+  <TM_Mastery_k_fleaf_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_fleaf_anima>
+  <TM_Mastery_k_aswal_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_aswal_heavy>
+  <TM_Mastery_k_aswal_wide>Wide Reach (+25% radius, -25% CD)</TM_Mastery_k_aswal_wide>
+  <TM_Mastery_k_aswal_gale>Gale Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_aswal_gale>
+  <TM_Mastery_k_vsurg_wide>Wide Reach (+20% radius)</TM_Mastery_k_vsurg_wide>
+  <TM_Mastery_k_vsurg_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_vsurg_swift>
+  <TM_Mastery_k_vsurg_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_vsurg_anima>
+  <TM_Mastery_k_slife_surge>Vital Surge (+8 stamina)</TM_Mastery_k_slife_surge>
+  <TM_Mastery_k_slife_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_slife_swift>
+  <TM_Mastery_k_slife_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_slife_anima>
+  <TM_Mastery_k_bpch_surge>Vital Surge (+8 stamina)</TM_Mastery_k_bpch_surge>
+  <TM_Mastery_k_bpch_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_bpch_swift>
+  <TM_Mastery_k_bpch_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_bpch_anima>
+  <TM_Mastery_k_bstrm_frugal>Measured Form (+14 stamina)</TM_Mastery_k_bstrm_frugal>
+  <TM_Mastery_k_bstrm_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_bstrm_swift>
+  <TM_Mastery_k_bstrm_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_bstrm_gale>
+  <TM_Mastery_k_flnlf_surge>Vital Surge (+8 stamina)</TM_Mastery_k_flnlf_surge>
+  <TM_Mastery_k_flnlf_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_flnlf_swift>
+  <TM_Mastery_k_flnlf_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_flnlf_gale>
+  <TM_Mastery_k_rmpot_surge>Vital Surge (+12 stamina)</TM_Mastery_k_rmpot_surge>
+  <TM_Mastery_k_rmpot_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_rmpot_swift>
+  <TM_Mastery_k_rmpot_ley>Leyline Resonance (releases Anima Grace)</TM_Mastery_k_rmpot_ley>
+  <TM_Mastery_k_cplant_frugal>Measured Form (+8 stamina)</TM_Mastery_k_cplant_frugal>
+  <TM_Mastery_k_cplant_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_cplant_swift>
+  <TM_Mastery_k_cplant_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_cplant_necro>
+  <TM_Mastery_k_cbldg_frugal>Measured Form (+8 stamina)</TM_Mastery_k_cbldg_frugal>
+  <TM_Mastery_k_cbldg_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_cbldg_swift>
+  <TM_Mastery_k_cbldg_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_cbldg_necro>
+  <TM_Mastery_k_digst_surge>Vital Surge (+8 stamina)</TM_Mastery_k_digst_surge>
+  <TM_Mastery_k_digst_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_digst_swift>
+  <TM_Mastery_k_digst_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_digst_necro>
+  <TM_Mastery_k_regur_surge>Vital Surge (+6 stamina)</TM_Mastery_k_regur_surge>
+  <TM_Mastery_k_regur_swift>Swift Rhythm (-30% CD)</TM_Mastery_k_regur_swift>
+  <TM_Mastery_k_regur_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_regur_necro>
+  <TM_Mastery_k_liqf_surge>Vital Surge (+6 stamina)</TM_Mastery_k_liqf_surge>
+  <TM_Mastery_k_liqf_swift>Swift Rhythm (-30% CD)</TM_Mastery_k_liqf_swift>
+  <TM_Mastery_k_liqf_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_liqf_necro>
+  <TM_Mastery_k_cspit_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_cspit_heavy>
+  <TM_Mastery_k_cspit_wide>Wide Reach (+25% radius, -28% CD)</TM_Mastery_k_cspit_wide>
+  <TM_Mastery_k_cspit_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_cspit_necro>
+  <TM_Mastery_k_2stom_surge>Vital Surge (+8 stamina)</TM_Mastery_k_2stom_surge>
+  <TM_Mastery_k_2stom_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_2stom_swift>
+  <TM_Mastery_k_2stom_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_2stom_necro>
+  <TM_Mastery_k_lart_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_lart_heavy>
+  <TM_Mastery_k_lart_wide>Wide Reach (+22% radius, -22% CD)</TM_Mastery_k_lart_wide>
+  <TM_Mastery_k_lart_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_lart_necro>
+  <TM_Mastery_k_toglut_surge>Vital Surge (+5 stamina)</TM_Mastery_k_toglut_surge>
+  <TM_Mastery_k_toglut_swift>Swift Rhythm (-30% CD)</TM_Mastery_k_toglut_swift>
+  <TM_Mastery_k_toglut_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_toglut_necro>
+  <TM_Mastery_k_eaps_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_eaps_heavy>
+  <TM_Mastery_k_eaps_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_eaps_swift>
+  <TM_Mastery_k_eaps_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_eaps_void>
+  <TM_Mastery_k_fshotm_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_fshotm_heavy>
+  <TM_Mastery_k_fshotm_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_fshotm_wide>
+  <TM_Mastery_k_fshotm_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_fshotm_wild>
+  <TM_Mastery_k_strsh_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_strsh_heavy>
+  <TM_Mastery_k_strsh_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_strsh_wide>
+  <TM_Mastery_k_strsh_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_strsh_wild>
+  <TM_Mastery_k_dstab_frugal>Measured Form (+8 stamina)</TM_Mastery_k_dstab_frugal>
+  <TM_Mastery_k_dstab_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_dstab_swift>
+  <TM_Mastery_k_dstab_void>Void Haze (releases Void Haze)</TM_Mastery_k_dstab_void>
+  <TM_Mastery_k_hkshtb_frugal>Measured Form (+8 stamina)</TM_Mastery_k_hkshtb_frugal>
+  <TM_Mastery_k_hkshtb_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_hkshtb_swift>
+  <TM_Mastery_k_hkshtb_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_hkshtb_gale>
+  <TM_Mastery_k_nbull_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_nbull_heavy>
+  <TM_Mastery_k_nbull_swift>Swift Rhythm (-30% CD, +6 stamina)</TM_Mastery_k_nbull_swift>
+  <TM_Mastery_k_nbull_void>Void Haze (releases Void Haze)</TM_Mastery_k_nbull_void>
+  <TM_Mastery_k_blkpwd_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_blkpwd_heavy>
+  <TM_Mastery_k_blkpwd_wide>Wide Reach (+25% radius, -25% CD)</TM_Mastery_k_blkpwd_wide>
+  <TM_Mastery_k_blkpwd_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_blkpwd_wild>
+  <TM_Mastery_k_fsalvo_surge>Vital Surge (+14 stamina)</TM_Mastery_k_fsalvo_surge>
+  <TM_Mastery_k_fsalvo_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_fsalvo_swift>
+  <TM_Mastery_k_fsalvo_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_fsalvo_wild>
+  <TM_Mastery_k_oemp_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_oemp_heavy>
+  <TM_Mastery_k_oemp_wide>Wide Reach (+18% radius, -20% CD)</TM_Mastery_k_oemp_wide>
+  <TM_Mastery_k_oemp_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_oemp_wild>
+  <TM_Mastery_k_qreld_frugal>Measured Form (+10 stamina)</TM_Mastery_k_qreld_frugal>
+  <TM_Mastery_k_qreld_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_qreld_swift>
+  <TM_Mastery_k_qreld_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_qreld_gale>
+  <TM_Mastery_k_tdive_frugal>Measured Form (+10 stamina)</TM_Mastery_k_tdive_frugal>
+  <TM_Mastery_k_tdive_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_tdive_swift>
+  <TM_Mastery_k_tdive_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_tdive_gale>
+  <TM_Mastery_k_ggren_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_ggren_heavy>
+  <TM_Mastery_k_ggren_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_ggren_wide>
+  <TM_Mastery_k_ggren_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_ggren_necro>
+  <TM_Mastery_k_fmj_surge>Vital Surge (+6 stamina)</TM_Mastery_k_fmj_surge>
+  <TM_Mastery_k_fmj_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_fmj_swift>
+  <TM_Mastery_k_fmj_void>Void Haze (releases Void Haze)</TM_Mastery_k_fmj_void>
+  <TM_Mastery_k_volley_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_volley_heavy>
+  <TM_Mastery_k_volley_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_volley_swift>
+  <TM_Mastery_k_volley_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_volley_wild>
+  <TM_Mastery_k_bstrmg_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_bstrmg_heavy>
+  <TM_Mastery_k_bstrmg_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_bstrmg_swift>
+  <TM_Mastery_k_bstrmg_void>Void Haze (+12% dmg, releases Void Haze)</TM_Mastery_k_bstrmg_void>
+  <TM_Mastery_k_bzone_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_bzone_heavy>
+  <TM_Mastery_k_bzone_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_bzone_swift>
+  <TM_Mastery_k_bzone_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_bzone_wild>
+  <TM_Mastery_k_cfire_frugal>Measured Form (+10 stamina)</TM_Mastery_k_cfire_frugal>
+  <TM_Mastery_k_cfire_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_cfire_swift>
+  <TM_Mastery_k_cfire_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_cfire_wild>
+  <TM_Mastery_k_nseek_frugal>Measured Form (+10 stamina)</TM_Mastery_k_nseek_frugal>
+  <TM_Mastery_k_nseek_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_nseek_swift>
+  <TM_Mastery_k_nseek_void>Void Haze (releases Void Haze)</TM_Mastery_k_nseek_void>
+  <TM_Mastery_k_gflm_scorch>Scorched Force (+30% dmg)</TM_Mastery_k_gflm_scorch>
+  <TM_Mastery_k_gflm_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_gflm_wide>
+  <TM_Mastery_k_gflm_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_gflm_wild>
+  <TM_Mastery_k_brkstp_surge>Vital Surge (+5 stamina)</TM_Mastery_k_brkstp_surge>
+  <TM_Mastery_k_brkstp_swift>Swift Rhythm (-30% CD)</TM_Mastery_k_brkstp_swift>
+  <TM_Mastery_k_brkstp_gale>Gale Surge (releases Wild Surge)</TM_Mastery_k_brkstp_gale>
+  <TM_Mastery_k_brchfr_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_brchfr_heavy>
+  <TM_Mastery_k_brchfr_wide>Wide Reach (+25% radius, -20% CD)</TM_Mastery_k_brchfr_wide>
+  <TM_Mastery_k_brchfr_wild>Wild Surge (+12% dmg, releases Wild Surge)</TM_Mastery_k_brchfr_wild>
+  <TM_Mastery_k_todc_surge>Vital Surge (+8 stamina)</TM_Mastery_k_todc_surge>
+  <TM_Mastery_k_todc_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_todc_swift>
+  <TM_Mastery_k_todc_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_todc_necro>
+  <TM_Mastery_k_serenc_calm>Calm Cadence (+8 stamina)</TM_Mastery_k_serenc_calm>
+  <TM_Mastery_k_serenc_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_serenc_swift>
+  <TM_Mastery_k_serenc_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_serenc_anima>
+  <TM_Mastery_k_fawc_frugal>Measured Form (+18 stamina)</TM_Mastery_k_fawc_frugal>
+  <TM_Mastery_k_fawc_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_fawc_swift>
+  <TM_Mastery_k_fawc_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_fawc_wild>
+  <TM_Mastery_k_provkc_frugal>Measured Form (+12 stamina)</TM_Mastery_k_provkc_frugal>
+  <TM_Mastery_k_provkc_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_provkc_swift>
+  <TM_Mastery_k_provkc_void>Void Haze (releases Void Haze)</TM_Mastery_k_provkc_void>
+  <TM_Mastery_k_dnegc_frugal>Measured Form (+22 stamina)</TM_Mastery_k_dnegc_frugal>
+  <TM_Mastery_k_dnegc_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_dnegc_swift>
+  <TM_Mastery_k_dnegc_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_dnegc_anima>
+  <TM_Mastery_k_hastec_frugal>Measured Form (+10 stamina)</TM_Mastery_k_hastec_frugal>
+  <TM_Mastery_k_hastec_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_hastec_swift>
+  <TM_Mastery_k_hastec_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_hastec_wild>
+  <TM_Mastery_k_shroud_firm>Fortified Hold (+5 stamina)</TM_Mastery_k_shroud_firm>
+  <TM_Mastery_k_shroud_drain>Aether Draw (+6 stamina, draws Aether)</TM_Mastery_k_shroud_drain>
+  <TM_Mastery_k_shroud_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_shroud_necro>
+  <TM_Mastery_k_cspitb_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_cspitb_heavy>
+  <TM_Mastery_k_cspitb_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_cspitb_swift>
+  <TM_Mastery_k_cspitb_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_cspitb_necro>
+  <TM_Mastery_k_unmend_surge>Vital Surge (+8 stamina)</TM_Mastery_k_unmend_surge>
+  <TM_Mastery_k_unmend_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_unmend_swift>
+  <TM_Mastery_k_unmend_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_unmend_necro>
+  <TM_Mastery_k_seatr_surge>Vital Surge (+8 stamina)</TM_Mastery_k_seatr_surge>
+  <TM_Mastery_k_seatr_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_seatr_swift>
+  <TM_Mastery_k_seatr_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_seatr_necro>
+  <TM_Mastery_k_plunge_heavy>Heavy Impact (+30% dmg)</TM_Mastery_k_plunge_heavy>
+  <TM_Mastery_k_plunge_wide>Wide Reach (+28% radius, -25% CD)</TM_Mastery_k_plunge_wide>
+  <TM_Mastery_k_plunge_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_plunge_necro>
+  <TM_Mastery_k_bweap_surge>Vital Surge (+8 stamina)</TM_Mastery_k_bweap_surge>
+  <TM_Mastery_k_bweap_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_bweap_swift>
+  <TM_Mastery_k_bweap_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_bweap_necro>
+  <TM_Mastery_k_syphs_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_syphs_heavy>
+  <TM_Mastery_k_syphs_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_syphs_wide>
+  <TM_Mastery_k_syphs_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_syphs_necro>
+  <TM_Mastery_k_ldead_firm>Fortified Hold (+12 stamina)</TM_Mastery_k_ldead_firm>
+  <TM_Mastery_k_ldead_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_ldead_swift>
+  <TM_Mastery_k_ldead_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_ldead_necro>
+  <TM_Mastery_k_quiet_wide>Wide Reach (+30% radius)</TM_Mastery_k_quiet_wide>
+  <TM_Mastery_k_quiet_swift>Swift Rhythm (-28% CD)</TM_Mastery_k_quiet_swift>
+  <TM_Mastery_k_quiet_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_quiet_necro>
+  <TM_Mastery_k_rfist_frugal>Measured Form (+8 stamina)</TM_Mastery_k_rfist_frugal>
+  <TM_Mastery_k_rfist_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_rfist_swift>
+  <TM_Mastery_k_rfist_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_rfist_wild>
+  <TM_Mastery_k_geart_frugal>Measured Form (+8 stamina)</TM_Mastery_k_geart_frugal>
+  <TM_Mastery_k_geart_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_geart_swift>
+  <TM_Mastery_k_geart_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_geart_wild>
+  <TM_Mastery_k_erush_wide>Wide Reach (+25% radius)</TM_Mastery_k_erush_wide>
+  <TM_Mastery_k_erush_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_erush_swift>
+  <TM_Mastery_k_erush_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_erush_anima>
+  <TM_Mastery_k_aoert_firm>Fortified Hold (+12 stamina)</TM_Mastery_k_aoert_firm>
+  <TM_Mastery_k_aoert_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_aoert_swift>
+  <TM_Mastery_k_aoert_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_aoert_anima>
+  <TM_Mastery_k_mshld_firm>Fortified Hold (+4 stamina)</TM_Mastery_k_mshld_firm>
+  <TM_Mastery_k_mshld_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_mshld_swift>
+  <TM_Mastery_k_mshld_wild>Wild Surge (releases Wild Surge)</TM_Mastery_k_mshld_wild>
+  <TM_Mastery_k_mgelc_frugal>Measured Form (+14 stamina)</TM_Mastery_k_mgelc_frugal>
+  <TM_Mastery_k_mgelc_swift>Swift Rhythm (-20% stamina, -25% CD)</TM_Mastery_k_mgelc_swift>
+  <TM_Mastery_k_mgelc_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_mgelc_anima>
+  <TM_Mastery_k_vexh_surge>Vital Surge (+8 stamina)</TM_Mastery_k_vexh_surge>
+  <TM_Mastery_k_vexh_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_vexh_swift>
+  <TM_Mastery_k_vexh_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_vexh_necro>
+  <TM_Mastery_k_inj_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_inj_heavy>
+  <TM_Mastery_k_inj_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_inj_swift>
+  <TM_Mastery_k_inj_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_inj_necro>
+  <TM_Mastery_k_mhook_frugal>Measured Form (+8 stamina)</TM_Mastery_k_mhook_frugal>
+  <TM_Mastery_k_mhook_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_mhook_swift>
+  <TM_Mastery_k_mhook_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_mhook_necro>
+  <TM_Mastery_k_fumig_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_fumig_heavy>
+  <TM_Mastery_k_fumig_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_fumig_wide>
+  <TM_Mastery_k_fumig_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_fumig_necro>
+  <TM_Mastery_k_tbarr_frugal>Measured Form (+14 stamina)</TM_Mastery_k_tbarr_frugal>
+  <TM_Mastery_k_tbarr_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_tbarr_swift>
+  <TM_Mastery_k_tbarr_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_tbarr_necro>
+  <TM_Mastery_k_gcan_heavy>Heavy Impact (+28% dmg)</TM_Mastery_k_gcan_heavy>
+  <TM_Mastery_k_gcan_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_gcan_wide>
+  <TM_Mastery_k_gcan_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_gcan_necro>
+  <TM_Mastery_k_cchg_heavy_ch>Heavy Impact (+28% dmg)</TM_Mastery_k_cchg_heavy_ch>
+  <TM_Mastery_k_cchg_wide_ch>Wide Reach (+25% radius, -25% CD)</TM_Mastery_k_cchg_wide_ch>
+  <TM_Mastery_k_cchg_necro_ch>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_cchg_necro_ch>
+  <TM_Mastery_k_shim_frugal>Measured Form (+8 stamina)</TM_Mastery_k_shim_frugal>
+  <TM_Mastery_k_shim_swift>Swift Rhythm (-25% stamina, -25% CD)</TM_Mastery_k_shim_swift>
+  <TM_Mastery_k_shim_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_shim_necro>
+  <TM_Mastery_k_qvent_surge>Vital Surge (+8 stamina)</TM_Mastery_k_qvent_surge>
+  <TM_Mastery_k_qvent_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_qvent_swift>
+  <TM_Mastery_k_qvent_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_qvent_necro>
+  <TM_Mastery_k_regul_surge>Vital Surge (+10 stamina)</TM_Mastery_k_regul_surge>
+  <TM_Mastery_k_regul_swift>Swift Rhythm (-25% CD)</TM_Mastery_k_regul_swift>
+  <TM_Mastery_k_regul_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_regul_anima>
+  <TM_Mastery_k_noxbl_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_noxbl_heavy>
+  <TM_Mastery_k_noxbl_wide>Wide Reach (+22% radius, -22% CD)</TM_Mastery_k_noxbl_wide>
+  <TM_Mastery_k_noxbl_necro>Necrotic Miasma (+12% dmg, releases Necrotic Aether)</TM_Mastery_k_noxbl_necro>
+  <TM_Mastery_k_juggr_firm>Fortified Hold (+14 stamina)</TM_Mastery_k_juggr_firm>
+  <TM_Mastery_k_juggr_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_juggr_swift>
+  <TM_Mastery_k_juggr_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_juggr_necro>
+  <TM_Mastery_k_rolgt_exp_f>Measured Form (+12 stamina)</TM_Mastery_k_rolgt_exp_f>
+  <TM_Mastery_k_rolgt_exp_s>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_rolgt_exp_s>
+  <TM_Mastery_k_rolgt_exp_a>Anima Grace (releases Anima Grace)</TM_Mastery_k_rolgt_exp_a>
+  <TM_Mastery_k_cure_frugal>Measured Form (+14 stamina)</TM_Mastery_k_cure_frugal>
+  <TM_Mastery_k_cure_swift>Swift Rhythm (-22% stamina, -25% CD)</TM_Mastery_k_cure_swift>
+  <TM_Mastery_k_cure_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_cure_anima>
+  <TM_Mastery_k_rodrk_frugal>Measured Form (+12 stamina)</TM_Mastery_k_rodrk_frugal>
+  <TM_Mastery_k_rodrk_drain>Aether Draw (-25% stamina, draws Aether)</TM_Mastery_k_rodrk_drain>
+  <TM_Mastery_k_rodrk_necro>Necrotic Miasma (releases Necrotic Aether)</TM_Mastery_k_rodrk_necro>
+  <TM_Mastery_k_srush_frugal>Measured Form (+10 stamina)</TM_Mastery_k_srush_frugal>
+  <TM_Mastery_k_srush_swift>Swift Rhythm (-25% stamina, -28% CD)</TM_Mastery_k_srush_swift>
+  <TM_Mastery_k_srush_void>Void Haze (releases Void Haze)</TM_Mastery_k_srush_void>
+  <TM_Mastery_k_forag_ease>Smooth Recovery (+5 stamina)</TM_Mastery_k_forag_ease>
+  <TM_Mastery_k_forag_swift>Swift Rhythm (-30% CD)</TM_Mastery_k_forag_swift>
+  <TM_Mastery_k_forag_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_forag_anima>
+  <TM_Mastery_k_sdrop_heavy>Heavy Impact (+25% dmg)</TM_Mastery_k_sdrop_heavy>
+  <TM_Mastery_k_sdrop_wide>Wide Reach (+25% radius, -25% CD)</TM_Mastery_k_sdrop_wide>
+  <TM_Mastery_k_sdrop_anima>Anima Grace (releases Anima Grace)</TM_Mastery_k_sdrop_anima>
+  <TM_Mastery_k_caltr2_heavy>Heavy Impact (+35% dmg)</TM_Mastery_k_caltr2_heavy>
+  <TM_Mastery_k_caltr2_wide>Wide Reach (+25% radius, -22% CD)</TM_Mastery_k_caltr2_wide>
+  <TM_Mastery_k_caltr2_void>Void Haze (releases Void Haze)</TM_Mastery_k_caltr2_void>
+  <TM_Mastery_k_kshstep_frugal>Measured Form (+8 stamina)</TM_Mastery_k_kshstep_frugal>
+  <TM_Mastery_k_kshstep_swift>Swift Rhythm (-22% stamina, -28% CD)</TM_Mastery_k_kshstep_swift>
+  <TM_Mastery_k_kshstep_void>Void Haze (releases Void Haze)</TM_Mastery_k_kshstep_void>
+</LanguageData>

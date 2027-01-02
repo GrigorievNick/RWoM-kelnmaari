@@ -64,6 +64,8 @@ namespace TorannMagic
                     return true;
                 }
                 if (!Compatibility.TM_Teleport.Move(pawn, body.Position)) return false;
+                if (pawn.Faction != body.Faction && ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Summon") == "summon_snatch")
+                    TM_Action.DamageEntities(pawn, null, 6f, DamageDefOf.Stun, owner);
                 if (pawn.IsColonist && !body.IsColonist) TM_Action.SpellAffectedPlayerWarning(pawn);
                 return true;
             }

@@ -141,7 +141,11 @@ namespace TorannMagic
                         Pawn victim = curCell.GetFirstPawn(this.Map);
                         if (victim != null && !victim.Destroyed && !victim.Dead && victim != this.caster)
                         {
-                            TM_Action.DamageEntities(victim, null, (Rand.Range(10, 16) + (2 * pwrVal)) * this.arcaneDmg, TMDamageDefOf.DamageDefOf.TM_Spirit, this.launcher);
+                            float gbAmt = (Rand.Range(10, 16) + (2 * pwrVal)) * this.arcaneDmg;
+                            string gbM = ClassProgression.SpellMastery.ActiveIdForDefName(this.launcher as Pawn, "TM_GraveBlade");
+                            if (gbM == "graveblade_rend") gbAmt *= 1.30f;
+                            else if (gbM == "graveblade_miasma") gbAmt *= 1.12f;
+                            TM_Action.DamageEntities(victim, null, gbAmt, TMDamageDefOf.DamageDefOf.TM_Spirit, this.launcher);
                             if (!this.caster.DestroyedOrNull() && !this.caster.Dead && this.caster.Spawned && this.caster.Map == this.Map && Rand.Chance(verVal))
                             {
                                 TM_Action.DoAction_HealPawn(this.caster, this.caster, 1, (Rand.Range(6, 10) + (2 * verVal)) * this.arcaneDmg);

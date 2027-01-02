@@ -64,7 +64,12 @@ namespace TorannMagic
             }
             var trial = ClassProgression.DruidTrials.CaptureRegeneration(Ability, patient);
             HealthUtility.AdjustSeverity(patient, effect, Rand.Range(1f + verVal, 3f + verVal * 3));
-            patient.health?.hediffSet?.GetFirstHediffOfDef(effect)?.TryGetComp<HediffComp_Regeneration>()?.SetPowerRank(pwrVal);
+            var regenComp = patient.health?.hediffSet?.GetFirstHediffOfDef(effect)?.TryGetComp<HediffComp_Regeneration>();
+            if (regenComp != null)
+            {
+                regenComp.SetPowerRank(pwrVal);
+                regenComp.masteryId = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Regenerate");
+            }
             ClassProgression.DruidTrials.Complete(trial);
             TM_MoteMaker.ThrowRegenMote(patient.DrawPos, patient.Map, 1f + .2f * (verVal + pwrVal));
             return true;

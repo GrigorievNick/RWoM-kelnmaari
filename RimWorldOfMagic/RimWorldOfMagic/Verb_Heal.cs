@@ -85,6 +85,7 @@ namespace TorannMagic
 
                 float healAmount = caster.IsColonist ? (8.0f + pwrVal * 2f) * comp.arcaneDmg : 20.0f + pwrVal * 3f;
                 if (mastery == "depth") healAmount *= 1.25f;
+                else if (mastery == "anima_surge") healAmount *= 1.15f;
                 healAmount *= 1 + Mathf.Min(.25f, ClassProgression.InfiniteCombat.SpellPower(Ability));
                 if (injuries.Any()) healAmount = HardModeHealing.AdjustHealAmount(pawn, healAmount, 0.25f);
                 foreach (Hediff_Injury injury in injuries)

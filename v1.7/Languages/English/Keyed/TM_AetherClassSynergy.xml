@@ -1,0 +1,1050 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Overchannel_Label>Aether Overchannel ({0}%)</TM_Overchannel_Label>
+  <TM_Overchannel_DescMage>Draw ambient Aether to cast faster and harder: -30% personal Mana cost and +20% spell power (when local density &gt;= 35%), at the cost of deeper Aether suction and slight Arcane Overload buildup. Right-click in Dev Mode to preview Mastery specializations.</TM_Overchannel_DescMage>
+  <TM_Overchannel_DescMight>Channel ambient Aether into combat strikes: -20% Stamina cost, +18% damage, and stronger Aether Cleave (when local density &gt;= 55%), at the cost of local Aether drain and slight Arcane Overload buildup. Right-click in Dev Mode to preview Mastery specializations.</TM_Overchannel_DescMight>
+  <TM_Mote_OverchannelOn>Aether Overchannel</TM_Mote_OverchannelOn>
+  <TM_Mote_AetherSynergy>Resonance!</TM_Mote_AetherSynergy>
+  <TM_Mote_AetherResisted>Dampened</TM_Mote_AetherResisted>
+  <TM_AetherTag_Pure>Pure</TM_AetherTag_Pure>
+  <TM_AetherTag_Anima>Anima</TM_AetherTag_Anima>
+  <TM_AetherTag_Wild>Wild</TM_AetherTag_Wild>
+  <TM_AetherTag_Necrotic>Necrotic</TM_AetherTag_Necrotic>
+  <TM_AetherTag_Void>Void</TM_AetherTag_Void>
+  <TM_AetherTag_Physical>Physical</TM_AetherTag_Physical>
+  <TM_AetherTagReact_Pure>Balanced; boosted on Leylines</TM_AetherTagReact_Pure>
+  <TM_AetherTagReact_Anima>+35% vs Necrotic; boosted in Anima</TM_AetherTagReact_Anima>
+  <TM_AetherTagReact_Wild>+35% vs Pure; boosted in Wild</TM_AetherTagReact_Wild>
+  <TM_AetherTagReact_Necrotic>Thrives in Necrotic; weak vs Anima</TM_AetherTagReact_Necrotic>
+  <TM_AetherTagReact_Void>+35% vs Wild; weaker vs Physical</TM_AetherTagReact_Void>
+  <TM_AetherTagReact_Physical>+25% vs Void; disperses Aether on hit</TM_AetherTagReact_Physical>
+  <TM_AetherTag_Tooltip>&lt;color=#{0}&gt;Aether Tag: {1}&lt;/color&gt; — {2}</TM_AetherTag_Tooltip>
+  <TM_AetherMastery_Tooltip>Mastery: {0}</TM_AetherMastery_Tooltip>
+  <TM_Mastery_wild_ignition>Wild Ignition (+15% dmg, leaves Wild Aether surge)</TM_Mastery_wild_ignition>
+  <TM_Mastery_anima_sanctuary>Anima Sanctuary (-15% cooldown, blooms Anima Grace)</TM_Mastery_anima_sanctuary>
+  <TM_Mastery_miasma_siphon>Miasma Siphon (+20% dmg, refunds 15% mana in Necrotic Miasma)</TM_Mastery_miasma_siphon>
+  <TM_Mastery_iron_tempest>Iron Tempest (+25% damage)</TM_Mastery_iron_tempest>
+  <TM_Mastery_arena_breaker>Arena Breaker (-20% stamina, -15% cooldown)</TM_Mastery_arena_breaker>
+  <TM_Mastery_void_splitter>Void Splitter (-10% stamina, +25% vs Void &amp; wide Aether cleave)</TM_Mastery_void_splitter>
+  <TM_Mastery_keen_edge>Keen Edge (+25% damage)</TM_Mastery_keen_edge>
+  <TM_Mastery_swift_steps>Swift Steps (-25% cooldown, -15% stamina)</TM_Mastery_swift_steps>
+  <TM_Mastery_gale_ribbon>Gale Ribbon (-15% stamina, emits Wild Aether &amp; bonus in Wild)</TM_Mastery_gale_ribbon>
+  <TM_Mastery_heavy_slug>Heavy Slug (+30% damage)</TM_Mastery_heavy_slug>
+  <TM_Mastery_rapid_bolt>Rapid Bolt (-25% cooldown, -15% stamina)</TM_Mastery_rapid_bolt>
+  <TM_Mastery_leyline_round>Leyline Round (-10% stamina, +30% dmg in dense or Wild Aether)</TM_Mastery_leyline_round>
+  <TM_GrimoirePanel_AetherMastery>Aether &amp; Mastery</TM_GrimoirePanel_AetherMastery>
+  <TM_GrimoireAetherStatus>Local Aether: {0}% ({1})</TM_GrimoireAetherStatus>
+  <TM_GrimoireOverchannelBtn>Overchannel: {0}</TM_GrimoireOverchannelBtn>
+  <TM_GrimoireMasteryLocked>Mastery branches (1 of 3) unlock at Master / Ascended stage.</TM_GrimoireMasteryLocked>
+  <TM_MasteryRitualNeedCircle>Requires an idle Magic Circle with {0} Raw Magicyte within 5 tiles.</TM_MasteryRitualNeedCircle>
+  <TM_Mastery_anima_surge>Anima Surge (+15% healing, -10% CD, Anima Grace burst)</TM_Mastery_anima_surge>
+  <TM_Mastery_void_frost>Void Frost (-15% mana, Void Haze burst)</TM_Mastery_void_frost>
+  <TM_Mastery_storm_catalyst>Storm Catalyst (+15% damage, Wild Surge burst)</TM_Mastery_storm_catalyst>
+  <TM_Mastery_leyline_barrage>Leyline Barrage (-15% CD, 15% mana refund in dense Aether)</TM_Mastery_leyline_barrage>
+  <TM_Mastery_seismic_rift>Seismic Rift (+15% damage, Wild Surge burst)</TM_Mastery_seismic_rift>
+  <TM_Mastery_aether_capacitor>Aether Capacitor (-20% mana, -15% CD, draws local Aether)</TM_Mastery_aether_capacitor>
+  <TM_Mastery_necrotic_boil>Necrotic Boil (+15% damage, Necrotic Miasma burst)</TM_Mastery_necrotic_boil>
+  <TM_Mastery_rift_anchor>Rift Anchor (-15% mana, Void Haze burst)</TM_Mastery_rift_anchor>
+  <TM_Mastery_verdant_ley>Verdant Ley (-15% CD, Anima Grace burst)</TM_Mastery_verdant_ley>
+  <TM_Mastery_wild_conduit>Wild Conduit (-15% CD, Wild Surge burst)</TM_Mastery_wild_conduit>
+  <TM_Mastery_solar_sanctuary>Solar Sanctuary (+15% damage, Anima Grace burst)</TM_Mastery_solar_sanctuary>
+  <TM_Mastery_void_dilation>Void Dilation (-18% CD, Void Haze burst)</TM_Mastery_void_dilation>
+  <TM_Mastery_abyss_resonance>Abyss Resonance (+15% damage, Void Haze burst)</TM_Mastery_abyss_resonance>
+  <TM_Mastery_void_beckon>Void Beckon (-18% mana, Void Haze burst)</TM_Mastery_void_beckon>
+  <TM_Mastery_prismatic_flux>Prismatic Flux (-15% CD, shifting Aether burst)</TM_Mastery_prismatic_flux>
+  <TM_Mastery_rune_conduit>Rune Conduit (-15% mana, Anima Grace burst)</TM_Mastery_rune_conduit>
+  <TM_Mastery_anima_tempest>Anima Tempest (-15% CD, wide Anima Grace burst)</TM_Mastery_anima_tempest>
+  <TM_Mastery_resonant_anthem>Resonant Anthem (-22% CD)</TM_Mastery_resonant_anthem>
+  <TM_Mastery_gentle_ballad>Gentle Ballad (-25% mana)</TM_Mastery_gentle_ballad>
+  <TM_Mastery_anima_chorus>Anima Chorus (-15% CD, Anima Grace burst)</TM_Mastery_anima_chorus>
+  <TM_Mastery_wild_hex>Wild Hex (+25% damage)</TM_Mastery_wild_hex>
+  <TM_Mastery_deft_shift>Deft Shift (-15% mana, -22% CD)</TM_Mastery_deft_shift>
+  <TM_Mastery_void_transmute>Void Transmute (-15% mana, Void Haze burst)</TM_Mastery_void_transmute>
+  <TM_Mastery_ambush_blade>Ambush Blade (+25% damage)</TM_Mastery_ambush_blade>
+  <TM_Mastery_ghost_step>Ghost Step (-25% CD, -15% mana)</TM_Mastery_ghost_step>
+  <TM_Mastery_eclipse_veil>Eclipse Veil (-15% mana, Void Haze burst)</TM_Mastery_eclipse_veil>
+  <TM_Mastery_barbed_volley>Barbed Volley (+25% damage)</TM_Mastery_barbed_volley>
+  <TM_Mastery_swift_draw>Swift Draw (-22% CD, -15% stamina)</TM_Mastery_swift_draw>
+  <TM_Mastery_gale_arrows>Gale Arrows (-10% stamina, Wild Surge burst &amp; bonus)</TM_Mastery_gale_arrows>
+  <TM_Mastery_iron_palm>Iron Palm (+25% damage)</TM_Mastery_iron_palm>
+  <TM_Mastery_flowing_stance>Flowing Stance (-22% CD, -15% stamina)</TM_Mastery_flowing_stance>
+  <TM_Mastery_chi_resonance>Chi Resonance (-12% stamina, +20% &amp; refund in dense Aether)</TM_Mastery_chi_resonance>
+  <TM_Mastery_mind_shatter>Mind Shatter (+25% damage)</TM_Mastery_mind_shatter>
+  <TM_Mastery_lucid_pulse>Lucid Pulse (-22% CD, -15% stamina)</TM_Mastery_lucid_pulse>
+  <TM_Mastery_void_surge>Void Surge (-10% stamina, Void Haze burst &amp; +24%)</TM_Mastery_void_surge>
+  <TM_Mastery_dread_impact>Dread Impact (+25% damage)</TM_Mastery_dread_impact>
+  <TM_Mastery_relentless_march>Relentless March (-22% CD, -15% stamina)</TM_Mastery_relentless_march>
+  <TM_Mastery_grave_miasma>Grave Miasma (-10% stamina, Necrotic Miasma burst)</TM_Mastery_grave_miasma>
+  <TM_Mastery_potent_salve>Potent Salve (+25% potency)</TM_Mastery_potent_salve>
+  <TM_Mastery_brisk_triage>Brisk Triage (-25% CD, -20% stamina)</TM_Mastery_brisk_triage>
+  <TM_Mastery_anima_poultice>Anima Poultice (-15% stamina, Anima Grace burst)</TM_Mastery_anima_poultice>
+  <TM_Mastery_lethal_backstab>Lethal Backstab (+30% damage)</TM_Mastery_lethal_backstab>
+  <TM_Mastery_silent_step>Silent Step (-25% CD, -15% stamina)</TM_Mastery_silent_step>
+  <TM_Mastery_void_fang>Void Fang (-12% stamina, Void Haze burst &amp; +25%)</TM_Mastery_void_fang>
+  <TM_Mastery_iron_watch>Iron Watch (+20% effectiveness)</TM_Mastery_iron_watch>
+  <TM_Mastery_crisp_orders>Crisp Orders (-25% CD, -20% stamina)</TM_Mastery_crisp_orders>
+  <TM_Mastery_ley_beacon>Ley Beacon (-15% stamina, stamina refund in dense Aether)</TM_Mastery_ley_beacon>
+  <TM_Mastery_heavy_burst>Heavy Burst (+25% damage)</TM_Mastery_heavy_burst>
+  <TM_Mastery_tactical_reload>Tactical Reload (-22% CD, -15% stamina)</TM_Mastery_tactical_reload>
+  <TM_Mastery_plasma_jacket>Plasma Jacket (-10% stamina, drains Aether for +22% dmg)</TM_Mastery_plasma_jacket>
+  <TM_Mastery_mirror_edge>Mirror Edge (+25% damage)</TM_Mastery_mirror_edge>
+  <TM_Mastery_quick_feint>Quick Feint (-25% CD, -15% stamina)</TM_Mastery_quick_feint>
+  <TM_Mastery_phase_echo>Phase Echo (-12% stamina, Void Haze echo &amp; +20%)</TM_Mastery_phase_echo>
+  <TM_Mastery_focused_mind>Focused Mind (+20% effectiveness)</TM_Mastery_focused_mind>
+  <TM_Mastery_agile_breath>Agile Breath (-25% CD, -20% stamina)</TM_Mastery_agile_breath>
+  <TM_Mastery_ley_meditation>Ley Meditation (-15% stamina, Anima Grace &amp; stamina refund)</TM_Mastery_ley_meditation>
+  <TM_SkillTree_ModeTree>Tree</TM_SkillTree_ModeTree>
+  <TM_SkillTree_ModeList>List</TM_SkillTree_ModeList>
+  <TM_SkillTree_ToggleTip>Switch between the branching Skill Tree (grouped by class stage with upgrade sub-branches and 1-of-3 Mastery forks) and the classic vertical list. Progress and ranks are identical in both views.</TM_SkillTree_ToggleTip>
+  <TM_SkillTree_TitleSuffix>Skill Tree</TM_SkillTree_TitleSuffix>
+  <TM_SkillTree_StageLine>Stage: {0} ({1}/4) · Lv {2}</TM_SkillTree_StageLine>
+  <TM_SkillTree_StageTip>Current class stage ({0}/4: {1}). Higher stages unlock deeper branches and Mastery specializations.</TM_SkillTree_StageTip>
+  <TM_SkillTree_AetherPill>Aether: {0}% · {1}</TM_SkillTree_AetherPill>
+  <TM_SkillTree_AetherPillTip>Local ambient Aether density at {0}'s tile: {1}% (dominant: {2}). Matching abilities trigger Resonance bonuses.</TM_SkillTree_AetherPillTip>
+  <TM_SkillTree_SpPill>SP: {0}</TM_SkillTree_SpPill>
+  <TM_SkillTree_SpPillTip>Available skill points for {0}. Click any node or sub-branch dot to learn or upgrade.</TM_SkillTree_SpPillTip>
+  <TM_SkillTree_Empty>No abilities match the current filter.</TM_SkillTree_Empty>
+  <TM_SkillTree_ColTip>Stage {0}: {1} ({2}).</TM_SkillTree_ColTip>
+  <TM_SkillTree_Unlocked>Unlocked</TM_SkillTree_Unlocked>
+  <TM_SkillTree_Locked>Locked — advance your class stage</TM_SkillTree_Locked>
+  <TM_SkillTree_ForkHeader>{0} (1/3)</TM_SkillTree_ForkHeader>
+  <TM_SkillTree_BranchAether>Aether</TM_SkillTree_BranchAether>
+  <TM_SkillTree_BranchClassic>Classic</TM_SkillTree_BranchClassic>
+  <TM_SkillTree_BranchTactical>Tactical</TM_SkillTree_BranchTactical>
+  <TM_SkillTree_MasteryActiveTip>Currently active specialization.</TM_SkillTree_MasteryActiveTip>
+  <TM_SkillTree_MasteryFreeTip>Click to activate this specialization (first choice is free).</TM_SkillTree_MasteryFreeTip>
+  <TM_SkillTree_MasterySwapTip>Click to change specialization via Magic Circle ritual ({0} Raw Magicyte).</TM_SkillTree_MasterySwapTip>
+  <TM_SkillTree_MasteryChosenMsg>{0}: specialization set to {1}.</TM_SkillTree_MasteryChosenMsg>
+  <TM_SkillTree_SubUpgradeTip>Click to upgrade (+1, costs 1 SP).</TM_SkillTree_SubUpgradeTip>
+  <TM_SkillTree_SubMaxTip>Maximum rank reached.</TM_SkillTree_SubMaxTip>
+  <TM_SkillTree_SubLockedTip>Learn the ability and earn SP to upgrade.</TM_SkillTree_SubLockedTip>
+  <TM_SkillTree_NodeUnlearnedTip>Click to select and learn in the footer bar.</TM_SkillTree_NodeUnlearnedTip>
+  <TM_SkillTree_NodeLockedTip>Advance your class stage to unlock this ability.</TM_SkillTree_NodeLockedTip>
+  <TM_SkillTree_ShortPwr>Power</TM_SkillTree_ShortPwr>
+  <TM_SkillTree_ShortEff>Eff.</TM_SkillTree_ShortEff>
+  <TM_SkillTree_ShortVer>Vers.</TM_SkillTree_ShortVer>
+  <TM_SkillTree_ShortStr>Str.</TM_SkillTree_ShortStr>
+  <TM_SkillTree_GroupClassTip>Class discipline: {0}. Abilities are grouped by progression stage (Foundation → Ascended).</TM_SkillTree_GroupClassTip>
+  <TM_SkillTree_GroupChaos>Chaos Mage</TM_SkillTree_GroupChaos>
+  <TM_SkillTree_GroupChaosTip>Chaos Mage pool: Chaos Tradition anchors an ever-shifting set of randomized spells from other disciplines.</TM_SkillTree_GroupChaosTip>
+  <TM_SkillTree_GroupWanderer>Wanderer</TM_SkillTree_GroupWanderer>
+  <TM_SkillTree_GroupWandererTip>Wanderer path: cantrips, survival arts, and flexible lessons that prepare a pawn for specialized disciplines.</TM_SkillTree_GroupWandererTip>
+  <TM_SkillTree_GroupWayfarer>Wayfarer / Wanderer</TM_SkillTree_GroupWayfarer>
+  <TM_SkillTree_GroupWayfarerTip>Wayfarer martial path: field training, lessons, and borrowed combat picks from other martial classes.</TM_SkillTree_GroupWayfarerTip>
+  <TM_SkillTree_GroupScrolls>Scrolls &amp; Shared</TM_SkillTree_GroupScrolls>
+  <TM_SkillTree_GroupScrollsTip>Abilities learned from scrolls, standalone cantrips, or shared spells outside your primary class tree(s).</TM_SkillTree_GroupScrollsTip>
+  <TM_SkillTree_FilterAll>All ({0})</TM_SkillTree_FilterAll>
+  <TM_SkillTree_FilterAllTip>Show all class trees, Chaos, Wanderer, and scroll-learned spells.</TM_SkillTree_FilterAllTip>
+  <TM_SkillTree_ScrollBadge>{0} spells</TM_SkillTree_ScrollBadge>
+  <TM_SkillTree_ScrollOrigin>Scroll: {0}</TM_SkillTree_ScrollOrigin>
+  <TM_SkillTree_FullPwr>Power</TM_SkillTree_FullPwr>
+  <TM_SkillTree_FullEff>Efficiency</TM_SkillTree_FullEff>
+  <TM_SkillTree_FullVer>Versatility</TM_SkillTree_FullVer>
+  <TM_SkillTree_FullStr>Strength</TM_SkillTree_FullStr>
+  <TM_SkillTree_ForkLockedHeader>Learn {0} (1/3)</TM_SkillTree_ForkLockedHeader>
+  <TM_SkillTree_ForkTip>Specialization fork (1 of 3) for {0}. First choice is free; changing uses a Magic Circle ritual.</TM_SkillTree_ForkTip>
+  <TM_SkillTree_ForkLockedTip>Preview of the 1-of-3 specialization for {0}. Learn {0} (and reach Master / Ascended stage) to unlock.</TM_SkillTree_ForkLockedTip>
+  <TM_FleshTree_ToggleTip>Switch between the branching Flesh Evolution tree and the classic vertical list.</TM_FleshTree_ToggleTip>
+  <TM_FleshTree_NecroPill>Necrotic Aether: {0}%</TM_FleshTree_NecroPill>
+  <TM_FleshTree_NecroPillTip>Local Necrotic Miasma density at {0}'s tile: {1}%. Undead slowly mend and thrive inside Necrotic Aether (&gt;= 5%).</TM_FleshTree_NecroPillTip>
+  <TM_FleshTree_Col1>1 · Hunger</TM_FleshTree_Col1>
+  <TM_FleshTree_Col2>2 · Combat</TM_FleshTree_Col2>
+  <TM_FleshTree_Col3>3 · Flesh Growth</TM_FleshTree_Col3>
+  <TM_FleshTree_Col4>4 · Apex Feast</TM_FleshTree_Col4>
+  <TM_FleshTree_FeastLockTip>Max out all 8 Flesh skills ({0}/8 done) to unlock Feast of Flesh.</TM_FleshTree_FeastLockTip>
+  <TM_Mastery_uni_power>Amplified Form (+25% damage / potency)</TM_Mastery_uni_power>
+  <TM_Mastery_uni_tempo>Swift Cadence (-20% CD, -15% cost)</TM_Mastery_uni_tempo>
+  <TM_Mastery_uni_aether>Aether Infused (+12% potency, -10% cost, Aether tag burst)</TM_Mastery_uni_aether>
+  <TM_SkillTree_ForkStageLockedHeader>Master stage: {0} (1/3)</TM_SkillTree_ForkStageLockedHeader>
+  <TM_SkillTree_ForkStageLockedTip>Preview of the 1-of-3 specialization for {0}. Reach Master / Ascended stage to unlock.</TM_SkillTree_ForkStageLockedTip>
+  <TM_Mastery_innerfire_ember>Ember Pulse (-35% aura buff interval)</TM_Mastery_innerfire_ember>
+  <TM_Mastery_innerfire_frugal>Frugal Flame (-25% mana reserve, -40% regen penalty)</TM_Mastery_innerfire_frugal>
+  <TM_Mastery_innerfire_ley>Leyline Hearth (+10% rest/food &amp; Pure Aether pulse in dense Aether)</TM_Mastery_innerfire_ley>
+  <TM_Mastery_firebolt_magma>Magma Bolt (+30% blast &amp; bonus damage)</TM_Mastery_firebolt_magma>
+  <TM_Mastery_firebolt_rapid>Rapid Bolt (-25% CD, -15% mana)</TM_Mastery_firebolt_rapid>
+  <TM_Mastery_firebolt_wild>Wild Spark (+15% dmg, 45% ignite, Wild Surge burst)</TM_Mastery_firebolt_wild>
+  <TM_Mastery_fireclaw_searing>Searing Tendrils (+25% dmg, 25% fire chance)</TM_Mastery_fireclaw_searing>
+  <TM_Mastery_fireclaw_reach>Sweeping Lash (+25% explosion radius, -20% CD)</TM_Mastery_fireclaw_reach>
+  <TM_Mastery_fireclaw_wild>Wild Brambles (+12% dmg, +25% duration, -15% mana, Wild Surge)</TM_Mastery_fireclaw_wild>
+  <TM_Mastery_firestorm_cataclysm>Cataclysm (+30% shrapnel dmg, -30% large meteor delay)</TM_Mastery_firestorm_cataclysm>
+  <TM_Mastery_firestorm_prolonged>Prolonged Storm (+35% duration, -18% CD)</TM_Mastery_firestorm_prolonged>
+  <TM_Mastery_firestorm_wild>Wild Tempest (+15% duration, -25% small strike delay, -15% mana)</TM_Mastery_firestorm_wild>
+  <TM_Mastery_raise_robust>Robust Risen (+0.5 undead rank, -50% rot penalty)</TM_Mastery_raise_robust>
+  <TM_Mastery_raise_mass>Broad Awakening (+35% raise radius, -20% mana, -20% CD)</TM_Mastery_raise_mass>
+  <TM_Mastery_raise_miasma>Miasma Bound (-0.35 rot penalty, -20% mana, Necrotic Miasma)</TM_Mastery_raise_miasma>
+  <TM_Mastery_dismiss_reclaim>Essence Reclaim (+12% mana per dismissed undead)</TM_Mastery_dismiss_reclaim>
+  <TM_Mastery_dismiss_swift>Instant Release (-40% CD, 4.5 radius)</TM_Mastery_dismiss_swift>
+  <TM_Mastery_dismiss_miasma>Miasma Release (+8% mana &amp; Necrotic Miasma per undead)</TM_Mastery_dismiss_miasma>
+  <TM_Mastery_deathmark_doom>Seal of Doom (+35% curse severity, +1 extra Lich charge)</TM_Mastery_deathmark_doom>
+  <TM_Mastery_deathmark_dread>Dread Curse (2x Terror/Berserk chance, -20% CD)</TM_Mastery_deathmark_dread>
+  <TM_Mastery_deathmark_miasma>Miasma Brand (+15% curse severity, -15% mana, Miasma on targets)</TM_Mastery_deathmark_miasma>
+  <TM_Mastery_fog_agony>Agonizing Mist (+30% living dmg &amp; undead heal)</TM_Mastery_fog_agony>
+  <TM_Mastery_fog_lingering>Lingering Shroud (+35% duration, -20% tick delay)</TM_Mastery_fog_lingering>
+  <TM_Mastery_fog_miasma>Condensed Miasma (+20% radius, -15% mana, Necrotic Miasma)</TM_Mastery_fog_miasma>
+  <TM_Mastery_consume_feast>Soul Feast (+35% mana &amp; dmg vs hostile undead)</TM_Mastery_consume_feast>
+  <TM_Mastery_consume_mend>Flesh Mend (heals without Vers., +50% heal, -25% CD)</TM_Mastery_consume_mend>
+  <TM_Mastery_consume_miasma>Miasma Harvest (+20% mana, +35% needs, Necrotic Miasma)</TM_Mastery_consume_miasma>
+  <TM_Mastery_massconsume_gorge>Insatiable Vortex (-5% decay/corpse, min 35%, +20% undead dmg)</TM_Mastery_massconsume_gorge>
+  <TM_Mastery_massconsume_sweep>Wide Harvest (+35% radius, -20% CD)</TM_Mastery_massconsume_sweep>
+  <TM_Mastery_massconsume_miasma>Miasma Vortex (+20% mana/target, -15% cast mana, Miasma)</TM_Mastery_massconsume_miasma>
+  <TM_Mastery_corpseexp_volatile>Volatile Blast (+30% explosion damage)</TM_Mastery_corpseexp_volatile>
+  <TM_Mastery_corpseexp_hairtrigger>Hair Trigger (-45% fuse delay, +25% blast radius)</TM_Mastery_corpseexp_hairtrigger>
+  <TM_Mastery_corpseexp_miasma>Miasma Burst (+15% dmg, -18% mana, Necrotic Miasma cloud)</TM_Mastery_corpseexp_miasma>
+  <TM_Mastery_lich_archmage>Archlich (+1 Death Bolt charge every 30s, max 2)</TM_Mastery_lich_archmage>
+  <TM_Mastery_lich_fleet>Fleet Lich (-30% mana for Death Bolt &amp; Raise Undead)</TM_Mastery_lich_fleet>
+  <TM_Mastery_lich_miasma>Miasma Sovereign (+3% mana &amp; +1.5 heal/10s in Miasma)</TM_Mastery_lich_miasma>
+  <TM_SkillTree_NoForkYet>No bespoke specialization fork for this ability yet — its Aether tag and resonance bonuses are active.</TM_SkillTree_NoForkYet>
+  <TM_Mastery_soothe_balm>Soothing Pulse (-35% aura buff interval)</TM_Mastery_soothe_balm>
+  <TM_Mastery_soothe_calm>Calm Reserve (-25% mana reserve, -40% regen penalty)</TM_Mastery_soothe_calm>
+  <TM_Mastery_soothe_void>Void Serenity (+2 heal, +8% joy &amp; Void Haze pulse in dense Aether)</TM_Mastery_soothe_void>
+  <TM_Mastery_frostray_pierce>Piercing Chill (+30% beam damage)</TM_Mastery_frostray_pierce>
+  <TM_Mastery_frostray_snap>Snap Freeze (-25% CD, -15% mana)</TM_Mastery_frostray_snap>
+  <TM_Mastery_frostray_void>Void Beam (+15% dmg, -10% CD, Void Haze burst)</TM_Mastery_frostray_void>
+  <TM_Mastery_snowball_glacier>Glacier Mass (+30% primary &amp; secondary blast damage)</TM_Mastery_snowball_glacier>
+  <TM_Mastery_snowball_avalanche>Avalanche (+25% blast &amp; snow radius, -20% CD)</TM_Mastery_snowball_avalanche>
+  <TM_Mastery_snowball_void>Void Flurry (+15% dmg, -15% mana, Void Haze burst)</TM_Mastery_snowball_void>
+  <TM_Mastery_icebolt_razor>Razor Shard (+30% primary &amp; shrapnel damage)</TM_Mastery_icebolt_razor>
+  <TM_Mastery_icebolt_shatter>Shatter Burst (+50% shard count, -20% CD)</TM_Mastery_icebolt_shatter>
+  <TM_Mastery_icebolt_void>Void Splinter (+15% dmg, -15% mana, Void Haze burst)</TM_Mastery_icebolt_void>
+  <TM_Mastery_rainmaker_monsoon>Monsoon Call (forces heavy storm without Cantrips 14)</TM_Mastery_rainmaker_monsoon>
+  <TM_Mastery_rainmaker_swift>Swift Front (-40% CD, -30% mana)</TM_Mastery_rainmaker_swift>
+  <TM_Mastery_rainmaker_void>Void Mist (-25% CD, Void Haze burst at caster)</TM_Mastery_rainmaker_void>
+  <TM_Mastery_amp_surge>Overdrive (-20% CD, restores +15% rest/stamina)</TM_Mastery_amp_surge>
+  <TM_Mastery_amp_efficient>Clean Circuit (-30% CD, -30% mana)</TM_Mastery_amp_efficient>
+  <TM_Mastery_amp_wild>Wild Conduit (-20% CD, Wild Surge &amp; +15% mana refund in Wild)</TM_Mastery_amp_wild>
+  <TM_Mastery_lcloud_voltage>High Voltage (+30% bolt &amp; stun power)</TM_Mastery_lcloud_voltage>
+  <TM_Mastery_lcloud_squall>Rolling Squall (+25% radius, +30% duration, -20% CD)</TM_Mastery_lcloud_squall>
+  <TM_Mastery_lcloud_wild>Wild Cloud (+15% dmg, -15% mana, Wild Surge burst)</TM_Mastery_lcloud_wild>
+  <TM_Mastery_lstorm_cataclysm>Thunder Cataclysm (+30% EMP/Stun/Bomb damage)</TM_Mastery_lstorm_cataclysm>
+  <TM_Mastery_lstorm_tempest>Raging Tempest (+35% duration, -25% strike delay, -20% CD)</TM_Mastery_lstorm_tempest>
+  <TM_Mastery_lstorm_wild>Wild Squall (+15% dmg, -15% mana, Wild Surge burst)</TM_Mastery_lstorm_wild>
+  <TM_Mastery_shadow_pulse>Shadow Pulse (-35% aura buff interval)</TM_Mastery_shadow_pulse>
+  <TM_Mastery_shadow_veil>Veil Reserve (-25% mana reserve, -40% regen penalty)</TM_Mastery_shadow_veil>
+  <TM_Mastery_shadow_ley>Void Shroud (+10% rest &amp; Void Haze pulse in dense Aether)</TM_Mastery_shadow_ley>
+  <TM_Mastery_teleport_anchor>Anchored Gate (+40% portal lifetime)</TM_Mastery_teleport_anchor>
+  <TM_Mastery_teleport_swift>Quick Rift (-30% CD, -20% mana)</TM_Mastery_teleport_swift>
+  <TM_Mastery_teleport_ley>Stable Collapse (+20% lifetime, -50% collapse radius, Void Haze)</TM_Mastery_teleport_ley>
+  <TM_Mastery_blink_shock>Phase Shock (stuns nearby foes on arrival for 8 dmg)</TM_Mastery_blink_shock>
+  <TM_Mastery_blink_phase>Phase Stride (-30% CD, -20% mana)</TM_Mastery_blink_phase>
+  <TM_Mastery_blink_void>Void Step (-20% CD, -15% mana, Void Haze burst)</TM_Mastery_blink_void>
+  <TM_Mastery_summon_snatch>Daze Pull (stuns pulled hostile pawns for 6 dmg)</TM_Mastery_summon_snatch>
+  <TM_Mastery_summon_rapid>Rapid Recall (-30% CD, -20% mana)</TM_Mastery_summon_rapid>
+  <TM_Mastery_summon_ley>Void Recall (-20% mana, -15% CD, Void Haze at caster)</TM_Mastery_summon_ley>
+  <TM_Mastery_fold_expanse>Wide Fold (+35% pull radius)</TM_Mastery_fold_expanse>
+  <TM_Mastery_fold_haste>Hasty Fold (-30% CD, -20% mana)</TM_Mastery_fold_haste>
+  <TM_Mastery_fold_ley>Void Fold (+15% radius, -18% mana, Void Haze burst)</TM_Mastery_fold_ley>
+  <TM_Mastery_stoneskin_bastion>Bastion Hide (+2 max Stoneskin charges)</TM_Mastery_stoneskin_bastion>
+  <TM_Mastery_stoneskin_wide>Shared Bulwark (+2 targets, -15% mana, -25% CD)</TM_Mastery_stoneskin_wide>
+  <TM_Mastery_stoneskin_ley>Aether Ward (2x charge regen in dense Aether, Anima burst)</TM_Mastery_stoneskin_ley>
+  <TM_Mastery_dispel_ward_refund>Reclaimed Stone (+10 mana per ward dispelled)</TM_Mastery_dispel_ward_refund>
+  <TM_Mastery_dispel_ward_swift>Mending Shed (-50% CD, heals 6 HP per dispelled pawn)</TM_Mastery_dispel_ward_swift>
+  <TM_Mastery_dispel_ward_ley>Anima Release (Anima burst per ward dispelled)</TM_Mastery_dispel_ward_ley>
+  <TM_Mastery_encase_granite>Granite Ring (forces Granite walls, +30% duration)</TM_Mastery_encase_granite>
+  <TM_Mastery_encase_swift>Wide Encase (+20% radius, -15% mana, -25% CD)</TM_Mastery_encase_swift>
+  <TM_Mastery_encase_wild>Wild Rampart (+15% duration, -15% mana, Wild burst)</TM_Mastery_encase_wild>
+  <TM_Mastery_sprites_delve>Deep Delve (40% faster mining, +1 shatter radius)</TM_Mastery_sprites_delve>
+  <TM_Mastery_sprites_frugal>Swift Shift (-25% mana/CD, 40% faster terrain shift)</TM_Mastery_sprites_frugal>
+  <TM_Mastery_sprites_ley>Ley Sprites (-15% mana, Anima burst at site)</TM_Mastery_sprites_ley>
+  <TM_Mastery_dismiss_sprites_refund>Mana Recall (+25 mana on sprite dismissal)</TM_Mastery_dismiss_sprites_refund>
+  <TM_Mastery_dismiss_sprites_swift>Restful Recall (-50% CD, +8% rest on dismissal)</TM_Mastery_dismiss_sprites_swift>
+  <TM_Mastery_dismiss_sprites_ley>Anima Return (Anima burst at dismissed site)</TM_Mastery_dismiss_sprites_ley>
+  <TM_Mastery_hammer_colossus>Colossal Barrage (+4 gravity points, +20% force)</TM_Mastery_hammer_colossus>
+  <TM_Mastery_hammer_rapid>Rapid Salvo (-25% throw interval, -50% self-stun, -20% CD)</TM_Mastery_hammer_rapid>
+  <TM_Mastery_hammer_wild>Wild Tremor (+2 gravity points, -15% mana, Wild burst)</TM_Mastery_hammer_wild>
+  <TM_Mastery_sentinel_warden>Granite Warden (+1 Sentinel tier, max Greater)</TM_Mastery_sentinel_warden>
+  <TM_Mastery_sentinel_legion>Stone Legion (+2 max Sentinels, -20% mana, -25% CD)</TM_Mastery_sentinel_legion>
+  <TM_Mastery_sentinel_ley>Living Idol (3x statue regen, Anima burst on place)</TM_Mastery_sentinel_ley>
+  <TM_Mastery_shatter_seismic>Seismic Shatter (+35% damage, +1.5 blast radius)</TM_Mastery_shatter_seismic>
+  <TM_Mastery_shatter_swift>Quick Detonate (-40% CD, +12 mana per sentinel)</TM_Mastery_shatter_swift>
+  <TM_Mastery_shatter_wild>Wild Shrapnel (+15% damage, Wild burst per sentinel)</TM_Mastery_shatter_wild>
+  <TM_Mastery_technobit_barrage>Laser Array (+2 burst shots, -25% burst CD)</TM_Mastery_technobit_barrage>
+  <TM_Mastery_technobit_engineer>Service Drone (+40% repair amount, -30% interval)</TM_Mastery_technobit_engineer>
+  <TM_Mastery_technobit_ley>Aether Core (mana restore in Aether, Anima pulse on assist)</TM_Mastery_technobit_ley>
+  <TM_Mastery_techwpn_overclock>Overclocked Blueprint (+1 weapon copy rank)</TM_Mastery_techwpn_overclock>
+  <TM_Mastery_techwpn_frugal>Rapid Fab (-25% mana, -30% CD)</TM_Mastery_techwpn_frugal>
+  <TM_Mastery_techwpn_wild>Wild Forge (-15% mana, Wild burst on craft)</TM_Mastery_techwpn_wild>
+  <TM_Mastery_nanostim_surge>Enhanced Dose (+35% duration, +40% end heal)</TM_Mastery_nanostim_surge>
+  <TM_Mastery_nanostim_clean>Clean Formula (-50% withdrawal, -15% mana, -20% CD)</TM_Mastery_nanostim_clean>
+  <TM_Mastery_nanostim_anima>Anima Serum (-25% withdrawal, Anima burst at caster)</TM_Mastery_nanostim_anima>
+  <TM_Mastery_techshield_heavy>Reinforced Field (+30% kinetic shield capacity)</TM_Mastery_techshield_heavy>
+  <TM_Mastery_techshield_grid>Efficient Grid (-20% mana, -25% CD)</TM_Mastery_techshield_grid>
+  <TM_Mastery_techshield_ley>Aether Barrier (+15% capacity, Anima burst at target)</TM_Mastery_techshield_ley>
+  <TM_Mastery_sabotage_overload>Overload (+25% chance/dmg, +2 blast radius)</TM_Mastery_sabotage_overload>
+  <TM_Mastery_sabotage_emp>EMP Sweep (-20% mana, -25% CD, extra EMP pulse)</TM_Mastery_sabotage_emp>
+  <TM_Mastery_sabotage_void>Void Glitch (+15% chance, -15% mana, Void burst)</TM_Mastery_sabotage_void>
+  <TM_Mastery_overdrive_turbo>Turbo Charge (+40% output/duration, +0.5 robot sev.)</TM_Mastery_overdrive_turbo>
+  <TM_Mastery_overdrive_safe>Thermal Limiter (-50% robot burn feedback, -25% CD)</TM_Mastery_overdrive_safe>
+  <TM_Mastery_overdrive_wild>Wild Surge (+20% duration, Wild burst at target)</TM_Mastery_overdrive_wild>
+  <TM_Mastery_orbital_annihilation>Heavy Payload (+35% damage, +1.5 blast radius)</TM_Mastery_orbital_annihilation>
+  <TM_Mastery_orbital_lock>Rapid Lock (-45% delay, -15% mana, -20% CD)</TM_Mastery_orbital_lock>
+  <TM_Mastery_orbital_void>Void Beam (+15% dmg, -25% delay, Void burst)</TM_Mastery_orbital_void>
+  <TM_Mastery_bloodgift_potency>Rich Ichor (+40% blood energy gained)</TM_Mastery_bloodgift_potency>
+  <TM_Mastery_bloodgift_harvest>Crimson Harvest (+3 gather radius, -40% cut self-dmg)</TM_Mastery_bloodgift_harvest>
+  <TM_Mastery_bloodgift_miasma>Necrotic Tithe (+20% blood gain, Necrotic burst)</TM_Mastery_bloodgift_miasma>
+  <TM_Mastery_bfb_drain>Deep Siphon (+35% curse strength, +40% ally heal)</TM_Mastery_bfb_drain>
+  <TM_Mastery_bfb_tether>Wide Tether (+2 heal radius, -25% CD)</TM_Mastery_bfb_tether>
+  <TM_Mastery_bfb_miasma>Miasma Link (+15% strength, Necrotic burst)</TM_Mastery_bfb_miasma>
+  <TM_Mastery_bloodshield_thick>Clotted Aegis (+35% blood shield capacity)</TM_Mastery_bloodshield_thick>
+  <TM_Mastery_bloodshield_mend>Vital Shell (+40% heal rate, -20% decay, -20% CD)</TM_Mastery_bloodshield_mend>
+  <TM_Mastery_bloodshield_miasma>Miasma Veil (+15% capacity, Necrotic burst)</TM_Mastery_bloodshield_miasma>
+  <TM_Mastery_rend_hemorrhage>Deep Hemorrhage (+35% bleed dmg, +25% severity)</TM_Mastery_rend_hemorrhage>
+  <TM_Mastery_rend_spray>Arterial Spray (+2 extra blood splatters, -20% CD)</TM_Mastery_rend_spray>
+  <TM_Mastery_rend_miasma>Necrotic Tear (+15% bleed dmg, Necrotic burst)</TM_Mastery_rend_miasma>
+  <TM_Mastery_bloodmoon_frenzy>Frenzied Pack (+30% wolf damage, -25% attack interval)</TM_Mastery_bloodmoon_frenzy>
+  <TM_Mastery_bloodmoon_eclipse>Long Eclipse (+35% duration, -20% CD)</TM_Mastery_bloodmoon_eclipse>
+  <TM_Mastery_bloodmoon_miasma>Miasma Moon (+15% dmg/duration, Necrotic burst)</TM_Mastery_bloodmoon_miasma>
+  <TM_Mastery_minion_brood>Minion Brood (+1 minion per cast, max cap 5)</TM_Mastery_minion_brood>
+  <TM_Mastery_minion_eternal>Bound Service (+50% duration, -20% mana, -25% CD)</TM_Mastery_minion_eternal>
+  <TM_Mastery_minion_void>Void Brood (+25% duration, -15% mana, Void burst)</TM_Mastery_minion_void>
+  <TM_Mastery_dismiss_minion_reclaim>Reclaim Essence (+15 mana on dismiss)</TM_Mastery_dismiss_minion_reclaim>
+  <TM_Mastery_dismiss_minion_purge>Mass Dismiss (-50% CD, dismisses all minions)</TM_Mastery_dismiss_minion_purge>
+  <TM_Mastery_dismiss_minion_void>Void Unbind (Void burst at dismissed minion)</TM_Mastery_dismiss_minion_void>
+  <TM_Mastery_pylon_bastion>Bastion Pylon (+1 Pylon tier, +25% duration)</TM_Mastery_pylon_bastion>
+  <TM_Mastery_pylon_swift>Rapid Anchor (+50% duration, -20% mana, -25% CD)</TM_Mastery_pylon_swift>
+  <TM_Mastery_pylon_void>Void Pylon (+20% duration, -15% mana, Void burst)</TM_Mastery_pylon_void>
+  <TM_Mastery_mine_potent>Volatile Charge (+1 Mana Mine tier)</TM_Mastery_mine_potent>
+  <TM_Mastery_mine_long>Dormant Mine (+50% duration, -25% mana, -25% CD)</TM_Mastery_mine_long>
+  <TM_Mastery_mine_void>Void Mine (-15% mana, Void burst on place)</TM_Mastery_mine_void>
+  <TM_Mastery_poppi_swarm>Poppi Swarm (+2 extra Poppi summoned)</TM_Mastery_poppi_swarm>
+  <TM_Mastery_poppi_volatile>Wild Core (+50% blast radius bonus, -20% CD)</TM_Mastery_poppi_volatile>
+  <TM_Mastery_poppi_wild>Surge Swarm (+1 Poppi, -15% mana, Wild burst)</TM_Mastery_poppi_wild>
+  <TM_Mastery_poison_venom>Viper Venom (+35% movement dmg, +2 severity)</TM_Mastery_poison_venom>
+  <TM_Mastery_poison_lingering>Slow Blight (+40% duration, -25% CD)</TM_Mastery_poison_lingering>
+  <TM_Mastery_poison_miasma>Necrotic Sap (+15% dmg, -15% mana, Necrotic burst)</TM_Mastery_poison_miasma>
+  <TM_Mastery_beguile_domination>Alpha Call (+40% animal buff/debuff severity)</TM_Mastery_beguile_domination>
+  <TM_Mastery_beguile_calm>Gentle Whisper (-25% mana, -25% CD)</TM_Mastery_beguile_calm>
+  <TM_Mastery_beguile_anima>Anima Bond (-15% mana, Anima burst at target)</TM_Mastery_beguile_anima>
+  <TM_Mastery_regen_vital>Deep Bloom (+1 wound healed/tick, +30% heal)</TM_Mastery_regen_vital>
+  <TM_Mastery_regen_rapid>Swift Mending (-30% tick interval, -20% CD)</TM_Mastery_regen_rapid>
+  <TM_Mastery_regen_anima>Anima Pulse (+15% heal, Anima burst at target)</TM_Mastery_regen_anima>
+  <TM_Mastery_cure_panacea>Panacea (cures 2 diseases, +1 immunity sev.)</TM_Mastery_cure_panacea>
+  <TM_Mastery_cure_frugal>Swift Remedy (-25% mana, -25% CD)</TM_Mastery_cure_frugal>
+  <TM_Mastery_cure_anima>Anima Purge (-15% mana, Anima burst at target)</TM_Mastery_cure_anima>
+  <TM_Mastery_regrow_bounty>Twin Seeds (spawns 2 Seeds of Regrowth)</TM_Mastery_regrow_bounty>
+  <TM_Mastery_regrow_swift>Frugal Seed (-30% mana, -30% CD)</TM_Mastery_regrow_swift>
+  <TM_Mastery_regrow_anima>Ley Seed (-15% mana, Anima burst at target)</TM_Mastery_regrow_anima>
+  <TM_Mastery_call_stampede>Stampede (+2 animals, +25% max combat power)</TM_Mastery_call_stampede>
+  <TM_Mastery_call_swift>Quick Call (-25% mana, -25% CD)</TM_Mastery_call_swift>
+  <TM_Mastery_call_anima>Anima Beckon (+1 animal, -15% mana, Anima burst)</TM_Mastery_call_anima>
+  <TM_Mastery_toteml_volt>High Voltage (+1 Lightning Totem power rank)</TM_Mastery_toteml_volt>
+  <TM_Mastery_toteml_endure>Storm Anchor (+40% duration, -20% mana)</TM_Mastery_toteml_endure>
+  <TM_Mastery_toteml_wild>Wild Spire (+25% duration, Wild burst on place)</TM_Mastery_toteml_wild>
+  <TM_Mastery_toteme_quake>Quake Stone (+1 power rank, +1.5 crush radius)</TM_Mastery_toteme_quake>
+  <TM_Mastery_toteme_endure>Deep Root (+40% duration, -20% mana)</TM_Mastery_toteme_endure>
+  <TM_Mastery_toteme_wild>Wild Pillar (+25% duration, Wild burst on place)</TM_Mastery_toteme_wild>
+  <TM_Mastery_totemh_bloom>Life Spring (+1 power rank, +25% heal strength)</TM_Mastery_totemh_bloom>
+  <TM_Mastery_totemh_endure>Evergreen (+40% duration, -20% mana)</TM_Mastery_totemh_endure>
+  <TM_Mastery_totemh_anima>Anima Shrine (+25% duration, Anima burst)</TM_Mastery_totemh_anima>
+  <TM_Mastery_totems_master>Spirit Carver (+1 power to all 3 Totems)</TM_Mastery_totems_master>
+  <TM_Mastery_totems_artisan>Lasting Wood (+35% duration to all 3 Totems)</TM_Mastery_totems_artisan>
+  <TM_Mastery_totems_ley>Ley Totems (+15% duration, Anima burst on place)</TM_Mastery_totems_ley>
+  <TM_Mastery_enrage_fury>Blood Fury (+35% Enrage severity)</TM_Mastery_enrage_fury>
+  <TM_Mastery_enrage_calm>Tempered Rage (-30% mood/joy drain, -25% CD)</TM_Mastery_enrage_calm>
+  <TM_Mastery_enrage_wild>Wild Frenzy (+15% severity, Wild burst)</TM_Mastery_enrage_wild>
+  <TM_Mastery_hex_potency>Deep Curse (+25% Hex success chance)</TM_Mastery_hex_potency>
+  <TM_Mastery_hex_frugal>Swift Hex (-20% mana, -25% CD)</TM_Mastery_hex_frugal>
+  <TM_Mastery_hex_void>Void Hex (+10% chance, Void burst at target)</TM_Mastery_hex_void>
+  <TM_Mastery_hexpain_agony>Rending Agony (+40% Hex Pain damage)</TM_Mastery_hexpain_agony>
+  <TM_Mastery_hexpain_swift>Quick Jolt (-30% mana, -30% CD)</TM_Mastery_hexpain_swift>
+  <TM_Mastery_hexpain_void>Void Pain (+20% damage, Void burst at target)</TM_Mastery_hexpain_void>
+  <TM_Mastery_hexcrit_curse>Jinxed Fate (+40% Critical Fail severity)</TM_Mastery_hexcrit_curse>
+  <TM_Mastery_hexcrit_swift>Quick Jinx (-30% mana, -30% CD)</TM_Mastery_hexcrit_swift>
+  <TM_Mastery_hexcrit_void>Void Jinx (+20% severity, Void burst at target)</TM_Mastery_hexcrit_void>
+  <TM_Mastery_hexmind_break>Mind Shatter (+25% break chance)</TM_Mastery_hexmind_break>
+  <TM_Mastery_hexmind_swift>Snap Dread (-30% mana, -30% CD)</TM_Mastery_hexmind_swift>
+  <TM_Mastery_hexmind_void>Void Terror (+12% chance, Void burst at target)</TM_Mastery_hexmind_void>
+  <TM_Mastery_wolves_alpha>Alpha Pack (+2 spirit wolves, +0.25 enrage)</TM_Mastery_wolves_alpha>
+  <TM_Mastery_wolves_endure>Long Hunt (+40% pack duration, -20% CD)</TM_Mastery_wolves_endure>
+  <TM_Mastery_wolves_wild>Wild Pack (+1 wolf, Wild burst at target)</TM_Mastery_wolves_wild>
+  <TM_Mastery_guardian_bond>Deep Bond (+1.5 Guardian bond severity)</TM_Mastery_guardian_bond>
+  <TM_Mastery_guardian_swift>Swift Call (-25% mana, -25% CD)</TM_Mastery_guardian_swift>
+  <TM_Mastery_guardian_anima>Anima Guardian (+0.5 bond, Anima burst)</TM_Mastery_guardian_anima>
+  <TM_Mastery_dismiss_guard_refund>Spirit Return (+20 mana on dismissal)</TM_Mastery_dismiss_guard_refund>
+  <TM_Mastery_dismiss_guard_swift>Quiet Parting (-50% CD, +10% rest)</TM_Mastery_dismiss_guard_swift>
+  <TM_Mastery_dismiss_guard_anima>Anima Release (Anima burst at caster)</TM_Mastery_dismiss_guard_anima>
+  <TM_Mastery_lightlance_pierce>Piercing Lance (+30% Light Lance damage)</TM_Mastery_lightlance_pierce>
+  <TM_Mastery_lightlance_wide>Broad Beam (+0.6 beam width, -15% CD)</TM_Mastery_lightlance_wide>
+  <TM_Mastery_lightlance_anima>Anima Lance (+15% dmg, +5 Light on dense Aether, Anima burst)</TM_Mastery_lightlance_anima>
+  <TM_Mastery_lightburst_flare>Blinding Flare (+25% dmg, +35% blind severity)</TM_Mastery_lightburst_flare>
+  <TM_Mastery_lightburst_flurry>Rapid Flashes (+1 flash, -15% mana)</TM_Mastery_lightburst_flurry>
+  <TM_Mastery_lightburst_anima>Anima Burst (-50% ally glare, Anima burst)</TM_Mastery_lightburst_anima>
+  <TM_Mastery_lightskip_nimble>Nimble Skip (-20% mana, -25% CD)</TM_Mastery_lightskip_nimble>
+  <TM_Mastery_lightskip_swift>Flash Step (faster flight, -30% CD)</TM_Mastery_lightskip_swift>
+  <TM_Mastery_lightskip_ley>Anima Skip (-15% mana, +8% rest on dense Aether, Anima burst)</TM_Mastery_lightskip_ley>
+  <TM_Mastery_lightskipmass_wide>Wide Halo (+3 gathering radius)</TM_Mastery_lightskipmass_wide>
+  <TM_Mastery_lightskipmass_frugal>Frugal Skip (-25% mana, -20% CD)</TM_Mastery_lightskipmass_frugal>
+  <TM_Mastery_lightskipmass_ley>Anima Mass Skip (-15% mana, Anima burst at landing)</TM_Mastery_lightskipmass_ley>
+  <TM_Mastery_lightskipglobal_wide>Grand Beacon (+3 gathering radius)</TM_Mastery_lightskipglobal_wide>
+  <TM_Mastery_lightskipglobal_frugal>Efficient Transit (-25% mana, -20% CD)</TM_Mastery_lightskipglobal_frugal>
+  <TM_Mastery_lightskipglobal_ley>Anima Global Skip (-15% mana, Anima burst at departure)</TM_Mastery_lightskipglobal_ley>
+  <TM_Mastery_refraction_prism>Diamond Prism (+40% barrier energy)</TM_Mastery_refraction_prism>
+  <TM_Mastery_refraction_endure>Lasting Wall (+35% duration, -20% CD)</TM_Mastery_refraction_endure>
+  <TM_Mastery_refraction_anima>Anima Refraction (-50% ally drain, Anima burst)</TM_Mastery_refraction_anima>
+  <TM_Mastery_sol_radiant>Radiant Spirit (+25 starting Light energy)</TM_Mastery_sol_radiant>
+  <TM_Mastery_sol_frugal>Swift Summon (-25% mana, -25% CD)</TM_Mastery_sol_frugal>
+  <TM_Mastery_sol_anima>Anima Spirit (+15 Light on dense Aether, Anima burst)</TM_Mastery_sol_anima>
+  <TM_Mastery_sol_light_beacon>Joyful Beacon (+8% ally joy nearby, Anima glow)</TM_Mastery_sol_light_beacon>
+  <TM_Mastery_sol_light_swift>Quick Radiance (-40% CD)</TM_Mastery_sol_light_swift>
+  <TM_Mastery_sol_light_anima>Anima Illumination (Anima burst at light center)</TM_Mastery_sol_light_anima>
+  <TM_Mastery_sol_eq_surge>Light Surge (+12 bonus Light to caster)</TM_Mastery_sol_eq_surge>
+  <TM_Mastery_sol_eq_swift>Swift Equalize (-35% CD)</TM_Mastery_sol_eq_swift>
+  <TM_Mastery_sol_eq_anima>Anima Equalize (+8% mana on dense Aether, Anima burst)</TM_Mastery_sol_eq_anima>
+  <TM_Mastery_prediction_sharp>Sharp Foresight (+1 Prediction rank)</TM_Mastery_prediction_sharp>
+  <TM_Mastery_prediction_frugal>Light Prescience (-25% mana, -25% CD)</TM_Mastery_prediction_frugal>
+  <TM_Mastery_prediction_void>Void Foresight (+8% rest on dense Aether, Void burst)</TM_Mastery_prediction_void>
+  <TM_Mastery_alterfate_certain>Certain Hand (+15% cancel chance)</TM_Mastery_alterfate_certain>
+  <TM_Mastery_alterfate_swift>Quick Rewrite (-20% mana, -25% CD)</TM_Mastery_alterfate_swift>
+  <TM_Mastery_alterfate_void>Void Rewrite (+12% mana on cancel, Void burst)</TM_Mastery_alterfate_void>
+  <TM_Mastery_reversetime_restore>Deep Restore (+40% repair, freshness &amp; ally duration)</TM_Mastery_reversetime_restore>
+  <TM_Mastery_reversetime_reach>Quick Rewind (-15% mana, -25% CD)</TM_Mastery_reversetime_reach>
+  <TM_Mastery_reversetime_void>Void Rewind (+25% enemy debuff duration, Void burst)</TM_Mastery_reversetime_void>
+  <TM_Mastery_stasis_deep>Deep Stasis (+35% freeze duration)</TM_Mastery_stasis_deep>
+  <TM_Mastery_stasis_wide>Wide Stasis (+25% radius, -20% CD)</TM_Mastery_stasis_wide>
+  <TM_Mastery_stasis_void>Void Stasis (+20% spell penetration, Void burst)</TM_Mastery_stasis_void>
+  <TM_Mastery_timemark_endure>Long Anchor (+40% mark duration)</TM_Mastery_timemark_endure>
+  <TM_Mastery_timemark_swift>Quick Anchor (-25% mana, -25% CD)</TM_Mastery_timemark_swift>
+  <TM_Mastery_timemark_void>Void Anchor (+6% rest on dense Aether, Void burst)</TM_Mastery_timemark_void>
+  <TM_Mastery_recall_ward>Safe Return (double invulnerability, heals 4 dmg)</TM_Mastery_recall_ward>
+  <TM_Mastery_recall_sanity>Clear Mind (prevents psychotic break on death recall)</TM_Mastery_recall_sanity>
+  <TM_Mastery_recall_void>Void Return (+10% mana on dense Aether, Void burst)</TM_Mastery_recall_void>
+  <TM_Mastery_pray_ardent>Ardent Hope (-35% aura pulse delay)</TM_Mastery_pray_ardent>
+  <TM_Mastery_pray_frugal>Swift Prayer (-20% mana, -25% CD)</TM_Mastery_pray_frugal>
+  <TM_Mastery_pray_anima>Anima Hope (+8% rest/joy on dense Aether, Anima burst)</TM_Mastery_pray_anima>
+  <TM_Mastery_palshield_bulwark>Sacred Bulwark (+0.20 shield strength on cast)</TM_Mastery_palshield_bulwark>
+  <TM_Mastery_palshield_endure>Lasting Aegis (+40% shield duration, -15% CD)</TM_Mastery_palshield_endure>
+  <TM_Mastery_palshield_anima>Anima Shield (heals 4 dmg on dense Aether, Anima burst)</TM_Mastery_palshield_anima>
+  <TM_Mastery_valiant_impact>Crushing Charge (+25% dmg, +0.15 shield on landing)</TM_Mastery_valiant_impact>
+  <TM_Mastery_valiant_blitz>Wide Charge (+25% radius, -20% CD)</TM_Mastery_valiant_blitz>
+  <TM_Mastery_valiant_anima>Anima Charge (+12% dmg, +8% mana on dense Aether, Anima burst)</TM_Mastery_valiant_anima>
+  <TM_Mastery_overwhelm_wrath>Righteous Wrath (+30% dmg, +1 blast ring)</TM_Mastery_overwhelm_wrath>
+  <TM_Mastery_overwhelm_ward>Aegis Burst (+40% ally invulnerability, -20% CD)</TM_Mastery_overwhelm_ward>
+  <TM_Mastery_overwhelm_anima>Anima Overwhelm (+15% dmg, heals allies 3 on dense Aether)</TM_Mastery_overwhelm_anima>
+  <TM_Mastery_holywrath_smite>Storm of Smites (+30% dmg, +2 lightning smites)</TM_Mastery_holywrath_smite>
+  <TM_Mastery_holywrath_grace>Divine Grace (+50% ally invulnerability, +35% heal)</TM_Mastery_holywrath_grace>
+  <TM_Mastery_holywrath_anima>Anima Wrath (+15% dmg, +35% vs undead, Anima burst)</TM_Mastery_holywrath_anima>
+  <TM_Mastery_advheal_potency>Radiant Mend (+35% healing, +30% vs undead)</TM_Mastery_advheal_potency>
+  <TM_Mastery_advheal_triage>Swift Triage (+2 wounds healed, -20% CD)</TM_Mastery_advheal_triage>
+  <TM_Mastery_advheal_anima>Anima Mend (+8% rest on dense Aether, Anima burst)</TM_Mastery_advheal_anima>
+  <TM_Mastery_healcircle_bloom>Sacred Bloom (+35% healing per wave)</TM_Mastery_healcircle_bloom>
+  <TM_Mastery_healcircle_endure>Lasting Circle (+35% duration, -15% CD)</TM_Mastery_healcircle_endure>
+  <TM_Mastery_healcircle_anima>Anima Circle (+15% heal on dense Aether, Anima burst)</TM_Mastery_healcircle_anima>
+  <TM_Mastery_bestow_vigour>Blessed Vigour (+15% rest &amp; +10% food on target)</TM_Mastery_bestow_vigour>
+  <TM_Mastery_bestow_swift>Swift Blessing (-20% mana, -25% CD)</TM_Mastery_bestow_swift>
+  <TM_Mastery_bestow_anima>Anima Blessing (heals target 5 on dense Aether, Anima burst)</TM_Mastery_bestow_anima>
+  <TM_Mastery_resurrect_pure>Pure Revival (-50% skill &amp; health defects, cures psychosis)</TM_Mastery_resurrect_pure>
+  <TM_Mastery_resurrect_swift>Swift Revival (40% faster ritual, -20% CD)</TM_Mastery_resurrect_swift>
+  <TM_Mastery_resurrect_anima>Anima Revival (+25% rest/food on target, Anima burst)</TM_Mastery_resurrect_anima>
+  <TM_Mastery_bardtr_vigor>Vigorous Aria (-20% mana cost)</TM_Mastery_bardtr_vigor>
+  <TM_Mastery_bardtr_tempo>Brisk Tempo (-30% CD)</TM_Mastery_bardtr_tempo>
+  <TM_Mastery_bardtr_anima>Anima Cadence (Anima burst at caster)</TM_Mastery_bardtr_anima>
+  <TM_Mastery_entertain_jubilant>Jubilant Song (stronger mood aura)</TM_Mastery_entertain_jubilant>
+  <TM_Mastery_entertain_frugal>Light Refrain (-25% mana, -25% CD)</TM_Mastery_entertain_frugal>
+  <TM_Mastery_entertain_anima>Anima Ballad (Anima burst at caster)</TM_Mastery_entertain_anima>
+  <TM_Mastery_lullaby_deep>Deep Slumber (+15% sleep chance)</TM_Mastery_lullaby_deep>
+  <TM_Mastery_lullaby_soft>Soft Hum (-20% mana, -25% CD)</TM_Mastery_lullaby_soft>
+  <TM_Mastery_lullaby_anima>Anima Lullaby (Anima burst at target)</TM_Mastery_lullaby_anima>
+  <TM_Mastery_battlehymn_fervor>Fierce Hymn (stronger hymn buff)</TM_Mastery_battlehymn_fervor>
+  <TM_Mastery_battlehymn_frugal>Steady March (-20% mana, -25% CD)</TM_Mastery_battlehymn_frugal>
+  <TM_Mastery_battlehymn_anima>Anima Hymn (Anima burst at caster)</TM_Mastery_battlehymn_anima>
+  <TM_Mastery_enchbody_fortify>Fortified Frame (+0.75 body enchant severity)</TM_Mastery_enchbody_fortify>
+  <TM_Mastery_enchbody_swift>Quick Ward (-20% mana, -25% CD)</TM_Mastery_enchbody_swift>
+  <TM_Mastery_enchbody_ley>Anima Frame (Anima burst at caster)</TM_Mastery_enchbody_ley>
+  <TM_Mastery_enchaura_radiant>Radiant Aura (+0.75 aura severity)</TM_Mastery_enchaura_radiant>
+  <TM_Mastery_enchaura_swift>Light Aura (-20% mana, -25% CD)</TM_Mastery_enchaura_swift>
+  <TM_Mastery_enchaura_ley>Anima Aura (Anima burst at caster)</TM_Mastery_enchaura_ley>
+  <TM_Mastery_transmute_bounty>Rich Alchemy (boosted transmutation)</TM_Mastery_transmute_bounty>
+  <TM_Mastery_transmute_swift>Quick Transmute (-25% mana, -25% CD)</TM_Mastery_transmute_swift>
+  <TM_Mastery_transmute_void>Void Transmute (Void burst at target)</TM_Mastery_transmute_void>
+  <TM_Mastery_enchstone_craft>Frugal Carving (-20% mana cost)</TM_Mastery_enchstone_craft>
+  <TM_Mastery_enchstone_swift>Rapid Carving (-30% CD)</TM_Mastery_enchstone_swift>
+  <TM_Mastery_enchstone_ley>Anima Stone (Anima burst at target)</TM_Mastery_enchstone_ley>
+  <TM_Mastery_disstone_refund>Reclaim Mana (+15% mana on dismiss)</TM_Mastery_disstone_refund>
+  <TM_Mastery_disstone_swift>Quiet Shatter (-50% CD)</TM_Mastery_disstone_swift>
+  <TM_Mastery_disstone_ley>Anima Shatter (Anima burst at caster)</TM_Mastery_disstone_ley>
+  <TM_Mastery_enchwpn_keen>Keen Rune (+0.75 weapon enchant severity)</TM_Mastery_enchwpn_keen>
+  <TM_Mastery_enchwpn_frugal>Swift Rune (-25% mana, -25% CD)</TM_Mastery_enchwpn_frugal>
+  <TM_Mastery_enchwpn_ley>Anima Rune (Anima burst at target)</TM_Mastery_enchwpn_ley>
+  <TM_Mastery_diswpn_refund>Drain Rune (+15% mana on dispel)</TM_Mastery_diswpn_refund>
+  <TM_Mastery_diswpn_swift>Quick Unbind (-50% CD)</TM_Mastery_diswpn_swift>
+  <TM_Mastery_diswpn_ley>Anima Unbind (Anima burst at caster)</TM_Mastery_diswpn_ley>
+  <TM_Mastery_shape_endure>Longer Form (+35% shapeshift duration)</TM_Mastery_shape_endure>
+  <TM_Mastery_shape_swift>Quick Shift (-20% mana, -25% CD)</TM_Mastery_shape_swift>
+  <TM_Mastery_shape_wild>Wild Shift (Wild burst at caster)</TM_Mastery_shape_wild>
+  <TM_Mastery_shapedw_feral>Feral Endurance (+35% Dire Wolf duration)</TM_Mastery_shapedw_feral>
+  <TM_Mastery_shapedw_swift>Swift Wolf (-20% mana, -25% CD)</TM_Mastery_shapedw_swift>
+  <TM_Mastery_shapedw_wild>Wild Wolf (Wild burst at caster)</TM_Mastery_shapedw_wild>
+  <TM_Mastery_nightshade_venom>Viper Coat (+25% toxin damage)</TM_Mastery_nightshade_venom>
+  <TM_Mastery_nightshade_light>Light Dose (-25% stamina, -30% CD)</TM_Mastery_nightshade_light>
+  <TM_Mastery_nightshade_miasma>Necrotic Coat (Necrotic burst at caster)</TM_Mastery_nightshade_miasma>
+  <TM_Mastery_veil_endure>Deep Veil (+35% invisibility duration)</TM_Mastery_veil_endure>
+  <TM_Mastery_veil_wide>Wide Shroud (+30% cloud radius, -20% CD)</TM_Mastery_veil_wide>
+  <TM_Mastery_veil_void>Void Veil (Void burst at caster)</TM_Mastery_veil_void>
+  <TM_Mastery_soulbond_deep>Deep Bond (+0.75 soul bond severity)</TM_Mastery_soulbond_deep>
+  <TM_Mastery_soulbond_frugal>Easy Pact (-25% mana, -25% CD)</TM_Mastery_soulbond_frugal>
+  <TM_Mastery_soulbond_void>Void Pact (Void burst at target)</TM_Mastery_soulbond_void>
+  <TM_Mastery_shadowcall_swift>Quick Call (-20% mana, -30% CD)</TM_Mastery_shadowcall_swift>
+  <TM_Mastery_shadowcall_ward>Veiled Call (brief invulnerability, -20% CD)</TM_Mastery_shadowcall_ward>
+  <TM_Mastery_shadowcall_void>Void Call (Void burst at caster)</TM_Mastery_shadowcall_void>
+  <TM_Mastery_shadowstep_swift>Quick Step (-20% mana, -30% CD)</TM_Mastery_shadowstep_swift>
+  <TM_Mastery_shadowstep_ward>Veiled Step (brief invulnerability, -20% CD)</TM_Mastery_shadowstep_ward>
+  <TM_Mastery_shadowstep_void>Void Step (Void burst at caster)</TM_Mastery_shadowstep_void>
+  <TM_Mastery_dominate_crush>Crushing Will (+1 versatility rank)</TM_Mastery_dominate_crush>
+  <TM_Mastery_dominate_swift>Quick Command (-20% mana, -25% CD)</TM_Mastery_dominate_swift>
+  <TM_Mastery_dominate_void>Void Command (Void burst at target)</TM_Mastery_dominate_void>
+  <TM_Mastery_repulsion_force>Shockwave (+30% knockback force, +25% dmg)</TM_Mastery_repulsion_force>
+  <TM_Mastery_repulsion_swift>Quick Pulse (-20% mana, -25% CD)</TM_Mastery_repulsion_swift>
+  <TM_Mastery_repulsion_void>Void Pulse (Void burst at target)</TM_Mastery_repulsion_void>
+  <TM_Mastery_scorn_bulwark>Dread Scorn (+25% dmg, +30 shield severity)</TM_Mastery_scorn_bulwark>
+  <TM_Mastery_scorn_wide>Wide Blast (+1.5 radius, -20% CD)</TM_Mastery_scorn_wide>
+  <TM_Mastery_scorn_void>Void Scorn (Void burst at landing)</TM_Mastery_scorn_void>
+  <TM_Mastery_psyshock_surge>Mind Overload (+30% stun &amp; shock dmg)</TM_Mastery_psyshock_surge>
+  <TM_Mastery_psyshock_wide>Chain Echo (+2 max radius, -20% CD)</TM_Mastery_psyshock_wide>
+  <TM_Mastery_psyshock_void>Void Shock (Void burst at target)</TM_Mastery_psyshock_void>
+  <TM_Mastery_summondemon_frugal>Light Offering (-25% mana cost)</TM_Mastery_summondemon_frugal>
+  <TM_Mastery_summondemon_swift>Swift Ritual (-25% CD)</TM_Mastery_summondemon_swift>
+  <TM_Mastery_summondemon_void>Void Gate (Void burst at target)</TM_Mastery_summondemon_void>
+  <TM_Mastery_spposs_deep>Deep Host (-20% mana cost)</TM_Mastery_spposs_deep>
+  <TM_Mastery_spposs_swift>Quick Host (-30% CD)</TM_Mastery_spposs_swift>
+  <TM_Mastery_spposs_void>Void Host (Void burst at target)</TM_Mastery_spposs_void>
+  <TM_Mastery_spdrain_frugal>Light Siphon (-25% mana cost)</TM_Mastery_spdrain_frugal>
+  <TM_Mastery_spdrain_swift>Quick Siphon (-30% CD)</TM_Mastery_spdrain_swift>
+  <TM_Mastery_spdrain_miasma>Necrotic Siphon (Necrotic burst at target)</TM_Mastery_spdrain_miasma>
+  <TM_Mastery_distort_potency>Severe Distortion (+35% distortion severity)</TM_Mastery_distort_potency>
+  <TM_Mastery_distort_wide>Wide Pulse (+25% radius, -20% CD)</TM_Mastery_distort_wide>
+  <TM_Mastery_distort_void>Void Distortion (Void burst at target)</TM_Mastery_distort_void>
+  <TM_Mastery_spanimal_endure>Enduring Spirits (+40% summon duration)</TM_Mastery_spanimal_endure>
+  <TM_Mastery_spanimal_swift>Swift Herd (-20% mana, -25% CD)</TM_Mastery_spanimal_swift>
+  <TM_Mastery_spanimal_anima>Anima Herd (Anima burst at target)</TM_Mastery_spanimal_anima>
+  <TM_Mastery_sprally_pack>Grand Pack (+3 max spirit wolves)</TM_Mastery_sprally_pack>
+  <TM_Mastery_sprally_wide>Wide Call (+3 radius, -20% CD)</TM_Mastery_sprally_wide>
+  <TM_Mastery_sprally_miasma>Necrotic Rally (Necrotic burst at caster)</TM_Mastery_sprally_miasma>
+  <TM_Mastery_spstorm_fury>Howling Storm (+30% storm damage)</TM_Mastery_spstorm_fury>
+  <TM_Mastery_spstorm_endure>Long Storm (+35% duration, -20% CD)</TM_Mastery_spstorm_endure>
+  <TM_Mastery_spstorm_void>Void Storm (Void burst at target)</TM_Mastery_spstorm_void>
+  <TM_Mastery_ctrlstorm_swift>Snap Command (-50% CD)</TM_Mastery_ctrlstorm_swift>
+  <TM_Mastery_ctrlstorm_frugal>Light Command (-30% mana cost)</TM_Mastery_ctrlstorm_frugal>
+  <TM_Mastery_ctrlstorm_void>Void Command (Void burst at target)</TM_Mastery_ctrlstorm_void>
+  <TM_Mastery_golemancy_frugal>Light Craft (-25% mana cost)</TM_Mastery_golemancy_frugal>
+  <TM_Mastery_golemancy_swift>Quick Craft (-30% CD)</TM_Mastery_golemancy_swift>
+  <TM_Mastery_golemancy_ley>Anima Craft (Anima burst at caster)</TM_Mastery_golemancy_ley>
+  <TM_Mastery_runecarve_frugal>Light Rune (-25% mana cost)</TM_Mastery_runecarve_frugal>
+  <TM_Mastery_runecarve_swift>Quick Rune (-30% CD)</TM_Mastery_runecarve_swift>
+  <TM_Mastery_runecarve_ley>Anima Carving (Anima burst at caster)</TM_Mastery_runecarve_ley>
+  <TM_Mastery_branding_frugal>Light Brand (-25% mana cost)</TM_Mastery_branding_frugal>
+  <TM_Mastery_branding_swift>Quick Brand (-30% CD)</TM_Mastery_branding_swift>
+  <TM_Mastery_branding_ley>Anima Sigil (Anima burst at caster)</TM_Mastery_branding_ley>
+  <TM_Mastery_bsiphon_potency>Strong Siphon Brand (+0.5 severity)</TM_Mastery_bsiphon_potency>
+  <TM_Mastery_bsiphon_frugal>Swift Siphon (-25% mana, -25% CD)</TM_Mastery_bsiphon_frugal>
+  <TM_Mastery_bsiphon_ley>Anima Siphon (Anima burst at target)</TM_Mastery_bsiphon_ley>
+  <TM_Mastery_bfitness_potency>Strong Fitness Brand (+0.5 severity)</TM_Mastery_bfitness_potency>
+  <TM_Mastery_bfitness_frugal>Swift Fitness (-25% mana, -25% CD)</TM_Mastery_bfitness_frugal>
+  <TM_Mastery_bfitness_ley>Anima Fitness (Anima burst at target)</TM_Mastery_bfitness_ley>
+  <TM_Mastery_bemotion_potency>Strong Emotion Brand (+0.5 severity)</TM_Mastery_bemotion_potency>
+  <TM_Mastery_bemotion_frugal>Swift Emotion (-25% mana, -25% CD)</TM_Mastery_bemotion_frugal>
+  <TM_Mastery_bemotion_ley>Anima Emotion (Anima burst at target)</TM_Mastery_bemotion_ley>
+  <TM_Mastery_bvital_potency>Strong Vitality Brand (+0.5 severity)</TM_Mastery_bvital_potency>
+  <TM_Mastery_bvital_frugal>Swift Vitality (-25% mana, -25% CD)</TM_Mastery_bvital_frugal>
+  <TM_Mastery_bvital_ley>Anima Vitality (Anima burst at target)</TM_Mastery_bvital_ley>
+  <TM_Mastery_bprot_potency>Strong Protection Brand (+0.5 severity)</TM_Mastery_bprot_potency>
+  <TM_Mastery_bprot_frugal>Swift Protection (-25% mana, -25% CD)</TM_Mastery_bprot_frugal>
+  <TM_Mastery_bprot_ley>Anima Protection (Anima burst at target)</TM_Mastery_bprot_ley>
+  <TM_Mastery_baware_potency>Strong Awareness Brand (+0.5 severity)</TM_Mastery_baware_potency>
+  <TM_Mastery_baware_frugal>Swift Awareness (-25% mana, -25% CD)</TM_Mastery_baware_frugal>
+  <TM_Mastery_baware_ley>Anima Awareness (Anima burst at target)</TM_Mastery_baware_ley>
+  <TM_Mastery_disbrand_refund>Reclaim Brand (+15% mana on dispel)</TM_Mastery_disbrand_refund>
+  <TM_Mastery_disbrand_swift>Quick Clear (-50% CD)</TM_Mastery_disbrand_swift>
+  <TM_Mastery_disbrand_ley>Anima Clear (Anima burst at caster)</TM_Mastery_disbrand_ley>
+  <TM_Mastery_sigsurge_frugal>Light Surge (-25% mana cost)</TM_Mastery_sigsurge_frugal>
+  <TM_Mastery_sigsurge_swift>Quick Surge (-35% CD)</TM_Mastery_sigsurge_swift>
+  <TM_Mastery_sigsurge_ley>Anima Surge (Anima burst at caster)</TM_Mastery_sigsurge_ley>
+  <TM_Mastery_sigdrain_frugal>Light Drain (-25% mana cost)</TM_Mastery_sigdrain_frugal>
+  <TM_Mastery_sigdrain_swift>Quick Drain (-35% CD)</TM_Mastery_sigdrain_swift>
+  <TM_Mastery_sigdrain_ley>Void Drain (Void burst at caster)</TM_Mastery_sigdrain_ley>
+  <TM_Mastery_diswall_refund>Reclaim Wall (+15% mana on dispel)</TM_Mastery_diswall_refund>
+  <TM_Mastery_diswall_swift>Quick Dismiss (-50% CD)</TM_Mastery_diswall_swift>
+  <TM_Mastery_diswall_ley>Anima Dismiss (Anima burst at caster)</TM_Mastery_diswall_ley>
+  <TM_Mastery_empathy_calm>Calm Mind (-20% mana cost)</TM_Mastery_empathy_calm>
+  <TM_Mastery_empathy_swift>Quick Empathy (-30% CD)</TM_Mastery_empathy_swift>
+  <TM_Mastery_empathy_anima>Anima Empathy (Anima burst at caster)</TM_Mastery_empathy_anima>
+  <TM_Mastery_mindkill_dread>Dread Wave (+35% mood burn)</TM_Mastery_mindkill_dread>
+  <TM_Mastery_mindkill_wide>Wide Wave (+25% radius, -20% CD)</TM_Mastery_mindkill_wide>
+  <TM_Mastery_mindkill_void>Void Wave (Void burst at caster)</TM_Mastery_mindkill_void>
+  <TM_Mastery_suppaura_calm>Light Suppression (-20% mana cost)</TM_Mastery_suppaura_calm>
+  <TM_Mastery_suppaura_swift>Quick Toggle (-30% CD)</TM_Mastery_suppaura_swift>
+  <TM_Mastery_suppaura_void>Void Aura (Void burst at caster)</TM_Mastery_suppaura_void>
+  <TM_Mastery_harvestp_frugal>Light Harvest (-25% mana cost)</TM_Mastery_harvestp_frugal>
+  <TM_Mastery_harvestp_swift>Quick Harvest (-30% CD)</TM_Mastery_harvestp_swift>
+  <TM_Mastery_harvestp_anima>Anima Harvest (Anima burst at target)</TM_Mastery_harvestp_anima>
+  <TM_Mastery_incitep_frugal>Light Incite (-25% mana cost)</TM_Mastery_incitep_frugal>
+  <TM_Mastery_incitep_swift>Quick Incite (-30% CD)</TM_Mastery_incitep_swift>
+  <TM_Mastery_incitep_anima>Anima Incite (Anima burst at target)</TM_Mastery_incitep_anima>
+  <TM_Mastery_symbiosis_bond>Deep Symbiosis (+0.75 bond severity)</TM_Mastery_symbiosis_bond>
+  <TM_Mastery_symbiosis_swift>Quick Link (-20% mana, -25% CD)</TM_Mastery_symbiosis_swift>
+  <TM_Mastery_symbiosis_anima>Anima Link (Anima burst at target)</TM_Mastery_symbiosis_anima>
+  <TM_Mastery_fadeemo_gentle>Gentle Fade (-35% mood cost)</TM_Mastery_fadeemo_gentle>
+  <TM_Mastery_fadeemo_swift>Quick Fade (-25% mana, -25% CD)</TM_Mastery_fadeemo_swift>
+  <TM_Mastery_fadeemo_void>Void Fade (Void burst at target)</TM_Mastery_fadeemo_void>
+  <TM_Mastery_elemice_razor>Razor Ice (+25% damage)</TM_Mastery_elemice_razor>
+  <TM_Mastery_elemice_rapid>Rapid Ice (-25% CD)</TM_Mastery_elemice_rapid>
+  <TM_Mastery_elemice_void>Void Ice (Void burst at target)</TM_Mastery_elemice_void>
+  <TM_Mastery_elemfire_searing>Searing Fire (+25% damage)</TM_Mastery_elemfire_searing>
+  <TM_Mastery_elemfire_rapid>Rapid Fire (-25% CD)</TM_Mastery_elemfire_rapid>
+  <TM_Mastery_elemfire_wild>Wild Fire (Wild burst at target)</TM_Mastery_elemfire_wild>
+  <TM_Mastery_chaos_surge>Chaos Refund (+15% mana on reroll)</TM_Mastery_chaos_surge>
+  <TM_Mastery_chaos_swift>Quick Reroll (-25% mana, -25% CD)</TM_Mastery_chaos_swift>
+  <TM_Mastery_chaos_wild>Wild Chaos (Wild burst at caster)</TM_Mastery_chaos_wild>
+  <TM_Mastery_wclear_tailwind>Strong Tailwind (+1 wind rank)</TM_Mastery_wclear_tailwind>
+  <TM_Mastery_wclear_swift>Quick Clear (-25% mana, -30% CD)</TM_Mastery_wclear_swift>
+  <TM_Mastery_wclear_anima>Anima Skies (Anima burst at caster)</TM_Mastery_wclear_anima>
+  <TM_Mastery_wwarm_endure>Long Warmth (+35% front duration)</TM_Mastery_wwarm_endure>
+  <TM_Mastery_wwarm_swift>Quick Front (-20% mana, -25% CD)</TM_Mastery_wwarm_swift>
+  <TM_Mastery_wwarm_wild>Wild Heat (Wild burst at caster)</TM_Mastery_wwarm_wild>
+  <TM_Mastery_wcool_endure>Long Chill (+35% front duration)</TM_Mastery_wcool_endure>
+  <TM_Mastery_wcool_swift>Quick Chill (-20% mana, -25% CD)</TM_Mastery_wcool_swift>
+  <TM_Mastery_wcool_void>Void Chill (Void burst at caster)</TM_Mastery_wcool_void>
+  <TM_Mastery_wfallout_purge>Deep Purge (+1 dispersal power rank)</TM_Mastery_wfallout_purge>
+  <TM_Mastery_wfallout_swift>Quick Purge (-25% mana, -25% CD)</TM_Mastery_wfallout_swift>
+  <TM_Mastery_wfallout_anima>Anima Purge (Anima burst at caster)</TM_Mastery_wfallout_anima>
+  <TM_Mastery_waurora_endure>Long Aurora (+35% duration)</TM_Mastery_waurora_endure>
+  <TM_Mastery_waurora_swift>Quick Aurora (-20% mana, -25% CD)</TM_Mastery_waurora_swift>
+  <TM_Mastery_waurora_anima>Anima Aurora (Anima burst at caster)</TM_Mastery_waurora_anima>
+  <TM_Mastery_wsovereign_endure>Long Sanctuary (+35% duration)</TM_Mastery_wsovereign_endure>
+  <TM_Mastery_wsovereign_swift>Quick Sanctuary (-20% mana, -25% CD)</TM_Mastery_wsovereign_swift>
+  <TM_Mastery_wsovereign_anima>Anima Sky (Anima burst at caster)</TM_Mastery_wsovereign_anima>
+  <TM_Mastery_herbalist_yield>Rich Harvest (+5 herbs on cast)</TM_Mastery_herbalist_yield>
+  <TM_Mastery_herbalist_brisk>Brisk Foraging (-25% CD)</TM_Mastery_herbalist_brisk>
+  <TM_Mastery_herbalist_anima>Anima Roots (Anima burst at caster)</TM_Mastery_herbalist_anima>
+  <TM_Mastery_poisonflask_linger>Lingering Venom (+35% gas duration)</TM_Mastery_poisonflask_linger>
+  <TM_Mastery_poisonflask_wide>Wide Dispersal (+25% radius, -25% CD)</TM_Mastery_poisonflask_wide>
+  <TM_Mastery_poisonflask_miasma>Miasma Flask (Necrotic burst on impact)</TM_Mastery_poisonflask_miasma>
+  <TM_Mastery_elixir_potent>Concentrated Elixir (+30% potency)</TM_Mastery_elixir_potent>
+  <TM_Mastery_elixir_brisk>Quick Draft (-30% CD)</TM_Mastery_elixir_brisk>
+  <TM_Mastery_elixir_anima>Anima Elixir (Anima burst on target)</TM_Mastery_elixir_anima>
+  <TM_Mastery_fireflask_wide>Wide Foam (+25% extinguish radius)</TM_Mastery_fireflask_wide>
+  <TM_Mastery_fireflask_quick>Quick Douse (-30% CD)</TM_Mastery_fireflask_quick>
+  <TM_Mastery_fireflask_anima>Cooling Mist (Anima burst on impact)</TM_Mastery_fireflask_anima>
+  <TM_Mastery_clarity_lucid>Lucid Dose (+10% caster mana)</TM_Mastery_clarity_lucid>
+  <TM_Mastery_clarity_brisk>Quick Clarity (-30% CD)</TM_Mastery_clarity_brisk>
+  <TM_Mastery_clarity_ley>Ley Clarity (Anima burst on target)</TM_Mastery_clarity_ley>
+  <TM_Mastery_bliss_serene>Calm Draught (+8% stamina refund)</TM_Mastery_bliss_serene>
+  <TM_Mastery_bliss_brisk>Quick Bliss (-30% CD)</TM_Mastery_bliss_brisk>
+  <TM_Mastery_bliss_anima>Anima Bliss (Anima burst on target)</TM_Mastery_bliss_anima>
+  <TM_Mastery_antitoxin_pure>Pure Antitoxin (+40% detox cut)</TM_Mastery_antitoxin_pure>
+  <TM_Mastery_antitoxin_swift>Swift Antitoxin (-30% CD)</TM_Mastery_antitoxin_swift>
+  <TM_Mastery_antitoxin_anima>Anima Detox (Anima burst on target)</TM_Mastery_antitoxin_anima>
+  <TM_Mastery_goldenhr_triage>Deep Triage (7 HP per pulse)</TM_Mastery_goldenhr_triage>
+  <TM_Mastery_goldenhr_swift>Swift Kit (-20% CD)</TM_Mastery_goldenhr_swift>
+  <TM_Mastery_goldenhr_anima>Anima Ward (Anima burst at caster)</TM_Mastery_goldenhr_anima>
+  <TM_Mastery_bladefocus_edge>Keen Form (-20% stamina)</TM_Mastery_bladefocus_edge>
+  <TM_Mastery_bladefocus_swift>Quick Form (-30% CD)</TM_Mastery_bladefocus_swift>
+  <TM_Mastery_bladefocus_gale>Gale Form (Wild Surge burst at caster)</TM_Mastery_bladefocus_gale>
+  <TM_Mastery_bladeart_vigor>Vital Form (-20% stamina)</TM_Mastery_bladeart_vigor>
+  <TM_Mastery_bladeart_swift>Quick Training (-30% CD)</TM_Mastery_bladeart_swift>
+  <TM_Mastery_bladeart_gale>Gale Body (Wild Surge burst at caster)</TM_Mastery_bladeart_gale>
+  <TM_Mastery_seismic_rend>Rending Slash (+30% damage)</TM_Mastery_seismic_rend>
+  <TM_Mastery_seismic_swift>Swift Slash (-20% stamina, -25% CD)</TM_Mastery_seismic_swift>
+  <TM_Mastery_seismic_gale>Gale Slash (+15% dmg, Wild Surge burst)</TM_Mastery_seismic_gale>
+  <TM_Mastery_phasestk_crit>Lethal Phase (+30% damage)</TM_Mastery_phasestk_crit>
+  <TM_Mastery_phasestk_swift>Swift Phase (-20% stamina, -25% CD)</TM_Mastery_phasestk_swift>
+  <TM_Mastery_phasestk_void>Void Phase (+12% dmg, Void burst)</TM_Mastery_phasestk_void>
+  <TM_Mastery_prov_aura_firm>Firm Supply (-15% stamina)</TM_Mastery_prov_aura_firm>
+  <TM_Mastery_prov_aura_swift>Quick Toggle (-30% CD)</TM_Mastery_prov_aura_swift>
+  <TM_Mastery_prov_aura_anima>Anima Supply (Anima burst at caster)</TM_Mastery_prov_aura_anima>
+  <TM_Mastery_task_aura_drive>Relentless Drive (-15% stamina)</TM_Mastery_task_aura_drive>
+  <TM_Mastery_task_aura_swift>Quick Toggle (-30% CD)</TM_Mastery_task_aura_swift>
+  <TM_Mastery_task_aura_ley>Ley Drive (Anima burst, +5% stam on ley)</TM_Mastery_task_aura_ley>
+  <TM_Mastery_cmd_aura_resolve>Iron Resolve (-15% stamina)</TM_Mastery_cmd_aura_resolve>
+  <TM_Mastery_cmd_aura_swift>Quick Toggle (-30% CD)</TM_Mastery_cmd_aura_swift>
+  <TM_Mastery_cmd_aura_anima>Anima Banner (Anima burst at caster)</TM_Mastery_cmd_aura_anima>
+  <TM_Mastery_moveout_surge>Force March (+25% effect potency)</TM_Mastery_moveout_surge>
+  <TM_Mastery_moveout_crisp>Crisp Advance (-20% stamina, -25% CD)</TM_Mastery_moveout_crisp>
+  <TM_Mastery_moveout_gale>Gale March (Wild Surge burst at caster)</TM_Mastery_moveout_gale>
+  <TM_Mastery_htl_bulwark>Iron Bulwark (+25% shield &amp; duration)</TM_Mastery_htl_bulwark>
+  <TM_Mastery_htl_crisp>Crisp Defense (-20% stamina, -25% CD)</TM_Mastery_htl_crisp>
+  <TM_Mastery_htl_ley>Ley Bulwark (Anima burst, +6% stam on ley)</TM_Mastery_htl_ley>
+  <TM_Mastery_workcrew_drive>Long Shift (+40% work buff duration)</TM_Mastery_workcrew_drive>
+  <TM_Mastery_workcrew_crisp>Crisp Crew (-20% stamina, -25% CD)</TM_Mastery_workcrew_crisp>
+  <TM_Mastery_workcrew_ley>Ley Crew (Anima burst, +5% stam on ley)</TM_Mastery_workcrew_ley>
+  <TM_Mastery_rally_aegis>Rally Aegis (22 guard shield)</TM_Mastery_rally_aegis>
+  <TM_Mastery_rally_crisp>Crisp Rally (-20% stamina, -25% CD)</TM_Mastery_rally_crisp>
+  <TM_Mastery_rally_ley>Ley Rally (Anima burst, +6% stam on ley)</TM_Mastery_rally_ley>
+  <TM_Mastery_opevac_shield>Heavy Evac (35 guard shield)</TM_Mastery_opevac_shield>
+  <TM_Mastery_opevac_swift>Swift Evac (-15% stamina, -20% CD)</TM_Mastery_opevac_swift>
+  <TM_Mastery_opevac_ley>Ley Evac (Anima burst, +8% stam on ley)</TM_Mastery_opevac_ley>
+  <TM_Mastery_opaid_long>Sustained Aid (+40% duration)</TM_Mastery_opaid_long>
+  <TM_Mastery_opaid_swift>Swift Aid (-15% stamina, -20% CD)</TM_Mastery_opaid_swift>
+  <TM_Mastery_opaid_anima>Anima Aid (Anima burst at target)</TM_Mastery_opaid_anima>
+  <TM_Mastery_shroud_malice>Stoked Malice (+8 Hate on cast)</TM_Mastery_shroud_malice>
+  <TM_Mastery_shroud_swift>Quick Shroud (-25% CD)</TM_Mastery_shroud_swift>
+  <TM_Mastery_shroud_miasma>Miasma Shroud (Necrotic burst at caster)</TM_Mastery_shroud_miasma>
+  <TM_Mastery_spite_venom>Cruel Spite (+30% damage)</TM_Mastery_spite_venom>
+  <TM_Mastery_spite_swift>Swift Spite (-20% stamina, -25% CD)</TM_Mastery_spite_swift>
+  <TM_Mastery_spite_miasma>Miasma Spite (+15% dmg, Necrotic burst)</TM_Mastery_spite_miasma>
+  <TM_Mastery_lifesteal_siphon>Deep Siphon (+6 Hate on cast)</TM_Mastery_lifesteal_siphon>
+  <TM_Mastery_lifesteal_swift>Quick Toggle (-25% CD)</TM_Mastery_lifesteal_swift>
+  <TM_Mastery_lifesteal_miasma>Miasma Leech (Necrotic burst at caster)</TM_Mastery_lifesteal_miasma>
+  <TM_Mastery_graveblade_rend>Rending Blades (+30% damage)</TM_Mastery_graveblade_rend>
+  <TM_Mastery_graveblade_endure>Light Cast (-20% stamina, -20% CD)</TM_Mastery_graveblade_endure>
+  <TM_Mastery_graveblade_miasma>Miasma Blades (+12% dmg, Necrotic burst)</TM_Mastery_graveblade_miasma>
+  <TM_Mastery_disguise_deep>Deep Veil (+35% disguise duration)</TM_Mastery_disguise_deep>
+  <TM_Mastery_disguise_swift>Quick Veil (-25% stamina, -25% CD)</TM_Mastery_disguise_swift>
+  <TM_Mastery_disguise_void>Void Veil (Void Haze burst at caster)</TM_Mastery_disguise_void>
+  <TM_Mastery_mimic_recall>Frugal Study (-20% stamina)</TM_Mastery_mimic_recall>
+  <TM_Mastery_mimic_swift>Quick Mimic (-30% CD)</TM_Mastery_mimic_swift>
+  <TM_Mastery_mimic_void>Void Echo (Void Haze burst at target)</TM_Mastery_mimic_void>
+  <TM_Mastery_transpose_guard>Mirror Swap (2x reversal duration)</TM_Mastery_transpose_guard>
+  <TM_Mastery_transpose_swift>Quick Swap (-25% stamina, -30% CD)</TM_Mastery_transpose_swift>
+  <TM_Mastery_transpose_void>Void Swap (Void Haze burst at target)</TM_Mastery_transpose_void>
+  <TM_Mastery_possess_long>Deep Control (+35% possession duration)</TM_Mastery_possess_long>
+  <TM_Mastery_possess_swift>Quick Control (-20% stamina, -20% CD)</TM_Mastery_possess_swift>
+  <TM_Mastery_possess_void>Void Host (Void Haze burst at target)</TM_Mastery_possess_void>
+  <TM_Mastery_faceecho_sharp>Sharp Echo (+30% damage / heal)</TM_Mastery_faceecho_sharp>
+  <TM_Mastery_faceecho_swift>Quick Echo (-25% stamina, -25% CD)</TM_Mastery_faceecho_swift>
+  <TM_Mastery_faceecho_void>Void Echo (Void Haze burst at target)</TM_Mastery_faceecho_void>
+  <TM_Mastery_medsup_yield>Extra Supplies (+35% supply yield)</TM_Mastery_medsup_yield>
+  <TM_Mastery_medsup_swift>Quick Packing (-30% CD)</TM_Mastery_medsup_swift>
+  <TM_Mastery_medsup_anima>Anima Kit (Anima burst at caster)</TM_Mastery_medsup_anima>
+  <TM_Mastery_emerg_surge>Steady Rush (-20% stamina)</TM_Mastery_emerg_surge>
+  <TM_Mastery_emerg_swift>Quick Rush (-30% CD)</TM_Mastery_emerg_swift>
+  <TM_Mastery_emerg_anima>Anima Rush (Anima burst at caster)</TM_Mastery_emerg_anima>
+  <TM_Mastery_medigel_potent>Frugal Gel (-20% stamina)</TM_Mastery_medigel_potent>
+  <TM_Mastery_medigel_swift>Quick Gel (-30% CD)</TM_Mastery_medigel_swift>
+  <TM_Mastery_medigel_anima>Anima Gel (Anima burst at target)</TM_Mastery_medigel_anima>
+  <TM_Mastery_combatdrug_dose>Heavy Dose (+35% stim severity)</TM_Mastery_combatdrug_dose>
+  <TM_Mastery_combatdrug_extra>Combo Syringe (+1 random stim)</TM_Mastery_combatdrug_extra>
+  <TM_Mastery_combatdrug_anima>Anima Stim (Anima burst at target)</TM_Mastery_combatdrug_anima>
+  <TM_Mastery_sprint_surge>Explosive Sprint (+30% sprint boost)</TM_Mastery_sprint_surge>
+  <TM_Mastery_sprint_swift>Quick Sprint (-30% CD)</TM_Mastery_sprint_swift>
+  <TM_Mastery_sprint_gale>Gale Sprint (Wild Surge burst at caster)</TM_Mastery_sprint_gale>
+  <TM_Mastery_fortitude_iron>Iron Breath (+5% stamina refund)</TM_Mastery_fortitude_iron>
+  <TM_Mastery_fortitude_swift>Quick Guard (-25% CD)</TM_Mastery_fortitude_swift>
+  <TM_Mastery_fortitude_ley>Ley Guard (Anima burst, +6% stam on ley)</TM_Mastery_fortitude_ley>
+  <TM_Mastery_grapple_slam>Crushing Hook (+50% stun damage)</TM_Mastery_grapple_slam>
+  <TM_Mastery_grapple_swift>Quick Hook (-25% stamina, -30% CD)</TM_Mastery_grapple_swift>
+  <TM_Mastery_grapple_void>Void Hook (Void Haze burst at target)</TM_Mastery_grapple_void>
+  <TM_Mastery_cleave_brutal>Brutal Cleave (+30% damage)</TM_Mastery_cleave_brutal>
+  <TM_Mastery_cleave_swift>Swift Cleave (-25% stamina, -25% CD)</TM_Mastery_cleave_swift>
+  <TM_Mastery_cleave_gale>Gale Cleave (+12% dmg, Wild Surge burst)</TM_Mastery_cleave_gale>
+  <TM_Mastery_gladman_drive>Bold Maneuver (+40% buff potency)</TM_Mastery_gladman_drive>
+  <TM_Mastery_gladman_swift>Quick Maneuver (-25% stamina, -30% CD)</TM_Mastery_gladman_swift>
+  <TM_Mastery_gladman_gale>Gale Step (Wild Surge burst at caster)</TM_Mastery_gladman_gale>
+  <TM_Mastery_gladsweep_heavy>Heavy Sweep (+30% damage)</TM_Mastery_gladsweep_heavy>
+  <TM_Mastery_gladsweep_swift>Swift Sweep (-25% stamina, -25% CD)</TM_Mastery_gladsweep_swift>
+  <TM_Mastery_gladsweep_gale>Gale Sweep (+15% dmg, Wild Surge burst)</TM_Mastery_gladsweep_gale>
+  <TM_Mastery_chi_focus>Inner Focus (+8 Ch'i on cast)</TM_Mastery_chi_focus>
+  <TM_Mastery_chi_swift>Quick Center (-25% CD)</TM_Mastery_chi_swift>
+  <TM_Mastery_chi_anima>Anima Ch'i (Anima burst at caster)</TM_Mastery_chi_anima>
+  <TM_Mastery_chiburst_burn>Overload Burst (+30% energy burn)</TM_Mastery_chiburst_burn>
+  <TM_Mastery_chiburst_wide>Wide Burst (+25% radius, -20% CD)</TM_Mastery_chiburst_wide>
+  <TM_Mastery_chiburst_void>Void Burst (Void Haze burst on target)</TM_Mastery_chiburst_void>
+  <TM_Mastery_mob_temper>Tempered Body (+6 Ch'i on cast)</TM_Mastery_mob_temper>
+  <TM_Mastery_mob_swift>Quick Temper (-30% CD)</TM_Mastery_mob_swift>
+  <TM_Mastery_mob_anima>Anima Vessel (Anima burst at caster)</TM_Mastery_mob_anima>
+  <TM_Mastery_tiger_feral>Feral Tiger (+30% damage)</TM_Mastery_tiger_feral>
+  <TM_Mastery_tiger_flurry>Quick Tiger (-25% CD)</TM_Mastery_tiger_flurry>
+  <TM_Mastery_tiger_gale>Gale Tiger (+12% dmg, Wild Surge burst)</TM_Mastery_tiger_gale>
+  <TM_Mastery_thunderstk_arc>High Voltage (+30% damage)</TM_Mastery_thunderstk_arc>
+  <TM_Mastery_thunderstk_swift>Quick Thunder (-25% CD)</TM_Mastery_thunderstk_swift>
+  <TM_Mastery_thunderstk_wild>Wild Thunder (+15% dmg, Wild Surge burst)</TM_Mastery_thunderstk_wild>
+  <TM_Mastery_palmseal_strike>Iron Seal (+30% damage)</TM_Mastery_palmseal_strike>
+  <TM_Mastery_palmseal_swift>Quick Seal (-25% CD)</TM_Mastery_palmseal_swift>
+  <TM_Mastery_palmseal_void>Void Seal (Void Haze burst on target)</TM_Mastery_palmseal_void>
+  <TM_Mastery_meridian_surge>Silent Shock (+35% pulse damage)</TM_Mastery_meridian_surge>
+  <TM_Mastery_meridian_swift>Swift Meridian (-20% CD)</TM_Mastery_meridian_swift>
+  <TM_Mastery_meridian_void>Void Meridian (Void Haze burst at caster)</TM_Mastery_meridian_void>
+  <TM_Mastery_psiaug_focus>Psi Surge (+8 psi energy on cast)</TM_Mastery_psiaug_focus>
+  <TM_Mastery_psiaug_swift>Quick Focus (-25% CD)</TM_Mastery_psiaug_swift>
+  <TM_Mastery_psiaug_void>Void Mind (Void Haze burst at caster)</TM_Mastery_psiaug_void>
+  <TM_Mastery_psibar_solid>Dense Barrier (-20% stamina)</TM_Mastery_psibar_solid>
+  <TM_Mastery_psibar_swift>Quick Barrier (-30% CD)</TM_Mastery_psibar_swift>
+  <TM_Mastery_psibar_void>Void Barrier (Void Haze burst at caster)</TM_Mastery_psibar_void>
+  <TM_Mastery_psibarp_solid>Dense Dome (-20% stamina)</TM_Mastery_psibarp_solid>
+  <TM_Mastery_psibarp_swift>Quick Dome (-30% CD)</TM_Mastery_psibarp_swift>
+  <TM_Mastery_psibarp_void>Void Dome (Void Haze burst on target)</TM_Mastery_psibarp_void>
+  <TM_Mastery_psidash_impact>Shockwave Dash (+30% damage)</TM_Mastery_psidash_impact>
+  <TM_Mastery_psidash_swift>Quick Dash (-25% stamina, -30% CD)</TM_Mastery_psidash_swift>
+  <TM_Mastery_psidash_void>Void Dash (+12% dmg, Void burst)</TM_Mastery_psidash_void>
+  <TM_Mastery_psistorm_surge>Violent Storm (+30% damage)</TM_Mastery_psistorm_surge>
+  <TM_Mastery_psistorm_swift>Quick Storm (-20% stamina, -20% CD)</TM_Mastery_psistorm_swift>
+  <TM_Mastery_psistorm_void>Void Storm (+15% dmg, Void burst)</TM_Mastery_psistorm_void>
+  <TM_Mastery_crucible_crush>Crushing Crucible (+30% pulse dmg)</TM_Mastery_crucible_crush>
+  <TM_Mastery_crucible_ward>Bastion Crucible (80 barrier, -20% CD)</TM_Mastery_crucible_ward>
+  <TM_Mastery_crucible_void>Void Crucible (Void Haze burst)</TM_Mastery_crucible_void>
+  <TM_Mastery_rangertr_keen>Keen Instincts (+4% stamina refund)</TM_Mastery_rangertr_keen>
+  <TM_Mastery_rangertr_swift>Quick Drill (-30% CD)</TM_Mastery_rangertr_swift>
+  <TM_Mastery_rangertr_gale>Gale Tracker (Wild Surge burst at caster)</TM_Mastery_rangertr_gale>
+  <TM_Mastery_bowtr_draw>Steady Draw (+4% stamina refund)</TM_Mastery_bowtr_draw>
+  <TM_Mastery_bowtr_swift>Quick Practice (-30% CD)</TM_Mastery_bowtr_swift>
+  <TM_Mastery_bowtr_gale>Gale String (Wild Surge burst at caster)</TM_Mastery_bowtr_gale>
+  <TM_Mastery_ptrap_potent>Frugal Trap (-20% stamina)</TM_Mastery_ptrap_potent>
+  <TM_Mastery_ptrap_swift>Quick Trap (-40% CD)</TM_Mastery_ptrap_swift>
+  <TM_Mastery_ptrap_miasma>Miasma Trap (Necrotic burst on target)</TM_Mastery_ptrap_miasma>
+  <TM_Mastery_afriend_bond>Easy Bond (-20% stamina)</TM_Mastery_afriend_bond>
+  <TM_Mastery_afriend_swift>Quick Bond (-30% CD)</TM_Mastery_afriend_swift>
+  <TM_Mastery_afriend_anima>Anima Bond (Anima burst on animal)</TM_Mastery_afriend_anima>
+  <TM_Mastery_rbreak_heavy>Heavy Hunt (+25% arrow damage)</TM_Mastery_rbreak_heavy>
+  <TM_Mastery_rbreak_swift>Swift Hunt (-20% CD)</TM_Mastery_rbreak_swift>
+  <TM_Mastery_rbreak_gale>Gale Hunt (Wild Surge burst on target)</TM_Mastery_rbreak_gale>
+  <TM_Mastery_safetrail_long>Long Trail (+35% duration)</TM_Mastery_safetrail_long>
+  <TM_Mastery_safetrail_swift>Quick Trail (-25% stamina, -30% CD)</TM_Mastery_safetrail_swift>
+  <TM_Mastery_safetrail_gale>Gale Trail (Wild Surge burst on target)</TM_Mastery_safetrail_gale>
+  <TM_Mastery_sniperfocus_aim>Calm Breath (+4% stamina refund)</TM_Mastery_sniperfocus_aim>
+  <TM_Mastery_sniperfocus_swift>Quick Drill (-30% CD)</TM_Mastery_sniperfocus_swift>
+  <TM_Mastery_sniperfocus_ley>Ley Sight (Anima burst, +5% stam on ley)</TM_Mastery_sniperfocus_ley>
+  <TM_Mastery_disshot_shock>High Voltage (+40% stun damage)</TM_Mastery_disshot_shock>
+  <TM_Mastery_disshot_swift>Quick Shot (-25% stamina, -25% CD)</TM_Mastery_disshot_swift>
+  <TM_Mastery_disshot_void>Void Shot (Void Haze burst on target)</TM_Mastery_disshot_void>
+  <TM_Mastery_antiarmor_pierce>Piercing Nanites (+30% damage)</TM_Mastery_antiarmor_pierce>
+  <TM_Mastery_antiarmor_swift>Quick Load (-20% stamina, -25% CD)</TM_Mastery_antiarmor_swift>
+  <TM_Mastery_antiarmor_ley>Ley Round (+15% dmg, Anima burst)</TM_Mastery_antiarmor_ley>
+  <TM_Mastery_sslc_endure>Long Cloak (+35% cloak duration)</TM_Mastery_sslc_endure>
+  <TM_Mastery_sslc_swift>Quick Cloak (-25% stamina, -25% CD)</TM_Mastery_sslc_swift>
+  <TM_Mastery_sslc_void>Void Cloak (Void Haze burst at caster)</TM_Mastery_sslc_void>
+  <TM_Mastery_frac_deep>Deep Fracture (+1 breach rank)</TM_Mastery_frac_deep>
+  <TM_Mastery_frac_swift>Quick Fracture (-25% stam, -25% CD)</TM_Mastery_frac_swift>
+  <TM_Mastery_frac_ley>Ley Fracture (Anima burst on target)</TM_Mastery_frac_ley>
+  <TM_Mastery_aimed_heavy>Heavy Aim (+25% damage)</TM_Mastery_aimed_heavy>
+  <TM_Mastery_aimed_swift>Quick Aim (-25% stamina, -25% CD)</TM_Mastery_aimed_swift>
+  <TM_Mastery_aimed_ley>Ley Aim (+12% dmg, Anima burst)</TM_Mastery_aimed_ley>
+  <TM_Mastery_open_lethal>Lethal Opening (+25% damage)</TM_Mastery_open_lethal>
+  <TM_Mastery_open_swift>Swift Opening (-20% CD)</TM_Mastery_open_swift>
+  <TM_Mastery_open_ley>Ley Opening (Anima burst on target)</TM_Mastery_open_ley>
+  <TM_Mastery_pistolsp_snap>Snap Reflex (+4% stamina refund)</TM_Mastery_pistolsp_snap>
+  <TM_Mastery_pistolsp_swift>Quick Spec (-30% CD)</TM_Mastery_pistolsp_swift>
+  <TM_Mastery_pistolsp_ley>Ley Sidearm (Anima burst, +5% stam)</TM_Mastery_pistolsp_ley>
+  <TM_Mastery_pwhip_bruise>Heavy Stock (+35% damage)</TM_Mastery_pwhip_bruise>
+  <TM_Mastery_pwhip_swift>Quick Whip (-25% stamina, -25% CD)</TM_Mastery_pwhip_swift>
+  <TM_Mastery_pwhip_void>Void Whip (Void Haze burst on target)</TM_Mastery_pwhip_void>
+  <TM_Mastery_riflesp_steady>Steady Grip (+4% stamina refund)</TM_Mastery_riflesp_steady>
+  <TM_Mastery_riflesp_swift>Quick Spec (-30% CD)</TM_Mastery_riflesp_swift>
+  <TM_Mastery_riflesp_ley>Ley Rifle (Anima burst, +5% stam)</TM_Mastery_riflesp_ley>
+  <TM_Mastery_mk203_blast>Heavy Shell (+30% damage)</TM_Mastery_mk203_blast>
+  <TM_Mastery_mk203_swift>Quick Tube (-20% stamina, -25% CD)</TM_Mastery_mk203_swift>
+  <TM_Mastery_mk203_wild>Wild Shell (+12% dmg, Wild Surge burst)</TM_Mastery_mk203_wild>
+  <TM_Mastery_shotgunsp_choke>Tight Choke (+4% stamina refund)</TM_Mastery_shotgunsp_choke>
+  <TM_Mastery_shotgunsp_swift>Quick Spec (-30% CD)</TM_Mastery_shotgunsp_swift>
+  <TM_Mastery_shotgunsp_ley>Ley Shotgun (Anima burst, +5% stam)</TM_Mastery_shotgunsp_ley>
+  <TM_Mastery_buckshot_dense>Dense Load (+2 pellets)</TM_Mastery_buckshot_dense>
+  <TM_Mastery_buckshot_swift>Quick Shell (-25% stamina, -25% CD)</TM_Mastery_buckshot_swift>
+  <TM_Mastery_buckshot_wild>Wild Buckshot (Wild Surge burst)</TM_Mastery_buckshot_wild>
+  <TM_Mastery_breach_heavy>Shaped Charge (+35% damage)</TM_Mastery_breach_heavy>
+  <TM_Mastery_breach_swift>Quick Charge (-20% stamina, -25% CD)</TM_Mastery_breach_swift>
+  <TM_Mastery_breach_wild>Wild Charge (Wild Surge burst)</TM_Mastery_breach_wild>
+  <TM_Mastery_cqc_brutal>Brutal Tempo (+5% stamina refund)</TM_Mastery_cqc_brutal>
+  <TM_Mastery_cqc_swift>Quick CQC (-30% CD)</TM_Mastery_cqc_swift>
+  <TM_Mastery_cqc_void>Void CQC (Void Haze burst on target)</TM_Mastery_cqc_void>
+  <TM_Mastery_firstaid_deep>Deep Aid (+2 wounds tended)</TM_Mastery_firstaid_deep>
+  <TM_Mastery_firstaid_swift>Quick Aid (-25% stamina, -30% CD)</TM_Mastery_firstaid_swift>
+  <TM_Mastery_firstaid_anima>Anima Aid (Anima burst at caster)</TM_Mastery_firstaid_anima>
+  <TM_Mastery_mortar_salvo>Salvo Drill (+8% stamina refund)</TM_Mastery_mortar_salvo>
+  <TM_Mastery_mortar_swift>Quick Mortar (-20% CD)</TM_Mastery_mortar_swift>
+  <TM_Mastery_mortar_wild>Wild Mortar (Wild Surge burst)</TM_Mastery_mortar_wild>
+  <TM_Mastery_fdress_sterile>Sterile Dress (+35% quality, cap 70%)</TM_Mastery_fdress_sterile>
+  <TM_Mastery_fdress_swift>Quick Dress (-25% stamina, -30% CD)</TM_Mastery_fdress_swift>
+  <TM_Mastery_fdress_anima>Anima Dress (Anima burst at caster)</TM_Mastery_fdress_anima>
+  <TM_Mastery_wcraft_savvy>Savvy Wanderer (-20% mana)</TM_Mastery_wcraft_savvy>
+  <TM_Mastery_wcraft_swift>Quick Craft (-30% CD)</TM_Mastery_wcraft_swift>
+  <TM_Mastery_wcraft_ley>Ley Wanderer (Anima burst, +25% mana)</TM_Mastery_wcraft_ley>
+  <TM_Mastery_cantrip_potent>Frugal Cantrips (-20% mana)</TM_Mastery_cantrip_potent>
+  <TM_Mastery_cantrip_swift>Quick Cantrips (-30% CD)</TM_Mastery_cantrip_swift>
+  <TM_Mastery_cantrip_ley>Ley Cantrips (Anima burst, +25% mana)</TM_Mastery_cantrip_ley>
+  <TM_Mastery_wfcraft_grit>Road Grit (-20% stamina)</TM_Mastery_wfcraft_grit>
+  <TM_Mastery_wfcraft_swift>Quick Grit (-30% CD)</TM_Mastery_wfcraft_swift>
+  <TM_Mastery_wfcraft_gale>Gale Wayfarer (Wild Surge burst)</TM_Mastery_wfcraft_gale>
+  <TM_Mastery_ftrain_drill>Lean Drill (-20% stamina)</TM_Mastery_ftrain_drill>
+  <TM_Mastery_ftrain_swift>Quick Drill (-30% CD)</TM_Mastery_ftrain_swift>
+  <TM_Mastery_ftrain_gale>Gale Drill (Wild Surge burst)</TM_Mastery_ftrain_gale>
+  <TM_Mastery_convict_surge>Overwhelming Conviction (+25% success)</TM_Mastery_convict_surge>
+  <TM_Mastery_convict_swift>Quick Conviction (-20% mana, -30% CD)</TM_Mastery_convict_swift>
+  <TM_Mastery_convict_anima>Anima Conviction (Anima burst on target)</TM_Mastery_convict_anima>
+  <TM_Mastery_wfury_deep>Prolonged Winter (+35% duration)</TM_Mastery_wfury_deep>
+  <TM_Mastery_wfury_swift>Swift Fury (-25% CD)</TM_Mastery_wfury_swift>
+  <TM_Mastery_wfury_ley>Ley Winter (Wild Surge burst at caster)</TM_Mastery_wfury_ley>
+  <TM_Mastery_bpass_keen>Keen Passage (115% weapon dmg)</TM_Mastery_bpass_keen>
+  <TM_Mastery_bpass_swift>Swift Passage (-20% stamina, -25% CD)</TM_Mastery_bpass_swift>
+  <TM_Mastery_bpass_gale>Gale Passage (Wild Surge burst at caster)</TM_Mastery_bpass_gale>
+  <TM_Mastery_b7s_keen>Keen Seven Steps (70% weapon dmg/hit)</TM_Mastery_b7s_keen>
+  <TM_Mastery_b7s_swift>Swift Seven Steps (-15% stamina, -20% CD)</TM_Mastery_b7s_swift>
+  <TM_Mastery_b7s_gale>Gale Seven Steps (Wild Surge burst)</TM_Mastery_b7s_gale>
+  <TM_Mastery_expl_nova>Crimson Nova (+25% dmg, +2 radius)</TM_Mastery_expl_nova>
+  <TM_Mastery_expl_swift>Hastened Chant (-25% fuse, -20% CD)</TM_Mastery_expl_swift>
+  <TM_Mastery_expl_wild>Wild Explosion (Wild Surge burst)</TM_Mastery_expl_wild>
+  <TM_Mastery_taunt_loud>Thundering Roar (+5 rad, +3 tgts, +15%)</TM_Mastery_taunt_loud>
+  <TM_Mastery_taunt_swift>Quick Taunt (-25% stamina, -30% CD)</TM_Mastery_taunt_swift>
+  <TM_Mastery_taunt_void>Void Taunt (Void burst at caster)</TM_Mastery_taunt_void>
+  <TM_Mastery_shieldo_bastion>Bastion Ward (+30% shield strength)</TM_Mastery_shieldo_bastion>
+  <TM_Mastery_shieldo_swift>Swift Ward (-25% mana, -25% CD)</TM_Mastery_shieldo_swift>
+  <TM_Mastery_shieldo_anima>Anima Ward (Anima burst on target)</TM_Mastery_shieldo_anima>
+  <TM_Mastery_grepair_frugal>Steady Mending (+5% stamina refund)</TM_Mastery_grepair_frugal>
+  <TM_Mastery_grepair_swift>Quick Toggle (-40% CD)</TM_Mastery_grepair_swift>
+  <TM_Mastery_grepair_anima>Anima Repair (Anima burst at caster)</TM_Mastery_grepair_anima>
+  <TM_Mastery_inheal_frugal>Calm Pulse (+5% stamina refund)</TM_Mastery_inheal_frugal>
+  <TM_Mastery_inheal_swift>Quick Toggle (-40% CD)</TM_Mastery_inheal_swift>
+  <TM_Mastery_inheal_anima>Anima Pulse (Anima burst at caster)</TM_Mastery_inheal_anima>
+  <TM_Mastery_hblow_frugal>Balanced Grip (+6% stamina refund)</TM_Mastery_hblow_frugal>
+  <TM_Mastery_hblow_swift>Quick Toggle (-40% CD)</TM_Mastery_hblow_swift>
+  <TM_Mastery_hblow_gale>Gale Blow (Wild Surge burst at caster)</TM_Mastery_hblow_gale>
+  <TM_Mastery_sback_frugal>Sure Footing (+5% stamina refund)</TM_Mastery_sback_frugal>
+  <TM_Mastery_sback_swift>Quick Toggle (-40% CD)</TM_Mastery_sback_swift>
+  <TM_Mastery_sback_ley>Ley Burden (Anima burst; +6% on ley)</TM_Mastery_sback_ley>
+  <TM_Mastery_tskin_frugal>Tempered Hide (+6% stamina refund)</TM_Mastery_tskin_frugal>
+  <TM_Mastery_tskin_swift>Quick Toggle (-40% CD)</TM_Mastery_tskin_swift>
+  <TM_Mastery_tskin_void>Void Hide (Void burst at caster)</TM_Mastery_tskin_void>
+  <TM_Mastery_ffocus_frugal>Clear Resolve (+5% stamina refund)</TM_Mastery_ffocus_frugal>
+  <TM_Mastery_ffocus_swift>Quick Toggle (-40% CD)</TM_Mastery_ffocus_swift>
+  <TM_Mastery_ffocus_void>Void Focus (Void burst at caster)</TM_Mastery_ffocus_void>
+  <TM_Mastery_bfury_frugal>Controlled Flame (+8% stamina refund)</TM_Mastery_bfury_frugal>
+  <TM_Mastery_bfury_swift>Quick Toggle (-40% CD)</TM_Mastery_bfury_swift>
+  <TM_Mastery_bfury_wild>Wild Fury (Wild Surge burst at caster)</TM_Mastery_bfury_wild>
+  <TM_Mastery_mbrand_frugal>Efficient Sigil (+4% mana on cast)</TM_Mastery_mbrand_frugal>
+  <TM_Mastery_mbrand_swift>Quick Sigil (-20% mana, -40% CD)</TM_Mastery_mbrand_swift>
+  <TM_Mastery_mbrand_ley>Ley Sigil (Anima burst at caster)</TM_Mastery_mbrand_ley>
+  <TM_Mastery_abrand_frugal>Efficient Sigil (+4% mana on cast)</TM_Mastery_abrand_frugal>
+  <TM_Mastery_abrand_swift>Quick Sigil (-20% mana, -40% CD)</TM_Mastery_abrand_swift>
+  <TM_Mastery_abrand_ley>Ley Arcane Sigil (Anima burst at caster)</TM_Mastery_abrand_ley>
+  <TM_Mastery_heater_def>Sentinel Flame (Always defensive fire)</TM_Mastery_heater_def>
+  <TM_Mastery_heater_swift>Quick Hearth (-20% mana, -30% CD)</TM_Mastery_heater_swift>
+  <TM_Mastery_heater_wild>Wild Hearth (Wild Surge burst)</TM_Mastery_heater_wild>
+  <TM_Mastery_disheat_refund>Reclaim Heat (+4% mana on dismiss)</TM_Mastery_disheat_refund>
+  <TM_Mastery_disheat_swift>Quick Dismiss (-50% CD)</TM_Mastery_disheat_swift>
+  <TM_Mastery_disheat_wild>Release Surge (Wild Surge burst)</TM_Mastery_disheat_wild>
+  <TM_Mastery_cooler_def>Sentinel Frost (Always defensive cold)</TM_Mastery_cooler_def>
+  <TM_Mastery_cooler_swift>Quick Chill (-20% mana, -30% CD)</TM_Mastery_cooler_swift>
+  <TM_Mastery_cooler_anima>Anima Frost (Anima burst on impact)</TM_Mastery_cooler_anima>
+  <TM_Mastery_discool_refund>Reclaim Chill (+4% mana on dismiss)</TM_Mastery_discool_refund>
+  <TM_Mastery_discool_swift>Quick Dismiss (-50% CD)</TM_Mastery_discool_swift>
+  <TM_Mastery_discool_anima>Release Mist (Anima burst at caster)</TM_Mastery_discool_anima>
+  <TM_Mastery_abreeze_strong>Strong Gale (+30% flow power)</TM_Mastery_abreeze_strong>
+  <TM_Mastery_abreeze_swift>Quick Breeze (-20% mana, -30% CD)</TM_Mastery_abreeze_swift>
+  <TM_Mastery_abreeze_ley>Ley Current (Anima burst on impact)</TM_Mastery_abreeze_ley>
+  <TM_Mastery_disbreeze_refund>Reclaim Breeze (+4% mana on dismiss)</TM_Mastery_disbreeze_refund>
+  <TM_Mastery_disbreeze_swift>Quick Dismiss (-50% CD)</TM_Mastery_disbreeze_swift>
+  <TM_Mastery_disbreeze_ley>Release Current (Anima burst at caster)</TM_Mastery_disbreeze_ley>
+  <TM_Mastery_pnode_surge>Overcharged Node (+30% power output)</TM_Mastery_pnode_surge>
+  <TM_Mastery_pnode_swift>Quick Node (-20% mana, -30% CD)</TM_Mastery_pnode_swift>
+  <TM_Mastery_pnode_wild>Wild Node (Wild Surge burst on impact)</TM_Mastery_pnode_wild>
+  <TM_Mastery_disnode_refund>Reclaim Charge (+4% mana on dismiss)</TM_Mastery_disnode_refund>
+  <TM_Mastery_disnode_swift>Quick Dismiss (-50% CD)</TM_Mastery_disnode_swift>
+  <TM_Mastery_disnode_wild>Discharge Surge (Wild Surge burst)</TM_Mastery_disnode_wild>
+  <TM_Mastery_sunlight_wide>Frugal Beacon (+6% mana on cast)</TM_Mastery_sunlight_wide>
+  <TM_Mastery_sunlight_swift>Quick Beacon (-20% mana, -30% CD)</TM_Mastery_sunlight_swift>
+  <TM_Mastery_sunlight_anima>Anima Dawn (Anima burst on impact)</TM_Mastery_sunlight_anima>
+  <TM_Mastery_dissun_refund>Reclaim Light (+4% mana on dismiss)</TM_Mastery_dissun_refund>
+  <TM_Mastery_dissun_swift>Quick Dismiss (-50% CD)</TM_Mastery_dissun_swift>
+  <TM_Mastery_dissun_anima>Release Glow (Anima burst at caster)</TM_Mastery_dissun_anima>
+  <TM_Mastery_dryg_wide>Wide Parched (+1.5 radius)</TM_Mastery_dryg_wide>
+  <TM_Mastery_dryg_swift>Quick Dry (-25% mana, -35% CD)</TM_Mastery_dryg_swift>
+  <TM_Mastery_dryg_wild>Wild Heat (Wild Surge burst on impact)</TM_Mastery_dryg_wild>
+  <TM_Mastery_wetg_wide>Wide Surge (+1.5 radius)</TM_Mastery_wetg_wide>
+  <TM_Mastery_wetg_swift>Quick Moisturize (-25% mana, -35% CD)</TM_Mastery_wetg_swift>
+  <TM_Mastery_wetg_anima>Anima Spring (Anima burst on impact)</TM_Mastery_wetg_anima>
+  <TM_Mastery_chbat_surge>Arcane Surge (+35% energy charged)</TM_Mastery_chbat_surge>
+  <TM_Mastery_chbat_swift>Quick Charge (-25% mana, -30% CD)</TM_Mastery_chbat_swift>
+  <TM_Mastery_chbat_wild>Wild Spark (Wild Surge burst on impact)</TM_Mastery_chbat_wild>
+  <TM_Mastery_smoke_wide>Thick Billow (+2 radius)</TM_Mastery_smoke_wide>
+  <TM_Mastery_smoke_swift>Quick Smoke (-25% mana, -30% CD)</TM_Mastery_smoke_swift>
+  <TM_Mastery_smoke_void>Void Shroud (Void burst on impact)</TM_Mastery_smoke_void>
+  <TM_Mastery_ext_wide>Wide Deluge (+2 radius)</TM_Mastery_ext_wide>
+  <TM_Mastery_ext_swift>Quick Douse (-25% mana, -30% CD)</TM_Mastery_ext_swift>
+  <TM_Mastery_ext_anima>Anima Spray (Anima burst on impact)</TM_Mastery_ext_anima>
+  <TM_Mastery_emp_surge>Heavy EMP (+30% dmg, +1.5 radius)</TM_Mastery_emp_surge>
+  <TM_Mastery_emp_swift>Quick EMP (-25% mana, -25% CD)</TM_Mastery_emp_swift>
+  <TM_Mastery_emp_wild>Wild Pulse (Wild Surge burst on impact)</TM_Mastery_emp_wild>
+  <TM_Mastery_xmana_generous>Generous Conduit (+30% mana restored)</TM_Mastery_xmana_generous>
+  <TM_Mastery_xmana_swift>Quick Transfer (-20% mana, -30% CD)</TM_Mastery_xmana_swift>
+  <TM_Mastery_xmana_ley>Ley Conduit (Anima burst on target)</TM_Mastery_xmana_ley>
+  <TM_Mastery_smana_deep>Deep Siphon (+30% mana drained)</TM_Mastery_smana_deep>
+  <TM_Mastery_smana_swift>Quick Siphon (-25% mana, -30% CD)</TM_Mastery_smana_swift>
+  <TM_Mastery_smana_void>Void Siphon (Void burst on target)</TM_Mastery_smana_void>
+  <TM_Mastery_mshield_frugal>Efficient Barrier (+5% mana on toggle)</TM_Mastery_mshield_frugal>
+  <TM_Mastery_mshield_swift>Quick Toggle (-40% CD)</TM_Mastery_mshield_swift>
+  <TM_Mastery_mshield_anima>Anima Shield (Anima burst at caster)</TM_Mastery_mshield_anima>
+  <TM_Mastery_abarrier_fort>Reinforced Wall (+35% barrier HP)</TM_Mastery_abarrier_fort>
+  <TM_Mastery_abarrier_swift>Quick Barrier (-25% CD)</TM_Mastery_abarrier_swift>
+  <TM_Mastery_abarrier_ley>Ley Barrier (Anima burst on impact)</TM_Mastery_abarrier_ley>
+  <TM_Mastery_flight_frugal>Light Wing (+4% mana on cast)</TM_Mastery_flight_frugal>
+  <TM_Mastery_flight_swift>Swift Flight (-20% mana, -25% CD)</TM_Mastery_flight_swift>
+  <TM_Mastery_flight_wild>Gale Flight (Wild Surge burst at caster)</TM_Mastery_flight_wild>
+  <TM_Mastery_flands_wide>Broad Blessing (radius 6 to 8)</TM_Mastery_flands_wide>
+  <TM_Mastery_flands_swift>Quick Blessing (-25% mana, -30% CD)</TM_Mastery_flands_swift>
+  <TM_Mastery_flands_anima>Anima Harvest (Anima burst on impact)</TM_Mastery_flands_anima>
+  <TM_Mastery_disflands_refund>Reclaim Soil (+4% mana on dismiss)</TM_Mastery_disflands_refund>
+  <TM_Mastery_disflands_swift>Quick Dismiss (-50% CD)</TM_Mastery_disflands_swift>
+  <TM_Mastery_disflands_anima>Release Bloom (Anima burst at caster)</TM_Mastery_disflands_anima>
+  <TM_Mastery_smend_fast>Rapid Stitch (faster repair, +3 rank)</TM_Mastery_smend_fast>
+  <TM_Mastery_smend_swift>Quick Mend (-20% mana, -25% CD)</TM_Mastery_smend_swift>
+  <TM_Mastery_smend_ley>Ley Mend (Anima burst on target)</TM_Mastery_smend_ley>
+  <TM_Mastery_caut_clean>Clean Sear (-50% scar chance)</TM_Mastery_caut_clean>
+  <TM_Mastery_caut_swift>Quick Sear (-25% mana, -30% CD)</TM_Mastery_caut_swift>
+  <TM_Mastery_caut_wild>Wild Sear (Wild Surge burst on target)</TM_Mastery_caut_wild>
+  <TM_Mastery_teachm_fast>Focused Lesson (-30% lesson time)</TM_Mastery_teachm_fast>
+  <TM_Mastery_teachm_swift>Quick Lesson (-20% mana, -25% CD)</TM_Mastery_teachm_swift>
+  <TM_Mastery_teachm_anima>Anima Insight (Anima burst at caster)</TM_Mastery_teachm_anima>
+  <TM_Mastery_teachf_fast>Focused Drill (-30% training time)</TM_Mastery_teachf_fast>
+  <TM_Mastery_teachf_swift>Quick Drill (-20% stamina, -25% CD)</TM_Mastery_teachf_swift>
+  <TM_Mastery_teachf_gale>Gale Drill (Wild Surge burst at caster)</TM_Mastery_teachf_gale>
+  <TM_Mastery_blur_frugal>Light Mirage (+4% mana on toggle)</TM_Mastery_blur_frugal>
+  <TM_Mastery_blur_swift>Quick Toggle (-40% CD)</TM_Mastery_blur_swift>
+  <TM_Mastery_blur_void>Void Mirage (Void burst at caster)</TM_Mastery_blur_void>
+  <TM_Mastery_bmind_deep>Deep Freeze (45 stun dmg on foes)</TM_Mastery_bmind_deep>
+  <TM_Mastery_bmind_swift>Quick Wipe (-20% mana, -25% CD)</TM_Mastery_bmind_swift>
+  <TM_Mastery_bmind_void>Void Wipe (Void burst on target)</TM_Mastery_bmind_void>
+  <TM_Mastery_ddevil_frugal>Light Whirl (+6% mana on cast)</TM_Mastery_ddevil_frugal>
+  <TM_Mastery_ddevil_swift>Quick Whirl (-25% mana, -30% CD)</TM_Mastery_ddevil_swift>
+  <TM_Mastery_ddevil_wild>Wild Whirl (Wild Surge burst at caster)</TM_Mastery_ddevil_wild>
+  <TM_Mastery_mreprog_sure>Precise Code (+25% cure/reduction)</TM_Mastery_mreprog_sure>
+  <TM_Mastery_mreprog_swift>Quick Reprogram (-25% mana, -25% CD)</TM_Mastery_mreprog_swift>
+  <TM_Mastery_mreprog_anima>Anima Tune (Anima burst on target)</TM_Mastery_mreprog_anima>
+  <TM_Mastery_abolt_heavy>Concentrated Bolt (+30% damage)</TM_Mastery_abolt_heavy>
+  <TM_Mastery_abolt_swift>Quick Bolt (-25% mana, -25% CD)</TM_Mastery_abolt_swift>
+  <TM_Mastery_abolt_ley>Ley Bolt (Wild Surge burst on impact)</TM_Mastery_abolt_ley>
+  <TM_Mastery_tknife_keen>Keen Blade (+30% damage)</TM_Mastery_tknife_keen>
+  <TM_Mastery_tknife_swift>Quick Throw (-25% stamina, -30% CD)</TM_Mastery_tknife_swift>
+  <TM_Mastery_tknife_void>Void Knife (Void burst on impact)</TM_Mastery_tknife_void>
+  <TM_Mastery_pommel_heavy>Crushing Pommel (+35% stun/blow)</TM_Mastery_pommel_heavy>
+  <TM_Mastery_pommel_swift>Quick Pommel (-25% stamina, -30% CD)</TM_Mastery_pommel_swift>
+  <TM_Mastery_pommel_gale>Gale Pommel (Wild Surge burst)</TM_Mastery_pommel_gale>
+  <TM_Mastery_ltrap_surge>Charged Trap (+35% lightning power)</TM_Mastery_ltrap_surge>
+  <TM_Mastery_ltrap_swift>Quick Trap (-20% mana, -30% CD)</TM_Mastery_ltrap_swift>
+  <TM_Mastery_ltrap_wild>Wild Trap (Wild Surge burst on target)</TM_Mastery_ltrap_wild>
+  <TM_Mastery_disltrap_refund>Reclaim Spark (+4% mana on dismiss)</TM_Mastery_disltrap_refund>
+  <TM_Mastery_disltrap_swift>Quick Dismiss (-50% CD)</TM_Mastery_disltrap_swift>
+  <TM_Mastery_disltrap_wild>Release Arc (Wild Surge burst)</TM_Mastery_disltrap_wild>
+  <TM_Mastery_invis_long>Deep Veil (+35% invisibility duration)</TM_Mastery_invis_long>
+  <TM_Mastery_invis_swift>Quick Veil (-25% mana, -25% CD)</TM_Mastery_invis_swift>
+  <TM_Mastery_invis_void>Void Veil (Void burst at caster)</TM_Mastery_invis_void>
+  <TM_Mastery_mlight_frugal>Dim Ember (+4% mana on toggle)</TM_Mastery_mlight_frugal>
+  <TM_Mastery_mlight_swift>Quick Toggle (-40% CD)</TM_Mastery_mlight_swift>
+  <TM_Mastery_mlight_anima>Anima Orb (Anima burst at caster)</TM_Mastery_mlight_anima>
+  <TM_Mastery_legion_frugal>Keen Mimic (+8% stamina refund)</TM_Mastery_legion_frugal>
+  <TM_Mastery_legion_swift>Quick Mimic (-25% stamina, -30% CD)</TM_Mastery_legion_swift>
+  <TM_Mastery_legion_wild>Wild Echo (Wild Surge burst at caster)</TM_Mastery_legion_wild>
+  <TM_Mastery_tstk_keen>Keen Tempest (+25% damage)</TM_Mastery_tstk_keen>
+  <TM_Mastery_tstk_swift>Swift Tempest (-25% stamina, -25% CD)</TM_Mastery_tstk_swift>
+  <TM_Mastery_tstk_gale>Gale Tempest (Wild Surge burst)</TM_Mastery_tstk_gale>
+  <TM_Mastery_ignite_scorch>Scorching Surge (+40% heat released)</TM_Mastery_ignite_scorch>
+  <TM_Mastery_ignite_swift>Quick Ignite (-25% mana, -30% CD)</TM_Mastery_ignite_swift>
+  <TM_Mastery_ignite_wild>Wild Ignition (Wild Surge burst)</TM_Mastery_ignite_wild>
+  <TM_Mastery_sfreeze_chill>Deep Chill (+40% cold, +25% frostbite)</TM_Mastery_sfreeze_chill>
+  <TM_Mastery_sfreeze_swift>Quick Freeze (-25% mana, -30% CD)</TM_Mastery_sfreeze_swift>
+  <TM_Mastery_sfreeze_anima>Anima Frost (Anima burst on impact)</TM_Mastery_sfreeze_anima>
+  <TM_Mastery_discord_frugal>Calm Channel (+5% mana on cast)</TM_Mastery_discord_frugal>
+  <TM_Mastery_discord_swift>Quick Discord (-20% mana, -30% CD)</TM_Mastery_discord_swift>
+  <TM_Mastery_discord_void>Void Discord (Void burst on target)</TM_Mastery_discord_void>
+  <TM_Mastery_mward_frugal>Light Pocket (+5% mana on cast)</TM_Mastery_mward_frugal>
+  <TM_Mastery_mward_swift>Quick Swap (-25% mana, -35% CD)</TM_Mastery_mward_swift>
+  <TM_Mastery_mward_anima>Anima Fold (Anima burst at caster)</TM_Mastery_mward_anima>
+  <TM_Mastery_hshield_long>Enduring Shield (+35% duration)</TM_Mastery_hshield_long>
+  <TM_Mastery_hshield_swift>Quick Shield (-25% mana, -25% CD)</TM_Mastery_hshield_swift>
+  <TM_Mastery_hshield_anima>Anima Heat Shield (Anima burst)</TM_Mastery_hshield_anima>
+  <TM_Mastery_astorm_long>Prolonged Storm (+6000 control ticks)</TM_Mastery_astorm_long>
+  <TM_Mastery_astorm_swift>Quick Alter (-25% mana, -25% CD)</TM_Mastery_astorm_swift>
+  <TM_Mastery_astorm_wild>Wild Storm (Wild Surge burst at caster)</TM_Mastery_astorm_wild>
+  <TM_Mastery_bseal_frugal>Measured Seal (refunds 25% mana)</TM_Mastery_bseal_frugal>
+  <TM_Mastery_bseal_swift>Rapid Seal (-22% mana, -25% CD)</TM_Mastery_bseal_swift>
+  <TM_Mastery_bseal_anima>Sanctuary Seal (releases Anima Grace)</TM_Mastery_bseal_anima>
+  <TM_Mastery_eshell_frugal>Efficient Shell (refunds 25% mana)</TM_Mastery_eshell_frugal>
+  <TM_Mastery_eshell_swift>Quick Shell (-22% mana, -25% CD)</TM_Mastery_eshell_swift>
+  <TM_Mastery_eshell_ley>Leyline Shell (+25% mana refund at ≥60% Aether, releases Anima Grace)</TM_Mastery_eshell_ley>
+  <TM_GrimoireSkillTreeView>Grimoire: branching skill tree view (off = classic list)</TM_GrimoireSkillTreeView>
+</LanguageData>

@@ -55,7 +55,16 @@ namespace TorannMagic
 
             if (pawn == null || pawn.Dead) return true;
 
+            string purM = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_Purify");
             int num = Mathf.RoundToInt(1f + (.4f * verVal));
+            if (purM == "sacred_purge") num += 2;
+            else if (purM == "anima_sanctuary" && AetherFlow.MapComponent_AetherFlow.For(pawn.Map)?.SampleCell(pawn.Position).Density >= 0.85f)
+            {
+                num += 1;
+                if (pawn.needs?.rest != null) pawn.needs.rest.CurLevel += 0.15f;
+                if (pawn.needs?.joy != null) pawn.needs.joy.CurLevel += 0.10f;
+            }
+            if (purM == "gentle_grace") arcaneDmg *= 1.15f;
             // Vanilla GetInjuredParts only yields parts that are actively bleeding, so
             // permanent injuries (scars, lost parts) never entered the heal loop even
             // though the ability description promises scar healing (player report:
@@ -88,7 +97,7 @@ namespace TorannMagic
                             }
                             else
                             {
-                                current.Heal((2f + pwrVal * 2) * arcaneDmg);
+                                current.Heal((2f + pwrVal * 2 + (purM == "gentle_grace" ? 2f : 0f)) * arcaneDmg);
                                 //current.Heal(5.0f + (float)pwrVal * 3f); // power affects how much to heal
                                 num--;
                             }

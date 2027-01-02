@@ -29,15 +29,17 @@ namespace TorannMagic
                 HealthUtility.AdjustSeverity(caster, TorannMagicDefOf.TM_ShadowCloakHD, .2f + (mightPwr * verVal));
                 Hediff cloakHediff = caster.health?.hediffSet?.GetFirstHediffOfDef(TorannMagicDefOf.TM_ShadowCloakHD);
                 HediffComp_Disappears hdComp = cloakHediff?.TryGetComp<HediffComp_Disappears>();
+                string vsM = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_VeilOfShadows");
                 if(hdComp != null)
                 {
-                    hdComp.ticksToDisappear = ClassProgression.ShadowWalkerMartialPath.VeilTicks(caster, 600 + (60 * pwrVal));
+                    int vTicks = ClassProgression.ShadowWalkerMartialPath.VeilTicks(caster, 600 + (60 * pwrVal));
+                    hdComp.ticksToDisappear = Mathf.RoundToInt(vTicks * (vsM == "veil_endure" ? 1.35f : 1f));
                 }
                 TorannMagicMod.RefreshPawnInvisibility(caster, cloakHediff);
 
                 if (caster.Map != null)
                 {
-                    float cloudRadius = 3f + (.3f * verVal);
+                    float cloudRadius = (3f + (.3f * verVal)) * (vsM == "veil_wide" ? 1.30f : 1f);
                     ThingDef fog = TorannMagicDefOf.Fog_Shadows;
                     if (fog?.gas != null)
                     {

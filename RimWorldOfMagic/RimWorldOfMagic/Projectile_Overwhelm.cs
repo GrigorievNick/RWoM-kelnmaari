@@ -55,7 +55,14 @@ namespace TorannMagic
             if(!initialized)
             {
                 Initialize(pawn);
-                TM_Action.InvulnerableAoEFor(pawn.Position, map, 3 + verVal, Mathf.RoundToInt((90 + (10 * pwrVal)) * arcaneDmg), pawn.Faction);
+                string ovM = ClassProgression.SpellMastery.ActiveIdForDefName(SpellInstigator as Pawn ?? pawn, "TM_Overwhelm");
+                int invDur = Mathf.RoundToInt((90 + (10 * pwrVal)) * arcaneDmg * (ovM == "overwhelm_ward" ? 1.40f : 1f));
+                TM_Action.InvulnerableAoEFor(pawn.Position, map, 3 + verVal, invDur, pawn.Faction);
+                if (ovM == "overwhelm_anima" && AetherFlow.MapComponent_AetherFlow.For(map)?.SampleCell(pawn.Position).Density >= 0.85f)
+                {
+                    foreach (var ally in TM_Calc.FindAllPawnsAround(map, pawn.Position, 3f, pawn.Faction, true))
+                        ally?.health?.hediffSet?.hediffs?.OfType<Hediff_Injury>().FirstOrDefault(h => h.CanHealNaturally())?.Heal(3f);
+                }
             }
 
             int now = Find.TickManager.TicksGame;
@@ -65,7 +72,8 @@ namespace TorannMagic
                 DoBurstExplosion(pawn, map);
                 this.strikeNum++;
             }
-            if(strikeNum > 3 + verVal)
+            int extraRings = ClassProgression.SpellMastery.ActiveIdForDefName(SpellInstigator as Pawn ?? pawn, "TM_Overwhelm") == "overwhelm_wrath" ? 1 : 0;
+            if(strikeNum > 3 + verVal + extraRings)
             {
                 Destroy();
             }

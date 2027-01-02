@@ -1,0 +1,1050 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Overchannel_Label>エーテル過充填 ({0}%)</TM_Overchannel_Label>
+  <TM_Overchannel_DescMage>周囲のエーテルを引き込んで詠唱を強化：密度 35% 以上でマナ消費 -30%、呪文威力 +20%。代わりにエーテル吸引が深まり、わずかに魔力過負荷が蓄積します。Devモードで右クリックすると専門化をプレビューできます。</TM_Overchannel_DescMage>
+  <TM_Overchannel_DescMight>周囲のエーテルを攻撃に乗せる：密度 55% 以上でスタミナ消費 -20%、ダメージ +18%、エーテル切断を強化。代わりに局所エーテルを消費し、わずかに魔力過負荷が蓄積します。Devモードで右クリックすると専門化をプレビューできます。</TM_Overchannel_DescMight>
+  <TM_Mote_OverchannelOn>エーテル過充填</TM_Mote_OverchannelOn>
+  <TM_Mote_AetherSynergy>共鳴！</TM_Mote_AetherSynergy>
+  <TM_Mote_AetherResisted>減衰</TM_Mote_AetherResisted>
+  <TM_AetherTag_Pure>純粋</TM_AetherTag_Pure>
+  <TM_AetherTag_Anima>アニマ</TM_AetherTag_Anima>
+  <TM_AetherTag_Wild>ワイルド</TM_AetherTag_Wild>
+  <TM_AetherTag_Necrotic>ネクロ</TM_AetherTag_Necrotic>
+  <TM_AetherTag_Void>ヴォイド</TM_AetherTag_Void>
+  <TM_AetherTag_Physical>物理</TM_AetherTag_Physical>
+  <TM_AetherTagReact_Pure>均整；レイライン上で強化</TM_AetherTagReact_Pure>
+  <TM_AetherTagReact_Anima>ネクロに +35%；アニマ中で強化</TM_AetherTagReact_Anima>
+  <TM_AetherTagReact_Wild>純粋に +35%；ワイルド中で強化</TM_AetherTagReact_Wild>
+  <TM_AetherTagReact_Necrotic>ネクロ中で強化；アニマに弱い</TM_AetherTagReact_Necrotic>
+  <TM_AetherTagReact_Void>ワイルドに +35%；物理に弱い</TM_AetherTagReact_Void>
+  <TM_AetherTagReact_Physical>ヴォイドに +25%；命中でエーテルを分散</TM_AetherTagReact_Physical>
+  <TM_AetherTag_Tooltip>&lt;color=#{0}&gt;エーテル属性：{1}&lt;/color&gt; — {2}</TM_AetherTag_Tooltip>
+  <TM_AetherMastery_Tooltip>専門化：{0}</TM_AetherMastery_Tooltip>
+  <TM_Mastery_wild_ignition>ワイルド発火（ダメージ+15%、ワイルド急流を発生）</TM_Mastery_wild_ignition>
+  <TM_Mastery_anima_sanctuary>アニマ聖域（CD-15%、アニマの恩寵を展開）</TM_Mastery_anima_sanctuary>
+  <TM_Mastery_miasma_siphon>瘴気吸収（ダメージ+20%、ネクロ瘴気内でマナ15%還元）</TM_Mastery_miasma_siphon>
+  <TM_Mastery_iron_tempest>鉄嵐（ダメージ+25%）</TM_Mastery_iron_tempest>
+  <TM_Mastery_arena_breaker>闘技場破り（スタミナ-20%、CD-15%）</TM_Mastery_arena_breaker>
+  <TM_Mastery_void_splitter>虚無裂き（スタミナ-10%、ヴォイドに+25%＆広域切断）</TM_Mastery_void_splitter>
+  <TM_Mastery_keen_edge>鋭刃（ダメージ+25%）</TM_Mastery_keen_edge>
+  <TM_Mastery_swift_steps>疾歩（CD-25%、スタミナ-15%）</TM_Mastery_swift_steps>
+  <TM_Mastery_gale_ribbon>疾風のリボン（スタミナ-15%、ワイルド発生＆ワイルド強化）</TM_Mastery_gale_ribbon>
+  <TM_Mastery_heavy_slug>ヘビースラッグ（ダメージ+30%）</TM_Mastery_heavy_slug>
+  <TM_Mastery_rapid_bolt>高速ボルト（CD-25%、スタミナ-15%）</TM_Mastery_rapid_bolt>
+  <TM_Mastery_leyline_round>レイライン弾（スタミナ-10%、高密度/ワイルドでダメージ+30%）</TM_Mastery_leyline_round>
+  <TM_GrimoirePanel_AetherMastery>エーテルと熟練</TM_GrimoirePanel_AetherMastery>
+  <TM_GrimoireAetherStatus>周囲エーテル：{0}%（{1}）</TM_GrimoireAetherStatus>
+  <TM_GrimoireOverchannelBtn>過負荷：{0}</TM_GrimoireOverchannelBtn>
+  <TM_GrimoireMasteryLocked>熟練分岐（3択）は達人／昇華段階で解放されます。</TM_GrimoireMasteryLocked>
+  <TM_MasteryRitualNeedCircle>待機中の魔法陣と周囲5マス以内の未加工マジサイト {0} 個が必要です。</TM_MasteryRitualNeedCircle>
+  <TM_Mastery_anima_surge>アニマサージ（回復+15%、CD-10%、アニマ恩寵放出）</TM_Mastery_anima_surge>
+  <TM_Mastery_void_frost>ヴォイドフロスト（マナ-15%、虚空霞放出）</TM_Mastery_void_frost>
+  <TM_Mastery_storm_catalyst>ストームカタリスト（威力+15%、ワイルドサージ放出）</TM_Mastery_storm_catalyst>
+  <TM_Mastery_leyline_barrage>レイライン弾幕（CD-15%、高密度エーテルでマナ15%還元）</TM_Mastery_leyline_barrage>
+  <TM_Mastery_seismic_rift>サイズミックリフト（威力+15%、ワイルドサージ放出）</TM_Mastery_seismic_rift>
+  <TM_Mastery_aether_capacitor>エーテルキャパシタ（マナ-20%、CD-15%、周囲エーテル吸収）</TM_Mastery_aether_capacitor>
+  <TM_Mastery_necrotic_boil>ネクロボイル（威力+15%、ネクロ瘴気放出）</TM_Mastery_necrotic_boil>
+  <TM_Mastery_rift_anchor>リフトアンカー（マナ-15%、虚空霞放出）</TM_Mastery_rift_anchor>
+  <TM_Mastery_verdant_ley>ヴァーダントレイ（CD-15%、アニマ恩寵放出）</TM_Mastery_verdant_ley>
+  <TM_Mastery_wild_conduit>ワイルドコンデュイット（CD-15%、ワイルドサージ放出）</TM_Mastery_wild_conduit>
+  <TM_Mastery_solar_sanctuary>ソーラーサンクチュアリ（威力+15%、アニマ恩寵放出）</TM_Mastery_solar_sanctuary>
+  <TM_Mastery_void_dilation>ヴォイドダイレーション（CD-18%、虚空霞放出）</TM_Mastery_void_dilation>
+  <TM_Mastery_abyss_resonance>アビスレゾナンス（威力+15%、虚空霞放出）</TM_Mastery_abyss_resonance>
+  <TM_Mastery_void_beckon>ヴォイドベコン（マナ-18%、虚空霞放出）</TM_Mastery_void_beckon>
+  <TM_Mastery_prismatic_flux>プリズミックフラックス（CD-15%、変動エーテル放出）</TM_Mastery_prismatic_flux>
+  <TM_Mastery_rune_conduit>ルーンコンデュイット（マナ-15%、アニマ恩寵放出）</TM_Mastery_rune_conduit>
+  <TM_Mastery_anima_tempest>アニマテンペスト（CD-15%、広範囲アニマ恩寵）</TM_Mastery_anima_tempest>
+  <TM_Mastery_resonant_anthem>レゾナントアンセム（CD-22%）</TM_Mastery_resonant_anthem>
+  <TM_Mastery_gentle_ballad>ジェントルバラード（マナ-25%）</TM_Mastery_gentle_ballad>
+  <TM_Mastery_anima_chorus>アニマコーラス（CD-15%、アニマ恩寵放出）</TM_Mastery_anima_chorus>
+  <TM_Mastery_wild_hex>ワイルドヘクス（威力+25%）</TM_Mastery_wild_hex>
+  <TM_Mastery_deft_shift>デフトシフト（マナ-15%、CD-22%）</TM_Mastery_deft_shift>
+  <TM_Mastery_void_transmute>ヴォイドトランスミュート（マナ-15%、虚空霞放出）</TM_Mastery_void_transmute>
+  <TM_Mastery_ambush_blade>アンブッシュブレード（威力+25%）</TM_Mastery_ambush_blade>
+  <TM_Mastery_ghost_step>ゴーストステップ（CD-25%、マナ-15%）</TM_Mastery_ghost_step>
+  <TM_Mastery_eclipse_veil>エクリプスヴェール（マナ-15%、虚空霞放出）</TM_Mastery_eclipse_veil>
+  <TM_Mastery_barbed_volley>バーブドボレー（威力+25%）</TM_Mastery_barbed_volley>
+  <TM_Mastery_swift_draw>スウィフトドロー（CD-22%、スタミナ-15%）</TM_Mastery_swift_draw>
+  <TM_Mastery_gale_arrows>ゲイルアロー（スタミナ-10%、ワイルドサージ放出）</TM_Mastery_gale_arrows>
+  <TM_Mastery_iron_palm>アイアンパーム（威力+25%）</TM_Mastery_iron_palm>
+  <TM_Mastery_flowing_stance>フロースタンス（CD-22%、スタミナ-15%）</TM_Mastery_flowing_stance>
+  <TM_Mastery_chi_resonance>気共鳴（スタミナ-12%、高密度エーテルで威力+20%＆還元）</TM_Mastery_chi_resonance>
+  <TM_Mastery_mind_shatter>マインドシャッター（威力+25%）</TM_Mastery_mind_shatter>
+  <TM_Mastery_lucid_pulse>ルーシッドパルス（CD-22%、スタミナ-15%）</TM_Mastery_lucid_pulse>
+  <TM_Mastery_void_surge>ヴォイドサージ（スタミナ-10%、虚空霞放出＆+24%）</TM_Mastery_void_surge>
+  <TM_Mastery_dread_impact>ドレッドインパクト（威力+25%）</TM_Mastery_dread_impact>
+  <TM_Mastery_relentless_march>レレントレスマーチ（CD-22%、スタミナ-15%）</TM_Mastery_relentless_march>
+  <TM_Mastery_grave_miasma>グレイヴミアズマ（スタミナ-10%、ネクロ瘴気放出）</TM_Mastery_grave_miasma>
+  <TM_Mastery_potent_salve>ポテントサルヴ（効果+25%）</TM_Mastery_potent_salve>
+  <TM_Mastery_brisk_triage>ブリスクトリアージ（CD-25%、スタミナ-20%）</TM_Mastery_brisk_triage>
+  <TM_Mastery_anima_poultice>アニマ湿布（スタミナ-15%、アニマ恩寵放出）</TM_Mastery_anima_poultice>
+  <TM_Mastery_lethal_backstab>リーサルバックスタブ（威力+30%）</TM_Mastery_lethal_backstab>
+  <TM_Mastery_silent_step>サイレントステップ（CD-25%、スタミナ-15%）</TM_Mastery_silent_step>
+  <TM_Mastery_void_fang>ヴォイドファング（スタミナ-12%、虚空霞放出＆+25%）</TM_Mastery_void_fang>
+  <TM_Mastery_iron_watch>アイアンウォッチ（効果+20%）</TM_Mastery_iron_watch>
+  <TM_Mastery_crisp_orders>クリスプオーダー（CD-25%、スタミナ-20%）</TM_Mastery_crisp_orders>
+  <TM_Mastery_ley_beacon>レイビーコン（スタミナ-15%、高密度エーテルで還元）</TM_Mastery_ley_beacon>
+  <TM_Mastery_heavy_burst>ヘビーバースト（威力+25%）</TM_Mastery_heavy_burst>
+  <TM_Mastery_tactical_reload>タクティカルリロード（CD-22%、スタミナ-15%）</TM_Mastery_tactical_reload>
+  <TM_Mastery_plasma_jacket>プラズマジャケット（スタミナ-10%、エーテル消費で+22%）</TM_Mastery_plasma_jacket>
+  <TM_Mastery_mirror_edge>ミラーエッジ（威力+25%）</TM_Mastery_mirror_edge>
+  <TM_Mastery_quick_feint>クイックフェイント（CD-25%、スタミナ-15%）</TM_Mastery_quick_feint>
+  <TM_Mastery_phase_echo>フェイズエコー（スタミナ-12%、虚空霞エコー＆+20%）</TM_Mastery_phase_echo>
+  <TM_Mastery_focused_mind>フォーカスドマインド（効果+20%）</TM_Mastery_focused_mind>
+  <TM_Mastery_agile_breath>アジャイルブレス（CD-25%、スタミナ-20%）</TM_Mastery_agile_breath>
+  <TM_Mastery_ley_meditation>レイ瞑想（スタミナ-15%、アニマ恩寵＆スタミナ還元）</TM_Mastery_ley_meditation>
+  <TM_SkillTree_ModeTree>ツリー</TM_SkillTree_ModeTree>
+  <TM_SkillTree_ModeList>リスト</TM_SkillTree_ModeList>
+  <TM_SkillTree_ToggleTip>分岐スキルツリー（段階別・強化枝・3択熟練）と従来のリスト表示を切り替えます。進行状況とランクは同じです。</TM_SkillTree_ToggleTip>
+  <TM_SkillTree_TitleSuffix>スキルツリー</TM_SkillTree_TitleSuffix>
+  <TM_SkillTree_StageLine>段階：{0}（{1}/4）・Lv {2}</TM_SkillTree_StageLine>
+  <TM_SkillTree_StageTip>現在のクラス段階（{0}/4：{1}）。上位段階で深い枝や熟練が解放されます。</TM_SkillTree_StageTip>
+  <TM_SkillTree_AetherPill>エーテル：{0}% · {1}</TM_SkillTree_AetherPill>
+  <TM_SkillTree_AetherPillTip>{0} のタイルの周囲エーテル密度：{1}%（優勢：{2}）。一致する能力は共鳴ボーナスを得ます。</TM_SkillTree_AetherPillTip>
+  <TM_SkillTree_SpPill>SP：{0}</TM_SkillTree_SpPill>
+  <TM_SkillTree_SpPillTip>{0} の使用可能SP。ノードや強化枝をクリックして習得・強化できます。</TM_SkillTree_SpPillTip>
+  <TM_SkillTree_Empty>現在のフィルターに一致する能力がありません。</TM_SkillTree_Empty>
+  <TM_SkillTree_ColTip>段階 {0}：{1}（{2}）。</TM_SkillTree_ColTip>
+  <TM_SkillTree_Unlocked>解放済み</TM_SkillTree_Unlocked>
+  <TM_SkillTree_Locked>ロック中 — クラス段階を進めてください</TM_SkillTree_Locked>
+  <TM_SkillTree_ForkHeader>分岐：{0}（3択）</TM_SkillTree_ForkHeader>
+  <TM_SkillTree_BranchAether>エーテル</TM_SkillTree_BranchAether>
+  <TM_SkillTree_BranchClassic>クラシック</TM_SkillTree_BranchClassic>
+  <TM_SkillTree_BranchTactical>タクティカル</TM_SkillTree_BranchTactical>
+  <TM_SkillTree_MasteryActiveTip>現在選択中の熟練です。</TM_SkillTree_MasteryActiveTip>
+  <TM_SkillTree_MasteryFreeTip>クリックして有効化（初回選択は無料・旧セーブ対応）。</TM_SkillTree_MasteryFreeTip>
+  <TM_SkillTree_MasterySwapTip>クリックして魔法陣の儀式で変更（未加工マジサイト {0} 個）。</TM_SkillTree_MasterySwapTip>
+  <TM_SkillTree_MasteryChosenMsg>{0}：熟練「{1}」を選択しました。</TM_SkillTree_MasteryChosenMsg>
+  <TM_SkillTree_SubUpgradeTip>クリックして強化（+1、SP 1 消費）。</TM_SkillTree_SubUpgradeTip>
+  <TM_SkillTree_SubMaxTip>最大ランクに到達しました。</TM_SkillTree_SubMaxTip>
+  <TM_SkillTree_SubLockedTip>能力を習得しSPを獲得すると強化できます。</TM_SkillTree_SubLockedTip>
+  <TM_SkillTree_NodeUnlearnedTip>クリックして選択し、下部バーから習得できます。</TM_SkillTree_NodeUnlearnedTip>
+  <TM_SkillTree_NodeLockedTip>クラス段階を進めると解放されます。</TM_SkillTree_NodeLockedTip>
+  <TM_SkillTree_ShortPwr>威力</TM_SkillTree_ShortPwr>
+  <TM_SkillTree_ShortEff>効率</TM_SkillTree_ShortEff>
+  <TM_SkillTree_ShortVer>汎用</TM_SkillTree_ShortVer>
+  <TM_SkillTree_ShortStr>筋力</TM_SkillTree_ShortStr>
+  <TM_SkillTree_GroupClassTip>クラス専門：{0}。能力は段階別（基礎 → 昇華）に並びます。</TM_SkillTree_GroupClassTip>
+  <TM_SkillTree_GroupChaos>カオスメイジ</TM_SkillTree_GroupChaos>
+  <TM_SkillTree_GroupChaosTip>カオスメイジ：混沌の伝統が他学派のランダム呪文を保持します。</TM_SkillTree_GroupChaosTip>
+  <TM_SkillTree_GroupWanderer>放浪者</TM_SkillTree_GroupWanderer>
+  <TM_SkillTree_GroupWandererTip>放浪者の道：手品・生存術・専門職へ備える柔軟な習得。</TM_SkillTree_GroupWandererTip>
+  <TM_SkillTree_GroupWayfarer>旅人／放浪者</TM_SkillTree_GroupWayfarer>
+  <TM_SkillTree_GroupWayfarerTip>旅人の武道：実戦訓練・稽古・他武技クラスから得た技。</TM_SkillTree_GroupWayfarerTip>
+  <TM_SkillTree_GroupScrolls>巻物と共通</TM_SkillTree_GroupScrolls>
+  <TM_SkillTree_GroupScrollsTip>巻物で習得した能力、独立手品、主要クラス外の共通スキル。</TM_SkillTree_GroupScrollsTip>
+  <TM_SkillTree_FilterAll>すべて（{0}）</TM_SkillTree_FilterAll>
+  <TM_SkillTree_FilterAllTip>全クラスツリー・カオス・放浪者・巻物スキルを表示します。</TM_SkillTree_FilterAllTip>
+  <TM_SkillTree_ScrollBadge>{0} 種</TM_SkillTree_ScrollBadge>
+  <TM_SkillTree_ScrollOrigin>巻物：{0}</TM_SkillTree_ScrollOrigin>
+  <TM_SkillTree_FullPwr>威力</TM_SkillTree_FullPwr>
+  <TM_SkillTree_FullEff>効率</TM_SkillTree_FullEff>
+  <TM_SkillTree_FullVer>汎用性</TM_SkillTree_FullVer>
+  <TM_SkillTree_FullStr>筋力</TM_SkillTree_FullStr>
+  <TM_SkillTree_ForkLockedHeader>習得：{0}（3択）</TM_SkillTree_ForkLockedHeader>
+  <TM_SkillTree_ForkTip>「{0}」の3択熟練分岐。初回は無料、変更は魔法陣の儀式で行います。</TM_SkillTree_ForkTip>
+  <TM_SkillTree_ForkLockedTip>「{0}」の3択熟練プレビュー。「{0}」を習得（達人／昇華段階）すると解放されます。</TM_SkillTree_ForkLockedTip>
+  <TM_FleshTree_ToggleTip>分岐する肉体進化ツリーと従来のリスト表示を切り替えます。</TM_FleshTree_ToggleTip>
+  <TM_FleshTree_NecroPill>ネクロエーテル：{0}%</TM_FleshTree_NecroPill>
+  <TM_FleshTree_NecroPillTip>{0} のタイルの死霊瘴気密度：{1}%。アンデッドは死霊エーテル（&gt;=5%）内で回復・強化されます。</TM_FleshTree_NecroPillTip>
+  <TM_FleshTree_Col1>1 · 飢餓</TM_FleshTree_Col1>
+  <TM_FleshTree_Col2>2 · 戦闘</TM_FleshTree_Col2>
+  <TM_FleshTree_Col3>3 · 肉体成長</TM_FleshTree_Col3>
+  <TM_FleshTree_Col4>4 · 肉体の饗宴</TM_FleshTree_Col4>
+  <TM_FleshTree_FeastLockTip>8つの肉体スキルを最大（{0}/8 完了）にすると解放されます。</TM_FleshTree_FeastLockTip>
+  <TM_Mastery_uni_power>強化形態（威力・効果+25%）</TM_Mastery_uni_power>
+  <TM_Mastery_uni_tempo>迅速の律動（CD-20%、コスト-15%）</TM_Mastery_uni_tempo>
+  <TM_Mastery_uni_aether>エーテル充填（効果+12%、コスト-10%、属性エーテル放出）</TM_Mastery_uni_aether>
+  <TM_SkillTree_ForkStageLockedHeader>マスター段階：{0} (1/3)</TM_SkillTree_ForkStageLockedHeader>
+  <TM_SkillTree_ForkStageLockedTip>{0} の3択特化プレビュー。マスター/昇華段階で解放されます。</TM_SkillTree_ForkStageLockedTip>
+  <TM_Mastery_innerfire_ember>残り火の脈動（オーラ間隔 -35%）</TM_Mastery_innerfire_ember>
+  <TM_Mastery_innerfire_frugal>倹約の炎（マナ予約 -25%、回復ペナルティ -40%）</TM_Mastery_innerfire_frugal>
+  <TM_Mastery_innerfire_ley>地脈の炉（高密度エーテル下で休息/空腹+10%と純粋パルス）</TM_Mastery_innerfire_ley>
+  <TM_Mastery_firebolt_magma>マグマ弾（爆発・追加ダメージ +30%）</TM_Mastery_firebolt_magma>
+  <TM_Mastery_firebolt_rapid>速射火球（CD -25%、マナ -15%）</TM_Mastery_firebolt_rapid>
+  <TM_Mastery_firebolt_wild>野生の火花（ダメージ +15%、45%炎上、野生バースト）</TM_Mastery_firebolt_wild>
+  <TM_Mastery_fireclaw_searing>灼熱の触手（ダメージ +25%、発火率 25%）</TM_Mastery_fireclaw_searing>
+  <TM_Mastery_fireclaw_reach>広域の鞭（爆発半径 +25%、CD -20%）</TM_Mastery_fireclaw_reach>
+  <TM_Mastery_fireclaw_wild>蔓のエーテル（ダメージ +12%、持続 +25%、マナ -15%、野生バースト）</TM_Mastery_fireclaw_wild>
+  <TM_Mastery_firestorm_cataclysm>大変災（破片ダメージ +30%、大流星間隔 -30%）</TM_Mastery_firestorm_cataclysm>
+  <TM_Mastery_firestorm_prolonged>長引く嵐（持続時間 +35%、CD -18%）</TM_Mastery_firestorm_prolonged>
+  <TM_Mastery_firestorm_wild>エーテル嵐（持続 +15%、小弾間隔 -25%、マナ -15%）</TM_Mastery_firestorm_wild>
+  <TM_Mastery_raise_robust>屈強なる不死者（アンデッド階級 +0.5、腐敗ペナルティ -50%）</TM_Mastery_raise_robust>
+  <TM_Mastery_raise_mass>広域の目覚め（蘇生半径 +35%、マナ -20%、CD -20%）</TM_Mastery_raise_mass>
+  <TM_Mastery_raise_miasma>瘴気の縛り（腐敗ペナルティ -0.35、マナ -20%、死霊瘴気）</TM_Mastery_raise_miasma>
+  <TM_Mastery_dismiss_reclaim>本質回収（解雇1体につきマナ +12% 返還）</TM_Mastery_dismiss_reclaim>
+  <TM_Mastery_dismiss_swift>即時解放（CD -40%、半径 4.5）</TM_Mastery_dismiss_swift>
+  <TM_Mastery_dismiss_miasma>瘴気解放（1体につきマナ +8% と死霊瘴気）</TM_Mastery_dismiss_miasma>
+  <TM_Mastery_deathmark_doom>破滅の印（呪い強度 +35%、リッチ追加チャージ +1）</TM_Mastery_deathmark_doom>
+  <TM_Mastery_deathmark_dread>恐怖の呪い（恐怖/狂暴確率2倍、CD -20%）</TM_Mastery_deathmark_dread>
+  <TM_Mastery_deathmark_miasma>瘴気の烙印（強度 +15%、マナ -15%、対象に瘴気）</TM_Mastery_deathmark_miasma>
+  <TM_Mastery_fog_agony>苦悶の霧（生者ダメージ・不死者回復 +30%）</TM_Mastery_fog_agony>
+  <TM_Mastery_fog_lingering>滞留する帳（持続 +35%、間隔 -20%）</TM_Mastery_fog_lingering>
+  <TM_Mastery_fog_miasma>凝縮瘴気（半径 +20%、マナ -15%、死霊瘴気）</TM_Mastery_fog_miasma>
+  <TM_Mastery_consume_feast>魂の饗宴（マナ回復・敵不死者ダメージ +35%）</TM_Mastery_consume_feast>
+  <TM_Mastery_consume_mend>肉の修繕（汎用不要で回復、回復量 +50%、CD -25%）</TM_Mastery_consume_mend>
+  <TM_Mastery_consume_miasma>瘴気収穫（マナ +20%、欲求 +35%、死霊瘴気）</TM_Mastery_consume_miasma>
+  <TM_Mastery_massconsume_gorge>貪欲の渦（減衰5%/体、下限35%、不死者ダメージ +20%）</TM_Mastery_massconsume_gorge>
+  <TM_Mastery_massconsume_sweep>広域収穫（半径 +35%、CD -20%）</TM_Mastery_massconsume_sweep>
+  <TM_Mastery_massconsume_miasma>腐敗の渦（各対象マナ +20%、消費マナ -15%、瘴気）</TM_Mastery_massconsume_miasma>
+  <TM_Mastery_corpseexp_volatile>激化起爆（爆発ダメージ +30%）</TM_Mastery_corpseexp_volatile>
+  <TM_Mastery_corpseexp_hairtrigger>短導火線（遅延 -45%、爆発半径 +25%）</TM_Mastery_corpseexp_hairtrigger>
+  <TM_Mastery_corpseexp_miasma>疫病破裂（ダメージ +15%、マナ -18%、瘴気雲）</TM_Mastery_corpseexp_miasma>
+  <TM_Mastery_lich_archmage>大リッチ（30秒毎にデスボルトチャージ +1、最大2）</TM_Mastery_lich_archmage>
+  <TM_Mastery_lich_fleet>俊敏なリッチ（デスボルトと蘇生のマナ -30%）</TM_Mastery_lich_fleet>
+  <TM_Mastery_lich_miasma>瘴気の覇者（瘴気内で10秒毎にマナ +3% と追加回復 +1.5）</TM_Mastery_lich_miasma>
+  <TM_SkillTree_NoForkYet>この能力の専用特化分岐はまだありません — エーテル属性と共鳴ボーナスは有効です。</TM_SkillTree_NoForkYet>
+  <TM_Mastery_soothe_balm>穏やかな脈動（オーラ間隔 -35%）</TM_Mastery_soothe_balm>
+  <TM_Mastery_soothe_calm>静寂の予備（マナ予約 -25%、回復ペナルティ -40%）</TM_Mastery_soothe_calm>
+  <TM_Mastery_soothe_void>虚空の安らぎ（高密度下で回復+2・娯楽+8%・虚空パルス）</TM_Mastery_soothe_void>
+  <TM_Mastery_frostray_pierce>貫く寒光（ビームダメージ +30%）</TM_Mastery_frostray_pierce>
+  <TM_Mastery_frostray_snap>瞬間凍結（CD -25%、マナ -15%）</TM_Mastery_frostray_snap>
+  <TM_Mastery_frostray_void>虚空光線（ダメージ +15%、CD -10%、虚空の靄）</TM_Mastery_frostray_void>
+  <TM_Mastery_snowball_glacier>氷河の重み（主・副爆発ダメージ +30%）</TM_Mastery_snowball_glacier>
+  <TM_Mastery_snowball_avalanche>雪崩（爆発と積雪半径 +25%、CD -20%）</TM_Mastery_snowball_avalanche>
+  <TM_Mastery_snowball_void>虚空吹雪（ダメージ +15%、マナ -15%、虚空の靄）</TM_Mastery_snowball_void>
+  <TM_Mastery_icebolt_razor>鋭利な氷片（本体・破片ダメージ +30%）</TM_Mastery_icebolt_razor>
+  <TM_Mastery_icebolt_shatter>破砕拡散（破片数 +50%、CD -20%）</TM_Mastery_icebolt_shatter>
+  <TM_Mastery_icebolt_void>虚空の氷棘（ダメージ +15%、マナ -15%、虚空の靄）</TM_Mastery_icebolt_void>
+  <TM_Mastery_rainmaker_monsoon>季節風の呼び声（小技14不要で豪雨を召喚）</TM_Mastery_rainmaker_monsoon>
+  <TM_Mastery_rainmaker_swift>早まる前線（CD -40%、マナ -30%）</TM_Mastery_rainmaker_swift>
+  <TM_Mastery_rainmaker_void>虚空の霧雨（CD -25%、術者周囲に虚空の靄）</TM_Mastery_rainmaker_void>
+  <TM_Mastery_amp_surge>過駆動（CD -20%、休息/スタミナ +15% 回復）</TM_Mastery_amp_surge>
+  <TM_Mastery_amp_efficient>清浄回路（CD -30%、マナ -30%）</TM_Mastery_amp_efficient>
+  <TM_Mastery_amp_wild>野生導管（CD -20%、野生バーストとマナ15%返還）</TM_Mastery_amp_wild>
+  <TM_Mastery_lcloud_voltage>高電圧（電撃とスタン +30%）</TM_Mastery_lcloud_voltage>
+  <TM_Mastery_lcloud_squall>うねるスコール（半径 +25%、持続 +30%、CD -20%）</TM_Mastery_lcloud_squall>
+  <TM_Mastery_lcloud_wild>野生の雷雲（ダメージ +15%、マナ -15%、野生バースト）</TM_Mastery_lcloud_wild>
+  <TM_Mastery_lstorm_cataclysm>雷の大変災（EMP/スタン/爆発 +30%）</TM_Mastery_lstorm_cataclysm>
+  <TM_Mastery_lstorm_tempest>荒ぶる嵐（持続 +35%、落雷間隔 -25%、CD -20%）</TM_Mastery_lstorm_tempest>
+  <TM_Mastery_lstorm_wild>野生の突風（ダメージ +15%、マナ -15%、野生バースト）</TM_Mastery_lstorm_wild>
+  <TM_Mastery_shadow_pulse>影の脈動（オーラ間隔 -35%）</TM_Mastery_shadow_pulse>
+  <TM_Mastery_shadow_veil>薄い帳（マナ予約 -25%、回復ペナルティ -40%）</TM_Mastery_shadow_veil>
+  <TM_Mastery_shadow_ley>虚空の外套（高密度下で休息+10%と虚空パルス）</TM_Mastery_shadow_ley>
+  <TM_Mastery_teleport_anchor>門の錨（ポータル寿命 +40%）</TM_Mastery_teleport_anchor>
+  <TM_Mastery_teleport_swift>迅速な亀裂（CD -30%、マナ -20%）</TM_Mastery_teleport_swift>
+  <TM_Mastery_teleport_ley>安定崩壊（寿命 +20%、崩壊半径 -50%、虚空の靄）</TM_Mastery_teleport_ley>
+  <TM_Mastery_blink_shock>位相衝撃（到着時に周囲の敵をスタン）</TM_Mastery_blink_shock>
+  <TM_Mastery_blink_phase>位相歩法（CD -30%、マナ -20%）</TM_Mastery_blink_phase>
+  <TM_Mastery_blink_void>虚空の一歩（CD -20%、マナ -15%、虚空の靄）</TM_Mastery_blink_void>
+  <TM_Mastery_summon_snatch>眩惑の牽引（引き寄せた敵をスタン）</TM_Mastery_summon_snatch>
+  <TM_Mastery_summon_rapid>迅速召喚（CD -30%、マナ -20%）</TM_Mastery_summon_rapid>
+  <TM_Mastery_summon_ley>虚空の呼び戻し（マナ -20%、CD -15%、術者側に靄）</TM_Mastery_summon_ley>
+  <TM_Mastery_fold_expanse>広域の折り畳み（引き寄せ半径 +35%）</TM_Mastery_fold_expanse>
+  <TM_Mastery_fold_haste>迅速な折り畳み（CD -30%、マナ -20%）</TM_Mastery_fold_haste>
+  <TM_Mastery_fold_ley>虚空の折り畳み（半径 +15%、マナ -18%、虚空の靄）</TM_Mastery_fold_ley>
+  <TM_Mastery_stoneskin_bastion>城塞の石肌（最大チャージ +2）</TM_Mastery_stoneskin_bastion>
+  <TM_Mastery_stoneskin_wide>共用防壁（対象上限 +2、マナ -15%、CD -25%）</TM_Mastery_stoneskin_wide>
+  <TM_Mastery_stoneskin_ley>エーテル護壁（高密度で回復 2x、アニマ放出）</TM_Mastery_stoneskin_ley>
+  <TM_Mastery_dispel_ward_refund>石力回収（解除ごとにマナ +10）</TM_Mastery_dispel_ward_refund>
+  <TM_Mastery_dispel_ward_swift>癒しの剥離（CD -50%、解除時に HP 6 回復）</TM_Mastery_dispel_ward_swift>
+  <TM_Mastery_dispel_ward_ley>アニマ解放（解除ごとにアニマ放出）</TM_Mastery_dispel_ward_ley>
+  <TM_Mastery_encase_granite>花崗岩の環（花崗岩化、持続 +30%）</TM_Mastery_encase_granite>
+  <TM_Mastery_encase_swift>広域石牢（半径 +20%、マナ -15%、CD -25%）</TM_Mastery_encase_swift>
+  <TM_Mastery_encase_wild>ワイルド城壁（持続 +15%、マナ -15%、ワイルド放出）</TM_Mastery_encase_wild>
+  <TM_Mastery_sprites_delve>深層掘削（採掘 40% 高速化、破砕半径 +1）</TM_Mastery_sprites_delve>
+  <TM_Mastery_sprites_frugal>迅速地形変化（マナ/CD -25%、変化 40% 高速化）</TM_Mastery_sprites_frugal>
+  <TM_Mastery_sprites_ley>地脈の精霊（マナ -15%、地点にアニマ放出）</TM_Mastery_sprites_ley>
+  <TM_Mastery_dismiss_sprites_refund>魔力還元（解散時にマナ +25）</TM_Mastery_dismiss_sprites_refund>
+  <TM_Mastery_dismiss_sprites_swift>休息還元（CD -50%、休息 +8%）</TM_Mastery_dismiss_sprites_swift>
+  <TM_Mastery_dismiss_sprites_ley>アニマ帰還（解散地点にアニマ放出）</TM_Mastery_dismiss_sprites_ley>
+  <TM_Mastery_hammer_colossus>巨岩連撃（重力点 +4、威力 +20%）</TM_Mastery_hammer_colossus>
+  <TM_Mastery_hammer_rapid>高速投石（間隔 -25%、自己スタン -50%、CD -20%）</TM_Mastery_hammer_rapid>
+  <TM_Mastery_hammer_wild>ワイルド震動（重力点 +2、マナ -15%、ワイルド）</TM_Mastery_hammer_wild>
+  <TM_Mastery_sentinel_warden>花崗岩の守護者（階位 +1、最大グレーター）</TM_Mastery_sentinel_warden>
+  <TM_Mastery_sentinel_legion>石の軍団（上限 +2、マナ -20%、CD -25%）</TM_Mastery_sentinel_legion>
+  <TM_Mastery_sentinel_ley>生きた偶像（像再生 3x、設置時アニマ放出）</TM_Mastery_sentinel_ley>
+  <TM_Mastery_shatter_seismic>地震破砕（ダメージ +35%、半径 +1.5）</TM_Mastery_shatter_seismic>
+  <TM_Mastery_shatter_swift>迅速起爆（CD -40%、1体ごとにマナ +12）</TM_Mastery_shatter_swift>
+  <TM_Mastery_shatter_wild>ワイルド破片（ダメージ +15%、ワイルド放出）</TM_Mastery_shatter_wild>
+  <TM_Mastery_technobit_barrage>レーザー配列（バースト +2、CD -25%）</TM_Mastery_technobit_barrage>
+  <TM_Mastery_technobit_engineer>整備ドローン（修理 +40%、間隔 -30%）</TM_Mastery_technobit_engineer>
+  <TM_Mastery_technobit_ley>エーテル核（エーテル内マナ回復、アニマ放出）</TM_Mastery_technobit_ley>
+  <TM_Mastery_techwpn_overclock>オーバークロック（複製ランク +1）</TM_Mastery_techwpn_overclock>
+  <TM_Mastery_techwpn_frugal>高速製造（マナ -25%、CD -30%）</TM_Mastery_techwpn_frugal>
+  <TM_Mastery_techwpn_wild>ワイルド鍛造（マナ -15%、ワイルド放出）</TM_Mastery_techwpn_wild>
+  <TM_Mastery_nanostim_surge>強化投与（持続 +35%、終了時回復 +40%）</TM_Mastery_nanostim_surge>
+  <TM_Mastery_nanostim_clean>純化処方（離脱 -50%、マナ -15%、CD -20%）</TM_Mastery_nanostim_clean>
+  <TM_Mastery_nanostim_anima>アニマ血清（離脱 -25%、術者側アニマ放出）</TM_Mastery_nanostim_anima>
+  <TM_Mastery_techshield_heavy>強化力場（シールド容量 +30%）</TM_Mastery_techshield_heavy>
+  <TM_Mastery_techshield_grid>省電力網（マナ -20%、CD -25%）</TM_Mastery_techshield_grid>
+  <TM_Mastery_techshield_ley>エーテル障壁（容量 +15%、アニマ放出）</TM_Mastery_techshield_ley>
+  <TM_Mastery_sabotage_overload>過負荷（確率/ダメージ +25%、半径 +2）</TM_Mastery_sabotage_overload>
+  <TM_Mastery_sabotage_emp>EMP掃討（マナ -20%、CD -25%、追加EMP）</TM_Mastery_sabotage_emp>
+  <TM_Mastery_sabotage_void>虚空障害（確率 +15%、マナ -15%、虚空放出）</TM_Mastery_sabotage_void>
+  <TM_Mastery_overdrive_turbo>ターボ（出力/持続 +40%、機械強度 +0.5）</TM_Mastery_overdrive_turbo>
+  <TM_Mastery_overdrive_safe>熱制限（逆流ダメージ -50%、CD -25%）</TM_Mastery_overdrive_safe>
+  <TM_Mastery_overdrive_wild>ワイルド加速（持続 +20%、ワイルド放出）</TM_Mastery_overdrive_wild>
+  <TM_Mastery_orbital_annihilation>重弾頭（ダメージ +35%、半径 +1.5）</TM_Mastery_orbital_annihilation>
+  <TM_Mastery_orbital_lock>高速照準（遅延 -45%、マナ -15%、CD -20%）</TM_Mastery_orbital_lock>
+  <TM_Mastery_orbital_void>虚空光線（ダメージ +15%、遅延 -25%、虚空放出）</TM_Mastery_orbital_void>
+  <TM_Mastery_bloodgift_potency>濃厚な霊血（血量獲得 +40%）</TM_Mastery_bloodgift_potency>
+  <TM_Mastery_bloodgift_harvest>真紅の収穫（収集半径 +3、自傷 -40%）</TM_Mastery_bloodgift_harvest>
+  <TM_Mastery_bloodgift_miasma>死霊の供物（血量 +20%、死霊放出）</TM_Mastery_bloodgift_miasma>
+  <TM_Mastery_bfb_drain>深層吸収（呪い強度 +35%、回復 +40%）</TM_Mastery_bfb_drain>
+  <TM_Mastery_bfb_tether>広域血鎖（回復半径 +2、CD -25%）</TM_Mastery_bfb_tether>
+  <TM_Mastery_bfb_miasma>瘴気の鎖（強度 +15%、死霊放出）</TM_Mastery_bfb_miasma>
+  <TM_Mastery_bloodshield_thick>凝血の盾（血盾容量 +35%）</TM_Mastery_bloodshield_thick>
+  <TM_Mastery_bloodshield_mend>生体殻（回復 +40%、減衰/CD -20%）</TM_Mastery_bloodshield_mend>
+  <TM_Mastery_bloodshield_miasma>瘴気の幕（容量 +15%、死霊放出）</TM_Mastery_bloodshield_miasma>
+  <TM_Mastery_rend_hemorrhage>大出血（ダメージ +35%、強度 +25%）</TM_Mastery_rend_hemorrhage>
+  <TM_Mastery_rend_spray>動脈飛沫（血痕 +2、CD -20%）</TM_Mastery_rend_spray>
+  <TM_Mastery_rend_miasma>死霊の裂傷（ダメージ +15%、死霊放出）</TM_Mastery_rend_miasma>
+  <TM_Mastery_bloodmoon_frenzy>狂乱の群れ（ダメージ +30%、間隔 -25%）</TM_Mastery_bloodmoon_frenzy>
+  <TM_Mastery_bloodmoon_eclipse>長き血蝕（持続 +35%、CD -20%）</TM_Mastery_bloodmoon_eclipse>
+  <TM_Mastery_bloodmoon_miasma>瘴気の血月（ダメージ/持続 +15%、死霊放出）</TM_Mastery_bloodmoon_miasma>
+  <TM_Mastery_minion_brood>下僕の群れ（+1 体召喚、上限 5）</TM_Mastery_minion_brood>
+  <TM_Mastery_minion_eternal>永続奉仕（持続 +50%、マナ -20%、CD -25%）</TM_Mastery_minion_eternal>
+  <TM_Mastery_minion_void>虚空の群れ（持続 +25%、マナ -15%、虚空放出）</TM_Mastery_minion_void>
+  <TM_Mastery_dismiss_minion_reclaim>精髄回収（解散時マナ +15）</TM_Mastery_dismiss_minion_reclaim>
+  <TM_Mastery_dismiss_minion_purge>一括解散（CD -50%、全下僕を解散）</TM_Mastery_dismiss_minion_purge>
+  <TM_Mastery_dismiss_minion_void>虚空解放（解散地点に虚空放出）</TM_Mastery_dismiss_minion_void>
+  <TM_Mastery_pylon_bastion>城塞パイロン（階位 +1、持続 +25%）</TM_Mastery_pylon_bastion>
+  <TM_Mastery_pylon_swift>迅速展開（持続 +50%、マナ -20%、CD -25%）</TM_Mastery_pylon_swift>
+  <TM_Mastery_pylon_void>虚空パイロン（持続 +20%、マナ -15%、虚空）</TM_Mastery_pylon_void>
+  <TM_Mastery_mine_potent>高威力地雷（マナ地雷階位 +1）</TM_Mastery_mine_potent>
+  <TM_Mastery_mine_long>長寿命地雷（持続 +50%、マナ -25%、CD -25%）</TM_Mastery_mine_long>
+  <TM_Mastery_mine_void>虚空地雷（マナ -15%、設置時虚空放出）</TM_Mastery_mine_void>
+  <TM_Mastery_poppi_swarm>ポッピの大群（+2 体追加召喚）</TM_Mastery_poppi_swarm>
+  <TM_Mastery_poppi_volatile>暴走核（爆発半径ボーナス +50%、CD -20%）</TM_Mastery_poppi_volatile>
+  <TM_Mastery_poppi_wild>ワイルド大群（+1 体、マナ -15%、ワイルド）</TM_Mastery_poppi_wild>
+  <TM_Mastery_poison_venom>猛毒（移動ダメージ +35%、強度 +2）</TM_Mastery_poison_venom>
+  <TM_Mastery_poison_lingering>遅効毒（持続 +40%、CD -25%）</TM_Mastery_poison_lingering>
+  <TM_Mastery_poison_miasma>死霊の毒（ダメージ +15%、マナ -15%、死霊）</TM_Mastery_poison_miasma>
+  <TM_Mastery_beguile_domination>群れの長（動物効果 +40%）</TM_Mastery_beguile_domination>
+  <TM_Mastery_beguile_calm>優しい囁き（マナ -25%、CD -25%）</TM_Mastery_beguile_calm>
+  <TM_Mastery_beguile_anima>アニマの絆（マナ -15%、アニマ放出）</TM_Mastery_beguile_anima>
+  <TM_Mastery_regen_vital>深き芽吹き（回復部位 +1、回復量 +30%）</TM_Mastery_regen_vital>
+  <TM_Mastery_regen_rapid>迅速再生（間隔 -30%、CD -20%）</TM_Mastery_regen_rapid>
+  <TM_Mastery_regen_anima>アニマ脈動（回復 +15%、アニマ放出）</TM_Mastery_regen_anima>
+  <TM_Mastery_cure_panacea>万能薬（病気 2 つ治療、免疫 +1）</TM_Mastery_cure_panacea>
+  <TM_Mastery_cure_frugal>迅速治療（マナ -25%、CD -25%）</TM_Mastery_cure_frugal>
+  <TM_Mastery_cure_anima>アニマ浄化（マナ -15%、アニマ放出）</TM_Mastery_cure_anima>
+  <TM_Mastery_regrow_bounty>双生の種（再生の種 2 個生成）</TM_Mastery_regrow_bounty>
+  <TM_Mastery_regrow_swift>節約結実（マナ -30%、CD -30%）</TM_Mastery_regrow_swift>
+  <TM_Mastery_regrow_anima>地脈の種（マナ -15%、アニマ放出）</TM_Mastery_regrow_anima>
+  <TM_Mastery_call_stampede>大群招来（動物 +2、戦闘力上限 +25%）</TM_Mastery_call_stampede>
+  <TM_Mastery_call_swift>迅速招来（マナ -25%、CD -25%）</TM_Mastery_call_swift>
+  <TM_Mastery_call_anima>アニマ招来（+1 匹、マナ -15%、アニマ）</TM_Mastery_call_anima>
+  <TM_Mastery_toteml_volt>高電圧（雷トーテム威力 +1）</TM_Mastery_toteml_volt>
+  <TM_Mastery_toteml_endure>嵐の錨（持続 +40%、マナ -20%）</TM_Mastery_toteml_endure>
+  <TM_Mastery_toteml_wild>ワイルド塔（持続 +25%、ワイルド放出）</TM_Mastery_toteml_wild>
+  <TM_Mastery_toteme_quake>激震石（威力 +1、破砕半径 +1.5）</TM_Mastery_toteme_quake>
+  <TM_Mastery_toteme_endure>深き根（持続 +40%、マナ -20%）</TM_Mastery_toteme_endure>
+  <TM_Mastery_toteme_wild>ワイルド柱（持続 +25%、ワイルド放出）</TM_Mastery_toteme_wild>
+  <TM_Mastery_totemh_bloom>生命の泉（威力 +1、回復 +25%）</TM_Mastery_totemh_bloom>
+  <TM_Mastery_totemh_endure>常緑（持続 +40%、マナ -20%）</TM_Mastery_totemh_endure>
+  <TM_Mastery_totemh_anima>アニマの祠（持続 +25%、アニマ放出）</TM_Mastery_totemh_anima>
+  <TM_Mastery_totems_master>精霊彫師（全トーテム威力 +1）</TM_Mastery_totems_master>
+  <TM_Mastery_totems_artisan>堅牢な木（全トーテム持続 +35%）</TM_Mastery_totems_artisan>
+  <TM_Mastery_totems_ley>地脈トーテム（持続 +15%、アニマ放出）</TM_Mastery_totems_ley>
+  <TM_Mastery_enrage_fury>血の激昂（激怒強度 +35%）</TM_Mastery_enrage_fury>
+  <TM_Mastery_enrage_calm>節制の怒り（心情消費 -30%、CD -25%）</TM_Mastery_enrage_calm>
+  <TM_Mastery_enrage_wild>ワイルド激昂（強度 +15%、ワイルド）</TM_Mastery_enrage_wild>
+  <TM_Mastery_hex_potency>深き呪詛（成功率 +25%）</TM_Mastery_hex_potency>
+  <TM_Mastery_hex_frugal>迅速呪詛（マナ -20%、CD -25%）</TM_Mastery_hex_frugal>
+  <TM_Mastery_hex_void>虚空呪詛（確率 +10%、虚空放出）</TM_Mastery_hex_void>
+  <TM_Mastery_hexpain_agony>激痛（苦痛ダメージ +40%）</TM_Mastery_hexpain_agony>
+  <TM_Mastery_hexpain_swift>迅速痛撃（マナ -30%、CD -30%）</TM_Mastery_hexpain_swift>
+  <TM_Mastery_hexpain_void>虚空の痛（ダメージ +20%、虚空放出）</TM_Mastery_hexpain_void>
+  <TM_Mastery_hexcrit_curse>凶運（失敗強度 +40%）</TM_Mastery_hexcrit_curse>
+  <TM_Mastery_hexcrit_swift>迅速凶運（マナ -30%、CD -30%）</TM_Mastery_hexcrit_swift>
+  <TM_Mastery_hexcrit_void>虚空凶運（強度 +20%、虚空放出）</TM_Mastery_hexcrit_void>
+  <TM_Mastery_hexmind_break>精神崩壊（崩壊確率 +25%）</TM_Mastery_hexmind_break>
+  <TM_Mastery_hexmind_swift>瞬時恐怖（マナ -30%、CD -30%）</TM_Mastery_hexmind_swift>
+  <TM_Mastery_hexmind_void>虚空恐怖（確率 +12%、虚空放出）</TM_Mastery_hexmind_void>
+  <TM_Mastery_wolves_alpha>首領の群れ（霊狼 +2、激怒 +0.25）</TM_Mastery_wolves_alpha>
+  <TM_Mastery_wolves_endure>長き狩り（持続 +40%、CD -20%）</TM_Mastery_wolves_endure>
+  <TM_Mastery_wolves_wild>ワイルド群れ（+1 匹、ワイルド放出）</TM_Mastery_wolves_wild>
+  <TM_Mastery_guardian_bond>深き絆（守護霊絆 +1.5）</TM_Mastery_guardian_bond>
+  <TM_Mastery_guardian_swift>迅速召喚（マナ -25%、CD -25%）</TM_Mastery_guardian_swift>
+  <TM_Mastery_guardian_anima>アニマ守護（絆 +0.5、アニマ放出）</TM_Mastery_guardian_anima>
+  <TM_Mastery_dismiss_guard_refund>精霊還元（解散時マナ +20）</TM_Mastery_dismiss_guard_refund>
+  <TM_Mastery_dismiss_guard_swift>静かな別れ（CD -50%、休息 +10%）</TM_Mastery_dismiss_guard_swift>
+  <TM_Mastery_dismiss_guard_anima>アニマ解放（術者側アニマ放出）</TM_Mastery_dismiss_guard_anima>
+  <TM_Mastery_lightlance_pierce>貫通光槍（ライトランスのダメージ+30%）</TM_Mastery_lightlance_pierce>
+  <TM_Mastery_lightlance_wide>広幅光線（光幅+0.6、CD-15%）</TM_Mastery_lightlance_wide>
+  <TM_Mastery_lightlance_anima>アニマ光槍（ダメージ+15%、高エーテルで光+5、アニマ噴出）</TM_Mastery_lightlance_anima>
+  <TM_Mastery_lightburst_flare>閃光爆発（ダメージ+25%、盲目強度+35%）</TM_Mastery_lightburst_flare>
+  <TM_Mastery_lightburst_flurry>連続閃光（閃光+1、マナ-15%）</TM_Mastery_lightburst_flurry>
+  <TM_Mastery_lightburst_anima>アニマ閃光（味方の眩惑半減、アニマ噴出）</TM_Mastery_lightburst_anima>
+  <TM_Mastery_lightskip_nimble>俊敏光跳（マナ-20%、CD-25%）</TM_Mastery_lightskip_nimble>
+  <TM_Mastery_lightskip_swift>閃影歩（飛行高速化、CD-30%）</TM_Mastery_lightskip_swift>
+  <TM_Mastery_lightskip_ley>アニマ光跳（マナ-15%、高エーテルで休息+8%、アニマ噴出）</TM_Mastery_lightskip_ley>
+  <TM_Mastery_lightskipmass_wide>広域光輪（集合半径+3）</TM_Mastery_lightskipmass_wide>
+  <TM_Mastery_lightskipmass_frugal>節約転移（マナ-25%、CD-20%）</TM_Mastery_lightskipmass_frugal>
+  <TM_Mastery_lightskipmass_ley>アニマ集団光跳（マナ-15%、着地点にアニマ噴出）</TM_Mastery_lightskipmass_ley>
+  <TM_Mastery_lightskipglobal_wide>大灯台（集合半径+3）</TM_Mastery_lightskipglobal_wide>
+  <TM_Mastery_lightskipglobal_frugal>効率遠征（マナ-25%、CD-20%）</TM_Mastery_lightskipglobal_frugal>
+  <TM_Mastery_lightskipglobal_ley>アニマ遠距離光跳（マナ-15%、出発点にアニマ噴出）</TM_Mastery_lightskipglobal_ley>
+  <TM_Mastery_refraction_prism>ダイヤプリズム（屈折壁エネルギー+40%）</TM_Mastery_refraction_prism>
+  <TM_Mastery_refraction_endure>持続光壁（持続+35%、CD-20%）</TM_Mastery_refraction_endure>
+  <TM_Mastery_refraction_anima>アニマ屈折（味方弾消費半減、アニマ噴出）</TM_Mastery_refraction_anima>
+  <TM_Mastery_sol_radiant>光輝の精霊（初期光エネルギー+25）</TM_Mastery_sol_radiant>
+  <TM_Mastery_sol_frugal>迅速召喚（マナ-25%、CD-25%）</TM_Mastery_sol_frugal>
+  <TM_Mastery_sol_anima>アニマ精霊（高エーテルで光+15、アニマ噴出）</TM_Mastery_sol_anima>
+  <TM_Mastery_sol_light_beacon>歓喜の灯台（周囲の味方娯楽+8%、アニマ光）</TM_Mastery_sol_light_beacon>
+  <TM_Mastery_sol_light_swift>迅速照明（CD-40%）</TM_Mastery_sol_light_swift>
+  <TM_Mastery_sol_light_anima>アニマ光源（光源中心にアニマ噴出）</TM_Mastery_sol_light_anima>
+  <TM_Mastery_sol_eq_surge>光流増幅（術者へ追加光エネルギー+12）</TM_Mastery_sol_eq_surge>
+  <TM_Mastery_sol_eq_swift>迅速均衡（CD-35%）</TM_Mastery_sol_eq_swift>
+  <TM_Mastery_sol_eq_anima>アニマ均衡（高エーテルでマナ+8%、アニマ噴出）</TM_Mastery_sol_eq_anima>
+  <TM_Mastery_prediction_sharp>鋭利な予知（予知ランク+1）</TM_Mastery_prediction_sharp>
+  <TM_Mastery_prediction_frugal>軽妙な予見（マナ-25%、CD-25%）</TM_Mastery_prediction_frugal>
+  <TM_Mastery_prediction_void>虚空の予知（高エーテルで休息+8%、虚空噴出）</TM_Mastery_prediction_void>
+  <TM_Mastery_alterfate_certain>確固たる手（事件取消確率+15%）</TM_Mastery_alterfate_certain>
+  <TM_Mastery_alterfate_swift>迅速改変（マナ-20%、CD-25%）</TM_Mastery_alterfate_swift>
+  <TM_Mastery_alterfate_void>虚空改変（取消成功でマナ+12%、虚空噴出）</TM_Mastery_alterfate_void>
+  <TM_Mastery_reversetime_restore>深層復元（修理・鮮度・味方持続+40%）</TM_Mastery_reversetime_restore>
+  <TM_Mastery_reversetime_reach>迅速逆行（マナ-15%、CD-25%）</TM_Mastery_reversetime_reach>
+  <TM_Mastery_reversetime_void>虚空逆行（敵弱体持続+25%、虚空噴出）</TM_Mastery_reversetime_void>
+  <TM_Mastery_stasis_deep>深層停止（凍結時間+35%）</TM_Mastery_stasis_deep>
+  <TM_Mastery_stasis_wide>広域停止（半径+25%、CD-20%）</TM_Mastery_stasis_wide>
+  <TM_Mastery_stasis_void>虚空停止（魔法貫通+20%、虚空噴出）</TM_Mastery_stasis_void>
+  <TM_Mastery_timemark_endure>長期錨点（刻印持続+40%）</TM_Mastery_timemark_endure>
+  <TM_Mastery_timemark_swift>迅速錨点（マナ-25%、CD-25%）</TM_Mastery_timemark_swift>
+  <TM_Mastery_timemark_void>虚空錨点（高エーテルで休息+6%、虚空噴出）</TM_Mastery_timemark_void>
+  <TM_Mastery_recall_ward>安全帰還（無敵2倍、傷4回復）</TM_Mastery_recall_ward>
+  <TM_Mastery_recall_sanity>明晰精神（死亡帰還時の精神崩壊防止）</TM_Mastery_recall_sanity>
+  <TM_Mastery_recall_void>虚空帰還（高エーテルでマナ+10%、虚空噴出）</TM_Mastery_recall_void>
+  <TM_Mastery_pray_ardent>熱き希望（オーラ発動間隔-35%）</TM_Mastery_pray_ardent>
+  <TM_Mastery_pray_frugal>迅速祈祷（マナ-20%、CD-25%）</TM_Mastery_pray_frugal>
+  <TM_Mastery_pray_anima>アニマの希望（高エーテルで休息/娯楽+8%、アニマ噴出）</TM_Mastery_pray_anima>
+  <TM_Mastery_palshield_bulwark>聖なる堡塁（発動時シールド強度+0.20）</TM_Mastery_palshield_bulwark>
+  <TM_Mastery_palshield_endure>持続聖盾（シールド持続+40%、CD-15%）</TM_Mastery_palshield_endure>
+  <TM_Mastery_palshield_anima>アニマ聖盾（高エーテルで4回復、アニマ噴出）</TM_Mastery_palshield_anima>
+  <TM_Mastery_valiant_impact>粉砕突撃（ダメージ+25%、着地時シールド+0.15）</TM_Mastery_valiant_impact>
+  <TM_Mastery_valiant_blitz>広域突撃（半径+25%、CD-20%）</TM_Mastery_valiant_blitz>
+  <TM_Mastery_valiant_anima>アニマ突撃（ダメージ+12%、高エーテルでマナ+8%、アニマ噴出）</TM_Mastery_valiant_anima>
+  <TM_Mastery_overwhelm_wrath>義憤の一撃（ダメージ+30%、爆発輪+1）</TM_Mastery_overwhelm_wrath>
+  <TM_Mastery_overwhelm_ward>聖盾の波動（味方無敵+40%、CD-20%）</TM_Mastery_overwhelm_ward>
+  <TM_Mastery_overwhelm_anima>アニマ圧壊（ダメージ+15%、高エーテルで味方3回復）</TM_Mastery_overwhelm_anima>
+  <TM_Mastery_holywrath_smite>天罰の嵐（ダメージ+30%、雷光+2）</TM_Mastery_holywrath_smite>
+  <TM_Mastery_holywrath_grace>神の恩寵（味方無敵+50%、回復+35%）</TM_Mastery_holywrath_grace>
+  <TM_Mastery_holywrath_anima>アニマ天罰（ダメージ+15%、アンデッド+35%、アニマ噴出）</TM_Mastery_holywrath_anima>
+  <TM_Mastery_advheal_potency>光輝治癒（回復+35%、アンデッド+30%）</TM_Mastery_advheal_potency>
+  <TM_Mastery_advheal_triage>迅速処置（治療部位+2、CD-20%）</TM_Mastery_advheal_triage>
+  <TM_Mastery_advheal_anima>アニマ治癒（高エーテルで休息+8%、アニマ噴出）</TM_Mastery_advheal_anima>
+  <TM_Mastery_healcircle_bloom>聖なる開花（各波の回復量+35%）</TM_Mastery_healcircle_bloom>
+  <TM_Mastery_healcircle_endure>持続聖円（持続+35%、CD-15%）</TM_Mastery_healcircle_endure>
+  <TM_Mastery_healcircle_anima>アニマ聖円（高エーテルで回復+15%、アニマ噴出）</TM_Mastery_healcircle_anima>
+  <TM_Mastery_bestow_vigour>祝福の剛力（対象に休息+15%・満腹+10%）</TM_Mastery_bestow_vigour>
+  <TM_Mastery_bestow_swift>迅速祝福（マナ-20%、CD-25%）</TM_Mastery_bestow_swift>
+  <TM_Mastery_bestow_anima>アニマ祝福（高エーテルで対象5回復、アニマ噴出）</TM_Mastery_bestow_anima>
+  <TM_Mastery_resurrect_pure>純粋蘇生（能力・欠陥ペナルティ-50%、精神病治療）</TM_Mastery_resurrect_pure>
+  <TM_Mastery_resurrect_swift>迅速蘇生（儀式40%短縮、CD-20%）</TM_Mastery_resurrect_swift>
+  <TM_Mastery_resurrect_anima>アニマ蘇生（対象の休息/満腹+25%、アニマ噴出）</TM_Mastery_resurrect_anima>
+  <TM_Mastery_bardtr_vigor>力強いアリア（マナ-20%）</TM_Mastery_bardtr_vigor>
+  <TM_Mastery_bardtr_tempo>軽快なテンポ（CD-30%）</TM_Mastery_bardtr_tempo>
+  <TM_Mastery_bardtr_anima>アニマの旋律（術者へアニマ噴出）</TM_Mastery_bardtr_anima>
+  <TM_Mastery_entertain_jubilant>歓喜の歌（気分オーラ強化）</TM_Mastery_entertain_jubilant>
+  <TM_Mastery_entertain_frugal>軽やかなリフレイン（マナ-25%、CD-25%）</TM_Mastery_entertain_frugal>
+  <TM_Mastery_entertain_anima>アニマのバラード（術者へアニマ噴出）</TM_Mastery_entertain_anima>
+  <TM_Mastery_lullaby_deep>深い眠り（睡眠確率+15%）</TM_Mastery_lullaby_deep>
+  <TM_Mastery_lullaby_soft>優しい子守歌（マナ-20%、CD-25%）</TM_Mastery_lullaby_soft>
+  <TM_Mastery_lullaby_anima>アニマの子守歌（対象へアニマ噴出）</TM_Mastery_lullaby_anima>
+  <TM_Mastery_battlehymn_fervor>烈しい戦歌（戦歌強化）</TM_Mastery_battlehymn_fervor>
+  <TM_Mastery_battlehymn_frugal>堅実な行進（マナ-20%、CD-25%）</TM_Mastery_battlehymn_frugal>
+  <TM_Mastery_battlehymn_anima>アニマの戦歌（術者へアニマ噴出）</TM_Mastery_battlehymn_anima>
+  <TM_Mastery_enchbody_fortify>強化肉体（付与強度+0.75）</TM_Mastery_enchbody_fortify>
+  <TM_Mastery_enchbody_swift>迅速護身（マナ-20%、CD-25%）</TM_Mastery_enchbody_swift>
+  <TM_Mastery_enchbody_ley>アニマ肉体（術者へアニマ噴出）</TM_Mastery_enchbody_ley>
+  <TM_Mastery_enchaura_radiant>光輝オーラ（強度+0.75）</TM_Mastery_enchaura_radiant>
+  <TM_Mastery_enchaura_swift>軽快オーラ（マナ-20%、CD-25%）</TM_Mastery_enchaura_swift>
+  <TM_Mastery_enchaura_ley>アニマオーラ（術者へアニマ噴出）</TM_Mastery_enchaura_ley>
+  <TM_Mastery_transmute_bounty>豊かな錬金（変成強化）</TM_Mastery_transmute_bounty>
+  <TM_Mastery_transmute_swift>迅速変成（マナ-25%、CD-25%）</TM_Mastery_transmute_swift>
+  <TM_Mastery_transmute_void>虚空変成（対象へ虚空噴出）</TM_Mastery_transmute_void>
+  <TM_Mastery_enchstone_craft>節約彫琢（マナ-20%）</TM_Mastery_enchstone_craft>
+  <TM_Mastery_enchstone_swift>迅速彫琢（CD-30%）</TM_Mastery_enchstone_swift>
+  <TM_Mastery_enchstone_ley>アニマ魔石（対象へアニマ噴出）</TM_Mastery_enchstone_ley>
+  <TM_Mastery_disstone_refund>マナ回収（解除でマナ+15%）</TM_Mastery_disstone_refund>
+  <TM_Mastery_disstone_swift>静かな破砕（CD-50%）</TM_Mastery_disstone_swift>
+  <TM_Mastery_disstone_ley>アニマ破砕（術者へアニマ噴出）</TM_Mastery_disstone_ley>
+  <TM_Mastery_enchwpn_keen>鋭利なルーン（武器付与強度+0.75）</TM_Mastery_enchwpn_keen>
+  <TM_Mastery_enchwpn_frugal>迅速ルーン（マナ-25%、CD-25%）</TM_Mastery_enchwpn_frugal>
+  <TM_Mastery_enchwpn_ley>アニマルーン（対象へアニマ噴出）</TM_Mastery_enchwpn_ley>
+  <TM_Mastery_diswpn_refund>ルーン吸収（解除でマナ+15%）</TM_Mastery_diswpn_refund>
+  <TM_Mastery_diswpn_swift>迅速解除（CD-50%）</TM_Mastery_diswpn_swift>
+  <TM_Mastery_diswpn_ley>アニマ解除（術者へアニマ噴出）</TM_Mastery_diswpn_ley>
+  <TM_Mastery_shape_endure>持続変身（変身時間+35%）</TM_Mastery_shape_endure>
+  <TM_Mastery_shape_swift>迅速変身（マナ-20%、CD-25%）</TM_Mastery_shape_swift>
+  <TM_Mastery_shape_wild>荒ぶる変身（術者へ野生噴出）</TM_Mastery_shape_wild>
+  <TM_Mastery_shapedw_feral>凶狼の持久力（ダイアウルフ持続+35%）</TM_Mastery_shapedw_feral>
+  <TM_Mastery_shapedw_swift>迅速凶狼（マナ-20%、CD-25%）</TM_Mastery_shapedw_swift>
+  <TM_Mastery_shapedw_wild>野生凶狼（術者へ野生噴出）</TM_Mastery_shapedw_wild>
+  <TM_Mastery_nightshade_venom>毒蛇の塗薬（毒ダメージ+25%）</TM_Mastery_nightshade_venom>
+  <TM_Mastery_nightshade_light>軽量塗薬（スタミナ-25%、CD-30%）</TM_Mastery_nightshade_light>
+  <TM_Mastery_nightshade_miasma>死霊の塗薬（術者へ死霊噴出）</TM_Mastery_nightshade_miasma>
+  <TM_Mastery_veil_endure>深い帳（透明持続+35%）</TM_Mastery_veil_endure>
+  <TM_Mastery_veil_wide>広い帳（煙幕半径+30%、CD-20%）</TM_Mastery_veil_wide>
+  <TM_Mastery_veil_void>虚空の帳（術者へ虚空噴出）</TM_Mastery_veil_void>
+  <TM_Mastery_soulbond_deep>深い魂の絆（強度+0.75）</TM_Mastery_soulbond_deep>
+  <TM_Mastery_soulbond_frugal>軽妙な契約（マナ-25%、CD-25%）</TM_Mastery_soulbond_frugal>
+  <TM_Mastery_soulbond_void>虚空の契約（対象へ虚空噴出）</TM_Mastery_soulbond_void>
+  <TM_Mastery_shadowcall_swift>迅速召喚（マナ-20%、CD-30%）</TM_Mastery_shadowcall_swift>
+  <TM_Mastery_shadowcall_ward>護りの召喚（短時間無敵、CD-20%）</TM_Mastery_shadowcall_ward>
+  <TM_Mastery_shadowcall_void>虚空召喚（術者へ虚空噴出）</TM_Mastery_shadowcall_void>
+  <TM_Mastery_shadowstep_swift>迅速影歩（マナ-20%、CD-30%）</TM_Mastery_shadowstep_swift>
+  <TM_Mastery_shadowstep_ward>護りの影歩（短時間無敵、CD-20%）</TM_Mastery_shadowstep_ward>
+  <TM_Mastery_shadowstep_void>虚空影歩（術者へ虚空噴出）</TM_Mastery_shadowstep_void>
+  <TM_Mastery_dominate_crush>圧殺の意志（汎用ランク+1）</TM_Mastery_dominate_crush>
+  <TM_Mastery_dominate_swift>迅速支配（マナ-20%、CD-25%）</TM_Mastery_dominate_swift>
+  <TM_Mastery_dominate_void>虚空支配（対象へ虚空噴出）</TM_Mastery_dominate_void>
+  <TM_Mastery_repulsion_force>衝撃波（吹飛ばし+30%、ダメージ+25%）</TM_Mastery_repulsion_force>
+  <TM_Mastery_repulsion_swift>迅速反発（マナ-20%、CD-25%）</TM_Mastery_repulsion_swift>
+  <TM_Mastery_repulsion_void>虚空反発（対象へ虚空噴出）</TM_Mastery_repulsion_void>
+  <TM_Mastery_scorn_bulwark>戦慄の嘲笑（ダメージ+25%、盾強度+30）</TM_Mastery_scorn_bulwark>
+  <TM_Mastery_scorn_wide>広域爆発（半径+1.5、CD-20%）</TM_Mastery_scorn_wide>
+  <TM_Mastery_scorn_void>虚空嘲笑（着地地点に虚空噴出）</TM_Mastery_scorn_void>
+  <TM_Mastery_psyshock_surge>精神過負荷（気絶・衝撃ダメージ+30%）</TM_Mastery_psyshock_surge>
+  <TM_Mastery_psyshock_wide>連鎖反響（最大半径+2、CD-20%）</TM_Mastery_psyshock_wide>
+  <TM_Mastery_psyshock_void>虚空衝撃（対象へ虚空噴出）</TM_Mastery_psyshock_void>
+  <TM_Mastery_summondemon_frugal>軽妙な供物（マナ-25%）</TM_Mastery_summondemon_frugal>
+  <TM_Mastery_summondemon_swift>迅速儀式（CD-25%）</TM_Mastery_summondemon_swift>
+  <TM_Mastery_summondemon_void>虚空の門（対象へ虚空噴出）</TM_Mastery_summondemon_void>
+  <TM_Mastery_spposs_deep>深い憑依（マナ-20%）</TM_Mastery_spposs_deep>
+  <TM_Mastery_spposs_swift>迅速憑依（CD-30%）</TM_Mastery_spposs_swift>
+  <TM_Mastery_spposs_void>虚空憑依（対象へ虚空噴出）</TM_Mastery_spposs_void>
+  <TM_Mastery_spdrain_frugal>軽妙な吸収（マナ-25%）</TM_Mastery_spdrain_frugal>
+  <TM_Mastery_spdrain_swift>迅速吸収（CD-30%）</TM_Mastery_spdrain_swift>
+  <TM_Mastery_spdrain_miasma>死霊吸収（対象へ死霊噴出）</TM_Mastery_spdrain_miasma>
+  <TM_Mastery_distort_potency>激しい歪曲（歪曲強度+35%）</TM_Mastery_distort_potency>
+  <TM_Mastery_distort_wide>広域脈動（半径+25%、CD-20%）</TM_Mastery_distort_wide>
+  <TM_Mastery_distort_void>虚空歪曲（対象へ虚空噴出）</TM_Mastery_distort_void>
+  <TM_Mastery_spanimal_endure>持続する霊獣（召喚時間+40%）</TM_Mastery_spanimal_endure>
+  <TM_Mastery_spanimal_swift>迅速群れ（マナ-20%、CD-25%）</TM_Mastery_spanimal_swift>
+  <TM_Mastery_spanimal_anima>アニマ霊獣（対象へアニマ噴出）</TM_Mastery_spanimal_anima>
+  <TM_Mastery_sprally_pack>大狼群（最大精霊狼+3）</TM_Mastery_sprally_pack>
+  <TM_Mastery_sprally_wide>広域召集（半径+3、CD-20%）</TM_Mastery_sprally_wide>
+  <TM_Mastery_sprally_miasma>死霊集結（術者へ死霊噴出）</TM_Mastery_sprally_miasma>
+  <TM_Mastery_spstorm_fury>荒れ狂う嵐（嵐ダメージ+30%）</TM_Mastery_spstorm_fury>
+  <TM_Mastery_spstorm_endure>長期の嵐（持続+35%、CD-20%）</TM_Mastery_spstorm_endure>
+  <TM_Mastery_spstorm_void>虚空の嵐（対象へ虚空噴出）</TM_Mastery_spstorm_void>
+  <TM_Mastery_ctrlstorm_swift>即時命令（CD-50%）</TM_Mastery_ctrlstorm_swift>
+  <TM_Mastery_ctrlstorm_frugal>軽妙な命令（マナ-30%）</TM_Mastery_ctrlstorm_frugal>
+  <TM_Mastery_ctrlstorm_void>虚空命令（対象へ虚空噴出）</TM_Mastery_ctrlstorm_void>
+  <TM_Mastery_golemancy_frugal>節約傀儡術（マナ-25%）</TM_Mastery_golemancy_frugal>
+  <TM_Mastery_golemancy_swift>迅速傀儡術（CD-30%）</TM_Mastery_golemancy_swift>
+  <TM_Mastery_golemancy_ley>アニマ傀儡術（術者へアニマ噴出）</TM_Mastery_golemancy_ley>
+  <TM_Mastery_runecarve_frugal>軽妙な彫符（マナ-25%）</TM_Mastery_runecarve_frugal>
+  <TM_Mastery_runecarve_swift>迅速彫符（CD-30%）</TM_Mastery_runecarve_swift>
+  <TM_Mastery_runecarve_ley>アニマ彫符（術者へアニマ噴出）</TM_Mastery_runecarve_ley>
+  <TM_Mastery_branding_frugal>軽妙な烙印（マナ-25%）</TM_Mastery_branding_frugal>
+  <TM_Mastery_branding_swift>迅速烙印（CD-30%）</TM_Mastery_branding_swift>
+  <TM_Mastery_branding_ley>アニマ烙印（術者へアニマ噴出）</TM_Mastery_branding_ley>
+  <TM_Mastery_bsiphon_potency>強化吸収印（強度+0.5）</TM_Mastery_bsiphon_potency>
+  <TM_Mastery_bsiphon_frugal>迅速吸収（マナ-25%、CD-25%）</TM_Mastery_bsiphon_frugal>
+  <TM_Mastery_bsiphon_ley>アニマ吸収印（対象へアニマ噴出）</TM_Mastery_bsiphon_ley>
+  <TM_Mastery_bfitness_potency>強化体力印（強度+0.5）</TM_Mastery_bfitness_potency>
+  <TM_Mastery_bfitness_frugal>迅速体力（マナ-25%、CD-25%）</TM_Mastery_bfitness_frugal>
+  <TM_Mastery_bfitness_ley>アニマ体力印（対象へアニマ噴出）</TM_Mastery_bfitness_ley>
+  <TM_Mastery_bemotion_potency>強化感情印（強度+0.5）</TM_Mastery_bemotion_potency>
+  <TM_Mastery_bemotion_frugal>迅速感情（マナ-25%、CD-25%）</TM_Mastery_bemotion_frugal>
+  <TM_Mastery_bemotion_ley>アニマ感情印（対象へアニマ噴出）</TM_Mastery_bemotion_ley>
+  <TM_Mastery_bvital_potency>強化生命印（強度+0.5）</TM_Mastery_bvital_potency>
+  <TM_Mastery_bvital_frugal>迅速生命（マナ-25%、CD-25%）</TM_Mastery_bvital_frugal>
+  <TM_Mastery_bvital_ley>アニマ生命印（対象へアニマ噴出）</TM_Mastery_bvital_ley>
+  <TM_Mastery_bprot_potency>強化守護印（強度+0.5）</TM_Mastery_bprot_potency>
+  <TM_Mastery_bprot_frugal>迅速守護（マナ-25%、CD-25%）</TM_Mastery_bprot_frugal>
+  <TM_Mastery_bprot_ley>アニマ守護印（対象へアニマ噴出）</TM_Mastery_bprot_ley>
+  <TM_Mastery_baware_potency>強化知覚印（強度+0.5）</TM_Mastery_baware_potency>
+  <TM_Mastery_baware_frugal>迅速知覚（マナ-25%、CD-25%）</TM_Mastery_baware_frugal>
+  <TM_Mastery_baware_ley>アニマ知覚印（対象へアニマ噴出）</TM_Mastery_baware_ley>
+  <TM_Mastery_disbrand_refund>烙印回収（解除でマナ+15%）</TM_Mastery_disbrand_refund>
+  <TM_Mastery_disbrand_swift>迅速解除（CD-50%）</TM_Mastery_disbrand_swift>
+  <TM_Mastery_disbrand_ley>アニマ解除（術者へアニマ噴出）</TM_Mastery_disbrand_ley>
+  <TM_Mastery_sigsurge_frugal>軽妙な脈動（マナ-25%）</TM_Mastery_sigsurge_frugal>
+  <TM_Mastery_sigsurge_swift>迅速脈動（CD-35%）</TM_Mastery_sigsurge_swift>
+  <TM_Mastery_sigsurge_ley>アニマ脈動（術者へアニマ噴出）</TM_Mastery_sigsurge_ley>
+  <TM_Mastery_sigdrain_frugal>軽妙な枯渇（マナ-25%）</TM_Mastery_sigdrain_frugal>
+  <TM_Mastery_sigdrain_swift>迅速枯渇（CD-35%）</TM_Mastery_sigdrain_swift>
+  <TM_Mastery_sigdrain_ley>虚空枯渇（術者へ虚空噴出）</TM_Mastery_sigdrain_ley>
+  <TM_Mastery_diswall_refund>活壁回収（解除でマナ+15%）</TM_Mastery_diswall_refund>
+  <TM_Mastery_diswall_swift>迅速撤収（CD-50%）</TM_Mastery_diswall_swift>
+  <TM_Mastery_diswall_ley>アニマ撤収（術者へアニマ噴出）</TM_Mastery_diswall_ley>
+  <TM_Mastery_empathy_calm>穏やかな心（マナ-20%）</TM_Mastery_empathy_calm>
+  <TM_Mastery_empathy_swift>迅速共感（CD-30%）</TM_Mastery_empathy_swift>
+  <TM_Mastery_empathy_anima>アニマ共感（術者へアニマ噴出）</TM_Mastery_empathy_anima>
+  <TM_Mastery_mindkill_dread>恐怖の波（気分減少+35%）</TM_Mastery_mindkill_dread>
+  <TM_Mastery_mindkill_wide>広域の波（半径+25%、CD-20%）</TM_Mastery_mindkill_wide>
+  <TM_Mastery_mindkill_void>虚空の波（術者へ虚空噴出）</TM_Mastery_mindkill_void>
+  <TM_Mastery_suppaura_calm>軽妙な抑圧（マナ-20%）</TM_Mastery_suppaura_calm>
+  <TM_Mastery_suppaura_swift>迅速切替（CD-30%）</TM_Mastery_suppaura_swift>
+  <TM_Mastery_suppaura_void>虚空オーラ（術者へ虚空噴出）</TM_Mastery_suppaura_void>
+  <TM_Mastery_harvestp_frugal>軽妙な収穫（マナ-25%）</TM_Mastery_harvestp_frugal>
+  <TM_Mastery_harvestp_swift>迅速収穫（CD-30%）</TM_Mastery_harvestp_swift>
+  <TM_Mastery_harvestp_anima>アニマ収穫（対象へアニマ噴出）</TM_Mastery_harvestp_anima>
+  <TM_Mastery_incitep_frugal>軽妙な扇動（マナ-25%）</TM_Mastery_incitep_frugal>
+  <TM_Mastery_incitep_swift>迅速扇動（CD-30%）</TM_Mastery_incitep_swift>
+  <TM_Mastery_incitep_anima>アニマ扇動（対象へアニマ噴出）</TM_Mastery_incitep_anima>
+  <TM_Mastery_symbiosis_bond>深い共生（強度+0.75）</TM_Mastery_symbiosis_bond>
+  <TM_Mastery_symbiosis_swift>迅速連結（マナ-20%、CD-25%）</TM_Mastery_symbiosis_swift>
+  <TM_Mastery_symbiosis_anima>アニマ連結（対象へアニマ噴出）</TM_Mastery_symbiosis_anima>
+  <TM_Mastery_fadeemo_gentle>穏やかな消去（気分消費-35%）</TM_Mastery_fadeemo_gentle>
+  <TM_Mastery_fadeemo_swift>迅速消去（マナ-25%、CD-25%）</TM_Mastery_fadeemo_swift>
+  <TM_Mastery_fadeemo_void>虚空消去（対象へ虚空噴出）</TM_Mastery_fadeemo_void>
+  <TM_Mastery_elemice_razor>鋭利な氷（ダメージ+25%）</TM_Mastery_elemice_razor>
+  <TM_Mastery_elemice_rapid>迅速氷弾（CD-25%）</TM_Mastery_elemice_rapid>
+  <TM_Mastery_elemice_void>虚空氷弾（対象へ虚空噴出）</TM_Mastery_elemice_void>
+  <TM_Mastery_elemfire_searing>灼熱の火（ダメージ+25%）</TM_Mastery_elemfire_searing>
+  <TM_Mastery_elemfire_rapid>迅速火弾（CD-25%）</TM_Mastery_elemfire_rapid>
+  <TM_Mastery_elemfire_wild>野生火弾（対象へ野生噴出）</TM_Mastery_elemfire_wild>
+  <TM_Mastery_chaos_surge>混沌還流（切替でマナ+15%）</TM_Mastery_chaos_surge>
+  <TM_Mastery_chaos_swift>迅速切替（マナ-25%、CD-25%）</TM_Mastery_chaos_swift>
+  <TM_Mastery_chaos_wild>野生混沌（術者へ野生噴出）</TM_Mastery_chaos_wild>
+  <TM_Mastery_wclear_tailwind>強き追い風（追い風ランク+1）</TM_Mastery_wclear_tailwind>
+  <TM_Mastery_wclear_swift>迅速晴天（マナ-25%、CD-30%）</TM_Mastery_wclear_swift>
+  <TM_Mastery_wclear_anima>アニマ晴天（術者へアニマ噴出）</TM_Mastery_wclear_anima>
+  <TM_Mastery_wwarm_endure>長期暖気（持続+35%）</TM_Mastery_wwarm_endure>
+  <TM_Mastery_wwarm_swift>迅速暖気（マナ-20%、CD-25%）</TM_Mastery_wwarm_swift>
+  <TM_Mastery_wwarm_wild>野生暖気（術者へ野生噴出）</TM_Mastery_wwarm_wild>
+  <TM_Mastery_wcool_endure>長期寒気（持続+35%）</TM_Mastery_wcool_endure>
+  <TM_Mastery_wcool_swift>迅速寒気（マナ-20%、CD-25%）</TM_Mastery_wcool_swift>
+  <TM_Mastery_wcool_void>虚空寒気（術者へ虚空噴出）</TM_Mastery_wcool_void>
+  <TM_Mastery_wfallout_purge>深層浄化（拡散ランク+1）</TM_Mastery_wfallout_purge>
+  <TM_Mastery_wfallout_swift>迅速浄化（マナ-25%、CD-25%）</TM_Mastery_wfallout_swift>
+  <TM_Mastery_wfallout_anima>アニマ浄化（術者へアニマ噴出）</TM_Mastery_wfallout_anima>
+  <TM_Mastery_waurora_endure>長期オーロラ（持続+35%）</TM_Mastery_waurora_endure>
+  <TM_Mastery_waurora_swift>迅速オーロラ（マナ-20%、CD-25%）</TM_Mastery_waurora_swift>
+  <TM_Mastery_waurora_anima>アニマオーロラ（術者へアニマ噴出）</TM_Mastery_waurora_anima>
+  <TM_Mastery_wsovereign_endure>長期聖空（持続+35%）</TM_Mastery_wsovereign_endure>
+  <TM_Mastery_wsovereign_swift>迅速聖空（マナ-20%、CD-25%）</TM_Mastery_wsovereign_swift>
+  <TM_Mastery_wsovereign_anima>アニマ聖空（術者へアニマ噴出）</TM_Mastery_wsovereign_anima>
+  <TM_Mastery_herbalist_yield>豊作採集（発動時薬草+5）</TM_Mastery_herbalist_yield>
+  <TM_Mastery_herbalist_brisk>迅速採集（CD-25%）</TM_Mastery_herbalist_brisk>
+  <TM_Mastery_herbalist_anima>アニマの根（術者にアニマ噴出）</TM_Mastery_herbalist_anima>
+  <TM_Mastery_poisonflask_linger>残留毒霧（持続時間+35%）</TM_Mastery_poisonflask_linger>
+  <TM_Mastery_poisonflask_wide>広域拡散（範囲+25%、CD-25%）</TM_Mastery_poisonflask_wide>
+  <TM_Mastery_poisonflask_miasma>瘴気フラスコ（着弾で死霊噴出）</TM_Mastery_poisonflask_miasma>
+  <TM_Mastery_elixir_potent>濃縮霊薬（効力+30%）</TM_Mastery_elixir_potent>
+  <TM_Mastery_elixir_brisk>早飲み（CD-30%）</TM_Mastery_elixir_brisk>
+  <TM_Mastery_elixir_anima>アニマ霊薬（対象にアニマ噴出）</TM_Mastery_elixir_anima>
+  <TM_Mastery_fireflask_wide>広域消火（範囲+25%）</TM_Mastery_fireflask_wide>
+  <TM_Mastery_fireflask_quick>迅速消火（CD-30%）</TM_Mastery_fireflask_quick>
+  <TM_Mastery_fireflask_anima>冷却霧（着弾でアニマ噴出）</TM_Mastery_fireflask_anima>
+  <TM_Mastery_clarity_lucid>明晰投与（術者マナ+10%）</TM_Mastery_clarity_lucid>
+  <TM_Mastery_clarity_brisk>迅速明晰（CD-30%）</TM_Mastery_clarity_brisk>
+  <TM_Mastery_clarity_ley>地脈明晰（対象にアニマ噴出）</TM_Mastery_clarity_ley>
+  <TM_Mastery_bliss_serene>平穏投与（スタミナ+8%）</TM_Mastery_bliss_serene>
+  <TM_Mastery_bliss_brisk>迅速至福（CD-30%）</TM_Mastery_bliss_brisk>
+  <TM_Mastery_bliss_anima>アニマ至福（対象にアニマ噴出）</TM_Mastery_bliss_anima>
+  <TM_Mastery_antitoxin_pure>純粋解毒（解毒効果+40%）</TM_Mastery_antitoxin_pure>
+  <TM_Mastery_antitoxin_swift>迅速解毒（CD-30%）</TM_Mastery_antitoxin_swift>
+  <TM_Mastery_antitoxin_anima>アニマ解毒（対象にアニマ噴出）</TM_Mastery_antitoxin_anima>
+  <TM_Mastery_goldenhr_triage>深層治療（各パルス7回復）</TM_Mastery_goldenhr_triage>
+  <TM_Mastery_goldenhr_swift>迅速キット（CD-20%）</TM_Mastery_goldenhr_swift>
+  <TM_Mastery_goldenhr_anima>アニマ救護（術者にアニマ噴出）</TM_Mastery_goldenhr_anima>
+  <TM_Mastery_bladefocus_edge>鋭刃の型（スタミナ-20%）</TM_Mastery_bladefocus_edge>
+  <TM_Mastery_bladefocus_swift>迅速鍛錬（CD-30%）</TM_Mastery_bladefocus_swift>
+  <TM_Mastery_bladefocus_gale>疾風の型（術者に狂潮噴出）</TM_Mastery_bladefocus_gale>
+  <TM_Mastery_bladeart_vigor>活力の型（スタミナ-20%）</TM_Mastery_bladeart_vigor>
+  <TM_Mastery_bladeart_swift>迅速体術（CD-30%）</TM_Mastery_bladeart_swift>
+  <TM_Mastery_bladeart_gale>疾風の体（術者に狂潮噴出）</TM_Mastery_bladeart_gale>
+  <TM_Mastery_seismic_rend>裂空斬（ダメージ+30%）</TM_Mastery_seismic_rend>
+  <TM_Mastery_seismic_swift>迅速斬（スタミナ-20%、CD-25%）</TM_Mastery_seismic_swift>
+  <TM_Mastery_seismic_gale>疾風裂斬（ダメージ+15%、狂潮噴出）</TM_Mastery_seismic_gale>
+  <TM_Mastery_phasestk_crit>必殺位相斬（ダメージ+30%）</TM_Mastery_phasestk_crit>
+  <TM_Mastery_phasestk_swift>迅速位相斬（スタミナ-20%、CD-25%）</TM_Mastery_phasestk_swift>
+  <TM_Mastery_phasestk_void>虚空位相斬（ダメージ+12%、虚空噴出）</TM_Mastery_phasestk_void>
+  <TM_Mastery_prov_aura_firm>安定補給（スタミナ-15%）</TM_Mastery_prov_aura_firm>
+  <TM_Mastery_prov_aura_swift>迅速切替（CD-30%）</TM_Mastery_prov_aura_swift>
+  <TM_Mastery_prov_aura_anima>アニマ補給（術者にアニマ噴出）</TM_Mastery_prov_aura_anima>
+  <TM_Mastery_task_aura_drive>苛烈督戦（スタミナ-15%）</TM_Mastery_task_aura_drive>
+  <TM_Mastery_task_aura_swift>迅速切替（CD-30%）</TM_Mastery_task_aura_swift>
+  <TM_Mastery_task_aura_ley>地脈督戦（噴出、地脈スタミナ+5%）</TM_Mastery_task_aura_ley>
+  <TM_Mastery_cmd_aura_resolve>鉄の意志（スタミナ-15%）</TM_Mastery_cmd_aura_resolve>
+  <TM_Mastery_cmd_aura_swift>迅速切替（CD-30%）</TM_Mastery_cmd_aura_swift>
+  <TM_Mastery_cmd_aura_anima>アニマ旗（術者にアニマ噴出）</TM_Mastery_cmd_aura_anima>
+  <TM_Mastery_moveout_surge>強行軍（効果+25%）</TM_Mastery_moveout_surge>
+  <TM_Mastery_moveout_crisp>敏速前進（スタミナ-20%、CD-25%）</TM_Mastery_moveout_crisp>
+  <TM_Mastery_moveout_gale>疾風行軍（術者に狂潮噴出）</TM_Mastery_moveout_gale>
+  <TM_Mastery_htl_bulwark>鉄壁の陣（盾と強度+25%）</TM_Mastery_htl_bulwark>
+  <TM_Mastery_htl_crisp>敏速防衛（スタミナ-20%、CD-25%）</TM_Mastery_htl_crisp>
+  <TM_Mastery_htl_ley>地脈防壁（噴出、地脈スタミナ+6%）</TM_Mastery_htl_ley>
+  <TM_Mastery_workcrew_drive>長勤督励（持続+40%）</TM_Mastery_workcrew_drive>
+  <TM_Mastery_workcrew_crisp>敏速作業班（スタミナ-20%、CD-25%）</TM_Mastery_workcrew_crisp>
+  <TM_Mastery_workcrew_ley>地脈作業班（噴出、地脈スタミナ+5%）</TM_Mastery_workcrew_ley>
+  <TM_Mastery_rally_aegis>集結の盾（防御22）</TM_Mastery_rally_aegis>
+  <TM_Mastery_rally_crisp>敏速集結（スタミナ-20%、CD-25%）</TM_Mastery_rally_crisp>
+  <TM_Mastery_rally_ley>地脈集結（噴出、地脈スタミナ+6%）</TM_Mastery_rally_ley>
+  <TM_Mastery_opevac_shield>重装退避（防御35）</TM_Mastery_opevac_shield>
+  <TM_Mastery_opevac_swift>迅速退避（スタミナ-15%、CD-20%）</TM_Mastery_opevac_swift>
+  <TM_Mastery_opevac_ley>地脈退避（噴出、地脈スタミナ+8%）</TM_Mastery_opevac_ley>
+  <TM_Mastery_opaid_long>持続救援（持続+40%）</TM_Mastery_opaid_long>
+  <TM_Mastery_opaid_swift>迅速救援（スタミナ-15%、CD-20%）</TM_Mastery_opaid_swift>
+  <TM_Mastery_opaid_anima>アニマ救援（対象にアニマ噴出）</TM_Mastery_opaid_anima>
+  <TM_Mastery_shroud_malice>憎悪増長（発動時怒り+8）</TM_Mastery_shroud_malice>
+  <TM_Mastery_shroud_swift>迅速黒衣（CD-25%）</TM_Mastery_shroud_swift>
+  <TM_Mastery_shroud_miasma>瘴気黒衣（術者に死霊噴出）</TM_Mastery_shroud_miasma>
+  <TM_Mastery_spite_venom>苛烈なる怨念（ダメージ+30%）</TM_Mastery_spite_venom>
+  <TM_Mastery_spite_swift>迅速怨念（スタミナ-20%、CD-25%）</TM_Mastery_spite_swift>
+  <TM_Mastery_spite_miasma>瘴気怨念（ダメージ+15%、死霊噴出）</TM_Mastery_spite_miasma>
+  <TM_Mastery_lifesteal_siphon>深層吸収（発動時怒り+6）</TM_Mastery_lifesteal_siphon>
+  <TM_Mastery_lifesteal_swift>迅速切替（CD-25%）</TM_Mastery_lifesteal_swift>
+  <TM_Mastery_lifesteal_miasma>瘴気吸血（術者に死霊噴出）</TM_Mastery_lifesteal_miasma>
+  <TM_Mastery_graveblade_rend>墓刃乱舞（ダメージ+30%）</TM_Mastery_graveblade_rend>
+  <TM_Mastery_graveblade_endure>軽量墓刃（スタミナ-20%、CD-20%）</TM_Mastery_graveblade_endure>
+  <TM_Mastery_graveblade_miasma>瘴気墓刃（ダメージ+12%、死霊噴出）</TM_Mastery_graveblade_miasma>
+  <TM_Mastery_disguise_deep>深層擬態（持続+35%）</TM_Mastery_disguise_deep>
+  <TM_Mastery_disguise_swift>迅速擬態（スタミナ-25%、CD-25%）</TM_Mastery_disguise_swift>
+  <TM_Mastery_disguise_void>虚空擬態（術者に虚空噴出）</TM_Mastery_disguise_void>
+  <TM_Mastery_mimic_recall>節約模倣（スタミナ-20%）</TM_Mastery_mimic_recall>
+  <TM_Mastery_mimic_swift>迅速模倣（CD-30%）</TM_Mastery_mimic_swift>
+  <TM_Mastery_mimic_void>虚空模倣（対象に虚空噴出）</TM_Mastery_mimic_void>
+  <TM_Mastery_transpose_guard>鏡面転位（反転持続2倍）</TM_Mastery_transpose_guard>
+  <TM_Mastery_transpose_swift>迅速転位（スタミナ-25%、CD-30%）</TM_Mastery_transpose_swift>
+  <TM_Mastery_transpose_void>虚空転位（対象に虚空噴出）</TM_Mastery_transpose_void>
+  <TM_Mastery_possess_long>深層憑依（持続+35%）</TM_Mastery_possess_long>
+  <TM_Mastery_possess_swift>迅速憑依（スタミナ-20%、CD-20%）</TM_Mastery_possess_swift>
+  <TM_Mastery_possess_void>虚空憑依（対象に虚空噴出）</TM_Mastery_possess_void>
+  <TM_Mastery_faceecho_sharp>鋭利なる残響（威力+30%）</TM_Mastery_faceecho_sharp>
+  <TM_Mastery_faceecho_swift>迅速残響（スタミナ-25%、CD-25%）</TM_Mastery_faceecho_swift>
+  <TM_Mastery_faceecho_void>虚空残響（対象に虚空噴出）</TM_Mastery_faceecho_void>
+  <TM_Mastery_medsup_yield>補給増量（変換量+35%）</TM_Mastery_medsup_yield>
+  <TM_Mastery_medsup_swift>迅速梱包（CD-30%）</TM_Mastery_medsup_swift>
+  <TM_Mastery_medsup_anima>アニマ医療包（術者にアニマ噴出）</TM_Mastery_medsup_anima>
+  <TM_Mastery_emerg_surge>安定救急（スタミナ-20%）</TM_Mastery_emerg_surge>
+  <TM_Mastery_emerg_swift>迅速救急（CD-30%）</TM_Mastery_emerg_swift>
+  <TM_Mastery_emerg_anima>アニマ救急（術者にアニマ噴出）</TM_Mastery_emerg_anima>
+  <TM_Mastery_medigel_potent>節約ジェル（スタミナ-20%）</TM_Mastery_medigel_potent>
+  <TM_Mastery_medigel_swift>迅速ジェル（CD-30%）</TM_Mastery_medigel_swift>
+  <TM_Mastery_medigel_anima>アニマジェル（対象にアニマ噴出）</TM_Mastery_medigel_anima>
+  <TM_Mastery_combatdrug_dose>強化投与（効果+35%）</TM_Mastery_combatdrug_dose>
+  <TM_Mastery_combatdrug_extra>複合注射（追加効果+1）</TM_Mastery_combatdrug_extra>
+  <TM_Mastery_combatdrug_anima>アニマ刺激剤（対象にアニマ噴出）</TM_Mastery_combatdrug_anima>
+  <TM_Mastery_sprint_surge>爆発疾走（効果+30%）</TM_Mastery_sprint_surge>
+  <TM_Mastery_sprint_swift>迅速疾走（CD-30%）</TM_Mastery_sprint_swift>
+  <TM_Mastery_sprint_gale>疾風疾走（術者に狂潮噴出）</TM_Mastery_sprint_gale>
+  <TM_Mastery_fortitude_iron>鉄の呼吸（スタミナ+5%）</TM_Mastery_fortitude_iron>
+  <TM_Mastery_fortitude_swift>迅速堅忍（CD-25%）</TM_Mastery_fortitude_swift>
+  <TM_Mastery_fortitude_ley>地脈堅忍（噴出、地脈スタミナ+6%）</TM_Mastery_fortitude_ley>
+  <TM_Mastery_grapple_slam>強打フック（スタン+50%）</TM_Mastery_grapple_slam>
+  <TM_Mastery_grapple_swift>迅速フック（スタミナ-25%、CD-30%）</TM_Mastery_grapple_swift>
+  <TM_Mastery_grapple_void>虚空フック（対象に虚空噴出）</TM_Mastery_grapple_void>
+  <TM_Mastery_cleave_brutal>残虐なぎ払い（ダメージ+30%）</TM_Mastery_cleave_brutal>
+  <TM_Mastery_cleave_swift>迅速なぎ払い（スタミナ-25%、CD-25%）</TM_Mastery_cleave_swift>
+  <TM_Mastery_cleave_gale>疾風なぎ払い（ダメージ+12%、狂潮噴出）</TM_Mastery_cleave_gale>
+  <TM_Mastery_gladman_drive>大胆機動（効果+40%）</TM_Mastery_gladman_drive>
+  <TM_Mastery_gladman_swift>迅速機動（スタミナ-25%、CD-30%）</TM_Mastery_gladman_swift>
+  <TM_Mastery_gladman_gale>疾風機動（術者に狂潮噴出）</TM_Mastery_gladman_gale>
+  <TM_Mastery_gladsweep_heavy>重撃薙ぎ（ダメージ+30%）</TM_Mastery_gladsweep_heavy>
+  <TM_Mastery_gladsweep_swift>迅速薙ぎ（スタミナ-25%、CD-25%）</TM_Mastery_gladsweep_swift>
+  <TM_Mastery_gladsweep_gale>疾風薙ぎ（ダメージ+15%、狂潮噴出）</TM_Mastery_gladsweep_gale>
+  <TM_Mastery_chi_focus>内気集中（発動時気+8）</TM_Mastery_chi_focus>
+  <TM_Mastery_chi_swift>迅速調息（CD-25%）</TM_Mastery_chi_swift>
+  <TM_Mastery_chi_anima>アニマ気（術者にアニマ噴出）</TM_Mastery_chi_anima>
+  <TM_Mastery_chiburst_burn>過負荷気（消費量+30%）</TM_Mastery_chiburst_burn>
+  <TM_Mastery_chiburst_wide>広域気爆（範囲+25%、CD-20%）</TM_Mastery_chiburst_wide>
+  <TM_Mastery_chiburst_void>虚空気爆（対象に虚空噴出）</TM_Mastery_chiburst_void>
+  <TM_Mastery_mob_temper>練磨の体（発動時気+6）</TM_Mastery_mob_temper>
+  <TM_Mastery_mob_swift>迅速練磨（CD-30%）</TM_Mastery_mob_swift>
+  <TM_Mastery_mob_anima>アニマの器（術者にアニマ噴出）</TM_Mastery_mob_anima>
+  <TM_Mastery_tiger_feral>猛虎撃（ダメージ+30%）</TM_Mastery_tiger_feral>
+  <TM_Mastery_tiger_flurry>迅速虎撃（CD-25%）</TM_Mastery_tiger_flurry>
+  <TM_Mastery_tiger_gale>疾風虎撃（ダメージ+12%、狂潮噴出）</TM_Mastery_tiger_gale>
+  <TM_Mastery_thunderstk_arc>高圧雷撃（ダメージ+30%）</TM_Mastery_thunderstk_arc>
+  <TM_Mastery_thunderstk_swift>迅速雷撃（CD-25%）</TM_Mastery_thunderstk_swift>
+  <TM_Mastery_thunderstk_wild>狂嵐雷撃（ダメージ+15%、狂潮噴出）</TM_Mastery_thunderstk_wild>
+  <TM_Mastery_palmseal_strike>鉄掌封印（ダメージ+30%）</TM_Mastery_palmseal_strike>
+  <TM_Mastery_palmseal_swift>迅速封印（CD-25%）</TM_Mastery_palmseal_swift>
+  <TM_Mastery_palmseal_void>虚空封印（対象に虚空噴出）</TM_Mastery_palmseal_void>
+  <TM_Mastery_meridian_surge>無音衝撃（パルス+35%）</TM_Mastery_meridian_surge>
+  <TM_Mastery_meridian_swift>迅速経絡（CD-20%）</TM_Mastery_meridian_swift>
+  <TM_Mastery_meridian_void>虚空経絡（術者に虚空噴出）</TM_Mastery_meridian_void>
+  <TM_Mastery_psiaug_focus>超能集中（発動時超能+8）</TM_Mastery_psiaug_focus>
+  <TM_Mastery_psiaug_swift>迅速集中（CD-25%）</TM_Mastery_psiaug_swift>
+  <TM_Mastery_psiaug_void>虚空精神（術者に虚空噴出）</TM_Mastery_psiaug_void>
+  <TM_Mastery_psibar_solid>堅牢障壁（スタミナ-20%）</TM_Mastery_psibar_solid>
+  <TM_Mastery_psibar_swift>迅速障壁（CD-30%）</TM_Mastery_psibar_swift>
+  <TM_Mastery_psibar_void>虚空障壁（術者に虚空噴出）</TM_Mastery_psibar_void>
+  <TM_Mastery_psibarp_solid>堅牢穹窿（スタミナ-20%）</TM_Mastery_psibarp_solid>
+  <TM_Mastery_psibarp_swift>迅速穹窿（CD-30%）</TM_Mastery_psibarp_swift>
+  <TM_Mastery_psibarp_void>虚空穹窿（対象に虚空噴出）</TM_Mastery_psibarp_void>
+  <TM_Mastery_psidash_impact>衝撃突進（ダメージ+30%）</TM_Mastery_psidash_impact>
+  <TM_Mastery_psidash_swift>迅速突進（スタミナ-25%、CD-30%）</TM_Mastery_psidash_swift>
+  <TM_Mastery_psidash_void>虚空突進（ダメージ+12%、虚空噴出）</TM_Mastery_psidash_void>
+  <TM_Mastery_psistorm_surge>激嵐（ダメージ+30%）</TM_Mastery_psistorm_surge>
+  <TM_Mastery_psistorm_swift>迅速嵐（スタミナ-20%、CD-20%）</TM_Mastery_psistorm_swift>
+  <TM_Mastery_psistorm_void>虚空嵐（ダメージ+15%、虚空噴出）</TM_Mastery_psistorm_void>
+  <TM_Mastery_crucible_crush>粉砕るつぼ（パルス+30%）</TM_Mastery_crucible_crush>
+  <TM_Mastery_crucible_ward>防壁るつぼ（障壁80、CD-20%）</TM_Mastery_crucible_ward>
+  <TM_Mastery_crucible_void>虚空るつぼ（対象に虚空噴出）</TM_Mastery_crucible_void>
+  <TM_Mastery_rangertr_keen>鋭敏な勘（スタミナ+4%）</TM_Mastery_rangertr_keen>
+  <TM_Mastery_rangertr_swift>迅速訓練（CD-30%）</TM_Mastery_rangertr_swift>
+  <TM_Mastery_rangertr_gale>疾風追跡（術者に狂潮噴出）</TM_Mastery_rangertr_gale>
+  <TM_Mastery_bowtr_draw>安定引き絞り（スタミナ+4%）</TM_Mastery_bowtr_draw>
+  <TM_Mastery_bowtr_swift>迅速練習（CD-30%）</TM_Mastery_bowtr_swift>
+  <TM_Mastery_bowtr_gale>疾風の弦（術者に狂潮噴出）</TM_Mastery_bowtr_gale>
+  <TM_Mastery_ptrap_potent>節約罠（スタミナ-20%）</TM_Mastery_ptrap_potent>
+  <TM_Mastery_ptrap_swift>迅速罠（CD-40%）</TM_Mastery_ptrap_swift>
+  <TM_Mastery_ptrap_miasma>瘴気罠（対象に死霊噴出）</TM_Mastery_ptrap_miasma>
+  <TM_Mastery_afriend_bond>容易な絆（スタミナ-20%）</TM_Mastery_afriend_bond>
+  <TM_Mastery_afriend_swift>迅速な絆（CD-30%）</TM_Mastery_afriend_swift>
+  <TM_Mastery_afriend_anima>アニマの絆（対象にアニマ噴出）</TM_Mastery_afriend_anima>
+  <TM_Mastery_rbreak_heavy>重矢狩猟（矢威力+25%）</TM_Mastery_rbreak_heavy>
+  <TM_Mastery_rbreak_swift>迅速狩猟（CD-20%）</TM_Mastery_rbreak_swift>
+  <TM_Mastery_rbreak_gale>疾風狩猟（対象に狂潮噴出）</TM_Mastery_rbreak_gale>
+  <TM_Mastery_safetrail_long>持続小道（持続+35%）</TM_Mastery_safetrail_long>
+  <TM_Mastery_safetrail_swift>迅速小道（スタミナ-25%、CD-30%）</TM_Mastery_safetrail_swift>
+  <TM_Mastery_safetrail_gale>疾風小道（対象に狂潮噴出）</TM_Mastery_safetrail_gale>
+  <TM_Mastery_sniperfocus_aim>静かな呼吸（スタミナ+4%）</TM_Mastery_sniperfocus_aim>
+  <TM_Mastery_sniperfocus_swift>迅速狙練（CD-30%）</TM_Mastery_sniperfocus_swift>
+  <TM_Mastery_sniperfocus_ley>地脈照準（噴出、地脈スタミナ+5%）</TM_Mastery_sniperfocus_ley>
+  <TM_Mastery_disshot_shock>高圧麻痺（威力+40%）</TM_Mastery_disshot_shock>
+  <TM_Mastery_disshot_swift>迅速麻痺弾（スタミナ-25%、CD-25%）</TM_Mastery_disshot_swift>
+  <TM_Mastery_disshot_void>虚空麻痺弾（対象に虚空噴出）</TM_Mastery_disshot_void>
+  <TM_Mastery_antiarmor_pierce>徹甲ナノ（ダメージ+30%）</TM_Mastery_antiarmor_pierce>
+  <TM_Mastery_antiarmor_swift>迅速徹甲（スタミナ-20%、CD-25%）</TM_Mastery_antiarmor_swift>
+  <TM_Mastery_antiarmor_ley>地脈徹甲（ダメージ+15%、噴出）</TM_Mastery_antiarmor_ley>
+  <TM_Mastery_sslc_endure>持続隠蔽（持続+35%）</TM_Mastery_sslc_endure>
+  <TM_Mastery_sslc_swift>迅速隠蔽（スタミナ-25%、CD-25%）</TM_Mastery_sslc_swift>
+  <TM_Mastery_sslc_void>虚空隠蔽（術者に虚空噴出）</TM_Mastery_sslc_void>
+  <TM_Mastery_frac_deep>深層破砕（破砕ランク+1）</TM_Mastery_frac_deep>
+  <TM_Mastery_frac_swift>迅速破砕（スタミナ-25%、CD-25%）</TM_Mastery_frac_swift>
+  <TM_Mastery_frac_ley>地脈破砕（対象にアニマ噴出）</TM_Mastery_frac_ley>
+  <TM_Mastery_aimed_heavy>重撃照準（ダメージ+25%）</TM_Mastery_aimed_heavy>
+  <TM_Mastery_aimed_swift>迅速照準（スタミナ-25%、CD-25%）</TM_Mastery_aimed_swift>
+  <TM_Mastery_aimed_ley>地脈照準（ダメージ+12%、噴出）</TM_Mastery_aimed_ley>
+  <TM_Mastery_open_lethal>必殺好機（ダメージ+25%）</TM_Mastery_open_lethal>
+  <TM_Mastery_open_swift>迅速好機（CD-20%）</TM_Mastery_open_swift>
+  <TM_Mastery_open_ley>地脈好機（対象にアニマ噴出）</TM_Mastery_open_ley>
+  <TM_Mastery_pistolsp_snap>早撃ち反射（スタミナ+4%）</TM_Mastery_pistolsp_snap>
+  <TM_Mastery_pistolsp_swift>迅速拳銃（CD-30%）</TM_Mastery_pistolsp_swift>
+  <TM_Mastery_pistolsp_ley>地脈拳銃（噴出、地脈スタミナ+5%）</TM_Mastery_pistolsp_ley>
+  <TM_Mastery_pwhip_bruise>重撃銃床（ダメージ+35%）</TM_Mastery_pwhip_bruise>
+  <TM_Mastery_pwhip_swift>迅速銃床（スタミナ-25%、CD-25%）</TM_Mastery_pwhip_swift>
+  <TM_Mastery_pwhip_void>虚空銃床（対象に虚空噴出）</TM_Mastery_pwhip_void>
+  <TM_Mastery_riflesp_steady>安定保持（スタミナ+4%）</TM_Mastery_riflesp_steady>
+  <TM_Mastery_riflesp_swift>迅速小銃（CD-30%）</TM_Mastery_riflesp_swift>
+  <TM_Mastery_riflesp_ley>地脈小銃（噴出、地脈スタミナ+5%）</TM_Mastery_riflesp_ley>
+  <TM_Mastery_mk203_blast>重榴弾（ダメージ+30%）</TM_Mastery_mk203_blast>
+  <TM_Mastery_mk203_swift>迅速榴弾（スタミナ-20%、CD-25%）</TM_Mastery_mk203_swift>
+  <TM_Mastery_mk203_wild>狂潮榴弾（ダメージ+12%、狂潮噴出）</TM_Mastery_mk203_wild>
+  <TM_Mastery_shotgunsp_choke>絞り照準（スタミナ+4%）</TM_Mastery_shotgunsp_choke>
+  <TM_Mastery_shotgunsp_swift>迅速散弾（CD-30%）</TM_Mastery_shotgunsp_swift>
+  <TM_Mastery_shotgunsp_ley>地脈散弾（噴出、地脈スタミナ+5%）</TM_Mastery_shotgunsp_ley>
+  <TM_Mastery_buckshot_dense>高密散弾（弾丸+2）</TM_Mastery_buckshot_dense>
+  <TM_Mastery_buckshot_swift>迅速散弾（スタミナ-25%、CD-25%）</TM_Mastery_buckshot_swift>
+  <TM_Mastery_buckshot_wild>狂潮散弾（対象に狂潮噴出）</TM_Mastery_buckshot_wild>
+  <TM_Mastery_breach_heavy>成形爆薬（ダメージ+35%）</TM_Mastery_breach_heavy>
+  <TM_Mastery_breach_swift>迅速爆破（スタミナ-20%、CD-25%）</TM_Mastery_breach_swift>
+  <TM_Mastery_breach_wild>狂潮爆破（対象に狂潮噴出）</TM_Mastery_breach_wild>
+  <TM_Mastery_cqc_brutal>苛烈格闘（スタミナ+5%）</TM_Mastery_cqc_brutal>
+  <TM_Mastery_cqc_swift>迅速格闘（CD-30%）</TM_Mastery_cqc_swift>
+  <TM_Mastery_cqc_void>虚空格闘（対象に虚空噴出）</TM_Mastery_cqc_void>
+  <TM_Mastery_firstaid_deep>深層救急（処置箇所+2）</TM_Mastery_firstaid_deep>
+  <TM_Mastery_firstaid_swift>迅速救急（スタミナ-25%、CD-30%）</TM_Mastery_firstaid_swift>
+  <TM_Mastery_firstaid_anima>アニマ救急（術者にアニマ噴出）</TM_Mastery_firstaid_anima>
+  <TM_Mastery_mortar_salvo>斉射訓練（スタミナ+8%）</TM_Mastery_mortar_salvo>
+  <TM_Mastery_mortar_swift>迅速迫撃（CD-20%）</TM_Mastery_mortar_swift>
+  <TM_Mastery_mortar_wild>狂潮迫撃（術者に狂潮噴出）</TM_Mastery_mortar_wild>
+  <TM_Mastery_fdress_sterile>無菌包帯（品質+35%、上限70%）</TM_Mastery_fdress_sterile>
+  <TM_Mastery_fdress_swift>迅速包帯（スタミナ-25%、CD-30%）</TM_Mastery_fdress_swift>
+  <TM_Mastery_fdress_anima>アニマ包帯（術者にアニマ噴出）</TM_Mastery_fdress_anima>
+  <TM_Mastery_wcraft_savvy>機知の旅（マナ-20%）</TM_Mastery_wcraft_savvy>
+  <TM_Mastery_wcraft_swift>迅速旅技（CD-30%）</TM_Mastery_wcraft_swift>
+  <TM_Mastery_wcraft_ley>地脈旅人（噴出、地脈マナ25%）</TM_Mastery_wcraft_ley>
+  <TM_Mastery_cantrip_potent>節約手品（マナ-20%）</TM_Mastery_cantrip_potent>
+  <TM_Mastery_cantrip_swift>迅速手品（CD-30%）</TM_Mastery_cantrip_swift>
+  <TM_Mastery_cantrip_ley>地脈手品（噴出、地脈マナ25%）</TM_Mastery_cantrip_ley>
+  <TM_Mastery_wfcraft_grit>旅路の根性（スタミナ-20%）</TM_Mastery_wfcraft_grit>
+  <TM_Mastery_wfcraft_swift>迅速旅路（CD-30%）</TM_Mastery_wfcraft_swift>
+  <TM_Mastery_wfcraft_gale>疾風旅人（術者に狂潮噴出）</TM_Mastery_wfcraft_gale>
+  <TM_Mastery_ftrain_drill>節減教練（スタミナ-20%）</TM_Mastery_ftrain_drill>
+  <TM_Mastery_ftrain_swift>迅速教練（CD-30%）</TM_Mastery_ftrain_swift>
+  <TM_Mastery_ftrain_gale>疾風教練（術者に狂潮噴出）</TM_Mastery_ftrain_gale>
+  <TM_Mastery_convict_surge>絶対的確信（成功率+25%）</TM_Mastery_convict_surge>
+  <TM_Mastery_convict_swift>迅速確信（マナ-20%、CD-30%）</TM_Mastery_convict_swift>
+  <TM_Mastery_convict_anima>アニマの確信（対象にアニマ噴出）</TM_Mastery_convict_anima>
+  <TM_Mastery_wfury_deep>長期の冬（持続時間+35%）</TM_Mastery_wfury_deep>
+  <TM_Mastery_wfury_swift>迅速なる怒り（CD-25%）</TM_Mastery_wfury_swift>
+  <TM_Mastery_wfury_ley>地脈の冬（術者に狂潮噴出）</TM_Mastery_wfury_ley>
+  <TM_Mastery_bpass_keen>鋭刃突破（武器ダメージ115%）</TM_Mastery_bpass_keen>
+  <TM_Mastery_bpass_swift>迅速突破（スタミナ-20%、CD-25%）</TM_Mastery_bpass_swift>
+  <TM_Mastery_bpass_gale>疾風突破（術者に狂潮噴出）</TM_Mastery_bpass_gale>
+  <TM_Mastery_b7s_keen>鋭刃七歩（各撃70%）</TM_Mastery_b7s_keen>
+  <TM_Mastery_b7s_swift>迅速七歩（スタミナ-15%、CD-20%）</TM_Mastery_b7s_swift>
+  <TM_Mastery_b7s_gale>疾風七歩（術者に狂潮噴出）</TM_Mastery_b7s_gale>
+  <TM_Mastery_expl_nova>深紅超新星（ダメージ+25%、範囲+2）</TM_Mastery_expl_nova>
+  <TM_Mastery_expl_swift>高速詠唱（発動-25%、CD-20%）</TM_Mastery_expl_swift>
+  <TM_Mastery_expl_wild>暴走爆裂（着弾に狂潮噴出）</TM_Mastery_expl_wild>
+  <TM_Mastery_taunt_loud>雷鳴咆哮（範囲+5、対象+3、+15%）</TM_Mastery_taunt_loud>
+  <TM_Mastery_taunt_swift>迅速挑発（スタミナ-25%、CD-30%）</TM_Mastery_taunt_swift>
+  <TM_Mastery_taunt_void>虚空挑発（術者に虚空噴出）</TM_Mastery_taunt_void>
+  <TM_Mastery_shieldo_bastion>城塞の護り（シールド+30%）</TM_Mastery_shieldo_bastion>
+  <TM_Mastery_shieldo_swift>迅速護盾（マナ-25%、CD-25%）</TM_Mastery_shieldo_swift>
+  <TM_Mastery_shieldo_anima>アニマ護盾（対象にアニマ噴出）</TM_Mastery_shieldo_anima>
+  <TM_Mastery_grepair_frugal>堅実修繕（スタミナ+5%）</TM_Mastery_grepair_frugal>
+  <TM_Mastery_grepair_swift>迅速切替（CD-40%）</TM_Mastery_grepair_swift>
+  <TM_Mastery_grepair_anima>アニマ修繕（術者にアニマ噴出）</TM_Mastery_grepair_anima>
+  <TM_Mastery_inheal_frugal>静穏脈動（スタミナ+5%）</TM_Mastery_inheal_frugal>
+  <TM_Mastery_inheal_swift>迅速切替（CD-40%）</TM_Mastery_inheal_swift>
+  <TM_Mastery_inheal_anima>アニマ内癒（術者にアニマ噴出）</TM_Mastery_inheal_anima>
+  <TM_Mastery_hblow_frugal>均衡握り（スタミナ+6%）</TM_Mastery_hblow_frugal>
+  <TM_Mastery_hblow_swift>迅速切替（CD-40%）</TM_Mastery_hblow_swift>
+  <TM_Mastery_hblow_gale>疾風強打（術者に狂潮噴出）</TM_Mastery_hblow_gale>
+  <TM_Mastery_sback_frugal>確実な歩み（スタミナ+5%）</TM_Mastery_sback_frugal>
+  <TM_Mastery_sback_swift>迅速切替（CD-40%）</TM_Mastery_sback_swift>
+  <TM_Mastery_sback_ley>地脈剛力（アニマ噴出；地脈+6%）</TM_Mastery_sback_ley>
+  <TM_Mastery_tskin_frugal>鍛え肌（スタミナ+6%）</TM_Mastery_tskin_frugal>
+  <TM_Mastery_tskin_swift>迅速切替（CD-40%）</TM_Mastery_tskin_swift>
+  <TM_Mastery_tskin_void>虚空皮膚（術者に虚空噴出）</TM_Mastery_tskin_void>
+  <TM_Mastery_ffocus_frugal>明晰闘志（スタミナ+5%）</TM_Mastery_ffocus_frugal>
+  <TM_Mastery_ffocus_swift>迅速切替（CD-40%）</TM_Mastery_ffocus_swift>
+  <TM_Mastery_ffocus_void>虚空集中（術者に虚空噴出）</TM_Mastery_ffocus_void>
+  <TM_Mastery_bfury_frugal>制御烈怒（スタミナ+8%）</TM_Mastery_bfury_frugal>
+  <TM_Mastery_bfury_swift>迅速切替（CD-40%）</TM_Mastery_bfury_swift>
+  <TM_Mastery_bfury_wild>暴走烈怒（術者に狂潮噴出）</TM_Mastery_bfury_wild>
+  <TM_Mastery_mbrand_frugal>節減刻印（発動時マナ+4%）</TM_Mastery_mbrand_frugal>
+  <TM_Mastery_mbrand_swift>迅速刻印（マナ-20%、CD-40%）</TM_Mastery_mbrand_swift>
+  <TM_Mastery_mbrand_ley>地脈刻印（術者にアニマ噴出）</TM_Mastery_mbrand_ley>
+  <TM_Mastery_abrand_frugal>節減秘印（発動時マナ+4%）</TM_Mastery_abrand_frugal>
+  <TM_Mastery_abrand_swift>迅速秘印（マナ-20%、CD-40%）</TM_Mastery_abrand_swift>
+  <TM_Mastery_abrand_ley>地脈秘印（術者にアニマ噴出）</TM_Mastery_abrand_ley>
+  <TM_Mastery_heater_def>防衛火炉（常時迎撃有効）</TM_Mastery_heater_def>
+  <TM_Mastery_heater_swift>迅速火炉（マナ-20%、CD-30%）</TM_Mastery_heater_swift>
+  <TM_Mastery_heater_wild>暴走火炉（着弾に狂潮噴出）</TM_Mastery_heater_wild>
+  <TM_Mastery_disheat_refund>熱回収（解除時マナ+4%）</TM_Mastery_disheat_refund>
+  <TM_Mastery_disheat_swift>迅速解除（CD-50%）</TM_Mastery_disheat_swift>
+  <TM_Mastery_disheat_wild>狂潮解放（術者に狂潮噴出）</TM_Mastery_disheat_wild>
+  <TM_Mastery_cooler_def>防衛冷炉（常時迎撃有効）</TM_Mastery_cooler_def>
+  <TM_Mastery_cooler_swift>迅速冷炉（マナ-20%、CD-30%）</TM_Mastery_cooler_swift>
+  <TM_Mastery_cooler_anima>アニマ冷炉（着弾にアニマ噴出）</TM_Mastery_cooler_anima>
+  <TM_Mastery_discool_refund>冷気回収（解除時マナ+4%）</TM_Mastery_discool_refund>
+  <TM_Mastery_discool_swift>迅速解除（CD-50%）</TM_Mastery_discool_swift>
+  <TM_Mastery_discool_anima>アニマ解放（術者にアニマ噴出）</TM_Mastery_discool_anima>
+  <TM_Mastery_abreeze_strong>強風循環（出力+30%）</TM_Mastery_abreeze_strong>
+  <TM_Mastery_abreeze_swift>迅速微風（マナ-20%、CD-30%）</TM_Mastery_abreeze_swift>
+  <TM_Mastery_abreeze_ley>地脈気流（着弾にアニマ噴出）</TM_Mastery_abreeze_ley>
+  <TM_Mastery_disbreeze_refund>気流回収（解除時マナ+4%）</TM_Mastery_disbreeze_refund>
+  <TM_Mastery_disbreeze_swift>迅速解除（CD-50%）</TM_Mastery_disbreeze_swift>
+  <TM_Mastery_disbreeze_ley>アニマ解放（術者にアニマ噴出）</TM_Mastery_disbreeze_ley>
+  <TM_Mastery_pnode_surge>過充電ノード（出力+30%）</TM_Mastery_pnode_surge>
+  <TM_Mastery_pnode_swift>迅速ノード（マナ-20%、CD-30%）</TM_Mastery_pnode_swift>
+  <TM_Mastery_pnode_wild>暴走ノード（着弾に狂潮噴出）</TM_Mastery_pnode_wild>
+  <TM_Mastery_disnode_refund>電荷回収（解除時マナ+4%）</TM_Mastery_disnode_refund>
+  <TM_Mastery_disnode_swift>迅速解除（CD-50%）</TM_Mastery_disnode_swift>
+  <TM_Mastery_disnode_wild>狂潮放電（術者に狂潮噴出）</TM_Mastery_disnode_wild>
+  <TM_Mastery_sunlight_wide>節減日光（発動時マナ+6%）</TM_Mastery_sunlight_wide>
+  <TM_Mastery_sunlight_swift>迅速日光（マナ-20%、CD-30%）</TM_Mastery_sunlight_swift>
+  <TM_Mastery_sunlight_anima>アニマの曙（着弾にアニマ噴出）</TM_Mastery_sunlight_anima>
+  <TM_Mastery_dissun_refund>光回収（解除時マナ+4%）</TM_Mastery_dissun_refund>
+  <TM_Mastery_dissun_swift>迅速解除（CD-50%）</TM_Mastery_dissun_swift>
+  <TM_Mastery_dissun_anima>アニマ解放（術者にアニマ噴出）</TM_Mastery_dissun_anima>
+  <TM_Mastery_dryg_wide>広域乾燥（範囲+1.5）</TM_Mastery_dryg_wide>
+  <TM_Mastery_dryg_swift>迅速乾燥（マナ-25%、CD-35%）</TM_Mastery_dryg_swift>
+  <TM_Mastery_dryg_wild>暴走熱波（着弾に狂潮噴出）</TM_Mastery_dryg_wild>
+  <TM_Mastery_wetg_wide>広域潤沢（範囲+1.5）</TM_Mastery_wetg_wide>
+  <TM_Mastery_wetg_swift>迅速潤沢（マナ-25%、CD-35%）</TM_Mastery_wetg_swift>
+  <TM_Mastery_wetg_anima>アニマの泉（着弾にアニマ噴出）</TM_Mastery_wetg_anima>
+  <TM_Mastery_chbat_surge>秘術充電（充電量+35%）</TM_Mastery_chbat_surge>
+  <TM_Mastery_chbat_swift>迅速充電（マナ-25%、CD-30%）</TM_Mastery_chbat_swift>
+  <TM_Mastery_chbat_wild>暴走火花（着弾に狂潮噴出）</TM_Mastery_chbat_wild>
+  <TM_Mastery_smoke_wide>濃煙拡散（範囲+2）</TM_Mastery_smoke_wide>
+  <TM_Mastery_smoke_swift>迅速煙幕（マナ-25%、CD-30%）</TM_Mastery_smoke_swift>
+  <TM_Mastery_smoke_void>虚空煙幕（着弾に虚空噴出）</TM_Mastery_smoke_void>
+  <TM_Mastery_ext_wide>広域消火（範囲+2）</TM_Mastery_ext_wide>
+  <TM_Mastery_ext_swift>迅速消火（マナ-25%、CD-30%）</TM_Mastery_ext_swift>
+  <TM_Mastery_ext_anima>アニマ水霧（着弾にアニマ噴出）</TM_Mastery_ext_anima>
+  <TM_Mastery_emp_surge>強EMP（ダメージ+30%、範囲+1.5）</TM_Mastery_emp_surge>
+  <TM_Mastery_emp_swift>迅速EMP（マナ-25%、CD-25%）</TM_Mastery_emp_swift>
+  <TM_Mastery_emp_wild>暴走パルス（着弾に狂潮噴出）</TM_Mastery_emp_wild>
+  <TM_Mastery_xmana_generous>寛大供給（回復+30%）</TM_Mastery_xmana_generous>
+  <TM_Mastery_xmana_swift>迅速供給（マナ-20%、CD-30%）</TM_Mastery_xmana_swift>
+  <TM_Mastery_xmana_ley>地脈供給（対象にアニマ噴出）</TM_Mastery_xmana_ley>
+  <TM_Mastery_smana_deep>深層吸収（吸収量+30%）</TM_Mastery_smana_deep>
+  <TM_Mastery_smana_swift>迅速吸収（マナ-25%、CD-30%）</TM_Mastery_smana_swift>
+  <TM_Mastery_smana_void>虚空吸収（対象に虚空噴出）</TM_Mastery_smana_void>
+  <TM_Mastery_mshield_frugal>節減障壁（切替時マナ+5%）</TM_Mastery_mshield_frugal>
+  <TM_Mastery_mshield_swift>迅速切替（CD-40%）</TM_Mastery_mshield_swift>
+  <TM_Mastery_mshield_anima>アニマ障壁（術者にアニマ噴出）</TM_Mastery_mshield_anima>
+  <TM_Mastery_abarrier_fort>強化防壁（耐久+35%）</TM_Mastery_abarrier_fort>
+  <TM_Mastery_abarrier_swift>迅速防壁（CD-25%）</TM_Mastery_abarrier_swift>
+  <TM_Mastery_abarrier_ley>地脈防壁（着弾にアニマ噴出）</TM_Mastery_abarrier_ley>
+  <TM_Mastery_flight_frugal>軽翼飛翔（発動時マナ+4%）</TM_Mastery_flight_frugal>
+  <TM_Mastery_flight_swift>迅速飛翔（マナ-20%、CD-25%）</TM_Mastery_flight_swift>
+  <TM_Mastery_flight_wild>疾風飛翔（術者に狂潮噴出）</TM_Mastery_flight_wild>
+  <TM_Mastery_flands_wide>広域沃土（半径6→8）</TM_Mastery_flands_wide>
+  <TM_Mastery_flands_swift>迅速沃土（マナ-25%、CD-30%）</TM_Mastery_flands_swift>
+  <TM_Mastery_flands_anima>アニマ沃土（着弾にアニマ噴出）</TM_Mastery_flands_anima>
+  <TM_Mastery_disflands_refund>地力回収（解除時マナ+4%）</TM_Mastery_disflands_refund>
+  <TM_Mastery_disflands_swift>迅速解除（CD-50%）</TM_Mastery_disflands_swift>
+  <TM_Mastery_disflands_anima>アニマ解放（術者にアニマ噴出）</TM_Mastery_disflands_anima>
+  <TM_Mastery_smend_fast>高速修繕（周期短縮、+3ランク）</TM_Mastery_smend_fast>
+  <TM_Mastery_smend_swift>迅速施療（マナ-20%、CD-25%）</TM_Mastery_smend_swift>
+  <TM_Mastery_smend_ley>地脈修繕（対象にアニマ噴出）</TM_Mastery_smend_ley>
+  <TM_Mastery_caut_clean>清潔焼灼（傷跡率-50%）</TM_Mastery_caut_clean>
+  <TM_Mastery_caut_swift>迅速焼灼（マナ-25%、CD-30%）</TM_Mastery_caut_swift>
+  <TM_Mastery_caut_wild>暴走焼灼（対象に狂潮噴出）</TM_Mastery_caut_wild>
+  <TM_Mastery_teachm_fast>集中講義（所要時間-30%）</TM_Mastery_teachm_fast>
+  <TM_Mastery_teachm_swift>迅速講義（マナ-20%、CD-25%）</TM_Mastery_teachm_swift>
+  <TM_Mastery_teachm_anima>アニマ啓示（術者にアニマ噴出）</TM_Mastery_teachm_anima>
+  <TM_Mastery_teachf_fast>集中訓練（所要時間-30%）</TM_Mastery_teachf_fast>
+  <TM_Mastery_teachf_swift>迅速訓練（スタミナ-20%、CD-25%）</TM_Mastery_teachf_swift>
+  <TM_Mastery_teachf_gale>疾風訓練（術者に狂潮噴出）</TM_Mastery_teachf_gale>
+  <TM_Mastery_blur_frugal>節減陽炎（切替時マナ+4%）</TM_Mastery_blur_frugal>
+  <TM_Mastery_blur_swift>迅速切替（CD-40%）</TM_Mastery_blur_swift>
+  <TM_Mastery_blur_void>虚空陽炎（術者に虚空噴出）</TM_Mastery_blur_void>
+  <TM_Mastery_bmind_deep>深層空白（敵へのスタン45）</TM_Mastery_bmind_deep>
+  <TM_Mastery_bmind_swift>迅速空白（マナ-20%、CD-25%）</TM_Mastery_bmind_swift>
+  <TM_Mastery_bmind_void>虚空空白（対象に虚空噴出）</TM_Mastery_bmind_void>
+  <TM_Mastery_ddevil_frugal>軽塵旋風（発動時マナ+6%）</TM_Mastery_ddevil_frugal>
+  <TM_Mastery_ddevil_swift>迅速旋風（マナ-25%、CD-30%）</TM_Mastery_ddevil_swift>
+  <TM_Mastery_ddevil_wild>暴走旋風（術者に狂潮噴出）</TM_Mastery_ddevil_wild>
+  <TM_Mastery_mreprog_sure>精密再編（成功率・減少+25%）</TM_Mastery_mreprog_sure>
+  <TM_Mastery_mreprog_swift>迅速再編（マナ-25%、CD-25%）</TM_Mastery_mreprog_swift>
+  <TM_Mastery_mreprog_anima>アニマ調律（対象にアニマ噴出）</TM_Mastery_mreprog_anima>
+  <TM_Mastery_abolt_heavy>濃縮秘弾（ダメージ+30%）</TM_Mastery_abolt_heavy>
+  <TM_Mastery_abolt_swift>迅速秘弾（マナ-25%、CD-25%）</TM_Mastery_abolt_swift>
+  <TM_Mastery_abolt_ley>地脈秘弾（着弾に狂潮噴出）</TM_Mastery_abolt_ley>
+  <TM_Mastery_tknife_keen>鋭刃投擲（ダメージ+30%）</TM_Mastery_tknife_keen>
+  <TM_Mastery_tknife_swift>迅速投擲（スタミナ-25%、CD-30%）</TM_Mastery_tknife_swift>
+  <TM_Mastery_tknife_void>虚空短刀（着弾に虚空噴出）</TM_Mastery_tknife_void>
+  <TM_Mastery_pommel_heavy>強打柄撃（スタン/威力+35%）</TM_Mastery_pommel_heavy>
+  <TM_Mastery_pommel_swift>迅速柄撃（スタミナ-25%、CD-30%）</TM_Mastery_pommel_swift>
+  <TM_Mastery_pommel_gale>疾風柄撃（着弾に狂潮噴出）</TM_Mastery_pommel_gale>
+  <TM_Mastery_ltrap_surge>過充電罠（雷威力+35%）</TM_Mastery_ltrap_surge>
+  <TM_Mastery_ltrap_swift>迅速雷罠（マナ-20%、CD-30%）</TM_Mastery_ltrap_swift>
+  <TM_Mastery_ltrap_wild>暴走雷罠（対象に狂潮噴出）</TM_Mastery_ltrap_wild>
+  <TM_Mastery_disltrap_refund>雷回収（解除時マナ+4%）</TM_Mastery_disltrap_refund>
+  <TM_Mastery_disltrap_swift>迅速解除（CD-50%）</TM_Mastery_disltrap_swift>
+  <TM_Mastery_disltrap_wild>狂潮解放（術者に狂潮噴出）</TM_Mastery_disltrap_wild>
+  <TM_Mastery_invis_long>深層隠身（持続時間+35%）</TM_Mastery_invis_long>
+  <TM_Mastery_invis_swift>迅速隠身（マナ-25%、CD-25%）</TM_Mastery_invis_swift>
+  <TM_Mastery_invis_void>虚空隠身（術者に虚空噴出）</TM_Mastery_invis_void>
+  <TM_Mastery_mlight_frugal>節減魔灯（切替時マナ+4%）</TM_Mastery_mlight_frugal>
+  <TM_Mastery_mlight_swift>迅速切替（CD-40%）</TM_Mastery_mlight_swift>
+  <TM_Mastery_mlight_anima>アニマ魔灯（術者にアニマ噴出）</TM_Mastery_mlight_anima>
+  <TM_Mastery_legion_frugal>熟練模倣（スタミナ+8%）</TM_Mastery_legion_frugal>
+  <TM_Mastery_legion_swift>迅速模倣（スタミナ-25%、CD-30%）</TM_Mastery_legion_swift>
+  <TM_Mastery_legion_wild>暴走残響（術者に狂潮噴出）</TM_Mastery_legion_wild>
+  <TM_Mastery_tstk_keen>鋭嵐連撃（ダメージ+25%）</TM_Mastery_tstk_keen>
+  <TM_Mastery_tstk_swift>迅速嵐撃（スタミナ-25%、CD-25%）</TM_Mastery_tstk_swift>
+  <TM_Mastery_tstk_gale>疾風嵐撃（着弾に狂潮噴出）</TM_Mastery_tstk_gale>
+  <TM_Mastery_ignite_scorch>灼熱発火（熱量+40%）</TM_Mastery_ignite_scorch>
+  <TM_Mastery_ignite_swift>迅速発火（マナ-25%、CD-30%）</TM_Mastery_ignite_swift>
+  <TM_Mastery_ignite_wild>暴走発火（着弾に狂潮噴出）</TM_Mastery_ignite_wild>
+  <TM_Mastery_sfreeze_chill>極寒凍結（冷気+40%、凍傷+25%）</TM_Mastery_sfreeze_chill>
+  <TM_Mastery_sfreeze_swift>迅速凍結（マナ-25%、CD-30%）</TM_Mastery_sfreeze_swift>
+  <TM_Mastery_sfreeze_anima>アニマ凍結（着弾にアニマ噴出）</TM_Mastery_sfreeze_anima>
+  <TM_Mastery_discord_frugal>節減不協（発動時マナ+5%）</TM_Mastery_discord_frugal>
+  <TM_Mastery_discord_swift>迅速不協（マナ-20%、CD-30%）</TM_Mastery_discord_swift>
+  <TM_Mastery_discord_void>虚空不協（対象に虚空噴出）</TM_Mastery_discord_void>
+  <TM_Mastery_mward_frugal>軽装空間（発動時マナ+5%）</TM_Mastery_mward_frugal>
+  <TM_Mastery_mward_swift>迅速換装（マナ-25%、CD-35%）</TM_Mastery_mward_swift>
+  <TM_Mastery_mward_anima>アニマ収納（術者にアニマ噴出）</TM_Mastery_mward_anima>
+  <TM_Mastery_hshield_long>持続耐熱（持続時間+35%）</TM_Mastery_hshield_long>
+  <TM_Mastery_hshield_swift>迅速耐熱（マナ-25%、CD-25%）</TM_Mastery_hshield_swift>
+  <TM_Mastery_hshield_anima>アニマ耐熱（対象にアニマ噴出）</TM_Mastery_hshield_anima>
+  <TM_Mastery_astorm_long>長期嵐（制御+6000ティック）</TM_Mastery_astorm_long>
+  <TM_Mastery_astorm_swift>迅速変天（マナ-25%、CD-25%）</TM_Mastery_astorm_swift>
+  <TM_Mastery_astorm_wild>暴走変天（術者に狂潮噴出）</TM_Mastery_astorm_wild>
+  <TM_Mastery_bseal_frugal>節度ある封 (マナ25%還元)</TM_Mastery_bseal_frugal>
+  <TM_Mastery_bseal_swift>迅速なる封 (マナ-22%, CT-25%)</TM_Mastery_bseal_swift>
+  <TM_Mastery_bseal_anima>聖域の封 (生気エーテル放出)</TM_Mastery_bseal_anima>
+  <TM_Mastery_eshell_frugal>省力外殻 (マナ25%還元)</TM_Mastery_eshell_frugal>
+  <TM_Mastery_eshell_swift>迅速外殻 (マナ-22%, CT-25%)</TM_Mastery_eshell_swift>
+  <TM_Mastery_eshell_ley>霊脈外殻 (エーテル60%以上でマナ25%還元, 生気エーテル放出)</TM_Mastery_eshell_ley>
+  <TM_GrimoireSkillTreeView>グリモワール：段階別スキルツリー表示（オフ = 通常リスト）</TM_GrimoireSkillTreeView>
+</LanguageData>

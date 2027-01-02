@@ -107,7 +107,10 @@ namespace TorannMagic
             SabotageEffect.Trigger(new TargetInfo(this.currentTarget.Cell, caster.Map, false), new TargetInfo(this.currentTarget.Cell, caster.Map, false));
             SabotageEffect.Cleanup();
 
-            List<Pawn> classPawns = GetMapClassPawnsAround(caster.Map, this.currentTarget.Cell, this.UseAbilityProps.TargetAoEProperties.range);
+            float cbRad = this.UseAbilityProps.TargetAoEProperties.range;
+            if (ClassProgression.SpellMastery.ActiveIdForDefName(Ability?.Pawn ?? caster, "TM_ChiBurst") == "chiburst_wide")
+                cbRad *= 1.25f;
+            List<Pawn> classPawns = GetMapClassPawnsAround(caster.Map, this.currentTarget.Cell, cbRad);
             if(classPawns != null && classPawns.Count > 0)
             {
                 for(int i =0; i < classPawns.Count; i++)
@@ -170,7 +173,8 @@ namespace TorannMagic
                 classHediff = pawn.health.hediffSet.GetFirstHediffOfDef(TorannMagicDefOf.TM_ChiHD);
                 if(mightComp != null && mightComp.Stamina != null)
                 {
-                    energyBurn = Mathf.Clamp(mightComp.Stamina.CurLevel, 0, (.5f * (1f + (.20f * pwrVal))));
+                    float cbMult = ClassProgression.SpellMastery.ActiveIdForDefName(Ability?.Pawn ?? CasterPawn, "TM_ChiBurst") == "chiburst_burn" ? 1.30f : 1f;
+                    energyBurn = Mathf.Clamp(mightComp.Stamina.CurLevel, 0, (.5f * (1f + (.20f * pwrVal))) * cbMult);
                     TM_Action.DamageEntities(pawn, null, Mathf.RoundToInt(Rand.Range(30f, 50f) * energyBurn), TMDamageDefOf.DamageDefOf.TM_ChiBurn, this.CasterPawn);
                     mightComp.Stamina.CurLevel -= energyBurn;
                 }
@@ -181,7 +185,8 @@ namespace TorannMagic
                 classHediff = pawn.health.hediffSet.GetFirstHediffOfDef(TorannMagicDefOf.TM_BloodHD);
                 if (magicComp != null && magicComp.Mana != null)
                 {
-                    energyBurn = Mathf.Clamp(magicComp.Mana.CurLevel, 0, (.5f * (1f + (.20f * pwrVal))));
+                    float cbMult = ClassProgression.SpellMastery.ActiveIdForDefName(Ability?.Pawn ?? CasterPawn, "TM_ChiBurst") == "chiburst_burn" ? 1.30f : 1f;
+                    energyBurn = Mathf.Clamp(magicComp.Mana.CurLevel, 0, (.5f * (1f + (.20f * pwrVal))) * cbMult);
                     TM_Action.DamageEntities(pawn, null, Mathf.RoundToInt(Rand.Range(30f, 50f) * energyBurn), TMDamageDefOf.DamageDefOf.TM_ChiBurn, this.CasterPawn);
                     magicComp.Mana.CurLevel -= energyBurn;
                 }

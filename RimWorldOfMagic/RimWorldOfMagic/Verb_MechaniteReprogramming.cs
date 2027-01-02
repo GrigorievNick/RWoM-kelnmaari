@@ -44,6 +44,7 @@ namespace TorannMagic
             Pawn pawn = this.currentTarget.Thing as Pawn;
             CompAbilityUserMagic comp = pawn.TryGetComp <CompAbilityUserMagic>();
 
+            float mreprogBonus = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_MechaniteReprogramming") == "mreprog_sure" ? 0.25f : 0f;
             bool flag = pawn != null;
             if (flag)
             {
@@ -82,7 +83,7 @@ namespace TorannMagic
                                         {
                                             if (chd.removeOnCure)
                                             {
-                                                if (Rand.Chance((chd.chanceToRemove + (chd.powerSkillAdjustment * pwrVal)) * arcaneDmg))
+                                                if (Rand.Chance((chd.chanceToRemove + mreprogBonus + (chd.powerSkillAdjustment * pwrVal)) * arcaneDmg))
                                                 {
                                                     pawn.health.RemoveHediff(rec);
                                                     if(chd.replacementHediffDefname != "")
@@ -101,7 +102,7 @@ namespace TorannMagic
                                             }
                                             else
                                             {
-                                                rec.Severity -= ((chd.severityReduction + (chd.powerSkillAdjustment * pwrVal)) * arcaneDmg);
+                                                rec.Severity -= ((chd.severityReduction + mreprogBonus + (chd.powerSkillAdjustment * pwrVal)) * arcaneDmg);
                                                 if ((rec.Severity < 0))
                                                 {
                                                     if (chd.replacementHediffDefname != "")

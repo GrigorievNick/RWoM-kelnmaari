@@ -58,6 +58,8 @@ namespace TorannMagic
             var mood = target.needs.mood;
             var memories = mood.thoughts.memories;
             float cost = (30 - ClassProgression.FiniteSkillTrees.Rank(Ability?.Pawn ?? CasterPawn, "TM_FadeEmotions", 0)) / 100f;
+            if (ClassProgression.SpellMastery.ActiveIdForDefName(Ability?.Pawn ?? CasterPawn, "TM_FadeEmotions") == "fadeemo_gentle")
+                cost *= 0.65f;
             if (mood.CurLevel < cost) return false;
             foreach (var memory in memories.Memories.Where(m => m.MoodOffset() < 0f).ToList())
             {

@@ -88,8 +88,11 @@ namespace TorannMagic
                 IntVec3 centerCell = cellRect.CenterCell;
 
  
+                string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_SummonElemental");
+                if (mastery == "titan_binding") pwrVal = Mathf.Min(3, pwrVal + 1);
+                float durMult = mastery == "planar_conduit" ? 1.40f : mastery == "titan_binding" ? 1.25f : mastery == "rift_anchor" ? 1.20f : 1f;
                 duration += (verVal * 900);
-                duration = Mathf.RoundToInt(duration * (source?.Scale ?? pawn.GetCompAbilityUserMagic().arcaneDmg));
+                duration = Mathf.RoundToInt(duration * (source?.Scale ?? pawn.GetCompAbilityUserMagic().arcaneDmg) * durMult);
 
                 int rnd = source?.ElementRoll ?? GenMath.RoundRandom(new System.Random().Next(0, 8));
                 if (rnd < 2)
@@ -313,6 +316,7 @@ namespace TorannMagic
                 }
 
                 SingleSpawnLoop(spawnThing, centerCell, map);
+                if (mastery == "rift_anchor") SingleSpawnLoop(spawnThing, centerCell, map);
 
                 this.age = this.duration;                
                 this.initialized = true;

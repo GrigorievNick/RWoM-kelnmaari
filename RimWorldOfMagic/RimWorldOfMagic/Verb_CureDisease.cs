@@ -34,19 +34,19 @@ namespace TorannMagic
             bool flag = pawn != null;
             if (flag)
             {
-                int num = 1;
+                string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_CureDisease"); int num = mastery == "cure_panacea" ? 2 : 1;
                 float sevAdjustment = 0;
                 if (pwrVal >= 2)
                 {
                     //apply immunity buff, 60k ticks in a day
                     if (pwrVal == 3)
                     {
-                        HealthUtility.AdjustSeverity(pawn, TorannMagicDefOf.TM_DiseaseImmunity2HD, 5);
+                        HealthUtility.AdjustSeverity(pawn, TorannMagicDefOf.TM_DiseaseImmunity2HD, mastery == "cure_panacea" ? 6 : 5);
                         pawn.health.hediffSet.GetFirstHediffOfDef(TorannMagicDefOf.TM_DiseaseImmunity2HD).TryGetComp<HediffComp_DiseaseImmunity>().verVal = verVal;
                     }
                     else
                     {
-                        HealthUtility.AdjustSeverity(pawn, TorannMagicDefOf.TM_DiseaseImmunityHD, 3);
+                        HealthUtility.AdjustSeverity(pawn, TorannMagicDefOf.TM_DiseaseImmunityHD, mastery == "cure_panacea" ? 4 : 3);
                     }
                     
                 }
@@ -162,7 +162,7 @@ namespace TorannMagic
                                     }
                                 }
                             }
-                            if(success)
+                            if (success && --num <= 0)
                             {
                                 break;
                             }

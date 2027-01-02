@@ -45,18 +45,24 @@ namespace TorannMagic.ClassProgression
 
     internal static class FiniteSoldierRound
     {
-        private sealed class Training { internal int Rank; }
+        private sealed class Training { internal int Rank; internal float DamageFactor = 1f; }
         private static readonly ConditionalWeakTable<Projectile, Training> Rounds = new();
-        internal static void Set(Projectile shot, int rank)
+        internal static void Set(Projectile shot, int rank, float damageFactor = 1f)
         {
-            if (rank > 0) Rounds.GetOrCreateValue(shot).Rank = rank;
+            if (rank > 0 || !Mathf.Approximately(damageFactor, 1f))
+            {
+                var value = Rounds.GetOrCreateValue(shot);
+                value.Rank = rank;
+                value.DamageFactor = damageFactor > 0f ? damageFactor : 1f;
+            }
         }
         [HarmonyPatch(typeof(Projectile), nameof(Projectile.DamageAmount), MethodType.Getter)]
         private static class Damage
         {
             internal static void Postfix(Projectile __instance, ref int __result)
             {
-                if (Rounds.TryGetValue(__instance, out var trace)) __result = Mathf.RoundToInt(__result * (1f + .03f * trace.Rank));
+                if (Rounds.TryGetValue(__instance, out var trace))
+                    __result = Mathf.RoundToInt(__result * (1f + .03f * trace.Rank) * trace.DamageFactor);
             }
         }
         [HarmonyPatch(typeof(Projectile), nameof(Projectile.ExposeData))]
@@ -65,8 +71,10 @@ namespace TorannMagic.ClassProgression
             internal static void Postfix(Projectile __instance)
             {
                 int rank = Rounds.TryGetValue(__instance, out var trace) ? trace.Rank : 0;
+                float damageFactor = trace?.DamageFactor ?? 1f;
                 Scribe_Values.Look(ref rank, "finiteSoldierShotRank");
-                if (Scribe.mode == LoadSaveMode.LoadingVars) Set(__instance, Mathf.Clamp(rank, 0, 3));
+                Scribe_Values.Look(ref damageFactor, "finiteSoldierShotDamageFactor", 1f);
+                if (Scribe.mode == LoadSaveMode.LoadingVars) Set(__instance, Mathf.Clamp(rank, 0, 3), Mathf.Clamp(damageFactor, 0.1f, 5f));
             }
         }
     }

@@ -22,6 +22,13 @@ namespace TorannMagic
                 || spirit.Map != body.Map || !CanHitTargetFrom(body.Position, currentTarget)) return false;
             if (!spirit.IsGlowing) spirit.glowCenter = currentTarget.Cell;
             spirit.shouldGlow = true;
+            if (ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_SoL_CreateLight") == "sol_light_beacon" && body.Map != null)
+            {
+                var flow = AetherFlow.MapComponent_AetherFlow.For(body.Map);
+                flow?.InjectAetherAt(currentTarget.Cell, 0.35f, AetherFlow.TMAetherImpurityRegistry.SlotAnimaGrace, 0.55f);
+                foreach (var ally in TM_Calc.FindAllPawnsAround(body.Map, currentTarget.Cell, 4f, owner.Faction, true))
+                    if (ally?.needs?.joy != null) ally.needs.joy.CurLevel += 0.08f;
+            }
             return true;
         }
 

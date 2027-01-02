@@ -75,6 +75,9 @@ namespace TorannMagic
                         dmgNum = Mathf.RoundToInt(dmgNum * 1.4f);
                     }
                     //DamageInfo dinfo2 = new DamageInfo(TMDamageDefOf.DamageDefOf.TM_TigerStrike, dmgNum, 0, (float)-1, this.CasterPawn, null, null, DamageInfo.SourceCategory.ThingOrUnknown);
+                    string tgM = ClassProgression.SpellMastery.ActiveIdForDefName(SkillOwner(this.CasterPawn), "TM_TigerStrike");
+                    if (tgM == "tiger_feral") dmgNum = Mathf.RoundToInt(dmgNum * 1.30f);
+                    else if (tgM == "tiger_gale") dmgNum = Mathf.RoundToInt(dmgNum * 1.12f);
                     TM_Action.DamageEntities(target, hitPart, dmgNum, dmgType, this.CasterPawn);
                     Vector3 strikeEndVec = this.currentTarget.CenterVector3;
                     strikeEndVec.x += Rand.Range(-.2f, .2f);

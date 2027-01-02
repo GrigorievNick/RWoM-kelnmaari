@@ -137,7 +137,10 @@ namespace TorannMagic.ClassProgression
                 if(projected)owner=source;
                 Cells = GenSight.PointsOnLineOfSight(caster.Position,end).ToList();
                 mapId = caster.Map.uniqueID;
-                expires = Find.TickManager.TicksGame + CareerFiniteSkills.Duration(source, "TM_RangerSafeTrail", 480);
+                int stDur = CareerFiniteSkills.Duration(source, "TM_RangerSafeTrail", 480);
+                if (SpellMastery.ActiveIdForDefName(source, "TM_RangerSafeTrail") == "safetrail_long")
+                    stDur = Mathf.RoundToInt(stDur * 1.35f);
+                expires = Find.TickManager.TicksGame + stDur;
             }
             internal bool Live => Caster?.Spawned == true && !Caster.Dead && Caster.Map.uniqueID == mapId &&
                 Find.TickManager.TicksGame < expires && RangerMastery.HasTrail(Source) &&

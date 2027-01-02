@@ -62,7 +62,8 @@ namespace TorannMagic
         {
             if (explosionCount > 0)
             {
-                GenExplosion.DoExplosion(base.Position, base.Map, this.def.projectile.explosionRadius-explosionCount, this.def.projectile.damageDef, this.launcher as Pawn, Mathf.RoundToInt((this.def.projectile.GetDamageAmount(null) * (1f + (.15f * verVal))) * mightPwr), this.def.projectile.damageDef.defaultArmorPenetration, this.def.projectile.damageDef.soundExplosion, def, this.equipmentDef, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0f, true);
+                float bcMult = ClassProgression.SpellMastery.ActiveIdForDefName(this.launcher as Pawn, "TM_BreachingCharge") == "breach_heavy" ? 1.35f : 1f;
+                GenExplosion.DoExplosion(base.Position, base.Map, this.def.projectile.explosionRadius-explosionCount, this.def.projectile.damageDef, this.launcher as Pawn, Mathf.RoundToInt((this.def.projectile.GetDamageAmount(null) * (1f + (.15f * verVal))) * mightPwr * bcMult), this.def.projectile.damageDef.defaultArmorPenetration, this.def.projectile.damageDef.soundExplosion, def, this.equipmentDef, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0f, true);
             }
             else
             {

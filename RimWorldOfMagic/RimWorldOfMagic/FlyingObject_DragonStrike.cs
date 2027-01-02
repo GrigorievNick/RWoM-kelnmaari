@@ -385,7 +385,8 @@ namespace TorannMagic
             if (hasValue)
             {
                 Pawn hitPawn = hitThing as Pawn;
-                this.impactDamage.Value.SetAmount(this.impactDamage.Value.Amount * this.damageMultiplier);
+                float dsMult = this.damageMultiplier * (ClassProgression.SpellMastery.ActiveIdForDefName(skillOwner ?? pawn, "TM_DragonStrike") == "iron_palm" ? 1.25f : 1f);
+                this.impactDamage.Value.SetAmount(this.impactDamage.Value.Amount * dsMult);
                 try
                 {
                     hitPawn.TakeDamage(this.impactDamage.Value);

@@ -107,12 +107,13 @@ namespace TorannMagic
 
                         //directionToLinkedPawn = TM_Calc.GetVector(this.Pawn.DrawPos, linkedPawn.DrawPos);
                         float severityChange = this.lastSeverity - this.parent.Severity;
+                        bool mendMastery = ClassProgression.SpellMastery.ActiveIdForDefName(projectedOwner ?? linkedPawn, "TM_BloodShield") == "bloodshield_mend";
                         if (severityChange > 0)
                         {
-                            HealWounds((severityChange / 2) * (1 + .15f *this.bloodshieldVer));
+                            HealWounds((severityChange / 2) * (1 + .15f * this.bloodshieldVer) * (mendMastery ? 1.40f : 1f));
                             ReverseHealLinkedPawn(severityChange);
                         }
-                        severityAdjustment -= Rand.Range(2.5f, 4f);
+                        severityAdjustment -= Rand.Range(2.5f, 4f) * (mendMastery ? 0.80f : 1f);
                         this.lastSeverity = this.parent.Severity;
                     }                    
                     else

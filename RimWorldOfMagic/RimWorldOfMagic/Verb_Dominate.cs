@@ -37,11 +37,11 @@ namespace TorannMagic
             int efficiency = TM_Calc.GetSkillEfficiencyLevel(owner,spell);
             if (physical)
             {
-                Apply(victim,Effect(false,power),versatility,efficiency);
+                Apply(victim,Effect(false,power),versatility + (SpellMastery.ActiveIdForDefName(owner, "TM_Dominate") == "dominate_crush" ? 1 : 0),efficiency);
                 for (int i = 0; i < 4; i++)
                     TM_MoteMaker.ThrowShadowMote(victim.Position.ToVector3(),body.Map,Rand.Range(.6f,1f));
             }
-            if (mental) Apply(victim,Effect(true,power),versatility,efficiency);
+            if (mental) Apply(victim,Effect(true,power),versatility + (SpellMastery.ActiveIdForDefName(owner, "TM_Dominate") == "dominate_crush" ? 1 : 0),efficiency);
             if (victim.IsColonist && !body.IsColonist) TM_Action.SpellAffectedPlayerWarning(victim);
             return true;
         }

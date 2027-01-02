@@ -66,10 +66,13 @@ namespace TorannMagic
             var def = TorannMagicDefOf.TM_StoneskinHD;
             var ward = target.health.hediffSet.GetFirstHediffOfDef(def);
             var wards = comp.StoneskinPawns;
-            bool dispel = ward != null && ward.Severity >= 4 + pwrVal;
-            if (!dispel && !wards.Contains(target) && wards.Count >= verVal + 2)
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Stoneskin");
+            int bonusCharges = mastery == "stoneskin_bastion" ? 2 : 0;
+            int maxWards = verVal + 2 + (mastery == "stoneskin_wide" ? 2 : 0);
+            bool dispel = ward != null && ward.Severity >= 4 + pwrVal + bonusCharges;
+            if (!dispel && !wards.Contains(target) && wards.Count >= maxWards)
             {
-                if (body.IsColonist) Messages.Message("TM_TooManyStoneskins".Translate(body.LabelShort,verVal + 2,
+                if (body.IsColonist) Messages.Message("TM_TooManyStoneskins".Translate(body.LabelShort,maxWards,
                     string.Join(" & ", wards.Select(p => p.LabelShort))), MessageTypeDefOf.RejectInput);
                 return false;
             }
@@ -106,10 +109,12 @@ namespace TorannMagic
         {
             if (comp == null || pawn?.Spawned != true || pawn.Dead) return;
             var wards = comp.StoneskinPawns;
-            if (!wards.Contains(pawn) && wards.Count >= verVal + 2) return;
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(comp.Pawn, "TM_Stoneskin");
+            int maxWards = verVal + 2 + (mastery == "stoneskin_wide" ? 2 : 0);
+            if (!wards.Contains(pawn) && wards.Count >= maxWards) return;
             var def = TorannMagicDefOf.TM_StoneskinHD;
             var ward = pawn.health.hediffSet.GetFirstHediffOfDef(def) ?? pawn.health.AddHediff(def);
-            int charges = 4 + Mathf.Clamp(pwrVal,0,3);
+            int charges = 4 + Mathf.Clamp(pwrVal,0,3) + (mastery == "stoneskin_bastion" ? 2 : 0);
             ward.Severity = charges;
             ward.TryGetComp<HediffComp_Stoneskin>()?.Bind(comp.Pawn,charges);
             if (!wards.Contains(pawn)) wards.Add(pawn);

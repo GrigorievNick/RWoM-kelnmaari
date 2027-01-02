@@ -41,22 +41,25 @@ namespace TorannMagic
                     verVal = 3;
                 }
             }
+            string sm = ClassProgression.SpellMastery.ActiveIdForDefName(SpellInstigator as Pawn, "TM_Snowball");
+            float sDmg = sm == "snowball_glacier" ? 1.30f : (sm == "snowball_void" ? 1.15f : 1f);
+            float sRad = sm == "snowball_avalanche" ? 1.25f : 1f;
             using (ClassProgression.IceTrials.Creating(this.localAbilityDef == TorannMagicDefOf.TM_Snowball && this.def.defName == "Projectile_Snowball" ? SpellInstigator as Pawn : null, ClassProgression.IceTrials.Spell.Snowball))
-            GenExplosion.DoExplosion(base.Position, map, Mathf.RoundToInt(this.def.projectile.explosionRadius + (0.7f * (float)pwrVal)), TMDamageDefOf.DamageDefOf.Snowball, SpellInstigator, (int)((this.def.projectile.GetDamageAmount(1,null) + 3*pwrVal) * this.arcaneDmg), 0, SoundDefOf.Crunch, def, this.equipmentDef, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0f, false);
-            CellRect cellRect = CellRect.CenteredOn(base.Position, 3 + (verVal * 1));
+            GenExplosion.DoExplosion(base.Position, map, Mathf.RoundToInt((this.def.projectile.explosionRadius + (0.7f * (float)pwrVal)) * sRad), TMDamageDefOf.DamageDefOf.Snowball, SpellInstigator, (int)((this.def.projectile.GetDamageAmount(1,null) + 3*pwrVal) * this.arcaneDmg * sDmg), 0, SoundDefOf.Crunch, def, this.equipmentDef, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0f, false);
+            CellRect cellRect = CellRect.CenteredOn(base.Position, Mathf.RoundToInt((3 + (verVal * 1)) * sRad));
 			cellRect.ClipInsideMap(map);
 			for (int i = 0; i < verVal * 4; i++)
 			{
 				IntVec3 randomCell = cellRect.RandomCell;
-				this.IceExplosion(pwrVal, randomCell, map, (float)verVal * 0.4f);
+				this.IceExplosion(pwrVal, randomCell, map, (float)verVal * 0.4f * sRad);
 				Vector3 loc = randomCell.ToVector3Shifted();
 				FleckMaker.ThrowSmoke(loc, map, 4.2f);
 				FleckMaker.ThrowSmoke(loc, map, 0.6f * (float)pwrVal);
 				FleckMaker.ThrowAirPuffUp(loc, map);
 				FleckMaker.ThrowDustPuff(loc, map, 1.0f * (float)pwrVal);
-				AddSnowRadial(randomCell, map, this.def.projectile.explosionRadius, (this.def.projectile.explosionRadius / 2 )+ (0.7f * (float)verVal));
+				AddSnowRadial(randomCell, map, this.def.projectile.explosionRadius * sRad, (this.def.projectile.explosionRadius / 2 )+ (0.7f * (float)verVal));
 			}
-			AddSnowRadial(base.Position, map, this.def.projectile.explosionRadius + (0.7f * (float)pwrVal), this.def.projectile.explosionRadius + (0.7f * (float)verVal));
+			AddSnowRadial(base.Position, map, (this.def.projectile.explosionRadius + (0.7f * (float)pwrVal)) * sRad, this.def.projectile.explosionRadius + (0.7f * (float)verVal));
 		}
 
 		protected void IceExplosion(int pwr, IntVec3 pos, Map map, float radius)
@@ -69,8 +72,10 @@ namespace TorannMagic
 		public void Explosion(int pwr, IntVec3 center, Map map, float radius, DamageDef damType, Thing instigator, SoundDef explosionSound, ThingDef projectile = null, ThingDef source = null, ThingDef postExplosionSpawnThingDef = null, float postExplosionSpawnChance = 0f, int postExplosionSpawnThingCount = 1, bool applyDamageToExplosionCellsNeighbors = false, ThingDef preExplosionSpawnThingDef = null, float preExplosionSpawnChance = 0f, int preExplosionSpawnThingCount = 1)
 		{
 			System.Random rnd = new System.Random();
+			string sm = ClassProgression.SpellMastery.ActiveIdForDefName(instigator as Pawn, "TM_Snowball");
+			float sDmg = sm == "snowball_glacier" ? 1.30f : (sm == "snowball_void" ? 1.15f : 1f);
 			int modDamAmountRand = GenMath.RoundRandom(rnd.Next(3, 5+(projectile.projectile.GetDamageAmount(1,null) * pwr)/2)); //7
-            modDamAmountRand = Mathf.RoundToInt(modDamAmountRand * this.arcaneDmg);
+            modDamAmountRand = Mathf.RoundToInt(modDamAmountRand * this.arcaneDmg * sDmg);
 			if (map == null)
 			{
 				Log.Warning("Tried to do explosion in a null map.");

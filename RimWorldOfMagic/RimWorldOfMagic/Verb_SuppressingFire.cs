@@ -49,13 +49,14 @@ namespace TorannMagic
                 var weapon = pawn.equipment.Primary;
                 var owner = ClassProgression.SuperSoldierMartialPath.Owner(pawn) ?? pawn;
                 int rank = ClassProgression.FiniteSkillTrees.Rank(owner, "TM_SuppressingFire", 0);
-                bool? nativeResult = Compatibility.NativeSoldierFire.Fire?.Invoke(this, weapon, targetVariation, rank, 1f);
+                float dmgFactor = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_SuppressingFire") == "heavy_burst" ? 1.25f : 1f;
+                bool? nativeResult = Compatibility.NativeSoldierFire.Fire?.Invoke(this, weapon, targetVariation, rank, dmgFactor);
                 if (nativeResult == false) return false;
                 if (nativeResult == null)
                 {
                     var round = weapon.def.Verbs.FirstOrDefault()?.defaultProjectile;
                     if (round?.thingClass == null || !typeof(Projectile).IsAssignableFrom(round.thingClass)) return false;
-                    TM_CopyAndLaunchProjectile.LaunchSoldierRound("TM_SuppressingFire", round, pawn, targetVariation, targetVariation, ProjectileHitFlags.All, weapon);
+                    TM_CopyAndLaunchProjectile.LaunchSoldierRound("TM_SuppressingFire", round, pawn, targetVariation, targetVariation, ProjectileHitFlags.All, weapon, dmgFactor);
                 }
                 shotcount--;
                 if (shotcount <= 0)

@@ -46,7 +46,9 @@ namespace TorannMagic
         internal static int WeaponDamage(Pawn owner,float damage,int rank)
         {
             if (!owner.IsColonist && ModOptions.Settings.Instance.AIHardMode) damage += 8f;
-            return Mathf.Clamp(Mathf.RoundToInt(damage * (1f + .1f * rank) * TorannMagicDefOf.TM_Headshot.weaponDamageFactor),0,100);
+            float dmg = damage * (1f + .1f * rank) * TorannMagicDefOf.TM_Headshot.weaponDamageFactor;
+            if (ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Headshot") == "heavy_slug") dmg *= 1.30f;
+            return Mathf.Clamp(Mathf.RoundToInt(dmg),0,130);
         }
 
         public void PenetratingShot(Pawn victim, int dmg, DamageDef dmgType)

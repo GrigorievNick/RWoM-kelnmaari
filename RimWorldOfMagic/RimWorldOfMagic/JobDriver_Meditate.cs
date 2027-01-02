@@ -58,8 +58,11 @@ namespace TorannMagic
         int pwrVal = 0;
         int chiMultiplier = 1;
 
-        private static float ChiRecoveryFactor(MightData data)
-            => 1f + .1f * (data?.MightPowerSkill_Meditate.FirstOrDefault(x => x.label == "TM_Meditate_eff")?.level ?? 0);
+        private static float FocusedMindFactor(Pawn owner)
+            => ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Meditate") == "focused_mind" ? 1.20f : 1f;
+
+        private static float ChiRecoveryFactor(MightData data, Pawn owner)
+            => (1f + .1f * (data?.MightPowerSkill_Meditate.FirstOrDefault(x => x.label == "TM_Meditate_eff")?.level ?? 0)) * FocusedMindFactor(owner);
 
         internal static bool HasRoomForRecovery(Pawn pawn, Hediff chi, bool cultivation)
         {
@@ -67,7 +70,7 @@ namespace TorannMagic
             // A full session can include 134 recovery ticks, depending on its start tick.
             float recovery = cultivation ? ClassProgression.MonkMeditation.ChiRecovery(pawn)
                 : ((DefaultDurationTicks + RecoveryInterval) / RecoveryInterval) * MaxChiPerInterval
-                    * ChiRecoveryFactor(pawn.GetCompAbilityUserMight()?.ExistingMightData);
+                    * ChiRecoveryFactor(pawn.GetCompAbilityUserMight()?.ExistingMightData, pawn);
             return chi.Severity < ClassProgression.MonkMartialPath.Capacity(chi) - recovery;
         }
 
@@ -76,7 +79,7 @@ namespace TorannMagic
             chiHD = SkillOwner?.health.hediffSet.GetFirstHediffOfDef(TorannMagicDefOf.TM_ChiHD, false);
             var comp = SkillOwner?.GetCompAbilityUserMight();
             if (comp == null || chiHD == null) return false;
-            chiRecoveryFactor = ChiRecoveryFactor(comp.MightData);
+            chiRecoveryFactor = ChiRecoveryFactor(comp.MightData, SkillOwner);
             pwrVal = comp.MightData.MightPowerSkill_Meditate.FirstOrDefault(x => x.label == "TM_Meditate_pwr")?.level ?? 0;
             verVal = comp.MightData.MightPowerSkill_Meditate.FirstOrDefault(x => x.label == "TM_Meditate_ver")?.level ?? 0;
             return true;
@@ -175,14 +178,14 @@ namespace TorannMagic
                         CompAbilityUserMight comp = SkillOwner?.GetCompAbilityUserMight();
                         if (TM_Calc.IsPawnInjured(this.pawn, 0))
                         {
-                            TM_Action.DoAction_HealPawn(this.pawn, this.pawn, 1, Rand.Range(.25f, .4f) * chiMultiplier * (1+ (.1f *pwrVal)), applyMagicalFatigue: false);
+                            TM_Action.DoAction_HealPawn(this.pawn, this.pawn, 1, Rand.Range(.25f, .4f) * chiMultiplier * (1+ (.1f *pwrVal)) * FocusedMindFactor(SkillOwner), applyMagicalFatigue: false);
                             chiHD.Severity -= 1f;
                             comp.MightUserXP += (int)(2 * chiMultiplier);
                         }
                         else if (afflictionList != null && afflictionList.Count > 0)
                         {
                             Hediff hediff = afflictionList.RandomElement();
-                            hediff.Severity -= .001f * chiMultiplier * (1 + (.1f * pwrVal));
+                            hediff.Severity -= .001f * chiMultiplier * (1 + (.1f * pwrVal)) * FocusedMindFactor(SkillOwner);
                             if(hediff.Severity <= 0)
                             {
                                 this.pawn.health.RemoveHediff(hediff);
@@ -191,7 +194,7 @@ namespace TorannMagic
                             if(hediffTicks != null)
                             {
                                 int ticksToDisappear = Traverse.Create(root: hediffTicks).Field(name: "ticksToDisappear").GetValue<int>();
-                                ticksToDisappear -= Mathf.RoundToInt(10000 * (chiMultiplier * (1 + (.1f * pwrVal))));
+                                ticksToDisappear -= Mathf.RoundToInt(10000 * (chiMultiplier * (1 + (.1f * pwrVal)) * FocusedMindFactor(SkillOwner)));
                                 Traverse.Create(root: hediffTicks).Field(name: "ticksToDisappear").SetValue(ticksToDisappear);
                             }
                             chiHD.Severity -= 1f;
@@ -200,7 +203,7 @@ namespace TorannMagic
                         else if (addictionList != null && addictionList.Count > 0)
                         {
                             Hediff hediff = addictionList.RandomElement();
-                            hediff.Severity -= .0015f * chiMultiplier * (1 + (.1f * pwrVal));
+                            hediff.Severity -= .0015f * chiMultiplier * (1 + (.1f * pwrVal)) * FocusedMindFactor(SkillOwner);
                             if (hediff.Severity <= 0)
                             {
                                 this.pawn.health.RemoveHediff(hediff);
@@ -210,7 +213,7 @@ namespace TorannMagic
                         }
                         else if(BreakRiskAlertUtility.PawnsAtRiskMinor.Contains(this.pawn) || BreakRiskAlertUtility.PawnsAtRiskMajor.Contains(this.pawn) || BreakRiskAlertUtility.PawnsAtRiskExtreme.Contains(this.pawn))
                         {
-                            this.pawn.needs.mood.CurLevel += .004f * chiMultiplier * (1 + (.1f * verVal));
+                            this.pawn.needs.mood.CurLevel += .004f * chiMultiplier * (1 + (.1f * verVal)) * FocusedMindFactor(SkillOwner);
                             chiHD.Severity -= 1f;
                             comp.MightUserXP += (int)(2 * chiMultiplier);
                         }
@@ -219,9 +222,10 @@ namespace TorannMagic
                             chiHD.Severity += Rand.Range(MinChiPerInterval, MaxChiPerInterval) * chiRecoveryFactor;
                             try
                             {
-                                this.pawn.needs.rest.CurLevel += (.003f * (1 + (.1f * verVal)));
-                                this.pawn.needs.joy.CurLevel += (.004f * (1 + (.1f * verVal)));
-                                this.pawn.needs.mood.CurLevel += .001f * (1 + (.1f * verVal));
+                                float fm = FocusedMindFactor(SkillOwner);
+                                this.pawn.needs.rest.CurLevel += (.003f * (1 + (.1f * verVal)) * fm);
+                                this.pawn.needs.joy.CurLevel += (.004f * (1 + (.1f * verVal)) * fm);
+                                this.pawn.needs.mood.CurLevel += .001f * (1 + (.1f * verVal)) * fm;
                             }
                             catch(NullReferenceException ex)
                             {

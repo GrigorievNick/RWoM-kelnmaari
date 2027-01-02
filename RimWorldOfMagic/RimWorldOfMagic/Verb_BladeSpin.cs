@@ -71,6 +71,8 @@ namespace TorannMagic
             var body=CasterPawn;
             DrawBlade(body.Position.ToVector3Shifted(),4f+verVal);
             int damage=ClassProgression.BladeMartialCast.WeaponDamage(body,Ability?.Pawn ?? body,.6f);
+            if (ClassProgression.SpellMastery.ActiveIdForDefName(Ability?.Pawn ?? body, "TM_BladeSpin") == "keen_edge")
+                damage = Mathf.RoundToInt(damage * 1.25f);
             foreach(var cell in GenRadial.RadialCellsAround(center,radius,true))
             {
                 if(!cell.InBounds(map))continue;

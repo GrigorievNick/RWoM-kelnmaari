@@ -75,7 +75,15 @@ namespace TorannMagic
                 }
             }
 
-            if(Find.TickManager.TicksGame % 1800 == 0)
+            int regenInterval = 1800;
+            if (owner != null && Pawn?.Spawned == true && Pawn.Map != null
+                && ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Stoneskin") == "stoneskin_ley")
+            {
+                var flow = AetherFlow.MapComponent_AetherFlow.For(Pawn.Map);
+                if (flow != null && flow.SampleCell(Pawn.Position).Density >= 0.50f)
+                    regenInterval = 900;
+            }
+            if(Find.TickManager.TicksGame % regenInterval == 0)
             {
                 if(this.parent.Severity < this.maxSev)
                 {

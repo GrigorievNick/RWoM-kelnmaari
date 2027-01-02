@@ -32,7 +32,8 @@ namespace TorannMagic
             {
                 if (!(target.Thing is Pawn victim) || victim.Dead || !victim.Spawned ||
                     victim.Map != CasterPawn.Map || !victim.RaceProps.IsFlesh) continue;
-                if (Rand.Chance(.4f + .1f * power * TM_Calc.GetSpellSuccessChance(owner, victim, true)))
+                string lulM = SpellMastery.ActiveIdForDefName(owner, "TM_Lullaby");
+                if (Rand.Chance((.4f + .1f * power + (lulM == "lullaby_deep" ? 0.15f : 0f)) * TM_Calc.GetSpellSuccessChance(owner, victim, true)))
                 {
                     if (victim.InMentalState) victim.mindState.mentalStateHandler.Reset();
                     if (victim.needs?.rest != null && victim.jobs != null)

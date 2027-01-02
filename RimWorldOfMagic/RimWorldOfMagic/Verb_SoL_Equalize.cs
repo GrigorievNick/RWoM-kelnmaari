@@ -22,6 +22,8 @@ namespace TorannMagic
             float total = spirit.LightEnergy + light.LightEnergy;
             light.LightEnergy = Mathf.Clamp(total * .5f, Mathf.Max(0,total - spirit.LightEnergyMax), light.LightEnergyMax);
             spirit.LightEnergy = total - light.LightEnergy;
+            if (ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_SoL_Equalize") == "sol_eq_surge")
+                light.LightEnergy += 12f;
             FleckMaker.ThrowLightningGlow(body.DrawPos,body.Map,1.2f);
             FleckMaker.ThrowLightningGlow(spirit.DrawPos,spirit.Map,1.2f);
             return true;

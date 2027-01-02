@@ -64,7 +64,8 @@ namespace TorannMagic
                     if (Rand.Chance(TM_Calc.GetSpellSuccessChance(owner, newPawn, true)))
                     {
                         var effect = HediffDef.Named("TM_RendHD");
-                        HealthUtility.AdjustSeverity(newPawn, effect, (3f + .6f * versatility) * magic.arcaneDmg);
+                        float sevMult = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Rend") == "rend_hemorrhage" ? 1.25f : 1f;
+                        HealthUtility.AdjustSeverity(newPawn, effect, (3f + .6f * versatility) * magic.arcaneDmg * sevMult);
                         newPawn.health.hediffSet.GetFirstHediffOfDef(effect)?.TryGetComp<HediffComp_Rend>()?.SetSource(owner);
                         if (newPawn.Faction != null && !newPawn.Faction.HostileTo(base.CasterPawn.Faction))
                         {

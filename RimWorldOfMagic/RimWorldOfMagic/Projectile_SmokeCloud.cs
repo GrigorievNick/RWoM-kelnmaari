@@ -31,6 +31,10 @@ namespace TorannMagic
                 {
                     explosionRadius += 2f;
                 }
+                if (ClassProgression.SpellMastery.ActiveIdForDefName(p, "TM_SmokeCloud") == "smoke_wide")
+                {
+                    explosionRadius += 2f;
+                }
                 int cantripPwr = compMagic?.MagicData?.MagicPowerSkill_Cantrips
                     ?.FirstOrDefault((MagicPowerSkill x) => x != null && x.label == "TM_Cantrips_pwr")?.level ?? 0;
                 int smokePwr = TM_Calc.GetSkillPowerLevel(p, TorannMagicDefOf.TM_SmokeCloud);

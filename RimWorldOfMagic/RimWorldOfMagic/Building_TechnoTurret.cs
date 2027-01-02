@@ -151,18 +151,22 @@ namespace TorannMagic
             int effClamped = Mathf.Clamp(effVal, 0, 5);
             int verClamped = Mathf.Clamp(verVal, 0, 5);
             capturedScale = scale;
-            duration = 3600 + (900 * effClamped);
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(manPawn, "TM_TechnoTurret");
+            float durMult = mastery == "fortified_shell" ? 1.40f : mastery == "aether_capacitor" ? 1.20f : 1f;
+            float cdMult = mastery == "overclock_grid" ? 0.80f : 1f;
+            float manaMult = mastery == "aether_capacitor" ? 0.75f : 1f;
+            duration = Mathf.RoundToInt((3600 + (900 * effClamped)) * durMult);
             if (verClamped >= 2)
             {
-                rocketTicksToFire = RocketCooldownTicks(verClamped);
+                rocketTicksToFire = Mathf.RoundToInt(RocketCooldownTicks(verClamped) * cdMult);
                 rocketCount = RocketSalvoCount(verClamped);
-                rocketManaCost = .04f * (1f - .09f * effClamped);
+                rocketManaCost = .04f * (1f - .09f * effClamped) * manaMult;
             }
             if (verClamped >= 3)
             {
-                mortarTicksToFire = MortarCooldownTicks(verClamped);
+                mortarTicksToFire = Mathf.RoundToInt(MortarCooldownTicks(verClamped) * cdMult);
                 mortarMaxRange = 180 + ((verClamped - 3) * 12);
-                mortarManaCost = .08f * (1f - .09f * effClamped);
+                mortarManaCost = .08f * (1f - .09f * effClamped) * manaMult;
             }
             initialized = true;
         }
@@ -176,7 +180,8 @@ namespace TorannMagic
             summoned.Temporary = true;
             summoned.TicksToDestroy = duration;
             StatDefOf.MaxHitPoints.Worker.ClearCacheForThing(this);
-            HitPoints = MaxHitPoints;
+            bool fortified = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_TechnoTurret") == "fortified_shell";
+            HitPoints = fortified ? Mathf.RoundToInt(MaxHitPoints * 1.50f) : MaxHitPoints;
         }
 
         public override void SpawnSetup(Map map, bool respawningAfterLoad)
@@ -186,15 +191,23 @@ namespace TorannMagic
             if (!initialized || gun == null) return;
             int pwrClamped = Mathf.Clamp(pwrVal, 0, 5);
             int verClamped = Mathf.Clamp(verVal, 0, 5);
+            bool overclock = ClassProgression.SpellMastery.ActiveIdForDefName(manPawn, "TM_TechnoTurret") == "overclock_grid";
             var verb = AttackVerb;
             var props = verb.verbProps.MemberwiseClone();
-            props.burstShotCount = Mathf.RoundToInt((6 + 1.2f * pwrClamped) * capturedScale);
+            props.burstShotCount = Mathf.RoundToInt((6 + 1.2f * pwrClamped) * capturedScale * (overclock ? 1.30f : 1f));
             props.warmupTime = Mathf.Max(0.1f, 1.5f * (1f - .06f * pwrClamped));
             props.range = Mathf.RoundToInt((35 + 3 * verClamped) * capturedScale);
             verb.verbProps = props;
         }
 
-        protected override float BurstCooldownTime() => initialized ? 4.5f - .3f * Mathf.Clamp(pwrVal, 0, 5) : base.BurstCooldownTime();
+        protected override float BurstCooldownTime()
+        {
+            if (!initialized) return base.BurstCooldownTime();
+            float cd = 4.5f - .3f * Mathf.Clamp(pwrVal, 0, 5);
+            if (ClassProgression.SpellMastery.ActiveIdForDefName(manPawn, "TM_TechnoTurret") == "overclock_grid")
+                cd *= 0.75f;
+            return cd;
+        }
 
         protected override void Tick()
         {
@@ -384,7 +397,8 @@ namespace TorannMagic
             var feedbackTarget = manPawn;
             if (ClassProgression.SpiritRebirthState.TryGet(manPawn, out var state))
                 feedbackTarget = state.HasValidHost(manPawn) ? state.Host : null;
-            if (this.HitPoints < 1 && feedbackTarget != null && !feedbackTarget.Dead)
+            if (this.HitPoints < 1 && feedbackTarget != null && !feedbackTarget.Dead
+                && ClassProgression.SpellMastery.ActiveIdForDefName(manPawn, "TM_TechnoTurret") != "fortified_shell")
             {
                 int rnd = Mathf.RoundToInt(Rand.Range(3, 5) - (.6f * Mathf.Clamp(this.effVal, 0, 5)));
                 for (int i = 0; i < rnd; i++)

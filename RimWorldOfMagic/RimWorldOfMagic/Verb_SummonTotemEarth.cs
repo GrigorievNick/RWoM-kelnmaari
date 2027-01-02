@@ -11,8 +11,10 @@ namespace TorannMagic
         protected override void Configure(Building totem, Pawn owner, int power, int versatility)
         {
             var structure = (Building_TMTotem_Earth)totem;
-            structure.pwrVal = power;
+            bool quake = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_SummonTotemEarth") == "toteme_quake";
+            structure.pwrVal = power + (quake ? 1 : 0);
             structure.verVal = versatility;
+            if (quake) structure.bonusRange = 1.5f;
         }
     }
 }

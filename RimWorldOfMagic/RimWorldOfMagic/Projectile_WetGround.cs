@@ -21,7 +21,7 @@ namespace TorannMagic
 
             IntVec3 c = cellRect.CenterCell;
             TerrainDef terrain;
-            float radius = this.def.projectile.explosionRadius;
+            float radius = this.def.projectile.explosionRadius + (ClassProgression.SpellMastery.ActiveIdForDefName(launcher as Pawn, "TM_WetGround") == "wetg_wide" ? 1.5f : 0f);
 
             IEnumerable<IntVec3> cells = ClassProgression.FiniteSkillEffects.Area(c, radius, map, ClassProgression.FiniteSkillTrees.Rank(launcher as Pawn, "TM_WetGround", 0), cell => cell.GetTerrain(map).defName is "Sand" or "Gravel" or "SoftSand");
             foreach (IntVec3 curCell in cells)

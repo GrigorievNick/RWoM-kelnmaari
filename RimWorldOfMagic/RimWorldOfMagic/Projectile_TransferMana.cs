@@ -57,6 +57,7 @@ namespace TorannMagic
                     float restored = (paid || def?.defName == "Projectile_TransferMana" || localAbilityDef == TorannMagicDefOf.TM_TransferMana)
                         ? ClassProgression.FiniteSkillEffects.Transfer(manaPaid, baseline, lossRank)
                         : baseline;
+                    if (ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_TransferMana") == "xmana_generous") restored *= 1.30f;
                     compHitPawn.Mana.CurLevel += restored;
                     manaPaid = 0f;
                     if (hitPawn.Spawned && hitPawn.Map != null)

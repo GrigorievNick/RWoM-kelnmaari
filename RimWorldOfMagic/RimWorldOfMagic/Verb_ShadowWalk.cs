@@ -98,16 +98,27 @@ namespace TorannMagic
                         ModOptions.Constants.SetPawnInFlight(false);
                     }
                     bool practiced = CompleteCrossing(Ability, targetPawn, map, cell);
-                    if (practiced || pwrVal > 0)
+                    string swM = ClassProgression.SpellMastery.ActiveIdForDefName(p, "TM_ShadowWalk");
+                    if (practiced || pwrVal > 0 || swM == "ambush_blade")
                     {
                         HealthUtility.AdjustSeverity(p, TorannMagicDefOf.TM_ShadowCloakHD, .5f);
                         Hediff cloakHd = p.health.hediffSet.GetFirstHediffOfDef(TorannMagicDefOf.TM_ShadowCloakHD);
                         HediffComp_Disappears hdComp = cloakHd?.TryGetComp<HediffComp_Disappears>();
                         if (hdComp != null)
                         {
-                            hdComp.ticksToDisappear = 60 + (60 * pwrVal) + (practiced ? 60 : 0);
+                            hdComp.ticksToDisappear = 60 + (60 * pwrVal) + (practiced ? 60 : 0) + (swM == "ambush_blade" ? 120 : 0);
                         }
                         TorannMagicMod.RefreshPawnInvisibility(p, cloakHd);
+                    }
+                    if (swM == "ambush_blade" && targetPawn.Faction != p.Faction)
+                        TM_Action.DamageEntities(targetPawn, null, 4f, TMDamageDefOf.DamageDefOf.TM_Shadow, p);
+                    else if (swM == "ghost_step")
+                        TM_Action.DoAction_HealPawn(p, p, 1, 6);
+                    else if (swM == "eclipse_veil")
+                    {
+                        ThingDef efog = TorannMagicDefOf.Fog_Shadows;
+                        if (efog?.gas != null) { efog.gas.expireSeconds.min = 4; efog.gas.expireSeconds.max = 5; }
+                        GenExplosion.DoExplosion(p.Position, p.Map, 2f, TMDamageDefOf.DamageDefOf.TM_Toxin, caster, 0, 0, TMDamageDefOf.DamageDefOf.TM_Toxin.soundExplosion, null, null, null, efog, 1f, 1, GasType.BlindSmoke, null, 255, false, null, 0f, 0, 0f, false);
                     }
                     if (verVal > 0)
                     {

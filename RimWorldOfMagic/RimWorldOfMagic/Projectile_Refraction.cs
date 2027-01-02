@@ -135,7 +135,9 @@ namespace TorannMagic
                 if (!this.wallActive && this.secondTarget.IsValid)
                 {
                     this.age = 0;
-                    this.duration = 1500 + (verVal * 150);
+                    string refM = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_Refraction");
+                    this.duration = Mathf.RoundToInt((1500 + (verVal * 150)) * (refM == "refraction_endure" ? 1.35f : 1f));
+                    if (refM == "refraction_prism") this.wallEnergy *= 1.40f;
                     this.wallActive = true;
                     this.wallStart = base.Position.ToVector3Shifted();
                     this.wallEnd = this.secondTarget.Cell.ToVector3Shifted();
@@ -216,7 +218,10 @@ namespace TorannMagic
                                 targetCell.x += Mathf.RoundToInt(Rand.Range(-fMissVar, fMissVar) * targetRange);
                                 targetCell.z += Mathf.RoundToInt(Rand.Range(-fMissVar, fMissVar) * targetRange);
                                 TM_CopyAndLaunchProjectile.CopyAndLaunchThingFromPosition(proj.def, proj.Launcher, wallPositions[k], this.Map, targetCell.ClampInsideMap(Map), initialTarget, ProjectileHitFlags.All);
-                                this.wallEnergy -= proj.def.projectile.GetDamageAmount(1f, null);
+                                float allyCost = proj.def.projectile.GetDamageAmount(1f, null);
+                                if (ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_Refraction") == "refraction_anima")
+                                    allyCost *= 0.5f;
+                                this.wallEnergy -= allyCost;
                             }
                             if (wallEnergy <= 0f) { age = duration + 1; Destroy(); return; }
                         }

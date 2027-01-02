@@ -47,7 +47,10 @@ namespace TorannMagic
             int Rank(string suffix) => hosted ? ClassProgression.SpiritHostedSummons.PackRank(caster, def, suffix)
                 : TM_Calc.GetSkillLevel(caster, def, suffix);
             int pwrVal = Rank("_pwr"), verVal = Rank("_ver"), effVal = Rank("_eff");
-            int summonCount = 5 + verVal;
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_SpiritWolves");
+            int summonCount = 5 + verVal + (mastery == "wolves_alpha" ? 2 : mastery == "wolves_wild" ? 1 : 0);
+            float durMult = mastery == "wolves_endure" ? 1.40f : 1f;
+            float enrageBonus = mastery == "wolves_alpha" ? 0.25f : 0f;
             var enemies = map.mapPawns.AllPawnsSpawned.Where(p => !p.Dead && !p.Downed && !p.IsPrisoner &&
                 p.Faction != null && p.Faction.HostileTo(caster.Faction)).ToList();
             var openCells = cellList.Where(c => c.GetFirstPawn(map) == null).InRandomOrder().Take(summonCount).ToList();
@@ -57,7 +60,7 @@ namespace TorannMagic
             {
                 var cell = i < openCells.Count ? openCells[i] : cellList.RandomElement();
                 FleckMaker.ThrowSmoke(cell.ToVector3Shifted(),map,Rand.Range(3f,4f));
-                var newPawn = TM_Action.SingleSpawnLoop(caster,wolf,cell,map,Rand.Range(1000,1200) + 120*effVal,true,false,caster.Faction,false);
+                var newPawn = TM_Action.SingleSpawnLoop(caster,wolf,cell,map,Mathf.RoundToInt((Rand.Range(1000,1200) + 120*effVal) * durMult),true,false,caster.Faction,false);
                 if (!(newPawn is Pawn animal) || !animal.Spawned) continue;
                 spawned++;
                 if (animal.playerSettings != null)
@@ -65,7 +68,7 @@ namespace TorannMagic
                     animal.playerSettings.hostilityResponse = HostilityResponseMode.Attack;
                     animal.playerSettings.medCare = MedicalCareCategory.NoCare;
                 }
-                HealthUtility.AdjustSeverity(animal, TorannMagicDefOf.TM_EnrageHD, .2f + (.1f * pwrVal));
+                HealthUtility.AdjustSeverity(animal, TorannMagicDefOf.TM_EnrageHD, .2f + (.1f * pwrVal) + enrageBonus);
                 for (int j = 0; j < 3; j++)
                 {
                     FleckMaker.ThrowSmoke(animal.Position.ToVector3Shifted(), map, Rand.Range(.5f, 1.1f));

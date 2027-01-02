@@ -189,7 +189,7 @@ namespace TorannMagic.ClassProgression
             foreach(var p in patients)
             {
                 if(!Candidate(pawn,p) || !p.health.hediffSet.hediffs.Any(h=>h is Hediff_ApothecaryDressing d && d.doctor==pawn)) continue;
-                float remaining=5f;
+                float remaining = SpellMastery.ActiveIdForDefName(Source, ApothecaryMartialPath.Kit) == "goldenhr_triage" ? 7f : 5f;
                 foreach(var wound in p.health.hediffSet.hediffs.Where(ApothecaryEpisodes.Wound).OrderByDescending(h=>h.Severity).ToList())
                 {
                     float heal=Mathf.Min(remaining,wound.Severity);

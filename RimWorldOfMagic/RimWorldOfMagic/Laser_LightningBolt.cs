@@ -29,6 +29,17 @@ namespace TorannMagic
 
         protected override void Impact(Thing hitThing, bool blockedByShield = false)
         {
+            if (def?.defName == "Laser_FrostRay" && hitThing != null && !blockedByShield)
+            {
+                Pawn caster = projected ? source : (launcher as Pawn);
+                string fm = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_FrostRay");
+                float fBonus = fm == "frostray_pierce" ? 0.30f : (fm == "frostray_void" ? 0.15f : 0f);
+                if (fBonus > 0f)
+                {
+                    int extraDmg = Mathf.RoundToInt(def.projectile.GetDamageAmount(1, null) * fBonus);
+                    hitThing.TakeDamage(new DamageInfo(def.projectile.damageDef, extraDmg, 0f, ExactRotation.eulerAngles.y, caster, null, equipmentDef));
+                }
+            }
             if (!projected) { base.Impact(hitThing, blockedByShield); return; }
             // The beam animates from the body. Its real damage and native battle log
             // resolve on the soul even after the body releases it.
@@ -104,10 +115,12 @@ namespace TorannMagic
             bool flag = hitThing != null;
             if (flag)
             {
-                int DamageAmount = Mathf.RoundToInt(this.def.projectile.GetDamageAmount(1,null) + (pwrVal * 6)* this.arcaneDmg);
+                string lm = ClassProgression.SpellMastery.ActiveIdForDefName(this.launcher as Pawn, "TM_LightningBolt");
+                float lDmg = lm == "arc_overload" ? 1.25f : (lm == "storm_catalyst" ? 1.15f : 1f);
+                int DamageAmount = Mathf.RoundToInt((this.def.projectile.GetDamageAmount(1,null) + (pwrVal * 6) * this.arcaneDmg) * lDmg);
                 DamageInfo dinfo = new DamageInfo(this.def.projectile.damageDef, DamageAmount, 1, this.ExactRotation.eulerAngles.y, this.launcher, null, this.equipmentDef, DamageInfo.SourceCategory.ThingOrUnknown);
                 ClassProgression.LightningTrials.Damage(this, hitThing, dinfo, ClassProgression.LightningTrials.Spell.Bolt);
-                if(Rand.Chance(.6f))
+                if (lm == "storm_catalyst" || Rand.Chance(.6f))
                 {
                     DamageInfo dinfo2 = new DamageInfo(DamageDefOf.Stun, DamageAmount/4, 1, this.ExactRotation.eulerAngles.y, this.launcher, null, this.equipmentDef, DamageInfo.SourceCategory.ThingOrUnknown);
                     hitThing.TakeDamage(dinfo2);
@@ -137,9 +150,13 @@ namespace TorannMagic
                 SoundInfo info = SoundInfo.InMap(new TargetInfo(base.Position, base.Map, false), MaintenanceType.None);
                 SoundDefOf.Thunder_OnMap.PlayOneShot(info);
             }
-            CellRect cellRect = CellRect.CenteredOn(hitThing?.Position ?? this.Position, 2);
+            string lmChain = ClassProgression.SpellMastery.ActiveIdForDefName(this.launcher as Pawn, "TM_LightningBolt");
+            int chainRad = lmChain == "storm_chain" ? 3 : 2;
+            float chainMult = lmChain == "storm_chain" ? 1.50f : 1f;
+            CellRect cellRect = CellRect.CenteredOn(hitThing?.Position ?? this.Position, chainRad);
             cellRect.ClipInsideMap(map);
-            for (int i = 0; i < Rand.Range(verVal, verVal * 4); i++)
+            int staticCount = Mathf.RoundToInt(Rand.Range(verVal, verVal * 4) * chainMult);
+            for (int i = 0; i < staticCount; i++)
             {
                 IntVec3 randomCell = cellRect.RandomCell;
                 this.StaticExplosion(randomCell, map, 0.4f);

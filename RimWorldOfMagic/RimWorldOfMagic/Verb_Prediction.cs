@@ -41,6 +41,9 @@ namespace TorannMagic
                 if (effect == null) return false;
                 effect.projectedOwner = owner == body ? null : owner;
                 ClassProgression.ChronomancerTrials.CompletePrediction(trial);
+                if (ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Prediction") == "prediction_void" && body.Map != null
+                    && AetherFlow.MapComponent_AetherFlow.For(body.Map)?.SampleCell(body.Position).Density >= 0.90f && body.needs?.rest != null)
+                    body.needs.rest.CurLevel += 0.08f;
                 AutoCast.AutocastPolicy.SetAutocast(comp,power,true);
             }
             return true;

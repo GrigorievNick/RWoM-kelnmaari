@@ -266,13 +266,16 @@ namespace TorannMagic
                         CellRect cellRect = CellRect.CenteredOn(curPawnTarg.Position, 2);
                         cellRect.ClipInsideMap(base.Map);
                         DrawStrike(center, curPawnTarg.Position.ToVector3());
+                        string em = ClassProgression.SpellMastery.ActiveIdForDefName(this.pawn, "TM_EyeOfTheStorm");
+                        float eDmg = em == "entropy_surge" ? 1.30f : (em == "prismatic_flux" ? 1.15f : 1f);
+                        float eDelay = em == "stabilized_flux" ? 0.80f : 1f;
                         for (int k = 0; k < Rand.Range(1, 8); k++)
                         {
                             IntVec3 randomCell = cellRect.RandomCell;
-                            GenExplosion.DoExplosion(randomCell, base.Map, Rand.Range(.4f, .8f), TMDamageDefOf.DamageDefOf.TM_Lightning, this.launcher, Mathf.RoundToInt(Rand.Range(5 + pwrVal, 9 + 3 * pwrVal) * this.arcaneDmg), 0, SoundDefOf.Thunder_OnMap, null, null, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0.1f, true);
+                            GenExplosion.DoExplosion(randomCell, base.Map, Rand.Range(.4f, .8f), TMDamageDefOf.DamageDefOf.TM_Lightning, this.launcher, Mathf.RoundToInt(Rand.Range(5 + pwrVal, 9 + 3 * pwrVal) * this.arcaneDmg * eDmg), 0, SoundDefOf.Thunder_OnMap, null, null, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0.1f, true);
                         }
-                        GenExplosion.DoExplosion(curPawnTarg.Position, base.Map, 1f, TMDamageDefOf.DamageDefOf.TM_Lightning, this.launcher, Mathf.RoundToInt(Rand.Range(5 + pwrVal, 9 + 3 * pwrVal) * this.arcaneDmg), 0, SoundDefOf.Thunder_OffMap, null, null, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0.1f, true);
-                        this.lastStrike = this.age + (this.maxStrikeDelay - (int)Rand.Range(0 + (pwrVal * 20), 50 + (pwrVal * 10)));
+                        GenExplosion.DoExplosion(curPawnTarg.Position, base.Map, 1f, TMDamageDefOf.DamageDefOf.TM_Lightning, this.launcher, Mathf.RoundToInt(Rand.Range(5 + pwrVal, 9 + 3 * pwrVal) * this.arcaneDmg * eDmg), 0, SoundDefOf.Thunder_OffMap, null, null, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0.1f, true);
+                        this.lastStrike = this.age + Mathf.RoundToInt((this.maxStrikeDelay - (int)Rand.Range(0 + (pwrVal * 20), 50 + (pwrVal * 10))) * eDelay);
                     }
                     else
                     {
@@ -316,14 +319,17 @@ namespace TorannMagic
                     CellRect cellRect = CellRect.CenteredOn(curBldgTarg.Position, 1);
                     cellRect.ClipInsideMap(base.Map);
                     DrawStrike(center, curBldgTarg.Position.ToVector3());
+                    string emB = ClassProgression.SpellMastery.ActiveIdForDefName(this.pawn, "TM_EyeOfTheStorm");
+                    float eDmgB = emB == "entropy_surge" ? 1.30f : (emB == "prismatic_flux" ? 1.15f : 1f);
+                    float eDelayB = emB == "stabilized_flux" ? 0.80f : 1f;
                     for (int k = 0; k < Rand.Range(1, 8); k++)
                     {
                         IntVec3 randomCell = cellRect.RandomCell;
-                        GenExplosion.DoExplosion(randomCell, base.Map, Rand.Range(.2f, .6f), TMDamageDefOf.DamageDefOf.TM_Lightning, this.launcher, Mathf.RoundToInt(Rand.Range(3 + 3 * pwrVal, 7 + 5 * pwrVal) * this.arcaneDmg), 0, SoundDefOf.Thunder_OffMap, null, null, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0.1f, true);
+                        GenExplosion.DoExplosion(randomCell, base.Map, Rand.Range(.2f, .6f), TMDamageDefOf.DamageDefOf.TM_Lightning, this.launcher, Mathf.RoundToInt(Rand.Range(3 + 3 * pwrVal, 7 + 5 * pwrVal) * this.arcaneDmg * eDmgB), 0, SoundDefOf.Thunder_OffMap, null, null, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0.1f, true);
 
                     }
-                    GenExplosion.DoExplosion(curBldgTarg.Position, base.Map, 1f, TMDamageDefOf.DamageDefOf.TM_Lightning, this.launcher, Mathf.RoundToInt(Rand.Range(10 + 3 * pwrVal, 25 + 5 * pwrVal) * this.arcaneDmg), 0, SoundDefOf.Thunder_OffMap, null, null, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0.1f, true);
-                    this.lastStrikeBldg = this.age + (this.maxStrikeDelayBldg - (int)Rand.Range(0 + (pwrVal * 10), (pwrVal * 15)));
+                    GenExplosion.DoExplosion(curBldgTarg.Position, base.Map, 1f, TMDamageDefOf.DamageDefOf.TM_Lightning, this.launcher, Mathf.RoundToInt(Rand.Range(10 + 3 * pwrVal, 25 + 5 * pwrVal) * this.arcaneDmg * eDmgB), 0, SoundDefOf.Thunder_OffMap, null, null, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0.1f, true);
+                    this.lastStrikeBldg = this.age + Mathf.RoundToInt((this.maxStrikeDelayBldg - (int)Rand.Range(0 + (pwrVal * 10), (pwrVal * 15))) * eDelayB);
                 }
                 else
                 {

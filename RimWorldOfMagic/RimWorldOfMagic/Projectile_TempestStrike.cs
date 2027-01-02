@@ -31,7 +31,8 @@ namespace TorannMagic
 
                     if (victim != null && comp != null)
                     {
-                        TM_Action.DamageEntities(victim, null, GetWeaponDmg(pawn) * ClassProgression.FiniteSkillEffects.Factor(pawn, "TM_TempestStrike", 0, .03f), this.def.projectile.damageDef, pawn);
+                        float tstMult = ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_TempestStrike") == "tstk_keen" ? 1.25f : 1f;
+                        TM_Action.DamageEntities(victim, null, GetWeaponDmg(pawn) * tstMult * ClassProgression.FiniteSkillEffects.Factor(pawn, "TM_TempestStrike", 0, .03f), this.def.projectile.damageDef, pawn);
                         TM_MoteMaker.ThrowBloodSquirt(victim.DrawPos, victim.Map, .8f);
                     }
                 }

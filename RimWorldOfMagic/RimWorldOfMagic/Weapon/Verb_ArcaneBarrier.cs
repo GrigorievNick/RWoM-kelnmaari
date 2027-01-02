@@ -129,7 +129,7 @@ namespace TorannMagic.Weapon
                 Thing thing = ThingMaker.MakeThing(def, stuff);
                 if (thing is Building_TMBarrier barrier)
                 {
-                    barrier.strength = ClassProgression.FiniteSkillEffects.Factor(CasterPawn, "TM_ArcaneBarrier", 0, .05f);
+                    barrier.strength = ClassProgression.FiniteSkillEffects.Factor(CasterPawn, "TM_ArcaneBarrier", 0, .05f) * (ClassProgression.SpellMastery.ActiveIdForDefName(CasterPawn, "TM_ArcaneBarrier") == "abarrier_fort" ? 1.35f : 1f);
                     barrier.HitPoints = Mathf.RoundToInt(barrier.HitPoints * barrier.strength);
                     var life = barrier.TryGetComp<CompLifespan>();
                     if (life != null) life.age -= Mathf.RoundToInt(life.Props.lifespanTicks * .05f *

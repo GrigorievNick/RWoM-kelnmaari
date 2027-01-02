@@ -31,10 +31,14 @@ namespace TorannMagic
             if (comp == null) return;
             if (!projected) ReadRaiseRanks(comp.MagicData);
 
+            string raiseMastery = ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_RaiseUndead");
+            float raiseRadius = this.def.projectile.explosionRadius * (raiseMastery == "raise_mass" ? 1.35f : 1f);
+            float undeadSevBonus = raiseMastery == "raise_robust" ? 0.5f : 0f;
+
             Thing corpseThing = null;
             
             IntVec3 curCell;
-            IEnumerable<IntVec3> targets = GenRadial.RadialCellsAround(center, this.def.projectile.explosionRadius, true);
+            IEnumerable<IntVec3> targets = GenRadial.RadialCellsAround(center, raiseRadius, true);
             foreach (IntVec3 targetCell in targets)
             {
                 curCell = targetCell;
@@ -66,6 +70,8 @@ namespace TorannMagic
                                 {
                                     rotStage += compRottable.RotProgressPct;
                                 }
+                                if (raiseMastery == "raise_robust") rotStage *= 0.5f;
+                                else if (raiseMastery == "raise_miasma") rotStage = Mathf.Max(0f, rotStage - 0.35f);
                                 bool flag_SL = false;
                                 if (undeadPawn.def.defName == "SL_Runner" || undeadPawn.def.defName == "SL_Peon" || undeadPawn.def.defName == "SL_Archer" || undeadPawn.def.defName == "SL_Hero")
                                 {
@@ -112,7 +118,7 @@ namespace TorannMagic
                                         {
                                             RemoveHediffsAddictionsAndPermanentInjuries(undeadPawn);
                                             HealthUtility.AdjustSeverity(undeadPawn, TorannMagicDefOf.TM_UndeadAnimalHD, -4f);
-                                            HealthUtility.AdjustSeverity(undeadPawn, TorannMagicDefOf.TM_UndeadAnimalHD, .5f + verVal);
+                                            HealthUtility.AdjustSeverity(undeadPawn, TorannMagicDefOf.TM_UndeadAnimalHD, .5f + verVal + undeadSevBonus);
                                             BindServant(comp, previousOwner, undeadPawn, TorannMagicDefOf.TM_UndeadAnimalHD);
                                             HealthUtility.AdjustSeverity(undeadPawn, HediffDef.Named("TM_UndeadStageHD"), -2f);
                                             HealthUtility.AdjustSeverity(undeadPawn, HediffDef.Named("TM_UndeadStageHD"), rotStage);
@@ -194,7 +200,7 @@ namespace TorannMagic
                                             RemoveGenes(undeadPawn);
                                             TM_Action.TryCopyIdeo(pawn, undeadPawn);
                                             HealthUtility.AdjustSeverity(undeadPawn, TorannMagicDefOf.TM_UndeadHD, -4f);
-                                            HealthUtility.AdjustSeverity(undeadPawn, TorannMagicDefOf.TM_UndeadHD, .5f + verVal);
+                                            HealthUtility.AdjustSeverity(undeadPawn, TorannMagicDefOf.TM_UndeadHD, .5f + verVal + undeadSevBonus);
                                             BindServant(comp, previousOwner, undeadPawn, TorannMagicDefOf.TM_UndeadHD);
                                             HealthUtility.AdjustSeverity(undeadPawn, HediffDef.Named("TM_UndeadStageHD"), -2f);
                                             HealthUtility.AdjustSeverity(undeadPawn, HediffDef.Named("TM_UndeadStageHD"), rotStage);

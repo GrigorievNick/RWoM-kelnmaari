@@ -76,7 +76,8 @@ namespace TorannMagic
                 verVal = 2;
                 pwrVal = 3;
             }
-            duration = 1800 + Mathf.RoundToInt(600 * verVal * arcaneDmg);
+            string polyM = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Polymorph");
+            duration = Mathf.RoundToInt((1800 + Mathf.RoundToInt(600 * verVal * arcaneDmg)) * (polyM == "deft_shift" ? 1.25f : 1f));
             bool attempted = false;
             bool flag2 = this.UseAbilityProps.AbilityTargetCategory != AbilityTargetCategory.TargetAoE && this.TargetsAoE.Count > 1;
             if (flag2)
@@ -106,6 +107,8 @@ namespace TorannMagic
                         {
                             enchantChance = (.0f + (.2f * pwrVal) * TM_Calc.GetSpellSuccessChance(owner, newPawn));
                         }
+                        if (polyM == "wild_hex") enchantChance += 0.20f;
+                        else if (polyM == "void_transmute") enchantChance += 0.10f;
                         if (Rand.Chance(enchantChance) && newPawn.GetComp<CompPolymorph>() != null)
                         { 
                             bool drafted = newPawn.Drafted;

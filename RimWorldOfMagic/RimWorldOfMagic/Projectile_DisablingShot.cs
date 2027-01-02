@@ -28,6 +28,8 @@ namespace TorannMagic
             if (Rand.Chance(shotBound ? accuracy : body.GetStatValue(StatDefOf.ShootingAccuracyPawn)))
             {
                 int dmg = (this.def.projectile.GetDamageAmount(1, null));
+                if (ClassProgression.SpellMastery.ActiveIdForDefName(EffectOwner as Pawn, "TM_DisablingShot") == "disshot_shock")
+                    dmg = UnityEngine.Mathf.RoundToInt(dmg * 1.40f);
                 if (victim.RaceProps.IsFlesh)
                 {
                     System.Random rnd = new System.Random();

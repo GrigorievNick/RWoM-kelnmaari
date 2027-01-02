@@ -72,6 +72,10 @@ namespace TorannMagic
                     projected && (!ClassProgression.SpiritRebirthState.TryGetPossessingSpirit(pawn, out var held) || held != SourcePawn))
                 { age = duration; Destroy(); return; }
                 this.draftFlag = this.pawn.drafter != null ? this.pawn.Drafted : false;
+                string lsM = ClassProgression.SpellMastery.ActiveIdForDefName(SourcePawn ?? pawn, "TM_LightSkip");
+                if (lsM == "lightskip_swift") this.duration = 25;
+                else if (lsM == "lightskip_ley" && AetherFlow.MapComponent_AetherFlow.For(Map)?.SampleCell(Position).Density >= 0.85f && pawn?.needs?.rest != null)
+                    pawn.needs.rest.CurLevel += 0.08f;
                 this.initialized = true;
             }
 

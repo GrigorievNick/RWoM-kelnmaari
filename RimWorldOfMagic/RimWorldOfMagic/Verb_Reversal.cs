@@ -63,6 +63,8 @@ namespace TorannMagic
             if (body == null || body.Dead || comp == null) return false;
             int rank = comp.MightData.MightPowerSkill_Reversal.FirstOrDefault(skill => skill.label == "TM_Reversal_pwr")?.level ?? 0;
             float strength = (8 + 2 * rank) * comp.mightPwr;
+            if (ClassProgression.SpellMastery.ActiveIdForDefName(source, "TM_Reversal") == "mirror_edge")
+                strength *= 1.25f;
             return Strengthen(body,source,strength);
         }
 

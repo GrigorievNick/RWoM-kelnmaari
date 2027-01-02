@@ -93,8 +93,11 @@ namespace TorannMagic
 
                 IntVec3 centerCell = cellRect.CenterCell;
 
+                string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_SummonMinion");
+                float durMult = mastery == "minion_eternal" ? 1.50f : mastery == "minion_void" ? 1.25f : 1f;
                 duration += (verVal * durationMultiplier);
-                duration = (int)(duration * (source?.Scale ?? comp.arcaneDmg));
+                duration = (int)(duration * (source?.Scale ?? comp.arcaneDmg) * durMult);
+                int extraCount = mastery == "minion_brood" ? 1 : 0;
                 
                 spawnThing.factionDef = TorannMagicDefOf.TM_SummonedFaction;
                 spawnThing.spawnCount = 1;
@@ -102,7 +105,7 @@ namespace TorannMagic
 
                 if (pwrVal >= 2)
                 {
-                    for (int i = 0; i < pwrVal - 1; i++)
+                    for (int i = 0; i < pwrVal - 1 + extraCount; i++)
                     {
                         spawnThing.def = TorannMagicDefOf.TM_GreaterMinionR;
                         spawnThing.kindDef = PawnKindDef.Named("TM_GreaterMinion");
@@ -114,7 +117,7 @@ namespace TorannMagic
                 }
                 else
                 {
-                    for (int i = 0; i < pwrVal + 1; i++)
+                    for (int i = 0; i < pwrVal + 1 + extraCount; i++)
                     {
                         spawnThing.def = TorannMagicDefOf.TM_MinionR;
                         spawnThing.kindDef = PawnKindDef.Named("TM_Minion");
@@ -195,7 +198,8 @@ namespace TorannMagic
                         var live = new HashSet<Thing>();
                         comp.summonedMinions.RemoveAll(t => !(t is Pawn p) || p.Dead || p.Destroyed ||
                             (p is TMPawnSummoned summon && summon.Spawner != null && summon.Spawner != pawn) || !live.Add(p));
-                        while (comp.summonedMinions.Count >= 4)
+                        int maxMinions = ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_SummonMinion") == "minion_brood" ? 5 : 4;
+                        while (comp.summonedMinions.Count >= maxMinions)
                         {
                             var oldest = comp.summonedMinions[0];
                             comp.summonedMinions.RemoveAt(0);

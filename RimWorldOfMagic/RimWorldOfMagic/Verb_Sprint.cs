@@ -63,7 +63,10 @@ namespace TorannMagic
             }
             else
             {
-                Native(pawn, TorannMagicDefOf.TM_HediffSprint, .5f + TM_Calc.GetSkillPowerLevel(CasterPawn, def));
+                float sprintSev = .5f + TM_Calc.GetSkillPowerLevel(CasterPawn, def);
+                if (ClassProgression.SpellMastery.ActiveIdForDefName(CasterPawn, "TM_Sprint") == "sprint_surge")
+                    sprintSev *= 1.30f;
+                Native(pawn, TorannMagicDefOf.TM_HediffSprint, sprintSev);
                 FleckMaker.ThrowDustPuff(pawn.Position, pawn.Map, 1f);
                 if (comp?.MightData != null) Burst(pawn, Rank(def), Native);
             }

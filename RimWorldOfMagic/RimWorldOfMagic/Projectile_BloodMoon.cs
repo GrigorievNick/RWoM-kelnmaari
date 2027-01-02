@@ -128,8 +128,10 @@ namespace TorannMagic
                     effVal = data?.MagicPowerSkill_BloodMoon.FirstOrDefault(x => x.label == "TM_BloodMoon_eff")?.level ?? 0;
                     arcaneDmg = (magic?.arcaneDmg ?? 1f) * (1f + .1f * gift);
                 }
-                this.attackFrequency *= (1 - (.05f * effVal));
-                this.duration = Mathf.RoundToInt(this.duration + (this.duration * .1f * verVal));
+                string bmMastery = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_BloodMoon");
+                this.attackFrequency *= (1 - (.05f * effVal)) * (bmMastery == "bloodmoon_frenzy" ? 0.75f : 1f);
+                float durMult = bmMastery == "bloodmoon_eclipse" ? 1.35f : bmMastery == "bloodmoon_miasma" ? 1.15f : 1f;
+                this.duration = Mathf.RoundToInt((this.duration + (this.duration * .1f * verVal)) * durMult);
 
                 this.angle = Rand.Range(-2f, 2f);
                 this.radius = this.def.projectile.explosionRadius;
@@ -182,7 +184,8 @@ namespace TorannMagic
                             var target = victims[i];
                             if (target?.Spawned == true && !target.Dead && target.Map == map)
                             {
-                                TM_Action.DamageEntities(target,null,Mathf.RoundToInt(Rand.Range(5,8) * wolfDmg[i] * arcaneDmg),DamageDefOf.Bite,caster);
+                                float bmDmgMult = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_BloodMoon") == "bloodmoon_frenzy" ? 1.30f : ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_BloodMoon") == "bloodmoon_miasma" ? 1.15f : 1f;
+                                TM_Action.DamageEntities(target,null,Mathf.RoundToInt(Rand.Range(5,8) * wolfDmg[i] * arcaneDmg * bmDmgMult),DamageDefOf.Bite,caster);
                                 if (target.Spawned) TM_MoteMaker.ThrowBloodSquirt(target.DrawPos,map,Rand.Range(.6f,1f));
                             }
                             victims.RemoveAt(i);

@@ -48,6 +48,8 @@ namespace TorannMagic
             {
                 float potency = medicalThing.GetStatValue(StatDefOf.MedicalPotency);
                 float supplyGain = 20f * potency * potency;
+                if (ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_MedicalSupply") == "medsup_yield")
+                    supplyGain *= 1.35f;
                 if (!medicalThing.DestroyedOrNull() && medicalThing.stackCount <= 0)
                 {
                     medicalThing.Destroy(DestroyMode.Vanish);

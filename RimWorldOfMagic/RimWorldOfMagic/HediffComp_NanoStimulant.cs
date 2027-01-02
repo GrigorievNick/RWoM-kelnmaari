@@ -14,6 +14,7 @@ namespace TorannMagic
 
         private bool initialized = false;
         internal int durationRank;
+        internal string masteryId;
         private int age = 0;
         private int duration = 1500;
         private int hediffPwr = 0;
@@ -41,7 +42,8 @@ namespace TorannMagic
             if (spawned)
             {
                 this.hediffPwr = Mathf.RoundToInt(this.parent.Severity);
-                this.duration = Mathf.RoundToInt((1500 + 60 * hediffPwr) * (1f + .05f * durationRank));
+                float durMult = masteryId == "nanostim_surge" ? 1.35f : 1f;
+                this.duration = Mathf.RoundToInt((1500 + 60 * hediffPwr) * (1f + .05f * durationRank) * durMult);
             }
         }
 
@@ -62,7 +64,8 @@ namespace TorannMagic
             
             if (age == duration)
             {
-                HealthUtility.AdjustSeverity(base.Pawn, HediffDef.Named("TM_NanoStimulantWithdrawalHD"), 1 - (.03f * this.hediffPwr));
+                float wdMult = masteryId == "nanostim_clean" ? 0.50f : masteryId == "nanostim_anima" ? 0.75f : 1f;
+                HealthUtility.AdjustSeverity(base.Pawn, HediffDef.Named("TM_NanoStimulantWithdrawalHD"), (1 - (.03f * this.hediffPwr)) * wdMult);
                 Pawn pawn = base.Pawn as Pawn;
 
                 if (pawn == null) return;
@@ -88,7 +91,8 @@ namespace TorannMagic
                     .DistinctBy(injury => injury.Part, injuriesPerBodyPart)
                     .Take(injuriesToHeal);
 
-                float healAmount = pawn.IsColonist ? 2f + .35f * hediffPwr : 10f;
+                float healMult = masteryId == "nanostim_surge" ? 1.40f : 1f;
+                float healAmount = (pawn.IsColonist ? 2f + .35f * hediffPwr : 10f) * healMult;
                 float tendChance = .4f + .02f * hediffPwr;
                 foreach (Hediff_Injury injury in injuries)
                 {
@@ -103,6 +107,7 @@ namespace TorannMagic
         {
             base.CompExposeData();
             Scribe_Values.Look(ref durationRank, "durationRank");
+            Scribe_Values.Look(ref masteryId, "TM_nanoMastery");
             Scribe_Values.Look<bool>(ref this.initialized, "initialized", false, false);
             Scribe_Values.Look<int>(ref this.age, "age", 0, false);
             Scribe_Values.Look<int>(ref this.duration, "duration", 1500, false);

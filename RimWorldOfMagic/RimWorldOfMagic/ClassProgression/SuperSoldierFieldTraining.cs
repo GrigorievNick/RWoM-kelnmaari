@@ -103,7 +103,8 @@ namespace TorannMagic.ClassProgression
             if(wound==null || med==null) return false;
             var owner=SuperSoldierMartialPath.Owner(p);
             bool eligible=owner!=null && SuperSoldierMedicalTrial.EligibleTreatableWound(wound);
-            float quality=UnityEngine.Mathf.Clamp(med.GetStatValue(StatDefOf.MedicalPotency)*.4f * FiniteSkillEffects.Factor(owner, SuperSoldierMartialPath.Dressing, 0, .05f),.1f,.5f);
+            float fdMult = SpellMastery.ActiveIdForDefName(owner, SuperSoldierMartialPath.Dressing) == "fdress_sterile" ? 1.35f : 1f;
+            float quality=UnityEngine.Mathf.Clamp(med.GetStatValue(StatDefOf.MedicalPotency)*.4f * FiniteSkillEffects.Factor(owner, SuperSoldierMartialPath.Dressing, 0, .05f) * fdMult,.1f,fdMult > 1f ? .7f : .5f);
             med.SplitOff(1).Destroy();
             wound.Tended(quality,1f);
             if(eligible && !wound.TendableNow() && SuperSoldierMartialPath.Owner(p)==owner)

@@ -179,14 +179,17 @@ namespace TorannMagic
 
         public void HealLinkedPawnWounds()
         {
-            List<IntVec3> cellList = GenRadial.RadialCellsAround(this.linkedPawn.Position, .4f + this.bfbVer, true).ToList();
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(projectedOwner ?? linkedPawn, "TM_BloodForBlood");
+            float rad = .4f + this.bfbVer + (mastery == "bfb_tether" ? 2f : 0f);
+            float healMult = mastery == "bfb_drain" ? 1.40f : 1f;
+            List<IntVec3> cellList = GenRadial.RadialCellsAround(this.linkedPawn.Position, rad, true).ToList();
             for (int i =0; i< cellList.Count; i++)
             {
                 if (!cellList[i].InBounds(linkedPawn.Map)) continue;
                 Pawn healedPawn = cellList[i].GetFirstPawn(this.linkedPawn.Map);
                 if(healedPawn != null && healedPawn.Faction != null && healedPawn.Faction == linkedPawn.Faction)
                 {
-                    TM_Action.DoAction_HealPawn(this.linkedPawn, healedPawn, 1, (1f + .35f * this.bfbVer) * (1 + bleedRate) * this.arcaneDmg);
+                    TM_Action.DoAction_HealPawn(this.linkedPawn, healedPawn, 1, (1f + .35f * this.bfbVer) * (1 + bleedRate) * this.arcaneDmg * healMult);
                     if(healedPawn == linkedPawn)
                     {
                         Vector3 revDir = this.linkedPawn.DrawPos - (2 * this.directionToLinkedPawn);

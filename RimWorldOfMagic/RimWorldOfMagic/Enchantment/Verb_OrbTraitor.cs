@@ -44,7 +44,9 @@ namespace TorannMagic.Enchantment
                 {
                     if(traitor.Faction != null && traitor.Faction != this.CasterPawn.Faction && traitor.RaceProps.Humanlike)
                     {
-                        if (Rand.Chance(TM_Calc.GetSpellSuccessChance(this.CasterPawn, traitor, true)))
+                        float convictChance = TM_Calc.GetSpellSuccessChance(this.CasterPawn, traitor, true);
+                        if (ClassProgression.SpellMastery.ActiveIdForDefName(this.CasterPawn, "TM_Artifact_Conviction") == "convict_surge") convictChance = Mathf.Clamp01(convictChance * 1.25f);
+                        if (Rand.Chance(convictChance))
                         {
                             string letterLabel = "LetterLabelMessageRecruitSuccess".Translate();
                             int relationChange = Rand.RangeInclusive(-50, -20);

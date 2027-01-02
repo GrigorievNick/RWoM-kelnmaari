@@ -260,7 +260,11 @@ namespace TorannMagic.ClassProgression
             ProjectileHitFlags hitFlags,bool preventFriendlyFire=false,Thing equipment=null,ThingDef targetCoverDef=null)
         {
             var percent = SniperTraining.DamagePercent(SniperTraining.Rank(TechniqueOwner(launcher), breach: false));
-            shotDamage = Mathf.Max(1, Mathf.RoundToInt(def.projectile.GetDamageAmount(equipment) * percent / 100f * FiniteSkillEffects.Factor(TechniqueOwner(launcher), "TM_SniperAimedShot", 0, .03f)));
+            float aimM = 1f;
+            string aimId = SpellMastery.ActiveIdForDefName(TechniqueOwner(launcher), "TM_SniperAimedShot");
+            if (aimId == "aimed_heavy") aimM = 1.25f;
+            else if (aimId == "aimed_ley") aimM = 1.12f;
+            shotDamage = Mathf.Max(1, Mathf.RoundToInt(def.projectile.GetDamageAmount(equipment) * percent / 100f * FiniteSkillEffects.Factor(TechniqueOwner(launcher), "TM_SniperAimedShot", 0, .03f) * aimM));
             base.Launch(launcher,origin,usedTarget,intendedTarget,hitFlags,preventFriendlyFire,equipment,targetCoverDef);
         }
         public override void ExposeData()

@@ -320,7 +320,8 @@ namespace TorannMagic.ClassProgression
                     SpiritHostedMartial.Ready(actor,power,BladeMartialCast.Passage)
                 : Odyssey.ManualTravelSafety.CanPay(Ability);
             if (!canPay || !Odyssey.ManualTravelSafety.CanComplete(actor,actor.Map,landing)) return false;
-            if (!TryBuildStrikeDamage(actor, .9f, out var damage)) return false;
+            float strikeFactor = SpellMastery.ActiveIdForDefName(Ability?.Pawn ?? actor, "TM_BladePassage") == "bpass_keen" ? 1.15f : .9f;
+            if (!TryBuildStrikeDamage(actor, strikeFactor, out var damage)) return false;
             var origin = actor.Position;
             actor.Position = landing;
             actor.Notify_Teleported(endCurrentJob: false);
