@@ -85,7 +85,9 @@ namespace TorannMagic
                         pwrVal = pwr.level;
                     }
                 }
-                this.angle = Rand.Range(-12f, 12f);               
+                this.angle = Rand.Range(-12f, 12f);
+                if (ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_Resurrection") == "resurrect_swift")
+                    this.timeToRaise = 720;               
                 
                 IntVec3 curCell = base.Position;
 
@@ -187,14 +189,21 @@ namespace TorannMagic
                                     ResurrectionUtility.TryResurrectWithSideEffects(deadPawn);
                                     SoundDef.Named("Thunder_OffMap").PlayOneShot(null);
                                     SoundDef.Named("Thunder_OffMap").PlayOneShot(null);
+                                    string resM = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_Resurrection");
                                     Hediff rec = deadPawn.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.ResurrectionPsychosis);
-                                    if (rec != null && Rand.Chance(verVal * .33f))
+                                    if (rec != null && (resM == "resurrect_pure" || Rand.Chance(verVal * .33f)))
                                     {
                                         deadPawn.health.RemoveHediff(rec);
                                     }
                                     HealthUtility.AdjustSeverity(deadPawn, HediffDef.Named("TM_ResurrectionHD"), 1f);
-                                    ReduceSkillsOfPawn(deadPawn, (.35f - .035f * pwrVal));
-                                    ApplyHealthDefects(deadPawn, .6f - (.06f * verVal), .3f - .03f * verVal);
+                                    float pureScale = resM == "resurrect_pure" ? 0.5f : 1f;
+                                    ReduceSkillsOfPawn(deadPawn, (.35f - .035f * pwrVal) * pureScale);
+                                    ApplyHealthDefects(deadPawn, (.6f - (.06f * verVal)) * pureScale, (.3f - .03f * verVal) * pureScale);
+                                    if (resM == "resurrect_anima")
+                                    {
+                                        if (deadPawn.needs?.rest != null) deadPawn.needs.rest.CurLevel += 0.25f;
+                                        if (deadPawn.needs?.food != null) deadPawn.needs.food.CurLevel += 0.25f;
+                                    }
                                 }
 
                                 if (deadPawn.kindDef.RaceProps.Animal)

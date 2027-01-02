@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using System.Runtime.CompilerServices;
 using HarmonyLib;
 using RimWorld;
@@ -400,7 +401,7 @@ namespace TorannMagic.AetherFlow
                         if (canSpark)
                         {
                             stamp.LastMightSparkTick = now;
-                            attacker.GetCompAbilityUserMight()?.Stamina?.GainNeed(galeMastery ? 0.05f : 0.03f);
+                            RefundStamina(attacker, galeMastery ? 0.05f : 0.03f);
                         }
                     }
                 }
@@ -430,7 +431,7 @@ namespace TorannMagic.AetherFlow
                     if (attSample.Impurity2 >= 0.08f && canSpark)
                     {
                         stamp.LastMightSparkTick = now;
-                        attacker.GetCompAbilityUserMight()?.Stamina?.GainNeed(0.04f);
+                        RefundStamina(attacker, 0.04f);
                         flow.InjectAetherAt(attacker.Position, 0.16f, TMAetherImpurityRegistry.SlotAnimaGrace, 0.25f);
                         triggerPositiveMote = true;
                     }
@@ -440,7 +441,7 @@ namespace TorannMagic.AetherFlow
                     if (attSample.Impurity0 >= 0.08f && canSpark)
                     {
                         stamp.LastMightSparkTick = now;
-                        attacker.GetCompAbilityUserMight()?.Stamina?.GainNeed(0.03f);
+                        RefundStamina(attacker, 0.03f);
                         flow.InjectAetherAt(victim.Position, 0.18f, TMAetherImpurityRegistry.SlotNecrotic, 0.30f);
                         triggerPositiveMote = true;
                     }
@@ -452,7 +453,7 @@ namespace TorannMagic.AetherFlow
                         stamp.LastMightSparkTick = now;
                         bool chiRes = ActiveMasteryId(attacker, "rwom.tm_dragonstrike") == "chi_resonance";
                         mult *= chiRes ? 1.20f : 1.10f;
-                        attacker.GetCompAbilityUserMight()?.Stamina?.GainNeed(chiRes ? 0.05f : 0.025f);
+                        RefundStamina(attacker, chiRes ? 0.05f : 0.025f);
                         triggerPositiveMote = true;
                     }
                 }
@@ -480,7 +481,7 @@ namespace TorannMagic.AetherFlow
                 else if (HasTraitName(attacker, "TM_Apothecary") && canSpark && attSample.Impurity2 >= 0.06f)
                 {
                     stamp.LastMightSparkTick = now;
-                    attacker.GetCompAbilityUserMight()?.Stamina?.GainNeed(0.03f);
+                    RefundStamina(attacker, 0.03f);
                     flow.InjectAetherAt(attacker.Position, 0.15f, TMAetherImpurityRegistry.SlotAnimaGrace, 0.25f);
                     triggerPositiveMote = true;
                 }
@@ -495,7 +496,7 @@ namespace TorannMagic.AetherFlow
                 else if (HasTraitName(attacker, "TM_Commander") && canSpark && attSample.Density >= 0.80f)
                 {
                     stamp.LastMightSparkTick = now;
-                    attacker.GetCompAbilityUserMight()?.Stamina?.GainNeed(0.03f);
+                    RefundStamina(attacker, 0.03f);
                     triggerPositiveMote = true;
                 }
                 else if (HasTraitName(attacker, "Faceless") && canSpark && targetSlot != AetherAffinityCounters.SlotPure)
@@ -507,7 +508,7 @@ namespace TorannMagic.AetherFlow
                 else if (HasTraitName(attacker, "TM_Wayfarer") && canSpark && attSample.Density >= 0.70f)
                 {
                     stamp.LastMightSparkTick = now;
-                    attacker.GetCompAbilityUserMight()?.Stamina?.GainNeed(0.03f);
+                    RefundStamina(attacker, 0.03f);
                     triggerPositiveMote = true;
                 }
                 else if (isMelee && canSpark)
@@ -518,19 +519,19 @@ namespace TorannMagic.AetherFlow
                     {
                         stamp.LastMightSparkTick = now;
                         mult *= 1.12f;
-                        attacker.GetCompAbilityUserMight()?.Stamina?.GainNeed(0.03f);
+                        RefundStamina(attacker, 0.03f);
                         triggerPositiveMote = true;
                     }
                     else if (cTag == AetherAffinityTag.Anima && attSample.Impurity2 >= 0.08f)
                     {
                         stamp.LastMightSparkTick = now;
-                        attacker.GetCompAbilityUserMight()?.Stamina?.GainNeed(0.03f);
+                        RefundStamina(attacker, 0.03f);
                         triggerPositiveMote = true;
                     }
                     else if (cTag == AetherAffinityTag.Necrotic && attSample.Impurity0 >= 0.08f)
                     {
                         stamp.LastMightSparkTick = now;
-                        attacker.GetCompAbilityUserMight()?.Stamina?.GainNeed(0.03f);
+                        RefundStamina(attacker, 0.03f);
                         flow.InjectAetherAt(victim.Position, 0.14f, TMAetherImpurityRegistry.SlotNecrotic, 0.25f);
                         triggerPositiveMote = true;
                     }
@@ -570,18 +571,31 @@ namespace TorannMagic.AetherFlow
             }
         }
 
+        private static void RefundMana(Pawn pawn, float amount)
+        {
+            if (pawn == null || amount <= 0f) return;
+            var mana = pawn.GetCompAbilityUserMagic()?.Mana;
+            if (mana == null) return;
+            float cap = Mathf.Max(mana.CurLevel, mana.MaxLevel);
+            mana.CurLevel = Mathf.Min(cap, mana.CurLevel + amount);
+        }
+
+        private static void RefundStamina(Pawn pawn, float amount)
+        {
+            if (pawn == null || amount <= 0f) return;
+            var stam = pawn.GetCompAbilityUserMight()?.Stamina;
+            if (stam == null) return;
+            float cap = Mathf.Max(stam.CurLevel, stam.MaxLevel);
+            stam.CurLevel = Mathf.Min(cap, stam.CurLevel + amount);
+        }
+
         private static string ActiveMasteryId(Pawn pawn, string spellId)
         {
             if (pawn == null || string.IsNullOrEmpty(spellId)) return null;
             string selected = SpellMastery.GetSelectedMastery(pawn, spellId);
             if (string.IsNullOrEmpty(selected)) return null;
-            for (int i = 0; i < SpellMastery.Choices.Length; i++)
-            {
-                var c = SpellMastery.Choices[i];
-                if (c.Spell == spellId && c.Id == selected)
-                    return SpellMastery.Eligible(pawn, c, out _) ? selected : null;
-            }
-            return null;
+            var c = SpellMastery.FindBySpellAndId(spellId, selected);
+            return c != null && SpellMastery.Eligible(pawn, c, out _) ? selected : null;
         }
 
         // ==================== 3. ABILITY CAST MASTERY + OVERCHANNEL HOOKS ====================
@@ -629,7 +643,37 @@ namespace TorannMagic.AetherFlow
 
             // All Aether 3rd-branch mastery cast effects (verified via Eligible so tooltip & cast never desync)
             SpellMastery.Choice active = SpellMastery.ActiveChoiceForDef(caster, def);
-            if (active == null || !active.IsAetherBranch) return;
+            if (active != null && (active.Id == "palshield_bulwark" || active.Id == "bestow_vigour" || active.Id == "resonant_anthem" || active.Id == "gentle_ballad"))
+            {
+                if (active.Id == "palshield_bulwark")
+                    HealthUtility.AdjustSeverity(caster, TorannMagicDefOf.TM_HediffShield, 0.20f);
+                else if (active.Id == "bestow_vigour")
+                {
+                    Pawn tPawn = cell.GetFirstPawn(caster.Map) ?? caster;
+                    if (tPawn.needs?.rest != null) tPawn.needs.rest.CurLevel += 0.15f;
+                    if (tPawn.needs?.food != null) tPawn.needs.food.CurLevel += 0.10f;
+                }
+                else if (active.Id == "resonant_anthem")
+                {
+                    Pawn tPawn = cell.GetFirstPawn(caster.Map) ?? caster;
+                    if (tPawn.needs?.joy != null) tPawn.needs.joy.CurLevel += 0.10f;
+                    if (tPawn.needs?.rest != null) tPawn.needs.rest.CurLevel += 0.06f;
+                }
+                else if (active.Id == "gentle_ballad")
+                {
+                    Pawn tPawn = cell.GetFirstPawn(caster.Map) ?? caster;
+                    tPawn.health?.hediffSet?.hediffs?.OfType<Hediff_Injury>().FirstOrDefault(h => h.CanHealNaturally())?.Heal(2f);
+                }
+                return;
+            }
+            bool hasDataEffect = active != null && (
+                active.AetherBurstSlot >= 0 ||
+                active.AetherConsume > 0f ||
+                active.ManaRefundPct > 0f ||
+                active.ManaRefundFlat > 0f ||
+                active.StaminaRefund > 0f ||
+                active.LeyThreshold > 0f);
+            if (active == null || (!active.IsAetherBranch && !hasDataEffect)) return;
 
             int burstSlot = -1;
             float burstAmount = 0f;
@@ -661,7 +705,7 @@ namespace TorannMagic.AetherFlow
                 case "prismatic_flux": burstSlot = (castStamp.LastCastTick / 60) % 4; burstAmount = 0.70f; burstStrength = 0.78f; break;
                 case "rune_conduit": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.68f; break;
                 case "anima_tempest": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.80f; burstStrength = 0.75f; break;
-                case "anima_chorus": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.60f; burstStrength = 0.70f; burstAtCaster = true; break;
+                case "anima_chorus": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.60f; burstStrength = 0.70f; burstAtCaster = true; if (casterSample.Density >= 0.85f) manaRefundPct = 0.06f; break;
                 case "void_transmute": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.68f; break;
                 case "eclipse_veil": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.65f; burstAtCaster = true; break;
                 case "void_splitter": consumeAtCaster = 0.45f; break;
@@ -677,17 +721,414 @@ namespace TorannMagic.AetherFlow
                 case "plasma_jacket": consumeAtCaster = 0.18f; break;
                 case "phase_echo": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.40f; burstStrength = 0.55f; burstAtCaster = true; break;
                 case "ley_meditation": if (casterSample.Density >= 0.60f) staminaRefund = 0.05f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.35f; burstStrength = 0.50f; burstAtCaster = true; break;
-                case "uni_aether":
-                {
-                    AetherAffinityTag uTag = ResolveTagForAbility(def, caster);
-                    if (uTag == AetherAffinityTag.Wild) { burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.55f; burstStrength = 0.68f; }
-                    else if (uTag == AetherAffinityTag.Anima) { burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.68f; }
-                    else if (uTag == AetherAffinityTag.Necrotic) { burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.55f; burstStrength = 0.68f; }
-                    else if (uTag == AetherAffinityTag.Void) { burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.68f; }
-                    else if (uTag == AetherAffinityTag.Physical) { consumeAtCaster = 0.25f; if (casterSample.Density >= 0.60f) staminaRefund = 0.03f; }
-                    else { if (casterSample.Density >= 0.60f) manaRefundPct = 0.12f; }
+                case "firebolt_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.45f; burstStrength = 0.62f; break;
+                case "fireclaw_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.60f; burstStrength = 0.70f; break;
+                case "firestorm_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.85f; burstStrength = 0.78f; break;
+                case "raise_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.65f; burstStrength = 0.70f; break;
+                case "deathmark_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.50f; burstStrength = 0.65f; break;
+                case "fog_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.80f; burstStrength = 0.75f; break;
+                case "consume_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.55f; burstStrength = 0.68f; burstAtCaster = true; break;
+                case "massconsume_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.75f; burstStrength = 0.74f; break;
+                case "corpseexp_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.70f; burstStrength = 0.75f; break;
+                case "innerfire_ley":
+                case "dismiss_miasma":
+                case "lich_miasma":
+                case "soothe_void":
+                case "shadow_ley":
+                    return;
+                case "frostray_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.45f; burstStrength = 0.65f; break;
+                case "snowball_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.65f; burstStrength = 0.72f; break;
+                case "icebolt_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.45f; burstStrength = 0.64f; break;
+                case "rainmaker_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.60f; burstStrength = 0.70f; burstAtCaster = true; break;
+                case "amp_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.55f; burstStrength = 0.68f; burstAtCaster = true; if (casterSample.Impurity1 >= 0.05f) manaRefundPct = 0.15f; break;
+                case "lcloud_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.75f; burstStrength = 0.74f; break;
+                case "lstorm_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.85f; burstStrength = 0.78f; break;
+                case "teleport_ley": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.60f; burstStrength = 0.70f; break;
+                case "blink_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.45f; burstStrength = 0.62f; break;
+                case "summon_ley": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "fold_ley": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.75f; burstStrength = 0.74f; burstAtCaster = true; break;
+                case "stoneskin_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.62f; break;
+                case "dispel_ward_ley":
+                case "dismiss_sprites_ley":
+                case "shatter_wild":
+                case "technobit_ley":
+                    return;
+                case "encase_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.65f; burstStrength = 0.70f; break;
+                case "sprites_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.60f; burstStrength = 0.68f; break;
+                case "hammer_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.60f; burstStrength = 0.68f; break;
+                case "sentinel_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.60f; break;
+                case "techwpn_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.55f; burstStrength = 0.65f; burstAtCaster = true; break;
+                case "nanostim_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.66f; burstAtCaster = true; break;
+                case "techshield_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "sabotage_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.60f; burstStrength = 0.70f; break;
+                case "overdrive_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "orbital_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.80f; burstStrength = 0.76f; break;
+                case "bloodgift_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.55f; burstStrength = 0.68f; burstAtCaster = true; break;
+                case "bfb_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "bloodshield_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "rend_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.60f; burstStrength = 0.68f; break;
+                case "bloodmoon_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.85f; burstStrength = 0.78f; break;
+                case "minion_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.60f; burstStrength = 0.68f; break;
+                case "dismiss_minion_void":
+                case "totems_ley":
+                    return;
+                case "pylon_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.65f; break;
+                case "mine_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "poppi_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.65f; burstStrength = 0.70f; break;
+                case "poison_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "beguile_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.65f; break;
+                case "regen_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "cure_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.60f; burstStrength = 0.68f; break;
+                case "regrow_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.60f; burstStrength = 0.68f; break;
+                case "call_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.65f; burstStrength = 0.70f; burstAtCaster = true; break;
+                case "toteml_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "toteme_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "totemh_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "enrage_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "hex_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "hexpain_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.45f; burstStrength = 0.62f; break;
+                case "hexcrit_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.45f; burstStrength = 0.62f; break;
+                case "hexmind_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "wolves_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.65f; burstStrength = 0.72f; break;
+                case "guardian_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.60f; burstStrength = 0.68f; break;
+                case "dismiss_guard_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.66f; burstAtCaster = true; break;
+                case "lightlance_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "lightburst_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "lightskip_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.65f; break;
+                case "lightskipmass_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.65f; burstStrength = 0.72f; break;
+                case "lightskipglobal_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.70f; burstStrength = 0.74f; burstAtCaster = true; break;
+                case "refraction_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.60f; burstStrength = 0.70f; break;
+                case "sol_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.60f; burstStrength = 0.70f; burstAtCaster = true; break;
+                case "sol_light_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "sol_eq_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.65f; burstAtCaster = true; if (casterSample.Density >= 0.80f) manaRefundPct = 0.08f; break;
+                case "prediction_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.65f; burstAtCaster = true; break;
+                case "alterfate_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.65f; burstStrength = 0.72f; burstAtCaster = true; break;
+                case "reversetime_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "stasis_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.70f; burstStrength = 0.75f; break;
+                case "timemark_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.65f; burstAtCaster = true; break;
+                case "recall_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.60f; burstStrength = 0.70f; burstAtCaster = true; if (casterSample.Density >= 0.80f) manaRefundPct = 0.10f; break;
+                case "pray_anima": return;
+                case "palshield_anima":
+                    burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.68f; burstAtCaster = true;
+                    if (casterSample.Density >= 0.80f)
+                        caster.health?.hediffSet?.hediffs?.OfType<Hediff_Injury>().FirstOrDefault(h => h.CanHealNaturally())?.Heal(4f);
                     break;
-                }
+                case "valiant_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.60f; burstStrength = 0.70f; if (casterSample.Density >= 0.80f) manaRefundPct = 0.08f; break;
+                case "overwhelm_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.65f; burstStrength = 0.72f; burstAtCaster = true; break;
+                case "holywrath_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.80f; burstStrength = 0.78f; break;
+                case "advheal_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "healcircle_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.75f; burstStrength = 0.75f; break;
+                case "bestow_anima":
+                    burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.68f;
+                    if (flow.SampleCell(cell).Density >= 0.80f)
+                        cell.GetFirstPawn(caster.Map)?.health?.hediffSet?.hediffs?.OfType<Hediff_Injury>().FirstOrDefault(h => h.CanHealNaturally())?.Heal(5f);
+                    break;
+                case "resurrect_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.90f; burstStrength = 0.82f; break;
+                case "bardtr_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "entertain_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.65f; burstAtCaster = true; break;
+                case "lullaby_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "battlehymn_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.66f; burstAtCaster = true; break;
+                case "enchbody_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.65f; burstAtCaster = true; break;
+                case "enchaura_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.66f; burstAtCaster = true; break;
+                case "transmute_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "enchstone_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.65f; break;
+                case "disstone_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; burstAtCaster = true; break;
+                case "enchwpn_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.65f; break;
+                case "diswpn_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "shape_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.60f; burstStrength = 0.68f; burstAtCaster = true; break;
+                case "shapedw_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.65f; burstStrength = 0.70f; burstAtCaster = true; break;
+                case "nightshade_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.50f; burstStrength = 0.65f; burstAtCaster = true; break;
+                case "veil_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.60f; burstStrength = 0.70f; burstAtCaster = true; break;
+                case "soulbond_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "shadowcall_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.65f; burstAtCaster = true; break;
+                case "shadowstep_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.65f; burstAtCaster = true; break;
+                case "dominate_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "repulsion_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.60f; burstStrength = 0.70f; break;
+                case "scorn_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.65f; burstStrength = 0.72f; break;
+                case "psyshock_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.65f; burstStrength = 0.72f; break;
+                case "summondemon_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.85f; burstStrength = 0.80f; break;
+                case "spposs_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "spdrain_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "distort_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "spanimal_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.65f; burstStrength = 0.70f; break;
+                case "sprally_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.65f; burstStrength = 0.70f; burstAtCaster = true; break;
+                case "spstorm_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.75f; burstStrength = 0.75f; break;
+                case "ctrlstorm_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.45f; burstStrength = 0.62f; break;
+                case "golemancy_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.65f; burstAtCaster = true; break;
+                case "runecarve_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.65f; burstAtCaster = true; break;
+                case "branding_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.65f; burstAtCaster = true; break;
+                case "bsiphon_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "bfitness_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "bemotion_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "bvital_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "bprot_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "baware_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "disbrand_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; burstAtCaster = true; break;
+                case "sigsurge_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.66f; burstAtCaster = true; break;
+                case "sigdrain_ley": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.66f; burstAtCaster = true; break;
+                case "diswall_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; burstAtCaster = true; break;
+                case "empathy_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.65f; burstAtCaster = true; break;
+                case "mindkill_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.65f; burstStrength = 0.72f; burstAtCaster = true; break;
+                case "suppaura_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.66f; burstAtCaster = true; break;
+                case "harvestp_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.65f; break;
+                case "incitep_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.65f; break;
+                case "symbiosis_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "fadeemo_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "elemice_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.45f; burstStrength = 0.62f; break;
+                case "elemfire_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.45f; burstStrength = 0.62f; break;
+                case "chaos_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.65f; burstStrength = 0.72f; burstAtCaster = true; break;
+                case "wclear_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.60f; burstStrength = 0.68f; burstAtCaster = true; break;
+                case "wwarm_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.65f; burstStrength = 0.70f; burstAtCaster = true; break;
+                case "wcool_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.65f; burstStrength = 0.70f; burstAtCaster = true; break;
+                case "wfallout_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.70f; burstStrength = 0.74f; burstAtCaster = true; break;
+                case "waurora_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.75f; burstStrength = 0.76f; burstAtCaster = true; break;
+                case "wsovereign_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.90f; burstStrength = 0.82f; burstAtCaster = true; break;
+
+                // Batch 7 — Might classes: Apothecary, Bladedancer, Commander, DeathKnight, Faceless, FieldMedic, Gladiator, Monk, Psionic, Ranger, Sniper, SuperSoldier, Wanderer, Wayfarer
+                case "herbalist_yield":
+                    HealthUtility.AdjustSeverity(caster, TorannMagicDefOf.TM_ApothecaryHerbsHD, 5f);
+                    break;
+                case "herbalist_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "poisonflask_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.60f; burstStrength = 0.70f; break;
+                case "elixir_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "fireflask_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "clarity_lucid":
+                    RefundMana(caster, 0.10f);
+                    break;
+                case "clarity_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "bliss_serene":
+                    RefundStamina(caster, 0.08f);
+                    break;
+                case "bliss_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "antitoxin_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "goldenhr_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.75f; burstStrength = 0.75f; burstAtCaster = true; break;
+
+                case "bladefocus_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.45f; burstStrength = 0.60f; burstAtCaster = true; break;
+                case "bladeart_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.45f; burstStrength = 0.60f; burstAtCaster = true; break;
+                case "seismic_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "phasestk_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.68f; break;
+
+                case "prov_aura_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "task_aura_ley": if (casterSample.Density >= 0.65f) staminaRefund = 0.05f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.40f; burstStrength = 0.58f; burstAtCaster = true; break;
+                case "cmd_aura_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; burstAtCaster = true; break;
+                case "moveout_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.50f; burstStrength = 0.64f; burstAtCaster = true; break;
+                case "htl_ley": if (casterSample.Density >= 0.65f) staminaRefund = 0.06f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "workcrew_ley": if (casterSample.Density >= 0.65f) staminaRefund = 0.05f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.40f; burstStrength = 0.58f; break;
+                case "rally_ley": if (casterSample.Density >= 0.65f) staminaRefund = 0.06f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.62f; break;
+                case "opevac_ley": if (casterSample.Density >= 0.65f) staminaRefund = 0.08f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.65f; burstStrength = 0.72f; break;
+                case "opaid_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.70f; burstStrength = 0.74f; break;
+
+                case "shroud_malice":
+                    HealthUtility.AdjustSeverity(caster, TorannMagicDefOf.TM_HateHD, 8f);
+                    break;
+                case "shroud_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.50f; burstStrength = 0.65f; burstAtCaster = true; break;
+                case "spite_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "lifesteal_siphon":
+                    HealthUtility.AdjustSeverity(caster, TorannMagicDefOf.TM_HateHD, 6f);
+                    break;
+                case "lifesteal_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.50f; burstStrength = 0.65f; burstAtCaster = true; break;
+                case "graveblade_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.65f; burstStrength = 0.72f; break;
+
+                case "disguise_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.68f; burstAtCaster = true; break;
+                case "mimic_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "transpose_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "possess_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.70f; burstStrength = 0.74f; break;
+                case "faceecho_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.65f; break;
+
+                case "medsup_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "emerg_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.66f; burstAtCaster = true; break;
+                case "medigel_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "combatdrug_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; break;
+
+                case "sprint_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.45f; burstStrength = 0.60f; burstAtCaster = true; break;
+                case "fortitude_iron": staminaRefund = 0.05f; break;
+                case "fortitude_ley": if (casterSample.Density >= 0.65f) staminaRefund = 0.06f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.40f; burstStrength = 0.58f; burstAtCaster = true; break;
+                case "grapple_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "cleave_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.50f; burstStrength = 0.64f; burstAtCaster = true; break;
+                case "gladman_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "gladsweep_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.50f; burstStrength = 0.64f; break;
+
+                case "chi_focus":
+                    HealthUtility.AdjustSeverity(caster, TorannMagicDefOf.TM_ChiHD, 8f);
+                    break;
+                case "chi_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "chiburst_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.65f; burstStrength = 0.72f; break;
+                case "mob_temper":
+                    HealthUtility.AdjustSeverity(caster, TorannMagicDefOf.TM_ChiHD, 6f);
+                    break;
+                case "mob_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; burstAtCaster = true; break;
+                case "tiger_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "thunderstk_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.60f; burstStrength = 0.68f; break;
+                case "palmseal_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "meridian_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.75f; burstStrength = 0.76f; burstAtCaster = true; break;
+
+                case "psiaug_focus":
+                    HealthUtility.AdjustSeverity(caster, TorannMagicDefOf.TM_PsionicHD, 8f);
+                    break;
+                case "psiaug_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "psibar_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.66f; burstAtCaster = true; break;
+                case "psibarp_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "psidash_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "psistorm_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.70f; burstStrength = 0.74f; break;
+                case "crucible_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.70f; burstStrength = 0.74f; break;
+
+                case "rangertr_keen": staminaRefund = 0.04f; break;
+                case "rangertr_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.45f; burstStrength = 0.60f; burstAtCaster = true; break;
+                case "bowtr_draw": staminaRefund = 0.04f; break;
+                case "bowtr_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.45f; burstStrength = 0.60f; burstAtCaster = true; break;
+                case "ptrap_miasma": burstSlot = TMAetherImpurityRegistry.SlotNecrotic; burstAmount = 0.50f; burstStrength = 0.65f; break;
+                case "afriend_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "rbreak_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.65f; burstStrength = 0.72f; break;
+                case "safetrail_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.50f; burstStrength = 0.64f; break;
+
+                case "sniperfocus_aim": staminaRefund = 0.04f; break;
+                case "sniperfocus_ley": if (casterSample.Density >= 0.65f) staminaRefund = 0.05f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.40f; burstStrength = 0.58f; burstAtCaster = true; break;
+                case "disshot_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "antiarmor_ley": consumeAtCaster = 0.20f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.62f; break;
+                case "sslc_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.68f; burstAtCaster = true; break;
+                case "frac_ley": consumeAtCaster = 0.18f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.62f; break;
+                case "aimed_ley": consumeAtCaster = 0.18f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.62f; break;
+                case "open_ley": consumeAtCaster = 0.25f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.60f; burstStrength = 0.70f; break;
+
+                case "pistolsp_snap": staminaRefund = 0.04f; break;
+                case "pistolsp_ley": if (casterSample.Density >= 0.65f) staminaRefund = 0.05f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.40f; burstStrength = 0.58f; burstAtCaster = true; break;
+                case "pwhip_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "riflesp_steady": staminaRefund = 0.04f; break;
+                case "riflesp_ley": if (casterSample.Density >= 0.65f) staminaRefund = 0.05f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.40f; burstStrength = 0.58f; burstAtCaster = true; break;
+                case "mk203_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.65f; burstStrength = 0.72f; break;
+                case "shotgunsp_choke": staminaRefund = 0.04f; break;
+                case "shotgunsp_ley": if (casterSample.Density >= 0.65f) staminaRefund = 0.05f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.40f; burstStrength = 0.58f; burstAtCaster = true; break;
+                case "buckshot_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.55f; burstStrength = 0.68f; break;
+                case "breach_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.70f; burstStrength = 0.74f; break;
+                case "cqc_brutal": staminaRefund = 0.05f; break;
+                case "cqc_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "firstaid_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; burstAtCaster = true; break;
+                case "mortar_salvo": staminaRefund = 0.08f; break;
+                case "mortar_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.70f; burstStrength = 0.74f; burstAtCaster = true; break;
+                case "fdress_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; burstAtCaster = true; break;
+
+                case "wcraft_ley": if (casterSample.Density >= 0.65f) manaRefundPct = 0.25f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "cantrip_ley": if (casterSample.Density >= 0.65f) manaRefundPct = 0.25f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "wfcraft_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "ftrain_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+
+                // Batch 8: Artifacts, Blade Career, StandaloneWithSkills, Sustained, Weather Mage, Brands, Standalone & Dismiss
+                case "convict_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.85f; burstStrength = 0.78f; break;
+                case "wfury_ley": consumeAtCaster = 0.25f; burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.90f; burstStrength = 0.82f; burstAtCaster = true; break;
+                case "bpass_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.55f; burstStrength = 0.66f; burstAtCaster = true; break;
+                case "b7s_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.80f; burstStrength = 0.76f; burstAtCaster = true; break;
+
+                case "expl_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 1.10f; burstStrength = 0.88f; break;
+                case "taunt_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.66f; burstAtCaster = true; break;
+                case "shieldo_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.68f; break;
+
+                case "grepair_frugal": staminaRefund = 0.05f; break;
+                case "grepair_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.40f; burstStrength = 0.58f; burstAtCaster = true; break;
+                case "inheal_frugal": staminaRefund = 0.05f; break;
+                case "inheal_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "hblow_frugal": staminaRefund = 0.06f; break;
+                case "hblow_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "sback_frugal": staminaRefund = 0.05f; break;
+                case "sback_ley": if (casterSample.Density >= 0.65f) staminaRefund = 0.06f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.40f; burstStrength = 0.58f; burstAtCaster = true; break;
+                case "tskin_frugal": staminaRefund = 0.06f; break;
+                case "tskin_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "ffocus_frugal": staminaRefund = 0.05f; break;
+                case "ffocus_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "bfury_frugal": staminaRefund = 0.08f; break;
+                case "bfury_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.60f; burstStrength = 0.70f; burstAtCaster = true; break;
+
+                case "mbrand_frugal": RefundMana(caster, 0.04f); break;
+                case "mbrand_ley": consumeAtCaster = 0.12f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.60f; burstAtCaster = true; break;
+                case "abrand_frugal": RefundMana(caster, 0.04f); break;
+                case "abrand_ley": consumeAtCaster = 0.12f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.60f; burstAtCaster = true; break;
+
+                case "heater_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "cooler_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "abreeze_ley": consumeAtCaster = 0.15f; burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "pnode_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "sunlight_wide": RefundMana(caster, 0.06f); break;
+                case "sunlight_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "dryg_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.50f; burstStrength = 0.62f; break;
+                case "wetg_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.62f; break;
+                case "chbat_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.45f; burstStrength = 0.60f; break;
+                case "smoke_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "ext_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "emp_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.60f; burstStrength = 0.68f; break;
+                case "xmana_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "smana_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "mshield_frugal": RefundMana(caster, 0.05f); break;
+                case "mshield_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "abarrier_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "flight_frugal": RefundMana(caster, 0.04f); break;
+                case "flight_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.50f; burstStrength = 0.64f; burstAtCaster = true; break;
+                case "flands_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.60f; burstStrength = 0.68f; break;
+                case "smend_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "caut_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.45f; burstStrength = 0.60f; break;
+                case "teachm_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; burstAtCaster = true; break;
+                case "teachf_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.50f; burstStrength = 0.64f; burstAtCaster = true; break;
+                case "blur_frugal": RefundMana(caster, 0.04f); break;
+                case "blur_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.45f; burstStrength = 0.62f; burstAtCaster = true; break;
+                case "bmind_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.60f; burstStrength = 0.68f; break;
+                case "ddevil_frugal": RefundMana(caster, 0.06f); break;
+                case "ddevil_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.50f; burstStrength = 0.64f; burstAtCaster = true; break;
+                case "mreprog_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.50f; burstStrength = 0.64f; break;
+                case "abolt_ley": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "tknife_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.45f; burstStrength = 0.60f; break;
+                case "pommel_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.45f; burstStrength = 0.60f; break;
+                case "ltrap_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "invis_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.66f; burstAtCaster = true; break;
+                case "mlight_frugal": RefundMana(caster, 0.04f); break;
+                case "mlight_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.40f; burstStrength = 0.58f; burstAtCaster = true; break;
+                case "legion_frugal": staminaRefund = 0.08f; break;
+                case "legion_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.50f; burstStrength = 0.64f; burstAtCaster = true; break;
+                case "tstk_gale": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "ignite_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "sfreeze_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "discord_frugal": RefundMana(caster, 0.05f); break;
+                case "discord_void": burstSlot = TMAetherImpurityRegistry.SlotVoidHaze; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "mward_frugal": RefundMana(caster, 0.05f); break;
+                case "mward_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.40f; burstStrength = 0.58f; burstAtCaster = true; break;
+                case "hshield_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.55f; burstStrength = 0.66f; break;
+                case "astorm_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.70f; burstStrength = 0.72f; burstAtCaster = true; break;
+
+                case "disheat_refund": RefundMana(caster, 0.04f); break;
+                case "disheat_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.35f; burstStrength = 0.55f; burstAtCaster = true; break;
+                case "discool_refund": RefundMana(caster, 0.04f); break;
+                case "discool_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.35f; burstStrength = 0.55f; burstAtCaster = true; break;
+                case "disbreeze_refund": RefundMana(caster, 0.04f); break;
+                case "disbreeze_ley": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.35f; burstStrength = 0.55f; burstAtCaster = true; break;
+                case "disnode_refund": RefundMana(caster, 0.04f); break;
+                case "disnode_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.35f; burstStrength = 0.55f; burstAtCaster = true; break;
+                case "dissun_refund": RefundMana(caster, 0.04f); break;
+                case "dissun_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.35f; burstStrength = 0.55f; burstAtCaster = true; break;
+                case "disflands_refund": RefundMana(caster, 0.04f); break;
+                case "disflands_anima": burstSlot = TMAetherImpurityRegistry.SlotAnimaGrace; burstAmount = 0.35f; burstStrength = 0.55f; burstAtCaster = true; break;
+                case "disltrap_refund": RefundMana(caster, 0.04f); break;
+                case "disltrap_wild": burstSlot = TMAetherImpurityRegistry.SlotWildSurge; burstAmount = 0.35f; burstStrength = 0.55f; burstAtCaster = true; break;
+            }
+
+            // Data-driven runtime execution for Kure (and any future data-driven) mastery choices
+            if (burstSlot < 0 && active.AetherBurstSlot >= 0 && active.AetherBurstAmount > 0f)
+            {
+                burstSlot = active.AetherBurstSlot;
+                burstAmount = active.AetherBurstAmount;
+                burstStrength = active.AetherBurstStrength;
+                burstAtCaster = active.AetherAtCaster;
+            }
+            if (active.AetherConsume > 0f)
+                consumeAtCaster = Mathf.Max(consumeAtCaster, active.AetherConsume);
+            if (active.ManaRefundPct > 0f)
+                manaRefundPct = Mathf.Max(manaRefundPct, active.ManaRefundPct);
+            if (active.StaminaRefund > 0f)
+                staminaRefund = Mathf.Max(staminaRefund, active.StaminaRefund);
+            if (active.ManaRefundFlat > 0f)
+                RefundMana(caster, active.ManaRefundFlat);
+            if (active.LeyThreshold > 0f && casterSample.Density >= active.LeyThreshold)
+            {
+                if (active.LeyManaRefundPct > 0f)
+                    manaRefundPct = Mathf.Max(manaRefundPct, active.LeyManaRefundPct);
+                if (active.LeyStaminaRefund > 0f)
+                    staminaRefund = Mathf.Max(staminaRefund, active.LeyStaminaRefund);
             }
 
             IntVec3 effectCell = burstAtCaster ? caster.Position : cell;
@@ -696,11 +1137,11 @@ namespace TorannMagic.AetherFlow
             if (consumeAtCaster > 0f)
                 flow.TryConsumeAetherAt(caster.Position, consumeAtCaster);
             if (manaRefundPct > 0f)
-                caster.GetCompAbilityUserMagic()?.Mana?.GainNeed(def.manaCost * manaRefundPct);
+                RefundMana(caster, def.manaCost * manaRefundPct);
             if (staminaRefund > 0f)
-                caster.GetCompAbilityUserMight()?.Stamina?.GainNeed(staminaRefund);
+                RefundStamina(caster, staminaRefund);
 
-            if (AetherTacticalCombatUtility.CanEmitLiveMapVisuals(caster.Map))
+            if (active.IsAetherBranch && AetherTacticalCombatUtility.CanEmitLiveMapVisuals(caster.Map))
             {
                 Color fxColor = burstSlot >= 0 ? AetherAffinityCounters.ResolveSlotColor(burstSlot) : new Color(0.45f, 0.90f, 1.00f);
                 Vector3 fxPos = effectCell.ToVector3Shifted();
@@ -782,19 +1223,55 @@ namespace TorannMagic.AetherFlow
                     if (!Prefs.DevMode || pawn == null)
                         yield break;
 
-                    foreach (var choice in SpellMastery.Choices)
+                    foreach (var choice in SpellMastery.AllChoices)
                     {
                         var localChoice = choice;
                         TMAbilityDef ab = localChoice.Ability;
                         if (ab == null) continue;
-                        if (localChoice.Domain == DisciplineDomain.Magic && !TM_Calc.IsMagicUser(pawn)) continue;
-                        if (localChoice.Domain == DisciplineDomain.Might && !TM_Calc.IsMightUser(pawn)) continue;
+                        if (!SpellMastery.OwnsAbility(pawn, ab, localChoice.Domain)) continue;
                         bool current = SpellMastery.GetSelectedMastery(pawn, localChoice.Spell) == localChoice.Id;
                         string lbl = $"[Dev] {ab.LabelCap}: {Tr("TM_Mastery_" + localChoice.Id, localChoice.Id)}" + (current ? " ✓" : "");
                         yield return new FloatMenuOption(lbl, () => SpellMastery.SetSelectedMastery(pawn, localChoice.Spell, localChoice.Id));
                     }
                 }
             }
+        }
+
+        internal static void ApplyKureExplosionRadius(Thing instigator, ref float radius)
+        {
+            if (radius <= 0f || !(instigator is Pawn caster) || !AetherFlowToggleUtility.IsEnabled)
+                return;
+            if (!Stamps.TryGetValue(caster, out var stamp) || stamp.LastCastDef == null)
+                return;
+            int curTick = Find.TickManager?.TicksGame ?? 0;
+            if (curTick - stamp.LastCastTick > 180)
+                return;
+            var active = SpellMastery.ActiveChoiceForDef(caster, stamp.LastCastDef);
+            if (active == null || active.Number < KureSpellMastery.BaseNumber)
+                return;
+            if (!Mathf.Approximately(active.RadiusFactor, 1f))
+                radius = Mathf.Clamp(radius * active.RadiusFactor, 0.5f, 25f);
+        }
+    }
+
+    [HarmonyPatch]
+    public static class Patch_GenExplosion_DoExplosion_KureMasteryRadius
+    {
+        public static System.Reflection.MethodBase TargetMethod()
+        {
+            foreach (var m in AccessTools.GetDeclaredMethods(typeof(GenExplosion)))
+            {
+                if (m.Name != nameof(GenExplosion.DoExplosion)) continue;
+                var ps = m.GetParameters();
+                if (ps.Length >= 5 && ps[2].ParameterType == typeof(float) && ps[4].ParameterType == typeof(Thing))
+                    return m;
+            }
+            return null;
+        }
+
+        public static void Prefix(ref float radius, Thing instigator)
+        {
+            AetherClassSynergy.ApplyKureExplosionRadius(instigator, ref radius);
         }
     }
 

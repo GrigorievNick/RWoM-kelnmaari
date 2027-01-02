@@ -155,4 +155,896 @@
   <TM_Mastery_uni_power>Forma Amplificada (+25% dano / potência)</TM_Mastery_uni_power>
   <TM_Mastery_uni_tempo>Cadência Veloz (-20% recarga, -15% custo)</TM_Mastery_uni_tempo>
   <TM_Mastery_uni_aether>Infusão de Éter (+12% potência, -10% custo, pulso do Éter)</TM_Mastery_uni_aether>
+  <TM_SkillTree_ForkStageLockedHeader>Fase Mestre: {0} (1/3)</TM_SkillTree_ForkStageLockedHeader>
+  <TM_SkillTree_ForkStageLockedTip>Prévia da especialização (1 de 3) de {0}. Alcance a fase Mestre / Ascendido para desbloquear.</TM_SkillTree_ForkStageLockedTip>
+  <TM_Mastery_innerfire_ember>Pulso de Brasa (-35% intervalo da aura)</TM_Mastery_innerfire_ember>
+  <TM_Mastery_innerfire_frugal>Chama Econômica (-25% reserva de mana, -40% penalidade de regen)</TM_Mastery_innerfire_frugal>
+  <TM_Mastery_innerfire_ley>Lareira Ley (+10% descanso/comida e pulso Puro em Éter denso)</TM_Mastery_innerfire_ley>
+  <TM_Mastery_firebolt_magma>Virote de Magma (+30% dano de explosão e bônus)</TM_Mastery_firebolt_magma>
+  <TM_Mastery_firebolt_rapid>Disparo Rápido (-25% recarga, -15% mana)</TM_Mastery_firebolt_rapid>
+  <TM_Mastery_firebolt_wild>Centelha Selvagem (+15% dano, 45% ignição, surto Selvagem)</TM_Mastery_firebolt_wild>
+  <TM_Mastery_fireclaw_searing>Gavinhas Abrasadoras (+25% dano, 25% chance de fogo)</TM_Mastery_fireclaw_searing>
+  <TM_Mastery_fireclaw_reach>Chicote Amplo (+25% raio de explosão, -20% recarga)</TM_Mastery_fireclaw_reach>
+  <TM_Mastery_fireclaw_wild>Sarças Selvagens (+12% dano, +25% duração, -15% mana, surto Selvagem)</TM_Mastery_fireclaw_wild>
+  <TM_Mastery_firestorm_cataclysm>Cataclismo (+30% dano de estilhaços, -30% pausa de meteoros grandes)</TM_Mastery_firestorm_cataclysm>
+  <TM_Mastery_firestorm_prolonged>Tempestade Prolongada (+35% duração, -18% recarga)</TM_Mastery_firestorm_prolonged>
+  <TM_Mastery_firestorm_wild>Tormenta de Éter (+15% duração, -25% pausa de golpes pequenos, -15% mana)</TM_Mastery_firestorm_wild>
+  <TM_Mastery_raise_robust>Morto-vivo Robusto (+0.5 grau, -50% penalidade de apodrecimento)</TM_Mastery_raise_robust>
+  <TM_Mastery_raise_mass>Despertar Amplo (+35% raio, -20% mana, -20% recarga)</TM_Mastery_raise_mass>
+  <TM_Mastery_raise_miasma>Preso ao Miasma (-0.35 apodrecimento, -20% mana, Miasma Necrótico)</TM_Mastery_raise_miasma>
+  <TM_Mastery_dismiss_reclaim>Recuperar Essência (+12% mana por morto-vivo dispensado)</TM_Mastery_dismiss_reclaim>
+  <TM_Mastery_dismiss_swift>Liberação Imediata (-40% recarga, raio 4.5)</TM_Mastery_dismiss_swift>
+  <TM_Mastery_dismiss_miasma>Saída de Miasma (+8% mana e Miasma Necrótico por servo)</TM_Mastery_dismiss_miasma>
+  <TM_Mastery_deathmark_doom>Selo da Perdição (+35% severidade, +1 carga extra de Lich)</TM_Mastery_deathmark_doom>
+  <TM_Mastery_deathmark_dread>Maldição do Pavor (2x chance Terror/Berserk, -20% recarga)</TM_Mastery_deathmark_dread>
+  <TM_Mastery_deathmark_miasma>Marca de Miasma (+15% severidade, -15% mana, Miasma nos alvos)</TM_Mastery_deathmark_miasma>
+  <TM_Mastery_fog_agony>Névoa Agonizante (+30% dano em vivos e cura em mortos-vivos)</TM_Mastery_fog_agony>
+  <TM_Mastery_fog_lingering>Mortalha Persistente (+35% duração, -20% intervalo)</TM_Mastery_fog_lingering>
+  <TM_Mastery_fog_miasma>Miasma Condensado (+20% raio, -15% mana, Miasma Necrótico)</TM_Mastery_fog_miasma>
+  <TM_Mastery_consume_feast>Banquete de Almas (+35% mana e dano contra mortos-vivos hostis)</TM_Mastery_consume_feast>
+  <TM_Mastery_consume_mend>Cura de Carne (cura sem Vers., +50% cura, -25% recarga)</TM_Mastery_consume_mend>
+  <TM_Mastery_consume_miasma>Colheita de Miasma (+20% mana, +35% necessidades, Miasma Necrótico)</TM_Mastery_consume_miasma>
+  <TM_Mastery_massconsume_gorge>Vórtice Insaciável (-5%/cadáver, mín. 35%, +20% dano em mortos-vivos)</TM_Mastery_massconsume_gorge>
+  <TM_Mastery_massconsume_sweep>Colheita Ampla (+35% raio, -20% recarga)</TM_Mastery_massconsume_sweep>
+  <TM_Mastery_massconsume_miasma>Vórtice de Miasma (+20% mana/alvo, -15% custo, Miasma)</TM_Mastery_massconsume_miasma>
+  <TM_Mastery_corpseexp_volatile>Explosão Volátil (+30% dano de explosão)</TM_Mastery_corpseexp_volatile>
+  <TM_Mastery_corpseexp_hairtrigger>Pavio Curto (-45% atraso, +25% raio)</TM_Mastery_corpseexp_hairtrigger>
+  <TM_Mastery_corpseexp_miasma>Estouro de Miasma (+15% dano, -18% mana, nuvem de Miasma)</TM_Mastery_corpseexp_miasma>
+  <TM_Mastery_lich_archmage>Arquelich (+1 carga de Dardo da Morte a cada 30s, máx. 2)</TM_Mastery_lich_archmage>
+  <TM_Mastery_lich_fleet>Lich Ágil (-30% mana em Dardo da Morte e Erguer Mortos-vivos)</TM_Mastery_lich_fleet>
+  <TM_Mastery_lich_miasma>Soberano do Miasma (+3% mana e +1.5 cura/10s em Miasma)</TM_Mastery_lich_miasma>
+  <TM_SkillTree_NoForkYet>Ainda não há especialização própria para esta habilidade — a tag de Éter e os bônus de ressonância estão ativos.</TM_SkillTree_NoForkYet>
+  <TM_Mastery_soothe_balm>Pulso Suave (-35% intervalo da aura)</TM_Mastery_soothe_balm>
+  <TM_Mastery_soothe_calm>Reserva Calma (-25% reserva de mana, -40% penalidade)</TM_Mastery_soothe_calm>
+  <TM_Mastery_soothe_void>Serenidade do Vazio (+2 cura, +8% alegria e pulso Vazio)</TM_Mastery_soothe_void>
+  <TM_Mastery_frostray_pierce>Frio Perfurante (+30% dano do feixe)</TM_Mastery_frostray_pierce>
+  <TM_Mastery_frostray_snap>Gelo Instantâneo (-25% recarga, -15% mana)</TM_Mastery_frostray_snap>
+  <TM_Mastery_frostray_void>Feixe do Vazio (+15% dano, -10% recarga, Névoa do Vazio)</TM_Mastery_frostray_void>
+  <TM_Mastery_snowball_glacier>Massa Glacial (+30% dano principal e secundário)</TM_Mastery_snowball_glacier>
+  <TM_Mastery_snowball_avalanche>Avalanche (+25% raio de explosão e neve, -20% recarga)</TM_Mastery_snowball_avalanche>
+  <TM_Mastery_snowball_void>Nevasca do Vazio (+15% dano, -15% mana, Névoa do Vazio)</TM_Mastery_snowball_void>
+  <TM_Mastery_icebolt_razor>Estilhaço Laminado (+30% dano do virote e estilhaços)</TM_Mastery_icebolt_razor>
+  <TM_Mastery_icebolt_shatter>Estilhaço Amplo (+50% estilhaços, -20% recarga)</TM_Mastery_icebolt_shatter>
+  <TM_Mastery_icebolt_void>Farpa do Vazio (+15% dano, -15% mana, Névoa do Vazio)</TM_Mastery_icebolt_void>
+  <TM_Mastery_rainmaker_monsoon>Chamado da Monção (tempestade forte sem Truques 14)</TM_Mastery_rainmaker_monsoon>
+  <TM_Mastery_rainmaker_swift>Frente Rápida (-40% recarga, -30% mana)</TM_Mastery_rainmaker_swift>
+  <TM_Mastery_rainmaker_void>Bruma do Vazio (-25% recarga, Névoa do Vazio no mago)</TM_Mastery_rainmaker_void>
+  <TM_Mastery_amp_surge>Sobrecarga (-20% recarga, +15% descanso/vigor)</TM_Mastery_amp_surge>
+  <TM_Mastery_amp_efficient>Circuito Limpo (-30% recarga, -30% mana)</TM_Mastery_amp_efficient>
+  <TM_Mastery_amp_wild>Condutor Selvagem (-20% recarga, surto e 15% mana)</TM_Mastery_amp_wild>
+  <TM_Mastery_lcloud_voltage>Alta Voltagem (+30% dano e atordoamento)</TM_Mastery_lcloud_voltage>
+  <TM_Mastery_lcloud_squall>Borrasca Rolante (+25% raio, +30% duração, -20% recarga)</TM_Mastery_lcloud_squall>
+  <TM_Mastery_lcloud_wild>Nuvem Selvagem (+15% dano, -15% mana, surto Selvagem)</TM_Mastery_lcloud_wild>
+  <TM_Mastery_lstorm_cataclysm>Cataclismo de Trovão (+30% dano EMP/Stun/Bomba)</TM_Mastery_lstorm_cataclysm>
+  <TM_Mastery_lstorm_tempest>Tempestade Furiosa (+35% duração, -25% pausa, -20% recarga)</TM_Mastery_lstorm_tempest>
+  <TM_Mastery_lstorm_wild>Rajada Selvagem (+15% dano, -15% mana, surto Selvagem)</TM_Mastery_lstorm_wild>
+  <TM_Mastery_shadow_pulse>Pulso Sombrio (-35% intervalo da aura)</TM_Mastery_shadow_pulse>
+  <TM_Mastery_shadow_veil>Reserva do Véu (-25% reserva de mana, -40% penalidade)</TM_Mastery_shadow_veil>
+  <TM_Mastery_shadow_ley>Mortalha do Vazio (+10% descanso e pulso Vazio)</TM_Mastery_shadow_ley>
+  <TM_Mastery_teleport_anchor>Portal Ancorado (+40% duração do portal)</TM_Mastery_teleport_anchor>
+  <TM_Mastery_teleport_swift>Fenda Rápida (-30% recarga, -20% mana)</TM_Mastery_teleport_swift>
+  <TM_Mastery_teleport_ley>Colapso Estável (+20% duração, -50% raio, Névoa do Vazio)</TM_Mastery_teleport_ley>
+  <TM_Mastery_blink_shock>Choque de Fase (atordoa inimigos próximos ao chegar)</TM_Mastery_blink_shock>
+  <TM_Mastery_blink_phase>Passo de Fase (-30% recarga, -20% mana)</TM_Mastery_blink_phase>
+  <TM_Mastery_blink_void>Passo do Vazio (-20% recarga, -15% mana, Névoa do Vazio)</TM_Mastery_blink_void>
+  <TM_Mastery_summon_snatch>Puxão Atordoante (atordoa inimigos puxados)</TM_Mastery_summon_snatch>
+  <TM_Mastery_summon_rapid>Chamado Rápido (-30% recarga, -20% mana)</TM_Mastery_summon_rapid>
+  <TM_Mastery_summon_ley>Chamado do Vazio (-20% mana, -15% recarga, Névoa)</TM_Mastery_summon_ley>
+  <TM_Mastery_fold_expanse>Dobra Ampla (+35% raio de puxão)</TM_Mastery_fold_expanse>
+  <TM_Mastery_fold_haste>Dobra Apressada (-30% recarga, -20% mana)</TM_Mastery_fold_haste>
+  <TM_Mastery_fold_ley>Dobra do Vazio (+15% raio, -18% mana, Névoa do Vazio)</TM_Mastery_fold_ley>
+  <TM_Mastery_stoneskin_bastion>Couraça de Bastião (+2 cargas máx. Pele de Pedra)</TM_Mastery_stoneskin_bastion>
+  <TM_Mastery_stoneskin_wide>Baluarte Compartilhado (+2 alvos, -15% mana, -25% rec.)</TM_Mastery_stoneskin_wide>
+  <TM_Mastery_stoneskin_ley>Égide Etérea (2x regen. em éter denso, Anima)</TM_Mastery_stoneskin_ley>
+  <TM_Mastery_dispel_ward_refund>Pedra Recuperada (+10 mana por proteção dissipada)</TM_Mastery_dispel_ward_refund>
+  <TM_Mastery_dispel_ward_swift>Cura de Dissipação (-50% rec., cura 6 PV por alvo)</TM_Mastery_dispel_ward_swift>
+  <TM_Mastery_dispel_ward_ley>Liberação de Anima (pulso Anima por proteção)</TM_Mastery_dispel_ward_ley>
+  <TM_Mastery_encase_granite>Anel de Granito (paredes de granito, +30% duração)</TM_Mastery_encase_granite>
+  <TM_Mastery_encase_swift>Cerco Amplo (+20% raio, -15% mana, -25% rec.)</TM_Mastery_encase_swift>
+  <TM_Mastery_encase_wild>Muralha Selvagem (+15% dur., -15% mana, Selvagem)</TM_Mastery_encase_wild>
+  <TM_Mastery_sprites_delve>Escavação Funda (mineração 40% rápida, +1 raio)</TM_Mastery_sprites_delve>
+  <TM_Mastery_sprites_frugal>Mudança Rápida (-25% mana/rec., terreno 40% rápido)</TM_Mastery_sprites_frugal>
+  <TM_Mastery_sprites_ley>Espíritos da Linha (-15% mana, Anima no local)</TM_Mastery_sprites_ley>
+  <TM_Mastery_dismiss_sprites_refund>Retorno de Mana (+25 mana ao dispensar)</TM_Mastery_dismiss_sprites_refund>
+  <TM_Mastery_dismiss_sprites_swift>Descanso (-50% rec., +8% descanso ao dispensar)</TM_Mastery_dismiss_sprites_swift>
+  <TM_Mastery_dismiss_sprites_ley>Retorno de Anima (pulso Anima no local)</TM_Mastery_dismiss_sprites_ley>
+  <TM_Mastery_hammer_colossus>Barragem Colossal (+4 pts gravidade, +20% força)</TM_Mastery_hammer_colossus>
+  <TM_Mastery_hammer_rapid>Salva Rápida (-25% intervalo, -50% atordoamento)</TM_Mastery_hammer_rapid>
+  <TM_Mastery_hammer_wild>Tremor Selvagem (+2 pts gravidade, -15% mana, Selv.)</TM_Mastery_hammer_wild>
+  <TM_Mastery_sentinel_warden>Guardião de Granito (+1 escalão de Sentinela)</TM_Mastery_sentinel_warden>
+  <TM_Mastery_sentinel_legion>Legião de Pedra (+2 máx. Sentinelas, -20% mana)</TM_Mastery_sentinel_legion>
+  <TM_Mastery_sentinel_ley>Ídolo Vivo (3x regen. estátua, Anima ao colocar)</TM_Mastery_sentinel_ley>
+  <TM_Mastery_shatter_seismic>Estilhaço Sísmico (+35% dano, +1.5 raio)</TM_Mastery_shatter_seismic>
+  <TM_Mastery_shatter_swift>Detonação Rápida (-40% rec., +12 mana por sent.)</TM_Mastery_shatter_swift>
+  <TM_Mastery_shatter_wild>Estilhaços Selvagens (+15% dano, pulso Selvagem)</TM_Mastery_shatter_wild>
+  <TM_Mastery_technobit_barrage>Matriz Laser (+2 tiros/rajada, -25% rec. rajada)</TM_Mastery_technobit_barrage>
+  <TM_Mastery_technobit_engineer>Drone Técnico (+40% reparo, -30% intervalo)</TM_Mastery_technobit_engineer>
+  <TM_Mastery_technobit_ley>Núcleo Etéreo (recupera mana em éter, pulso Anima)</TM_Mastery_technobit_ley>
+  <TM_Mastery_techwpn_overclock>Projeto Overclock (+1 rank da cópia de arma)</TM_Mastery_techwpn_overclock>
+  <TM_Mastery_techwpn_frugal>Fabricação Rápida (-25% mana, -30% recarga)</TM_Mastery_techwpn_frugal>
+  <TM_Mastery_techwpn_wild>Forja Selvagem (-15% mana, pulso Selvagem)</TM_Mastery_techwpn_wild>
+  <TM_Mastery_nanostim_surge>Dose Potente (+35% duração, +40% cura final)</TM_Mastery_nanostim_surge>
+  <TM_Mastery_nanostim_clean>Fórmula Limpa (-50% abstinência, -15% mana)</TM_Mastery_nanostim_clean>
+  <TM_Mastery_nanostim_anima>Soro de Anima (-25% abstinência, pulso Anima)</TM_Mastery_nanostim_anima>
+  <TM_Mastery_techshield_heavy>Campo Reforçado (+30% capacidade do escudo)</TM_Mastery_techshield_heavy>
+  <TM_Mastery_techshield_grid>Rede Eficiente (-20% mana, -25% recarga)</TM_Mastery_techshield_grid>
+  <TM_Mastery_techshield_ley>Barreira Etérea (+15% capacidade, pulso Anima)</TM_Mastery_techshield_ley>
+  <TM_Mastery_sabotage_overload>Sobrecarga (+25% chance/dano, +2 raio)</TM_Mastery_sabotage_overload>
+  <TM_Mastery_sabotage_emp>Varredura EMP (-20% mana, -25% rec., pulso EMP)</TM_Mastery_sabotage_emp>
+  <TM_Mastery_sabotage_void>Falha do Vazio (+15% chance, -15% mana, Vazio)</TM_Mastery_sabotage_void>
+  <TM_Mastery_overdrive_turbo>Turbo (+40% saída/duração, +0.5 força robô)</TM_Mastery_overdrive_turbo>
+  <TM_Mastery_overdrive_safe>Limitador Térmico (-50% queimadura, -25% rec.)</TM_Mastery_overdrive_safe>
+  <TM_Mastery_overdrive_wild>Surto Selvagem (+20% duração, pulso Selvagem)</TM_Mastery_overdrive_wild>
+  <TM_Mastery_orbital_annihilation>Carga Pesada (+35% dano, +1.5 raio)</TM_Mastery_orbital_annihilation>
+  <TM_Mastery_orbital_lock>Trava Rápida (-45% atraso, -15% mana, -20% rec.)</TM_Mastery_orbital_lock>
+  <TM_Mastery_orbital_void>Feixe do Vazio (+15% dano, -25% atraso, Vazio)</TM_Mastery_orbital_void>
+  <TM_Mastery_bloodgift_potency>Icor Rico (+40% energia de sangue ganha)</TM_Mastery_bloodgift_potency>
+  <TM_Mastery_bloodgift_harvest>Colheita Rubra (+3 raio coleta, -40% autodano)</TM_Mastery_bloodgift_harvest>
+  <TM_Mastery_bloodgift_miasma>Dízimo Necrótico (+20% sangue, pulso Necrótico)</TM_Mastery_bloodgift_miasma>
+  <TM_Mastery_bfb_drain>Sifão Fundo (+35% força, +40% cura aliados)</TM_Mastery_bfb_drain>
+  <TM_Mastery_bfb_tether>Vínculo Amplo (+2 raio cura, -25% recarga)</TM_Mastery_bfb_tether>
+  <TM_Mastery_bfb_miasma>Elos de Miasma (+15% força, pulso Necrótico)</TM_Mastery_bfb_miasma>
+  <TM_Mastery_bloodshield_thick>Égide Coagulada (+35% capacidade escudo sangue)</TM_Mastery_bloodshield_thick>
+  <TM_Mastery_bloodshield_mend>Casca Vital (+40% cura, -20% queda/rec.)</TM_Mastery_bloodshield_mend>
+  <TM_Mastery_bloodshield_miasma>Véu de Miasma (+15% capacidade, Necrótico)</TM_Mastery_bloodshield_miasma>
+  <TM_Mastery_rend_hemorrhage>Hemorragia (+35% dano sangramento, +25% sev.)</TM_Mastery_rend_hemorrhage>
+  <TM_Mastery_rend_spray>Borrifo Arterial (+2 manchas sangue, -20% rec.)</TM_Mastery_rend_spray>
+  <TM_Mastery_rend_miasma>Rasgo Necrótico (+15% dano, pulso Necrótico)</TM_Mastery_rend_miasma>
+  <TM_Mastery_bloodmoon_frenzy>Matilha Frenética (+30% dano, -25% intervalo)</TM_Mastery_bloodmoon_frenzy>
+  <TM_Mastery_bloodmoon_eclipse>Eclipse Longo (+35% duração, -20% recarga)</TM_Mastery_bloodmoon_eclipse>
+  <TM_Mastery_bloodmoon_miasma>Lua de Miasma (+15% dano/dur., Necrótico)</TM_Mastery_bloodmoon_miasma>
+  <TM_Mastery_minion_brood>Ninhada (+1 lacaio por uso, máx. 5)</TM_Mastery_minion_brood>
+  <TM_Mastery_minion_eternal>Serviço Longo (+50% dur., -20% mana, -25% rec.)</TM_Mastery_minion_eternal>
+  <TM_Mastery_minion_void>Ninhada do Vazio (+25% dur., -15% mana, Vazio)</TM_Mastery_minion_void>
+  <TM_Mastery_dismiss_minion_reclaim>Essência (+15 mana ao dispensar)</TM_Mastery_dismiss_minion_reclaim>
+  <TM_Mastery_dismiss_minion_purge>Dispensa Total (-50% rec., dispensa todos)</TM_Mastery_dismiss_minion_purge>
+  <TM_Mastery_dismiss_minion_void>Romper do Vazio (pulso Vazio no lacaio)</TM_Mastery_dismiss_minion_void>
+  <TM_Mastery_pylon_bastion>Pilar Bastião (+1 escalão, +25% duração)</TM_Mastery_pylon_bastion>
+  <TM_Mastery_pylon_swift>Âncora Rápida (+50% dur., -20% mana, -25% rec.)</TM_Mastery_pylon_swift>
+  <TM_Mastery_pylon_void>Pilar do Vazio (+20% dur., -15% mana, Vazio)</TM_Mastery_pylon_void>
+  <TM_Mastery_mine_potent>Carga Potente (+1 escalão Mina de Mana)</TM_Mastery_mine_potent>
+  <TM_Mastery_mine_long>Mina Dormente (+50% dur., -25% mana, -25% rec.)</TM_Mastery_mine_long>
+  <TM_Mastery_mine_void>Mina do Vazio (-15% mana, pulso Vazio)</TM_Mastery_mine_void>
+  <TM_Mastery_poppi_swarm>Enxame Poppi (+2 Poppi extra invocados)</TM_Mastery_poppi_swarm>
+  <TM_Mastery_poppi_volatile>Núcleo Selvagem (+50% bônus raio, -20% rec.)</TM_Mastery_poppi_volatile>
+  <TM_Mastery_poppi_wild>Enxame Surto (+1 Poppi, -15% mana, Selvagem)</TM_Mastery_poppi_wild>
+  <TM_Mastery_poison_venom>Veneno (+35% dano mov., +2 severidade)</TM_Mastery_poison_venom>
+  <TM_Mastery_poison_lingering>Praga Lenta (+40% duração, -25% recarga)</TM_Mastery_poison_lingering>
+  <TM_Mastery_poison_miasma>Seiva Necrótica (+15% dano, -15% mana, Necr.)</TM_Mastery_poison_miasma>
+  <TM_Mastery_beguile_domination>Chamado Alfa (+40% efeito em animais)</TM_Mastery_beguile_domination>
+  <TM_Mastery_beguile_calm>Sussurro Calmo (-25% mana, -25% recarga)</TM_Mastery_beguile_calm>
+  <TM_Mastery_beguile_anima>Laço de Anima (-15% mana, pulso Anima)</TM_Mastery_beguile_anima>
+  <TM_Mastery_regen_vital>Broto Fundo (+1 ferida/tick, +30% cura)</TM_Mastery_regen_vital>
+  <TM_Mastery_regen_rapid>Cura Rápida (-30% intervalo, -20% recarga)</TM_Mastery_regen_rapid>
+  <TM_Mastery_regen_anima>Pulso de Anima (+15% cura, pulso Anima)</TM_Mastery_regen_anima>
+  <TM_Mastery_cure_panacea>Panaceia (cura 2 doenças, +1 imunidade)</TM_Mastery_cure_panacea>
+  <TM_Mastery_cure_frugal>Remédio Rápido (-25% mana, -25% recarga)</TM_Mastery_cure_frugal>
+  <TM_Mastery_cure_anima>Purga de Anima (-15% mana, pulso Anima)</TM_Mastery_cure_anima>
+  <TM_Mastery_regrow_bounty>Sementes Gêmeas (cria 2 Sementes)</TM_Mastery_regrow_bounty>
+  <TM_Mastery_regrow_swift>Semente Frugal (-30% mana, -30% recarga)</TM_Mastery_regrow_swift>
+  <TM_Mastery_regrow_anima>Semente Etérea (-15% mana, pulso Anima)</TM_Mastery_regrow_anima>
+  <TM_Mastery_call_stampede>Estouro (+2 animais, +25% poder máx.)</TM_Mastery_call_stampede>
+  <TM_Mastery_call_swift>Chamado Rápido (-25% mana, -25% recarga)</TM_Mastery_call_swift>
+  <TM_Mastery_call_anima>Convite Anima (+1 animal, -15% mana, Anima)</TM_Mastery_call_anima>
+  <TM_Mastery_toteml_volt>Alta Voltagem (+1 poder Totem Trovão)</TM_Mastery_toteml_volt>
+  <TM_Mastery_toteml_endure>Âncora Tempestade (+40% dur., -20% mana)</TM_Mastery_toteml_endure>
+  <TM_Mastery_toteml_wild>Agulha Selvagem (+25% dur., pulso Selvagem)</TM_Mastery_toteml_wild>
+  <TM_Mastery_toteme_quake>Pedra Sísmica (+1 poder, +1.5 raio impacto)</TM_Mastery_toteme_quake>
+  <TM_Mastery_toteme_endure>Raiz Funda (+40% duração, -20% mana)</TM_Mastery_toteme_endure>
+  <TM_Mastery_toteme_wild>Pilar Selvagem (+25% dur., pulso Selvagem)</TM_Mastery_toteme_wild>
+  <TM_Mastery_totemh_bloom>Fonte Vital (+1 poder, +25% cura)</TM_Mastery_totemh_bloom>
+  <TM_Mastery_totemh_endure>Perene (+40% duração, -20% mana)</TM_Mastery_totemh_endure>
+  <TM_Mastery_totemh_anima>Santuário Anima (+25% dur., pulso Anima)</TM_Mastery_totemh_anima>
+  <TM_Mastery_totems_master>Entalhador (+1 poder em todos os Totens)</TM_Mastery_totems_master>
+  <TM_Mastery_totems_artisan>Madeira Forte (+35% dur. em todos os Totens)</TM_Mastery_totems_artisan>
+  <TM_Mastery_totems_ley>Totens Etéreos (+15% dur., pulso Anima)</TM_Mastery_totems_ley>
+  <TM_Mastery_enrage_fury>Fúria Sangrenta (+35% severidade)</TM_Mastery_enrage_fury>
+  <TM_Mastery_enrage_calm>Raiva Contida (-30% dreno humor, -25% rec.)</TM_Mastery_enrage_calm>
+  <TM_Mastery_enrage_wild>Frenesi Selvagem (+15% sev., Selvagem)</TM_Mastery_enrage_wild>
+  <TM_Mastery_hex_potency>Maldição Funda (+25% chance de Hex)</TM_Mastery_hex_potency>
+  <TM_Mastery_hex_frugal>Hex Rápido (-20% mana, -25% recarga)</TM_Mastery_hex_frugal>
+  <TM_Mastery_hex_void>Hex do Vazio (+10% chance, pulso Vazio)</TM_Mastery_hex_void>
+  <TM_Mastery_hexpain_agony>Agonia (+40% dano Dor)</TM_Mastery_hexpain_agony>
+  <TM_Mastery_hexpain_swift>Choque Rápido (-30% mana, -30% recarga)</TM_Mastery_hexpain_swift>
+  <TM_Mastery_hexpain_void>Dor do Vazio (+20% dano, pulso Vazio)</TM_Mastery_hexpain_void>
+  <TM_Mastery_hexcrit_curse>Mau Agouro (+40% sev. Falha Crítica)</TM_Mastery_hexcrit_curse>
+  <TM_Mastery_hexcrit_swift>Azar Rápido (-30% mana, -30% recarga)</TM_Mastery_hexcrit_swift>
+  <TM_Mastery_hexcrit_void>Azar do Vazio (+20% sev., pulso Vazio)</TM_Mastery_hexcrit_void>
+  <TM_Mastery_hexmind_break>Mente Quebrada (+25% chance surto)</TM_Mastery_hexmind_break>
+  <TM_Mastery_hexmind_swift>Medo Súbito (-30% mana, -30% recarga)</TM_Mastery_hexmind_swift>
+  <TM_Mastery_hexmind_void>Terror do Vazio (+12% chance, pulso Vazio)</TM_Mastery_hexmind_void>
+  <TM_Mastery_wolves_alpha>Alcateia Alfa (+2 lobos, +0.25 fúria)</TM_Mastery_wolves_alpha>
+  <TM_Mastery_wolves_endure>Caçada Longa (+40% duração, -20% recarga)</TM_Mastery_wolves_endure>
+  <TM_Mastery_wolves_wild>Alcateia Selvagem (+1 lobo, pulso Selvagem)</TM_Mastery_wolves_wild>
+  <TM_Mastery_guardian_bond>Laço Fundo (+1.5 vínculo Guardião)</TM_Mastery_guardian_bond>
+  <TM_Mastery_guardian_swift>Chamado Rápido (-25% mana, -25% recarga)</TM_Mastery_guardian_swift>
+  <TM_Mastery_guardian_anima>Guardião Anima (+0.5 vínculo, pulso Anima)</TM_Mastery_guardian_anima>
+  <TM_Mastery_dismiss_guard_refund>Retorno Espírito (+20 mana ao dispensar)</TM_Mastery_dismiss_guard_refund>
+  <TM_Mastery_dismiss_guard_swift>Despedida Calma (-50% rec., +10% descanso)</TM_Mastery_dismiss_guard_swift>
+  <TM_Mastery_dismiss_guard_anima>Liberação Anima (pulso Anima no conj.)</TM_Mastery_dismiss_guard_anima>
+  <TM_Mastery_lightlance_pierce>Lança Perfurante (+30% de dano)</TM_Mastery_lightlance_pierce>
+  <TM_Mastery_lightlance_wide>Feixe Largo (+0.6 largura, -15% recarga)</TM_Mastery_lightlance_wide>
+  <TM_Mastery_lightlance_anima>Lança de Anima (+15% dano, +5 Luz em Éter denso, surto de Anima)</TM_Mastery_lightlance_anima>
+  <TM_Mastery_lightburst_flare>Clarão Cegante (+25% dano, +35% cegueira)</TM_Mastery_lightburst_flare>
+  <TM_Mastery_lightburst_flurry>Rajada de Luz (+1 clarão, -15% mana)</TM_Mastery_lightburst_flurry>
+  <TM_Mastery_lightburst_anima>Clarão de Anima (-50% ofuscamento aliado, surto de Anima)</TM_Mastery_lightburst_anima>
+  <TM_Mastery_lightskip_nimble>Salto Ágil (-20% mana, -25% recarga)</TM_Mastery_lightskip_nimble>
+  <TM_Mastery_lightskip_swift>Passo Relâmpago (voo mais rápido, -30% recarga)</TM_Mastery_lightskip_swift>
+  <TM_Mastery_lightskip_ley>Salto de Anima (-15% mana, +8% descanso em Éter denso, surto de Anima)</TM_Mastery_lightskip_ley>
+  <TM_Mastery_lightskipmass_wide>Halo Amplo (+3 raio de coleta)</TM_Mastery_lightskipmass_wide>
+  <TM_Mastery_lightskipmass_frugal>Salto Econômico (-25% mana, -20% recarga)</TM_Mastery_lightskipmass_frugal>
+  <TM_Mastery_lightskipmass_ley>Salto em Massa de Anima (-15% mana, surto de Anima na chegada)</TM_Mastery_lightskipmass_ley>
+  <TM_Mastery_lightskipglobal_wide>Grande Farol (+3 raio de coleta)</TM_Mastery_lightskipglobal_wide>
+  <TM_Mastery_lightskipglobal_frugal>Trânsito Eficiente (-25% mana, -20% recarga)</TM_Mastery_lightskipglobal_frugal>
+  <TM_Mastery_lightskipglobal_ley>Salto Global de Anima (-15% mana, surto de Anima na partida)</TM_Mastery_lightskipglobal_ley>
+  <TM_Mastery_refraction_prism>Prisma de Diamante (+40% energia da barreira)</TM_Mastery_refraction_prism>
+  <TM_Mastery_refraction_endure>Parede Duradoura (+35% duração, -20% recarga)</TM_Mastery_refraction_endure>
+  <TM_Mastery_refraction_anima>Refração de Anima (-50% gasto aliado, surto de Anima)</TM_Mastery_refraction_anima>
+  <TM_Mastery_sol_radiant>Espírito Radiante (+25 energia de Luz inicial)</TM_Mastery_sol_radiant>
+  <TM_Mastery_sol_frugal>Invocação Rápida (-25% mana, -25% recarga)</TM_Mastery_sol_frugal>
+  <TM_Mastery_sol_anima>Espírito de Anima (+15 Luz em Éter denso, surto de Anima)</TM_Mastery_sol_anima>
+  <TM_Mastery_sol_light_beacon>Farol Alegre (+8% diversão aliada próxima, brilho de Anima)</TM_Mastery_sol_light_beacon>
+  <TM_Mastery_sol_light_swift>Radiância Rápida (-40% recarga)</TM_Mastery_sol_light_swift>
+  <TM_Mastery_sol_light_anima>Iluminação de Anima (surto de Anima no centro da luz)</TM_Mastery_sol_light_anima>
+  <TM_Mastery_sol_eq_surge>Surto de Luz (+12 Luz bônus ao conjurador)</TM_Mastery_sol_eq_surge>
+  <TM_Mastery_sol_eq_swift>Equalização Rápida (-35% recarga)</TM_Mastery_sol_eq_swift>
+  <TM_Mastery_sol_eq_anima>Equalização de Anima (+8% mana em Éter denso, surto de Anima)</TM_Mastery_sol_eq_anima>
+  <TM_Mastery_prediction_sharp>Previsão Aguçada (+1 grau de Previsão)</TM_Mastery_prediction_sharp>
+  <TM_Mastery_prediction_frugal>Presciência Leve (-25% mana, -25% recarga)</TM_Mastery_prediction_frugal>
+  <TM_Mastery_prediction_void>Previsão do Vazio (+8% descanso em Éter denso, surto do Vazio)</TM_Mastery_prediction_void>
+  <TM_Mastery_alterfate_certain>Mão Firme (+15% chance de cancelar evento)</TM_Mastery_alterfate_certain>
+  <TM_Mastery_alterfate_swift>Reescrita Rápida (-20% mana, -25% recarga)</TM_Mastery_alterfate_swift>
+  <TM_Mastery_alterfate_void>Reescrita do Vazio (+12% mana ao cancelar, surto do Vazio)</TM_Mastery_alterfate_void>
+  <TM_Mastery_reversetime_restore>Restauração Profunda (+40% reparo, frescor e duração aliada)</TM_Mastery_reversetime_restore>
+  <TM_Mastery_reversetime_reach>Retrocesso Rápido (-15% mana, -25% recarga)</TM_Mastery_reversetime_reach>
+  <TM_Mastery_reversetime_void>Retrocesso do Vazio (+25% duração em inimigos, surto do Vazio)</TM_Mastery_reversetime_void>
+  <TM_Mastery_stasis_deep>Estase Profunda (+35% duração do congelamento)</TM_Mastery_stasis_deep>
+  <TM_Mastery_stasis_wide>Estase Ampla (+25% raio, -20% recarga)</TM_Mastery_stasis_wide>
+  <TM_Mastery_stasis_void>Estase do Vazio (+20% penetração mágica, surto do Vazio)</TM_Mastery_stasis_void>
+  <TM_Mastery_timemark_endure>Âncora Longa (+40% duração da marca)</TM_Mastery_timemark_endure>
+  <TM_Mastery_timemark_swift>Âncora Rápida (-25% mana, -25% recarga)</TM_Mastery_timemark_swift>
+  <TM_Mastery_timemark_void>Âncora do Vazio (+6% descanso em Éter denso, surto do Vazio)</TM_Mastery_timemark_void>
+  <TM_Mastery_recall_ward>Retorno Seguro (invulnerabilidade dupla, cura 4 dano)</TM_Mastery_recall_ward>
+  <TM_Mastery_recall_sanity>Mente Clara (evita psicose ao retornar da morte)</TM_Mastery_recall_sanity>
+  <TM_Mastery_recall_void>Retorno do Vazio (+10% mana em Éter denso, surto do Vazio)</TM_Mastery_recall_void>
+  <TM_Mastery_pray_ardent>Esperança Ardente (-35% intervalo da aura)</TM_Mastery_pray_ardent>
+  <TM_Mastery_pray_frugal>Prece Rápida (-20% mana, -25% recarga)</TM_Mastery_pray_frugal>
+  <TM_Mastery_pray_anima>Esperança de Anima (+8% descanso/diversão em Éter denso, surto de Anima)</TM_Mastery_pray_anima>
+  <TM_Mastery_palshield_bulwark>Baluarte Sagrado (+0.20 força do escudo ao conjurar)</TM_Mastery_palshield_bulwark>
+  <TM_Mastery_palshield_endure>Égide Duradoura (+40% duração do escudo, -15% recarga)</TM_Mastery_palshield_endure>
+  <TM_Mastery_palshield_anima>Escudo de Anima (cura 4 dano em Éter denso, surto de Anima)</TM_Mastery_palshield_anima>
+  <TM_Mastery_valiant_impact>Investida Esmagadora (+25% dano, +0.15 escudo ao pousar)</TM_Mastery_valiant_impact>
+  <TM_Mastery_valiant_blitz>Investida Ampla (+25% raio, -20% recarga)</TM_Mastery_valiant_blitz>
+  <TM_Mastery_valiant_anima>Investida de Anima (+12% dano, +8% mana em Éter denso, surto de Anima)</TM_Mastery_valiant_anima>
+  <TM_Mastery_overwhelm_wrath>Ira Justa (+30% dano, +1 anel de explosão)</TM_Mastery_overwhelm_wrath>
+  <TM_Mastery_overwhelm_ward>Explosão da Égide (+40% invulnerabilidade aliada, -20% recarga)</TM_Mastery_overwhelm_ward>
+  <TM_Mastery_overwhelm_anima>Sobrecarga de Anima (+15% dano, cura aliados em 3 em Éter denso)</TM_Mastery_overwhelm_anima>
+  <TM_Mastery_holywrath_smite>Tempestade de Castigos (+30% dano, +2 raios)</TM_Mastery_holywrath_smite>
+  <TM_Mastery_holywrath_grace>Graça Divina (+50% invulnerabilidade aliada, +35% cura)</TM_Mastery_holywrath_grace>
+  <TM_Mastery_holywrath_anima>Ira de Anima (+15% dano, +35% contra mortos-vivos, surto de Anima)</TM_Mastery_holywrath_anima>
+  <TM_Mastery_advheal_potency>Cura Radiante (+35% cura, +30% contra mortos-vivos)</TM_Mastery_advheal_potency>
+  <TM_Mastery_advheal_triage>Triagem Rápida (+2 feridas curadas, -20% recarga)</TM_Mastery_advheal_triage>
+  <TM_Mastery_advheal_anima>Cura de Anima (+8% descanso em Éter denso, surto de Anima)</TM_Mastery_advheal_anima>
+  <TM_Mastery_healcircle_bloom>Florescimento Sagrado (+35% cura por onda)</TM_Mastery_healcircle_bloom>
+  <TM_Mastery_healcircle_endure>Círculo Duradouro (+35% duração, -15% recarga)</TM_Mastery_healcircle_endure>
+  <TM_Mastery_healcircle_anima>Círculo de Anima (+15% cura em Éter denso, surto de Anima)</TM_Mastery_healcircle_anima>
+  <TM_Mastery_bestow_vigour>Vigor Abençoado (+15% descanso e +10% comida no alvo)</TM_Mastery_bestow_vigour>
+  <TM_Mastery_bestow_swift>Bênção Rápida (-20% mana, -25% recarga)</TM_Mastery_bestow_swift>
+  <TM_Mastery_bestow_anima>Bênção de Anima (cura alvo em 5 em Éter denso, surto de Anima)</TM_Mastery_bestow_anima>
+  <TM_Mastery_resurrect_pure>Ressurreição Pura (-50% penalidades, cura psicose)</TM_Mastery_resurrect_pure>
+  <TM_Mastery_resurrect_swift>Ressurreição Rápida (ritual 40% mais rápido, -20% recarga)</TM_Mastery_resurrect_swift>
+  <TM_Mastery_resurrect_anima>Ressurreição de Anima (+25% descanso/comida, surto de Anima)</TM_Mastery_resurrect_anima>
+  <TM_Mastery_bardtr_vigor>Ária Vigorosa (-20% mana)</TM_Mastery_bardtr_vigor>
+  <TM_Mastery_bardtr_tempo>Ritmo Ágil (-30% recarga)</TM_Mastery_bardtr_tempo>
+  <TM_Mastery_bardtr_anima>Cadência de Anima (surto de Anima)</TM_Mastery_bardtr_anima>
+  <TM_Mastery_entertain_jubilant>Canção Jubilante (aura mais forte)</TM_Mastery_entertain_jubilant>
+  <TM_Mastery_entertain_frugal>Refrão Leve (-25% mana, -25% recarga)</TM_Mastery_entertain_frugal>
+  <TM_Mastery_entertain_anima>Balada de Anima (surto de Anima)</TM_Mastery_entertain_anima>
+  <TM_Mastery_lullaby_deep>Sono Profundo (+15% chance de sono)</TM_Mastery_lullaby_deep>
+  <TM_Mastery_lullaby_soft>Canto Suave (-20% mana, -25% recarga)</TM_Mastery_lullaby_soft>
+  <TM_Mastery_lullaby_anima>Canção de Anima (surto de Anima no alvo)</TM_Mastery_lullaby_anima>
+  <TM_Mastery_battlehymn_fervor>Hino Feroz (hino fortalecido)</TM_Mastery_battlehymn_fervor>
+  <TM_Mastery_battlehymn_frugal>Marcha Firme (-20% mana, -25% recarga)</TM_Mastery_battlehymn_frugal>
+  <TM_Mastery_battlehymn_anima>Hino de Anima (surto de Anima)</TM_Mastery_battlehymn_anima>
+  <TM_Mastery_enchbody_fortify>Corpo Fortificado (+0.75 severidade)</TM_Mastery_enchbody_fortify>
+  <TM_Mastery_enchbody_swift>Proteção Rápida (-20% mana, -25% recarga)</TM_Mastery_enchbody_swift>
+  <TM_Mastery_enchbody_ley>Corpo de Anima (surto de Anima)</TM_Mastery_enchbody_ley>
+  <TM_Mastery_enchaura_radiant>Aura Radiante (+0.75 severidade)</TM_Mastery_enchaura_radiant>
+  <TM_Mastery_enchaura_swift>Aura Leve (-20% mana, -25% recarga)</TM_Mastery_enchaura_swift>
+  <TM_Mastery_enchaura_ley>Aura de Anima (surto de Anima)</TM_Mastery_enchaura_ley>
+  <TM_Mastery_transmute_bounty>Alquimia Rica (transmutação aprimorada)</TM_Mastery_transmute_bounty>
+  <TM_Mastery_transmute_swift>Transmutação Rápida (-25% mana, -25% recarga)</TM_Mastery_transmute_swift>
+  <TM_Mastery_transmute_void>Transmutação do Vazio (surto do Vazio no alvo)</TM_Mastery_transmute_void>
+  <TM_Mastery_enchstone_craft>Talhe Econômico (-20% mana)</TM_Mastery_enchstone_craft>
+  <TM_Mastery_enchstone_swift>Talhe Rápido (-30% recarga)</TM_Mastery_enchstone_swift>
+  <TM_Mastery_enchstone_ley>Pedra de Anima (surto de Anima no alvo)</TM_Mastery_enchstone_ley>
+  <TM_Mastery_disstone_refund>Recuperar Mana (+15% mana ao dispensar)</TM_Mastery_disstone_refund>
+  <TM_Mastery_disstone_swift>Estilhaço Rápido (-50% recarga)</TM_Mastery_disstone_swift>
+  <TM_Mastery_disstone_ley>Estilhaço de Anima (surto de Anima)</TM_Mastery_disstone_ley>
+  <TM_Mastery_enchwpn_keen>Runa Afiada (+0.75 severidade)</TM_Mastery_enchwpn_keen>
+  <TM_Mastery_enchwpn_frugal>Runa Rápida (-25% mana, -25% recarga)</TM_Mastery_enchwpn_frugal>
+  <TM_Mastery_enchwpn_ley>Runa de Anima (surto de Anima no alvo)</TM_Mastery_enchwpn_ley>
+  <TM_Mastery_diswpn_refund>Drenar Runa (+15% mana ao dissipar)</TM_Mastery_diswpn_refund>
+  <TM_Mastery_diswpn_swift>Desfazer Rápido (-50% recarga)</TM_Mastery_diswpn_swift>
+  <TM_Mastery_diswpn_ley>Desfazer de Anima (surto de Anima)</TM_Mastery_diswpn_ley>
+  <TM_Mastery_shape_endure>Forma Duradoura (+35% duração)</TM_Mastery_shape_endure>
+  <TM_Mastery_shape_swift>Troca Rápida (-20% mana, -25% recarga)</TM_Mastery_shape_swift>
+  <TM_Mastery_shape_wild>Troca Selvagem (surto Selvagem)</TM_Mastery_shape_wild>
+  <TM_Mastery_shapedw_feral>Resistência Feroz (+35% duração Lobo Terrível)</TM_Mastery_shapedw_feral>
+  <TM_Mastery_shapedw_swift>Lobo Veloz (-20% mana, -25% recarga)</TM_Mastery_shapedw_swift>
+  <TM_Mastery_shapedw_wild>Lobo Selvagem (surto Selvagem)</TM_Mastery_shapedw_wild>
+  <TM_Mastery_nightshade_venom>Revestimento Tóxico (+25% dano)</TM_Mastery_nightshade_venom>
+  <TM_Mastery_nightshade_light>Dose Leve (-25% vigor, -30% recarga)</TM_Mastery_nightshade_light>
+  <TM_Mastery_nightshade_miasma>Revestimento Necrótico (surto Necrótico)</TM_Mastery_nightshade_miasma>
+  <TM_Mastery_veil_endure>Véu Profundo (+35% invisibilidade)</TM_Mastery_veil_endure>
+  <TM_Mastery_veil_wide>Mortalha Ampla (+30% raio, -20% recarga)</TM_Mastery_veil_wide>
+  <TM_Mastery_veil_void>Véu do Vazio (surto do Vazio)</TM_Mastery_veil_void>
+  <TM_Mastery_soulbond_deep>Vínculo Profundo (+0.75 severidade)</TM_Mastery_soulbond_deep>
+  <TM_Mastery_soulbond_frugal>Pacto Leve (-25% mana, -25% recarga)</TM_Mastery_soulbond_frugal>
+  <TM_Mastery_soulbond_void>Pacto do Vazio (surto do Vazio no alvo)</TM_Mastery_soulbond_void>
+  <TM_Mastery_shadowcall_swift>Chamado Rápido (-20% mana, -30% recarga)</TM_Mastery_shadowcall_swift>
+  <TM_Mastery_shadowcall_ward>Chamado Protegido (breve invulnerabilidade, -20% recarga)</TM_Mastery_shadowcall_ward>
+  <TM_Mastery_shadowcall_void>Chamado do Vazio (surto do Vazio)</TM_Mastery_shadowcall_void>
+  <TM_Mastery_shadowstep_swift>Passo Rápido (-20% mana, -30% recarga)</TM_Mastery_shadowstep_swift>
+  <TM_Mastery_shadowstep_ward>Passo Protegido (breve invulnerabilidade, -20% recarga)</TM_Mastery_shadowstep_ward>
+  <TM_Mastery_shadowstep_void>Passo do Vazio (surto do Vazio)</TM_Mastery_shadowstep_void>
+  <TM_Mastery_dominate_crush>Vontade Esmagadora (+1 versatilidade)</TM_Mastery_dominate_crush>
+  <TM_Mastery_dominate_swift>Comando Rápido (-20% mana, -25% recarga)</TM_Mastery_dominate_swift>
+  <TM_Mastery_dominate_void>Comando do Vazio (surto do Vazio no alvo)</TM_Mastery_dominate_void>
+  <TM_Mastery_repulsion_force>Onda de Choque (+30% força, +25% dano)</TM_Mastery_repulsion_force>
+  <TM_Mastery_repulsion_swift>Pulso Rápido (-20% mana, -25% recarga)</TM_Mastery_repulsion_swift>
+  <TM_Mastery_repulsion_void>Pulso do Vazio (surto do Vazio no alvo)</TM_Mastery_repulsion_void>
+  <TM_Mastery_scorn_bulwark>Desprezo Terrível (+25% dano, +30 escudo)</TM_Mastery_scorn_bulwark>
+  <TM_Mastery_scorn_wide>Explosão Ampla (+1.5 raio, -20% recarga)</TM_Mastery_scorn_wide>
+  <TM_Mastery_scorn_void>Desprezo do Vazio (surto do Vazio no pouso)</TM_Mastery_scorn_void>
+  <TM_Mastery_psyshock_surge>Sobrecarga Mental (+30% dano e atordoamento)</TM_Mastery_psyshock_surge>
+  <TM_Mastery_psyshock_wide>Eco em Cadeia (+2 raio máx., -20% recarga)</TM_Mastery_psyshock_wide>
+  <TM_Mastery_psyshock_void>Choque do Vazio (surto do Vazio no alvo)</TM_Mastery_psyshock_void>
+  <TM_Mastery_summondemon_frugal>Oferenda Leve (-25% mana)</TM_Mastery_summondemon_frugal>
+  <TM_Mastery_summondemon_swift>Ritual Rápido (-25% recarga)</TM_Mastery_summondemon_swift>
+  <TM_Mastery_summondemon_void>Portal do Vazio (surto do Vazio no alvo)</TM_Mastery_summondemon_void>
+  <TM_Mastery_spposs_deep>Possessão Profunda (-20% mana)</TM_Mastery_spposs_deep>
+  <TM_Mastery_spposs_swift>Possessão Rápida (-30% recarga)</TM_Mastery_spposs_swift>
+  <TM_Mastery_spposs_void>Possessão do Vazio (surto do Vazio no alvo)</TM_Mastery_spposs_void>
+  <TM_Mastery_spdrain_frugal>Sifão Leve (-25% mana)</TM_Mastery_spdrain_frugal>
+  <TM_Mastery_spdrain_swift>Sifão Rápido (-30% recarga)</TM_Mastery_spdrain_swift>
+  <TM_Mastery_spdrain_miasma>Sifão Necrótico (surto Necrótico no alvo)</TM_Mastery_spdrain_miasma>
+  <TM_Mastery_distort_potency>Distorção Severa (+35% severidade)</TM_Mastery_distort_potency>
+  <TM_Mastery_distort_wide>Pulso Amplo (+25% raio, -20% recarga)</TM_Mastery_distort_wide>
+  <TM_Mastery_distort_void>Distorção do Vazio (surto do Vazio no alvo)</TM_Mastery_distort_void>
+  <TM_Mastery_spanimal_endure>Espíritos Duradouros (+40% duração)</TM_Mastery_spanimal_endure>
+  <TM_Mastery_spanimal_swift>Bando Rápido (-20% mana, -25% recarga)</TM_Mastery_spanimal_swift>
+  <TM_Mastery_spanimal_anima>Bando de Anima (surto de Anima no alvo)</TM_Mastery_spanimal_anima>
+  <TM_Mastery_sprally_pack>Grande Matilha (+3 lobos máx.)</TM_Mastery_sprally_pack>
+  <TM_Mastery_sprally_wide>Chamado Amplo (+3 raio, -20% recarga)</TM_Mastery_sprally_wide>
+  <TM_Mastery_sprally_miasma>Reunião Necrótica (surto Necrótico)</TM_Mastery_sprally_miasma>
+  <TM_Mastery_spstorm_fury>Tempestade Uivante (+30% dano)</TM_Mastery_spstorm_fury>
+  <TM_Mastery_spstorm_endure>Tempestade Longa (+35% duração, -20% recarga)</TM_Mastery_spstorm_endure>
+  <TM_Mastery_spstorm_void>Tempestade do Vazio (surto do Vazio no alvo)</TM_Mastery_spstorm_void>
+  <TM_Mastery_ctrlstorm_swift>Comando Imediato (-50% recarga)</TM_Mastery_ctrlstorm_swift>
+  <TM_Mastery_ctrlstorm_frugal>Comando Leve (-30% mana)</TM_Mastery_ctrlstorm_frugal>
+  <TM_Mastery_ctrlstorm_void>Comando do Vazio (surto do Vazio no alvo)</TM_Mastery_ctrlstorm_void>
+  <TM_Mastery_golemancy_frugal>Ofício Leve (-25% mana)</TM_Mastery_golemancy_frugal>
+  <TM_Mastery_golemancy_swift>Ofício Rápido (-30% recarga)</TM_Mastery_golemancy_swift>
+  <TM_Mastery_golemancy_ley>Ofício de Anima (surto de Anima)</TM_Mastery_golemancy_ley>
+  <TM_Mastery_runecarve_frugal>Runa Leve (-25% mana)</TM_Mastery_runecarve_frugal>
+  <TM_Mastery_runecarve_swift>Runa Rápida (-30% recarga)</TM_Mastery_runecarve_swift>
+  <TM_Mastery_runecarve_ley>Entalhe de Anima (surto de Anima)</TM_Mastery_runecarve_ley>
+  <TM_Mastery_branding_frugal>Marca Leve (-25% mana)</TM_Mastery_branding_frugal>
+  <TM_Mastery_branding_swift>Marca Rápida (-30% recarga)</TM_Mastery_branding_swift>
+  <TM_Mastery_branding_ley>Sigilo de Anima (surto de Anima)</TM_Mastery_branding_ley>
+  <TM_Mastery_bsiphon_potency>Marca Sifão Forte (+0.5 severidade)</TM_Mastery_bsiphon_potency>
+  <TM_Mastery_bsiphon_frugal>Sifão Rápido (-25% mana, -25% recarga)</TM_Mastery_bsiphon_frugal>
+  <TM_Mastery_bsiphon_ley>Sifão de Anima (surto de Anima no alvo)</TM_Mastery_bsiphon_ley>
+  <TM_Mastery_bfitness_potency>Marca Aptidão Forte (+0.5 severidade)</TM_Mastery_bfitness_potency>
+  <TM_Mastery_bfitness_frugal>Aptidão Rápida (-25% mana, -25% recarga)</TM_Mastery_bfitness_frugal>
+  <TM_Mastery_bfitness_ley>Aptidão de Anima (surto de Anima no alvo)</TM_Mastery_bfitness_ley>
+  <TM_Mastery_bemotion_potency>Marca Emoção Forte (+0.5 severidade)</TM_Mastery_bemotion_potency>
+  <TM_Mastery_bemotion_frugal>Emoção Rápida (-25% mana, -25% recarga)</TM_Mastery_bemotion_frugal>
+  <TM_Mastery_bemotion_ley>Emoção de Anima (surto de Anima no alvo)</TM_Mastery_bemotion_ley>
+  <TM_Mastery_bvital_potency>Marca Vitalidade Forte (+0.5 severidade)</TM_Mastery_bvital_potency>
+  <TM_Mastery_bvital_frugal>Vitalidade Rápida (-25% mana, -25% recarga)</TM_Mastery_bvital_frugal>
+  <TM_Mastery_bvital_ley>Vitalidade de Anima (surto de Anima no alvo)</TM_Mastery_bvital_ley>
+  <TM_Mastery_bprot_potency>Marca Proteção Forte (+0.5 severidade)</TM_Mastery_bprot_potency>
+  <TM_Mastery_bprot_frugal>Proteção Rápida (-25% mana, -25% recarga)</TM_Mastery_bprot_frugal>
+  <TM_Mastery_bprot_ley>Proteção de Anima (surto de Anima no alvo)</TM_Mastery_bprot_ley>
+  <TM_Mastery_baware_potency>Marca Percepção Forte (+0.5 severidade)</TM_Mastery_baware_potency>
+  <TM_Mastery_baware_frugal>Percepção Rápida (-25% mana, -25% recarga)</TM_Mastery_baware_frugal>
+  <TM_Mastery_baware_ley>Percepção de Anima (surto de Anima no alvo)</TM_Mastery_baware_ley>
+  <TM_Mastery_disbrand_refund>Recuperar Marca (+15% mana ao dissipar)</TM_Mastery_disbrand_refund>
+  <TM_Mastery_disbrand_swift>Limpeza Rápida (-50% recarga)</TM_Mastery_disbrand_swift>
+  <TM_Mastery_disbrand_ley>Limpeza de Anima (surto de Anima)</TM_Mastery_disbrand_ley>
+  <TM_Mastery_sigsurge_frugal>Surto Leve (-25% mana)</TM_Mastery_sigsurge_frugal>
+  <TM_Mastery_sigsurge_swift>Surto Rápido (-35% recarga)</TM_Mastery_sigsurge_swift>
+  <TM_Mastery_sigsurge_ley>Surto de Anima (surto de Anima)</TM_Mastery_sigsurge_ley>
+  <TM_Mastery_sigdrain_frugal>Dreno Leve (-25% mana)</TM_Mastery_sigdrain_frugal>
+  <TM_Mastery_sigdrain_swift>Dreno Rápido (-35% recarga)</TM_Mastery_sigdrain_swift>
+  <TM_Mastery_sigdrain_ley>Dreno do Vazio (surto do Vazio)</TM_Mastery_sigdrain_ley>
+  <TM_Mastery_diswall_refund>Recuperar Muralha (+15% mana ao dissipar)</TM_Mastery_diswall_refund>
+  <TM_Mastery_diswall_swift>Dispensar Rápido (-50% recarga)</TM_Mastery_diswall_swift>
+  <TM_Mastery_diswall_ley>Dispensar de Anima (surto de Anima)</TM_Mastery_diswall_ley>
+  <TM_Mastery_empathy_calm>Mente Calma (-20% mana)</TM_Mastery_empathy_calm>
+  <TM_Mastery_empathy_swift>Empatia Rápida (-30% recarga)</TM_Mastery_empathy_swift>
+  <TM_Mastery_empathy_anima>Empatia de Anima (surto de Anima)</TM_Mastery_empathy_anima>
+  <TM_Mastery_mindkill_dread>Onda de Pavor (+35% queima de humor)</TM_Mastery_mindkill_dread>
+  <TM_Mastery_mindkill_wide>Onda Ampla (+25% raio, -20% recarga)</TM_Mastery_mindkill_wide>
+  <TM_Mastery_mindkill_void>Onda do Vazio (surto do Vazio)</TM_Mastery_mindkill_void>
+  <TM_Mastery_suppaura_calm>Supressão Leve (-20% mana)</TM_Mastery_suppaura_calm>
+  <TM_Mastery_suppaura_swift>Troca Rápida (-30% recarga)</TM_Mastery_suppaura_swift>
+  <TM_Mastery_suppaura_void>Aura do Vazio (surto do Vazio)</TM_Mastery_suppaura_void>
+  <TM_Mastery_harvestp_frugal>Colheita Leve (-25% mana)</TM_Mastery_harvestp_frugal>
+  <TM_Mastery_harvestp_swift>Colheita Rápida (-30% recarga)</TM_Mastery_harvestp_swift>
+  <TM_Mastery_harvestp_anima>Colheita de Anima (surto de Anima no alvo)</TM_Mastery_harvestp_anima>
+  <TM_Mastery_incitep_frugal>Incitação Leve (-25% mana)</TM_Mastery_incitep_frugal>
+  <TM_Mastery_incitep_swift>Incitação Rápida (-30% recarga)</TM_Mastery_incitep_swift>
+  <TM_Mastery_incitep_anima>Incitação de Anima (surto de Anima no alvo)</TM_Mastery_incitep_anima>
+  <TM_Mastery_symbiosis_bond>Simbiose Profunda (+0.75 severidade)</TM_Mastery_symbiosis_bond>
+  <TM_Mastery_symbiosis_swift>Elo Rápido (-20% mana, -25% recarga)</TM_Mastery_symbiosis_swift>
+  <TM_Mastery_symbiosis_anima>Elo de Anima (surto de Anima no alvo)</TM_Mastery_symbiosis_anima>
+  <TM_Mastery_fadeemo_gentle>Esmaecer Suave (-35% custo de humor)</TM_Mastery_fadeemo_gentle>
+  <TM_Mastery_fadeemo_swift>Esmaecer Rápido (-25% mana, -25% recarga)</TM_Mastery_fadeemo_swift>
+  <TM_Mastery_fadeemo_void>Esmaecer do Vazio (surto do Vazio no alvo)</TM_Mastery_fadeemo_void>
+  <TM_Mastery_elemice_razor>Gelo Cortante (+25% dano)</TM_Mastery_elemice_razor>
+  <TM_Mastery_elemice_rapid>Gelo Rápido (-25% recarga)</TM_Mastery_elemice_rapid>
+  <TM_Mastery_elemice_void>Gelo do Vazio (surto do Vazio no alvo)</TM_Mastery_elemice_void>
+  <TM_Mastery_elemfire_searing>Fogo Abrasador (+25% dano)</TM_Mastery_elemfire_searing>
+  <TM_Mastery_elemfire_rapid>Fogo Rápido (-25% recarga)</TM_Mastery_elemfire_rapid>
+  <TM_Mastery_elemfire_wild>Fogo Selvagem (surto Selvagem no alvo)</TM_Mastery_elemfire_wild>
+  <TM_Mastery_chaos_surge>Refluxo do Caos (+15% mana ao sortear)</TM_Mastery_chaos_surge>
+  <TM_Mastery_chaos_swift>Sorteio Rápido (-25% mana, -25% recarga)</TM_Mastery_chaos_swift>
+  <TM_Mastery_chaos_wild>Caos Selvagem (surto Selvagem)</TM_Mastery_chaos_wild>
+  <TM_Mastery_wclear_tailwind>Vento Forte (+1 grau de vento)</TM_Mastery_wclear_tailwind>
+  <TM_Mastery_wclear_swift>Céu Limpo Rápido (-25% mana, -30% recarga)</TM_Mastery_wclear_swift>
+  <TM_Mastery_wclear_anima>Céus de Anima (surto de Anima)</TM_Mastery_wclear_anima>
+  <TM_Mastery_wwarm_endure>Calor Duradouro (+35% duração)</TM_Mastery_wwarm_endure>
+  <TM_Mastery_wwarm_swift>Frente Rápida (-20% mana, -25% recarga)</TM_Mastery_wwarm_swift>
+  <TM_Mastery_wwarm_wild>Calor Selvagem (surto Selvagem)</TM_Mastery_wwarm_wild>
+  <TM_Mastery_wcool_endure>Frio Duradouro (+35% duração)</TM_Mastery_wcool_endure>
+  <TM_Mastery_wcool_swift>Frio Rápido (-20% mana, -25% recarga)</TM_Mastery_wcool_swift>
+  <TM_Mastery_wcool_void>Frio do Vazio (surto do Vazio)</TM_Mastery_wcool_void>
+  <TM_Mastery_wfallout_purge>Purga Profunda (+1 grau de dispersão)</TM_Mastery_wfallout_purge>
+  <TM_Mastery_wfallout_swift>Purga Rápida (-25% mana, -25% recarga)</TM_Mastery_wfallout_swift>
+  <TM_Mastery_wfallout_anima>Purga de Anima (surto de Anima)</TM_Mastery_wfallout_anima>
+  <TM_Mastery_waurora_endure>Aurora Duradoura (+35% duração)</TM_Mastery_waurora_endure>
+  <TM_Mastery_waurora_swift>Aurora Rápida (-20% mana, -25% recarga)</TM_Mastery_waurora_swift>
+  <TM_Mastery_waurora_anima>Aurora de Anima (surto de Anima)</TM_Mastery_waurora_anima>
+  <TM_Mastery_wsovereign_endure>Santuário Duradouro (+35% duração)</TM_Mastery_wsovereign_endure>
+  <TM_Mastery_wsovereign_swift>Santuário Rápido (-20% mana, -25% recarga)</TM_Mastery_wsovereign_swift>
+  <TM_Mastery_wsovereign_anima>Céu de Anima (surto de Anima)</TM_Mastery_wsovereign_anima>
+  <TM_Mastery_herbalist_yield>Colheita Rica (+5 ervas)</TM_Mastery_herbalist_yield>
+  <TM_Mastery_herbalist_brisk>Coleta Ágil (-25% recarga)</TM_Mastery_herbalist_brisk>
+  <TM_Mastery_herbalist_anima>Raízes de Anima (surto de Anima)</TM_Mastery_herbalist_anima>
+  <TM_Mastery_poisonflask_linger>Veneno Persistente (+35% duração)</TM_Mastery_poisonflask_linger>
+  <TM_Mastery_poisonflask_wide>Dispersão Ampla (+25% raio, -25% recarga)</TM_Mastery_poisonflask_wide>
+  <TM_Mastery_poisonflask_miasma>Frasco de Miasma (surto Necrótico)</TM_Mastery_poisonflask_miasma>
+  <TM_Mastery_elixir_potent>Elixir Concentrado (+30% potência)</TM_Mastery_elixir_potent>
+  <TM_Mastery_elixir_brisk>Dose Rápida (-30% recarga)</TM_Mastery_elixir_brisk>
+  <TM_Mastery_elixir_anima>Elixir de Anima (surto de Anima)</TM_Mastery_elixir_anima>
+  <TM_Mastery_fireflask_wide>Espuma Ampla (+25% raio)</TM_Mastery_fireflask_wide>
+  <TM_Mastery_fireflask_quick>Apagar Rápido (-30% recarga)</TM_Mastery_fireflask_quick>
+  <TM_Mastery_fireflask_anima>Névoa Fria (surto de Anima)</TM_Mastery_fireflask_anima>
+  <TM_Mastery_clarity_lucid>Dose Lúcida (+10% mana)</TM_Mastery_clarity_lucid>
+  <TM_Mastery_clarity_brisk>Clareza Ágil (-30% recarga)</TM_Mastery_clarity_brisk>
+  <TM_Mastery_clarity_ley>Clareza de Linha Ley (surto de Anima)</TM_Mastery_clarity_ley>
+  <TM_Mastery_bliss_serene>Gole Sereno (+8% vigor)</TM_Mastery_bliss_serene>
+  <TM_Mastery_bliss_brisk>Êxtase Ágil (-30% recarga)</TM_Mastery_bliss_brisk>
+  <TM_Mastery_bliss_anima>Êxtase de Anima (surto de Anima)</TM_Mastery_bliss_anima>
+  <TM_Mastery_antitoxin_pure>Antitoxina Pura (+40% eficácia)</TM_Mastery_antitoxin_pure>
+  <TM_Mastery_antitoxin_swift>Antitoxina Ágil (-30% recarga)</TM_Mastery_antitoxin_swift>
+  <TM_Mastery_antitoxin_anima>Detox de Anima (surto de Anima)</TM_Mastery_antitoxin_anima>
+  <TM_Mastery_goldenhr_triage>Triagem Profunda (7 PV/pulso)</TM_Mastery_goldenhr_triage>
+  <TM_Mastery_goldenhr_swift>Kit Ágil (-20% recarga)</TM_Mastery_goldenhr_swift>
+  <TM_Mastery_goldenhr_anima>Égide de Anima (surto de Anima)</TM_Mastery_goldenhr_anima>
+  <TM_Mastery_bladefocus_edge>Forma Afiada (-20% vigor)</TM_Mastery_bladefocus_edge>
+  <TM_Mastery_bladefocus_swift>Forma Ágil (-30% recarga)</TM_Mastery_bladefocus_swift>
+  <TM_Mastery_bladefocus_gale>Forma de Vendaval (surto Selvagem)</TM_Mastery_bladefocus_gale>
+  <TM_Mastery_bladeart_vigor>Forma Vigorosa (-20% vigor)</TM_Mastery_bladeart_vigor>
+  <TM_Mastery_bladeart_swift>Treino Ágil (-30% recarga)</TM_Mastery_bladeart_swift>
+  <TM_Mastery_bladeart_gale>Corpo de Vendaval (surto Selvagem)</TM_Mastery_bladeart_gale>
+  <TM_Mastery_seismic_rend>Corte Rasgador (+30% dano)</TM_Mastery_seismic_rend>
+  <TM_Mastery_seismic_swift>Corte Ágil (-20% vigor, -25% recarga)</TM_Mastery_seismic_swift>
+  <TM_Mastery_seismic_gale>Corte de Vendaval (+15% dano, surto)</TM_Mastery_seismic_gale>
+  <TM_Mastery_phasestk_crit>Fase Letal (+30% dano)</TM_Mastery_phasestk_crit>
+  <TM_Mastery_phasestk_swift>Fase Ágil (-20% vigor, -25% recarga)</TM_Mastery_phasestk_swift>
+  <TM_Mastery_phasestk_void>Fase do Vazio (+12% dano, surto)</TM_Mastery_phasestk_void>
+  <TM_Mastery_prov_aura_firm>Suprimento Firme (-15% vigor)</TM_Mastery_prov_aura_firm>
+  <TM_Mastery_prov_aura_swift>Alternância Ágil (-30% recarga)</TM_Mastery_prov_aura_swift>
+  <TM_Mastery_prov_aura_anima>Suprimento de Anima (surto de Anima)</TM_Mastery_prov_aura_anima>
+  <TM_Mastery_task_aura_drive>Impulso Firme (-15% vigor)</TM_Mastery_task_aura_drive>
+  <TM_Mastery_task_aura_swift>Alternância Ágil (-30% recarga)</TM_Mastery_task_aura_swift>
+  <TM_Mastery_task_aura_ley>Impulso Ley (surto, +5% vigor)</TM_Mastery_task_aura_ley>
+  <TM_Mastery_cmd_aura_resolve>Vontade Férrea (-15% vigor)</TM_Mastery_cmd_aura_resolve>
+  <TM_Mastery_cmd_aura_swift>Alternância Ágil (-30% recarga)</TM_Mastery_cmd_aura_swift>
+  <TM_Mastery_cmd_aura_anima>Estandarte de Anima (surto)</TM_Mastery_cmd_aura_anima>
+  <TM_Mastery_moveout_surge>Marcha Forçada (+25% potência)</TM_Mastery_moveout_surge>
+  <TM_Mastery_moveout_crisp>Avanço Ágil (-20% vigor, -25% recarga)</TM_Mastery_moveout_crisp>
+  <TM_Mastery_moveout_gale>Marcha de Vendaval (surto Selvagem)</TM_Mastery_moveout_gale>
+  <TM_Mastery_htl_bulwark>Bastião Férreo (+25% escudo)</TM_Mastery_htl_bulwark>
+  <TM_Mastery_htl_crisp>Defesa Ágil (-20% vigor, -25% recarga)</TM_Mastery_htl_crisp>
+  <TM_Mastery_htl_ley>Bastião Ley (surto, +6% vigor)</TM_Mastery_htl_ley>
+  <TM_Mastery_workcrew_drive>Turno Longo (+40% duração)</TM_Mastery_workcrew_drive>
+  <TM_Mastery_workcrew_crisp>Equipe Ágil (-20% vigor, -25% recarga)</TM_Mastery_workcrew_crisp>
+  <TM_Mastery_workcrew_ley>Equipe Ley (surto, +5% vigor)</TM_Mastery_workcrew_ley>
+  <TM_Mastery_rally_aegis>Égide de Reunião (22 escudo)</TM_Mastery_rally_aegis>
+  <TM_Mastery_rally_crisp>Reunião Ágil (-20% vigor, -25% recarga)</TM_Mastery_rally_crisp>
+  <TM_Mastery_rally_ley>Reunião Ley (surto, +6% vigor)</TM_Mastery_rally_ley>
+  <TM_Mastery_opevac_shield>Evacuação Pesada (35 escudo)</TM_Mastery_opevac_shield>
+  <TM_Mastery_opevac_swift>Evacuação Ágil (-15% vigor, -20% recarga)</TM_Mastery_opevac_swift>
+  <TM_Mastery_opevac_ley>Evacuação Ley (surto, +8% vigor)</TM_Mastery_opevac_ley>
+  <TM_Mastery_opaid_long>Ajuda Longa (+40% duração)</TM_Mastery_opaid_long>
+  <TM_Mastery_opaid_swift>Ajuda Ágil (-15% vigor, -20% recarga)</TM_Mastery_opaid_swift>
+  <TM_Mastery_opaid_anima>Ajuda de Anima (surto de Anima)</TM_Mastery_opaid_anima>
+  <TM_Mastery_shroud_malice>Malícia Ardente (+8 Ódio)</TM_Mastery_shroud_malice>
+  <TM_Mastery_shroud_swift>Mortalha Ágil (-25% recarga)</TM_Mastery_shroud_swift>
+  <TM_Mastery_shroud_miasma>Mortalha de Miasma (surto Necrótico)</TM_Mastery_shroud_miasma>
+  <TM_Mastery_spite_venom>Rancor Cruel (+30% dano)</TM_Mastery_spite_venom>
+  <TM_Mastery_spite_swift>Rancor Ágil (-20% vigor, -25% recarga)</TM_Mastery_spite_swift>
+  <TM_Mastery_spite_miasma>Rancor de Miasma (+15% dano, surto)</TM_Mastery_spite_miasma>
+  <TM_Mastery_lifesteal_siphon>Sifão Profundo (+6 Ódio)</TM_Mastery_lifesteal_siphon>
+  <TM_Mastery_lifesteal_swift>Alternância Ágil (-25% recarga)</TM_Mastery_lifesteal_swift>
+  <TM_Mastery_lifesteal_miasma>Sanguessuga Miasma (surto Necrótico)</TM_Mastery_lifesteal_miasma>
+  <TM_Mastery_graveblade_rend>Lâminas Cruéis (+30% dano)</TM_Mastery_graveblade_rend>
+  <TM_Mastery_graveblade_endure>Lâmina Leve (-20% vigor, -20% recarga)</TM_Mastery_graveblade_endure>
+  <TM_Mastery_graveblade_miasma>Lâminas Miasma (+12% dano, surto)</TM_Mastery_graveblade_miasma>
+  <TM_Mastery_disguise_deep>Disfarce Profundo (+35% duração)</TM_Mastery_disguise_deep>
+  <TM_Mastery_disguise_swift>Disfarce Ágil (-25% vigor, -25% recarga)</TM_Mastery_disguise_swift>
+  <TM_Mastery_disguise_void>Véu do Vazio (surto do Vazio)</TM_Mastery_disguise_void>
+  <TM_Mastery_mimic_recall>Estudo Econômico (-20% vigor)</TM_Mastery_mimic_recall>
+  <TM_Mastery_mimic_swift>Imitação Ágil (-30% recarga)</TM_Mastery_mimic_swift>
+  <TM_Mastery_mimic_void>Eco do Vazio (surto do Vazio)</TM_Mastery_mimic_void>
+  <TM_Mastery_transpose_guard>Troca Espelhada (2x reversão)</TM_Mastery_transpose_guard>
+  <TM_Mastery_transpose_swift>Troca Ágil (-25% vigor, -30% recarga)</TM_Mastery_transpose_swift>
+  <TM_Mastery_transpose_void>Troca do Vazio (surto do Vazio)</TM_Mastery_transpose_void>
+  <TM_Mastery_possess_long>Controle Profundo (+35% duração)</TM_Mastery_possess_long>
+  <TM_Mastery_possess_swift>Controle Ágil (-20% vigor, -20% recarga)</TM_Mastery_possess_swift>
+  <TM_Mastery_possess_void>Hospedeiro Vazio (surto do Vazio)</TM_Mastery_possess_void>
+  <TM_Mastery_faceecho_sharp>Eco Afiado (+30% dano/cura)</TM_Mastery_faceecho_sharp>
+  <TM_Mastery_faceecho_swift>Eco Ágil (-25% vigor, -25% recarga)</TM_Mastery_faceecho_swift>
+  <TM_Mastery_faceecho_void>Eco do Vazio (surto do Vazio)</TM_Mastery_faceecho_void>
+  <TM_Mastery_medsup_yield>Suprimento Extra (+35%)</TM_Mastery_medsup_yield>
+  <TM_Mastery_medsup_swift>Empacotar Ágil (-30% recarga)</TM_Mastery_medsup_swift>
+  <TM_Mastery_medsup_anima>Kit de Anima (surto de Anima)</TM_Mastery_medsup_anima>
+  <TM_Mastery_emerg_surge>Avanço Firme (-20% vigor)</TM_Mastery_emerg_surge>
+  <TM_Mastery_emerg_swift>Avanço Ágil (-30% recarga)</TM_Mastery_emerg_swift>
+  <TM_Mastery_emerg_anima>Avanço de Anima (surto de Anima)</TM_Mastery_emerg_anima>
+  <TM_Mastery_medigel_potent>Gel Econômico (-20% vigor)</TM_Mastery_medigel_potent>
+  <TM_Mastery_medigel_swift>Gel Ágil (-30% recarga)</TM_Mastery_medigel_swift>
+  <TM_Mastery_medigel_anima>Gel de Anima (surto de Anima)</TM_Mastery_medigel_anima>
+  <TM_Mastery_combatdrug_dose>Dose Forte (+35% potência)</TM_Mastery_combatdrug_dose>
+  <TM_Mastery_combatdrug_extra>Seringa Dupla (+1 efeito)</TM_Mastery_combatdrug_extra>
+  <TM_Mastery_combatdrug_anima>Estímulo Anima (surto de Anima)</TM_Mastery_combatdrug_anima>
+  <TM_Mastery_sprint_surge>Arranque Explosivo (+30%)</TM_Mastery_sprint_surge>
+  <TM_Mastery_sprint_swift>Arranque Ágil (-30% recarga)</TM_Mastery_sprint_swift>
+  <TM_Mastery_sprint_gale>Arranque Vendaval (surto)</TM_Mastery_sprint_gale>
+  <TM_Mastery_fortitude_iron>Fôlego Férreo (+5% vigor)</TM_Mastery_fortitude_iron>
+  <TM_Mastery_fortitude_swift>Guarda Ágil (-25% recarga)</TM_Mastery_fortitude_swift>
+  <TM_Mastery_fortitude_ley>Guarda Ley (surto, +6% vigor)</TM_Mastery_fortitude_ley>
+  <TM_Mastery_grapple_slam>Gancho Brutal (+50% stun)</TM_Mastery_grapple_slam>
+  <TM_Mastery_grapple_swift>Gancho Ágil (-25% vigor, -30% recarga)</TM_Mastery_grapple_swift>
+  <TM_Mastery_grapple_void>Gancho do Vazio (surto)</TM_Mastery_grapple_void>
+  <TM_Mastery_cleave_brutal>Talho Brutal (+30% dano)</TM_Mastery_cleave_brutal>
+  <TM_Mastery_cleave_swift>Talho Ágil (-25% vigor, -25% recarga)</TM_Mastery_cleave_swift>
+  <TM_Mastery_cleave_gale>Talho de Vendaval (+12% dano, surto)</TM_Mastery_cleave_gale>
+  <TM_Mastery_gladman_drive>Manobra Ousada (+40%)</TM_Mastery_gladman_drive>
+  <TM_Mastery_gladman_swift>Manobra Ágil (-25% vigor, -30% recarga)</TM_Mastery_gladman_swift>
+  <TM_Mastery_gladman_gale>Passo Vendaval (surto Selvagem)</TM_Mastery_gladman_gale>
+  <TM_Mastery_gladsweep_heavy>Golpe Pesado (+30% dano)</TM_Mastery_gladsweep_heavy>
+  <TM_Mastery_gladsweep_swift>Golpe Ágil (-25% vigor, -25% recarga)</TM_Mastery_gladsweep_swift>
+  <TM_Mastery_gladsweep_gale>Golpe Vendaval (+15% dano, surto)</TM_Mastery_gladsweep_gale>
+  <TM_Mastery_chi_focus>Foco Interior (+8 Chi)</TM_Mastery_chi_focus>
+  <TM_Mastery_chi_swift>Centro Ágil (-25% recarga)</TM_Mastery_chi_swift>
+  <TM_Mastery_chi_anima>Chi de Anima (surto de Anima)</TM_Mastery_chi_anima>
+  <TM_Mastery_chiburst_burn>Surto Sobrecarga (+30% dreno)</TM_Mastery_chiburst_burn>
+  <TM_Mastery_chiburst_wide>Surto Amplo (+25% raio, -20% recarga)</TM_Mastery_chiburst_wide>
+  <TM_Mastery_chiburst_void>Surto do Vazio (surto do Vazio)</TM_Mastery_chiburst_void>
+  <TM_Mastery_mob_temper>Corpo Temperado (+6 Chi)</TM_Mastery_mob_temper>
+  <TM_Mastery_mob_swift>Têmpera Ágil (-30% recarga)</TM_Mastery_mob_swift>
+  <TM_Mastery_mob_anima>Vaso de Anima (surto de Anima)</TM_Mastery_mob_anima>
+  <TM_Mastery_tiger_feral>Tigre Feroz (+30% dano)</TM_Mastery_tiger_feral>
+  <TM_Mastery_tiger_flurry>Tigre Ágil (-25% recarga)</TM_Mastery_tiger_flurry>
+  <TM_Mastery_tiger_gale>Tigre Vendaval (+12% dano, surto)</TM_Mastery_tiger_gale>
+  <TM_Mastery_thunderstk_arc>Alta Voltagem (+30% dano)</TM_Mastery_thunderstk_arc>
+  <TM_Mastery_thunderstk_swift>Trovão Ágil (-25% recarga)</TM_Mastery_thunderstk_swift>
+  <TM_Mastery_thunderstk_wild>Trovão Selvagem (+15% dano, surto)</TM_Mastery_thunderstk_wild>
+  <TM_Mastery_palmseal_strike>Selo Férreo (+30% dano)</TM_Mastery_palmseal_strike>
+  <TM_Mastery_palmseal_swift>Selo Ágil (-25% recarga)</TM_Mastery_palmseal_swift>
+  <TM_Mastery_palmseal_void>Selo do Vazio (surto do Vazio)</TM_Mastery_palmseal_void>
+  <TM_Mastery_meridian_surge>Choque Silente (+35% dano)</TM_Mastery_meridian_surge>
+  <TM_Mastery_meridian_swift>Meridiano Ágil (-20% recarga)</TM_Mastery_meridian_swift>
+  <TM_Mastery_meridian_void>Meridiano Vazio (surto do Vazio)</TM_Mastery_meridian_void>
+  <TM_Mastery_psiaug_focus>Surto Psi (+8 psi)</TM_Mastery_psiaug_focus>
+  <TM_Mastery_psiaug_swift>Foco Ágil (-25% recarga)</TM_Mastery_psiaug_swift>
+  <TM_Mastery_psiaug_void>Mente do Vazio (surto)</TM_Mastery_psiaug_void>
+  <TM_Mastery_psibar_solid>Barreira Densa (-20% vigor)</TM_Mastery_psibar_solid>
+  <TM_Mastery_psibar_swift>Barreira Ágil (-30% recarga)</TM_Mastery_psibar_swift>
+  <TM_Mastery_psibar_void>Barreira Vazia (surto)</TM_Mastery_psibar_void>
+  <TM_Mastery_psibarp_solid>Domo Denso (-20% vigor)</TM_Mastery_psibarp_solid>
+  <TM_Mastery_psibarp_swift>Domo Ágil (-30% recarga)</TM_Mastery_psibarp_swift>
+  <TM_Mastery_psibarp_void>Domo do Vazio (surto)</TM_Mastery_psibarp_void>
+  <TM_Mastery_psidash_impact>Avanço Sônico (+30% dano)</TM_Mastery_psidash_impact>
+  <TM_Mastery_psidash_swift>Avanço Ágil (-25% vigor, -30% recarga)</TM_Mastery_psidash_swift>
+  <TM_Mastery_psidash_void>Avanço Vazio (+12% dano, surto)</TM_Mastery_psidash_void>
+  <TM_Mastery_psistorm_surge>Tempestade Feroz (+30% dano)</TM_Mastery_psistorm_surge>
+  <TM_Mastery_psistorm_swift>Tempestade Ágil (-20% vigor, -20% recarga)</TM_Mastery_psistorm_swift>
+  <TM_Mastery_psistorm_void>Tempestade Vazia (+15% dano, surto)</TM_Mastery_psistorm_void>
+  <TM_Mastery_crucible_crush>Cadinho Brutal (+30% dano)</TM_Mastery_crucible_crush>
+  <TM_Mastery_crucible_ward>Cadinho Égide (80 escudo, -20% recarga)</TM_Mastery_crucible_ward>
+  <TM_Mastery_crucible_void>Cadinho Vazio (surto do Vazio)</TM_Mastery_crucible_void>
+  <TM_Mastery_rangertr_keen>Instinto Aguçado (+4% vigor)</TM_Mastery_rangertr_keen>
+  <TM_Mastery_rangertr_swift>Treino Ágil (-30% recarga)</TM_Mastery_rangertr_swift>
+  <TM_Mastery_rangertr_gale>Rastreador Vendaval (surto)</TM_Mastery_rangertr_gale>
+  <TM_Mastery_bowtr_draw>Puxada Firme (+4% vigor)</TM_Mastery_bowtr_draw>
+  <TM_Mastery_bowtr_swift>Prática Ágil (-30% recarga)</TM_Mastery_bowtr_swift>
+  <TM_Mastery_bowtr_gale>Corda Vendaval (surto)</TM_Mastery_bowtr_gale>
+  <TM_Mastery_ptrap_potent>Armadilha Leve (-20% vigor)</TM_Mastery_ptrap_potent>
+  <TM_Mastery_ptrap_swift>Armadilha Ágil (-40% recarga)</TM_Mastery_ptrap_swift>
+  <TM_Mastery_ptrap_miasma>Armadilha Miasma (surto Necrótico)</TM_Mastery_ptrap_miasma>
+  <TM_Mastery_afriend_bond>Vínculo Fácil (-20% vigor)</TM_Mastery_afriend_bond>
+  <TM_Mastery_afriend_swift>Vínculo Ágil (-30% recarga)</TM_Mastery_afriend_swift>
+  <TM_Mastery_afriend_anima>Vínculo Anima (surto de Anima)</TM_Mastery_afriend_anima>
+  <TM_Mastery_rbreak_heavy>Caça Pesada (+25% dano)</TM_Mastery_rbreak_heavy>
+  <TM_Mastery_rbreak_swift>Caça Ágil (-20% recarga)</TM_Mastery_rbreak_swift>
+  <TM_Mastery_rbreak_gale>Caça Vendaval (surto Selvagem)</TM_Mastery_rbreak_gale>
+  <TM_Mastery_safetrail_long>Trilha Longa (+35% duração)</TM_Mastery_safetrail_long>
+  <TM_Mastery_safetrail_swift>Trilha Ágil (-25% vigor, -30% recarga)</TM_Mastery_safetrail_swift>
+  <TM_Mastery_safetrail_gale>Trilha Vendaval (surto Selvagem)</TM_Mastery_safetrail_gale>
+  <TM_Mastery_sniperfocus_aim>Fôlego Calmo (+4% vigor)</TM_Mastery_sniperfocus_aim>
+  <TM_Mastery_sniperfocus_swift>Treino Ágil (-30% recarga)</TM_Mastery_sniperfocus_swift>
+  <TM_Mastery_sniperfocus_ley>Mira Ley (surto, +5% vigor)</TM_Mastery_sniperfocus_ley>
+  <TM_Mastery_disshot_shock>Choque Forte (+40% dano)</TM_Mastery_disshot_shock>
+  <TM_Mastery_disshot_swift>Tiro Ágil (-25% vigor, -25% recarga)</TM_Mastery_disshot_swift>
+  <TM_Mastery_disshot_void>Tiro do Vazio (surto)</TM_Mastery_disshot_void>
+  <TM_Mastery_antiarmor_pierce>Nanitos Perfurantes (+30% dano)</TM_Mastery_antiarmor_pierce>
+  <TM_Mastery_antiarmor_swift>Carga Ágil (-20% vigor, -25% recarga)</TM_Mastery_antiarmor_swift>
+  <TM_Mastery_antiarmor_ley>Bala Ley (+15% dano, surto)</TM_Mastery_antiarmor_ley>
+  <TM_Mastery_sslc_endure>Manto Longo (+35% duração)</TM_Mastery_sslc_endure>
+  <TM_Mastery_sslc_swift>Manto Ágil (-25% vigor, -25% recarga)</TM_Mastery_sslc_swift>
+  <TM_Mastery_sslc_void>Manto do Vazio (surto)</TM_Mastery_sslc_void>
+  <TM_Mastery_frac_deep>Fratura Profunda (+1 ranque)</TM_Mastery_frac_deep>
+  <TM_Mastery_frac_swift>Fratura Ágil (-25% vigor, -25% recarga)</TM_Mastery_frac_swift>
+  <TM_Mastery_frac_ley>Fratura Ley (surto de Anima)</TM_Mastery_frac_ley>
+  <TM_Mastery_aimed_heavy>Mira Pesada (+25% dano)</TM_Mastery_aimed_heavy>
+  <TM_Mastery_aimed_swift>Mira Ágil (-25% vigor, -25% recarga)</TM_Mastery_aimed_swift>
+  <TM_Mastery_aimed_ley>Mira Ley (+12% dano, surto)</TM_Mastery_aimed_ley>
+  <TM_Mastery_open_lethal>Abertura Letal (+25% dano)</TM_Mastery_open_lethal>
+  <TM_Mastery_open_swift>Abertura Ágil (-20% recarga)</TM_Mastery_open_swift>
+  <TM_Mastery_open_ley>Abertura Ley (surto de Anima)</TM_Mastery_open_ley>
+  <TM_Mastery_pistolsp_snap>Reflexo Rápido (+4% vigor)</TM_Mastery_pistolsp_snap>
+  <TM_Mastery_pistolsp_swift>Espec. Ágil (-30% recarga)</TM_Mastery_pistolsp_swift>
+  <TM_Mastery_pistolsp_ley>Pistola Ley (surto, +5% vigor)</TM_Mastery_pistolsp_ley>
+  <TM_Mastery_pwhip_bruise>Coronha Pesada (+35% dano)</TM_Mastery_pwhip_bruise>
+  <TM_Mastery_pwhip_swift>Golpe Ágil (-25% vigor, -25% recarga)</TM_Mastery_pwhip_swift>
+  <TM_Mastery_pwhip_void>Golpe Vazio (surto)</TM_Mastery_pwhip_void>
+  <TM_Mastery_riflesp_steady>Pegada Firme (+4% vigor)</TM_Mastery_riflesp_steady>
+  <TM_Mastery_riflesp_swift>Espec. Ágil (-30% recarga)</TM_Mastery_riflesp_swift>
+  <TM_Mastery_riflesp_ley>Rifle Ley (surto, +5% vigor)</TM_Mastery_riflesp_ley>
+  <TM_Mastery_mk203_blast>Granada Pesada (+30% dano)</TM_Mastery_mk203_blast>
+  <TM_Mastery_mk203_swift>Lançador Ágil (-20% vigor, -25% recarga)</TM_Mastery_mk203_swift>
+  <TM_Mastery_mk203_wild>Granada Selvagem (+12% dano, surto)</TM_Mastery_mk203_wild>
+  <TM_Mastery_shotgunsp_choke>Choke Firme (+4% vigor)</TM_Mastery_shotgunsp_choke>
+  <TM_Mastery_shotgunsp_swift>Espec. Ágil (-30% recarga)</TM_Mastery_shotgunsp_swift>
+  <TM_Mastery_shotgunsp_ley>Escopeta Ley (surto, +5% vigor)</TM_Mastery_shotgunsp_ley>
+  <TM_Mastery_buckshot_dense>Carga Densa (+2 bagos)</TM_Mastery_buckshot_dense>
+  <TM_Mastery_buckshot_swift>Tiro Ágil (-25% vigor, -25% recarga)</TM_Mastery_buckshot_swift>
+  <TM_Mastery_buckshot_wild>Chumbo Selvagem (surto Selvagem)</TM_Mastery_buckshot_wild>
+  <TM_Mastery_breach_heavy>Carga Moldada (+35% dano)</TM_Mastery_breach_heavy>
+  <TM_Mastery_breach_swift>Carga Ágil (-20% vigor, -25% recarga)</TM_Mastery_breach_swift>
+  <TM_Mastery_breach_wild>Carga Selvagem (surto Selvagem)</TM_Mastery_breach_wild>
+  <TM_Mastery_cqc_brutal>Ritmo Brutal (+5% vigor)</TM_Mastery_cqc_brutal>
+  <TM_Mastery_cqc_swift>CQC Ágil (-30% recarga)</TM_Mastery_cqc_swift>
+  <TM_Mastery_cqc_void>CQC do Vazio (surto)</TM_Mastery_cqc_void>
+  <TM_Mastery_firstaid_deep>Ajuda Profunda (+2 feridas)</TM_Mastery_firstaid_deep>
+  <TM_Mastery_firstaid_swift>Ajuda Ágil (-25% vigor, -30% recarga)</TM_Mastery_firstaid_swift>
+  <TM_Mastery_firstaid_anima>Ajuda Anima (surto de Anima)</TM_Mastery_firstaid_anima>
+  <TM_Mastery_mortar_salvo>Salva Firme (+8% vigor)</TM_Mastery_mortar_salvo>
+  <TM_Mastery_mortar_swift>Morteiro Ágil (-20% recarga)</TM_Mastery_mortar_swift>
+  <TM_Mastery_mortar_wild>Morteiro Selvagem (surto)</TM_Mastery_mortar_wild>
+  <TM_Mastery_fdress_sterile>Curativo Estéril (+35%, máx 70%)</TM_Mastery_fdress_sterile>
+  <TM_Mastery_fdress_swift>Curativo Ágil (-25% vigor, -30% recarga)</TM_Mastery_fdress_swift>
+  <TM_Mastery_fdress_anima>Curativo Anima (surto de Anima)</TM_Mastery_fdress_anima>
+  <TM_Mastery_wcraft_savvy>Viajante Astuto (-20% mana)</TM_Mastery_wcraft_savvy>
+  <TM_Mastery_wcraft_swift>Astúcia Ágil (-30% recarga)</TM_Mastery_wcraft_swift>
+  <TM_Mastery_wcraft_ley>Viajante Ley (surto, +25% mana)</TM_Mastery_wcraft_ley>
+  <TM_Mastery_cantrip_potent>Truques Leves (-20% mana)</TM_Mastery_cantrip_potent>
+  <TM_Mastery_cantrip_swift>Truques Ágeis (-30% recarga)</TM_Mastery_cantrip_swift>
+  <TM_Mastery_cantrip_ley>Truques Ley (surto, +25% mana)</TM_Mastery_cantrip_ley>
+  <TM_Mastery_wfcraft_grit>Garra de Estrada (-20% vigor)</TM_Mastery_wfcraft_grit>
+  <TM_Mastery_wfcraft_swift>Garra Ágil (-30% recarga)</TM_Mastery_wfcraft_swift>
+  <TM_Mastery_wfcraft_gale>Andarilho Vendaval (surto)</TM_Mastery_wfcraft_gale>
+  <TM_Mastery_ftrain_drill>Treino Leve (-20% vigor)</TM_Mastery_ftrain_drill>
+  <TM_Mastery_ftrain_swift>Treino Ágil (-30% recarga)</TM_Mastery_ftrain_swift>
+  <TM_Mastery_ftrain_gale>Treino Vendaval (surto)</TM_Mastery_ftrain_gale>
+  <TM_Mastery_convict_surge>Convicção Avassaladora (+25% chance)</TM_Mastery_convict_surge>
+  <TM_Mastery_convict_swift>Convicção Ágil (-20% mana, -30% recarga)</TM_Mastery_convict_swift>
+  <TM_Mastery_convict_anima>Convicção de Anima (surto de Anima)</TM_Mastery_convict_anima>
+  <TM_Mastery_wfury_deep>Inverno Prolongado (+35% duração)</TM_Mastery_wfury_deep>
+  <TM_Mastery_wfury_swift>Fúria Ágil (-25% recarga)</TM_Mastery_wfury_swift>
+  <TM_Mastery_wfury_ley>Inverno Ley (surto Selvagem)</TM_Mastery_wfury_ley>
+  <TM_Mastery_bpass_keen>Passagem Afiada (115% dano)</TM_Mastery_bpass_keen>
+  <TM_Mastery_bpass_swift>Passagem Ágil (-20% vigor, -25% recarga)</TM_Mastery_bpass_swift>
+  <TM_Mastery_bpass_gale>Passagem Vendaval (surto Selvagem)</TM_Mastery_bpass_gale>
+  <TM_Mastery_b7s_keen>Sete Passos Afiados (70% dano)</TM_Mastery_b7s_keen>
+  <TM_Mastery_b7s_swift>Sete Passos Ágeis (-15% vigor, -20% rec.)</TM_Mastery_b7s_swift>
+  <TM_Mastery_b7s_gale>Sete Passos Vendaval (surto Selvagem)</TM_Mastery_b7s_gale>
+  <TM_Mastery_expl_nova>Nova Carmesim (+25% dano, +2 raio)</TM_Mastery_expl_nova>
+  <TM_Mastery_expl_swift>Canto Acelerado (-25% espera, -20% rec.)</TM_Mastery_expl_swift>
+  <TM_Mastery_expl_wild>Explosão Selvagem (surto Selvagem)</TM_Mastery_expl_wild>
+  <TM_Mastery_taunt_loud>Rugido Trovejante (+5 raio, +3 alvos)</TM_Mastery_taunt_loud>
+  <TM_Mastery_taunt_swift>Provocação Ágil (-25% vigor, -30% rec.)</TM_Mastery_taunt_swift>
+  <TM_Mastery_taunt_void>Provocação do Vazio (surto do Vazio)</TM_Mastery_taunt_void>
+  <TM_Mastery_shieldo_bastion>Égide de Bastião (+30% escudo)</TM_Mastery_shieldo_bastion>
+  <TM_Mastery_shieldo_swift>Escudo Ágil (-25% mana, -25% recarga)</TM_Mastery_shieldo_swift>
+  <TM_Mastery_shieldo_anima>Escudo de Anima (surto de Anima)</TM_Mastery_shieldo_anima>
+  <TM_Mastery_grepair_frugal>Reparo Firme (+5% vigor)</TM_Mastery_grepair_frugal>
+  <TM_Mastery_grepair_swift>Alternância Ágil (-40% recarga)</TM_Mastery_grepair_swift>
+  <TM_Mastery_grepair_anima>Reparo de Anima (surto de Anima)</TM_Mastery_grepair_anima>
+  <TM_Mastery_inheal_frugal>Pulso Calmo (+5% vigor)</TM_Mastery_inheal_frugal>
+  <TM_Mastery_inheal_swift>Alternância Ágil (-40% recarga)</TM_Mastery_inheal_swift>
+  <TM_Mastery_inheal_anima>Pulso de Anima (surto de Anima)</TM_Mastery_inheal_anima>
+  <TM_Mastery_hblow_frugal>Pegada Firme (+6% vigor)</TM_Mastery_hblow_frugal>
+  <TM_Mastery_hblow_swift>Alternância Ágil (-40% recarga)</TM_Mastery_hblow_swift>
+  <TM_Mastery_hblow_gale>Golpe Vendaval (surto Selvagem)</TM_Mastery_hblow_gale>
+  <TM_Mastery_sback_frugal>Passo Firme (+5% vigor)</TM_Mastery_sback_frugal>
+  <TM_Mastery_sback_swift>Alternância Ágil (-40% recarga)</TM_Mastery_sback_swift>
+  <TM_Mastery_sback_ley>Fardo Ley (surto; +6% na ley)</TM_Mastery_sback_ley>
+  <TM_Mastery_tskin_frugal>Pele Temperada (+6% vigor)</TM_Mastery_tskin_frugal>
+  <TM_Mastery_tskin_swift>Alternância Ágil (-40% recarga)</TM_Mastery_tskin_swift>
+  <TM_Mastery_tskin_void>Pele do Vazio (surto do Vazio)</TM_Mastery_tskin_void>
+  <TM_Mastery_ffocus_frugal>Firmeza Clara (+5% vigor)</TM_Mastery_ffocus_frugal>
+  <TM_Mastery_ffocus_swift>Alternância Ágil (-40% recarga)</TM_Mastery_ffocus_swift>
+  <TM_Mastery_ffocus_void>Foco do Vazio (surto do Vazio)</TM_Mastery_ffocus_void>
+  <TM_Mastery_bfury_frugal>Chama Controlada (+8% vigor)</TM_Mastery_bfury_frugal>
+  <TM_Mastery_bfury_swift>Alternância Ágil (-40% recarga)</TM_Mastery_bfury_swift>
+  <TM_Mastery_bfury_wild>Fúria Selvagem (surto Selvagem)</TM_Mastery_bfury_wild>
+  <TM_Mastery_mbrand_frugal>Sigilo Eficiente (+4% mana)</TM_Mastery_mbrand_frugal>
+  <TM_Mastery_mbrand_swift>Sigilo Ágil (-20% mana, -40% recarga)</TM_Mastery_mbrand_swift>
+  <TM_Mastery_mbrand_ley>Sigilo Ley (surto de Anima)</TM_Mastery_mbrand_ley>
+  <TM_Mastery_abrand_frugal>Sigilo Eficiente (+4% mana)</TM_Mastery_abrand_frugal>
+  <TM_Mastery_abrand_swift>Sigilo Ágil (-20% mana, -40% recarga)</TM_Mastery_abrand_swift>
+  <TM_Mastery_abrand_ley>Sigilo Arcano Ley (surto de Anima)</TM_Mastery_abrand_ley>
+  <TM_Mastery_heater_def>Chama Sentinela (sempre defensiva)</TM_Mastery_heater_def>
+  <TM_Mastery_heater_swift>Lareira Ágil (-20% mana, -30% recarga)</TM_Mastery_heater_swift>
+  <TM_Mastery_heater_wild>Lareira Selvagem (surto Selvagem)</TM_Mastery_heater_wild>
+  <TM_Mastery_disheat_refund>Recuperar Calor (+4% mana)</TM_Mastery_disheat_refund>
+  <TM_Mastery_disheat_swift>Dispensar Ágil (-50% recarga)</TM_Mastery_disheat_swift>
+  <TM_Mastery_disheat_wild>Liberar Surto (surto Selvagem)</TM_Mastery_disheat_wild>
+  <TM_Mastery_cooler_def>Gelo Sentinela (sempre defensivo)</TM_Mastery_cooler_def>
+  <TM_Mastery_cooler_swift>Frio Ágil (-20% mana, -30% recarga)</TM_Mastery_cooler_swift>
+  <TM_Mastery_cooler_anima>Gelo de Anima (surto de Anima)</TM_Mastery_cooler_anima>
+  <TM_Mastery_discool_refund>Recuperar Frio (+4% mana)</TM_Mastery_discool_refund>
+  <TM_Mastery_discool_swift>Dispensar Ágil (-50% recarga)</TM_Mastery_discool_swift>
+  <TM_Mastery_discool_anima>Liberar Névoa (surto de Anima)</TM_Mastery_discool_anima>
+  <TM_Mastery_abreeze_strong>Vendaval Forte (+30% força)</TM_Mastery_abreeze_strong>
+  <TM_Mastery_abreeze_swift>Brisa Ágil (-20% mana, -30% recarga)</TM_Mastery_abreeze_swift>
+  <TM_Mastery_abreeze_ley>Corrente Ley (surto de Anima)</TM_Mastery_abreeze_ley>
+  <TM_Mastery_disbreeze_refund>Recuperar Brisa (+4% mana)</TM_Mastery_disbreeze_refund>
+  <TM_Mastery_disbreeze_swift>Dispensar Ágil (-50% recarga)</TM_Mastery_disbreeze_swift>
+  <TM_Mastery_disbreeze_ley>Liberar Corrente (surto de Anima)</TM_Mastery_disbreeze_ley>
+  <TM_Mastery_pnode_surge>Nó Sobrecarga (+30% energia)</TM_Mastery_pnode_surge>
+  <TM_Mastery_pnode_swift>Nó Ágil (-20% mana, -30% recarga)</TM_Mastery_pnode_swift>
+  <TM_Mastery_pnode_wild>Nó Selvagem (surto Selvagem)</TM_Mastery_pnode_wild>
+  <TM_Mastery_disnode_refund>Recuperar Carga (+4% mana)</TM_Mastery_disnode_refund>
+  <TM_Mastery_disnode_swift>Dispensar Ágil (-50% recarga)</TM_Mastery_disnode_swift>
+  <TM_Mastery_disnode_wild>Descarga Selvagem (surto Selvagem)</TM_Mastery_disnode_wild>
+  <TM_Mastery_sunlight_wide>Farol Econômico (+6% mana)</TM_Mastery_sunlight_wide>
+  <TM_Mastery_sunlight_swift>Farol Ágil (-20% mana, -30% recarga)</TM_Mastery_sunlight_swift>
+  <TM_Mastery_sunlight_anima>Alvorada de Anima (surto de Anima)</TM_Mastery_sunlight_anima>
+  <TM_Mastery_dissun_refund>Recuperar Luz (+4% mana)</TM_Mastery_dissun_refund>
+  <TM_Mastery_dissun_swift>Dispensar Ágil (-50% recarga)</TM_Mastery_dissun_swift>
+  <TM_Mastery_dissun_anima>Liberar Brilho (surto de Anima)</TM_Mastery_dissun_anima>
+  <TM_Mastery_dryg_wide>Secagem Ampla (+1.5 raio)</TM_Mastery_dryg_wide>
+  <TM_Mastery_dryg_swift>Secagem Ágil (-25% mana, -35% recarga)</TM_Mastery_dryg_swift>
+  <TM_Mastery_dryg_wild>Calor Selvagem (surto Selvagem)</TM_Mastery_dryg_wild>
+  <TM_Mastery_wetg_wide>Umidade Ampla (+1.5 raio)</TM_Mastery_wetg_wide>
+  <TM_Mastery_wetg_swift>Umidade Ágil (-25% mana, -35% recarga)</TM_Mastery_wetg_swift>
+  <TM_Mastery_wetg_anima>Fonte de Anima (surto de Anima)</TM_Mastery_wetg_anima>
+  <TM_Mastery_chbat_surge>Carga Arcana (+35% energia)</TM_Mastery_chbat_surge>
+  <TM_Mastery_chbat_swift>Carga Ágil (-25% mana, -30% recarga)</TM_Mastery_chbat_swift>
+  <TM_Mastery_chbat_wild>Faísca Selvagem (surto Selvagem)</TM_Mastery_chbat_wild>
+  <TM_Mastery_smoke_wide>Fumaça Ampla (+2 raio)</TM_Mastery_smoke_wide>
+  <TM_Mastery_smoke_swift>Fumaça Ágil (-25% mana, -30% recarga)</TM_Mastery_smoke_swift>
+  <TM_Mastery_smoke_void>Manto do Vazio (surto do Vazio)</TM_Mastery_smoke_void>
+  <TM_Mastery_ext_wide>Dilúvio Amplo (+2 raio)</TM_Mastery_ext_wide>
+  <TM_Mastery_ext_swift>Apagar Ágil (-25% mana, -30% recarga)</TM_Mastery_ext_swift>
+  <TM_Mastery_ext_anima>Névoa de Anima (surto de Anima)</TM_Mastery_ext_anima>
+  <TM_Mastery_emp_surge>PEM Forte (+30% dano, +1.5 raio)</TM_Mastery_emp_surge>
+  <TM_Mastery_emp_swift>PEM Ágil (-25% mana, -25% recarga)</TM_Mastery_emp_swift>
+  <TM_Mastery_emp_wild>Pulso Selvagem (surto Selvagem)</TM_Mastery_emp_wild>
+  <TM_Mastery_xmana_generous>Canal Generoso (+30% mana)</TM_Mastery_xmana_generous>
+  <TM_Mastery_xmana_swift>Transferência Ágil (-20% mana, -30% rec.)</TM_Mastery_xmana_swift>
+  <TM_Mastery_xmana_ley>Canal Ley (surto de Anima)</TM_Mastery_xmana_ley>
+  <TM_Mastery_smana_deep>Sifão Profundo (+30% drenagem)</TM_Mastery_smana_deep>
+  <TM_Mastery_smana_swift>Sifão Ágil (-25% mana, -30% recarga)</TM_Mastery_smana_swift>
+  <TM_Mastery_smana_void>Sifão do Vazio (surto do Vazio)</TM_Mastery_smana_void>
+  <TM_Mastery_mshield_frugal>Barreira Eficiente (+5% mana)</TM_Mastery_mshield_frugal>
+  <TM_Mastery_mshield_swift>Alternância Ágil (-40% recarga)</TM_Mastery_mshield_swift>
+  <TM_Mastery_mshield_anima>Escudo de Anima (surto de Anima)</TM_Mastery_mshield_anima>
+  <TM_Mastery_abarrier_fort>Parede Reforçada (+35% PV)</TM_Mastery_abarrier_fort>
+  <TM_Mastery_abarrier_swift>Barreira Ágil (-25% recarga)</TM_Mastery_abarrier_swift>
+  <TM_Mastery_abarrier_ley>Barreira Ley (surto de Anima)</TM_Mastery_abarrier_ley>
+  <TM_Mastery_flight_frugal>Asa Leve (+4% mana)</TM_Mastery_flight_frugal>
+  <TM_Mastery_flight_swift>Voo Ágil (-20% mana, -25% recarga)</TM_Mastery_flight_swift>
+  <TM_Mastery_flight_wild>Voo Vendaval (surto Selvagem)</TM_Mastery_flight_wild>
+  <TM_Mastery_flands_wide>Bênção Ampla (raio 6→8)</TM_Mastery_flands_wide>
+  <TM_Mastery_flands_swift>Bênção Ágil (-25% mana, -30% recarga)</TM_Mastery_flands_swift>
+  <TM_Mastery_flands_anima>Colheita de Anima (surto de Anima)</TM_Mastery_flands_anima>
+  <TM_Mastery_disflands_refund>Recuperar Solo (+4% mana)</TM_Mastery_disflands_refund>
+  <TM_Mastery_disflands_swift>Dispensar Ágil (-50% recarga)</TM_Mastery_disflands_swift>
+  <TM_Mastery_disflands_anima>Liberar Flor (surto de Anima)</TM_Mastery_disflands_anima>
+  <TM_Mastery_smend_fast>Costura Rápida (reparo rápido, +3)</TM_Mastery_smend_fast>
+  <TM_Mastery_smend_swift>Remendo Ágil (-20% mana, -25% recarga)</TM_Mastery_smend_swift>
+  <TM_Mastery_smend_ley>Remendo Ley (surto de Anima)</TM_Mastery_smend_ley>
+  <TM_Mastery_caut_clean>Cauterizar Limpo (-50% cicatriz)</TM_Mastery_caut_clean>
+  <TM_Mastery_caut_swift>Cauterizar Ágil (-25% mana, -30% rec.)</TM_Mastery_caut_swift>
+  <TM_Mastery_caut_wild>Cauterizar Selvagem (surto Selvagem)</TM_Mastery_caut_wild>
+  <TM_Mastery_teachm_fast>Lição Focada (-30% tempo)</TM_Mastery_teachm_fast>
+  <TM_Mastery_teachm_swift>Lição Ágil (-20% mana, -25% recarga)</TM_Mastery_teachm_swift>
+  <TM_Mastery_teachm_anima>Visão de Anima (surto de Anima)</TM_Mastery_teachm_anima>
+  <TM_Mastery_teachf_fast>Treino Focado (-30% tempo)</TM_Mastery_teachf_fast>
+  <TM_Mastery_teachf_swift>Treino Ágil (-20% vigor, -25% recarga)</TM_Mastery_teachf_swift>
+  <TM_Mastery_teachf_gale>Treino Vendaval (surto Selvagem)</TM_Mastery_teachf_gale>
+  <TM_Mastery_blur_frugal>Miragem Leve (+4% mana)</TM_Mastery_blur_frugal>
+  <TM_Mastery_blur_swift>Alternância Ágil (-40% recarga)</TM_Mastery_blur_swift>
+  <TM_Mastery_blur_void>Miragem do Vazio (surto do Vazio)</TM_Mastery_blur_void>
+  <TM_Mastery_bmind_deep>Mente Vazia Profunda (45 atord.)</TM_Mastery_bmind_deep>
+  <TM_Mastery_bmind_swift>Apagar Ágil (-20% mana, -25% recarga)</TM_Mastery_bmind_swift>
+  <TM_Mastery_bmind_void>Apagar do Vazio (surto do Vazio)</TM_Mastery_bmind_void>
+  <TM_Mastery_ddevil_frugal>Redemoinho Leve (+6% mana)</TM_Mastery_ddevil_frugal>
+  <TM_Mastery_ddevil_swift>Redemoinho Ágil (-25% mana, -30% rec.)</TM_Mastery_ddevil_swift>
+  <TM_Mastery_ddevil_wild>Redemoinho Selvagem (surto Selvagem)</TM_Mastery_ddevil_wild>
+  <TM_Mastery_mreprog_sure>Código Preciso (+25% eficácia)</TM_Mastery_mreprog_sure>
+  <TM_Mastery_mreprog_swift>Reprogramar Ágil (-25% mana, -25% rec.)</TM_Mastery_mreprog_swift>
+  <TM_Mastery_mreprog_anima>Ajuste de Anima (surto de Anima)</TM_Mastery_mreprog_anima>
+  <TM_Mastery_abolt_heavy>Raio Concentrado (+30% dano)</TM_Mastery_abolt_heavy>
+  <TM_Mastery_abolt_swift>Raio Ágil (-25% mana, -25% recarga)</TM_Mastery_abolt_swift>
+  <TM_Mastery_abolt_ley>Raio Ley (surto Selvagem)</TM_Mastery_abolt_ley>
+  <TM_Mastery_tknife_keen>Faca Afiada (+30% dano)</TM_Mastery_tknife_keen>
+  <TM_Mastery_tknife_swift>Arremesso Ágil (-25% vigor, -30% rec.)</TM_Mastery_tknife_swift>
+  <TM_Mastery_tknife_void>Faca do Vazio (surto do Vazio)</TM_Mastery_tknife_void>
+  <TM_Mastery_pommel_heavy>Pomo Pesado (+35% atord./golpe)</TM_Mastery_pommel_heavy>
+  <TM_Mastery_pommel_swift>Pomo Ágil (-25% vigor, -30% recarga)</TM_Mastery_pommel_swift>
+  <TM_Mastery_pommel_gale>Pomo Vendaval (surto Selvagem)</TM_Mastery_pommel_gale>
+  <TM_Mastery_ltrap_surge>Armadilha Forte (+35% raio)</TM_Mastery_ltrap_surge>
+  <TM_Mastery_ltrap_swift>Armadilha Ágil (-20% mana, -30% rec.)</TM_Mastery_ltrap_swift>
+  <TM_Mastery_ltrap_wild>Armadilha Selvagem (surto Selvagem)</TM_Mastery_ltrap_wild>
+  <TM_Mastery_disltrap_refund>Recuperar Faísca (+4% mana)</TM_Mastery_disltrap_refund>
+  <TM_Mastery_disltrap_swift>Dispensar Ágil (-50% recarga)</TM_Mastery_disltrap_swift>
+  <TM_Mastery_disltrap_wild>Liberar Arco (surto Selvagem)</TM_Mastery_disltrap_wild>
+  <TM_Mastery_invis_long>Véu Profundo (+35% duração)</TM_Mastery_invis_long>
+  <TM_Mastery_invis_swift>Véu Ágil (-25% mana, -25% recarga)</TM_Mastery_invis_swift>
+  <TM_Mastery_invis_void>Véu do Vazio (surto do Vazio)</TM_Mastery_invis_void>
+  <TM_Mastery_mlight_frugal>Brasa Leve (+4% mana)</TM_Mastery_mlight_frugal>
+  <TM_Mastery_mlight_swift>Alternância Ágil (-40% recarga)</TM_Mastery_mlight_swift>
+  <TM_Mastery_mlight_anima>Orbe de Anima (surto de Anima)</TM_Mastery_mlight_anima>
+  <TM_Mastery_legion_frugal>Mímica Ágil (+8% vigor)</TM_Mastery_legion_frugal>
+  <TM_Mastery_legion_swift>Mímica Rápida (-25% vigor, -30% rec.)</TM_Mastery_legion_swift>
+  <TM_Mastery_legion_wild>Eco Selvagem (surto Selvagem)</TM_Mastery_legion_wild>
+  <TM_Mastery_tstk_keen>Tempestade Afiada (+25% dano)</TM_Mastery_tstk_keen>
+  <TM_Mastery_tstk_swift>Tempestade Ágil (-25% vigor, -25% rec.)</TM_Mastery_tstk_swift>
+  <TM_Mastery_tstk_gale>Tempestade Vendaval (surto Selvagem)</TM_Mastery_tstk_gale>
+  <TM_Mastery_ignite_scorch>Chama Abrasadora (+40% calor)</TM_Mastery_ignite_scorch>
+  <TM_Mastery_ignite_swift>Ignir Ágil (-25% mana, -30% recarga)</TM_Mastery_ignite_swift>
+  <TM_Mastery_ignite_wild>Ignição Selvagem (surto Selvagem)</TM_Mastery_ignite_wild>
+  <TM_Mastery_sfreeze_chill>Frio Profundo (+40% frio, +25% dano)</TM_Mastery_sfreeze_chill>
+  <TM_Mastery_sfreeze_swift>Congelar Ágil (-25% mana, -30% rec.)</TM_Mastery_sfreeze_swift>
+  <TM_Mastery_sfreeze_anima>Geada de Anima (surto de Anima)</TM_Mastery_sfreeze_anima>
+  <TM_Mastery_discord_frugal>Canal Calmo (+5% mana)</TM_Mastery_discord_frugal>
+  <TM_Mastery_discord_swift>Discórdia Ágil (-20% mana, -30% rec.)</TM_Mastery_discord_swift>
+  <TM_Mastery_discord_void>Discórdia do Vazio (surto do Vazio)</TM_Mastery_discord_void>
+  <TM_Mastery_mward_frugal>Bolso Leve (+5% mana)</TM_Mastery_mward_frugal>
+  <TM_Mastery_mward_swift>Troca Ágil (-25% mana, -35% recarga)</TM_Mastery_mward_swift>
+  <TM_Mastery_mward_anima>Dobra de Anima (surto de Anima)</TM_Mastery_mward_anima>
+  <TM_Mastery_hshield_long>Escudo Durável (+35% duração)</TM_Mastery_hshield_long>
+  <TM_Mastery_hshield_swift>Escudo Ágil (-25% mana, -25% recarga)</TM_Mastery_hshield_swift>
+  <TM_Mastery_hshield_anima>Escudo de Anima (surto de Anima)</TM_Mastery_hshield_anima>
+  <TM_Mastery_astorm_long>Tempestade Longa (+6000 ticks)</TM_Mastery_astorm_long>
+  <TM_Mastery_astorm_swift>Alterar Ágil (-25% mana, -25% recarga)</TM_Mastery_astorm_swift>
+  <TM_Mastery_astorm_wild>Tempestade Selvagem (surto Selvagem)</TM_Mastery_astorm_wild>
+  <TM_Mastery_bseal_frugal>Selo Contido (restaura 25% mana)</TM_Mastery_bseal_frugal>
+  <TM_Mastery_bseal_swift>Selo Rápido (-22% mana, -25% recarga)</TM_Mastery_bseal_swift>
+  <TM_Mastery_bseal_anima>Selo Santuário (libera Éter Anima)</TM_Mastery_bseal_anima>
+  <TM_Mastery_eshell_frugal>Casca Eficiente (restaura 25% mana)</TM_Mastery_eshell_frugal>
+  <TM_Mastery_eshell_swift>Casca Rápida (-22% mana, -25% recarga)</TM_Mastery_eshell_swift>
+  <TM_Mastery_eshell_ley>Casca de Ley (+25% mana com Éter ≥60%, libera Éter Anima)</TM_Mastery_eshell_ley>
+  <TM_GrimoireSkillTreeView>Grimório: visualização em árvore de habilidades por etapa (desl. = lista clássica)</TM_GrimoireSkillTreeView>
 </LanguageData>

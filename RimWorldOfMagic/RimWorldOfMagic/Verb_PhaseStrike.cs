@@ -101,6 +101,9 @@ namespace TorannMagic
             Pawn owner=Ability.Pawn ?? pawn;
             ResolveSkillLevels(owner, ability, out verVal, out pwrVal);
             dmgNum = Mathf.RoundToInt(ClassProgression.BladeMartialCast.StrikeDamage(pawn,owner) * ability.weaponDamageFactor);
+            string psM = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_PhaseStrike");
+            if (psM == "phasestk_crit") dmgNum = Mathf.RoundToInt(dmgNum * 1.30f);
+            else if (psM == "phasestk_void") dmgNum = Mathf.RoundToInt(dmgNum * 1.12f);
             if (!pawn.IsColonist && ModOptions.Settings.Instance.AIHardMode) dmgNum += 10;
 
             Map map = pawn.Map;

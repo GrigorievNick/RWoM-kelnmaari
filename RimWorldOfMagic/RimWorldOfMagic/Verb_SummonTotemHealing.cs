@@ -11,9 +11,10 @@ namespace TorannMagic
         protected override void Configure(Building totem, Pawn owner, int power, int versatility)
         {
             var structure = (Building_TMTotem_Healing)totem;
-            structure.pwrVal = power;
+            bool bloom = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_SummonTotemHealing") == "totemh_bloom";
+            structure.pwrVal = power + (bloom ? 1 : 0);
             structure.verVal = versatility;
-            structure.arcanePwr = owner.GetCompAbilityUserMagic().arcaneDmg;
+            structure.arcanePwr = owner.GetCompAbilityUserMagic().arcaneDmg * (bloom ? 1.25f : 1f);
             var trial = ClassProgression.ShamanTrials.CaptureSpawn(Ability);
             ClassProgression.ShamanTrials.CompleteSpawn(trial,structure);
         }

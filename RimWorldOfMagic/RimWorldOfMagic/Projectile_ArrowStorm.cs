@@ -55,7 +55,9 @@ namespace TorannMagic
             float damage=body==owner && comp?.weaponDamage>1f ? comp.weaponDamage :
                 TM_Calc.RangedWeaponDamage(weapon,weapon.def.Verbs?.FirstOrDefault(),comp?.mightPwr??1f);
             if (!body.IsColonist && ModOptions.Settings.Instance.AIHardMode) damage+=8f;
-            return Mathf.Clamp(Mathf.RoundToInt(damage*(1f+.1f*rank)*TorannMagicDefOf.TM_ArrowStorm.weaponDamageFactor),0,50);
+            float total = damage*(1f+.1f*rank)*TorannMagicDefOf.TM_ArrowStorm.weaponDamageFactor;
+            if (ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_ArrowStorm") == "barbed_volley") total *= 1.25f;
+            return Mathf.Clamp(Mathf.RoundToInt(total),0,65);
         }
 
         public void damageEntities(Pawn victim,BodyPartRecord hitPart,int amt,DamageDef type)

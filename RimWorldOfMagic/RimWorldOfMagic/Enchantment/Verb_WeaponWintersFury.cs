@@ -19,15 +19,16 @@ namespace TorannMagic.Enchantment
             if (map != null && map.weatherManager != null && comp != null && comp.MagicData != null)
             {
                 MagicMapComponent mmc = map.GetComponent<MagicMapComponent>();
+                float wfMult = ClassProgression.SpellMastery.ActiveIdForDefName(CasterPawn, "TM_Weapon_WintersFury") == "wfury_deep" ? 1.35f : 1f;
                 if (mmc != null)
                 {
-                    mmc.weatherControlExpiration = 8000 + Find.TickManager.TicksGame;
+                    mmc.weatherControlExpiration = Mathf.RoundToInt(8000 * wfMult) + Find.TickManager.TicksGame;
                 }
                 WeatherDef newWeather = TorannMagicDefOf.TM_HailstormWD;
                 map.weatherDecider.DisableRainFor(0);
                 map.weatherManager.TransitionTo(newWeather);
                 Effects(CasterPawn.Position);
-                InitializeConditions();
+                InitializeConditions(wfMult);
             }
             return true;
         }
@@ -46,10 +47,10 @@ namespace TorannMagic.Enchantment
             }
         }
 
-        private void InitializeConditions()
+        private void InitializeConditions(float durationMult = 1f)
         {            
             GameConditionManager gameConditionManager = base.CasterPawn.Map.GameConditionManager;            
-            GameCondition cond2 = GameConditionMaker.MakeCondition(GameConditionDefOf.ColdSnap, 16000);
+            GameCondition cond2 = GameConditionMaker.MakeCondition(GameConditionDefOf.ColdSnap, Mathf.RoundToInt(16000 * durationMult));
             gameConditionManager.RegisterCondition(cond2);
         }
 

@@ -32,9 +32,10 @@ namespace TorannMagic
                         {
                             MagicPowerSkill regen = compCaster.MagicData.MagicPowerSkill_global_regen.FirstOrDefault((MagicPowerSkill x) => x.label == "TM_global_regen_pwr");
                             float manaDrained = compHitPawn.Mana.CurLevel;
-                            if (manaDrained > System.Math.Max(0f, .5f * compCaster.arcaneDmg))
+                            float smanaCap = .5f * compCaster.arcaneDmg * (ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_SiphonMana") == "smana_deep" ? 1.30f : 1f);
+                            if (manaDrained > System.Math.Max(0f, smanaCap))
                             {
-                                manaDrained = System.Math.Max(0f, .5f * compCaster.arcaneDmg);
+                                manaDrained = System.Math.Max(0f, smanaCap);
                             }
                             float before = compHitPawn.Mana.CurLevel;
                             compHitPawn.Mana.CurLevel -= manaDrained;

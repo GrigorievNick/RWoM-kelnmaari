@@ -90,7 +90,10 @@ namespace TorannMagic
                 }
             }
 
-            duration = 480 + (verVal * 60);
+            string lsm = ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_LightningStorm");
+            float lsDur = lsm == "lstorm_tempest" ? 1.35f : 1f;
+            float lsDelay = lsm == "lstorm_tempest" ? 0.75f : 1f;
+            duration = Mathf.RoundToInt((480 + (verVal * 60)) * lsDur);
             CellRect cellRect = CellRect.CenteredOn(base.Position, 8);
 			cellRect.ClipInsideMap(map);
 
@@ -106,7 +109,7 @@ namespace TorannMagic
                         this.LightningBlast(pwrVal, randomCell, map, 2.2f);
                         strikeInt++;
                         this.lastStrike = this.age;
-                        this.boltDelay = Rand.Range(8 - (pwrVal), 40 - (pwrVal * 4));
+                        this.boltDelay = Mathf.Max(2, Mathf.RoundToInt(Rand.Range(8 - (pwrVal), 40 - (pwrVal * 4)) * lsDelay));
                          
                         bool flag1 = this.age <= duration;
                         if (!flag1)
@@ -131,8 +134,10 @@ namespace TorannMagic
 		public void Explosion(int pwr, IntVec3 center, Map map, float radius, DamageDef damType, Thing instigator, SoundDef explosionSound = null, ThingDef projectile = null, ThingDef source = null, ThingDef postExplosionSpawnThingDef = null, float postExplosionSpawnChance = 0f, int postExplosionSpawnThingCount = 1, bool applyDamageToExplosionCellsNeighbors = false, ThingDef preExplosionSpawnThingDef = null, float preExplosionSpawnChance = 0f, int preExplosionSpawnThingCount = 1)
 		{
 			System.Random rnd = new System.Random();
+			string lsm = ClassProgression.SpellMastery.ActiveIdForDefName(instigator as Pawn, "TM_LightningStorm");
+			float lsDmg = lsm == "lstorm_cataclysm" ? 1.30f : (lsm == "lstorm_wild" ? 1.15f : 1f);
 			int modDamAmountRand = GenMath.RoundRandom(rnd.Next(4 + (pwr*1), projectile.projectile.GetDamageAmount(1,null) + (pwr * 2)));
-            modDamAmountRand = Mathf.RoundToInt(modDamAmountRand * this.arcaneDmg);
+            modDamAmountRand = Mathf.RoundToInt(modDamAmountRand * this.arcaneDmg * lsDmg);
             if (pwr >= 1)
             {
                 radius = (float)(rnd.Next(pwr, pwr*2)/1.8);

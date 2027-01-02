@@ -103,7 +103,9 @@ namespace TorannMagic
             var body = CasterPawn;
             var destination = body.Position;
             var power = (MagicAbility)Ability;
-            int radius = Mathf.RoundToInt(7 * power.MagicUser.arcaneDmg);
+            string fm = SpellMastery.ActiveIdForDefName(power.Pawn, "TM_FoldReality");
+            float fRad = fm == "fold_expanse" ? 1.35f : (fm == "fold_ley" ? 1.15f : 1f);
+            int radius = Mathf.RoundToInt(7 * power.MagicUser.arcaneDmg * fRad);
             // Materialize before moving: nearby placement may put an item back inside the source area.
             var cells = GenRadial.RadialCellsAround(target.Cell, radius, true).Where(c => c.InBounds(map)).ToArray();
             var things = cells.SelectMany(c => c.GetThingList(map)).Where(t => t != body && t.def.mote == null &&

@@ -43,7 +43,8 @@ namespace TorannMagic
                 var link = bond?.TryGetComp<HediffComp_RangerBond>();
                 if (link == null) return false;
                 link.bonderPawn = owner;
-                bond.Severity = .5f + versatility;
+                string gMastery = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_GuardianSpirit");
+                bond.Severity = .5f + versatility + (gMastery == "guardian_bond" ? 1.5f : gMastery == "guardian_anima" ? 0.5f : 0f);
                 if (type == TorannMagicDefOf.TM_SpiritCrowR)
                     HealthUtility.AdjustSeverity(guardian,TorannMagicDefOf.TM_BirdflightHD,.5f);
                 if (comp.bondedSpirit != previous) return false;

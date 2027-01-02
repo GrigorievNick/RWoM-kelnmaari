@@ -17,7 +17,7 @@ namespace TorannMagic
             CompAbilityUserMagic comp = caster?.GetCompAbilityUserMagic();
             if (comp == null) return;
 
-            float charge = 400f * comp.arcaneDmg * ClassProgression.FiniteSkillEffects.Factor(caster, "TM_ChargeBattery", 0, .05f);
+            float charge = 400f * comp.arcaneDmg * ClassProgression.FiniteSkillEffects.Factor(caster, "TM_ChargeBattery", 0, .05f) * (ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_ChargeBattery") == "chbat_surge" ? 1.35f : 1f);
             IntVec3 c = cellRect.CenterCell;
 
             TMPawnGolem pg = c.GetFirstPawn(map) as TMPawnGolem;

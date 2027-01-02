@@ -54,7 +54,9 @@ namespace TorannMagic
                 var bounds = verVal >= 3 ? (200,500) : verVal == 2 ? (150,420) : verVal == 1 ? (120,320) : (80,250);
                 TM_Action.AssignRandomCreatureDef(form, bounds.Item1, bounds.Item2);
             }
-            int duration = Mathf.Max(1, Mathf.RoundToInt((1800 + 360 * effVal) * magic.arcaneDmg * (DireWolf ? ClassProgression.FiniteSkillEffects.Factor(owner, "TM_ShapeshiftDW", 0, .05f) : 1f)));
+            string shM = SpellMastery.ActiveIdForDefName(owner, DireWolf ? "TM_ShapeshiftDW" : "TM_Shapeshift");
+            float shDurMult = (shM == "shape_endure" || shM == "shapedw_feral") ? 1.35f : 1f;
+            int duration = Mathf.Max(1, Mathf.RoundToInt((1800 + 360 * effVal) * magic.arcaneDmg * shDurMult * (DireWolf ? ClassProgression.FiniteSkillEffects.Factor(owner, "TM_ShapeshiftDW", 0, .05f) : 1f)));
             var animal = TM_Action.PolymorphPawn(owner, body, body, form, body.Position, effVal < 3, duration, body.Faction);
             if (animal == null) return false;
             FleckMaker.ThrowSmoke(animal.DrawPos, animal.Map, 2);

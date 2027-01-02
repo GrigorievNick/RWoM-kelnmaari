@@ -76,6 +76,8 @@ namespace TorannMagic
                     HealthUtility.AdjustSeverity(pawn, TorannMagicDefOf.TM_SoothingBalmHD, .3f - .03f * verVal);
 
                     float healAmount = pawn.IsColonist ? 4.0f + pwrVal : 10 + pwrVal * 3f;
+                    if (ClassProgression.SpellMastery.ActiveIdForDefName(source, "TM_SoothingBalm") == "potent_salve")
+                        healAmount *= 1.25f;
                     if (injuries.Count > 0) healAmount = HardModeHealing.AdjustHealAmount(pawn, healAmount, 0.12f);
                     foreach (Hediff_Injury injury in injuries)
                     {

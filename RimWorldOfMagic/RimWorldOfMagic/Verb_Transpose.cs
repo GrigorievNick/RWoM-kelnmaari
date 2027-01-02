@@ -42,7 +42,9 @@ namespace TorannMagic
             int rank=owner.GetCompAbilityUserMight()?.MightData.MightPowerSkill_Transpose.FirstOrDefault(s=>s.label=="TM_Transpose_ver")?.level ?? 0;
             var sickness=HediffDef.Named("TM_DisorientedVomit");
             if (rank<1) HealthUtility.AdjustSeverity(body,sickness,1f);
-            Verb_Reversal.Strengthen(body,owner,2f+rank);
+            float trRev = 2f + rank;
+            if (ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Transpose") == "transpose_guard") trRev *= 2f;
+            Verb_Reversal.Strengthen(body,owner,trRev);
             if (target.needs?.food==null) return true;
             if (!target.HostileTo(body))
             {

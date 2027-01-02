@@ -132,6 +132,8 @@ namespace TorannMagic
                     verVal = 3;
                 }
                 this.duration += pwrVal * 300;
+                if (ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Possess") == "possess_long")
+                    this.duration = Mathf.RoundToInt(this.duration * 1.35f);
                 if (hitPawn != null && hitPawn.Faction != null && hitPawn.RaceProps.Humanlike)
                 {
                     possessedFlag = (hitPawn.health.hediffSet.HasHediff(TorannMagicDefOf.TM_CoOpPossessionHD) || hitPawn.health.hediffSet.HasHediff(TorannMagicDefOf.TM_CoOpPossessionHD_I) || hitPawn.health.hediffSet.HasHediff(TorannMagicDefOf.TM_CoOpPossessionHD_II) || hitPawn.health.hediffSet.HasHediff(TorannMagicDefOf.TM_CoOpPossessionHD_III) ||

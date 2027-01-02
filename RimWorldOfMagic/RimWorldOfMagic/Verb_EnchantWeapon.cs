@@ -100,7 +100,8 @@ namespace TorannMagic
             {
                 FleckMaker.ThrowLightningGlow(pawn.DrawPos, pawn.Map, 1.2f);
             }
-            HealthUtility.AdjustSeverity(pawn, hediff, .5f + pwrVal);
+            float ewBonus = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_EnchantWeapon") == "enchwpn_keen" ? 0.75f : 0f;
+            HealthUtility.AdjustSeverity(pawn, hediff, .5f + pwrVal + ewBonus);
             comp.weaponEnchants ??= new List<Pawn>();
             if (!comp.weaponEnchants.Contains(pawn)) comp.weaponEnchants.Add(pawn);
             Hediff diff = pawn.health.hediffSet.GetFirstHediffOfDef(hediff, false);

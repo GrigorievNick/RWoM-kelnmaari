@@ -117,7 +117,7 @@ namespace TorannMagic
             var body = CasterPawn;
             var effect = HediffMaker.MakeHediff(ClassProgression.DemonSoulBond.Receiver(flagWD),pawn);
             effect.TryGetComp<HediffComp_SoulBondHost>().BonderPawn = owner;
-            effect.Severity = .5f + verVal;
+            effect.Severity = .5f + verVal + (ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_SoulBond") == "soulbond_deep" ? 0.75f : 0f);
             var sender = ClassProgression.DemonSoulBond.Sender(flagWD);
             bool hadSource = body.health.hediffSet.HasHediff(sender);
             bool complete = false;

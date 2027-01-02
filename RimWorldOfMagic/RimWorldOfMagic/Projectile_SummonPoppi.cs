@@ -71,7 +71,9 @@ namespace TorannMagic
 
                 var cells = cellRect.Where(c => c.Standable(map) && !c.Fogged(map)).ToList();
                 if (cells.Count == 0) { Destroy(); return; }
-                for (int i = 0; i < 4 + pwrVal; i++)
+                string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_SummonPoppi");
+                int extraPoppi = mastery == "poppi_swarm" ? 2 : mastery == "poppi_wild" ? 1 : 0;
+                for (int i = 0; i < 4 + pwrVal + extraPoppi; i++)
                 {
                     IntVec3 centerCell = cells.RandomElement();
                     spawnThing.factionDef = TorannMagicDefOf.TM_ElementalFaction;
@@ -121,7 +123,8 @@ namespace TorannMagic
                             Pawn p = (Pawn)GenSpawn.Spawn(newPawn, position, map);
                             this.TryGetComp<ClassProgression.CompHostedSummon>()?.NotifySpawned(p);
                             CompLeaper comp = newPawn.GetComp<CompLeaper>();
-                            comp.explosionRadius += ((verVal * .2f) * this.arcaneDmg);
+                            float radBonusMult = ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_SummonPoppi") == "poppi_volatile" ? 1.50f : 1f;
+                            comp.explosionRadius += ((verVal * .2f) * this.arcaneDmg * radBonusMult);
                             if (p.playerSettings != null)
                             {
                                 p.playerSettings.hostilityResponse = HostilityResponseMode.Attack;

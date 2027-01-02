@@ -129,6 +129,8 @@ namespace TorannMagic
                 {
                     this.radius = 4 + (.8f * verVal);
                 }
+                if (ClassProgression.SpellMastery.ActiveIdForDefName(resourceOwner, "TM_WaveOfFear") == "dread_impact")
+                    this.radius *= 1.25f;
                 this.duration = Mathf.RoundToInt(this.radius * 10);
                 this.affectedPawns = new List<Pawn>();
                 this.affectedPawns.Clear();

@@ -119,7 +119,9 @@ namespace TorannMagic.ClassProgression
             enemies=visible.Where(p=>Enemy(p,pawn)).Take(3).ToList();
             allies=visible.Where(p=>!p.Dead && p.Faction==pawn.Faction && !p.IsPrisoner && !p.health.hediffSet.HasHediff(ward)).Take(3).ToList();
             if(enemies.Count+allies.Count==0)return false;
-            Charge(.60f,.30f);barrier=60;paid=true;Cooldown(120000);
+            Charge(.60f,.30f);
+            barrier = SpellMastery.ActiveIdForDefName(SkillOwner, PsionicMartialPath.Crucible) == "crucible_ward" ? 80 : 60;
+            paid=true;Cooldown(120000);
             foreach(var a in allies){var h=(Hediff_CrucibleWard)HediffMaker.MakeHediff(ward,a);h.source=pawn;a.health.AddHediff(h);}
             var crucAbil = SkillOwner?.GetCompAbilityUserMight()?.AbilityData?.Powers?.OfType<PsionicCrucibleAbility>().FirstOrDefault();
             if (crucAbil?.Def != null)
@@ -148,7 +150,9 @@ namespace TorannMagic.ClassProgression
             {
                 if(!Enemy(target,pawn) || target.Map!=pawn.Map || !target.Position.InHorDistOf(cell,3) ||
                     !GenSight.LineOfSight(cell,target.Position,pawn.Map))continue;
-                target.TakeDamage(new DamageInfo(TMDamageDefOf.DamageDefOf.TM_PsionicInjury,14 * FiniteSkillEffects.Factor(SkillOwner, PsionicMartialPath.Crucible, 0, .05f),0,-1,pawn));
+                float crDmg = 14 * FiniteSkillEffects.Factor(SkillOwner, PsionicMartialPath.Crucible, 0, .05f);
+                if (SpellMastery.ActiveIdForDefName(SkillOwner, PsionicMartialPath.Crucible) == "crucible_crush") crDmg *= 1.30f;
+                target.TakeDamage(new DamageInfo(TMDamageDefOf.DamageDefOf.TM_PsionicInjury,crDmg,0,-1,pawn));
                 if(index==0 && Enemy(target,pawn) && target.Map==pawn.Map)Push(target,cell);
             }
         }

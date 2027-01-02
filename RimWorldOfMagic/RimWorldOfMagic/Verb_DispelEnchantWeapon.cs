@@ -10,7 +10,11 @@ namespace TorannMagic
         {
             burstShotsLeft = 0;
             var owner = SpiritRebirthCasting.SkillOwner(CasterPawn, Ability);
-            return owner != null && currentTarget.Pawn == CasterPawn && DispelOwned(owner.GetCompAbilityUserMagic());
+            var magic = owner?.GetCompAbilityUserMagic();
+            bool ok = owner != null && currentTarget.Pawn == CasterPawn && DispelOwned(magic);
+            if (ok && SpellMastery.ActiveIdForDefName(owner, "TM_DispelEnchantWeapon") == "diswpn_refund" && magic?.Mana != null)
+                magic.Mana.CurLevel = UnityEngine.Mathf.Min(magic.Mana.MaxLevel, magic.Mana.CurLevel + 0.15f);
+            return ok;
         }
 
         internal static bool DispelOwned(CompAbilityUserMagic magic)

@@ -59,7 +59,11 @@ namespace TorannMagic
             
             if (victim != null && !victim.Destroyed && !victim.Dead && victim.Spawned && victim.Map == impactMap)
             {
-                TM_Action.DamageEntities(victim, null, this.def.projectile.GetDamageAmount(1, null) * (1+ .1f * pwrVal) * this.arcaneDmg, this.def.projectile.damageDef, this.launcher);
+                float spAmt = this.def.projectile.GetDamageAmount(1, null) * (1+ .1f * pwrVal) * this.arcaneDmg;
+                string spM = ClassProgression.SpellMastery.ActiveIdForDefName(this.launcher as Pawn, "TM_Spite");
+                if (spM == "spite_venom") spAmt *= 1.30f;
+                else if (spM == "spite_miasma") spAmt *= 1.15f;
+                TM_Action.DamageEntities(victim, null, spAmt, this.def.projectile.damageDef, this.launcher);
                 if (Rand.Chance(.15f * verVal))
                 {
                     int dmg = Mathf.RoundToInt(((this.def.projectile.GetDamageAmount(1, null) / 3)) * this.arcaneDmg);  //projectile = 15

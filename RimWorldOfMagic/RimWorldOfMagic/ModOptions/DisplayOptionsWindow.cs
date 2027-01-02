@@ -46,7 +46,7 @@ namespace TorannMagic.ModOptions
             cloakNorthVal = Settings.Instance.cloakDepthNorth.ToString();
 
             //GUI.BeginGroup(inRect);
-            Rect sRect = new Rect(inRect.x, inRect.y, inRect.width - 36f, inRect.height + 515f);
+            Rect sRect = new Rect(inRect.x, inRect.y, inRect.width - 36f, inRect.height + 545f);
             scrollPosition = GUI.BeginScrollView(inRect, scrollPosition, sRect, false, true);
 
             Text.Font = GameFont.Medium;
@@ -68,6 +68,11 @@ namespace TorannMagic.ModOptions
             Rect rowRectGrimoire = UIHelper.GetRowRect(rect1, rowHeight, num);
             Widgets.CheckboxLabeled(rowRectGrimoire, "TM_GrimoireTabMode".Translate(), ref Settings.Instance.grimoireOnAbilityBar, false);
             TooltipHandler.TipRegion(rowRectGrimoire, "TM_GrimoireTabModeDesc".Translate());
+            num++;
+            Rect rowRectGrimoireTree = UIHelper.GetRowRect(rect1, rowHeight, num);
+            Widgets.CheckboxLabeled(rowRectGrimoireTree, "TM_GrimoireSkillTreeView".CanTranslate() ? "TM_GrimoireSkillTreeView".Translate().ToString() : "Grimoire: branching skill tree view (off = classic list)", ref Settings.Instance.grimoireSkillTreeView, false);
+            if ("TM_SkillTree_ToggleTip".CanTranslate())
+                TooltipHandler.TipRegion(rowRectGrimoireTree, "TM_SkillTree_ToggleTip".Translate());
             num++;
             Rect rowRectSpellBar = UIHelper.GetRowRect(rect1, rowHeight, num);
             Widgets.CheckboxLabeled(rowRectSpellBar, "TM_CollapsibleSpellBar".CanTranslate() ? "TM_CollapsibleSpellBar".Translate().ToString() : "Collapsible spell bar (Spells (N) button)", ref Settings.Instance.enableCollapsibleSpellBar, false);
@@ -237,6 +242,7 @@ namespace TorannMagic.ModOptions
                 Settings.Instance.vfxQualityTier = VfxQualityTier.Ultra;
                 Settings.Instance.enableGpuBuildingAndPipeVfx = true;
                 Settings.Instance.grimoireOnAbilityBar = true;
+                Settings.Instance.grimoireSkillTreeView = true;
                 Settings.Instance.enableCollapsibleSpellBar = true;
                 Settings.Instance.classIconSize = 1f;
                 Settings.Instance.atlasWidthFactor = 1f;

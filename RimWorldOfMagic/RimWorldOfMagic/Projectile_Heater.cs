@@ -96,6 +96,10 @@ namespace TorannMagic
                     Building_TMHeater heater = thing as Building_TMHeater;
                     if (heater != null)
                     {
+                        if (ClassProgression.SpellMastery.ActiveIdForDefName(this.launcher as Pawn, "TM_Heater") == "heater_def")
+                        {
+                            heater.defensive = true;
+                        }
                         if (comp.MagicData.MagicPowerSkill_Cantrips.FirstOrDefault((MagicPowerSkill x) => x.label == "TM_Cantrips_pwr").level >= 11)
                         {                        
                             heater.defensive = true;

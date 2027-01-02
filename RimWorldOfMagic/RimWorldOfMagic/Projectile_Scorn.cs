@@ -240,11 +240,13 @@ namespace TorannMagic
                 returned = true;
                 var buff = verVal switch { 0 => TorannMagicDefOf.TM_DemonScornHD, 1 => TorannMagicDefOf.TM_DemonScornHD_I,
                     2 => TorannMagicDefOf.TM_DemonScornHD_II, _ => TorannMagicDefOf.TM_DemonScornHD_III };
-                HealthUtility.AdjustSeverity(pawn,buff,60f + pwrVal * 15);
+                float scSev = 60f + pwrVal * 15 + (SpellMastery.ActiveIdForDefName(SkillOwner, "TM_Scorn") == "scorn_bulwark" ? 30f : 0f);
+                HealthUtility.AdjustSeverity(pawn,buff,scSev);
             }
             if (!landing.IsValid || SkillOwner == null) { Destroy(); return; }
             if (Find.TickManager.TicksGame % 4 != 0) return;
-            if (wave > def.projectile.explosionRadius + verVal) { Destroy(); return; }
+            float scRad = def.projectile.explosionRadius + verVal + (SpellMastery.ActiveIdForDefName(SkillOwner, "TM_Scorn") == "scorn_wide" ? 1.5f : 0f);
+            if (wave > scRad) { Destroy(); return; }
             foreach (var cell in Projectile_Repulsion.Ring(landing,wave))
                 if (cell.InBounds(Map))
                     GenExplosion.DoExplosion(cell,Map,.4f,TMDamageDefOf.DamageDefOf.TM_Shadow,SkillOwner,

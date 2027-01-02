@@ -83,7 +83,8 @@ namespace TorannMagic
                     {
                         if (this.HitPoints < this.MaxHitPoints)
                         {
-                            this.HitPoints += 1;
+                            int heal = ClassProgression.SpellMastery.ActiveIdForDefName(this.sustainerPawn, "TM_Sentinel") == "sentinel_ley" ? 3 : 1;
+                            this.HitPoints += heal;
                             if (this.HitPoints > this.MaxHitPoints)
                             {
                                 this.HitPoints = this.MaxHitPoints;

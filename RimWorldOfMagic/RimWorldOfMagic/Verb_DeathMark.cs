@@ -64,6 +64,10 @@ namespace TorannMagic
                 //this.UpdateTargets();
                 this.FindTargets();
                 
+                string m = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_DeathMark");
+                float sevMult = m == "deathmark_doom" ? 1.35f : (m == "deathmark_miasma" ? 1.15f : 1f);
+                float ccMult = m == "deathmark_dread" ? 2.0f : 1f;
+                var flow = m == "deathmark_miasma" ? AetherFlow.MapComponent_AetherFlow.For(map) : null;
                 for(int i =0; i < this.TargetsAoE.Count; i++)
                 {
                     if (this.TargetsAoE[i].Thing is Pawn)
@@ -73,24 +77,26 @@ namespace TorannMagic
                         {
                             if (Rand.Chance(TM_Calc.GetSpellSuccessChance(owner, victim, true)))
                             {
-                                float markSeverity = Rand.Range(1f + pwrVal, 4 + 2 * pwrVal) * this.arcaneDmg;
+                                float markSeverity = Rand.Range(1f + pwrVal, 4 + 2 * pwrVal) * this.arcaneDmg * sevMult;
                                 HealthUtility.AdjustSeverity(victim, HediffDef.Named("TM_DeathMarkCurse"), markSeverity);
                                 ClassProgression.NecromancerDeathMarkTrial.Applied(this.CasterPawn, victim, this.Ability, markSeverity);
                                 TM_MoteMaker.ThrowSiphonMote(victim.DrawPos, victim.Map, 1.4f);
+                                if (flow != null)
+                                    flow.InjectAetherAt(victim.Position, 0.25f, AetherFlow.TMAetherImpurityRegistry.SlotNecrotic, 0.55f);
                                 if (comp.Pawn.health.hediffSet.HasHediff(HediffDef.Named("TM_LichHD"), false))
                                 {
-                                    comp.PowerModifier += 1;
+                                    comp.PowerModifier += (m == "deathmark_doom" ? 2 : 1);
                                 }
 
-                                if (Rand.Chance(verVal * .2f))
+                                if (Rand.Chance(Mathf.Clamp01(verVal * .2f * ccMult)))
                                 {
-                                    if (Rand.Chance(verVal * .1f)) //terror
+                                    if (Rand.Chance(Mathf.Clamp01(verVal * .1f * ccMult))) //terror
                                     {
                                         HealthUtility.AdjustSeverity(victim, HediffDef.Named("TM_Terror"), Rand.Range(3f * verVal, 5f * verVal) * this.arcaneDmg);
                                         TM_MoteMaker.ThrowDiseaseMote(victim.DrawPos, victim.Map, 1f, .5f, .2f, .4f);
                                         MoteMaker.ThrowText(victim.DrawPos, victim.Map, "Terror", -1);
                                     }
-                                    if (Rand.Chance(verVal * .1f)) //berserk
+                                    if (Rand.Chance(Mathf.Clamp01(verVal * .1f * ccMult))) //berserk
                                     {
                                         if (victim.mindState != null && victim.RaceProps != null && victim.RaceProps.Humanlike)
                                         {

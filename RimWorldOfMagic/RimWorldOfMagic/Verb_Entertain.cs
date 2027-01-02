@@ -28,7 +28,7 @@ namespace TorannMagic
                 Messages.Message("TM_NotEnoughManaToSustain".Translate(body.LabelShort, def.label), MessageTypeDefOf.RejectInput);
                 return false;
             }
-            HealthUtility.AdjustSeverity(owner, song, .95f);
+            HealthUtility.AdjustSeverity(owner, song, SpellMastery.ActiveIdForDefName(owner, "TM_Entertain") == "entertain_jubilant" ? 1.5f : .95f);
             TM_MoteMaker.ThrowNoteMote(body.DrawPos, body.Map, .8f);
             AutoCast.AutocastPolicy.SetAutocast(comp, power, true);
             return true;

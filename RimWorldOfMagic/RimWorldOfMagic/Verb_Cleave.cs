@@ -81,6 +81,9 @@ namespace TorannMagic
                 {
                     dmgNum += 10;
                 }
+                string clvM = ClassProgression.SpellMastery.ActiveIdForDefName(this.CasterPawn, "TM_Cleave");
+                if (clvM == "cleave_brutal") dmgNum = Mathf.RoundToInt(dmgNum * 1.30f);
+                else if (clvM == "cleave_gale") dmgNum = Mathf.RoundToInt(dmgNum * 1.12f);
             }
             else
             {

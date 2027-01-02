@@ -25,6 +25,7 @@ namespace TorannMagic
                 (body != source && !CanProject(body))) return false;
             var versatility = TM_Calc.GetSkillVersatilityLevel(source, TorannMagicDefOf.TM_ShadowSlayer);
             float severity = 40 + might.mightPwr * 3 * versatility;
+            if (SpellMastery.ActiveIdForDefName(source, "TM_ShadowSlayer") == "sslc_endure") severity *= 1.35f;
             var def = TorannMagicDefOf.TM_ShadowSlayerCloakHD;
             HealthUtility.AdjustSeverity(body, def, severity);
             var cloak = body.health.hediffSet.GetFirstHediffOfDef(def);

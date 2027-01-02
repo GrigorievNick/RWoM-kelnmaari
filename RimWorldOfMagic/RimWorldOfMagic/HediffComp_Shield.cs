@@ -89,7 +89,7 @@ namespace TorannMagic
                 SoundDefOf.EnergyShield_Reset.PlayOneShot(new TargetInfo(base.Pawn.Position, base.Pawn.Map, false));
                 FleckMaker.ThrowLightningGlow(base.Pawn.TrueCenter(), base.Pawn.Map, 3f);
             }
-            this.energy = 0.5f; //lasts for x * 600 ticks; 3000ticks = 50s
+            this.energy = ClassProgression.SpellMastery.ActiveIdForDefName(base.Pawn, "TM_Shield") == "palshield_endure" ? 0.70f : 0.5f; //lasts for x * 600 ticks; 3000ticks = 50s
         }
 
         public override void CompPostTick(ref float severityAdjustment) 

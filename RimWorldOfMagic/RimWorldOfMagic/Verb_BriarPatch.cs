@@ -46,11 +46,15 @@ namespace TorannMagic
             {                
                 Map map = this.CasterPawn.Map;
                 bool hostileAction = false;
-                List<IntVec3> cells = ClassProgression.FiniteSkillEffects.Area(currentTarget.Cell, verbProps.defaultProjectile.projectile.explosionRadius, map, ClassProgression.FiniteSkillTrees.Rank(p, "TM_BriarPatch", 1), cell => cell.Walkable(map));
+                string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(p, "TM_BriarPatch");
+                float bpRad = verbProps.defaultProjectile.projectile.explosionRadius + (mastery == "verdant_bloom" ? 1f : 0f);
+                float bpDmgMult = mastery == "ironthorn" ? 1.30f : mastery == "verdant_ley" ? 1.15f : 1f;
+                List<IntVec3> cells = ClassProgression.FiniteSkillEffects.Area(currentTarget.Cell, bpRad, map, ClassProgression.FiniteSkillTrees.Rank(p, "TM_BriarPatch", 1), cell => cell.Walkable(map));
                 for(int i = 0; i < cells.Count; i++)
                 {
                     Thing briar = ThingMaker.MakeThing(TorannMagicDefOf.TM_Plant_Briar, null);
-                    briar.TryGetComp<CompPlantHazard>().thornDamageFactor = ClassProgression.FiniteSkillEffects.Factor(p, "TM_BriarPatch", 0, .03f);
+                    briar.TryGetComp<CompPlantHazard>().thornDamageFactor = ClassProgression.FiniteSkillEffects.Factor(p, "TM_BriarPatch", 0, .03f) * bpDmgMult;
+                    if (mastery == "verdant_ley" && briar is Plant bpPlant) bpPlant.Growth = 1f;
                     GenPlace.TryPlaceThing(briar, cells[i], this.CasterPawn.Map, ThingPlaceMode.Near);
                     Pawn aPawn = cells[i].GetFirstPawn(p.Map);
                     if (aPawn != null && aPawn.Faction != null && aPawn.Faction != p.Faction && !aPawn.Faction.HostileTo(p.Faction))

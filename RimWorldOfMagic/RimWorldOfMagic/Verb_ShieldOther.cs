@@ -68,7 +68,8 @@ namespace TorannMagic
 
         private void ApplyHediffs(Pawn target)
         {
-            HealthUtility.AdjustSeverity(target, TorannMagicDefOf.TM_MagicShieldHD, ((.32f + (.002f * comp.MagicUserLevel)) * comp.arcaneDmg));
+            float shieldMult = ClassProgression.SpellMastery.ActiveIdForDefName(CasterPawn, "TM_ShieldOther") == "shieldo_bastion" ? 1.30f : 1f;
+            HealthUtility.AdjustSeverity(target, TorannMagicDefOf.TM_MagicShieldHD, ((.32f + (.002f * comp.MagicUserLevel)) * comp.arcaneDmg * shieldMult));
         }
     }
 }

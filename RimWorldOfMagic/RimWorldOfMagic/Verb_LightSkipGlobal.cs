@@ -57,7 +57,8 @@ namespace TorannMagic
                 && power.MagicUser.Mana != null && power.MagicUser.Mana.CurLevel >= power.MagicUser.ActualManaCost(power.magicDef);
         }
 
-        private float GatheringRadius => 5f + .25f * ClassProgression.FiniteSkillTrees.Rank(Ability?.Pawn, "TM_LightSkipGlobal", 0);
+        private float GatheringRadius => 5f + .25f * ClassProgression.FiniteSkillTrees.Rank(Ability?.Pawn, "TM_LightSkipGlobal", 0)
+            + (ClassProgression.SpellMastery.ActiveIdForDefName(Ability?.Pawn, "TM_LightSkipGlobal") == "lightskipglobal_wide" ? 3f : 0f);
 
         private bool InRange(PlanetTile tile)
         {

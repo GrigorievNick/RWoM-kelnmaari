@@ -80,7 +80,8 @@ namespace TorannMagic
                 }
                 tempPod.spawnCount = 1;
                 tempPod.temporary = true;
-                int spawnDuration = Mathf.RoundToInt(Rand.Range(1200, 1240) + (300 * verVal));
+                int spawnDuration = Mathf.RoundToInt((Rand.Range(1200, 1240) + (300 * verVal))
+                    * (ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_SummonSpiritAnimalMass") == "spanimal_endure" ? 1.40f : 1f));
                 if (shiftPos != default(IntVec3))
                 {
                     try

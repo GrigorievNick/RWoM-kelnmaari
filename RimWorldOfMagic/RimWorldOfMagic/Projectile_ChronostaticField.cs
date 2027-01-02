@@ -61,15 +61,19 @@ namespace TorannMagic
                     arcaneDmg = magic.arcaneDmg;
                     penetration = TM_Calc.GetSpellPenetration(physical);
                 }
+                string cfM = ClassProgression.SpellMastery.ActiveIdForDefName(projectedOwner ?? physical, "TM_ChronostaticField");
+                if (cfM == "stasis_void") penetration += 0.20f;
+                float cfRadius = def.projectile.explosionRadius * (cfM == "stasis_wide" ? 1.25f : 1f);
+                float cfDurScale = cfM == "stasis_deep" ? 1.35f : 1f;
                 // Taking a pawn off the map mutates the cell's thing list.
-                float fieldRadius = Mathf.Max(2.8f, def?.projectile?.explosionRadius ?? 3.6f);
+                float fieldRadius = Mathf.Max(2.8f, cfRadius);
                 Visuals.TM_GpuSkillVfxDirector.SpawnPersistentZone(
                     Map, Position.ToVector3Shifted(), fieldRadius, 14.0f,
                     Visuals.TM_GpuZoneMode.ChronoGravityDome, subRank: 0.35f,
                     primary: new Color(0.42f, 0.84f, 0.96f), glow: new Color(0.98f, 0.86f, 0.54f),
                     alphaScale: 0.96f, underPawns: false,
                     keyId: (Position.x * 397) ^ (Position.z * 7919) ^ 0xC420);
-                foreach (var cell in GenRadial.RadialCellsAround(Position,def.projectile.explosionRadius,true))
+                foreach (var cell in GenRadial.RadialCellsAround(Position,cfRadius,true))
                 {
                     if (!cell.InBounds(Map)) continue;
                     foreach (var pawn in cell.GetThingList(Map).OfType<Pawn>().ToArray())
@@ -79,7 +83,7 @@ namespace TorannMagic
                         {
                             var north = cell + IntVec3.North;
                             LaunchFlyingObect(north.InBounds(Map) ? north : cell,pawn,1,
-                                Mathf.RoundToInt(Rand.Range(1400,1800) * (1f + .2f * pwrVal) * arcaneDmg));
+                                Mathf.RoundToInt(Rand.Range(1400,1800) * (1f + .2f * pwrVal) * arcaneDmg * cfDurScale));
                         }
                         else MoteMaker.ThrowText(pawn.DrawPos,Map,"TM_ResistedSpell".Translate(),-1);
                     }

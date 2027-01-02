@@ -20,7 +20,7 @@ namespace TorannMagic
         private const int strikeDelay = 6;
         private const float hopRadius = 4f;
         private const int maxForks = 2;
-        private int maxStrikes => 4 + verVal;
+        private int maxStrikes => 4 + verVal + (ClassProgression.SpellMastery.ActiveIdForDefName(SourcePawn, "TM_ChainLightning") == "totem_echo" ? 2 : ClassProgression.SpellMastery.ActiveIdForDefName(SourcePawn, "TM_ChainLightning") == "wild_conduit" ? 1 : 0);
         private HashSet<int> struckIds = new HashSet<int>();
         private bool initialized;
         protected override string SkillStem => "TM_ChainLightning";
@@ -125,7 +125,8 @@ namespace TorannMagic
             {
                 for (int i = 0; i < maxForks; ++i)
                 {
-                    var target = GetTargetAroundCell((hopRadius * direction).ToIntVec3()+from,hopRadius+verVal);
+                    float echoHop = ClassProgression.SpellMastery.ActiveIdForDefName(SourcePawn, "TM_ChainLightning") == "totem_echo" ? 1.5f : 0f;
+                    var target = GetTargetAroundCell((hopRadius * direction).ToIntVec3()+from, hopRadius + verVal + echoHop);
                     if (target == null) continue;
                     var cell = target.Position;
                     strikeLocs.Add(from);
@@ -186,8 +187,10 @@ namespace TorannMagic
             var victim = selected?.Spawned == true && selected.Map == Map && selected.Position == cell && CanStrike(selected)
                 ? selected : cell.GetThingList(Map).FirstOrDefault(CanStrike);
             if (victim == null) return;
+            string clm = ClassProgression.SpellMastery.ActiveIdForDefName(SourcePawn, "TM_ChainLightning");
+            float clmDmg = clm == "spirit_surge" ? 1.25f : clm == "wild_conduit" ? 1.15f : 1f;
             int damage = Mathf.RoundToInt(Mathf.Max(Rand.Range(maxStrikes + 2*pwrVal,
-                5*(maxStrikes+pwrVal) - 2*(strikeInt-1)*arcaneDmg), 0));
+                5*(maxStrikes+pwrVal) - 2*(strikeInt-1)*arcaneDmg), 0) * clmDmg);
             struckIds.Add(victim.thingIDNumber);
             TM_Action.DamageEntities(victim,null,victim is Building ? 2*damage : damage,TMDamageDefOf.DamageDefOf.TM_Lightning,caster);
         }
@@ -205,7 +208,9 @@ namespace TorannMagic
                 if (!hitCell.InBounds(Map)) continue;
                 //Log.Message("random strike " + hitCell);
                 //DamageCell(hitCell, caster);
-                GenExplosion.DoExplosion(hitCell, this.Map, 1f, TMDamageDefOf.DamageDefOf.TM_Lightning, caster, Mathf.RoundToInt(Rand.Range(4 + pwrVal, 8 + pwrVal) * arcaneDmg), 1.2f); 
+                string clm = ClassProgression.SpellMastery.ActiveIdForDefName(SourcePawn, "TM_ChainLightning");
+                float clmDmg = clm == "spirit_surge" ? 1.25f : clm == "wild_conduit" ? 1.15f : 1f;
+                GenExplosion.DoExplosion(hitCell, this.Map, 1f, TMDamageDefOf.DamageDefOf.TM_Lightning, caster, Mathf.RoundToInt(Rand.Range(4 + pwrVal, 8 + pwrVal) * arcaneDmg * clmDmg), 1.2f); 
                 this.Map.weatherManager.eventHandler.AddEvent(new TM_WeatherEvent_MeshGeneric(this.Map, TM_MatPool.thinLightning, from, hitCell, 2f, AltitudeLayer.MoteLow, strikeDelay, strikeDelay, 2));
             }
         }

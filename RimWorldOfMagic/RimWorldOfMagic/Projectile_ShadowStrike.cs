@@ -193,6 +193,8 @@ namespace TorannMagic
                             bool combined = trial && (t.health.hediffSet.HasHediff(TorannMagicDefOf.TM_NightshadeToxinHD) ||
                                 caster.health.hediffSet.HasHediff(TorannMagicDefOf.TM_ShadowCloakHD));
                             dmg = ClassProgression.ShadowWalkerMartialPath.StrikeDamage(caster,dmg);
+                            string ssM = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_ShadowStrike");
+                            if (ssM == "lethal_backstab") dmg = Mathf.RoundToInt(dmg * 1.30f);
                             var hit = TM_Action.DamageEntitiesResult(target, bpr, dmg, Rand.Range(0f, .5f), DamageDefOf.Stab, this.caster);
                             if (trial && hit.totalDamageDealt > 0) ClassProgression.ShadowWalkerMartialPath.Hit(caster,t.thingIDNumber,false,combined);
                             Vector3 rndPos = t.DrawPos;

@@ -95,6 +95,8 @@ namespace TorannMagic
                     burstCount++;
                 }
             }
+            if (ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_LightBurst") == "lightburst_flurry")
+                burstCount++;
             this.arcaneDmg = comp.arcaneDmg;
             if (pawn.health.hediffSet.HasHediff(TorannMagicDefOf.TM_LightCapacitanceHD))
             {
@@ -152,7 +154,8 @@ namespace TorannMagic
         public void ApplyEffects(IntVec3 center, Map map, float radius)
         {
             List<Pawn> targets = TM_Calc.FindAllPawnsAround(map, center, radius);
-            float baseDamage = 2f * lightPotency * arcaneDmg;
+            string lbM = ClassProgression.SpellMastery.ActiveIdForDefName(Ability?.Pawn ?? CasterPawn, "TM_LightBurst");
+            float baseDamage = 2f * lightPotency * arcaneDmg * (lbM == "lightburst_flare" ? 1.25f : 1f);
             if(targets != null && targets.Count > 0)
             {
                 for(int i =0; i < targets.Count; i++)
@@ -167,7 +170,7 @@ namespace TorannMagic
                         float distanceMultiplier = radius - distanceToCenter;
                         if(p.Faction != null && p.Faction == this.CasterPawn.Faction)
                         {
-                            distanceMultiplier *= .5f;
+                            distanceMultiplier *= lbM == "lightburst_anima" ? 0.25f : .5f;
                         }
                         if (bpr != null && bpr.Count >= 0)
                         {
@@ -175,7 +178,8 @@ namespace TorannMagic
                             {
                                 TM_Action.DamageEntities(p, bpr[j], distanceMultiplier * (baseDamage + (.3f * pwrVal)), TMDamageDefOf.DamageDefOf.TM_BurningLight, Ability?.Pawn ?? CasterPawn);
                                 var trial = ClassProgression.BrightmageTrials.CaptureBurst(this.Ability, p);
-                                HealthUtility.AdjustSeverity(p, TorannMagicDefOf.TM_LightBurstHD, distanceMultiplier * lightPotency * (.1f + (.015f * pwrVal)));
+                                float blindScale = lbM == "lightburst_flare" ? 1.35f : 1f;
+                                HealthUtility.AdjustSeverity(p, TorannMagicDefOf.TM_LightBurstHD, distanceMultiplier * lightPotency * (.1f + (.015f * pwrVal)) * blindScale);
                                 ClassProgression.BrightmageTrials.CompleteBurst(trial);
                             }
                         }

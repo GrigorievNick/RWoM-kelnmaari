@@ -25,7 +25,9 @@ namespace TorannMagic.ClassProgression
         {
             if (!Target(actor,enemy)) return false;
             var warmup=enemy.stances?.curStance as Stance_Warmup;
-            var info=new DamageInfo(TMDamageDefOf.DamageDefOf.TM_ChiBurn,(10+6*MonkMartialPath.Rank(MonkMartialPath.Owner(actor))) * FiniteSkillEffects.Factor(MonkMartialPath.Owner(actor), MonkMartialPath.SealName, 0, .03f),instigator:actor);
+            float psDmg = (10+6*MonkMartialPath.Rank(MonkMartialPath.Owner(actor))) * FiniteSkillEffects.Factor(MonkMartialPath.Owner(actor), MonkMartialPath.SealName, 0, .03f);
+            if (SpellMastery.ActiveIdForDefName(MonkMartialPath.Owner(actor), MonkMartialPath.SealName) == "palmseal_strike") psDmg *= 1.30f;
+            var info=new DamageInfo(TMDamageDefOf.DamageDefOf.TM_ChiBurn,psDmg,instigator:actor);
             var result=enemy.TakeDamage(info);
             if(result.totalDamageDealt>0 && !enemy.Dead && enemy.Spawned && enemy.stances?.stunner!=null)
             {
@@ -133,7 +135,8 @@ namespace TorannMagic.ClassProgression
             pulses++;
             foreach(var enemy in targets.Where(InRange))
             {
-                var result=enemy.TakeDamage(new DamageInfo(TMDamageDefOf.DamageDefOf.TM_ChiBurn,12f,instigator:pawn));
+                float merDmg = SpellMastery.ActiveIdForDefName(SkillOwner, MonkMartialPath.MeridianName) == "meridian_surge" ? 16f : 12f;
+                var result=enemy.TakeDamage(new DamageInfo(TMDamageDefOf.DamageDefOf.TM_ChiBurn,merDmg,instigator:pawn));
                 if(expected!=0 || enemy.Dead || result.totalDamageDealt<=0) continue;
                 enemy.stances?.CancelBusyStanceSoft();
                 enemy.stances?.stunner?.StunFor(InfiniteCombat.Disruption(enemy, 120),pawn);

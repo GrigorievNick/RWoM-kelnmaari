@@ -25,8 +25,9 @@ namespace TorannMagic
             CompAbilityUserMagic comp = caster.GetCompAbilityUserMagic();
             int pwrVal = TM_Calc.GetSkillPowerLevel(caster, this.Ability.Def as TMAbilityDef);
             int verVal = TM_Calc.GetSkillVersatilityLevel(caster, this.Ability.Def as TMAbilityDef);            
-            int radius = 8 + (2 * verVal) + rallyBonus;
-            int maxCount = 7 + (2 * pwrVal) + rallyBonus;
+            string srM = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_SpiritRally");
+            int radius = 8 + (2 * verVal) + rallyBonus + (srM == "sprally_wide" ? 3 : 0);
+            int maxCount = 7 + (2 * pwrVal) + rallyBonus + (srM == "sprally_pack" ? 3 : 0);
             List<IntVec3> tmpList = GenRadial.RadialCellsAround(caster.Position, radius, true).ToList();
             List<Corpse> corpseList = new List<Corpse>();
             corpseList.Clear();

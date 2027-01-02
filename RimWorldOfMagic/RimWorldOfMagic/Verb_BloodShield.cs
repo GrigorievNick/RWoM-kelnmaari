@@ -74,7 +74,9 @@ namespace TorannMagic
         public void ApplyBloodShield(Pawn pawn)
         {
             var trial = ClassProgression.BloodMageTrials.CaptureShield(this.Ability, pawn);
-            HealthUtility.AdjustSeverity(pawn, HediffDef.Named("TM_BloodShieldHD"), (100f + (10f * pwrVal))*arcaneDmg);
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(ClassProgression.SpiritRebirthCasting.SkillOwner(CasterPawn, Ability), "TM_BloodShield");
+            float capMult = mastery == "bloodshield_thick" ? 1.35f : mastery == "bloodshield_miasma" ? 1.15f : 1f;
+            HealthUtility.AdjustSeverity(pawn, HediffDef.Named("TM_BloodShieldHD"), (100f + (10f * pwrVal)) * arcaneDmg * capMult);
             HediffComp_BloodShield comp = pawn.health.hediffSet.GetFirstHediffOfDef(HediffDef.Named("TM_BloodShieldHD"), false).TryGetComp<HediffComp_BloodShield>();
             comp.Link(CasterPawn, ClassProgression.SpiritRebirthCasting.SkillOwner(CasterPawn, Ability));
             ClassProgression.BloodMageTrials.CompleteShield(trial);

@@ -35,6 +35,12 @@ namespace TorannMagic
                 radius += (2f * verVal);
                 tauntChance += (pwrVal * .05f);
                 targetsMax += pwrVal;
+                if (ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_Taunt") == "taunt_loud")
+                {
+                    radius += 5f;
+                    tauntChance += .15f;
+                    targetsMax += 3;
+                }
 
                 SoundInfo info = SoundInfo.InMap(new TargetInfo(caster.Position, caster.Map, false), MaintenanceType.None);
                 if(this.CasterPawn.gender == Gender.Female)

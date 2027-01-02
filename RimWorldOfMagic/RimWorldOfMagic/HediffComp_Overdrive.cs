@@ -13,6 +13,7 @@ namespace TorannMagic
     {
 
         private bool initialized = false;
+        internal bool safeMode = false;
         private int feedbackRate = 300;
         private int nextFeedback = 0;
         private int hediffPwr = 0;
@@ -21,6 +22,7 @@ namespace TorannMagic
         {
             base.CompExposeData();
             Scribe_Values.Look<bool>(ref this.initialized, "initialized", false, false);
+            Scribe_Values.Look(ref safeMode, "TM_odSafeMode", false);
             Scribe_Values.Look<int>(ref this.feedbackRate, "feedbackRate", 300, false);
             Scribe_Values.Look<int>(ref this.nextFeedback, "nextFeedback", 0, false);
             Scribe_Values.Look<int>(ref this.hediffPwr, "hediffPwr", 0, false);
@@ -109,9 +111,10 @@ namespace TorannMagic
                     info.pitchFactor = .4f;
                     info.volumeFactor = .4f;
                     SoundDefOf.TurretAcquireTarget.PlayOneShot(info);
-                    if (Rand.Chance(.6f - (.06f * hediffPwr)))
+                    float chance = (.6f - (.06f * hediffPwr)) * (safeMode ? 0.5f : 1f);
+                    if (Rand.Chance(chance))
                     {                        
-                        TM_Action.DamageEntities(pawn, null, Rand.Range(1f, (4f - (.5f * hediffPwr))), DamageDefOf.Burn, pawn);
+                        TM_Action.DamageEntities(pawn, null, Rand.Range(1f, (4f - (.5f * hediffPwr))) * (safeMode ? 0.5f : 1f), DamageDefOf.Burn, pawn);
                     }
                 }
             }

@@ -11,6 +11,10 @@ namespace TorannMagic
     {
         private Vector2 classScroll, detailsScroll;
         private bool compactLayout;
+        private float activeCenterVisTop = float.NegativeInfinity;
+        private float activeCenterVisBottom = float.PositiveInfinity;
+        private float activeDetailsVisTop = float.NegativeInfinity;
+        private float activeDetailsVisBottom = float.PositiveInfinity;
         private float ClassProgressHeight => DebugSettings.godMode ? 150f : 120f;
 
         private static Vector2 FitWindow(float width, float height)
@@ -63,9 +67,13 @@ namespace TorannMagic
                 Rect centerViewport = new Rect(columns[1].x, columns[1].y + toolbarH + 6f, columns[1].width, Mathf.Max(80f, columns[1].height - toolbarH - 6f));
                 Rect center = new Rect(0f, 0f, centerViewport.width - 20f,
                     Mathf.Max(centerViewport.height, MeasureViewHeightCached(centerViewport.width - 20f)));
+                activeCenterVisTop = scrollPos.y - 80f;
+                activeCenterVisBottom = scrollPos.y + centerViewport.height + 80f;
                 Widgets.BeginScrollView(centerViewport, ref scrollPos, center);
                 try
                 {
+                    activeCenterVisTop = scrollPos.y - 80f;
+                    activeCenterVisBottom = scrollPos.y + centerViewport.height + 80f;
                     float y = 0f;
                     if (showCastHistoryTab)
                     {
@@ -257,12 +265,17 @@ namespace TorannMagic
             float theaterHeight = rehearsalTheater.Ability != null ? 218f : 0f;
             float aspectHeight = Visuals.ElementalVisualAspects.HasSelectorFor(pawn) ? 62f : 0f;
             float detailsStartY = resourcesHeight + aspectHeight + theaterHeight;
-            float totalHeight = DrawOrMeasureDetailsPanel(width, detailsStartY, draw: false);
+            EnsureDetailsPanelCache(width);
+            float totalHeight = detailsStartY + cachedDetailsTotalHeight;
 
             Rect view = new Rect(0f, 0f, width, Mathf.Max(rect.height, totalHeight + 8f));
+            activeDetailsVisTop = detailsScroll.y - 80f;
+            activeDetailsVisBottom = detailsScroll.y + rect.height + 80f;
             Widgets.BeginScrollView(rect, ref detailsScroll, view);
             try
             {
+                activeDetailsVisTop = detailsScroll.y - 80f;
+                activeDetailsVisBottom = detailsScroll.y + rect.height + 80f;
                 float y = DrawResourcesBlock(view, 0f, bars);
 
                 if (aspectHeight > 0f)
@@ -281,7 +294,7 @@ namespace TorannMagic
                     y += 218f;
                 }
 
-                DrawOrMeasureDetailsPanel(width, y, draw: true);
+                DrawCachedDetailsPanel(width, y);
             }
             finally { Widgets.EndScrollView(); }
         }

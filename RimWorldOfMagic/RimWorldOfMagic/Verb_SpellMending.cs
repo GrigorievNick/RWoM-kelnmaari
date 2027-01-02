@@ -54,7 +54,12 @@ namespace TorannMagic
                     HealthUtility.AdjustSeverity(hitPawn, HediffDef.Named("SpellMendingHD"), .95f);
                 }
                 var mending = hitPawn.health.hediffSet.GetFirstHediffOfDef(HediffDef.Named("SpellMendingHD"))?.TryGetComp<HediffComp_SpellMending>();
-                if (mending != null) mending.repairRank = ClassProgression.FiniteSkillTrees.Rank(caster, "TM_SpellMending", 0);
+                bool smendFast = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_SpellMending") == "smend_fast";
+                if (mending != null)
+                {
+                    mending.repairRank = ClassProgression.FiniteSkillTrees.Rank(caster, "TM_SpellMending", 0) + (smendFast ? 3 : 0);
+                    if (smendFast) mending.mendTickTimer = System.Math.Min(mending.mendTickTimer, 50);
+                }
                 TM_MoteMaker.ThrowTwinkle(hitPawn.DrawPos, map, 1f);
 
                 if(compCaster != null && hitPawn.health.hediffSet.HasHediff(HediffDef.Named("SpellMendingHD"), false) && compCaster.MagicData.MagicPowerSkill_Cantrips.FirstOrDefault((MagicPowerSkill x) => x.label == "TM_Cantrips_pwr").level >= 8)

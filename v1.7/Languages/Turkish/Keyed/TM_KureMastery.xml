@@ -1,0 +1,2007 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Mastery_k_mpossess_deep>Derin Odak (%15 mana iadesi)</TM_Mastery_k_mpossess_deep>
+  <TM_Mastery_k_mpossess_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_mpossess_swift>
+  <TM_Mastery_k_mpossess_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_mpossess_void>
+  <TM_Mastery_k_imbuee_gen>Cömert Akış (%25 mana iadesi)</TM_Mastery_k_imbuee_gen>
+  <TM_Mastery_k_imbuee_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_imbuee_swift>
+  <TM_Mastery_k_imbuee_ley>Ley Hattı Rezonansı (≥%60 Eterde +%25 mana, Anima Eteri yayar)</TM_Mastery_k_imbuee_ley>
+  <TM_Mastery_k_bark_firm>Sağlam Duruş (%18 mana iadesi)</TM_Mastery_k_bark_firm>
+  <TM_Mastery_k_bark_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_bark_swift>
+  <TM_Mastery_k_bark_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_bark_anima>
+  <TM_Mastery_k_mnat_wide>Geniş Alan (+%25 yarıçap)</TM_Mastery_k_mnat_wide>
+  <TM_Mastery_k_mnat_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_mnat_swift>
+  <TM_Mastery_k_mnat_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_mnat_anima>
+  <TM_Mastery_k_infur_deep>Derin Odak (%18 mana iadesi)</TM_Mastery_k_infur_deep>
+  <TM_Mastery_k_infur_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_infur_swift>
+  <TM_Mastery_k_infur_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_infur_void>
+  <TM_Mastery_k_bramble_wide>Geniş Alan (+%25 hasar, +%20 yarıçap)</TM_Mastery_k_bramble_wide>
+  <TM_Mastery_k_bramble_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_bramble_swift>
+  <TM_Mastery_k_bramble_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_bramble_anima>
+  <TM_Mastery_k_awall_firm>Sağlam Duruş (%20 mana iadesi)</TM_Mastery_k_awall_firm>
+  <TM_Mastery_k_awall_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_awall_swift>
+  <TM_Mastery_k_awall_ley>Ley Hattı Rezonansı (≥%60 Eterde +%25 mana, Anima Eteri yayar)</TM_Mastery_k_awall_ley>
+  <TM_Mastery_k_clrmind_lucid>Berrak Zihin (%30 mana iadesi)</TM_Mastery_k_clrmind_lucid>
+  <TM_Mastery_k_clrmind_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_clrmind_swift>
+  <TM_Mastery_k_clrmind_ley>Ley Hattı Rezonansı (≥%55 Eterde +%30 mana, Anima Eteri yayar)</TM_Mastery_k_clrmind_ley>
+  <TM_Mastery_k_twind_surge>Yaşam Dalgası (%20 mana iadesi)</TM_Mastery_k_twind_surge>
+  <TM_Mastery_k_twind_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_twind_swift>
+  <TM_Mastery_k_twind_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_twind_gale>
+  <TM_Mastery_k_gfinale_grand>Görkemli Ustalık (%22 mana iadesi)</TM_Mastery_k_gfinale_grand>
+  <TM_Mastery_k_gfinale_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_gfinale_swift>
+  <TM_Mastery_k_gfinale_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_gfinale_anima>
+  <TM_Mastery_k_diffract_veil>Sis Perdesi (%20 mana iadesi)</TM_Mastery_k_diffract_veil>
+  <TM_Mastery_k_diffract_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_diffract_swift>
+  <TM_Mastery_k_diffract_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_diffract_void>
+  <TM_Mastery_k_shadsong_hush>Sessiz Mühür (%20 mana iadesi)</TM_Mastery_k_shadsong_hush>
+  <TM_Mastery_k_shadsong_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_shadsong_swift>
+  <TM_Mastery_k_shadsong_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_shadsong_void>
+  <TM_Mastery_k_sclone_echo>Yankı Darbesi (%18 mana iadesi)</TM_Mastery_k_sclone_echo>
+  <TM_Mastery_k_sclone_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_sclone_swift>
+  <TM_Mastery_k_sclone_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_sclone_void>
+  <TM_Mastery_k_sshur_keen>Keskin Kenar (+%30 hasar)</TM_Mastery_k_sshur_keen>
+  <TM_Mastery_k_sshur_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_sshur_swift>
+  <TM_Mastery_k_sshur_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_sshur_void>
+  <TM_Mastery_k_hyoton_frost>Ayaz Bağı (+%25 hasar)</TM_Mastery_k_hyoton_frost>
+  <TM_Mastery_k_hyoton_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_hyoton_swift>
+  <TM_Mastery_k_hyoton_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_hyoton_anima>
+  <TM_Mastery_k_katon_scorch>Yakıcı Güç (+%30 hasar)</TM_Mastery_k_katon_scorch>
+  <TM_Mastery_k_katon_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_katon_wide>
+  <TM_Mastery_k_katon_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_katon_wild>
+  <TM_Mastery_k_ketsueki_blast>Şiddetli Patlama (+%30 hasar)</TM_Mastery_k_ketsueki_blast>
+  <TM_Mastery_k_ketsueki_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_ketsueki_swift>
+  <TM_Mastery_k_ketsueki_miasma>Miasma Bulutu (Nekrotik Eter yayar)</TM_Mastery_k_ketsueki_miasma>
+  <TM_Mastery_k_dispel_clean>Temiz Kanal (%25 mana iadesi)</TM_Mastery_k_dispel_clean>
+  <TM_Mastery_k_dispel_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_dispel_swift>
+  <TM_Mastery_k_dispel_ley>Ley Hattı Rezonansı (Eter tüketir, Anima Eteri yayar)</TM_Mastery_k_dispel_ley>
+  <TM_Mastery_k_fheal_potent>Güçlü Biçim (%18 mana iadesi)</TM_Mastery_k_fheal_potent>
+  <TM_Mastery_k_fheal_swift>Hızlı Ritim (-%22 mana, -%30 bekleme)</TM_Mastery_k_fheal_swift>
+  <TM_Mastery_k_fheal_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_fheal_anima>
+  <TM_Mastery_k_protect_ward>Sarsılmaz Koruma (%20 mana iadesi)</TM_Mastery_k_protect_ward>
+  <TM_Mastery_k_protect_swift>Hızlı Ritim (-%22 mana, -%30 bekleme)</TM_Mastery_k_protect_swift>
+  <TM_Mastery_k_protect_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_protect_anima>
+  <TM_Mastery_k_sap_pierce>Zırh Delme (+%28 hasar)</TM_Mastery_k_sap_pierce>
+  <TM_Mastery_k_sap_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_sap_swift>
+  <TM_Mastery_k_sap_void>Hiçlik Sisi (+%10 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_sap_void>
+  <TM_Mastery_k_lumen_beam>Odaklı Işın (+%25 hasar, +%20 yarıçap)</TM_Mastery_k_lumen_beam>
+  <TM_Mastery_k_lumen_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_lumen_swift>
+  <TM_Mastery_k_lumen_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_lumen_anima>
+  <TM_Mastery_k_mshock_deep>Derin Odak (%20 mana iadesi)</TM_Mastery_k_mshock_deep>
+  <TM_Mastery_k_mshock_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_mshock_swift>
+  <TM_Mastery_k_mshock_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_mshock_void>
+  <TM_Mastery_k_gdispel_pure>Saf Kap (%25 mana iadesi)</TM_Mastery_k_gdispel_pure>
+  <TM_Mastery_k_gdispel_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_gdispel_swift>
+  <TM_Mastery_k_gdispel_ley>Ley Hattı Rezonansı (Eter tüketir, Anima Eteri yayar)</TM_Mastery_k_gdispel_ley>
+  <TM_Mastery_k_nzone_deep>Derin Odak (%20 mana iadesi)</TM_Mastery_k_nzone_deep>
+  <TM_Mastery_k_nzone_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_nzone_swift>
+  <TM_Mastery_k_nzone_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_nzone_void>
+  <TM_Mastery_k_dflight_light>Hafif Adım (%20 mana iadesi)</TM_Mastery_k_dflight_light>
+  <TM_Mastery_k_dflight_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_dflight_swift>
+  <TM_Mastery_k_dflight_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_dflight_void>
+  <TM_Mastery_k_aflight_light>Hafif Adım (%20 mana iadesi)</TM_Mastery_k_aflight_light>
+  <TM_Mastery_k_aflight_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_aflight_swift>
+  <TM_Mastery_k_aflight_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_aflight_gale>
+  <TM_Mastery_k_stifle_choke>Boğucu Kavrayış (%18 mana iadesi)</TM_Mastery_k_stifle_choke>
+  <TM_Mastery_k_stifle_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_stifle_swift>
+  <TM_Mastery_k_stifle_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_stifle_void>
+  <TM_Mastery_k_updraft_pull>Odaklı Çekiş (%20 mana iadesi)</TM_Mastery_k_updraft_pull>
+  <TM_Mastery_k_updraft_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_updraft_swift>
+  <TM_Mastery_k_updraft_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_updraft_gale>
+  <TM_Mastery_k_wstep_surge>Yaşam Dalgası (%20 mana iadesi)</TM_Mastery_k_wstep_surge>
+  <TM_Mastery_k_wstep_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_wstep_swift>
+  <TM_Mastery_k_wstep_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_wstep_gale>
+  <TM_Mastery_k_gust_blast>Şiddetli Patlama (+%25 hasar)</TM_Mastery_k_gust_blast>
+  <TM_Mastery_k_gust_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_gust_swift>
+  <TM_Mastery_k_gust_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_gust_gale>
+  <TM_Mastery_k_feyw_calm>Sakin Tempo (%22 mana iadesi)</TM_Mastery_k_feyw_calm>
+  <TM_Mastery_k_feyw_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_feyw_swift>
+  <TM_Mastery_k_feyw_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_feyw_gale>
+  <TM_Mastery_k_feywl_calm>Sakin Tempo (%22 mana iadesi)</TM_Mastery_k_feywl_calm>
+  <TM_Mastery_k_feywl_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_feywl_swift>
+  <TM_Mastery_k_feywl_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_feywl_gale>
+  <TM_Mastery_k_gale_tempest>Fırtına Akışı (+%25 hasar)</TM_Mastery_k_gale_tempest>
+  <TM_Mastery_k_gale_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_gale_swift>
+  <TM_Mastery_k_gale_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_gale_wild>
+  <TM_Mastery_k_pbile_vile>Zehirli Etki (%18 mana iadesi)</TM_Mastery_k_pbile_vile>
+  <TM_Mastery_k_pbile_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_pbile_swift>
+  <TM_Mastery_k_pbile_miasma>Miasma Bulutu (Nekrotik Eter yayar)</TM_Mastery_k_pbile_miasma>
+  <TM_Mastery_k_sfetter_bind>Sıkı Bağ (%18 mana iadesi)</TM_Mastery_k_sfetter_bind>
+  <TM_Mastery_k_sfetter_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_sfetter_swift>
+  <TM_Mastery_k_sfetter_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_sfetter_void>
+  <TM_Mastery_k_paranoia_dread>Dehşet Gücü (%18 mana iadesi)</TM_Mastery_k_paranoia_dread>
+  <TM_Mastery_k_paranoia_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_paranoia_swift>
+  <TM_Mastery_k_paranoia_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_paranoia_void>
+  <TM_Mastery_k_bcurse_bleed>Derin Yara (%18 mana iadesi)</TM_Mastery_k_bcurse_bleed>
+  <TM_Mastery_k_bcurse_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_bcurse_swift>
+  <TM_Mastery_k_bcurse_miasma>Miasma Bulutu (Nekrotik Eter yayar)</TM_Mastery_k_bcurse_miasma>
+  <TM_Mastery_k_rsoul_doom>Kıyamet Alameti (%20 mana iadesi)</TM_Mastery_k_rsoul_doom>
+  <TM_Mastery_k_rsoul_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_rsoul_swift>
+  <TM_Mastery_k_rsoul_miasma>Miasma Bulutu (Nekrotik Eter yayar)</TM_Mastery_k_rsoul_miasma>
+  <TM_Mastery_k_wail_shriek>Tiz Çığlık (%22 mana iadesi)</TM_Mastery_k_wail_shriek>
+  <TM_Mastery_k_wail_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_wail_swift>
+  <TM_Mastery_k_wail_miasma>Miasma Bulutu (Nekrotik Eter yayar)</TM_Mastery_k_wail_miasma>
+  <TM_Mastery_k_zdev_fury>Şiddetli Öfke (+%30 hasar)</TM_Mastery_k_zdev_fury>
+  <TM_Mastery_k_zdev_calm>Sakin Tempo (+5 mana)</TM_Mastery_k_zdev_calm>
+  <TM_Mastery_k_zdev_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_zdev_anima>
+  <TM_Mastery_k_bfaith_firm>Sağlam Duruş (+5 mana)</TM_Mastery_k_bfaith_firm>
+  <TM_Mastery_k_bfaith_swift>Hızlı Ritim (-%30 bekleme)</TM_Mastery_k_bfaith_swift>
+  <TM_Mastery_k_bfaith_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_bfaith_anima>
+  <TM_Mastery_k_tbolt_arc>Taşkın Ark (+%30 hasar)</TM_Mastery_k_tbolt_arc>
+  <TM_Mastery_k_tbolt_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_tbolt_swift>
+  <TM_Mastery_k_tbolt_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_tbolt_wild>
+  <TM_Mastery_k_mmine_prime>Hazır Yük (+%25 hasar)</TM_Mastery_k_mmine_prime>
+  <TM_Mastery_k_mmine_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_mmine_swift>
+  <TM_Mastery_k_mmine_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_mmine_wild>
+  <TM_Mastery_k_oshield_fort>Kale Duruşu (+6 mana)</TM_Mastery_k_oshield_fort>
+  <TM_Mastery_k_oshield_wide>Geniş Alan (+%25 yarıçap)</TM_Mastery_k_oshield_wide>
+  <TM_Mastery_k_oshield_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_oshield_anima>
+  <TM_Mastery_k_chantam_calm>Sakin Tempo (+6 mana)</TM_Mastery_k_chantam_calm>
+  <TM_Mastery_k_chantam_ley>Ley Hattı Rezonansı (-%22 bekleme, +4 mana, Eter tüketir)</TM_Mastery_k_chantam_ley>
+  <TM_Mastery_k_chantam_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_chantam_anima>
+  <TM_Mastery_k_vtrav_light>Hafif Adım (%25 mana iadesi)</TM_Mastery_k_vtrav_light>
+  <TM_Mastery_k_vtrav_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_vtrav_swift>
+  <TM_Mastery_k_vtrav_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_vtrav_anima>
+  <TM_Mastery_k_vtravb_light>Hafif Adım (%25 mana iadesi)</TM_Mastery_k_vtravb_light>
+  <TM_Mastery_k_vtravb_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_vtravb_swift>
+  <TM_Mastery_k_vtravb_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_vtravb_anima>
+  <TM_Mastery_k_eorig_frugal>Tasarruflu Biçim (%20 mana iadesi)</TM_Mastery_k_eorig_frugal>
+  <TM_Mastery_k_eorig_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_eorig_swift>
+  <TM_Mastery_k_eorig_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_eorig_wild>
+  <TM_Mastery_k_hberry_bloom>Canlı Çiçeklenme (%20 mana iadesi)</TM_Mastery_k_hberry_bloom>
+  <TM_Mastery_k_hberry_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_hberry_swift>
+  <TM_Mastery_k_hberry_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_hberry_anima>
+  <TM_Mastery_k_htrap_lure>Çekim Tuzağı (+%25 yarıçap)</TM_Mastery_k_htrap_lure>
+  <TM_Mastery_k_htrap_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_htrap_swift>
+  <TM_Mastery_k_htrap_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_htrap_anima>
+  <TM_Mastery_k_suncall_wide>Geniş Alan (+%20 yarıçap)</TM_Mastery_k_suncall_wide>
+  <TM_Mastery_k_suncall_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_suncall_swift>
+  <TM_Mastery_k_suncall_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_suncall_anima>
+  <TM_Mastery_k_bsoak_rich>Zengin Geri Dönüş (%22 mana iadesi)</TM_Mastery_k_bsoak_rich>
+  <TM_Mastery_k_bsoak_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_bsoak_swift>
+  <TM_Mastery_k_bsoak_miasma>Miasma Bulutu (Nekrotik Eter yayar)</TM_Mastery_k_bsoak_miasma>
+  <TM_Mastery_k_combust_blast>Şiddetli Patlama (+%30 hasar)</TM_Mastery_k_combust_blast>
+  <TM_Mastery_k_combust_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_combust_wide>
+  <TM_Mastery_k_combust_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_combust_wild>
+  <TM_Mastery_k_tprac_frugal>Tasarruflu Biçim (%20 mana iadesi)</TM_Mastery_k_tprac_frugal>
+  <TM_Mastery_k_tprac_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_tprac_swift>
+  <TM_Mastery_k_tprac_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_tprac_wild>
+  <TM_Mastery_k_sgaze_dread>Dehşet Gücü (%20 mana iadesi)</TM_Mastery_k_sgaze_dread>
+  <TM_Mastery_k_sgaze_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_sgaze_swift>
+  <TM_Mastery_k_sgaze_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_sgaze_void>
+  <TM_Mastery_k_echan_prime>Hazır Yük (+%25 hasar)</TM_Mastery_k_echan_prime>
+  <TM_Mastery_k_echan_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_echan_swift>
+  <TM_Mastery_k_echan_ley>Ley Hattı Rezonansı (Eter tüketir, Yabani Eter yayar)</TM_Mastery_k_echan_ley>
+  <TM_Mastery_k_ghands_deft>Usta El (%22 mana iadesi)</TM_Mastery_k_ghands_deft>
+  <TM_Mastery_k_ghands_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_ghands_swift>
+  <TM_Mastery_k_ghands_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_ghands_anima>
+  <TM_Mastery_k_csup_frugal>Tasarruflu Biçim (%20 mana iadesi)</TM_Mastery_k_csup_frugal>
+  <TM_Mastery_k_csup_swift>Hızlı Ritim (-%20 mana, -%30 bekleme)</TM_Mastery_k_csup_swift>
+  <TM_Mastery_k_csup_ley>Ley Hattı Rezonansı (≥%60 Eterde +%25 mana, Anima Eteri yayar)</TM_Mastery_k_csup_ley>
+  <TM_Mastery_k_cwall_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_cwall_frugal>
+  <TM_Mastery_k_cwall_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_cwall_swift>
+  <TM_Mastery_k_cwall_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_cwall_ley>
+  <TM_Mastery_k_cdoor_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_cdoor_frugal>
+  <TM_Mastery_k_cdoor_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_cdoor_swift>
+  <TM_Mastery_k_cdoor_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_cdoor_ley>
+  <TM_Mastery_k_clight_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_clight_frugal>
+  <TM_Mastery_k_clight_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_clight_swift>
+  <TM_Mastery_k_clight_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_clight_anima>
+  <TM_Mastery_k_demo_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_demo_heavy>
+  <TM_Mastery_k_demo_wide>Geniş Alan (+%30 yarıçap, -%25 bekleme)</TM_Mastery_k_demo_wide>
+  <TM_Mastery_k_demo_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_demo_wild>
+  <TM_Mastery_k_cmine_prime>Hazır Yük (+%25 hasar)</TM_Mastery_k_cmine_prime>
+  <TM_Mastery_k_cmine_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_cmine_swift>
+  <TM_Mastery_k_cmine_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_cmine_wild>
+  <TM_Mastery_k_cturret_prime>Hazır Yük (%18 mana iadesi)</TM_Mastery_k_cturret_prime>
+  <TM_Mastery_k_cturret_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_cturret_swift>
+  <TM_Mastery_k_cturret_ley>Ley Hattı Rezonansı (Yabani Eter yayar)</TM_Mastery_k_cturret_ley>
+  <TM_Mastery_k_rvines_sharp>Jilet Keskinliği (+%30 hasar)</TM_Mastery_k_rvines_sharp>
+  <TM_Mastery_k_rvines_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_rvines_wide>
+  <TM_Mastery_k_rvines_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_rvines_wild>
+  <TM_Mastery_k_enflame_scorch>Yakıcı Güç (+%30 hasar)</TM_Mastery_k_enflame_scorch>
+  <TM_Mastery_k_enflame_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_enflame_wide>
+  <TM_Mastery_k_enflame_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_enflame_wild>
+  <TM_Mastery_k_wdrop_heavy>Ağır Darbe (+%25 hasar, +%15 yarıçap)</TM_Mastery_k_wdrop_heavy>
+  <TM_Mastery_k_wdrop_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_wdrop_swift>
+  <TM_Mastery_k_wdrop_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_wdrop_ley>
+  <TM_Mastery_k_destab_deep>Derin Odak (%18 mana iadesi)</TM_Mastery_k_destab_deep>
+  <TM_Mastery_k_destab_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_destab_swift>
+  <TM_Mastery_k_destab_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_destab_void>
+  <TM_Mastery_k_fort_wide>Geniş Alan (+%20 yarıçap)</TM_Mastery_k_fort_wide>
+  <TM_Mastery_k_fort_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_fort_swift>
+  <TM_Mastery_k_fort_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_fort_anima>
+  <TM_Mastery_k_aminef_wide>Geniş Alan (+%25 yarıçap)</TM_Mastery_k_aminef_wide>
+  <TM_Mastery_k_aminef_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_aminef_swift>
+  <TM_Mastery_k_aminef_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_aminef_wild>
+  <TM_Mastery_k_erift_frugal>Tasarruflu Biçim (%22 mana iadesi)</TM_Mastery_k_erift_frugal>
+  <TM_Mastery_k_erift_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_erift_swift>
+  <TM_Mastery_k_erift_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_erift_wild>
+  <TM_Mastery_k_ecchan_frugal>Tasarruflu Biçim (%20 mana iadesi)</TM_Mastery_k_ecchan_frugal>
+  <TM_Mastery_k_ecchan_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_ecchan_swift>
+  <TM_Mastery_k_ecchan_ley>Ley Hattı Rezonansı (≥%60 Eterde +%22 mana, Yabani Eter yayar)</TM_Mastery_k_ecchan_ley>
+  <TM_Mastery_k_aschan_frugal>Tasarruflu Biçim (%20 mana iadesi)</TM_Mastery_k_aschan_frugal>
+  <TM_Mastery_k_aschan_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_aschan_swift>
+  <TM_Mastery_k_aschan_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_aschan_wild>
+  <TM_Mastery_k_lshow_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_lshow_frugal>
+  <TM_Mastery_k_lshow_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_lshow_swift>
+  <TM_Mastery_k_lshow_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_lshow_wild>
+  <TM_Mastery_k_ptrick_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_ptrick_frugal>
+  <TM_Mastery_k_ptrick_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_ptrick_swift>
+  <TM_Mastery_k_ptrick_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_ptrick_void>
+  <TM_Mastery_k_owchant_frugal>Tasarruflu Biçim (%22 mana iadesi)</TM_Mastery_k_owchant_frugal>
+  <TM_Mastery_k_owchant_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_owchant_swift>
+  <TM_Mastery_k_owchant_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_owchant_anima>
+  <TM_Mastery_k_llfb_spark>Sıcak Kıvılcım (+%40 hasar)</TM_Mastery_k_llfb_spark>
+  <TM_Mastery_k_llfb_swift>Hızlı Ritim (-%30 mana, -%30 bekleme)</TM_Mastery_k_llfb_swift>
+  <TM_Mastery_k_llfb_wild>Yabani Dalga (+%15 hasar, Yabani Eter yayar)</TM_Mastery_k_llfb_wild>
+  <TM_Mastery_k_whiteout_chill>Keskin Soğuk (+4 mana)</TM_Mastery_k_whiteout_chill>
+  <TM_Mastery_k_whiteout_swift>Hızlı Ritim (-%30 bekleme)</TM_Mastery_k_whiteout_swift>
+  <TM_Mastery_k_whiteout_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_whiteout_void>
+  <TM_Mastery_k_sshock_zap>Ark Şoku (+%50 hasar)</TM_Mastery_k_sshock_zap>
+  <TM_Mastery_k_sshock_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_sshock_swift>
+  <TM_Mastery_k_sshock_wild>Yabani Dalga (+%20 hasar, Yabani Eter yayar)</TM_Mastery_k_sshock_wild>
+  <TM_Mastery_k_ddream_lucid>Berrak Zihin (+5 mana)</TM_Mastery_k_ddream_lucid>
+  <TM_Mastery_k_ddream_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_ddream_swift>
+  <TM_Mastery_k_ddream_ley>Ley Hattı Rezonansı (+3 mana, Anima Eteri yayar)</TM_Mastery_k_ddream_ley>
+  <TM_Mastery_k_mdrain_deep>Derin Odak (%30 mana iadesi)</TM_Mastery_k_mdrain_deep>
+  <TM_Mastery_k_mdrain_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_mdrain_swift>
+  <TM_Mastery_k_mdrain_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_mdrain_void>
+  <TM_Mastery_k_atouch_siphon>Yaşam Sifonu (+6 mana)</TM_Mastery_k_atouch_siphon>
+  <TM_Mastery_k_atouch_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_atouch_swift>
+  <TM_Mastery_k_atouch_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_atouch_void>
+  <TM_Mastery_k_gritual_harvest>Ruh Hasadı (+8 mana)</TM_Mastery_k_gritual_harvest>
+  <TM_Mastery_k_gritual_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_gritual_swift>
+  <TM_Mastery_k_gritual_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_gritual_necro>
+  <TM_Mastery_k_ovmana_blast>Şiddetli Patlama (+%25 hasar)</TM_Mastery_k_ovmana_blast>
+  <TM_Mastery_k_ovmana_wide>Geniş Alan (+%22 yarıçap, -%20 bekleme)</TM_Mastery_k_ovmana_wide>
+  <TM_Mastery_k_ovmana_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_ovmana_wild>
+  <TM_Mastery_k_cotro_deep>Derin Odak (%22 mana iadesi)</TM_Mastery_k_cotro_deep>
+  <TM_Mastery_k_cotro_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_cotro_swift>
+  <TM_Mastery_k_cotro_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_cotro_void>
+  <TM_Mastery_k_cleanse_pure>Saf Kap (%25 mana iadesi)</TM_Mastery_k_cleanse_pure>
+  <TM_Mastery_k_cleanse_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_cleanse_swift>
+  <TM_Mastery_k_cleanse_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_cleanse_anima>
+  <TM_Mastery_k_ashstep_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_ashstep_frugal>
+  <TM_Mastery_k_ashstep_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_ashstep_swift>
+  <TM_Mastery_k_ashstep_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_ashstep_void>
+  <TM_Mastery_k_mblast_rend>Parçalayan Güç (+%28 hasar)</TM_Mastery_k_mblast_rend>
+  <TM_Mastery_k_mblast_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_mblast_swift>
+  <TM_Mastery_k_mblast_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_mblast_void>
+  <TM_Mastery_k_ebarr_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_ebarr_heavy>
+  <TM_Mastery_k_ebarr_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_ebarr_wide>
+  <TM_Mastery_k_ebarr_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_ebarr_void>
+  <TM_Mastery_k_ocharge_frugal>Tasarruflu Biçim (%22 mana iadesi)</TM_Mastery_k_ocharge_frugal>
+  <TM_Mastery_k_ocharge_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_ocharge_swift>
+  <TM_Mastery_k_ocharge_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_ocharge_wild>
+  <TM_Mastery_k_farmor_firm>Sağlam Duruş (%20 mana iadesi)</TM_Mastery_k_farmor_firm>
+  <TM_Mastery_k_farmor_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_farmor_swift>
+  <TM_Mastery_k_farmor_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_farmor_void>
+  <TM_Mastery_k_incin_sear>Kavurucu Isı (+%28 hasar)</TM_Mastery_k_incin_sear>
+  <TM_Mastery_k_incin_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_incin_swift>
+  <TM_Mastery_k_incin_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_incin_wild>
+  <TM_Mastery_k_mtrain_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_mtrain_frugal>
+  <TM_Mastery_k_mtrain_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_mtrain_swift>
+  <TM_Mastery_k_mtrain_ley>Ley Hattı Rezonansı (≥%60 Eterde +%25 mana, Anima Eteri yayar)</TM_Mastery_k_mtrain_ley>
+  <TM_Mastery_k_cflash_frugal>Tasarruflu Biçim (%22 mana iadesi)</TM_Mastery_k_cflash_frugal>
+  <TM_Mastery_k_cflash_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_cflash_swift>
+  <TM_Mastery_k_cflash_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_cflash_wild>
+  <TM_Mastery_k_effulg_surge>Yaşam Dalgası (+12 mana)</TM_Mastery_k_effulg_surge>
+  <TM_Mastery_k_effulg_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_effulg_swift>
+  <TM_Mastery_k_effulg_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_effulg_anima>
+  <TM_Mastery_k_aflames_sear>Kavurucu Isı (+%30 hasar)</TM_Mastery_k_aflames_sear>
+  <TM_Mastery_k_aflames_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_aflames_wide>
+  <TM_Mastery_k_aflames_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_aflames_wild>
+  <TM_Mastery_k_bstar_deep>Derin Odak (%22 mana iadesi)</TM_Mastery_k_bstar_deep>
+  <TM_Mastery_k_bstar_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_bstar_swift>
+  <TM_Mastery_k_bstar_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_bstar_void>
+  <TM_Mastery_k_hseal_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_hseal_heavy>
+  <TM_Mastery_k_hseal_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_hseal_swift>
+  <TM_Mastery_k_hseal_anima>Anima Lütfu (+%10 hasar, Anima Eteri yayar)</TM_Mastery_k_hseal_anima>
+  <TM_Mastery_k_horo_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_horo_frugal>
+  <TM_Mastery_k_horo_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_horo_swift>
+  <TM_Mastery_k_horo_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_horo_anima>
+  <TM_Mastery_k_divin_frugal>Tasarruflu Biçim (%22 mana iadesi)</TM_Mastery_k_divin_frugal>
+  <TM_Mastery_k_divin_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_divin_swift>
+  <TM_Mastery_k_divin_ley>Ley Hattı Rezonansı (≥%60 Eterde +%25 mana, Anima Eteri yayar)</TM_Mastery_k_divin_ley>
+  <TM_Mastery_k_cguid_pure>Saf Kap (%22 mana iadesi)</TM_Mastery_k_cguid_pure>
+  <TM_Mastery_k_cguid_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_cguid_swift>
+  <TM_Mastery_k_cguid_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_cguid_anima>
+  <TM_Mastery_k_pforce_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_pforce_frugal>
+  <TM_Mastery_k_pforce_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_pforce_swift>
+  <TM_Mastery_k_pforce_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_pforce_anima>
+  <TM_Mastery_k_gexp_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_gexp_frugal>
+  <TM_Mastery_k_gexp_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_gexp_swift>
+  <TM_Mastery_k_gexp_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_gexp_anima>
+  <TM_Mastery_k_disarm_deft>Usta El (%25 mana iadesi)</TM_Mastery_k_disarm_deft>
+  <TM_Mastery_k_disarm_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_disarm_swift>
+  <TM_Mastery_k_disarm_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_disarm_void>
+  <TM_Mastery_k_spact_deep>Derin Odak (%25 mana iadesi)</TM_Mastery_k_spact_deep>
+  <TM_Mastery_k_spact_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_spact_swift>
+  <TM_Mastery_k_spact_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_spact_necro>
+  <TM_Mastery_k_flheal_pure>Saf Kap (%22 mana iadesi)</TM_Mastery_k_flheal_pure>
+  <TM_Mastery_k_flheal_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_flheal_swift>
+  <TM_Mastery_k_flheal_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_flheal_anima>
+  <TM_Mastery_k_flight_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_flight_frugal>
+  <TM_Mastery_k_flight_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_flight_swift>
+  <TM_Mastery_k_flight_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_flight_anima>
+  <TM_Mastery_k_radi_flare>Parlak Parlama (+%30 hasar)</TM_Mastery_k_radi_flare>
+  <TM_Mastery_k_radi_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_radi_swift>
+  <TM_Mastery_k_radi_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_radi_anima>
+  <TM_Mastery_k_refulg_beam>Odaklı Işın (+%28 hasar)</TM_Mastery_k_refulg_beam>
+  <TM_Mastery_k_refulg_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_refulg_swift>
+  <TM_Mastery_k_refulg_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_refulg_wild>
+  <TM_Mastery_k_dbreak_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_dbreak_heavy>
+  <TM_Mastery_k_dbreak_wide>Geniş Alan (+%22 yarıçap, -%20 bekleme)</TM_Mastery_k_dbreak_wide>
+  <TM_Mastery_k_dbreak_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_dbreak_anima>
+  <TM_Mastery_k_renew_frugal>Tasarruflu Biçim (%28 mana iadesi)</TM_Mastery_k_renew_frugal>
+  <TM_Mastery_k_renew_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_renew_swift>
+  <TM_Mastery_k_renew_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_renew_anima>
+  <TM_Mastery_k_bitem_frugal>Tasarruflu Biçim (%28 mana iadesi)</TM_Mastery_k_bitem_frugal>
+  <TM_Mastery_k_bitem_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_bitem_swift>
+  <TM_Mastery_k_bitem_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_bitem_anima>
+  <TM_Mastery_k_fmiss_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_fmiss_heavy>
+  <TM_Mastery_k_fmiss_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_fmiss_swift>
+  <TM_Mastery_k_fmiss_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_fmiss_wild>
+  <TM_Mastery_k_3rburst_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_3rburst_heavy>
+  <TM_Mastery_k_3rburst_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_3rburst_swift>
+  <TM_Mastery_k_3rburst_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_3rburst_void>
+  <TM_Mastery_k_gshot_pierce>Zırh Delme (+%28 hasar)</TM_Mastery_k_gshot_pierce>
+  <TM_Mastery_k_gshot_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_gshot_swift>
+  <TM_Mastery_k_gshot_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_gshot_void>
+  <TM_Mastery_k_tmark_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_tmark_heavy>
+  <TM_Mastery_k_tmark_wide>Geniş Alan (+%30 yarıçap, -%20 bekleme)</TM_Mastery_k_tmark_wide>
+  <TM_Mastery_k_tmark_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_tmark_wild>
+  <TM_Mastery_k_pshot_volt>Yüksek Voltaj (+%25 hasar)</TM_Mastery_k_pshot_volt>
+  <TM_Mastery_k_pshot_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_pshot_swift>
+  <TM_Mastery_k_pshot_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_pshot_wild>
+  <TM_Mastery_k_btime_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_btime_frugal>
+  <TM_Mastery_k_btime_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_btime_swift>
+  <TM_Mastery_k_btime_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_btime_ley>
+  <TM_Mastery_k_imbue_deep>Derin Odak (+10 mana)</TM_Mastery_k_imbue_deep>
+  <TM_Mastery_k_imbue_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_imbue_swift>
+  <TM_Mastery_k_imbue_ley>Ley Hattı Rezonansı (+5 mana, Anima Eteri yayar)</TM_Mastery_k_imbue_ley>
+  <TM_Mastery_k_iopain_deep>Derin Odak (%22 mana iadesi)</TM_Mastery_k_iopain_deep>
+  <TM_Mastery_k_iopain_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_iopain_swift>
+  <TM_Mastery_k_iopain_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_iopain_void>
+  <TM_Mastery_k_aovld_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_aovld_frugal>
+  <TM_Mastery_k_aovld_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_aovld_swift>
+  <TM_Mastery_k_aovld_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_aovld_void>
+  <TM_Mastery_k_sblade_keen>Keskin Kenar (+%28 hasar)</TM_Mastery_k_sblade_keen>
+  <TM_Mastery_k_sblade_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_sblade_wide>
+  <TM_Mastery_k_sblade_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_sblade_void>
+  <TM_Mastery_k_bkout_deep>Derin Odak (%22 mana iadesi)</TM_Mastery_k_bkout_deep>
+  <TM_Mastery_k_bkout_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_bkout_swift>
+  <TM_Mastery_k_bkout_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_bkout_void>
+  <TM_Mastery_k_distort_frugal>Tasarruflu Biçim (%22 mana iadesi)</TM_Mastery_k_distort_frugal>
+  <TM_Mastery_k_distort_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_distort_swift>
+  <TM_Mastery_k_distort_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_distort_void>
+  <TM_Mastery_k_doton_wide>Geniş Alan (+%25 yarıçap)</TM_Mastery_k_doton_wide>
+  <TM_Mastery_k_doton_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_doton_swift>
+  <TM_Mastery_k_doton_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_doton_anima>
+  <TM_Mastery_k_bbliz_chill>Keskin Soğuk (+%30 hasar)</TM_Mastery_k_bbliz_chill>
+  <TM_Mastery_k_bbliz_wide>Geniş Alan (+%28 yarıçap, -%20 mana)</TM_Mastery_k_bbliz_wide>
+  <TM_Mastery_k_bbliz_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_bbliz_void>
+  <TM_Mastery_k_bfire_sear>Kavurucu Isı (+%28 hasar)</TM_Mastery_k_bfire_sear>
+  <TM_Mastery_k_bfire_wide>Geniş Alan (+%25 yarıçap, -%20 mana)</TM_Mastery_k_bfire_wide>
+  <TM_Mastery_k_bfire_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_bfire_wild>
+  <TM_Mastery_k_bthun_bolt>Yoğun Yıldırım (+%28 hasar)</TM_Mastery_k_bthun_bolt>
+  <TM_Mastery_k_bthun_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_bthun_swift>
+  <TM_Mastery_k_bthun_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_bthun_wild>
+  <TM_Mastery_k_blizga_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_blizga_heavy>
+  <TM_Mastery_k_blizga_wide>Geniş Alan (+%22 yarıçap, -%20 bekleme)</TM_Mastery_k_blizga_wide>
+  <TM_Mastery_k_blizga_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_blizga_void>
+  <TM_Mastery_k_firga_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_firga_heavy>
+  <TM_Mastery_k_firga_wide>Geniş Alan (+%22 yarıçap, -%20 bekleme)</TM_Mastery_k_firga_wide>
+  <TM_Mastery_k_firga_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_firga_wild>
+  <TM_Mastery_k_thunga_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_thunga_heavy>
+  <TM_Mastery_k_thunga_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_thunga_swift>
+  <TM_Mastery_k_thunga_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_thunga_wild>
+  <TM_Mastery_k_flare_nova>Süpernova (+%25 hasar)</TM_Mastery_k_flare_nova>
+  <TM_Mastery_k_flare_wide>Geniş Alan (+%20 yarıçap, -%20 bekleme)</TM_Mastery_k_flare_wide>
+  <TM_Mastery_k_flare_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_flare_wild>
+  <TM_Mastery_k_usoul_chill>Keskin Soğuk (+8 mana)</TM_Mastery_k_usoul_chill>
+  <TM_Mastery_k_usoul_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_usoul_swift>
+  <TM_Mastery_k_usoul_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_usoul_void>
+  <TM_Mastery_k_amanip_frugal>Tasarruflu Biçim (+5 mana)</TM_Mastery_k_amanip_frugal>
+  <TM_Mastery_k_amanip_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_amanip_swift>
+  <TM_Mastery_k_amanip_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_amanip_ley>
+  <TM_Mastery_k_mward_firm>Sağlam Duruş (%22 mana iadesi)</TM_Mastery_k_mward_firm>
+  <TM_Mastery_k_mward_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_mward_swift>
+  <TM_Mastery_k_mward_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_mward_ley>
+  <TM_Mastery_k_despair_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_despair_heavy>
+  <TM_Mastery_k_despair_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_despair_swift>
+  <TM_Mastery_k_despair_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_despair_wild>
+  <TM_Mastery_k_scast_frugal>Tasarruflu Biçim (%30 mana iadesi)</TM_Mastery_k_scast_frugal>
+  <TM_Mastery_k_scast_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_scast_swift>
+  <TM_Mastery_k_scast_ley>Ley Hattı Rezonansı (Yabani Eter yayar)</TM_Mastery_k_scast_ley>
+  <TM_Mastery_k_xeno_catac>Yıkıcı Güç (+%25 hasar)</TM_Mastery_k_xeno_catac>
+  <TM_Mastery_k_xeno_wide>Geniş Alan (+%20 yarıçap, -%20 bekleme)</TM_Mastery_k_xeno_wide>
+  <TM_Mastery_k_xeno_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_xeno_void>
+  <TM_Mastery_k_csixte_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_csixte_heavy>
+  <TM_Mastery_k_csixte_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_csixte_swift>
+  <TM_Mastery_k_csixte_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_csixte_wild>
+  <TM_Mastery_k_adloq_firm>Sağlam Duruş (%22 mana iadesi)</TM_Mastery_k_adloq_firm>
+  <TM_Mastery_k_adloq_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_adloq_swift>
+  <TM_Mastery_k_adloq_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_adloq_anima>
+  <TM_Mastery_k_deptac_firm>Sağlam Duruş (%22 mana iadesi)</TM_Mastery_k_deptac_firm>
+  <TM_Mastery_k_deptac_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_deptac_swift>
+  <TM_Mastery_k_deptac_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_deptac_anima>
+  <TM_Mastery_k_sshield_firm>Sağlam Duruş (%22 mana iadesi)</TM_Mastery_k_sshield_firm>
+  <TM_Mastery_k_sshield_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_sshield_swift>
+  <TM_Mastery_k_sshield_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_sshield_anima>
+  <TM_Mastery_k_lumin_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_lumin_frugal>
+  <TM_Mastery_k_lumin_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_lumin_swift>
+  <TM_Mastery_k_lumin_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_lumin_anima>
+  <TM_Mastery_k_bio_deep>Derin Odak (%25 mana iadesi)</TM_Mastery_k_bio_deep>
+  <TM_Mastery_k_bio_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_bio_swift>
+  <TM_Mastery_k_bio_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_bio_necro>
+  <TM_Mastery_k_broil_sear>Kavurucu Isı (+%30 hasar)</TM_Mastery_k_broil_sear>
+  <TM_Mastery_k_broil_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_broil_swift>
+  <TM_Mastery_k_broil_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_broil_wild>
+  <TM_Mastery_k_cstrat_frugal>Tasarruflu Biçim (%28 mana iadesi)</TM_Mastery_k_cstrat_frugal>
+  <TM_Mastery_k_cstrat_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_cstrat_swift>
+  <TM_Mastery_k_cstrat_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_cstrat_void>
+  <TM_Mastery_k_sseraph_frugal>Tasarruflu Biçim (+8 mana)</TM_Mastery_k_sseraph_frugal>
+  <TM_Mastery_k_sseraph_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_sseraph_swift>
+  <TM_Mastery_k_sseraph_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_sseraph_anima>
+  <TM_Mastery_k_feybl_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_feybl_frugal>
+  <TM_Mastery_k_feybl_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_feybl_swift>
+  <TM_Mastery_k_feybl_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_feybl_anima>
+  <TM_Mastery_k_glight_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_glight_frugal>
+  <TM_Mastery_k_glight_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_glight_swift>
+  <TM_Mastery_k_glight_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_glight_anima>
+  <TM_Mastery_k_soath_frugal>Tasarruflu Biçim (%22 mana iadesi)</TM_Mastery_k_soath_frugal>
+  <TM_Mastery_k_soath_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_soath_swift>
+  <TM_Mastery_k_soath_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_soath_anima>
+  <TM_Mastery_k_gheart_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_gheart_heavy>
+  <TM_Mastery_k_gheart_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_gheart_wide>
+  <TM_Mastery_k_gheart_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_gheart_void>
+  <TM_Mastery_k_bulwark_firm>Sağlam Duruş (%22 mana iadesi)</TM_Mastery_k_bulwark_firm>
+  <TM_Mastery_k_bulwark_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_bulwark_swift>
+  <TM_Mastery_k_bulwark_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_bulwark_anima>
+  <TM_Mastery_k_ovwhg_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_ovwhg_heavy>
+  <TM_Mastery_k_ovwhg_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_ovwhg_swift>
+  <TM_Mastery_k_ovwhg_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_ovwhg_anima>
+  <TM_Mastery_k_coscorn_deep>Derin Odak (%22 mana iadesi)</TM_Mastery_k_coscorn_deep>
+  <TM_Mastery_k_coscorn_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_coscorn_swift>
+  <TM_Mastery_k_coscorn_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_coscorn_wild>
+  <TM_Mastery_k_pperf_frugal>Tasarruflu Biçim (%22 mana iadesi)</TM_Mastery_k_pperf_frugal>
+  <TM_Mastery_k_pperf_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_pperf_swift>
+  <TM_Mastery_k_pperf_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_pperf_ley>
+  <TM_Mastery_k_sbite_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_sbite_heavy>
+  <TM_Mastery_k_sbite_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_sbite_swift>
+  <TM_Mastery_k_sbite_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_sbite_void>
+  <TM_Mastery_k_rodeath_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_rodeath_heavy>
+  <TM_Mastery_k_rodeath_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_rodeath_swift>
+  <TM_Mastery_k_rodeath_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_rodeath_void>
+  <TM_Mastery_k_seren_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_seren_frugal>
+  <TM_Mastery_k_seren_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_seren_swift>
+  <TM_Mastery_k_seren_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_seren_anima>
+  <TM_Mastery_k_wpaean_firm>Sağlam Duruş (%22 mana iadesi)</TM_Mastery_k_wpaean_firm>
+  <TM_Mastery_k_wpaean_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_wpaean_swift>
+  <TM_Mastery_k_wpaean_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_wpaean_anima>
+  <TM_Mastery_k_improm_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_improm_frugal>
+  <TM_Mastery_k_improm_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_improm_swift>
+  <TM_Mastery_k_improm_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_improm_ley>
+  <TM_Mastery_k_tewer_frugal>Tasarruflu Biçim (%30 mana iadesi)</TM_Mastery_k_tewer_frugal>
+  <TM_Mastery_k_tewer_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_tewer_swift>
+  <TM_Mastery_k_tewer_ley>Ley Hattı Rezonansı (≥%60 Eterde +%25 mana, Anima Eteri yayar)</TM_Mastery_k_tewer_ley>
+  <TM_Mastery_k_locrowns_pure>Saf Kap (%22 mana iadesi)</TM_Mastery_k_locrowns_pure>
+  <TM_Mastery_k_locrowns_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_locrowns_swift>
+  <TM_Mastery_k_locrowns_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_locrowns_anima>
+  <TM_Mastery_k_holdem_wide>Geniş Alan (+%25 yarıçap)</TM_Mastery_k_holdem_wide>
+  <TM_Mastery_k_holdem_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_holdem_swift>
+  <TM_Mastery_k_holdem_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_holdem_anima>
+  <TM_Mastery_k_sohand_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_sohand_frugal>
+  <TM_Mastery_k_sohand_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_sohand_swift>
+  <TM_Mastery_k_sohand_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_sohand_wild>
+  <TM_Mastery_k_spread_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_spread_heavy>
+  <TM_Mastery_k_spread_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_spread_wide>
+  <TM_Mastery_k_spread_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_spread_wild>
+  <TM_Mastery_k_destiny_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_destiny_frugal>
+  <TM_Mastery_k_destiny_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_destiny_swift>
+  <TM_Mastery_k_destiny_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_destiny_void>
+  <TM_Mastery_k_sdraw_surge>Yaşam Dalgası (+10 mana)</TM_Mastery_k_sdraw_surge>
+  <TM_Mastery_k_sdraw_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_sdraw_swift>
+  <TM_Mastery_k_sdraw_ley>Ley Hattı Rezonansı (+5 mana, Anima Eteri yayar)</TM_Mastery_k_sdraw_ley>
+  <TM_Mastery_k_erase_pure>Saf Kap (%25 mana iadesi)</TM_Mastery_k_erase_pure>
+  <TM_Mastery_k_erase_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_erase_swift>
+  <TM_Mastery_k_erase_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_erase_anima>
+  <TM_Mastery_k_hyosho_keen>Keskin Kenar (+%28 hasar)</TM_Mastery_k_hyosho_keen>
+  <TM_Mastery_k_hyosho_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_hyosho_swift>
+  <TM_Mastery_k_hyosho_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_hyosho_void>
+  <TM_Mastery_k_using_deep>Derin Odak (%22 mana iadesi)</TM_Mastery_k_using_deep>
+  <TM_Mastery_k_using_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_using_swift>
+  <TM_Mastery_k_using_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_using_void>
+  <TM_Mastery_k_crune_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_crune_frugal>
+  <TM_Mastery_k_crune_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_crune_swift>
+  <TM_Mastery_k_crune_ley>Ley Hattı Rezonansı (≥%60 Eterde +%25 mana, Anima Eteri yayar)</TM_Mastery_k_crune_ley>
+  <TM_Mastery_k_rkblink_surge>Yaşam Dalgası (+4 mana)</TM_Mastery_k_rkblink_surge>
+  <TM_Mastery_k_rkblink_swift>Hızlı Ritim (-%30 bekleme)</TM_Mastery_k_rkblink_swift>
+  <TM_Mastery_k_rkblink_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_rkblink_anima>
+  <TM_Mastery_k_rkchain_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_rkchain_heavy>
+  <TM_Mastery_k_rkchain_swift>Hızlı Ritim (-%30 bekleme, +3 mana)</TM_Mastery_k_rkchain_swift>
+  <TM_Mastery_k_rkchain_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_rkchain_anima>
+  <TM_Mastery_k_rkbest_surge>Yaşam Dalgası (+6 mana)</TM_Mastery_k_rkbest_surge>
+  <TM_Mastery_k_rkbest_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_rkbest_swift>
+  <TM_Mastery_k_rkbest_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_rkbest_anima>
+  <TM_Mastery_k_rkdrain_surge>Yaşam Dalgası (+8 mana)</TM_Mastery_k_rkdrain_surge>
+  <TM_Mastery_k_rkdrain_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_rkdrain_swift>
+  <TM_Mastery_k_rkdrain_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_rkdrain_void>
+  <TM_Mastery_k_rkbfury_surge>Yaşam Dalgası (+6 mana)</TM_Mastery_k_rkbfury_surge>
+  <TM_Mastery_k_rkbfury_swift>Hızlı Ritim (-%30 bekleme, +3 mana)</TM_Mastery_k_rkbfury_swift>
+  <TM_Mastery_k_rkbfury_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_rkbfury_wild>
+  <TM_Mastery_k_rkblight_surge>Yaşam Dalgası (+6 mana)</TM_Mastery_k_rkblight_surge>
+  <TM_Mastery_k_rkblight_swift>Hızlı Ritim (-%30 bekleme, +3 mana)</TM_Mastery_k_rkblight_swift>
+  <TM_Mastery_k_rkblight_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_rkblight_anima>
+  <TM_Mastery_k_rkbcour_surge>Yaşam Dalgası (+6 mana)</TM_Mastery_k_rkbcour_surge>
+  <TM_Mastery_k_rkbcour_swift>Hızlı Ritim (-%30 bekleme, +3 mana)</TM_Mastery_k_rkbcour_swift>
+  <TM_Mastery_k_rkbcour_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_rkbcour_anima>
+  <TM_Mastery_k_rkorb_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_rkorb_heavy>
+  <TM_Mastery_k_rkorb_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_rkorb_wide>
+  <TM_Mastery_k_rkorb_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_rkorb_anima>
+  <TM_Mastery_k_rkrefl_surge>Yaşam Dalgası (+8 mana)</TM_Mastery_k_rkrefl_surge>
+  <TM_Mastery_k_rkrefl_swift>Hızlı Ritim (-%30 bekleme, +4 mana)</TM_Mastery_k_rkrefl_swift>
+  <TM_Mastery_k_rkrefl_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_rkrefl_anima>
+  <TM_Mastery_k_rkbale_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_rkbale_heavy>
+  <TM_Mastery_k_rkbale_wide>Geniş Alan (+%25 yarıçap, -%25 bekleme)</TM_Mastery_k_rkbale_wide>
+  <TM_Mastery_k_rkbale_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_rkbale_wild>
+  <TM_Mastery_k_devc_harvest>Ruh Hasadı (+8 mana)</TM_Mastery_k_devc_harvest>
+  <TM_Mastery_k_devc_swift>Hızlı Ritim (-%30 bekleme, +4 mana)</TM_Mastery_k_devc_swift>
+  <TM_Mastery_k_devc_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_devc_necro>
+  <TM_Mastery_k_devm_siphon>Yaşam Sifonu (%30 mana iadesi)</TM_Mastery_k_devm_siphon>
+  <TM_Mastery_k_devm_swift>Hızlı Ritim (-%25 mana, -%25 bekleme)</TM_Mastery_k_devm_swift>
+  <TM_Mastery_k_devm_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_devm_necro>
+  <TM_Mastery_k_devcr_rend>Parçalayan Güç (+6 mana)</TM_Mastery_k_devcr_rend>
+  <TM_Mastery_k_devcr_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_devcr_swift>
+  <TM_Mastery_k_devcr_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_devcr_necro>
+  <TM_Mastery_k_barkc_firm>Sağlam Duruş (%22 mana iadesi)</TM_Mastery_k_barkc_firm>
+  <TM_Mastery_k_barkc_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_barkc_swift>
+  <TM_Mastery_k_barkc_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_barkc_anima>
+  <TM_Mastery_k_twindc_surge>Yaşam Dalgası (%22 mana iadesi)</TM_Mastery_k_twindc_surge>
+  <TM_Mastery_k_twindc_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_twindc_swift>
+  <TM_Mastery_k_twindc_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_twindc_wild>
+  <TM_Mastery_k_awallc_firm>Sağlam Duruş (%25 mana iadesi)</TM_Mastery_k_awallc_firm>
+  <TM_Mastery_k_awallc_swift>Hızlı Ritim (-%25 mana, -%28 bekleme)</TM_Mastery_k_awallc_swift>
+  <TM_Mastery_k_awallc_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_awallc_ley>
+  <TM_Mastery_k_clrmc_lucid>Berrak Zihin (+8 mana)</TM_Mastery_k_clrmc_lucid>
+  <TM_Mastery_k_clrmc_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_clrmc_swift>
+  <TM_Mastery_k_clrmc_ley>Ley Hattı Rezonansı (+4 mana, Anima Eteri yayar)</TM_Mastery_k_clrmc_ley>
+  <TM_Mastery_k_lstar_draw>Dengeli Çekiş (+8 mana)</TM_Mastery_k_lstar_draw>
+  <TM_Mastery_k_lstar_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_lstar_swift>
+  <TM_Mastery_k_lstar_ley>Ley Hattı Rezonansı (+4 mana, Anima Eteri yayar)</TM_Mastery_k_lstar_ley>
+  <TM_Mastery_k_hboltc_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_hboltc_heavy>
+  <TM_Mastery_k_hboltc_swift>Hızlı Ritim (-%25 mana, -%28 bekleme)</TM_Mastery_k_hboltc_swift>
+  <TM_Mastery_k_hboltc_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_hboltc_anima>
+  <TM_Mastery_k_retribc_firm>Sağlam Duruş (%22 mana iadesi)</TM_Mastery_k_retribc_firm>
+  <TM_Mastery_k_retribc_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_retribc_swift>
+  <TM_Mastery_k_retribc_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_retribc_anima>
+  <TM_Mastery_k_tauntc_frugal>Tasarruflu Biçim (%25 mana iadesi)</TM_Mastery_k_tauntc_frugal>
+  <TM_Mastery_k_tauntc_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_tauntc_swift>
+  <TM_Mastery_k_tauntc_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_tauntc_wild>
+  <TM_Mastery_k_fshad_cleave>Geniş Biçme (+%28 hasar)</TM_Mastery_k_fshad_cleave>
+  <TM_Mastery_k_fshad_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_fshad_swift>
+  <TM_Mastery_k_fshad_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_fshad_necro>
+  <TM_Mastery_k_delir_deep>Derin Odak (%22 mana iadesi)</TM_Mastery_k_delir_deep>
+  <TM_Mastery_k_delir_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_delir_swift>
+  <TM_Mastery_k_delir_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_delir_necro>
+  <TM_Mastery_k_bsiph_drain>Eter Çekişi (%25 mana iadesi)</TM_Mastery_k_bsiph_drain>
+  <TM_Mastery_k_bsiph_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_bsiph_swift>
+  <TM_Mastery_k_bsiph_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_bsiph_necro>
+  <TM_Mastery_k_dnova_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_dnova_heavy>
+  <TM_Mastery_k_dnova_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_dnova_wide>
+  <TM_Mastery_k_dnova_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_dnova_necro>
+  <TM_Mastery_k_ssurv_harvest>Ruh Hasadı (%35 mana iadesi)</TM_Mastery_k_ssurv_harvest>
+  <TM_Mastery_k_ssurv_swift>Hızlı Ritim (-%25 mana, -%30 bekleme)</TM_Mastery_k_ssurv_swift>
+  <TM_Mastery_k_ssurv_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_ssurv_necro>
+  <TM_Mastery_k_dmind_firm>Sağlam Duruş (%25 mana iadesi)</TM_Mastery_k_dmind_firm>
+  <TM_Mastery_k_dmind_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_dmind_swift>
+  <TM_Mastery_k_dmind_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_dmind_necro>
+  <TM_Mastery_k_codark_frugal>Tasarruflu Biçim (%28 mana iadesi)</TM_Mastery_k_codark_frugal>
+  <TM_Mastery_k_codark_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_codark_swift>
+  <TM_Mastery_k_codark_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_codark_necro>
+  <TM_Mastery_k_oblat_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_oblat_heavy>
+  <TM_Mastery_k_oblat_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_oblat_wide>
+  <TM_Mastery_k_oblat_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_oblat_necro>
+  <TM_Mastery_k_ssheath_firm>Sağlam Duruş (%22 mana iadesi)</TM_Mastery_k_ssheath_firm>
+  <TM_Mastery_k_ssheath_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_ssheath_swift>
+  <TM_Mastery_k_ssheath_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_ssheath_anima>
+  <TM_Mastery_k_mwave_wide>Geniş Alan (+%25 yarıçap)</TM_Mastery_k_mwave_wide>
+  <TM_Mastery_k_mwave_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_mwave_swift>
+  <TM_Mastery_k_mwave_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_mwave_wild>
+  <TM_Mastery_k_msurge_wide>Geniş Alan (+%22 yarıçap)</TM_Mastery_k_msurge_wide>
+  <TM_Mastery_k_msurge_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_msurge_swift>
+  <TM_Mastery_k_msurge_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_msurge_wild>
+  <TM_Mastery_k_pdriv_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_pdriv_heavy>
+  <TM_Mastery_k_pdriv_swift>Hızlı Ritim (-%20 mana, -%25 bekleme)</TM_Mastery_k_pdriv_swift>
+  <TM_Mastery_k_pdriv_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_pdriv_wild>
+  <TM_Mastery_k_maura_firm>Sağlam Duruş (%25 mana iadesi)</TM_Mastery_k_maura_firm>
+  <TM_Mastery_k_maura_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_maura_swift>
+  <TM_Mastery_k_maura_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_maura_anima>
+  <TM_Mastery_k_erupt_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_erupt_heavy>
+  <TM_Mastery_k_erupt_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_erupt_wide>
+  <TM_Mastery_k_erupt_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_erupt_wild>
+  <TM_Mastery_k_cearth_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_cearth_heavy>
+  <TM_Mastery_k_cearth_wide>Geniş Alan (+%22 yarıçap, -%20 bekleme)</TM_Mastery_k_cearth_wide>
+  <TM_Mastery_k_cearth_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_cearth_wild>
+  <TM_Mastery_k_flightw_frugal>Tasarruflu Biçim (%28 mana iadesi)</TM_Mastery_k_flightw_frugal>
+  <TM_Mastery_k_flightw_swift>Hızlı Ritim (-%25 mana, -%28 bekleme)</TM_Mastery_k_flightw_swift>
+  <TM_Mastery_k_flightw_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_flightw_wild>
+  <TM_Mastery_k_scat_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_scat_heavy>
+  <TM_Mastery_k_scat_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_scat_swift>
+  <TM_Mastery_k_scat_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_scat_wild>
+  <TM_Mastery_k_pblank_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_pblank_heavy>
+  <TM_Mastery_k_pblank_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_pblank_swift>
+  <TM_Mastery_k_pblank_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_pblank_wild>
+  <TM_Mastery_k_fpsh_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_fpsh_heavy>
+  <TM_Mastery_k_fpsh_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_fpsh_wide>
+  <TM_Mastery_k_fpsh_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_fpsh_wild>
+  <TM_Mastery_k_dbsh_scorch>Yakıcı Güç (+%28 hasar)</TM_Mastery_k_dbsh_scorch>
+  <TM_Mastery_k_dbsh_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_dbsh_wide>
+  <TM_Mastery_k_dbsh_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_dbsh_wild>
+  <TM_Mastery_k_hesh_blast>Şiddetli Patlama (+%28 hasar)</TM_Mastery_k_hesh_blast>
+  <TM_Mastery_k_hesh_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_hesh_wide>
+  <TM_Mastery_k_hesh_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_hesh_wild>
+  <TM_Mastery_k_mgel1_frugal>Tasarruflu Biçim (+16 dayanıklılık)</TM_Mastery_k_mgel1_frugal>
+  <TM_Mastery_k_mgel1_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_mgel1_swift>
+  <TM_Mastery_k_mgel1_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_mgel1_anima>
+  <TM_Mastery_k_emerg1_frugal>Tasarruflu Biçim (+16 dayanıklılık)</TM_Mastery_k_emerg1_frugal>
+  <TM_Mastery_k_emerg1_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_emerg1_swift>
+  <TM_Mastery_k_emerg1_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_emerg1_anima>
+  <TM_Mastery_k_cdpain_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_cdpain_frugal>
+  <TM_Mastery_k_cdpain_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_cdpain_swift>
+  <TM_Mastery_k_cdpain_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_cdpain_anima>
+  <TM_Mastery_k_cdmov_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_cdmov_frugal>
+  <TM_Mastery_k_cdmov_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_cdmov_swift>
+  <TM_Mastery_k_cdmov_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_cdmov_wild>
+  <TM_Mastery_k_cdawa_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_cdawa_frugal>
+  <TM_Mastery_k_cdawa_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_cdawa_swift>
+  <TM_Mastery_k_cdawa_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_cdawa_ley>
+  <TM_Mastery_k_cdacc_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_cdacc_frugal>
+  <TM_Mastery_k_cdacc_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_cdacc_swift>
+  <TM_Mastery_k_cdacc_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_cdacc_ley>
+  <TM_Mastery_k_purity_firm>Sağlam Duruş (+18 dayanıklılık)</TM_Mastery_k_purity_firm>
+  <TM_Mastery_k_purity_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_purity_swift>
+  <TM_Mastery_k_purity_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_purity_anima>
+  <TM_Mastery_k_equal_firm>Sağlam Duruş (+18 dayanıklılık)</TM_Mastery_k_equal_firm>
+  <TM_Mastery_k_equal_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_equal_swift>
+  <TM_Mastery_k_equal_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_equal_anima>
+  <TM_Mastery_k_malice_rend>Parçalayan Güç (+%25 hasar)</TM_Mastery_k_malice_rend>
+  <TM_Mastery_k_malice_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_malice_swift>
+  <TM_Mastery_k_malice_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_malice_necro>
+  <TM_Mastery_k_mbomb_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_mbomb_heavy>
+  <TM_Mastery_k_mbomb_wide>Geniş Alan (+%28 yarıçap, -%22 bekleme)</TM_Mastery_k_mbomb_wide>
+  <TM_Mastery_k_mbomb_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_mbomb_wild>
+  <TM_Mastery_k_cchg_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_cchg_heavy>
+  <TM_Mastery_k_cchg_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_cchg_wide>
+  <TM_Mastery_k_cchg_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_cchg_wild>
+  <TM_Mastery_k_ichg_scorch>Yakıcı Güç (+%28 hasar)</TM_Mastery_k_ichg_scorch>
+  <TM_Mastery_k_ichg_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_ichg_wide>
+  <TM_Mastery_k_ichg_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_ichg_wild>
+  <TM_Mastery_k_fchg_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_fchg_heavy>
+  <TM_Mastery_k_fchg_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_fchg_wide>
+  <TM_Mastery_k_fchg_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_fchg_wild>
+  <TM_Mastery_k_empchg_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_empchg_heavy>
+  <TM_Mastery_k_empchg_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_empchg_wide>
+  <TM_Mastery_k_empchg_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_empchg_wild>
+  <TM_Mastery_k_siege_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_siege_heavy>
+  <TM_Mastery_k_siege_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_siege_wide>
+  <TM_Mastery_k_siege_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_siege_wild>
+  <TM_Mastery_k_cbomb_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_cbomb_heavy>
+  <TM_Mastery_k_cbomb_wide>Geniş Alan (+%22 yarıçap, -%20 bekleme)</TM_Mastery_k_cbomb_wide>
+  <TM_Mastery_k_cbomb_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_cbomb_wild>
+  <TM_Mastery_k_somnol_deep>Derin Odak (+10 dayanıklılık)</TM_Mastery_k_somnol_deep>
+  <TM_Mastery_k_somnol_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_somnol_swift>
+  <TM_Mastery_k_somnol_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_somnol_void>
+  <TM_Mastery_k_dement_deep>Derin Odak (+10 dayanıklılık)</TM_Mastery_k_dement_deep>
+  <TM_Mastery_k_dement_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_dement_swift>
+  <TM_Mastery_k_dement_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_dement_void>
+  <TM_Mastery_k_pshape_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_pshape_frugal>
+  <TM_Mastery_k_pshape_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_pshape_swift>
+  <TM_Mastery_k_pshape_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_pshape_wild>
+  <TM_Mastery_k_antid_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_antid_frugal>
+  <TM_Mastery_k_antid_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_antid_swift>
+  <TM_Mastery_k_antid_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_antid_anima>
+  <TM_Mastery_k_tpills_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_tpills_frugal>
+  <TM_Mastery_k_tpills_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_tpills_swift>
+  <TM_Mastery_k_tpills_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_tpills_anima>
+  <TM_Mastery_k_iai_keen>Keskin Kenar (+%28 hasar)</TM_Mastery_k_iai_keen>
+  <TM_Mastery_k_iai_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_iai_swift>
+  <TM_Mastery_k_iai_gale>Fırtına Seli (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_iai_gale>
+  <TM_Mastery_k_bshot_frugal>Tasarruflu Biçim (+18 dayanıklılık)</TM_Mastery_k_bshot_frugal>
+  <TM_Mastery_k_bshot_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_bshot_swift>
+  <TM_Mastery_k_bshot_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_bshot_ley>
+  <TM_Mastery_k_btrans_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_btrans_frugal>
+  <TM_Mastery_k_btrans_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_btrans_swift>
+  <TM_Mastery_k_btrans_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_btrans_anima>
+  <TM_Mastery_k_atox_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_atox_frugal>
+  <TM_Mastery_k_atox_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_atox_swift>
+  <TM_Mastery_k_atox_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_atox_anima>
+  <TM_Mastery_k_bgren_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_bgren_heavy>
+  <TM_Mastery_k_bgren_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_bgren_wide>
+  <TM_Mastery_k_bgren_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_bgren_wild>
+  <TM_Mastery_k_empb_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_empb_heavy>
+  <TM_Mastery_k_empb_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_empb_wide>
+  <TM_Mastery_k_empb_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_empb_wild>
+  <TM_Mastery_k_ssatch_wide>Geniş Alan (+%28 yarıçap)</TM_Mastery_k_ssatch_wide>
+  <TM_Mastery_k_ssatch_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_ssatch_swift>
+  <TM_Mastery_k_ssatch_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_ssatch_anima>
+  <TM_Mastery_k_rejuv_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_rejuv_frugal>
+  <TM_Mastery_k_rejuv_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_rejuv_swift>
+  <TM_Mastery_k_rejuv_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_rejuv_anima>
+  <TM_Mastery_k_serenm_calm>Sakin Tempo (+8 dayanıklılık)</TM_Mastery_k_serenm_calm>
+  <TM_Mastery_k_serenm_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_serenm_swift>
+  <TM_Mastery_k_serenm_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_serenm_anima>
+  <TM_Mastery_k_glare_frugal>Tasarruflu Biçim (+6 dayanıklılık)</TM_Mastery_k_glare_frugal>
+  <TM_Mastery_k_glare_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_glare_swift>
+  <TM_Mastery_k_glare_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_glare_void>
+  <TM_Mastery_k_tod_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_tod_surge>
+  <TM_Mastery_k_tod_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_tod_swift>
+  <TM_Mastery_k_tod_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_tod_necro>
+  <TM_Mastery_k_bers_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_bers_frugal>
+  <TM_Mastery_k_bers_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_bers_swift>
+  <TM_Mastery_k_bers_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_bers_wild>
+  <TM_Mastery_k_throb_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_throb_frugal>
+  <TM_Mastery_k_throb_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_throb_swift>
+  <TM_Mastery_k_throb_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_throb_wild>
+  <TM_Mastery_k_rchg_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_rchg_frugal>
+  <TM_Mastery_k_rchg_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_rchg_swift>
+  <TM_Mastery_k_rchg_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_rchg_wild>
+  <TM_Mastery_k_provk_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_provk_frugal>
+  <TM_Mastery_k_provk_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_provk_swift>
+  <TM_Mastery_k_provk_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_provk_void>
+  <TM_Mastery_k_eleap_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_eleap_frugal>
+  <TM_Mastery_k_eleap_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_eleap_swift>
+  <TM_Mastery_k_eleap_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_eleap_gale>
+  <TM_Mastery_k_haste_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_haste_frugal>
+  <TM_Mastery_k_haste_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_haste_swift>
+  <TM_Mastery_k_haste_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_haste_wild>
+  <TM_Mastery_k_faw_frugal>Tasarruflu Biçim (+18 dayanıklılık)</TM_Mastery_k_faw_frugal>
+  <TM_Mastery_k_faw_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_faw_swift>
+  <TM_Mastery_k_faw_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_faw_wild>
+  <TM_Mastery_k_eincis_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_eincis_frugal>
+  <TM_Mastery_k_eincis_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_eincis_swift>
+  <TM_Mastery_k_eincis_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_eincis_necro>
+  <TM_Mastery_k_iinoc_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_iinoc_frugal>
+  <TM_Mastery_k_iinoc_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_iinoc_swift>
+  <TM_Mastery_k_iinoc_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_iinoc_necro>
+  <TM_Mastery_k_csurg_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_csurg_frugal>
+  <TM_Mastery_k_csurg_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_csurg_swift>
+  <TM_Mastery_k_csurg_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_csurg_anima>
+  <TM_Mastery_k_vtrans_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_vtrans_frugal>
+  <TM_Mastery_k_vtrans_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_vtrans_swift>
+  <TM_Mastery_k_vtrans_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_vtrans_necro>
+  <TM_Mastery_k_blet_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_blet_frugal>
+  <TM_Mastery_k_blet_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_blet_swift>
+  <TM_Mastery_k_blet_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_blet_necro>
+  <TM_Mastery_k_pknife_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_pknife_frugal>
+  <TM_Mastery_k_pknife_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_pknife_swift>
+  <TM_Mastery_k_pknife_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_pknife_necro>
+  <TM_Mastery_k_gbutch_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_gbutch_heavy>
+  <TM_Mastery_k_gbutch_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_gbutch_swift>
+  <TM_Mastery_k_gbutch_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_gbutch_necro>
+  <TM_Mastery_k_ffumes_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_ffumes_frugal>
+  <TM_Mastery_k_ffumes_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_ffumes_swift>
+  <TM_Mastery_k_ffumes_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_ffumes_necro>
+  <TM_Mastery_k_pdisp_frugal>Tasarruflu Biçim (+6 dayanıklılık)</TM_Mastery_k_pdisp_frugal>
+  <TM_Mastery_k_pdisp_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_pdisp_swift>
+  <TM_Mastery_k_pdisp_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_pdisp_wild>
+  <TM_Mastery_k_psyb_firm>Sağlam Duruş (+10 dayanıklılık)</TM_Mastery_k_psyb_firm>
+  <TM_Mastery_k_psyb_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_psyb_swift>
+  <TM_Mastery_k_psyb_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_psyb_void>
+  <TM_Mastery_k_dchg_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_dchg_frugal>
+  <TM_Mastery_k_dchg_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_dchg_swift>
+  <TM_Mastery_k_dchg_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_dchg_void>
+  <TM_Mastery_k_evisc_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_evisc_heavy>
+  <TM_Mastery_k_evisc_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_evisc_swift>
+  <TM_Mastery_k_evisc_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_evisc_void>
+  <TM_Mastery_k_cloak_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_cloak_frugal>
+  <TM_Mastery_k_cloak_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_cloak_swift>
+  <TM_Mastery_k_cloak_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_cloak_void>
+  <TM_Mastery_k_ccloak_ease>Kolay Toparlanma (+5 dayanıklılık)</TM_Mastery_k_ccloak_ease>
+  <TM_Mastery_k_ccloak_swift>Hızlı Ritim (-%30 bekleme)</TM_Mastery_k_ccloak_swift>
+  <TM_Mastery_k_ccloak_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_ccloak_void>
+  <TM_Mastery_k_intentb_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_intentb_frugal>
+  <TM_Mastery_k_intentb_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_intentb_swift>
+  <TM_Mastery_k_intentb_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_intentb_ley>
+  <TM_Mastery_k_flowb_firm>Sağlam Duruş (+14 dayanıklılık)</TM_Mastery_k_flowb_firm>
+  <TM_Mastery_k_flowb_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_flowb_swift>
+  <TM_Mastery_k_flowb_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_flowb_anima>
+  <TM_Mastery_k_larcb_heavy>Ağır Darbe (+14 dayanıklılık)</TM_Mastery_k_larcb_heavy>
+  <TM_Mastery_k_larcb_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_larcb_swift>
+  <TM_Mastery_k_larcb_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_larcb_gale>
+  <TM_Mastery_k_yukik_keen>Keskin Kenar (+%28 hasar)</TM_Mastery_k_yukik_keen>
+  <TM_Mastery_k_yukik_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_yukik_swift>
+  <TM_Mastery_k_yukik_gale>Fırtına Seli (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_yukik_gale>
+  <TM_Mastery_k_temper_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_temper_frugal>
+  <TM_Mastery_k_temper_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_temper_swift>
+  <TM_Mastery_k_temper_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_temper_anima>
+  <TM_Mastery_k_bparry_firm>Sağlam Duruş (+15 dayanıklılık)</TM_Mastery_k_bparry_firm>
+  <TM_Mastery_k_bparry_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_bparry_swift>
+  <TM_Mastery_k_bparry_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_bparry_gale>
+  <TM_Mastery_k_dtap_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_dtap_heavy>
+  <TM_Mastery_k_dtap_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_dtap_swift>
+  <TM_Mastery_k_dtap_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_dtap_void>
+  <TM_Mastery_k_ishot_scorch>Yakıcı Güç (+%28 hasar)</TM_Mastery_k_ishot_scorch>
+  <TM_Mastery_k_ishot_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_ishot_swift>
+  <TM_Mastery_k_ishot_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_ishot_wild>
+  <TM_Mastery_k_fshot_chill>Keskin Soğuk (+%28 hasar)</TM_Mastery_k_fshot_chill>
+  <TM_Mastery_k_fshot_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_fshot_swift>
+  <TM_Mastery_k_fshot_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_fshot_void>
+  <TM_Mastery_k_lshot_volt>Yüksek Voltaj (+%28 hasar)</TM_Mastery_k_lshot_volt>
+  <TM_Mastery_k_lshot_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_lshot_swift>
+  <TM_Mastery_k_lshot_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_lshot_wild>
+  <TM_Mastery_k_lucsh_flare>Parlak Parlama (+%28 hasar)</TM_Mastery_k_lucsh_flare>
+  <TM_Mastery_k_lucsh_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_lucsh_wide>
+  <TM_Mastery_k_lucsh_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_lucsh_anima>
+  <TM_Mastery_k_eent_heavy>Ağır Darbe (+8 dayanıklılık)</TM_Mastery_k_eent_heavy>
+  <TM_Mastery_k_eent_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_eent_swift>
+  <TM_Mastery_k_eent_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_eent_wild>
+  <TM_Mastery_k_bdrft_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_bdrft_heavy>
+  <TM_Mastery_k_bdrft_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_bdrft_wide>
+  <TM_Mastery_k_bdrft_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_bdrft_wild>
+  <TM_Mastery_k_szone_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_szone_heavy>
+  <TM_Mastery_k_szone_wide>Geniş Alan (+%22 yarıçap, -%22 bekleme)</TM_Mastery_k_szone_wide>
+  <TM_Mastery_k_szone_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_szone_wild>
+  <TM_Mastery_k_ibrek_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_ibrek_heavy>
+  <TM_Mastery_k_ibrek_wide>Geniş Alan (+%22 yarıçap, -%20 bekleme)</TM_Mastery_k_ibrek_wide>
+  <TM_Mastery_k_ibrek_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_ibrek_wild>
+  <TM_Mastery_k_redpt_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_redpt_heavy>
+  <TM_Mastery_k_redpt_wide>Geniş Alan (+%20 yarıçap, -%22 bekleme)</TM_Mastery_k_redpt_wide>
+  <TM_Mastery_k_redpt_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_redpt_wild>
+  <TM_Mastery_k_bchgr_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_bchgr_heavy>
+  <TM_Mastery_k_bchgr_wide>Geniş Alan (+%22 yarıçap, -%20 bekleme)</TM_Mastery_k_bchgr_wide>
+  <TM_Mastery_k_bchgr_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_bchgr_wild>
+  <TM_Mastery_k_bshld_firm>Sağlam Duruş (+14 dayanıklılık)</TM_Mastery_k_bshld_firm>
+  <TM_Mastery_k_bshld_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_bshld_swift>
+  <TM_Mastery_k_bshld_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_bshld_wild>
+  <TM_Mastery_k_qilin_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_qilin_frugal>
+  <TM_Mastery_k_qilin_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_qilin_swift>
+  <TM_Mastery_k_qilin_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_qilin_anima>
+  <TM_Mastery_k_turtle_firm>Sağlam Duruş (+12 dayanıklılık)</TM_Mastery_k_turtle_firm>
+  <TM_Mastery_k_turtle_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_turtle_swift>
+  <TM_Mastery_k_turtle_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_turtle_anima>
+  <TM_Mastery_k_phoen_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_phoen_frugal>
+  <TM_Mastery_k_phoen_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_phoen_swift>
+  <TM_Mastery_k_phoen_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_phoen_wild>
+  <TM_Mastery_k_drags_firm>Sağlam Duruş (+12 dayanıklılık)</TM_Mastery_k_drags_firm>
+  <TM_Mastery_k_drags_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_drags_swift>
+  <TM_Mastery_k_drags_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_drags_void>
+  <TM_Mastery_k_ascst_frugal>Tasarruflu Biçim (+25 dayanıklılık)</TM_Mastery_k_ascst_frugal>
+  <TM_Mastery_k_ascst_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_ascst_swift>
+  <TM_Mastery_k_ascst_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_ascst_anima>
+  <TM_Mastery_k_cstnc_ease>Kolay Toparlanma (+5 dayanıklılık)</TM_Mastery_k_cstnc_ease>
+  <TM_Mastery_k_cstnc_swift>Hızlı Ritim (-%30 bekleme)</TM_Mastery_k_cstnc_swift>
+  <TM_Mastery_k_cstnc_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_cstnc_anima>
+  <TM_Mastery_k_scan_frugal>Tasarruflu Biçim (+6 dayanıklılık)</TM_Mastery_k_scan_frugal>
+  <TM_Mastery_k_scan_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_scan_swift>
+  <TM_Mastery_k_scan_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_scan_void>
+  <TM_Mastery_k_hwater_wide>Geniş Alan (+%25 yarıçap)</TM_Mastery_k_hwater_wide>
+  <TM_Mastery_k_hwater_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_hwater_swift>
+  <TM_Mastery_k_hwater_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_hwater_anima>
+  <TM_Mastery_k_psand_wide>Geniş Alan (+%25 yarıçap)</TM_Mastery_k_psand_wide>
+  <TM_Mastery_k_psand_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_psand_swift>
+  <TM_Mastery_k_psand_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_psand_wild>
+  <TM_Mastery_k_sbatt_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_sbatt_frugal>
+  <TM_Mastery_k_sbatt_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_sbatt_swift>
+  <TM_Mastery_k_sbatt_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_sbatt_wild>
+  <TM_Mastery_k_ohlight_wide>Geniş Alan (+%20 yarıçap)</TM_Mastery_k_ohlight_wide>
+  <TM_Mastery_k_ohlight_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_ohlight_swift>
+  <TM_Mastery_k_ohlight_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_ohlight_anima>
+  <TM_Mastery_k_aspan_frugal>Tasarruflu Biçim (+18 dayanıklılık)</TM_Mastery_k_aspan_frugal>
+  <TM_Mastery_k_aspan_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_aspan_swift>
+  <TM_Mastery_k_aspan_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_aspan_anima>
+  <TM_Mastery_k_mamul_frugal>Tasarruflu Biçim (+20 dayanıklılık)</TM_Mastery_k_mamul_frugal>
+  <TM_Mastery_k_mamul_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_mamul_swift>
+  <TM_Mastery_k_mamul_ley>Ley Hattı Rezonansı (≥%60 Eterde +15 dayanıklılık, Anima Eteri yayar)</TM_Mastery_k_mamul_ley>
+  <TM_Mastery_k_dkit_frugal>Tasarruflu Biçim (+6 dayanıklılık)</TM_Mastery_k_dkit_frugal>
+  <TM_Mastery_k_dkit_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_dkit_swift>
+  <TM_Mastery_k_dkit_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_dkit_void>
+  <TM_Mastery_k_sbombs_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_sbombs_heavy>
+  <TM_Mastery_k_sbombs_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_sbombs_wide>
+  <TM_Mastery_k_sbombs_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_sbombs_wild>
+  <TM_Mastery_k_c45_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_c45_heavy>
+  <TM_Mastery_k_c45_wide>Geniş Alan (+%22 yarıçap, -%20 bekleme)</TM_Mastery_k_c45_wide>
+  <TM_Mastery_k_c45_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_c45_wild>
+  <TM_Mastery_k_tchg_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_tchg_heavy>
+  <TM_Mastery_k_tchg_wide>Geniş Alan (+%22 yarıçap, -%20 bekleme)</TM_Mastery_k_tchg_wide>
+  <TM_Mastery_k_tchg_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_tchg_wild>
+  <TM_Mastery_k_fbang_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_fbang_heavy>
+  <TM_Mastery_k_fbang_wide>Geniş Alan (+%20 yarıçap, -%20 bekleme)</TM_Mastery_k_fbang_wide>
+  <TM_Mastery_k_fbang_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_fbang_wild>
+  <TM_Mastery_k_cdev_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_cdev_frugal>
+  <TM_Mastery_k_cdev_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_cdev_swift>
+  <TM_Mastery_k_cdev_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_cdev_void>
+  <TM_Mastery_k_buheat_frugal>Tasarruflu Biçim (+6 dayanıklılık)</TM_Mastery_k_buheat_frugal>
+  <TM_Mastery_k_buheat_swift>Hızlı Ritim (-%25 dayanıklılık)</TM_Mastery_k_buheat_swift>
+  <TM_Mastery_k_buheat_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_buheat_wild>
+  <TM_Mastery_k_rustac_frugal>Tasarruflu Biçim (+6 dayanıklılık)</TM_Mastery_k_rustac_frugal>
+  <TM_Mastery_k_rustac_swift>Hızlı Ritim (-%25 dayanıklılık)</TM_Mastery_k_rustac_swift>
+  <TM_Mastery_k_rustac_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_rustac_anima>
+  <TM_Mastery_k_flamp_frugal>Tasarruflu Biçim (+4 dayanıklılık)</TM_Mastery_k_flamp_frugal>
+  <TM_Mastery_k_flamp_swift>Hızlı Ritim (-%25 dayanıklılık, -%30 bekleme)</TM_Mastery_k_flamp_swift>
+  <TM_Mastery_k_flamp_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_flamp_anima>
+  <TM_Mastery_k_pext_wide>Geniş Alan (+%22 yarıçap)</TM_Mastery_k_pext_wide>
+  <TM_Mastery_k_pext_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_pext_swift>
+  <TM_Mastery_k_pext_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_pext_anima>
+  <TM_Mastery_k_gmagn_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_gmagn_frugal>
+  <TM_Mastery_k_gmagn_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_gmagn_swift>
+  <TM_Mastery_k_gmagn_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_gmagn_wild>
+  <TM_Mastery_k_sgram_tune>İnce Ayar (+4 dayanıklılık)</TM_Mastery_k_sgram_tune>
+  <TM_Mastery_k_sgram_swift>Hızlı Ritim (-%30 bekleme)</TM_Mastery_k_sgram_swift>
+  <TM_Mastery_k_sgram_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_sgram_anima>
+  <TM_Mastery_k_bwatch_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_bwatch_frugal>
+  <TM_Mastery_k_bwatch_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_bwatch_swift>
+  <TM_Mastery_k_bwatch_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_bwatch_ley>
+  <TM_Mastery_k_rboots_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_rboots_frugal>
+  <TM_Mastery_k_rboots_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_rboots_swift>
+  <TM_Mastery_k_rboots_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_rboots_wild>
+  <TM_Mastery_k_dgog_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_dgog_frugal>
+  <TM_Mastery_k_dgog_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_dgog_swift>
+  <TM_Mastery_k_dgog_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_dgog_ley>
+  <TM_Mastery_k_djudg_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_djudg_heavy>
+  <TM_Mastery_k_djudg_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_djudg_swift>
+  <TM_Mastery_k_djudg_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_djudg_void>
+  <TM_Mastery_k_hpier_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_hpier_heavy>
+  <TM_Mastery_k_hpier_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_hpier_swift>
+  <TM_Mastery_k_hpier_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_hpier_void>
+  <TM_Mastery_k_stimsh_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_stimsh_frugal>
+  <TM_Mastery_k_stimsh_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_stimsh_swift>
+  <TM_Mastery_k_stimsh_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_stimsh_anima>
+  <TM_Mastery_k_iwall_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_iwall_frugal>
+  <TM_Mastery_k_iwall_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_iwall_swift>
+  <TM_Mastery_k_iwall_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_iwall_anima>
+  <TM_Mastery_k_bbram_wide>Geniş Alan (+%25 yarıçap)</TM_Mastery_k_bbram_wide>
+  <TM_Mastery_k_bbram_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_bbram_swift>
+  <TM_Mastery_k_bbram_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_bbram_anima>
+  <TM_Mastery_k_jpack_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_jpack_frugal>
+  <TM_Mastery_k_jpack_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_jpack_swift>
+  <TM_Mastery_k_jpack_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_jpack_wild>
+  <TM_Mastery_k_spbat_frugal>Tasarruflu Biçim (+6 dayanıklılık)</TM_Mastery_k_spbat_frugal>
+  <TM_Mastery_k_spbat_swift>Hızlı Ritim (-%25 dayanıklılık)</TM_Mastery_k_spbat_swift>
+  <TM_Mastery_k_spbat_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_spbat_wild>
+  <TM_Mastery_k_hsnow_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_hsnow_frugal>
+  <TM_Mastery_k_hsnow_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_hsnow_swift>
+  <TM_Mastery_k_hsnow_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_hsnow_void>
+  <TM_Mastery_k_gmag_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_gmag_frugal>
+  <TM_Mastery_k_gmag_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_gmag_swift>
+  <TM_Mastery_k_gmag_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_gmag_wild>
+  <TM_Mastery_k_taser_volt>Yüksek Voltaj (+%40 hasar)</TM_Mastery_k_taser_volt>
+  <TM_Mastery_k_taser_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_taser_swift>
+  <TM_Mastery_k_taser_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_taser_wild>
+  <TM_Mastery_k_dburst_frugal>Tasarruflu Biçim (+5 dayanıklılık)</TM_Mastery_k_dburst_frugal>
+  <TM_Mastery_k_dburst_swift>Hızlı Ritim (-%25 dayanıklılık)</TM_Mastery_k_dburst_swift>
+  <TM_Mastery_k_dburst_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_dburst_void>
+  <TM_Mastery_k_chan_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_chan_frugal>
+  <TM_Mastery_k_chan_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_chan_swift>
+  <TM_Mastery_k_chan_ley>Ley Hattı Rezonansı (≥%60 Eterde +12 dayanıklılık, Anima Eteri yayar)</TM_Mastery_k_chan_ley>
+  <TM_Mastery_k_coupe_keen>Keskin Kenar (+%35 hasar)</TM_Mastery_k_coupe_keen>
+  <TM_Mastery_k_coupe_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_coupe_swift>
+  <TM_Mastery_k_coupe_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_coupe_void>
+  <TM_Mastery_k_fleche_keen>Keskin Kenar (+%30 hasar)</TM_Mastery_k_fleche_keen>
+  <TM_Mastery_k_fleche_swift>Hızlı Ritim (-%22 dayanıklılık, -%30 bekleme)</TM_Mastery_k_fleche_swift>
+  <TM_Mastery_k_fleche_gale>Fırtına Seli (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_fleche_gale>
+  <TM_Mastery_k_engage_keen>Keskin Kenar (+%35 hasar)</TM_Mastery_k_engage_keen>
+  <TM_Mastery_k_engage_swift>Hızlı Ritim (-%22 dayanıklılık, -%30 bekleme)</TM_Mastery_k_engage_swift>
+  <TM_Mastery_k_engage_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_engage_gale>
+  <TM_Mastery_k_parry_firm>Sağlam Duruş (+12 dayanıklılık)</TM_Mastery_k_parry_firm>
+  <TM_Mastery_k_parry_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_parry_swift>
+  <TM_Mastery_k_parry_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_parry_gale>
+  <TM_Mastery_k_garr_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_garr_heavy>
+  <TM_Mastery_k_garr_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_garr_swift>
+  <TM_Mastery_k_garr_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_garr_void>
+  <TM_Mastery_k_jagg_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_jagg_heavy>
+  <TM_Mastery_k_jagg_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_jagg_swift>
+  <TM_Mastery_k_jagg_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_jagg_necro>
+  <TM_Mastery_k_venom_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_venom_heavy>
+  <TM_Mastery_k_venom_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_venom_swift>
+  <TM_Mastery_k_venom_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_venom_necro>
+  <TM_Mastery_k_chst_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_chst_heavy>
+  <TM_Mastery_k_chst_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_chst_swift>
+  <TM_Mastery_k_chst_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_chst_wild>
+  <TM_Mastery_k_chdsh_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_chdsh_frugal>
+  <TM_Mastery_k_chdsh_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_chdsh_swift>
+  <TM_Mastery_k_chdsh_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_chdsh_gale>
+  <TM_Mastery_k_chcl_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_chcl_frugal>
+  <TM_Mastery_k_chcl_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_chcl_swift>
+  <TM_Mastery_k_chcl_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_chcl_gale>
+  <TM_Mastery_k_chjl_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_chjl_heavy>
+  <TM_Mastery_k_chjl_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_chjl_swift>
+  <TM_Mastery_k_chjl_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_chjl_void>
+  <TM_Mastery_k_cond_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_cond_heavy>
+  <TM_Mastery_k_cond_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_cond_swift>
+  <TM_Mastery_k_cond_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_cond_void>
+  <TM_Mastery_k_chfl_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_chfl_heavy>
+  <TM_Mastery_k_chfl_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_chfl_swift>
+  <TM_Mastery_k_chfl_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_chfl_wild>
+  <TM_Mastery_k_chwd_firm>Sağlam Duruş (+8 dayanıklılık)</TM_Mastery_k_chwd_firm>
+  <TM_Mastery_k_chwd_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_chwd_swift>
+  <TM_Mastery_k_chwd_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_chwd_anima>
+  <TM_Mastery_k_mgelw_frugal>Tasarruflu Biçim (+16 dayanıklılık)</TM_Mastery_k_mgelw_frugal>
+  <TM_Mastery_k_mgelw_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_mgelw_swift>
+  <TM_Mastery_k_mgelw_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_mgelw_anima>
+  <TM_Mastery_k_cdpw_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_cdpw_frugal>
+  <TM_Mastery_k_cdpw_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_cdpw_swift>
+  <TM_Mastery_k_cdpw_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_cdpw_anima>
+  <TM_Mastery_k_tpilw_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_tpilw_frugal>
+  <TM_Mastery_k_tpilw_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_tpilw_swift>
+  <TM_Mastery_k_tpilw_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_tpilw_anima>
+  <TM_Mastery_k_cdevw_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_cdevw_frugal>
+  <TM_Mastery_k_cdevw_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_cdevw_swift>
+  <TM_Mastery_k_cdevw_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_cdevw_void>
+  <TM_Mastery_k_rexp_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_rexp_heavy>
+  <TM_Mastery_k_rexp_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_rexp_wide>
+  <TM_Mastery_k_rexp_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_rexp_wild>
+  <TM_Mastery_k_ftrap_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_ftrap_heavy>
+  <TM_Mastery_k_ftrap_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_ftrap_wide>
+  <TM_Mastery_k_ftrap_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_ftrap_wild>
+  <TM_Mastery_k_etrap_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_etrap_frugal>
+  <TM_Mastery_k_etrap_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_etrap_swift>
+  <TM_Mastery_k_etrap_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_etrap_wild>
+  <TM_Mastery_k_fltrp_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_fltrp_frugal>
+  <TM_Mastery_k_fltrp_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_fltrp_swift>
+  <TM_Mastery_k_fltrp_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_fltrp_wild>
+  <TM_Mastery_k_strp_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_strp_frugal>
+  <TM_Mastery_k_strp_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_strp_swift>
+  <TM_Mastery_k_strp_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_strp_wild>
+  <TM_Mastery_k_mnmine_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_mnmine_frugal>
+  <TM_Mastery_k_mnmine_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_mnmine_swift>
+  <TM_Mastery_k_mnmine_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_mnmine_wild>
+  <TM_Mastery_k_ghook_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_ghook_frugal>
+  <TM_Mastery_k_ghook_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_ghook_swift>
+  <TM_Mastery_k_ghook_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_ghook_gale>
+  <TM_Mastery_k_assas_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_assas_heavy>
+  <TM_Mastery_k_assas_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_assas_swift>
+  <TM_Mastery_k_assas_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_assas_void>
+  <TM_Mastery_k_clarn_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_clarn_frugal>
+  <TM_Mastery_k_clarn_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_clarn_swift>
+  <TM_Mastery_k_clarn_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_clarn_anima>
+  <TM_Mastery_k_barba_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_barba_heavy>
+  <TM_Mastery_k_barba_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_barba_swift>
+  <TM_Mastery_k_barba_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_barba_necro>
+  <TM_Mastery_k_poisa_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_poisa_heavy>
+  <TM_Mastery_k_poisa_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_poisa_swift>
+  <TM_Mastery_k_poisa_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_poisa_necro>
+  <TM_Mastery_k_firea_scorch>Yakıcı Güç (+%28 hasar)</TM_Mastery_k_firea_scorch>
+  <TM_Mastery_k_firea_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_firea_swift>
+  <TM_Mastery_k_firea_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_firea_wild>
+  <TM_Mastery_k_arca_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_arca_heavy>
+  <TM_Mastery_k_arca_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_arca_swift>
+  <TM_Mastery_k_arca_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_arca_wild>
+  <TM_Mastery_k_cgas_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_cgas_heavy>
+  <TM_Mastery_k_cgas_wide>Geniş Alan (+%28 yarıçap, -%20 bekleme)</TM_Mastery_k_cgas_wide>
+  <TM_Mastery_k_cgas_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_cgas_necro>
+  <TM_Mastery_k_needl_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_needl_heavy>
+  <TM_Mastery_k_needl_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_needl_swift>
+  <TM_Mastery_k_needl_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_needl_void>
+  <TM_Mastery_k_calld_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_calld_heavy>
+  <TM_Mastery_k_calld_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_calld_swift>
+  <TM_Mastery_k_calld_ley>Ley Hattı Rezonansı (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_calld_ley>
+  <TM_Mastery_k_cripp_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_cripp_heavy>
+  <TM_Mastery_k_cripp_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_cripp_swift>
+  <TM_Mastery_k_cripp_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_cripp_void>
+  <TM_Mastery_k_qshot_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_qshot_heavy>
+  <TM_Mastery_k_qshot_swift>Hızlı Ritim (-%25 dayanıklılık, -%30 bekleme)</TM_Mastery_k_qshot_swift>
+  <TM_Mastery_k_qshot_gale>Fırtına Seli (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_qshot_gale>
+  <TM_Mastery_k_mshot_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_mshot_heavy>
+  <TM_Mastery_k_mshot_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_mshot_swift>
+  <TM_Mastery_k_mshot_gale>Fırtına Seli (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_mshot_gale>
+  <TM_Mastery_k_barrg_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_barrg_heavy>
+  <TM_Mastery_k_barrg_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_barrg_swift>
+  <TM_Mastery_k_barrg_gale>Fırtına Seli (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_barrg_gale>
+  <TM_Mastery_k_garrw_frugal>Tasarruflu Biçim (+5 dayanıklılık)</TM_Mastery_k_garrw_frugal>
+  <TM_Mastery_k_garrw_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_garrw_swift>
+  <TM_Mastery_k_garrw_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_garrw_gale>
+  <TM_Mastery_k_mvow_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_mvow_frugal>
+  <TM_Mastery_k_mvow_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_mvow_swift>
+  <TM_Mastery_k_mvow_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_mvow_ley>
+  <TM_Mastery_k_thwak_heavy>Ağır Darbe (+%50 hasar)</TM_Mastery_k_thwak_heavy>
+  <TM_Mastery_k_thwak_swift>Hızlı Ritim (-%25 dayanıklılık, -%30 bekleme)</TM_Mastery_k_thwak_swift>
+  <TM_Mastery_k_thwak_wild>Yabani Dalga (+%20 hasar, Yabani Eter yayar)</TM_Mastery_k_thwak_wild>
+  <TM_Mastery_k_tstep_heavy>Ağır Darbe (+%50 hasar)</TM_Mastery_k_tstep_heavy>
+  <TM_Mastery_k_tstep_swift>Hızlı Ritim (-%25 dayanıklılık, -%30 bekleme)</TM_Mastery_k_tstep_swift>
+  <TM_Mastery_k_tstep_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_tstep_gale>
+  <TM_Mastery_k_ptoss_heavy>Ağır Darbe (+%50 hasar)</TM_Mastery_k_ptoss_heavy>
+  <TM_Mastery_k_ptoss_swift>Hızlı Ritim (-%25 dayanıklılık, -%30 bekleme)</TM_Mastery_k_ptoss_swift>
+  <TM_Mastery_k_ptoss_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_ptoss_wild>
+  <TM_Mastery_k_kword_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_kword_frugal>
+  <TM_Mastery_k_kword_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_kword_swift>
+  <TM_Mastery_k_kword_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_kword_anima>
+  <TM_Mastery_k_mword_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_mword_frugal>
+  <TM_Mastery_k_mword_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_mword_swift>
+  <TM_Mastery_k_mword_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_mword_void>
+  <TM_Mastery_k_fpose_frugal>Tasarruflu Biçim (+18 dayanıklılık)</TM_Mastery_k_fpose_frugal>
+  <TM_Mastery_k_fpose_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_fpose_swift>
+  <TM_Mastery_k_fpose_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_fpose_anima>
+  <TM_Mastery_k_tband_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_tband_frugal>
+  <TM_Mastery_k_tband_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_tband_swift>
+  <TM_Mastery_k_tband_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_tband_anima>
+  <TM_Mastery_k_bblk_firm>Sağlam Duruş (+8 dayanıklılık)</TM_Mastery_k_bblk_firm>
+  <TM_Mastery_k_bblk_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_bblk_swift>
+  <TM_Mastery_k_bblk_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_bblk_anima>
+  <TM_Mastery_k_jab_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_jab_heavy>
+  <TM_Mastery_k_jab_swift>Hızlı Ritim (-%25 dayanıklılık, -%30 bekleme)</TM_Mastery_k_jab_swift>
+  <TM_Mastery_k_jab_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_jab_wild>
+  <TM_Mastery_k_lhook_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_lhook_heavy>
+  <TM_Mastery_k_lhook_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_lhook_swift>
+  <TM_Mastery_k_lhook_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_lhook_wild>
+  <TM_Mastery_k_ucut_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_ucut_heavy>
+  <TM_Mastery_k_ucut_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_ucut_swift>
+  <TM_Mastery_k_ucut_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_ucut_wild>
+  <TM_Mastery_k_bslam_heavy>Ağır Darbe (+14 dayanıklılık)</TM_Mastery_k_bslam_heavy>
+  <TM_Mastery_k_bslam_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_bslam_swift>
+  <TM_Mastery_k_bslam_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_bslam_wild>
+  <TM_Mastery_k_hbutt_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_hbutt_heavy>
+  <TM_Mastery_k_hbutt_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_hbutt_swift>
+  <TM_Mastery_k_hbutt_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_hbutt_wild>
+  <TM_Mastery_k_hmak_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_hmak_heavy>
+  <TM_Mastery_k_hmak_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_hmak_swift>
+  <TM_Mastery_k_hmak_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_hmak_wild>
+  <TM_Mastery_k_cblow_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_cblow_heavy>
+  <TM_Mastery_k_cblow_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_cblow_swift>
+  <TM_Mastery_k_cblow_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_cblow_void>
+  <TM_Mastery_k_rthrw_heavy>Ağır Darbe (+%35 hasar)</TM_Mastery_k_rthrw_heavy>
+  <TM_Mastery_k_rthrw_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_rthrw_swift>
+  <TM_Mastery_k_rthrw_wild>Yabani Dalga (+%15 hasar, Yabani Eter yayar)</TM_Mastery_k_rthrw_wild>
+  <TM_Mastery_k_spnch_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_spnch_heavy>
+  <TM_Mastery_k_spnch_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_spnch_swift>
+  <TM_Mastery_k_spnch_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_spnch_void>
+  <TM_Mastery_k_tkdwn_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_tkdwn_heavy>
+  <TM_Mastery_k_tkdwn_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_tkdwn_swift>
+  <TM_Mastery_k_tkdwn_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_tkdwn_wild>
+  <TM_Mastery_k_fpnch_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_fpnch_heavy>
+  <TM_Mastery_k_fpnch_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_fpnch_swift>
+  <TM_Mastery_k_fpnch_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_fpnch_wild>
+  <TM_Mastery_k_sovld_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_sovld_frugal>
+  <TM_Mastery_k_sovld_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_sovld_swift>
+  <TM_Mastery_k_sovld_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_sovld_wild>
+  <TM_Mastery_k_dneg_frugal>Tasarruflu Biçim (+22 dayanıklılık)</TM_Mastery_k_dneg_frugal>
+  <TM_Mastery_k_dneg_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_dneg_swift>
+  <TM_Mastery_k_dneg_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_dneg_anima>
+  <TM_Mastery_k_gchal_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_gchal_frugal>
+  <TM_Mastery_k_gchal_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_gchal_swift>
+  <TM_Mastery_k_gchal_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_gchal_void>
+  <TM_Mastery_k_shst_firm>Sağlam Duruş (+8 dayanıklılık)</TM_Mastery_k_shst_firm>
+  <TM_Mastery_k_shst_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_shst_swift>
+  <TM_Mastery_k_shst_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_shst_anima>
+  <TM_Mastery_k_hshot_heavy>Ağır Darbe (+%40 hasar)</TM_Mastery_k_hshot_heavy>
+  <TM_Mastery_k_hshot_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_hshot_swift>
+  <TM_Mastery_k_hshot_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_hshot_void>
+  <TM_Mastery_k_tung_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_tung_frugal>
+  <TM_Mastery_k_tung_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_tung_swift>
+  <TM_Mastery_k_tung_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_tung_anima>
+  <TM_Mastery_k_pvol_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_pvol_heavy>
+  <TM_Mastery_k_pvol_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_pvol_wide>
+  <TM_Mastery_k_pvol_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_pvol_necro>
+  <TM_Mastery_k_bedge_frugal>Tasarruflu Biçim (+6 dayanıklılık)</TM_Mastery_k_bedge_frugal>
+  <TM_Mastery_k_bedge_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_bedge_swift>
+  <TM_Mastery_k_bedge_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_bedge_gale>
+  <TM_Mastery_k_mtrn_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_mtrn_frugal>
+  <TM_Mastery_k_mtrn_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_mtrn_swift>
+  <TM_Mastery_k_mtrn_ley>Ley Hattı Rezonansı (≥%60 Eterde +12 dayanıklılık, Anima Eteri yayar)</TM_Mastery_k_mtrn_ley>
+  <TM_Mastery_k_veng_surge>Yaşam Dalgası (+18 dayanıklılık)</TM_Mastery_k_veng_surge>
+  <TM_Mastery_k_veng_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_veng_swift>
+  <TM_Mastery_k_veng_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_veng_wild>
+  <TM_Mastery_k_hbolt_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_hbolt_heavy>
+  <TM_Mastery_k_hbolt_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_hbolt_swift>
+  <TM_Mastery_k_hbolt_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_hbolt_anima>
+  <TM_Mastery_k_retrib_firm>Sağlam Duruş (+18 dayanıklılık)</TM_Mastery_k_retrib_firm>
+  <TM_Mastery_k_retrib_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_retrib_swift>
+  <TM_Mastery_k_retrib_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_retrib_anima>
+  <TM_Mastery_k_ohaj_heavy>Ağır Darbe (+%35 hasar)</TM_Mastery_k_ohaj_heavy>
+  <TM_Mastery_k_ohaj_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_ohaj_swift>
+  <TM_Mastery_k_ohaj_anima>Anima Lütfu (+%15 hasar, Anima Eteri yayar)</TM_Mastery_k_ohaj_anima>
+  <TM_Mastery_k_shizu_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_shizu_heavy>
+  <TM_Mastery_k_shizu_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_shizu_swift>
+  <TM_Mastery_k_shizu_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_shizu_anima>
+  <TM_Mastery_k_exorc_pure>Saf Kap (+10 dayanıklılık)</TM_Mastery_k_exorc_pure>
+  <TM_Mastery_k_exorc_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_exorc_swift>
+  <TM_Mastery_k_exorc_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_exorc_anima>
+  <TM_Mastery_k_ssalt_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_ssalt_heavy>
+  <TM_Mastery_k_ssalt_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_ssalt_wide>
+  <TM_Mastery_k_ssalt_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_ssalt_anima>
+  <TM_Mastery_k_wdeval_firm>Sağlam Duruş (+8 dayanıklılık)</TM_Mastery_k_wdeval_firm>
+  <TM_Mastery_k_wdeval_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_wdeval_swift>
+  <TM_Mastery_k_wdeval_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_wdeval_anima>
+  <TM_Mastery_k_sealp_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_sealp_heavy>
+  <TM_Mastery_k_sealp_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_sealp_wide>
+  <TM_Mastery_k_sealp_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_sealp_anima>
+  <TM_Mastery_k_expsl_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_expsl_heavy>
+  <TM_Mastery_k_expsl_wide>Geniş Alan (+%25 yarıçap, -%25 bekleme)</TM_Mastery_k_expsl_wide>
+  <TM_Mastery_k_expsl_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_expsl_wild>
+  <TM_Mastery_k_absol_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_absol_heavy>
+  <TM_Mastery_k_absol_wide>Geniş Alan (+%22 yarıçap, -%20 bekleme)</TM_Mastery_k_absol_wide>
+  <TM_Mastery_k_absol_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_absol_anima>
+  <TM_Mastery_k_ofuda_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_ofuda_heavy>
+  <TM_Mastery_k_ofuda_wide>Geniş Alan (+%22 yarıçap, -%20 bekleme)</TM_Mastery_k_ofuda_wide>
+  <TM_Mastery_k_ofuda_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_ofuda_anima>
+  <TM_Mastery_k_darmsh_heavy>Ağır Darbe (+%40 hasar)</TM_Mastery_k_darmsh_heavy>
+  <TM_Mastery_k_darmsh_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_darmsh_swift>
+  <TM_Mastery_k_darmsh_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_darmsh_void>
+  <TM_Mastery_k_vowsil_ease>Kolay Toparlanma (+6 dayanıklılık)</TM_Mastery_k_vowsil_ease>
+  <TM_Mastery_k_vowsil_swift>Hızlı Ritim (-%30 bekleme)</TM_Mastery_k_vowsil_swift>
+  <TM_Mastery_k_vowsil_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_vowsil_void>
+  <TM_Mastery_k_shbind_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_shbind_frugal>
+  <TM_Mastery_k_shbind_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_shbind_swift>
+  <TM_Mastery_k_shbind_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_shbind_void>
+  <TM_Mastery_k_darmbl_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_darmbl_heavy>
+  <TM_Mastery_k_darmbl_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_darmbl_swift>
+  <TM_Mastery_k_darmbl_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_darmbl_void>
+  <TM_Mastery_k_chpsht_heavy>Ağır Darbe (+%40 hasar)</TM_Mastery_k_chpsht_heavy>
+  <TM_Mastery_k_chpsht_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_chpsht_swift>
+  <TM_Mastery_k_chpsht_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_chpsht_void>
+  <TM_Mastery_k_mbane_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_mbane_frugal>
+  <TM_Mastery_k_mbane_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_mbane_swift>
+  <TM_Mastery_k_mbane_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_mbane_void>
+  <TM_Mastery_k_repos_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_repos_frugal>
+  <TM_Mastery_k_repos_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_repos_swift>
+  <TM_Mastery_k_repos_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_repos_void>
+  <TM_Mastery_k_ddagg_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_ddagg_heavy>
+  <TM_Mastery_k_ddagg_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_ddagg_swift>
+  <TM_Mastery_k_ddagg_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_ddagg_void>
+  <TM_Mastery_k_esurge_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_esurge_frugal>
+  <TM_Mastery_k_esurge_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_esurge_swift>
+  <TM_Mastery_k_esurge_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_esurge_void>
+  <TM_Mastery_k_expen_frugal>Tasarruflu Biçim (+20 dayanıklılık)</TM_Mastery_k_expen_frugal>
+  <TM_Mastery_k_expen_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_expen_swift>
+  <TM_Mastery_k_expen_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_expen_ley>
+  <TM_Mastery_k_aolgt_surge>Yaşam Dalgası (+6 dayanıklılık)</TM_Mastery_k_aolgt_surge>
+  <TM_Mastery_k_aolgt_swift>Hızlı Ritim (-%30 bekleme)</TM_Mastery_k_aolgt_swift>
+  <TM_Mastery_k_aolgt_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_aolgt_anima>
+  <TM_Mastery_k_wdark_surge>Yaşam Dalgası (+6 dayanıklılık)</TM_Mastery_k_wdark_surge>
+  <TM_Mastery_k_wdark_swift>Hızlı Ritim (-%30 bekleme)</TM_Mastery_k_wdark_swift>
+  <TM_Mastery_k_wdark_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_wdark_void>
+  <TM_Mastery_k_twil_surge>Yaşam Dalgası (+10 dayanıklılık)</TM_Mastery_k_twil_surge>
+  <TM_Mastery_k_twil_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_twil_swift>
+  <TM_Mastery_k_twil_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_twil_ley>
+  <TM_Mastery_k_dskst_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_dskst_frugal>
+  <TM_Mastery_k_dskst_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_dskst_swift>
+  <TM_Mastery_k_dskst_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_dskst_void>
+  <TM_Mastery_k_eclip_wide>Geniş Alan (+%20 yarıçap)</TM_Mastery_k_eclip_wide>
+  <TM_Mastery_k_eclip_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_eclip_swift>
+  <TM_Mastery_k_eclip_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_eclip_void>
+  <TM_Mastery_k_umbra_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_umbra_heavy>
+  <TM_Mastery_k_umbra_swift>Hızlı Ritim (-%22 dayanıklılık, -%30 bekleme)</TM_Mastery_k_umbra_swift>
+  <TM_Mastery_k_umbra_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_umbra_void>
+  <TM_Mastery_k_nfall_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_nfall_heavy>
+  <TM_Mastery_k_nfall_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_nfall_swift>
+  <TM_Mastery_k_nfall_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_nfall_void>
+  <TM_Mastery_k_labond_frugal>Tasarruflu Biçim (+6 dayanıklılık)</TM_Mastery_k_labond_frugal>
+  <TM_Mastery_k_labond_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_labond_swift>
+  <TM_Mastery_k_labond_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_labond_anima>
+  <TM_Mastery_k_astorm_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_astorm_heavy>
+  <TM_Mastery_k_astorm_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_astorm_wide>
+  <TM_Mastery_k_astorm_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_astorm_wild>
+  <TM_Mastery_k_disch_volt>Yüksek Voltaj (+%28 hasar)</TM_Mastery_k_disch_volt>
+  <TM_Mastery_k_disch_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_disch_swift>
+  <TM_Mastery_k_disch_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_disch_wild>
+  <TM_Mastery_k_levfl_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_levfl_frugal>
+  <TM_Mastery_k_levfl_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_levfl_swift>
+  <TM_Mastery_k_levfl_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_levfl_wild>
+  <TM_Mastery_k_tcall_volt>Yüksek Voltaj (+%30 hasar)</TM_Mastery_k_tcall_volt>
+  <TM_Mastery_k_tcall_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_tcall_swift>
+  <TM_Mastery_k_tcall_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_tcall_wild>
+  <TM_Mastery_k_fulmi_volt>Yüksek Voltaj (+%28 hasar)</TM_Mastery_k_fulmi_volt>
+  <TM_Mastery_k_fulmi_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_fulmi_swift>
+  <TM_Mastery_k_fulmi_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_fulmi_wild>
+  <TM_Mastery_k_taegs_firm>Sağlam Duruş (+14 dayanıklılık)</TM_Mastery_k_taegs_firm>
+  <TM_Mastery_k_taegs_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_taegs_swift>
+  <TM_Mastery_k_taegs_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_taegs_wild>
+  <TM_Mastery_k_chrsh_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_chrsh_heavy>
+  <TM_Mastery_k_chrsh_swift>Hızlı Ritim (-%22 mana, -%25 bekleme)</TM_Mastery_k_chrsh_swift>
+  <TM_Mastery_k_chrsh_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_chrsh_void>
+  <TM_Mastery_k_kneel_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_kneel_frugal>
+  <TM_Mastery_k_kneel_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_kneel_swift>
+  <TM_Mastery_k_kneel_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_kneel_ley>
+  <TM_Mastery_k_fact_ease>Kolay Toparlanma (+5 dayanıklılık)</TM_Mastery_k_fact_ease>
+  <TM_Mastery_k_fact_swift>Hızlı Ritim (-%30 bekleme)</TM_Mastery_k_fact_swift>
+  <TM_Mastery_k_fact_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_fact_gale>
+  <TM_Mastery_k_drnsh_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_drnsh_frugal>
+  <TM_Mastery_k_drnsh_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_drnsh_swift>
+  <TM_Mastery_k_drnsh_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_drnsh_void>
+  <TM_Mastery_k_hfire_heavy>Ağır Darbe (+%40 hasar)</TM_Mastery_k_hfire_heavy>
+  <TM_Mastery_k_hfire_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_hfire_swift>
+  <TM_Mastery_k_hfire_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_hfire_wild>
+  <TM_Mastery_k_unld_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_unld_heavy>
+  <TM_Mastery_k_unld_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_unld_swift>
+  <TM_Mastery_k_unld_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_unld_wild>
+  <TM_Mastery_k_djudgd_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_djudgd_heavy>
+  <TM_Mastery_k_djudgd_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_djudgd_swift>
+  <TM_Mastery_k_djudgd_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_djudgd_void>
+  <TM_Mastery_k_oitc_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_oitc_frugal>
+  <TM_Mastery_k_oitc_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_oitc_swift>
+  <TM_Mastery_k_oitc_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_oitc_ley>
+  <TM_Mastery_k_ghookd_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_ghookd_frugal>
+  <TM_Mastery_k_ghookd_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_ghookd_swift>
+  <TM_Mastery_k_ghookd_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_ghookd_gale>
+  <TM_Mastery_k_ssteal_frugal>Tasarruflu Biçim (+4 dayanıklılık)</TM_Mastery_k_ssteal_frugal>
+  <TM_Mastery_k_ssteal_swift>Hızlı Ritim (-%25 dayanıklılık)</TM_Mastery_k_ssteal_swift>
+  <TM_Mastery_k_ssteal_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_ssteal_void>
+  <TM_Mastery_k_absorb_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_absorb_frugal>
+  <TM_Mastery_k_absorb_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_absorb_swift>
+  <TM_Mastery_k_absorb_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_absorb_void>
+  <TM_Mastery_k_tease_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_tease_frugal>
+  <TM_Mastery_k_tease_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_tease_swift>
+  <TM_Mastery_k_tease_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_tease_void>
+  <TM_Mastery_k_scloak_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_scloak_frugal>
+  <TM_Mastery_k_scloak_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_scloak_swift>
+  <TM_Mastery_k_scloak_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_scloak_void>
+  <TM_Mastery_k_jump_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_jump_heavy>
+  <TM_Mastery_k_jump_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_jump_swift>
+  <TM_Mastery_k_jump_gale>Fırtına Seli (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_jump_gale>
+  <TM_Mastery_k_spine_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_spine_heavy>
+  <TM_Mastery_k_spine_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_spine_swift>
+  <TM_Mastery_k_spine_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_spine_wild>
+  <TM_Mastery_k_dfdive_scorch>Yakıcı Güç (+%28 hasar)</TM_Mastery_k_dfdive_scorch>
+  <TM_Mastery_k_dfdive_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_dfdive_wide>
+  <TM_Mastery_k_dfdive_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_dfdive_wild>
+  <TM_Mastery_k_spdive_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_spdive_frugal>
+  <TM_Mastery_k_spdive_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_spdive_swift>
+  <TM_Mastery_k_spdive_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_spdive_wild>
+  <TM_Mastery_k_mirdve_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_mirdve_heavy>
+  <TM_Mastery_k_mirdve_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_mirdve_wide>
+  <TM_Mastery_k_mirdve_gale>Fırtına Seli (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_mirdve_gale>
+  <TM_Mastery_k_sthrst_heavy>Ağır Darbe (+%35 hasar)</TM_Mastery_k_sthrst_heavy>
+  <TM_Mastery_k_sthrst_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_sthrst_swift>
+  <TM_Mastery_k_sthrst_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_sthrst_gale>
+  <TM_Mastery_k_disemb_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_disemb_heavy>
+  <TM_Mastery_k_disemb_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_disemb_swift>
+  <TM_Mastery_k_disemb_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_disemb_necro>
+  <TM_Mastery_k_geirs_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_geirs_frugal>
+  <TM_Mastery_k_geirs_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_geirs_swift>
+  <TM_Mastery_k_geirs_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_geirs_wild>
+  <TM_Mastery_k_ejump_frugal>Tasarruflu Biçim (+5 dayanıklılık)</TM_Mastery_k_ejump_frugal>
+  <TM_Mastery_k_ejump_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_ejump_swift>
+  <TM_Mastery_k_ejump_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_ejump_gale>
+  <TM_Mastery_k_botd_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_botd_frugal>
+  <TM_Mastery_k_botd_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_botd_swift>
+  <TM_Mastery_k_botd_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_botd_wild>
+  <TM_Mastery_k_sdive_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_sdive_heavy>
+  <TM_Mastery_k_sdive_wide>Geniş Alan (+%22 yarıçap, -%20 bekleme)</TM_Mastery_k_sdive_wide>
+  <TM_Mastery_k_sdive_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_sdive_wild>
+  <TM_Mastery_k_pickp_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_pickp_frugal>
+  <TM_Mastery_k_pickp_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_pickp_swift>
+  <TM_Mastery_k_pickp_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_pickp_void>
+  <TM_Mastery_k_reld_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_reld_frugal>
+  <TM_Mastery_k_reld_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_reld_swift>
+  <TM_Mastery_k_reld_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_reld_wild>
+  <TM_Mastery_k_acall_surge>Yaşam Dalgası (+10 dayanıklılık)</TM_Mastery_k_acall_surge>
+  <TM_Mastery_k_acall_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_acall_swift>
+  <TM_Mastery_k_acall_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_acall_ley>
+  <TM_Mastery_k_dzone_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_dzone_heavy>
+  <TM_Mastery_k_dzone_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_dzone_swift>
+  <TM_Mastery_k_dzone_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_dzone_wild>
+  <TM_Mastery_k_brsh_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_brsh_heavy>
+  <TM_Mastery_k_brsh_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_brsh_swift>
+  <TM_Mastery_k_brsh_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_brsh_wild>
+  <TM_Mastery_k_rdiv_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_rdiv_frugal>
+  <TM_Mastery_k_rdiv_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_rdiv_swift>
+  <TM_Mastery_k_rdiv_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_rdiv_wild>
+  <TM_Mastery_k_sbrk_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_sbrk_heavy>
+  <TM_Mastery_k_sbrk_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_sbrk_wide>
+  <TM_Mastery_k_sbrk_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_sbrk_wild>
+  <TM_Mastery_k_bshk_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_bshk_heavy>
+  <TM_Mastery_k_bshk_wide>Geniş Alan (+%25 yarıçap, -%25 bekleme)</TM_Mastery_k_bshk_wide>
+  <TM_Mastery_k_bshk_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_bshk_wild>
+  <TM_Mastery_k_jrip_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_jrip_heavy>
+  <TM_Mastery_k_jrip_swift>Hızlı Ritim (-%30 bekleme, +5 dayanıklılık)</TM_Mastery_k_jrip_swift>
+  <TM_Mastery_k_jrip_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_jrip_wild>
+  <TM_Mastery_k_nebula_firm>Sağlam Duruş (+8 dayanıklılık)</TM_Mastery_k_nebula_firm>
+  <TM_Mastery_k_nebula_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_nebula_swift>
+  <TM_Mastery_k_nebula_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_nebula_anima>
+  <TM_Mastery_k_hvel_surge>Yaşam Dalgası (+6 dayanıklılık)</TM_Mastery_k_hvel_surge>
+  <TM_Mastery_k_hvel_swift>Hızlı Ritim (-%30 bekleme)</TM_Mastery_k_hvel_swift>
+  <TM_Mastery_k_hvel_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_hvel_wild>
+  <TM_Mastery_k_contin_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_contin_heavy>
+  <TM_Mastery_k_contin_wide>Geniş Alan (+%25 yarıçap, -%25 dayanıklılık)</TM_Mastery_k_contin_wide>
+  <TM_Mastery_k_contin_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_contin_wild>
+  <TM_Mastery_k_sbol_surge>Yaşam Dalgası (+14 dayanıklılık)</TM_Mastery_k_sbol_surge>
+  <TM_Mastery_k_sbol_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_sbol_swift>
+  <TM_Mastery_k_sbol_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_sbol_anima>
+  <TM_Mastery_k_ddown_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_ddown_heavy>
+  <TM_Mastery_k_ddown_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_ddown_wide>
+  <TM_Mastery_k_ddown_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_ddown_wild>
+  <TM_Mastery_k_hksht_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_hksht_heavy>
+  <TM_Mastery_k_hksht_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_hksht_swift>
+  <TM_Mastery_k_hksht_gale>Fırtına Seli (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_hksht_gale>
+  <TM_Mastery_k_sndst_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_sndst_heavy>
+  <TM_Mastery_k_sndst_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_sndst_swift>
+  <TM_Mastery_k_sndst_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_sndst_wild>
+  <TM_Mastery_k_ngrit_firm>Sağlam Duruş (+8 dayanıklılık)</TM_Mastery_k_ngrit_firm>
+  <TM_Mastery_k_ngrit_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_ngrit_swift>
+  <TM_Mastery_k_ngrit_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_ngrit_anima>
+  <TM_Mastery_k_offst_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_offst_heavy>
+  <TM_Mastery_k_offst_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_offst_swift>
+  <TM_Mastery_k_offst_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_offst_void>
+  <TM_Mastery_k_hstabs_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_hstabs_heavy>
+  <TM_Mastery_k_hstabs_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_hstabs_swift>
+  <TM_Mastery_k_hstabs_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_hstabs_void>
+  <TM_Mastery_k_pbshn_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_pbshn_heavy>
+  <TM_Mastery_k_pbshn_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_pbshn_swift>
+  <TM_Mastery_k_pbshn_gale>Fırtına Seli (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_pbshn_gale>
+  <TM_Mastery_k_hobl_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_hobl_heavy>
+  <TM_Mastery_k_hobl_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_hobl_swift>
+  <TM_Mastery_k_hobl_gale>Fırtına Seli (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_hobl_gale>
+  <TM_Mastery_k_brarr_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_brarr_heavy>
+  <TM_Mastery_k_brarr_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_brarr_swift>
+  <TM_Mastery_k_brarr_gale>Fırtına Seli (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_brarr_gale>
+  <TM_Mastery_k_shsht_heavy>Ağır Darbe (+%35 hasar)</TM_Mastery_k_shsht_heavy>
+  <TM_Mastery_k_shsht_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_shsht_swift>
+  <TM_Mastery_k_shsht_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_shsht_void>
+  <TM_Mastery_k_suns_scorch>Yakıcı Güç (+%28 hasar)</TM_Mastery_k_suns_scorch>
+  <TM_Mastery_k_suns_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_suns_wide>
+  <TM_Mastery_k_suns_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_suns_wild>
+  <TM_Mastery_k_combs_scorch>Yakıcı Güç (+%25 hasar)</TM_Mastery_k_combs_scorch>
+  <TM_Mastery_k_combs_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_combs_wide>
+  <TM_Mastery_k_combs_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_combs_wild>
+  <TM_Mastery_k_gusta_surge>Yaşam Dalgası (+6 dayanıklılık)</TM_Mastery_k_gusta_surge>
+  <TM_Mastery_k_gusta_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_gusta_swift>
+  <TM_Mastery_k_gusta_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_gusta_gale>
+  <TM_Mastery_k_skirm_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_skirm_heavy>
+  <TM_Mastery_k_skirm_swift>Hızlı Ritim (-%30 bekleme)</TM_Mastery_k_skirm_swift>
+  <TM_Mastery_k_skirm_gale>Fırtına Seli (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_skirm_gale>
+  <TM_Mastery_k_rflame_surge>Yaşam Dalgası (+10 dayanıklılık)</TM_Mastery_k_rflame_surge>
+  <TM_Mastery_k_rflame_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_rflame_swift>
+  <TM_Mastery_k_rflame_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_rflame_wild>
+  <TM_Mastery_k_larrw_flare>Parlak Parlama (+%25 hasar)</TM_Mastery_k_larrw_flare>
+  <TM_Mastery_k_larrw_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_larrw_wide>
+  <TM_Mastery_k_larrw_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_larrw_anima>
+  <TM_Mastery_k_hotsh_volt>Yüksek Voltaj (+%30 hasar)</TM_Mastery_k_hotsh_volt>
+  <TM_Mastery_k_hotsh_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_hotsh_swift>
+  <TM_Mastery_k_hotsh_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_hotsh_wild>
+  <TM_Mastery_k_hblst_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_hblst_heavy>
+  <TM_Mastery_k_hblst_swift>Hızlı Ritim (-%25 dayanıklılık)</TM_Mastery_k_hblst_swift>
+  <TM_Mastery_k_hblst_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_hblst_wild>
+  <TM_Mastery_k_gauss_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_gauss_heavy>
+  <TM_Mastery_k_gauss_swift>Hızlı Ritim (-%25 dayanıklılık)</TM_Mastery_k_gauss_swift>
+  <TM_Mastery_k_gauss_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_gauss_void>
+  <TM_Mastery_k_drill_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_drill_heavy>
+  <TM_Mastery_k_drill_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_drill_swift>
+  <TM_Mastery_k_drill_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_drill_wild>
+  <TM_Mastery_k_dril2_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_dril2_heavy>
+  <TM_Mastery_k_dril2_wide>Geniş Alan (+%28 yarıçap, -%20 bekleme)</TM_Mastery_k_dril2_wide>
+  <TM_Mastery_k_dril2_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_dril2_wild>
+  <TM_Mastery_k_splsh_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_splsh_heavy>
+  <TM_Mastery_k_splsh_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_splsh_swift>
+  <TM_Mastery_k_splsh_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_splsh_wild>
+  <TM_Mastery_k_reass_surge>Yaşam Dalgası (+10 dayanıklılık)</TM_Mastery_k_reass_surge>
+  <TM_Mastery_k_reass_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_reass_swift>
+  <TM_Mastery_k_reass_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_reass_wild>
+  <TM_Mastery_k_creld_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_creld_surge>
+  <TM_Mastery_k_creld_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_creld_swift>
+  <TM_Mastery_k_creld_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_creld_wild>
+  <TM_Mastery_k_hgrz_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_hgrz_heavy>
+  <TM_Mastery_k_hgrz_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_hgrz_swift>
+  <TM_Mastery_k_hgrz_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_hgrz_void>
+  <TM_Mastery_k_deton_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_deton_heavy>
+  <TM_Mastery_k_deton_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_deton_wide>
+  <TM_Mastery_k_deton_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_deton_wild>
+  <TM_Mastery_k_nansht_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_nansht_surge>
+  <TM_Mastery_k_nansht_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_nansht_swift>
+  <TM_Mastery_k_nansht_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_nansht_anima>
+  <TM_Mastery_k_flspl_scorch>Yakıcı Güç (+%28 hasar)</TM_Mastery_k_flspl_scorch>
+  <TM_Mastery_k_flspl_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_flspl_swift>
+  <TM_Mastery_k_flspl_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_flspl_wild>
+  <TM_Mastery_k_bstab_surge>Yaşam Dalgası (+10 dayanıklılık)</TM_Mastery_k_bstab_surge>
+  <TM_Mastery_k_bstab_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_bstab_swift>
+  <TM_Mastery_k_bstab_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_bstab_wild>
+  <TM_Mastery_k_orit_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_orit_frugal>
+  <TM_Mastery_k_orit_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_orit_swift>
+  <TM_Mastery_k_orit_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_orit_necro>
+  <TM_Mastery_k_dgrsp_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_dgrsp_heavy>
+  <TM_Mastery_k_dgrsp_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_dgrsp_swift>
+  <TM_Mastery_k_dgrsp_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_dgrsp_necro>
+  <TM_Mastery_k_adran_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_adran_heavy>
+  <TM_Mastery_k_adran_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_adran_wide>
+  <TM_Mastery_k_adran_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_adran_necro>
+  <TM_Mastery_k_tbn_firm>Sağlam Duruş (+16 dayanıklılık)</TM_Mastery_k_tbn_firm>
+  <TM_Mastery_k_tbn_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_tbn_swift>
+  <TM_Mastery_k_tbn_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_tbn_necro>
+  <TM_Mastery_k_wwind_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_wwind_frugal>
+  <TM_Mastery_k_wwind_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_wwind_swift>
+  <TM_Mastery_k_wwind_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_wwind_gale>
+  <TM_Mastery_k_tomah_heavy>Ağır Darbe (+%32 hasar)</TM_Mastery_k_tomah_heavy>
+  <TM_Mastery_k_tomah_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_tomah_swift>
+  <TM_Mastery_k_tomah_wild>Yabani Dalga (+%15 hasar, Yabani Eter yayar)</TM_Mastery_k_tomah_wild>
+  <TM_Mastery_k_steye_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_steye_heavy>
+  <TM_Mastery_k_steye_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_steye_swift>
+  <TM_Mastery_k_steye_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_steye_wild>
+  <TM_Mastery_k_holmg_firm>Sağlam Duruş (+8 dayanıklılık)</TM_Mastery_k_holmg_firm>
+  <TM_Mastery_k_holmg_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_holmg_swift>
+  <TM_Mastery_k_holmg_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_holmg_anima>
+  <TM_Mastery_k_cfury_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_cfury_frugal>
+  <TM_Mastery_k_cfury_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_cfury_swift>
+  <TM_Mastery_k_cfury_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_cfury_void>
+  <TM_Mastery_k_equil_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_equil_frugal>
+  <TM_Mastery_k_equil_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_equil_swift>
+  <TM_Mastery_k_equil_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_equil_anima>
+  <TM_Mastery_k_rawin_firm>Sağlam Duruş (+8 dayanıklılık)</TM_Mastery_k_rawin_firm>
+  <TM_Mastery_k_rawin_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_rawin_swift>
+  <TM_Mastery_k_rawin_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_rawin_anima>
+  <TM_Mastery_k_repri_firm>Sağlam Duruş (+8 dayanıklılık)</TM_Mastery_k_repri_firm>
+  <TM_Mastery_k_repri_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_repri_swift>
+  <TM_Mastery_k_repri_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_repri_anima>
+  <TM_Mastery_k_fclv_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_fclv_heavy>
+  <TM_Mastery_k_fclv_swift>Hızlı Ritim (-%25 bekleme, +5 dayanıklılık)</TM_Mastery_k_fclv_swift>
+  <TM_Mastery_k_fclv_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_fclv_wild>
+  <TM_Mastery_k_upheav_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_upheav_heavy>
+  <TM_Mastery_k_upheav_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_upheav_wide>
+  <TM_Mastery_k_upheav_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_upheav_wild>
+  <TM_Mastery_k_shelt_firm>Sağlam Duruş (+8 dayanıklılık)</TM_Mastery_k_shelt_firm>
+  <TM_Mastery_k_shelt_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_shelt_swift>
+  <TM_Mastery_k_shelt_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_shelt_anima>
+  <TM_Mastery_k_onslt_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_onslt_heavy>
+  <TM_Mastery_k_onslt_wide>Geniş Alan (+%25 yarıçap, -%28 bekleme)</TM_Mastery_k_onslt_wide>
+  <TM_Mastery_k_onslt_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_onslt_wild>
+  <TM_Mastery_k_infurw_surge>Yaşam Dalgası (+10 dayanıklılık)</TM_Mastery_k_infurw_surge>
+  <TM_Mastery_k_infurw_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_infurw_swift>
+  <TM_Mastery_k_infurw_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_infurw_wild>
+  <TM_Mastery_k_ichaos_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_ichaos_heavy>
+  <TM_Mastery_k_ichaos_wide>Geniş Alan (+%25 yarıçap, -%25 bekleme)</TM_Mastery_k_ichaos_wide>
+  <TM_Mastery_k_ichaos_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_ichaos_wild>
+  <TM_Mastery_k_sioff_surge>Yaşam Dalgası (+12 dayanıklılık)</TM_Mastery_k_sioff_surge>
+  <TM_Mastery_k_sioff_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_sioff_swift>
+  <TM_Mastery_k_sioff_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_sioff_anima>
+  <TM_Mastery_k_interv_frugal>Tasarruflu Biçim (+6 dayanıklılık)</TM_Mastery_k_interv_frugal>
+  <TM_Mastery_k_interv_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_interv_swift>
+  <TM_Mastery_k_interv_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_interv_anima>
+  <TM_Mastery_k_clem_pure>Saf Kap (+14 dayanıklılık)</TM_Mastery_k_clem_pure>
+  <TM_Mastery_k_clem_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_clem_swift>
+  <TM_Mastery_k_clem_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_clem_anima>
+  <TM_Mastery_k_sentg_firm>Sağlam Duruş (+16 dayanıklılık)</TM_Mastery_k_sentg_firm>
+  <TM_Mastery_k_sentg_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_sentg_swift>
+  <TM_Mastery_k_sentg_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_sentg_anima>
+  <TM_Mastery_k_atone_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_atone_heavy>
+  <TM_Mastery_k_atone_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_atone_swift>
+  <TM_Mastery_k_atone_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_atone_anima>
+  <TM_Mastery_k_dveil_firm>Sağlam Duruş (+4 dayanıklılık)</TM_Mastery_k_dveil_firm>
+  <TM_Mastery_k_dveil_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_dveil_swift>
+  <TM_Mastery_k_dveil_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_dveil_anima>
+  <TM_Mastery_k_twill_surge>Yaşam Dalgası (+10 dayanıklılık)</TM_Mastery_k_twill_surge>
+  <TM_Mastery_k_twill_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_twill_swift>
+  <TM_Mastery_k_twill_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_twill_anima>
+  <TM_Mastery_k_requi_frugal>Tasarruflu Biçim (+16 dayanıklılık)</TM_Mastery_k_requi_frugal>
+  <TM_Mastery_k_requi_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_requi_swift>
+  <TM_Mastery_k_requi_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_requi_ley>
+  <TM_Mastery_k_confi_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_confi_heavy>
+  <TM_Mastery_k_confi_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_confi_wide>
+  <TM_Mastery_k_confi_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_confi_anima>
+  <TM_Mastery_k_epfrg_surge>Yaşam Dalgası (+12 dayanıklılık)</TM_Mastery_k_epfrg_surge>
+  <TM_Mastery_k_epfrg_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_epfrg_swift>
+  <TM_Mastery_k_epfrg_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_epfrg_wild>
+  <TM_Mastery_k_flcut_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_flcut_heavy>
+  <TM_Mastery_k_flcut_swift>Hızlı Ritim (-%25 dayanıklılık)</TM_Mastery_k_flcut_swift>
+  <TM_Mastery_k_flcut_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_flcut_wild>
+  <TM_Mastery_k_hlp_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_hlp_heavy>
+  <TM_Mastery_k_hlp_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_hlp_swift>
+  <TM_Mastery_k_hlp_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_hlp_wild>
+  <TM_Mastery_k_cburst_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_cburst_heavy>
+  <TM_Mastery_k_cburst_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_cburst_wide>
+  <TM_Mastery_k_cburst_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_cburst_wild>
+  <TM_Mastery_k_pblitz_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_pblitz_heavy>
+  <TM_Mastery_k_pblitz_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_pblitz_swift>
+  <TM_Mastery_k_pblitz_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_pblitz_wild>
+  <TM_Mastery_k_hshock_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_hshock_heavy>
+  <TM_Mastery_k_hshock_wide>Geniş Alan (+%22 yarıçap, -%20 bekleme)</TM_Mastery_k_hshock_wide>
+  <TM_Mastery_k_hshock_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_hshock_wild>
+  <TM_Mastery_k_ldisk_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_ldisk_heavy>
+  <TM_Mastery_k_ldisk_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_ldisk_swift>
+  <TM_Mastery_k_ldisk_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_ldisk_wild>
+  <TM_Mastery_k_coolb_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_coolb_frugal>
+  <TM_Mastery_k_coolb_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_coolb_swift>
+  <TM_Mastery_k_coolb_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_coolb_anima>
+  <TM_Mastery_k_copen_surge>Yaşam Dalgası (+10 dayanıklılık)</TM_Mastery_k_copen_surge>
+  <TM_Mastery_k_copen_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_copen_swift>
+  <TM_Mastery_k_copen_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_copen_wild>
+  <TM_Mastery_k_pwall_firm>Sağlam Duruş (+8 dayanıklılık)</TM_Mastery_k_pwall_firm>
+  <TM_Mastery_k_pwall_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_pwall_swift>
+  <TM_Mastery_k_pwall_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_pwall_anima>
+  <TM_Mastery_k_plcan_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_plcan_heavy>
+  <TM_Mastery_k_plcan_wide>Geniş Alan (+%22 yarıçap, -%20 bekleme)</TM_Mastery_k_plcan_wide>
+  <TM_Mastery_k_plcan_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_plcan_wild>
+  <TM_Mastery_k_apae_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_apae_frugal>
+  <TM_Mastery_k_apae_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_apae_swift>
+  <TM_Mastery_k_apae_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_apae_anima>
+  <TM_Mastery_k_mball_frugal>Tasarruflu Biçim (+20 dayanıklılık)</TM_Mastery_k_mball_frugal>
+  <TM_Mastery_k_mball_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_mball_swift>
+  <TM_Mastery_k_mball_ley>Ley Hattı Rezonansı (≥%60 Eterde +15 dayanıklılık, Anima Eteri yayar)</TM_Mastery_k_mball_ley>
+  <TM_Mastery_k_wmin_frugal>Tasarruflu Biçim (+20 dayanıklılık)</TM_Mastery_k_wmin_frugal>
+  <TM_Mastery_k_wmin_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_wmin_swift>
+  <TM_Mastery_k_wmin_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_wmin_gale>
+  <TM_Mastery_k_nminn_pure>Saf Kap (+12 dayanıklılık)</TM_Mastery_k_nminn_pure>
+  <TM_Mastery_k_nminn_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_nminn_swift>
+  <TM_Mastery_k_nminn_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_nminn_anima>
+  <TM_Mastery_k_empa_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_empa_frugal>
+  <TM_Mastery_k_empa_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_empa_swift>
+  <TM_Mastery_k_empa_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_empa_anima>
+  <TM_Mastery_k_swsng_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_swsng_frugal>
+  <TM_Mastery_k_swsng_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_swsng_swift>
+  <TM_Mastery_k_swsng_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_swsng_gale>
+  <TM_Mastery_k_misry_frugal>Tasarruflu Biçim (+4 dayanıklılık)</TM_Mastery_k_misry_frugal>
+  <TM_Mastery_k_misry_swift>Hızlı Ritim (-%25 dayanıklılık)</TM_Mastery_k_misry_swift>
+  <TM_Mastery_k_misry_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_misry_void>
+  <TM_Mastery_k_bursht_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_bursht_heavy>
+  <TM_Mastery_k_bursht_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_bursht_swift>
+  <TM_Mastery_k_bursht_gale>Fırtına Seli (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_bursht_gale>
+  <TM_Mastery_k_apexa_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_apexa_heavy>
+  <TM_Mastery_k_apexa_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_apexa_wide>
+  <TM_Mastery_k_apexa_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_apexa_anima>
+  <TM_Mastery_k_draw_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_draw_surge>
+  <TM_Mastery_k_draw_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_draw_swift>
+  <TM_Mastery_k_draw_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_draw_ley>
+  <TM_Mastery_k_spire_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_spire_surge>
+  <TM_Mastery_k_spire_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_spire_swift>
+  <TM_Mastery_k_spire_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_spire_wild>
+  <TM_Mastery_k_joker_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_joker_surge>
+  <TM_Mastery_k_joker_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_joker_swift>
+  <TM_Mastery_k_joker_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_joker_void>
+  <TM_Mastery_k_vcard_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_vcard_surge>
+  <TM_Mastery_k_vcard_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_vcard_swift>
+  <TM_Mastery_k_vcard_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_vcard_void>
+  <TM_Mastery_k_tbole_firm>Sağlam Duruş (+12 dayanıklılık)</TM_Mastery_k_tbole_firm>
+  <TM_Mastery_k_tbole_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_tbole_swift>
+  <TM_Mastery_k_tbole_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_tbole_anima>
+  <TM_Mastery_k_locr_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_locr_heavy>
+  <TM_Mastery_k_locr_wide>Geniş Alan (+%28 yarıçap, -%20 dayanıklılık)</TM_Mastery_k_locr_wide>
+  <TM_Mastery_k_locr_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_locr_necro>
+  <TM_Mastery_k_rroad_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_rroad_heavy>
+  <TM_Mastery_k_rroad_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_rroad_wide>
+  <TM_Mastery_k_rroad_ley>Ley Hattı Rezonansı (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_rroad_ley>
+  <TM_Mastery_k_dblst_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_dblst_heavy>
+  <TM_Mastery_k_dblst_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_dblst_wide>
+  <TM_Mastery_k_dblst_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_dblst_wild>
+  <TM_Mastery_k_jsht_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_jsht_heavy>
+  <TM_Mastery_k_jsht_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_jsht_wide>
+  <TM_Mastery_k_jsht_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_jsht_wild>
+  <TM_Mastery_k_hrock_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_hrock_heavy>
+  <TM_Mastery_k_hrock_wide>Geniş Alan (+%28 yarıçap, -%20 bekleme)</TM_Mastery_k_hrock_wide>
+  <TM_Mastery_k_hrock_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_hrock_wild>
+  <TM_Mastery_k_stifw_frugal>Tasarruflu Biçim (+16 dayanıklılık)</TM_Mastery_k_stifw_frugal>
+  <TM_Mastery_k_stifw_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_stifw_swift>
+  <TM_Mastery_k_stifw_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_stifw_void>
+  <TM_Mastery_k_hcook_warm>Sıcak Konfor (+5 dayanıklılık)</TM_Mastery_k_hcook_warm>
+  <TM_Mastery_k_hcook_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_hcook_swift>
+  <TM_Mastery_k_hcook_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_hcook_anima>
+  <TM_Mastery_k_mcook_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_mcook_frugal>
+  <TM_Mastery_k_mcook_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_mcook_swift>
+  <TM_Mastery_k_mcook_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_mcook_anima>
+  <TM_Mastery_k_hroast_warm>Sıcak Konfor (+5 dayanıklılık)</TM_Mastery_k_hroast_warm>
+  <TM_Mastery_k_hroast_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_hroast_swift>
+  <TM_Mastery_k_hroast_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_hroast_anima>
+  <TM_Mastery_k_coffee_perk>Canlandırıcı Etki (+6 dayanıklılık)</TM_Mastery_k_coffee_perk>
+  <TM_Mastery_k_coffee_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_coffee_swift>
+  <TM_Mastery_k_coffee_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_coffee_ley>
+  <TM_Mastery_k_sich_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_sich_frugal>
+  <TM_Mastery_k_sich_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_sich_swift>
+  <TM_Mastery_k_sich_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_sich_wild>
+  <TM_Mastery_k_ktoss_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_ktoss_frugal>
+  <TM_Mastery_k_ktoss_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_ktoss_swift>
+  <TM_Mastery_k_ktoss_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_ktoss_necro>
+  <TM_Mastery_k_scook_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_scook_frugal>
+  <TM_Mastery_k_scook_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_scook_swift>
+  <TM_Mastery_k_scook_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_scook_wild>
+  <TM_Mastery_k_bpros_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_bpros_frugal>
+  <TM_Mastery_k_bpros_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_bpros_swift>
+  <TM_Mastery_k_bpros_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_bpros_wild>
+  <TM_Mastery_k_llant_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_llant_frugal>
+  <TM_Mastery_k_llant_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_llant_swift>
+  <TM_Mastery_k_llant_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_llant_anima>
+  <TM_Mastery_k_mexp_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_mexp_frugal>
+  <TM_Mastery_k_mexp_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_mexp_swift>
+  <TM_Mastery_k_mexp_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_mexp_wild>
+  <TM_Mastery_k_ssupp_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_ssupp_frugal>
+  <TM_Mastery_k_ssupp_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_ssupp_swift>
+  <TM_Mastery_k_ssupp_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_ssupp_anima>
+  <TM_Mastery_k_caltr_heavy>Ağır Darbe (+%35 hasar)</TM_Mastery_k_caltr_heavy>
+  <TM_Mastery_k_caltr_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_caltr_wide>
+  <TM_Mastery_k_caltr_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_caltr_void>
+  <TM_Mastery_k_fsttr_scorch>Yakıcı Güç (+%30 hasar)</TM_Mastery_k_fsttr_scorch>
+  <TM_Mastery_k_fsttr_wide>Geniş Alan (+%28 yarıçap, -%22 bekleme)</TM_Mastery_k_fsttr_wide>
+  <TM_Mastery_k_fsttr_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_fsttr_wild>
+  <TM_Mastery_k_pclean_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_pclean_heavy>
+  <TM_Mastery_k_pclean_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_pclean_swift>
+  <TM_Mastery_k_pclean_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_pclean_void>
+  <TM_Mastery_k_calst_scorch>Yakıcı Güç (+%28 hasar)</TM_Mastery_k_calst_scorch>
+  <TM_Mastery_k_calst_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_calst_swift>
+  <TM_Mastery_k_calst_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_calst_wild>
+  <TM_Mastery_k_ambush_frugal>Tasarruflu Biçim (+22 dayanıklılık)</TM_Mastery_k_ambush_frugal>
+  <TM_Mastery_k_ambush_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_ambush_swift>
+  <TM_Mastery_k_ambush_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_ambush_void>
+  <TM_Mastery_k_ccol_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_ccol_frugal>
+  <TM_Mastery_k_ccol_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_ccol_swift>
+  <TM_Mastery_k_ccol_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_ccol_wild>
+  <TM_Mastery_k_tomnt_frugal>Tasarruflu Biçim (+16 dayanıklılık)</TM_Mastery_k_tomnt_frugal>
+  <TM_Mastery_k_tomnt_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_tomnt_swift>
+  <TM_Mastery_k_tomnt_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_tomnt_anima>
+  <TM_Mastery_k_rolgt_frugal>Tasarruflu Biçim (+16 dayanıklılık)</TM_Mastery_k_rolgt_frugal>
+  <TM_Mastery_k_rolgt_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_rolgt_swift>
+  <TM_Mastery_k_rolgt_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_rolgt_wild>
+  <TM_Mastery_k_pchg_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_pchg_frugal>
+  <TM_Mastery_k_pchg_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_pchg_swift>
+  <TM_Mastery_k_pchg_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_pchg_wild>
+  <TM_Mastery_k_aptrp_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_aptrp_frugal>
+  <TM_Mastery_k_aptrp_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_aptrp_swift>
+  <TM_Mastery_k_aptrp_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_aptrp_necro>
+  <TM_Mastery_k_bigone_frugal>Tasarruflu Biçim (+20 dayanıklılık)</TM_Mastery_k_bigone_frugal>
+  <TM_Mastery_k_bigone_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_bigone_swift>
+  <TM_Mastery_k_bigone_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_bigone_wild>
+  <TM_Mastery_k_ambushc_frugal>Tasarruflu Biçim (+16 dayanıklılık)</TM_Mastery_k_ambushc_frugal>
+  <TM_Mastery_k_ambushc_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_ambushc_swift>
+  <TM_Mastery_k_ambushc_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_ambushc_void>
+  <TM_Mastery_k_mspirt_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_mspirt_frugal>
+  <TM_Mastery_k_mspirt_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_mspirt_swift>
+  <TM_Mastery_k_mspirt_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_mspirt_anima>
+  <TM_Mastery_k_dmost_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_dmost_heavy>
+  <TM_Mastery_k_dmost_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_dmost_swift>
+  <TM_Mastery_k_dmost_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_dmost_wild>
+  <TM_Mastery_k_flup_scorch>Yakıcı Güç (+%28 hasar)</TM_Mastery_k_flup_scorch>
+  <TM_Mastery_k_flup_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_flup_swift>
+  <TM_Mastery_k_flup_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_flup_wild>
+  <TM_Mastery_k_lkick_volt>Yüksek Voltaj (+%28 hasar)</TM_Mastery_k_lkick_volt>
+  <TM_Mastery_k_lkick_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_lkick_swift>
+  <TM_Mastery_k_lkick_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_lkick_wild>
+  <TM_Mastery_k_tclap_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_tclap_heavy>
+  <TM_Mastery_k_tclap_wide>Geniş Alan (+%25 yarıçap, -%25 bekleme)</TM_Mastery_k_tclap_wide>
+  <TM_Mastery_k_tclap_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_tclap_wild>
+  <TM_Mastery_k_dwave_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_dwave_heavy>
+  <TM_Mastery_k_dwave_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_dwave_wide>
+  <TM_Mastery_k_dwave_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_dwave_wild>
+  <TM_Mastery_k_broth_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_broth_surge>
+  <TM_Mastery_k_broth_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_broth_swift>
+  <TM_Mastery_k_broth_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_broth_anima>
+  <TM_Mastery_k_hfist_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_hfist_surge>
+  <TM_Mastery_k_hfist_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_hfist_swift>
+  <TM_Mastery_k_hfist_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_hfist_gale>
+  <TM_Mastery_k_rbrk_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_rbrk_heavy>
+  <TM_Mastery_k_rbrk_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_rbrk_wide>
+  <TM_Mastery_k_rbrk_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_rbrk_wild>
+  <TM_Mastery_k_lancet_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_lancet_frugal>
+  <TM_Mastery_k_lancet_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_lancet_swift>
+  <TM_Mastery_k_lancet_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_lancet_necro>
+  <TM_Mastery_k_hstng_surge>Yaşam Dalgası (+6 dayanıklılık)</TM_Mastery_k_hstng_surge>
+  <TM_Mastery_k_hstng_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_hstng_swift>
+  <TM_Mastery_k_hstng_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_hstng_necro>
+  <TM_Mastery_k_darc_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_darc_heavy>
+  <TM_Mastery_k_darc_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_darc_swift>
+  <TM_Mastery_k_darc_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_darc_necro>
+  <TM_Mastery_k_gvine_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_gvine_heavy>
+  <TM_Mastery_k_gvine_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_gvine_swift>
+  <TM_Mastery_k_gvine_anima>Anima Lütfu (+%12 hasar, Anima Eteri yayar)</TM_Mastery_k_gvine_anima>
+  <TM_Mastery_k_fleaf_surge>Yaşam Dalgası (+6 dayanıklılık)</TM_Mastery_k_fleaf_surge>
+  <TM_Mastery_k_fleaf_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_fleaf_swift>
+  <TM_Mastery_k_fleaf_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_fleaf_anima>
+  <TM_Mastery_k_aswal_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_aswal_heavy>
+  <TM_Mastery_k_aswal_wide>Geniş Alan (+%25 yarıçap, -%25 bekleme)</TM_Mastery_k_aswal_wide>
+  <TM_Mastery_k_aswal_gale>Fırtına Seli (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_aswal_gale>
+  <TM_Mastery_k_vsurg_wide>Geniş Alan (+%20 yarıçap)</TM_Mastery_k_vsurg_wide>
+  <TM_Mastery_k_vsurg_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_vsurg_swift>
+  <TM_Mastery_k_vsurg_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_vsurg_anima>
+  <TM_Mastery_k_slife_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_slife_surge>
+  <TM_Mastery_k_slife_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_slife_swift>
+  <TM_Mastery_k_slife_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_slife_anima>
+  <TM_Mastery_k_bpch_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_bpch_surge>
+  <TM_Mastery_k_bpch_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_bpch_swift>
+  <TM_Mastery_k_bpch_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_bpch_anima>
+  <TM_Mastery_k_bstrm_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_bstrm_frugal>
+  <TM_Mastery_k_bstrm_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_bstrm_swift>
+  <TM_Mastery_k_bstrm_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_bstrm_gale>
+  <TM_Mastery_k_flnlf_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_flnlf_surge>
+  <TM_Mastery_k_flnlf_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_flnlf_swift>
+  <TM_Mastery_k_flnlf_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_flnlf_gale>
+  <TM_Mastery_k_rmpot_surge>Yaşam Dalgası (+12 dayanıklılık)</TM_Mastery_k_rmpot_surge>
+  <TM_Mastery_k_rmpot_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_rmpot_swift>
+  <TM_Mastery_k_rmpot_ley>Ley Hattı Rezonansı (Anima Eteri yayar)</TM_Mastery_k_rmpot_ley>
+  <TM_Mastery_k_cplant_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_cplant_frugal>
+  <TM_Mastery_k_cplant_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_cplant_swift>
+  <TM_Mastery_k_cplant_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_cplant_necro>
+  <TM_Mastery_k_cbldg_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_cbldg_frugal>
+  <TM_Mastery_k_cbldg_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_cbldg_swift>
+  <TM_Mastery_k_cbldg_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_cbldg_necro>
+  <TM_Mastery_k_digst_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_digst_surge>
+  <TM_Mastery_k_digst_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_digst_swift>
+  <TM_Mastery_k_digst_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_digst_necro>
+  <TM_Mastery_k_regur_surge>Yaşam Dalgası (+6 dayanıklılık)</TM_Mastery_k_regur_surge>
+  <TM_Mastery_k_regur_swift>Hızlı Ritim (-%30 bekleme)</TM_Mastery_k_regur_swift>
+  <TM_Mastery_k_regur_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_regur_necro>
+  <TM_Mastery_k_liqf_surge>Yaşam Dalgası (+6 dayanıklılık)</TM_Mastery_k_liqf_surge>
+  <TM_Mastery_k_liqf_swift>Hızlı Ritim (-%30 bekleme)</TM_Mastery_k_liqf_swift>
+  <TM_Mastery_k_liqf_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_liqf_necro>
+  <TM_Mastery_k_cspit_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_cspit_heavy>
+  <TM_Mastery_k_cspit_wide>Geniş Alan (+%25 yarıçap, -%28 bekleme)</TM_Mastery_k_cspit_wide>
+  <TM_Mastery_k_cspit_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_cspit_necro>
+  <TM_Mastery_k_2stom_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_2stom_surge>
+  <TM_Mastery_k_2stom_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_2stom_swift>
+  <TM_Mastery_k_2stom_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_2stom_necro>
+  <TM_Mastery_k_lart_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_lart_heavy>
+  <TM_Mastery_k_lart_wide>Geniş Alan (+%22 yarıçap, -%22 bekleme)</TM_Mastery_k_lart_wide>
+  <TM_Mastery_k_lart_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_lart_necro>
+  <TM_Mastery_k_toglut_surge>Yaşam Dalgası (+5 dayanıklılık)</TM_Mastery_k_toglut_surge>
+  <TM_Mastery_k_toglut_swift>Hızlı Ritim (-%30 bekleme)</TM_Mastery_k_toglut_swift>
+  <TM_Mastery_k_toglut_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_toglut_necro>
+  <TM_Mastery_k_eaps_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_eaps_heavy>
+  <TM_Mastery_k_eaps_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_eaps_swift>
+  <TM_Mastery_k_eaps_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_eaps_void>
+  <TM_Mastery_k_fshotm_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_fshotm_heavy>
+  <TM_Mastery_k_fshotm_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_fshotm_wide>
+  <TM_Mastery_k_fshotm_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_fshotm_wild>
+  <TM_Mastery_k_strsh_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_strsh_heavy>
+  <TM_Mastery_k_strsh_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_strsh_wide>
+  <TM_Mastery_k_strsh_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_strsh_wild>
+  <TM_Mastery_k_dstab_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_dstab_frugal>
+  <TM_Mastery_k_dstab_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_dstab_swift>
+  <TM_Mastery_k_dstab_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_dstab_void>
+  <TM_Mastery_k_hkshtb_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_hkshtb_frugal>
+  <TM_Mastery_k_hkshtb_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_hkshtb_swift>
+  <TM_Mastery_k_hkshtb_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_hkshtb_gale>
+  <TM_Mastery_k_nbull_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_nbull_heavy>
+  <TM_Mastery_k_nbull_swift>Hızlı Ritim (-%30 bekleme, +6 dayanıklılık)</TM_Mastery_k_nbull_swift>
+  <TM_Mastery_k_nbull_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_nbull_void>
+  <TM_Mastery_k_blkpwd_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_blkpwd_heavy>
+  <TM_Mastery_k_blkpwd_wide>Geniş Alan (+%25 yarıçap, -%25 bekleme)</TM_Mastery_k_blkpwd_wide>
+  <TM_Mastery_k_blkpwd_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_blkpwd_wild>
+  <TM_Mastery_k_fsalvo_surge>Yaşam Dalgası (+14 dayanıklılık)</TM_Mastery_k_fsalvo_surge>
+  <TM_Mastery_k_fsalvo_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_fsalvo_swift>
+  <TM_Mastery_k_fsalvo_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_fsalvo_wild>
+  <TM_Mastery_k_oemp_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_oemp_heavy>
+  <TM_Mastery_k_oemp_wide>Geniş Alan (+%18 yarıçap, -%20 bekleme)</TM_Mastery_k_oemp_wide>
+  <TM_Mastery_k_oemp_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_oemp_wild>
+  <TM_Mastery_k_qreld_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_qreld_frugal>
+  <TM_Mastery_k_qreld_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_qreld_swift>
+  <TM_Mastery_k_qreld_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_qreld_gale>
+  <TM_Mastery_k_tdive_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_tdive_frugal>
+  <TM_Mastery_k_tdive_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_tdive_swift>
+  <TM_Mastery_k_tdive_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_tdive_gale>
+  <TM_Mastery_k_ggren_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_ggren_heavy>
+  <TM_Mastery_k_ggren_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_ggren_wide>
+  <TM_Mastery_k_ggren_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_ggren_necro>
+  <TM_Mastery_k_fmj_surge>Yaşam Dalgası (+6 dayanıklılık)</TM_Mastery_k_fmj_surge>
+  <TM_Mastery_k_fmj_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_fmj_swift>
+  <TM_Mastery_k_fmj_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_fmj_void>
+  <TM_Mastery_k_volley_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_volley_heavy>
+  <TM_Mastery_k_volley_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_volley_swift>
+  <TM_Mastery_k_volley_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_volley_wild>
+  <TM_Mastery_k_bstrmg_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_bstrmg_heavy>
+  <TM_Mastery_k_bstrmg_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_bstrmg_swift>
+  <TM_Mastery_k_bstrmg_void>Hiçlik Sisi (+%12 hasar, Hiçlik Eteri yayar)</TM_Mastery_k_bstrmg_void>
+  <TM_Mastery_k_bzone_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_bzone_heavy>
+  <TM_Mastery_k_bzone_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_bzone_swift>
+  <TM_Mastery_k_bzone_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_bzone_wild>
+  <TM_Mastery_k_cfire_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_cfire_frugal>
+  <TM_Mastery_k_cfire_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_cfire_swift>
+  <TM_Mastery_k_cfire_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_cfire_wild>
+  <TM_Mastery_k_nseek_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_nseek_frugal>
+  <TM_Mastery_k_nseek_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_nseek_swift>
+  <TM_Mastery_k_nseek_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_nseek_void>
+  <TM_Mastery_k_gflm_scorch>Yakıcı Güç (+%30 hasar)</TM_Mastery_k_gflm_scorch>
+  <TM_Mastery_k_gflm_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_gflm_wide>
+  <TM_Mastery_k_gflm_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_gflm_wild>
+  <TM_Mastery_k_brkstp_surge>Yaşam Dalgası (+5 dayanıklılık)</TM_Mastery_k_brkstp_surge>
+  <TM_Mastery_k_brkstp_swift>Hızlı Ritim (-%30 bekleme)</TM_Mastery_k_brkstp_swift>
+  <TM_Mastery_k_brkstp_gale>Fırtına Seli (Yabani Eter yayar)</TM_Mastery_k_brkstp_gale>
+  <TM_Mastery_k_brchfr_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_brchfr_heavy>
+  <TM_Mastery_k_brchfr_wide>Geniş Alan (+%25 yarıçap, -%20 bekleme)</TM_Mastery_k_brchfr_wide>
+  <TM_Mastery_k_brchfr_wild>Yabani Dalga (+%12 hasar, Yabani Eter yayar)</TM_Mastery_k_brchfr_wild>
+  <TM_Mastery_k_todc_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_todc_surge>
+  <TM_Mastery_k_todc_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_todc_swift>
+  <TM_Mastery_k_todc_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_todc_necro>
+  <TM_Mastery_k_serenc_calm>Sakin Tempo (+8 dayanıklılık)</TM_Mastery_k_serenc_calm>
+  <TM_Mastery_k_serenc_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_serenc_swift>
+  <TM_Mastery_k_serenc_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_serenc_anima>
+  <TM_Mastery_k_fawc_frugal>Tasarruflu Biçim (+18 dayanıklılık)</TM_Mastery_k_fawc_frugal>
+  <TM_Mastery_k_fawc_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_fawc_swift>
+  <TM_Mastery_k_fawc_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_fawc_wild>
+  <TM_Mastery_k_provkc_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_provkc_frugal>
+  <TM_Mastery_k_provkc_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_provkc_swift>
+  <TM_Mastery_k_provkc_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_provkc_void>
+  <TM_Mastery_k_dnegc_frugal>Tasarruflu Biçim (+22 dayanıklılık)</TM_Mastery_k_dnegc_frugal>
+  <TM_Mastery_k_dnegc_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_dnegc_swift>
+  <TM_Mastery_k_dnegc_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_dnegc_anima>
+  <TM_Mastery_k_hastec_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_hastec_frugal>
+  <TM_Mastery_k_hastec_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_hastec_swift>
+  <TM_Mastery_k_hastec_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_hastec_wild>
+  <TM_Mastery_k_shroud_firm>Sağlam Duruş (+5 dayanıklılık)</TM_Mastery_k_shroud_firm>
+  <TM_Mastery_k_shroud_drain>Eter Çekişi (+6 dayanıklılık, Eter tüketir)</TM_Mastery_k_shroud_drain>
+  <TM_Mastery_k_shroud_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_shroud_necro>
+  <TM_Mastery_k_cspitb_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_cspitb_heavy>
+  <TM_Mastery_k_cspitb_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_cspitb_swift>
+  <TM_Mastery_k_cspitb_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_cspitb_necro>
+  <TM_Mastery_k_unmend_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_unmend_surge>
+  <TM_Mastery_k_unmend_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_unmend_swift>
+  <TM_Mastery_k_unmend_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_unmend_necro>
+  <TM_Mastery_k_seatr_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_seatr_surge>
+  <TM_Mastery_k_seatr_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_seatr_swift>
+  <TM_Mastery_k_seatr_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_seatr_necro>
+  <TM_Mastery_k_plunge_heavy>Ağır Darbe (+%30 hasar)</TM_Mastery_k_plunge_heavy>
+  <TM_Mastery_k_plunge_wide>Geniş Alan (+%28 yarıçap, -%25 bekleme)</TM_Mastery_k_plunge_wide>
+  <TM_Mastery_k_plunge_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_plunge_necro>
+  <TM_Mastery_k_bweap_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_bweap_surge>
+  <TM_Mastery_k_bweap_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_bweap_swift>
+  <TM_Mastery_k_bweap_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_bweap_necro>
+  <TM_Mastery_k_syphs_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_syphs_heavy>
+  <TM_Mastery_k_syphs_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_syphs_wide>
+  <TM_Mastery_k_syphs_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_syphs_necro>
+  <TM_Mastery_k_ldead_firm>Sağlam Duruş (+12 dayanıklılık)</TM_Mastery_k_ldead_firm>
+  <TM_Mastery_k_ldead_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_ldead_swift>
+  <TM_Mastery_k_ldead_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_ldead_necro>
+  <TM_Mastery_k_quiet_wide>Geniş Alan (+%30 yarıçap)</TM_Mastery_k_quiet_wide>
+  <TM_Mastery_k_quiet_swift>Hızlı Ritim (-%28 bekleme)</TM_Mastery_k_quiet_swift>
+  <TM_Mastery_k_quiet_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_quiet_necro>
+  <TM_Mastery_k_rfist_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_rfist_frugal>
+  <TM_Mastery_k_rfist_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_rfist_swift>
+  <TM_Mastery_k_rfist_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_rfist_wild>
+  <TM_Mastery_k_geart_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_geart_frugal>
+  <TM_Mastery_k_geart_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_geart_swift>
+  <TM_Mastery_k_geart_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_geart_wild>
+  <TM_Mastery_k_erush_wide>Geniş Alan (+%25 yarıçap)</TM_Mastery_k_erush_wide>
+  <TM_Mastery_k_erush_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_erush_swift>
+  <TM_Mastery_k_erush_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_erush_anima>
+  <TM_Mastery_k_aoert_firm>Sağlam Duruş (+12 dayanıklılık)</TM_Mastery_k_aoert_firm>
+  <TM_Mastery_k_aoert_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_aoert_swift>
+  <TM_Mastery_k_aoert_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_aoert_anima>
+  <TM_Mastery_k_mshld_firm>Sağlam Duruş (+4 dayanıklılık)</TM_Mastery_k_mshld_firm>
+  <TM_Mastery_k_mshld_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_mshld_swift>
+  <TM_Mastery_k_mshld_wild>Yabani Dalga (Yabani Eter yayar)</TM_Mastery_k_mshld_wild>
+  <TM_Mastery_k_mgelc_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_mgelc_frugal>
+  <TM_Mastery_k_mgelc_swift>Hızlı Ritim (-%20 dayanıklılık, -%25 bekleme)</TM_Mastery_k_mgelc_swift>
+  <TM_Mastery_k_mgelc_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_mgelc_anima>
+  <TM_Mastery_k_vexh_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_vexh_surge>
+  <TM_Mastery_k_vexh_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_vexh_swift>
+  <TM_Mastery_k_vexh_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_vexh_necro>
+  <TM_Mastery_k_inj_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_inj_heavy>
+  <TM_Mastery_k_inj_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_inj_swift>
+  <TM_Mastery_k_inj_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_inj_necro>
+  <TM_Mastery_k_mhook_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_mhook_frugal>
+  <TM_Mastery_k_mhook_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_mhook_swift>
+  <TM_Mastery_k_mhook_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_mhook_necro>
+  <TM_Mastery_k_fumig_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_fumig_heavy>
+  <TM_Mastery_k_fumig_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_fumig_wide>
+  <TM_Mastery_k_fumig_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_fumig_necro>
+  <TM_Mastery_k_tbarr_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_tbarr_frugal>
+  <TM_Mastery_k_tbarr_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_tbarr_swift>
+  <TM_Mastery_k_tbarr_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_tbarr_necro>
+  <TM_Mastery_k_gcan_heavy>Ağır Darbe (+%28 hasar)</TM_Mastery_k_gcan_heavy>
+  <TM_Mastery_k_gcan_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_gcan_wide>
+  <TM_Mastery_k_gcan_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_gcan_necro>
+  <TM_Mastery_k_cchg_heavy_ch>Ağır Darbe (+%28 hasar)</TM_Mastery_k_cchg_heavy_ch>
+  <TM_Mastery_k_cchg_wide_ch>Geniş Alan (+%25 yarıçap, -%25 bekleme)</TM_Mastery_k_cchg_wide_ch>
+  <TM_Mastery_k_cchg_necro_ch>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_cchg_necro_ch>
+  <TM_Mastery_k_shim_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_shim_frugal>
+  <TM_Mastery_k_shim_swift>Hızlı Ritim (-%25 dayanıklılık, -%25 bekleme)</TM_Mastery_k_shim_swift>
+  <TM_Mastery_k_shim_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_shim_necro>
+  <TM_Mastery_k_qvent_surge>Yaşam Dalgası (+8 dayanıklılık)</TM_Mastery_k_qvent_surge>
+  <TM_Mastery_k_qvent_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_qvent_swift>
+  <TM_Mastery_k_qvent_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_qvent_necro>
+  <TM_Mastery_k_regul_surge>Yaşam Dalgası (+10 dayanıklılık)</TM_Mastery_k_regul_surge>
+  <TM_Mastery_k_regul_swift>Hızlı Ritim (-%25 bekleme)</TM_Mastery_k_regul_swift>
+  <TM_Mastery_k_regul_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_regul_anima>
+  <TM_Mastery_k_noxbl_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_noxbl_heavy>
+  <TM_Mastery_k_noxbl_wide>Geniş Alan (+%22 yarıçap, -%22 bekleme)</TM_Mastery_k_noxbl_wide>
+  <TM_Mastery_k_noxbl_necro>Nekrotik Miasma (+%12 hasar, Nekrotik Eter yayar)</TM_Mastery_k_noxbl_necro>
+  <TM_Mastery_k_juggr_firm>Sağlam Duruş (+14 dayanıklılık)</TM_Mastery_k_juggr_firm>
+  <TM_Mastery_k_juggr_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_juggr_swift>
+  <TM_Mastery_k_juggr_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_juggr_necro>
+  <TM_Mastery_k_rolgt_exp_f>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_rolgt_exp_f>
+  <TM_Mastery_k_rolgt_exp_s>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_rolgt_exp_s>
+  <TM_Mastery_k_rolgt_exp_a>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_rolgt_exp_a>
+  <TM_Mastery_k_cure_frugal>Tasarruflu Biçim (+14 dayanıklılık)</TM_Mastery_k_cure_frugal>
+  <TM_Mastery_k_cure_swift>Hızlı Ritim (-%22 dayanıklılık, -%25 bekleme)</TM_Mastery_k_cure_swift>
+  <TM_Mastery_k_cure_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_cure_anima>
+  <TM_Mastery_k_rodrk_frugal>Tasarruflu Biçim (+12 dayanıklılık)</TM_Mastery_k_rodrk_frugal>
+  <TM_Mastery_k_rodrk_drain>Eter Çekişi (-%25 dayanıklılık, Eter tüketir)</TM_Mastery_k_rodrk_drain>
+  <TM_Mastery_k_rodrk_necro>Nekrotik Miasma (Nekrotik Eter yayar)</TM_Mastery_k_rodrk_necro>
+  <TM_Mastery_k_srush_frugal>Tasarruflu Biçim (+10 dayanıklılık)</TM_Mastery_k_srush_frugal>
+  <TM_Mastery_k_srush_swift>Hızlı Ritim (-%25 dayanıklılık, -%28 bekleme)</TM_Mastery_k_srush_swift>
+  <TM_Mastery_k_srush_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_srush_void>
+  <TM_Mastery_k_forag_ease>Kolay Toparlanma (+5 dayanıklılık)</TM_Mastery_k_forag_ease>
+  <TM_Mastery_k_forag_swift>Hızlı Ritim (-%30 bekleme)</TM_Mastery_k_forag_swift>
+  <TM_Mastery_k_forag_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_forag_anima>
+  <TM_Mastery_k_sdrop_heavy>Ağır Darbe (+%25 hasar)</TM_Mastery_k_sdrop_heavy>
+  <TM_Mastery_k_sdrop_wide>Geniş Alan (+%25 yarıçap, -%25 bekleme)</TM_Mastery_k_sdrop_wide>
+  <TM_Mastery_k_sdrop_anima>Anima Lütfu (Anima Eteri yayar)</TM_Mastery_k_sdrop_anima>
+  <TM_Mastery_k_caltr2_heavy>Ağır Darbe (+%35 hasar)</TM_Mastery_k_caltr2_heavy>
+  <TM_Mastery_k_caltr2_wide>Geniş Alan (+%25 yarıçap, -%22 bekleme)</TM_Mastery_k_caltr2_wide>
+  <TM_Mastery_k_caltr2_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_caltr2_void>
+  <TM_Mastery_k_kshstep_frugal>Tasarruflu Biçim (+8 dayanıklılık)</TM_Mastery_k_kshstep_frugal>
+  <TM_Mastery_k_kshstep_swift>Hızlı Ritim (-%22 dayanıklılık, -%28 bekleme)</TM_Mastery_k_kshstep_swift>
+  <TM_Mastery_k_kshstep_void>Hiçlik Sisi (Hiçlik Eteri yayar)</TM_Mastery_k_kshstep_void>
+</LanguageData>

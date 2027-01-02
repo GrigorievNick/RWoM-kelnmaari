@@ -309,7 +309,8 @@ namespace TorannMagic.ClassProgression
             var active = pawn.health.hediffSet.GetFirstHediffOfDef(def);
             if (active?.TryGetComp<HediffComp_SpiritCastOrigin>()?.Projected == true)
                 pawn.health.RemoveHediff(active);
-            HealthUtility.AdjustSeverity(pawn, def, 1f);
+            float manSev = SpellMastery.ActiveIdForDefName(pawn, "TM_GladiatorManeuver") == "gladman_drive" ? 1.40f : 1f;
+            HealthUtility.AdjustSeverity(pawn, def, manSev);
             return true;
         }
     }

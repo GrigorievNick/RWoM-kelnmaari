@@ -84,7 +84,8 @@ namespace TorannMagic
                     var owner = SkillOwner;
                     if (owner == null) { Destroy(); return; }
                     bool foreign = victim.Faction != owner.Faction;
-                    int stun = Mathf.RoundToInt((foreign ? 4f : 1f) * (2 + def.projectile.GetDamageAmount(1,null) + pwrVal) * arcaneDmg);
+                    string psM = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_PsychicShock");
+                    int stun = Mathf.RoundToInt((foreign ? 4f : 1f) * (2 + def.projectile.GetDamageAmount(1,null) + pwrVal) * arcaneDmg * (psM == "psyshock_surge" ? 1.30f : 1f));
                     damageEntities(victim,null,stun,DamageDefOf.Stun);
                     if (!victim.Dead && victim.RaceProps.IsFlesh && Rand.Chance(victim.GetStatValue(StatDefOf.PsychicSensitivity,false)) &&
                         shockedPawns.Add(victim.thingIDNumber))
@@ -96,7 +97,8 @@ namespace TorannMagic
                     }
                 }
                 int count = explosionCenters.Count;
-                int maxRadius = (count <= 3 ? 6 : count <= 5 ? 5 : count <= 7 ? 4 : 3) + verVal;
+                int maxRadius = (count <= 3 ? 6 : count <= 5 ? 5 : count <= 7 ? 4 : 3) + verVal
+                    + (ClassProgression.SpellMastery.ActiveIdForDefName(SkillOwner, "TM_PsychicShock") == "psyshock_wide" ? 2 : 0);
                 if (++explosionRadii[i] <= maxRadius) i++;
                 else
                 {

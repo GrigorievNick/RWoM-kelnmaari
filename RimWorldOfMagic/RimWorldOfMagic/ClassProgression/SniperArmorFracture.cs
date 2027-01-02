@@ -29,6 +29,7 @@ namespace TorannMagic.ClassProgression
         {
             damageRank = FiniteSkillTrees.Rank(TechniqueOwner(launcher), "TM_SniperArmorFracture", 0);
             rank = SniperTraining.Rank(TechniqueOwner(launcher), breach: true);
+            if (SpellMastery.ActiveIdForDefName(TechniqueOwner(launcher), "TM_SniperArmorFracture") == "frac_deep") rank += 1;
             base.Launch(launcher, origin, usedTarget, intendedTarget, hitFlags, preventFriendlyFire, equipment, targetCoverDef);
         }
 

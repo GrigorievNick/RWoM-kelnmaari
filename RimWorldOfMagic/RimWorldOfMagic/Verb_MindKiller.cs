@@ -31,10 +31,11 @@ namespace TorannMagic
                     pwrVal = TM_Calc.GetSkillPowerLevel(owner, this.Ability.Def as TMAbilityDef, false);
                     verVal = TM_Calc.GetSkillVersatilityLevel(owner, this.Ability.Def as TMAbilityDef, false);
                 }
-                float radius = 15f + verVal * 2;
+                string mkM = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_MindKiller");
+                float radius = (15f + verVal * 2) * (mkM == "mindkill_wide" ? 1.25f : 1f);
                 float penetrationChance = .5f + verVal * .1f;
                 int targetsMax = 8 + pwrVal * 2;
-                float maxMoodBurn = .3f + (pwrVal * .08f);
+                float maxMoodBurn = (.3f + (pwrVal * .08f)) * (mkM == "mindkill_dread" ? 1.35f : 1f);
 
                 SoundInfo info = SoundInfo.InMap(new TargetInfo(caster.Position, caster.Map, false), MaintenanceType.None);
                 info.volumeFactor = .8f;

@@ -59,7 +59,9 @@ namespace TorannMagic
 
         public void ShatterTerrain(IntVec3 center, TerrainDef terrainDef)
         {
-            List<IntVec3> cellList = GenRadial.RadialCellsAround(center, 2f, true).ToList();
+            var owner = ClassProgression.SpiritRebirthCasting.SkillOwner(CasterPawn, Ability);
+            float radius = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_EarthSprites") == "sprites_delve" ? 3f : 2f;
+            List<IntVec3> cellList = GenRadial.RadialCellsAround(center, radius, true).ToList();
             Building bldg = null;
             TerrainDef terrain = null;
             for (int i = 0; i < cellList.Count; i++)

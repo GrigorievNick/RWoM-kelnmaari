@@ -406,7 +406,9 @@ namespace TorannMagic
             try
             {
                 SoundDefOf.Ambient_AltitudeWind.sustainFadeoutTime.Equals(30.0f);
-                this.FireExplosion(pwrVal, verVal, base.Position, base.Map, (1.2f + (float)(verVal * .8f)));
+                string vcM = ClassProgression.SpellMastery.ActiveIdForDefName(spellOwner ?? pawn, "TM_ValiantCharge");
+                float vcRad = (1.2f + (float)(verVal * .8f)) * (vcM == "valiant_blitz" ? 1.25f : 1f);
+                this.FireExplosion(pwrVal, verVal, base.Position, base.Map, vcRad);
                 if (!pawn.IsColonist)
                 {
                     this.FireExplosion(3, 3, base.Position, base.Map, (1.2f + (float)(3 * .8f)));
@@ -441,7 +443,8 @@ namespace TorannMagic
             try
             {
                 TM_Action.SearchAndTaunt(passenger, 3f, 5, .7f);
-                HealthUtility.AdjustSeverity(passenger, TorannMagicDefOf.TM_HediffShield, .25f);
+                float vcShield = ClassProgression.SpellMastery.ActiveIdForDefName(spellOwner ?? passenger, "TM_ValiantCharge") == "valiant_impact" ? 0.40f : .25f;
+                HealthUtility.AdjustSeverity(passenger, TorannMagicDefOf.TM_HediffShield, vcShield);
             }
             finally
             {

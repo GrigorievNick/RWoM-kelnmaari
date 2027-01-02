@@ -23,7 +23,9 @@ namespace TorannMagic
             if (owner.story?.traits?.HasTrait(TorannMagicDefOf.Faceless) == true)
                 power = owner.GetCompAbilityUserMight()?.MightData.MightPowerSkill_Mimic.FirstOrDefault(x => x.label == "TM_Mimic_pwr")?.level ?? 0;
             int gift = data.MagicPowerSkill_BloodGift.FirstOrDefault(x => x.label == "TM_BloodGift_pwr")?.level ?? 0;
-            float strength = (.5f + .1f * power) * comp.arcaneDmg * (1f + .1f * gift);
+            string mastery = SpellMastery.ActiveIdForDefName(owner, "TM_BloodForBlood");
+            float strMult = mastery == "bfb_drain" ? 1.35f : mastery == "bfb_miasma" ? 1.15f : 1f;
+            float strength = (.5f + .1f * power) * comp.arcaneDmg * (1f + .1f * gift) * strMult;
             HealthUtility.AdjustSeverity(victim, TorannMagicDefOf.TM_BloodForBloodHD, strength);
             var link = victim.health.hediffSet.GetFirstHediffOfDef(TorannMagicDefOf.TM_BloodForBloodHD)?.TryGetComp<HediffComp_BloodForBlood>();
             if (link == null) return false;

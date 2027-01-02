@@ -28,6 +28,7 @@ namespace TorannMagic
             var comp = skillOwner?.GetCompAbilityUserMagic();
             if (comp == null) return false;
             int verVal = comp.MagicData.MagicPowerSkill_BloodGift.FirstOrDefault(x => x.label == "TM_BloodGift_ver")?.level ?? 0;
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(skillOwner, "TM_BloodGift");
             int bloodGain = 0;
             List<BodyPartRecord> bodyparts = new List<BodyPartRecord>();
             bodyparts.Clear();
@@ -36,9 +37,9 @@ namespace TorannMagic
             
             if (pawn != null && !pawn.Downed && bodyparts != null && bloodDefs != null)
             {
-                if (verVal > 0)
+                if (verVal > 0 || mastery == "bloodgift_harvest")
                 {
-                    List <IntVec3> cellList = GenRadial.RadialCellsAround(pawn.Position, (2*verVal)-1, true).ToList();
+                    List <IntVec3> cellList = GenRadial.RadialCellsAround(pawn.Position, Mathf.Max(1, (2*verVal)-1) + (mastery == "bloodgift_harvest" ? 3 : 0), true).ToList();
                     for (int i = 0; i < cellList.Count; i++)
                     {
                         IntVec3 curcell = cellList[i];
@@ -73,9 +74,9 @@ namespace TorannMagic
                         beginEffect?.Invoke();
                         beginEffect = null;
                         BodyPartRecord damagePart = validParts.RandomElement();
-                        TM_Action.DamageEntities(pawn, damagePart, 4f, 10f, TMDamageDefOf.DamageDefOf.TM_BloodyCut, pawn);
+                        TM_Action.DamageEntities(pawn, damagePart, mastery == "bloodgift_harvest" ? 2.4f : 4f, 10f, TMDamageDefOf.DamageDefOf.TM_BloodyCut, pawn);
                         damagePart = validParts.RandomElement();
-                        TM_Action.DamageEntities(pawn, damagePart, 2f, 10f, TMDamageDefOf.DamageDefOf.TM_BloodyCut, pawn);
+                        TM_Action.DamageEntities(pawn, damagePart, mastery == "bloodgift_harvest" ? 1.2f : 2f, 10f, TMDamageDefOf.DamageDefOf.TM_BloodyCut, pawn);
                         bloodGain += 18;
                         List<Need> needs = pawn.needs.AllNeeds;
                         for (int n = 0; n < needs.Count; n++)
@@ -104,7 +105,8 @@ namespace TorannMagic
                         Messages.Message("TM_NoExternalBodyPartsCanBleed".Translate(pawn.LabelShort), MessageTypeDefOf.RejectInput, false);
                     }
                 }
-                HealthUtility.AdjustSeverity(pawn, HediffDef.Named("TM_BloodHD"), bloodGain * (1 + (.1f * verVal)) * comp.arcaneDmg);
+                float gainMult = mastery == "bloodgift_potency" ? 1.40f : mastery == "bloodgift_miasma" ? 1.20f : 1f;
+                HealthUtility.AdjustSeverity(pawn, HediffDef.Named("TM_BloodHD"), bloodGain * (1 + (.1f * verVal)) * comp.arcaneDmg * gainMult);
                 return bloodGain > 0;
             }
             return false;

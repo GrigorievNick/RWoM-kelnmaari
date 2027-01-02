@@ -34,10 +34,13 @@ namespace TorannMagic
                 pwrVal = 3;
             }
 
+            string mastery = SpellMastery.ActiveIdForDefName(owner, "TM_CallAnimalsSkill");
+            int bonusAnimals = mastery == "call_stampede" ? 2 : mastery == "call_anima" ? 1 : 0;
+            float cpMult = mastery == "call_stampede" ? 1.25f : 1f;
             float pwrFactor = 1f + (0.10f * pwrVal);
             float arcane = Mathf.Max(0.5f, magic.arcaneDmg);
-            int targetCount = Mathf.Clamp(Mathf.RoundToInt((3f + 0.5f * pwrVal) * pwrFactor * arcane), 2, 8);
-            float maxCombatPower = 135f * pwrFactor * arcane;
+            int targetCount = Mathf.Clamp(Mathf.RoundToInt((3f + 0.5f * pwrVal) * pwrFactor * arcane) + bonusAnimals, 2, 10);
+            float maxCombatPower = 135f * pwrFactor * arcane * cpMult;
 
             List<PawnKindDef> pool = SelectWildAnimalPool(map, maxCombatPower);
             if (pool.Count == 0)

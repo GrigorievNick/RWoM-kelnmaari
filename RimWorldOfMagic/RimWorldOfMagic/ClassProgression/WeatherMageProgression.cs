@@ -281,6 +281,7 @@ namespace TorannMagic.ClassProgression
             var (pwr, eff, ver) = WeatherMageProgression.SkillRanks(owner, spell);
             Faction fac = casterBody?.Faction ?? owner?.Faction;
 
+            string wmM = SpellMastery.ActiveIdForDefName(owner, spell);
             switch (spell)
             {
                 case WeatherMageProgression.ClearSkies:
@@ -293,16 +294,17 @@ namespace TorannMagic.ClassProgression
                         map.weatherDecider?.DisableRainFor(ver * 15000);
                         ClearNearbyGas(map, casterBody?.Position ?? IntVec3.Invalid, 6f + 6f * ver);
                     }
-                    if (pwr > 0)
-                        ApplyTailwindBuff(map, fac, pwr);
+                    if (pwr > 0 || wmM == "wclear_tailwind")
+                        ApplyTailwindBuff(map, fac, pwr + (wmM == "wclear_tailwind" ? 1 : 0));
                     EmitWeatherFrontOrAuroraCastVfx(map, casterBody ?? owner, spell, pwr, ver);
                     return true;
 
                 case WeatherMageProgression.FertileRain:
                     EndLocal<GameCondition_WeatherFertility>(manager);
+                    float rainDurScale = wmM == "monsoon_blessing" ? 1.30f : (wmM == "anima_tempest" ? 1.15f : 1f);
                     var rainCond = (GameCondition_WeatherFertility)GameConditionMaker.MakeCondition(
-                        Condition(RainCondition), ExtendedRainOrAuroraDuration(eff));
-                    rainCond.powerRank = pwr;
+                        Condition(RainCondition), Mathf.RoundToInt(ExtendedRainOrAuroraDuration(eff) * rainDurScale));
+                    rainCond.powerRank = pwr + (wmM == "tempest_fury" ? 1 : 0);
                     rainCond.efficiencyRank = eff;
                     rainCond.versatilityRank = ver;
                     rainCond.casterFaction = fac;
@@ -317,7 +319,7 @@ namespace TorannMagic.ClassProgression
                             : Visuals.TM_GpuSkillVfxDirector.SafeMapCenter(map);
                         Visuals.TM_GpuSkillVfxDirector.SpawnFertileRainCanopyVfx(map, rainOrigin, pwr, ver, ambientPatchOnly: false);
                     }
-                    DLC.DeepDlcExpansions.CleanseBiotechPollutionCells(map, map.pollutionGrid?.AllPollutableCells, 12 + 8 * ver);
+                    DLC.DeepDlcExpansions.CleanseBiotechPollutionCells(map, map.pollutionGrid?.AllPollutableCells, 12 + 8 * ver + (wmM == "monsoon_blessing" ? 10 : 0));
                     DLC.TM_EcosystemHooks.NotifyWaterOrRainMagic(map, casterBody ?? owner, casterBody?.Position ?? IntVec3.Invalid, 999f);
                     return true;
 
@@ -333,8 +335,9 @@ namespace TorannMagic.ClassProgression
                         return true;
                     }
                     EndLocal<GameCondition_WeatherFront>(manager);
+                    float frontScale = (wmM == "wwarm_endure" || wmM == "wcool_endure") ? 1.35f : 1f;
                     var frontCond = (GameCondition_WeatherFront)GameConditionMaker.MakeCondition(
-                        Condition(targetDefName), ExtendedFrontDuration(eff));
+                        Condition(targetDefName), Mathf.RoundToInt(ExtendedFrontDuration(eff) * frontScale));
                     frontCond.powerRank = pwr;
                     frontCond.efficiencyRank = eff;
                     frontCond.versatilityRank = ver;
@@ -344,13 +347,13 @@ namespace TorannMagic.ClassProgression
                     return true;
 
                 case WeatherMageProgression.DisperseFallout:
-                    bool shortened = WeatherMageRules.TryShortenCondition(map, pwr, ver);
+                    bool shortened = WeatherMageRules.TryShortenCondition(map, pwr + (wmM == "wfallout_purge" ? 1 : 0), ver);
                     if (shortened)
                         EmitWeatherFrontOrAuroraCastVfx(map, casterBody ?? owner, spell, pwr, ver);
                     return shortened;
 
                 case WeatherMageProgression.Aurora:
-                    int auroraDur = ExtendedRainOrAuroraDuration(eff);
+                    int auroraDur = Mathf.RoundToInt(ExtendedRainOrAuroraDuration(eff) * (wmM == "waurora_endure" ? 1.35f : 1f));
                     manager.RegisterCondition(GameConditionMaker.MakeCondition(Condition("Aurora"), auroraDur));
                     EndLocal<GameCondition_WeatherArcaneAurora>(manager);
                     if (Condition(ArcaneAuroraCondition) is GameConditionDef arcaneDef && (pwr > 0 || ver >= 2))
@@ -382,7 +385,7 @@ namespace TorannMagic.ClassProgression
 
                     EndLocal<GameCondition_WeatherSanctuary>(manager);
                     var sanctCond = (GameCondition_WeatherSanctuary)GameConditionMaker.MakeCondition(
-                        Condition(SanctuaryCondition), SanctuaryBaseDuration + 15000 * eff);
+                        Condition(SanctuaryCondition), Mathf.RoundToInt((SanctuaryBaseDuration + 15000 * eff) * (wmM == "wsovereign_endure" ? 1.35f : 1f)));
                     sanctCond.powerRank = pwr;
                     sanctCond.efficiencyRank = eff;
                     sanctCond.versatilityRank = ver;

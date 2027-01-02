@@ -15,7 +15,9 @@ namespace TorannMagic
             Map map = base.Map;
             base.Impact(hitThing);
             ThingDef def = this.def;            
-            GenExplosion.DoExplosion(base.Position, map, this.def.projectile.explosionRadius, this.def.projectile.damageDef, this.launcher, (int)(this.def.projectile.GetDamageAmount(1,null) * comp.arcaneDmg * ClassProgression.FiniteSkillEffects.Factor(caster, "TM_EMP", 0, .03f)), 0, SoundDefOf.Artillery_ShellLoaded, def, this.equipmentDef, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0f, true);
+            bool empSurge = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_EMP") == "emp_surge";
+            float empRad = this.def.projectile.explosionRadius + (empSurge ? 1.5f : 0f);
+            GenExplosion.DoExplosion(base.Position, map, empRad, this.def.projectile.damageDef, this.launcher, (int)(this.def.projectile.GetDamageAmount(1,null) * comp.arcaneDmg * ClassProgression.FiniteSkillEffects.Factor(caster, "TM_EMP", 0, .03f) * (empSurge ? 1.30f : 1f)), 0, SoundDefOf.Artillery_ShellLoaded, def, this.equipmentDef, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0f, true);
             if (caster != null && comp != null)
             {
                 if (comp.MagicData?.MagicPowerSkill_Cantrips.FirstOrDefault((MagicPowerSkill x) => x.label == "TM_Cantrips_ver").level >= 14)

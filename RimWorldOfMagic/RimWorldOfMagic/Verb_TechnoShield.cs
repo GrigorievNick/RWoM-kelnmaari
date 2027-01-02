@@ -73,21 +73,24 @@ namespace TorannMagic
         private void ApplyHediffs(Pawn target)
         {
             var trial = ClassProgression.TechnomancerTrials.CaptureShield(this.Ability, target, CasterPawn);
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(comp?.Pawn, "TM_TechnoShield");
+            float sevMult = mastery == "techshield_heavy" ? 1.30f : mastery == "techshield_ley" ? 1.15f : 1f;
+            float sev = (110 + (30 * verVal)) * comp.arcaneDmg * sevMult;
             if (this.pwrVal == 3)
             {
-                HealthUtility.AdjustSeverity(target, TorannMagicDefOf.TM_TechnoShieldHD_III, (110 + (30 * verVal))*comp.arcaneDmg);
+                HealthUtility.AdjustSeverity(target, TorannMagicDefOf.TM_TechnoShieldHD_III, sev);
             }
             else if(this.pwrVal == 2)
             {
-                HealthUtility.AdjustSeverity(target, TorannMagicDefOf.TM_TechnoShieldHD_II, (110 + (30 * verVal))*comp.arcaneDmg);
+                HealthUtility.AdjustSeverity(target, TorannMagicDefOf.TM_TechnoShieldHD_II, sev);
             }
             else if(this.pwrVal == 1)
             {
-                HealthUtility.AdjustSeverity(target, TorannMagicDefOf.TM_TechnoShieldHD_I, (110 + (30 * verVal))*comp.arcaneDmg);
+                HealthUtility.AdjustSeverity(target, TorannMagicDefOf.TM_TechnoShieldHD_I, sev);
             }
             else
             {
-                HealthUtility.AdjustSeverity(target, TorannMagicDefOf.TM_TechnoShieldHD, (110 + (30 * verVal))*comp.arcaneDmg);
+                HealthUtility.AdjustSeverity(target, TorannMagicDefOf.TM_TechnoShieldHD, sev);
             }
             ClassProgression.TechnomancerTrials.CompleteShield(trial);
         }

@@ -131,6 +131,13 @@ namespace TorannMagic
             MagicPowerSkill ver = comp.MagicData.MagicPowerSkill_ConsumeCorpse.FirstOrDefault((MagicPowerSkill x) => x.label == "TM_ConsumeCorpse_ver");
             MagicPowerSkill manaRegen = comp.MagicData.MagicPowerSkill_global_regen.FirstOrDefault((MagicPowerSkill x) => x.label == "TM_global_regen_pwr");
             int effLevel = eff?.level ?? 0;
+            int verLevel = ver?.level ?? 0;
+            string m = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_ConsumeCorpse");
+            float manaMult = m == "consume_feast" ? 1.35f : (m == "consume_miasma" ? 1.20f : 1f);
+            float dmgMult = m == "consume_feast" ? 1.35f : 1f;
+            float needMult = m == "consume_miasma" ? 1.35f : 1f;
+            float healMult = m == "consume_mend" ? 1.50f : 1f;
+            bool forceHeal = m == "consume_mend";
 
             bool applied = false;
             IntVec3 cell = currentTarget.Cell;
@@ -144,36 +151,36 @@ namespace TorannMagic
                         applied = true;
                         if (undead.health.hediffSet.HasHediff(TorannMagicDefOf.TM_UndeadHD))
                         {
-                            comp.Mana.CurLevel += (.225f * (1 + (manaRegen.level * .02f) + (effLevel * .07f)) * comp.arcaneDmg);
+                            comp.Mana.CurLevel += (.225f * (1 + (manaRegen.level * .02f) + (effLevel * .07f)) * comp.arcaneDmg * manaMult);
                             ConsumeHumanoid(undead);
-                            if (ver.level > 0)
+                            if (verLevel > 0 || forceHeal)
                             {
-                                HealCaster(caster, 2 + ver.level, 2, (5f + ver.level) * comp.arcaneDmg);
+                                HealCaster(caster, Mathf.Max(1, 2 + verLevel), 2, (5f + verLevel) * comp.arcaneDmg * healMult);
                             }
                             TorannMagicMod.ReleaseAndDestroyUndead(undead, comp);
                         }
                         else if (undead.health.hediffSet.HasHediff(TorannMagicDefOf.TM_UndeadAnimalHD))
                         {
-                            comp.Mana.CurLevel += (.18f * (1 + (manaRegen.level * .02f) + (effLevel * .07f)) * comp.arcaneDmg);
+                            comp.Mana.CurLevel += (.18f * (1 + (manaRegen.level * .02f) + (effLevel * .07f)) * comp.arcaneDmg * manaMult);
                             ConsumeAnimalKind(undead);
-                            if (ver.level > 0)
+                            if (verLevel > 0 || forceHeal)
                             {
-                                HealCaster(caster, 2, 2, (3 + ver.level) * comp.arcaneDmg);
+                                HealCaster(caster, Mathf.Max(1, 2 + verLevel), 2, (3f + verLevel) * comp.arcaneDmg * healMult);
                             }
                             TorannMagicMod.ReleaseAndDestroyUndead(undead, comp);
                         }
                         else if(undead.def == TorannMagicDefOf.TM_SkeletonLichR)
                         {
-                            comp.Mana.CurLevel += (.15f * (1 + (manaRegen.level * .02f) + (effLevel * .07f)) * comp.arcaneDmg);
-                            TM_Action.DamageUndead(undead, Rand.Range(10, 20), caster);
+                            comp.Mana.CurLevel += (.15f * (1 + (manaRegen.level * .02f) + (effLevel * .07f)) * comp.arcaneDmg * manaMult);
+                            TM_Action.DamageUndead(undead, Rand.Range(10, 20) * dmgMult, caster);
                         }
                         else if(undead.def == TorannMagicDefOf.TM_GiantSkeletonR || undead.def == TorannMagicDefOf.TM_SkeletonR)
                         {
-                            TM_Action.DamageUndead(undead, Rand.Range(15, 30), caster);
+                            TM_Action.DamageUndead(undead, Rand.Range(15, 30) * dmgMult, caster);
                         }
                         else
                         {
-                            TM_Action.DamageUndead(undead, Rand.Range(10, 20), caster);
+                            TM_Action.DamageUndead(undead, Rand.Range(10, 20) * dmgMult, caster);
                         }
                     }
                     else
@@ -193,18 +200,18 @@ namespace TorannMagic
                     {
                         if (!corpse.IsNotFresh())
                         {
-                            comp.Mana.CurLevel += (.13f * (1 + (manaRegen.level * .02f) + (effLevel * .07f)) * comp.arcaneDmg);
-                            if (caster.needs != null && caster.needs.rest != null) { caster.needs.rest.CurLevel += .3f; }
-                            if (caster.needs != null && caster.needs.mood != null) { caster.needs.mood.CurLevel += .3f; }
+                            comp.Mana.CurLevel += (.13f * (1 + (manaRegen.level * .02f) + (effLevel * .07f)) * comp.arcaneDmg * manaMult);
+                            if (caster.needs != null && caster.needs.rest != null) { caster.needs.rest.CurLevel += .3f * needMult; }
+                            if (caster.needs != null && caster.needs.mood != null) { caster.needs.mood.CurLevel += .3f * needMult; }
                             ConsumeHumanoid(corpse);
-                            if (ver.level > 0)
+                            if (verLevel > 0 || forceHeal)
                             {
-                                HealCaster(caster, 1 + ver.level, 1 + ver.level, (2f + ver.level) * comp.arcaneDmg);
+                                HealCaster(caster, 1 + verLevel, 1 + verLevel, (2f + verLevel) * comp.arcaneDmg * healMult);
                             }
                         }
                         else
                         {
-                            comp.Mana.CurLevel += (.09f * (1 + (manaRegen.level * .02f) + (effLevel * .07f)) * comp.arcaneDmg);
+                            comp.Mana.CurLevel += (.09f * (1 + (manaRegen.level * .02f) + (effLevel * .07f)) * comp.arcaneDmg * manaMult);
                             ConsumeHumanoid(corpse);
                         }
                         corpse.Destroy();
@@ -214,17 +221,17 @@ namespace TorannMagic
                     {
                         if (!corpse.IsNotFresh())
                         {
-                            comp.Mana.CurLevel += (.09f * (1 + (manaRegen.level * .02f) + (effLevel * .07f)) * comp.arcaneDmg);
-                            if (caster.needs != null && caster.needs.food != null) { caster.needs.food.CurLevel += .4f; }
+                            comp.Mana.CurLevel += (.09f * (1 + (manaRegen.level * .02f) + (effLevel * .07f)) * comp.arcaneDmg * manaMult);
+                            if (caster.needs != null && caster.needs.food != null) { caster.needs.food.CurLevel += .4f * needMult; }
                             ConsumeAnimalKind(corpse);
-                            if (ver.level > 0)
+                            if (verLevel > 0 || forceHeal)
                             {
-                                HealCaster(caster, 1, 1, (2f + ver.level) * comp.arcaneDmg);
+                                HealCaster(caster, 1, 1, (2f + verLevel) * comp.arcaneDmg * healMult);
                             }
                         }
                         else
                         {
-                            comp.Mana.CurLevel += (.07f * (1 + (manaRegen.level * .02f) + (effLevel * .07f)) * comp.arcaneDmg);
+                            comp.Mana.CurLevel += (.07f * (1 + (manaRegen.level * .02f) + (effLevel * .07f)) * comp.arcaneDmg * manaMult);
                             ConsumeAnimalKind(corpse);
                         }
                         corpse.Destroy();

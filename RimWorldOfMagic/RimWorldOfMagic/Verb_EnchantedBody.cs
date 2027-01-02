@@ -61,7 +61,8 @@ namespace TorannMagic
                 if (aspect == null) return false;
                 aspect.projectedOwner = owner;
             }
-            effect.Severity = .5f + rank;
+            string ebM = SpellMastery.ActiveIdForDefName(owner, Aura ? "TM_EnchantedAura" : "TM_EnchantedBody");
+            effect.Severity = .5f + rank + ((ebM == "enchbody_fortify" || ebM == "enchaura_radiant") ? 0.75f : 0f);
             body.health.AddHediff(effect);
             Toggle(spell, true);
             for (int i = 0; i < 3; i++)

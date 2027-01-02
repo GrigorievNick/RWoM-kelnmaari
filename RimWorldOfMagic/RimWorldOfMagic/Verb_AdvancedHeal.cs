@@ -51,9 +51,10 @@ namespace TorannMagic
             if (pawn == null) return true;
             if (pawn.Dead) return true;
 
+            string ahM = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_AdvancedHeal");
             if (!TM_Calc.IsUndead(pawn))
             {
-                int injuriesToHeal = 3 + verVal;
+                int injuriesToHeal = 3 + verVal + (ahM == "advheal_triage" ? 2 : 0);
                 
                 int injuriesPerBodyPart = !caster.IsColonist && ModOptions.Settings.Instance.AIHardMode ? 5 : 1 + verVal;
 
@@ -64,7 +65,7 @@ namespace TorannMagic
 
                 int timesHealed = 0;
                 float baseHealAmount = caster.IsColonist ? 30.0f : 14.0f;
-                float healAmount = baseHealAmount + pwrVal * 3f;
+                float healAmount = (baseHealAmount + pwrVal * 3f) * (ahM == "advheal_potency" ? 1.35f : 1f);
                 if (injuries.Any()) healAmount = HardModeHealing.AdjustHealAmount(pawn, healAmount, 0.30f);
 
                 // First go through any naturally healing injuries
@@ -74,7 +75,12 @@ namespace TorannMagic
                     TM_MoteMaker.ThrowRegenMote(pawn.Position.ToVector3Shifted(), pawn.Map, 1f + .2f * pwrVal);
                     TM_MoteMaker.ThrowRegenMote(pawn.Position.ToVector3Shifted(), pawn.Map, .8f + .1f * pwrVal);
                     timesHealed++;
-                    if (timesHealed >= injuriesToHeal) return true;
+                    if (timesHealed >= injuriesToHeal)
+                    {
+                        if (ahM == "advheal_anima" && AetherFlow.MapComponent_AetherFlow.For(pawn.Map)?.SampleCell(pawn.Position).Density >= 0.85f && pawn.needs?.rest != null)
+                            pawn.needs.rest.CurLevel += 0.08f;
+                        return true;
+                    }
                 }
 
                 // Stop bleeding of missing parts next
@@ -87,12 +93,14 @@ namespace TorannMagic
                     timesHealed++;
                     if (timesHealed >= injuriesToHeal) return true;
                 }
+                if (ahM == "advheal_anima" && AetherFlow.MapComponent_AetherFlow.For(pawn.Map)?.SampleCell(pawn.Position).Density >= 0.85f && pawn.needs?.rest != null)
+                    pawn.needs.rest.CurLevel += 0.08f;
             }
             else //damage undead
             {
                 for (int i = 0; i < 2 + verVal; i++)
                 {
-                    TM_Action.DamageUndead(pawn, (8.0f + pwrVal * 5f) * comp.arcaneDmg, CasterPawn);
+                    TM_Action.DamageUndead(pawn, (8.0f + pwrVal * 5f) * comp.arcaneDmg * (ahM == "advheal_potency" ? 1.30f : 1f), CasterPawn);
                 }
             }
             return true;

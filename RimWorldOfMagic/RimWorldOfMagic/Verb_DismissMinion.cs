@@ -26,9 +26,23 @@ namespace TorannMagic
 
         private static bool Dismiss(CompAbilityUserMagic owner, bool allowMissingOwner)
         {
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(owner?.Pawn, "TM_DismissMinion");
+            if (mastery == "dismiss_minion_purge")
+            {
+                var all = owner?.summonedMinions?.OfType<TMPawnSummoned>().Where(p => !p.Dead && !p.Destroyed &&
+                    p.Temporary && p.TicksLeft > 1 && (p.Spawner == owner.Pawn || (allowMissingOwner && p.Spawner == null))).ToList();
+                if (all == null || all.Count == 0) return false;
+                foreach (var m in all) m.TicksLeft = 1;
+                return true;
+            }
             var minion = OldestOwned(owner, allowMissingOwner);
             if (minion == null) return false;
+            if (mastery == "dismiss_minion_void" && minion.Spawned && minion.Map != null)
+                AetherFlow.MapComponent_AetherFlow.For(minion.Map)?.InjectAetherAt(
+                    minion.Position, 0.45f, AetherFlow.TMAetherImpurityRegistry.SlotVoidHaze, 0.62f);
             minion.TicksLeft = 1;
+            if (mastery == "dismiss_minion_reclaim" && owner.Mana != null)
+                owner.Mana.CurLevel = UnityEngine.Mathf.Min(owner.Mana.MaxLevel, owner.Mana.CurLevel + 0.15f);
             return true;
         }
     }

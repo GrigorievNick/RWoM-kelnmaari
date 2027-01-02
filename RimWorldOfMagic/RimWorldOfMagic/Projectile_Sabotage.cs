@@ -89,28 +89,28 @@ namespace TorannMagic
             var hitBuildings = new HashSet<Building>();
             foreach (var cell in targetCells)
             {
-                if (!Rand.Chance((.5f + .1f * verVal) * arcaneDmg)) continue;
+                if (!Rand.Chance((.5f + .1f * verVal + (ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_Sabotage") == "sabotage_overload" ? 0.25f : ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_Sabotage") == "sabotage_void" ? 0.15f : 0f)) * arcaneDmg)) continue;
                 float roll = Rand.Value;
                 var pawn = cell.GetFirstPawn(map);
                 if (pawn != null && TM_Calc.IsRobotPawn(pawn))
                 {
-                    TM_Action.DoAction_SabotagePawn(pawn, caster, roll, pwrVal, arcaneDmg, SpellInstigator);
+                    TM_Action.DoAction_SabotagePawn(pawn, caster, roll, pwrVal, arcaneDmg, SpellInstigator); if (ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_Sabotage") == "sabotage_emp") GenExplosion.DoExplosion(pawn.Position, map, 1.5f, DamageDefOf.EMP, SpellInstigator);
                     age = duration;
                     continue;
                 }
                 var building = cell.GetFirstBuilding(map);
-                if (building != null && hitBuildings.Add(building)) SabotageBuilding(building, map, roll);
+                if (building != null && hitBuildings.Add(building)) { string _sm = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_Sabotage"); SabotageBuilding(building, map, roll, _sm == "sabotage_overload" ? 2f : 0f, _sm == "sabotage_emp"); }
             }
         }
 
-        private void SabotageBuilding(Building building, Map map, float roll)
+        private void SabotageBuilding(Building building, Map map, float roll, float bonusRad = 0f, bool empPulse = false)
         {
             var instigator = projected ? SpellInstigator : null;
             var power = building.GetComp<CompPowerTrader>();
             if (building.GetComp<CompPower>() is CompPower comp && comp.Props.PowerConsumption != 0 && power != null && power.powerOutputInt != 0)
             {
-                GenExplosion.DoExplosion(building.Position, map, 2 + pwrVal + Mathf.RoundToInt(power.powerOutputInt / 400), DamageDefOf.Stun, instigator);
-                GenExplosion.DoExplosion(building.Position, map, 1 + pwrVal + Mathf.RoundToInt(power.powerOutputInt / 600), TMDamageDefOf.DamageDefOf.TM_ElectricalBurn, instigator);
+                GenExplosion.DoExplosion(building.Position, map, 2 + pwrVal + bonusRad + Mathf.RoundToInt(power.powerOutputInt / 400), DamageDefOf.Stun, instigator);
+                GenExplosion.DoExplosion(building.Position, map, 1 + pwrVal + bonusRad + Mathf.RoundToInt(power.powerOutputInt / 600), TMDamageDefOf.DamageDefOf.TM_ElectricalBurn, instigator);
             }
             if (building is Building_Battery battery && battery.def.thingClass == typeof(Building_Battery))
             {
@@ -122,14 +122,14 @@ namespace TorannMagic
                 }
                 else
                 {
-                    GenExplosion.DoExplosion(battery.Position, map, 2 + pwrVal + Mathf.RoundToInt(storage.StoredEnergy / 200), DamageDefOf.EMP, instigator);
+                    GenExplosion.DoExplosion(battery.Position, map, 2 + pwrVal + bonusRad + Mathf.RoundToInt(storage.StoredEnergy / 200), DamageDefOf.EMP, instigator);
                     storage.DrawPower(storage.StoredEnergy);
                 }
             }
             if (building is Building_TurretGun turret && turret.gun != null)
             {
                 if (roll <= .5f) turret.SetFaction(Faction.OfAncientsHostile, null);
-                else GenExplosion.DoExplosion(turret.Position, map, 2 + pwrVal, TMDamageDefOf.DamageDefOf.TM_ElectricalBurn, instigator);
+                else GenExplosion.DoExplosion(turret.Position, map, 2 + pwrVal + bonusRad, TMDamageDefOf.DamageDefOf.TM_ElectricalBurn, instigator); if (empPulse) GenExplosion.DoExplosion(building.Position, map, 2.5f, DamageDefOf.EMP, instigator);
             }
         }
 

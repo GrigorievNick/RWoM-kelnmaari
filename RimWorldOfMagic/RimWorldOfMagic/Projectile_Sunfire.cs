@@ -111,6 +111,8 @@ namespace TorannMagic
                 this.angle = 0f;
             }
             this.radius += (.15f * this.def.projectile.explosionRadius);
+            string sunMastery = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Sunfire");
+            if (sunMastery == "radiant_halo") this.radius *= 1.25f;
             this.CheckSpawnSustainer();
             this.InitializeBeams();
         }
@@ -124,6 +126,9 @@ namespace TorannMagic
             sfBeamsStep.Clear();
             Vector3 centerPos = base.Position.ToVector3Shifted();
             int beamCount = 8 + (Mathf.RoundToInt(this.def.projectile.explosionRadius)*2) + (4*verVal);
+            string sunMastery = ClassProgression.SpellMastery.ActiveIdForDefName(SourcePawn, "TM_Sunfire");
+            if (sunMastery == "solar_lance") beamCount += 2;
+            else if (sunMastery == "radiant_halo") beamCount += 4;
             for(int i =0; i < beamCount; i++)
             {                
                 Vector3 rndPos = centerPos;
@@ -208,23 +213,34 @@ namespace TorannMagic
             if (Map == null || !c.InBounds(Map)) return;
             var things = c.GetThingList(Map).ToArray();
             float baseDamage = 4f * lightPotency * this.arcaneDmg;
+            string sunMastery = ClassProgression.SpellMastery.ActiveIdForDefName(SourcePawn, "TM_Sunfire");
+            if (sunMastery == "solar_lance") baseDamage *= 1.25f;
+            float apBonus = sunMastery == "solar_lance" ? 0.15f : 0f;
+            float fireChance = sunMastery == "radiant_halo" ? 0.06f : 0.02f;
             foreach (var thing in things)
             {
                 if (!thing.Spawned || thing.Map != Map) continue;
                 if(thing is Pawn)
                 {
                     Pawn p = thing as Pawn;
+                    if (sunMastery == "solar_sanctuary" && p.Faction != null && p.Faction == SourcePawn?.Faction)
+                    {
+                        var fl = AetherFlow.MapComponent_AetherFlow.For(Map);
+                        if (fl != null && fl.SampleCell(c).Density >= 0.90f)
+                            p.health?.hediffSet?.hediffs?.OfType<Hediff_Injury>().FirstOrDefault(h => h.CanHealNaturally())?.Heal(2f);
+                        continue;
+                    }
                     BodyPartRecord bpr = p.health.hediffSet.GetRandomNotMissingPart(TMDamageDefOf.DamageDefOf.TM_BurningLight, BodyPartHeight.Undefined, BodyPartDepth.Outside);
                     if (bpr != null)
                     {
-                        TM_Action.DamageEntities(thing, bpr, baseDamage + pwrVal, (.1f * pwrVal), TMDamageDefOf.DamageDefOf.TM_BurningLight, SpellInstigator);
+                        TM_Action.DamageEntities(thing, bpr, baseDamage + pwrVal, (.1f * pwrVal) + apBonus, TMDamageDefOf.DamageDefOf.TM_BurningLight, SpellInstigator);
                     }
                 }
                 if(thing is Building)
                 {
                     TM_Action.DamageEntities(thing, null, 4 * (baseDamage + pwrVal), TMDamageDefOf.DamageDefOf.TM_BurningLight, SpellInstigator);
                 }
-                if(thing.Spawned && Rand.Chance(.02f))
+                if(thing.Spawned && Rand.Chance(fireChance))
                 {
                     if (FireUtility.CanEverAttachFire(thing))
                     {

@@ -34,9 +34,10 @@ namespace TorannMagic
             {
                 InitializeRanks(TorannMagicDefOf.TM_Attraction);
                 if (SkillOwner == null) { Destroy(); return; }
-                this.duration = this.duration + (120 * verVal);
-                this.strikeDelay = Math.Max(1,this.strikeDelay - verVal);
-                float radius = this.def.projectile.explosionRadius + (1.5f * pwrVal);
+                string attM = ClassProgression.SpellMastery.ActiveIdForDefName(SkillOwner, "TM_Attraction");
+                this.duration = Mathf.RoundToInt((this.duration + (120 * verVal)) * (attM == "dread_charm" ? 1.30f : 1f));
+                this.strikeDelay = Math.Max(1, this.strikeDelay - verVal - (attM == "void_beckon" ? 1 : 0));
+                float radius = (this.def.projectile.explosionRadius + (1.5f * pwrVal)) * (attM == "siren_pull" ? 1.25f : 1f);
 
                 this.initialized = true;
                 IEnumerable<IntVec3> hediffCells = GenRadial.RadialCellsAround(base.Position, 2, true);

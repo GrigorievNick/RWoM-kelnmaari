@@ -85,31 +85,34 @@ namespace TorannMagic
                         float targetCountFactor = Mathf.Clamp(5f / (float)this.TargetsAoE.Count, .1f, 1f);
                         if (flagSA)
                         {
+                            float saMult = ClassProgression.SpellMastery.ActiveIdForDefName(source, "TM_StayAlert") == "iron_watch" ? 1.25f : 1f;
                             if(newPawn.needs != null && newPawn.needs.rest != null)
                             {
-                                newPawn.needs.rest.CurLevel += ((0.5f *targetCountFactor) + .05f * pwrVal);
+                                newPawn.needs.rest.CurLevel += ((0.5f *targetCountFactor) + .05f * pwrVal) * saMult;
                             }
                             if(newPawn.health != null && newPawn.health.hediffSet != null)
                             {
-                                HealthUtility.AdjustSeverity(newPawn, TorannMagicDefOf.TM_StayAlertHD, (.7f * targetCountFactor) + (.1f * pwrVal));
+                                HealthUtility.AdjustSeverity(newPawn, TorannMagicDefOf.TM_StayAlertHD, ((.7f * targetCountFactor) + (.1f * pwrVal)) * saMult);
                             }
                             TM_MoteMaker.ThrowGenericMote(TorannMagicDefOf.Mote_PowerWave, newPawn.DrawPos, newPawn.Map, .8f, .2f, .1f, .1f, 0, 1f, 0, Rand.Chance(.5f) ? 0 : 180);
                         }
                         else if(flagMO)
                         {
+                            float moMult = ClassProgression.SpellMastery.ActiveIdForDefName(source, "TM_MoveOut") == "moveout_surge" ? 1.25f : 1f;
                             if(newPawn.health != null && newPawn.health.hediffSet != null)
                             {
-                                HealthUtility.AdjustSeverity(newPawn, TorannMagicDefOf.TM_MoveOutHD, Mathf.Clamp(.6f * targetCountFactor, .25f, .6f) + (.13f * pwrVal));
+                                HealthUtility.AdjustSeverity(newPawn, TorannMagicDefOf.TM_MoveOutHD, (Mathf.Clamp(.6f * targetCountFactor, .25f, .6f) + (.13f * pwrVal)) * moMult);
                                 ClassProgression.CommanderOrders.AcceptedMove(caster,newPawn);
                             }
                             TM_MoteMaker.ThrowGenericMote(TorannMagicDefOf.Mote_PowerWave, newPawn.DrawPos, newPawn.Map, .8f, .2f, .1f, .1f, 0, 1f, 0, Rand.Chance(.5f) ? 0 : 180);
                         }
                         else if(flagHTL)
                         {
+                            float htlMult = ClassProgression.SpellMastery.ActiveIdForDefName(source, "TM_HoldTheLine") == "htl_bulwark" ? 1.25f : 1f;
                             if(newPawn.health != null && newPawn.health.hediffSet != null)
                             {
-                                HealthUtility.AdjustSeverity(newPawn, TorannMagicDefOf.TM_HTLShieldHD, Mathf.Clamp(35f * targetCountFactor, 10f, 35f) + (5f * pwrVal));
-                                HealthUtility.AdjustSeverity(newPawn, TorannMagicDefOf.TM_HoldTheLineHD, Mathf.Clamp(.7f *targetCountFactor, .3f, .7f) + (.1f * pwrVal));
+                                HealthUtility.AdjustSeverity(newPawn, TorannMagicDefOf.TM_HTLShieldHD, (Mathf.Clamp(35f * targetCountFactor, 10f, 35f) + (5f * pwrVal)) * htlMult);
+                                HealthUtility.AdjustSeverity(newPawn, TorannMagicDefOf.TM_HoldTheLineHD, (Mathf.Clamp(.7f *targetCountFactor, .3f, .7f) + (.1f * pwrVal)) * htlMult);
                                 Effecter HTLShieldED = TorannMagicDefOf.TM_HTL_EffecterED.Spawn();
                                 HTLShieldED.Trigger(new TargetInfo(newPawn.Position, newPawn.Map, false), new TargetInfo(newPawn.Position, newPawn.Map, false));
                                 HTLShieldED.Cleanup();

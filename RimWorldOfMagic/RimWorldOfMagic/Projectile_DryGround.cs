@@ -18,7 +18,7 @@ namespace TorannMagic
 
             IntVec3 c = cellRect.CenterCell;
             TerrainDef terrain;
-            float radius = this.def.projectile.explosionRadius;
+            float radius = this.def.projectile.explosionRadius + (ClassProgression.SpellMastery.ActiveIdForDefName(launcher as Pawn, "TM_DryGround") == "dryg_wide" ? 1.5f : 0f);
             if(map.Biome != BiomeDefOf.SeaIce)
             { 
                 IEnumerable<IntVec3> cells = ClassProgression.FiniteSkillEffects.Area(c, radius, map, ClassProgression.FiniteSkillTrees.Rank(launcher as Pawn, "TM_DryGround", 0), cell => cell.GetTerrain(map).driesTo != null && (cell.GetTerrain(map).defName is "MarshyTerrain" or "Mud" or "Marsh" or "WaterShallow" or "Ice"));

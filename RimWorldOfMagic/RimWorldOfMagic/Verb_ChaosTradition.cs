@@ -47,6 +47,8 @@ namespace TorannMagic
                     HealthUtility.AdjustSeverity(this.CasterPawn, TorannMagicDefOf.TM_ChaoticMindHD, 24f);
                 }
 
+                if (ClassProgression.SpellMastery.ActiveIdForDefName(this.CasterPawn, "TM_ChaosTradition") == "chaos_surge" && comp.Mana != null)
+                    comp.Mana.CurLevel = Mathf.Min(comp.Mana.MaxLevel, comp.Mana.CurLevel + comp.Mana.MaxLevel * 0.15f);
                 ClearSpellRemnants(comp);
                 comp.lastChaosTraditionTick = Find.TickManager.TicksGame;
                 result = true;

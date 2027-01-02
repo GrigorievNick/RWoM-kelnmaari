@@ -28,6 +28,7 @@ internal static class AetherStorageTests
         yield return new("AetherStorage.DefsTexturesPreviewAndNineLangL10n", DefsTexturesPreviewAndNineLangL10n);
         yield return new("AetherStorage.RuntimeCompImpurityAndDepressurization", RuntimeCompImpurityAndDepressurization);
         yield return new("AetherStorage.IntegrationsPatchesAndOverflowSafeCapacity", IntegrationsPatchesAndOverflowSafeCapacity);
+        yield return new("AetherStorage.VaultThingIdSaveLoadSafety", VaultThingIdSaveLoadSafety);
     }
 
     private static void DefsTexturesPreviewAndNineLangL10n(RuntimeFixture fixture)
@@ -274,5 +275,50 @@ internal static class AetherStorageTests
         foreach (int tier in Tiers)
             Check.Equal("TM_AetherVault", (string?)mapPreset.Invoke(null, [$"TM_AS_Vault_{tier}"]), $"Preset key for TM_AS_Vault_{tier}");
         Check.Equal(null, (string?)mapPreset.Invoke(null, ["Shelf"]), "Vanilla Shelf is not mapped to TM_AetherVault");
+    }
+
+    private static void VaultThingIdSaveLoadSafety(RuntimeFixture fixture)
+    {
+        string asDll = Environment.GetEnvironmentVariable("RWOM_AETHER_STORAGE_ASSEMBLY") ?? "";
+        if (string.IsNullOrEmpty(asDll) || !File.Exists(asDll))
+            asDll = Path.Combine(fixture.Repository, "RWOM-Aether-Storage", "v1.7", "Assemblies", "TorannMagic.AetherStorage.dll");
+        Check.Equal(true, File.Exists(asDll), "TorannMagic.AetherStorage.dll exists");
+
+        var asm = Assembly.LoadFrom(asDll);
+        Type startup = asm.GetType("TorannMagic.AetherStorage.AetherStorageStartup", throwOnError: true)!;
+        MethodInfo parse = startup.GetMethod("TryParseVaultThingID", BindingFlags.Public | BindingFlags.Static)!;
+        Check.NotNull(parse, "TryParseVaultThingID exists");
+
+        int Parse(string id)
+        {
+            object[] args = [id, 0];
+            bool matched = (bool)parse.Invoke(null, args)!;
+            Check.Equal(true, matched, $"TryParseVaultThingID matched {id}");
+            return (int)args[1];
+        }
+
+        object[] nonVaultArgs = ["ElectricSmithy320014", 0];
+        Check.Equal(false, (bool)parse.Invoke(null, nonVaultArgs)!, "Non-vault ThingID falls through to vanilla");
+        object[] termArgs = ["TM_AS_WallTerminal544758", 0];
+        Check.Equal(false, (bool)parse.Invoke(null, termArgs)!, "WallTerminal ThingID falls through to vanilla");
+
+        // All 5 tiers: separator format, legacy 1x-prefixed format, and bare defName
+        foreach (int tier in Tiers)
+        {
+            Check.Equal(12345, Parse($"TM_AS_Vault_{tier}_12345"), $"Separator ID for tier {tier}");
+            Check.Equal(585439, Parse($"TM_AS_Vault_{tier}585439"), $"Legacy 1x ID for tier {tier}");
+            Check.Equal(0, Parse($"TM_AS_Vault_{tier}"), $"Bare defName for tier {tier}");
+        }
+
+        // Real-world user save cases including Int32-overflowing repeated tier prefixes
+        Check.Equal(585439, Parse("TM_AS_Vault_512585439"), "User save vault 1 (1x prefix)");
+        Check.Equal(512585439, Parse("TM_AS_Vault_512512585439"), "User save vault 1 (2x overflow prefix)");
+        Check.Equal(5120, Parse("TM_AS_Vault_5125120"), "User save vault 2 (2x prefix)");
+        Check.Equal(5125120, Parse("TM_AS_Vault_5125125120"), "User save vault 2 (3x overflow prefix)");
+        Check.Equal(5125120, Parse("TM_AS_Vault_5125125125120"), "4x overflow prefix strips until Int32 fits");
+
+        // Patch classes exist in assembly
+        Check.NotNull(asm.GetType("TorannMagic.AetherStorage.Patch_Thing_GetThingID_AetherVault"), "Patch_Thing_GetThingID_AetherVault exists");
+        Check.NotNull(asm.GetType("TorannMagic.AetherStorage.Patch_Thing_IDNumberFromThingID_AetherVault"), "Patch_Thing_IDNumberFromThingID_AetherVault exists");
     }
 }

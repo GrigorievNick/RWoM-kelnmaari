@@ -94,14 +94,16 @@ namespace TorannMagic
 
                 if (this.spawnedThing != null)
                 {
-                    int limit = verVal + 2;
+                    string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Sentinel");
+                    int limit = verVal + 2 + (mastery == "sentinel_legion" ? 2 : 0);
                     while (comp.summonedSentinels.Count >= limit)
                     {
                         var oldest = comp.summonedSentinels[0];
                         comp.summonedSentinels.RemoveAt(0);
                         if (!oldest.DestroyedOrNull()) oldest.Destroy();
                     }
-                    ((Building_TMSentinel)spawnedThing).Bind(owner,powerRank);
+                    int effectivePower = mastery == "sentinel_warden" ? Mathf.Min(2, powerRank + 1) : powerRank;
+                    ((Building_TMSentinel)spawnedThing).Bind(owner, effectivePower);
                     comp.summonedSentinels.Add(spawnedThing);
                 }
             }

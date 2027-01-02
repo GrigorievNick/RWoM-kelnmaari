@@ -1,0 +1,2007 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Mastery_k_mpossess_deep>深層集中 (マナ15%還元)</TM_Mastery_k_mpossess_deep>
+  <TM_Mastery_k_mpossess_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_mpossess_swift>
+  <TM_Mastery_k_mpossess_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_mpossess_void>
+  <TM_Mastery_k_imbuee_gen>潤沢な流 (マナ25%還元)</TM_Mastery_k_imbuee_gen>
+  <TM_Mastery_k_imbuee_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_imbuee_swift>
+  <TM_Mastery_k_imbuee_ley>霊脈共鳴 (エーテル60%以上でマナ25%還元, 生気エーテル 放出)</TM_Mastery_k_imbuee_ley>
+  <TM_Mastery_k_bark_firm>堅固維持 (マナ18%還元)</TM_Mastery_k_bark_firm>
+  <TM_Mastery_k_bark_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_bark_swift>
+  <TM_Mastery_k_bark_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_bark_anima>
+  <TM_Mastery_k_mnat_wide>広域拡散 (範囲+25%)</TM_Mastery_k_mnat_wide>
+  <TM_Mastery_k_mnat_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_mnat_swift>
+  <TM_Mastery_k_mnat_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_mnat_anima>
+  <TM_Mastery_k_infur_deep>深層集中 (マナ18%還元)</TM_Mastery_k_infur_deep>
+  <TM_Mastery_k_infur_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_infur_swift>
+  <TM_Mastery_k_infur_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_infur_void>
+  <TM_Mastery_k_bramble_wide>広域拡散 (ダメージ+25%, 範囲+20%)</TM_Mastery_k_bramble_wide>
+  <TM_Mastery_k_bramble_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_bramble_swift>
+  <TM_Mastery_k_bramble_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_bramble_anima>
+  <TM_Mastery_k_awall_firm>堅固維持 (マナ20%還元)</TM_Mastery_k_awall_firm>
+  <TM_Mastery_k_awall_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_awall_swift>
+  <TM_Mastery_k_awall_ley>霊脈共鳴 (エーテル60%以上でマナ25%還元, 生気エーテル 放出)</TM_Mastery_k_awall_ley>
+  <TM_Mastery_k_clrmind_lucid>明晰な心 (マナ30%還元)</TM_Mastery_k_clrmind_lucid>
+  <TM_Mastery_k_clrmind_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_clrmind_swift>
+  <TM_Mastery_k_clrmind_ley>霊脈共鳴 (エーテル55%以上でマナ30%還元, 生気エーテル 放出)</TM_Mastery_k_clrmind_ley>
+  <TM_Mastery_k_twind_surge>活性奔流 (マナ20%還元)</TM_Mastery_k_twind_surge>
+  <TM_Mastery_k_twind_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_twind_swift>
+  <TM_Mastery_k_twind_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_twind_gale>
+  <TM_Mastery_k_gfinale_grand>壮麗なる極み (マナ22%還元)</TM_Mastery_k_gfinale_grand>
+  <TM_Mastery_k_gfinale_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_gfinale_swift>
+  <TM_Mastery_k_gfinale_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_gfinale_anima>
+  <TM_Mastery_k_diffract_veil>霧の帳 (マナ20%還元)</TM_Mastery_k_diffract_veil>
+  <TM_Mastery_k_diffract_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_diffract_swift>
+  <TM_Mastery_k_diffract_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_diffract_void>
+  <TM_Mastery_k_shadsong_hush>静寂の封 (マナ20%還元)</TM_Mastery_k_shadsong_hush>
+  <TM_Mastery_k_shadsong_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_shadsong_swift>
+  <TM_Mastery_k_shadsong_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_shadsong_void>
+  <TM_Mastery_k_sclone_echo>残響波動 (マナ18%還元)</TM_Mastery_k_sclone_echo>
+  <TM_Mastery_k_sclone_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_sclone_swift>
+  <TM_Mastery_k_sclone_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_sclone_void>
+  <TM_Mastery_k_sshur_keen>鋭刃の極み (ダメージ+30%)</TM_Mastery_k_sshur_keen>
+  <TM_Mastery_k_sshur_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_sshur_swift>
+  <TM_Mastery_k_sshur_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_sshur_void>
+  <TM_Mastery_k_hyoton_frost>氷霜凝集 (ダメージ+25%)</TM_Mastery_k_hyoton_frost>
+  <TM_Mastery_k_hyoton_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_hyoton_swift>
+  <TM_Mastery_k_hyoton_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_hyoton_anima>
+  <TM_Mastery_k_katon_scorch>灼熱の力 (ダメージ+30%)</TM_Mastery_k_katon_scorch>
+  <TM_Mastery_k_katon_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_katon_wide>
+  <TM_Mastery_k_katon_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_katon_wild>
+  <TM_Mastery_k_ketsueki_blast>爆轟強化 (ダメージ+30%)</TM_Mastery_k_ketsueki_blast>
+  <TM_Mastery_k_ketsueki_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_ketsueki_swift>
+  <TM_Mastery_k_ketsueki_miasma>死霊の霧 (死霊エーテル 放出)</TM_Mastery_k_ketsueki_miasma>
+  <TM_Mastery_k_dispel_clean>清浄導流 (マナ25%還元)</TM_Mastery_k_dispel_clean>
+  <TM_Mastery_k_dispel_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_dispel_swift>
+  <TM_Mastery_k_dispel_ley>霊脈共鳴 (エーテル吸収, 生気エーテル 放出)</TM_Mastery_k_dispel_ley>
+  <TM_Mastery_k_fheal_potent>強力形態 (マナ18%還元)</TM_Mastery_k_fheal_potent>
+  <TM_Mastery_k_fheal_swift>迅速な律動 (マナ-22%, CT-30%)</TM_Mastery_k_fheal_swift>
+  <TM_Mastery_k_fheal_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_fheal_anima>
+  <TM_Mastery_k_protect_ward>堅牢なる護り (マナ20%還元)</TM_Mastery_k_protect_ward>
+  <TM_Mastery_k_protect_swift>迅速な律動 (マナ-22%, CT-30%)</TM_Mastery_k_protect_swift>
+  <TM_Mastery_k_protect_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_protect_anima>
+  <TM_Mastery_k_sap_pierce>貫通撃 (ダメージ+28%)</TM_Mastery_k_sap_pierce>
+  <TM_Mastery_k_sap_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_sap_swift>
+  <TM_Mastery_k_sap_void>虚空の霧 (ダメージ+10%, 虚空エーテル 放出)</TM_Mastery_k_sap_void>
+  <TM_Mastery_k_lumen_beam>収束光線 (ダメージ+25%, 範囲+20%)</TM_Mastery_k_lumen_beam>
+  <TM_Mastery_k_lumen_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_lumen_swift>
+  <TM_Mastery_k_lumen_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_lumen_anima>
+  <TM_Mastery_k_mshock_deep>深層集中 (マナ20%還元)</TM_Mastery_k_mshock_deep>
+  <TM_Mastery_k_mshock_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_mshock_swift>
+  <TM_Mastery_k_mshock_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_mshock_void>
+  <TM_Mastery_k_gdispel_pure>純粋凝縮 (マナ25%還元)</TM_Mastery_k_gdispel_pure>
+  <TM_Mastery_k_gdispel_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_gdispel_swift>
+  <TM_Mastery_k_gdispel_ley>霊脈共鳴 (エーテル吸収, 生気エーテル 放出)</TM_Mastery_k_gdispel_ley>
+  <TM_Mastery_k_nzone_deep>深層集中 (マナ20%還元)</TM_Mastery_k_nzone_deep>
+  <TM_Mastery_k_nzone_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_nzone_swift>
+  <TM_Mastery_k_nzone_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_nzone_void>
+  <TM_Mastery_k_dflight_light>軽快な歩み (マナ20%還元)</TM_Mastery_k_dflight_light>
+  <TM_Mastery_k_dflight_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_dflight_swift>
+  <TM_Mastery_k_dflight_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_dflight_void>
+  <TM_Mastery_k_aflight_light>軽快な歩み (マナ20%還元)</TM_Mastery_k_aflight_light>
+  <TM_Mastery_k_aflight_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_aflight_swift>
+  <TM_Mastery_k_aflight_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_aflight_gale>
+  <TM_Mastery_k_stifle_choke>窒息掌握 (マナ18%還元)</TM_Mastery_k_stifle_choke>
+  <TM_Mastery_k_stifle_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_stifle_swift>
+  <TM_Mastery_k_stifle_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_stifle_void>
+  <TM_Mastery_k_updraft_pull>集中牽引 (マナ20%還元)</TM_Mastery_k_updraft_pull>
+  <TM_Mastery_k_updraft_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_updraft_swift>
+  <TM_Mastery_k_updraft_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_updraft_gale>
+  <TM_Mastery_k_wstep_surge>活性奔流 (マナ20%還元)</TM_Mastery_k_wstep_surge>
+  <TM_Mastery_k_wstep_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_wstep_swift>
+  <TM_Mastery_k_wstep_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_wstep_gale>
+  <TM_Mastery_k_gust_blast>爆轟強化 (ダメージ+25%)</TM_Mastery_k_gust_blast>
+  <TM_Mastery_k_gust_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_gust_swift>
+  <TM_Mastery_k_gust_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_gust_gale>
+  <TM_Mastery_k_feyw_calm>静寂調律 (マナ22%還元)</TM_Mastery_k_feyw_calm>
+  <TM_Mastery_k_feyw_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_feyw_swift>
+  <TM_Mastery_k_feyw_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_feyw_gale>
+  <TM_Mastery_k_feywl_calm>静寂調律 (マナ22%還元)</TM_Mastery_k_feywl_calm>
+  <TM_Mastery_k_feywl_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_feywl_swift>
+  <TM_Mastery_k_feywl_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_feywl_gale>
+  <TM_Mastery_k_gale_tempest>疾風奔流 (ダメージ+25%)</TM_Mastery_k_gale_tempest>
+  <TM_Mastery_k_gale_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_gale_swift>
+  <TM_Mastery_k_gale_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_gale_wild>
+  <TM_Mastery_k_pbile_vile>瘴毒強化 (マナ18%還元)</TM_Mastery_k_pbile_vile>
+  <TM_Mastery_k_pbile_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_pbile_swift>
+  <TM_Mastery_k_pbile_miasma>死霊の霧 (死霊エーテル 放出)</TM_Mastery_k_pbile_miasma>
+  <TM_Mastery_k_sfetter_bind>強固な束縛 (マナ18%還元)</TM_Mastery_k_sfetter_bind>
+  <TM_Mastery_k_sfetter_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_sfetter_swift>
+  <TM_Mastery_k_sfetter_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_sfetter_void>
+  <TM_Mastery_k_paranoia_dread>畏怖の力 (マナ18%還元)</TM_Mastery_k_paranoia_dread>
+  <TM_Mastery_k_paranoia_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_paranoia_swift>
+  <TM_Mastery_k_paranoia_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_paranoia_void>
+  <TM_Mastery_k_bcurse_bleed>深紅の傷 (マナ18%還元)</TM_Mastery_k_bcurse_bleed>
+  <TM_Mastery_k_bcurse_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_bcurse_swift>
+  <TM_Mastery_k_bcurse_miasma>死霊の霧 (死霊エーテル 放出)</TM_Mastery_k_bcurse_miasma>
+  <TM_Mastery_k_rsoul_doom>破滅の予兆 (マナ20%還元)</TM_Mastery_k_rsoul_doom>
+  <TM_Mastery_k_rsoul_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_rsoul_swift>
+  <TM_Mastery_k_rsoul_miasma>死霊の霧 (死霊エーテル 放出)</TM_Mastery_k_rsoul_miasma>
+  <TM_Mastery_k_wail_shriek>絶叫強化 (マナ22%還元)</TM_Mastery_k_wail_shriek>
+  <TM_Mastery_k_wail_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_wail_swift>
+  <TM_Mastery_k_wail_miasma>死霊の霧 (死霊エーテル 放出)</TM_Mastery_k_wail_miasma>
+  <TM_Mastery_k_zdev_fury>猛怒の奔流 (ダメージ+30%)</TM_Mastery_k_zdev_fury>
+  <TM_Mastery_k_zdev_calm>静寂調律 (マナ+5)</TM_Mastery_k_zdev_calm>
+  <TM_Mastery_k_zdev_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_zdev_anima>
+  <TM_Mastery_k_bfaith_firm>堅固維持 (マナ+5)</TM_Mastery_k_bfaith_firm>
+  <TM_Mastery_k_bfaith_swift>迅速な律動 (CT-30%)</TM_Mastery_k_bfaith_swift>
+  <TM_Mastery_k_bfaith_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_bfaith_anima>
+  <TM_Mastery_k_tbolt_arc>奔流雷弧 (ダメージ+30%)</TM_Mastery_k_tbolt_arc>
+  <TM_Mastery_k_tbolt_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_tbolt_swift>
+  <TM_Mastery_k_tbolt_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_tbolt_wild>
+  <TM_Mastery_k_mmine_prime>精錬装薬 (ダメージ+25%)</TM_Mastery_k_mmine_prime>
+  <TM_Mastery_k_mmine_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_mmine_swift>
+  <TM_Mastery_k_mmine_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_mmine_wild>
+  <TM_Mastery_k_oshield_fort>鉄壁維持 (マナ+6)</TM_Mastery_k_oshield_fort>
+  <TM_Mastery_k_oshield_wide>広域拡散 (範囲+25%)</TM_Mastery_k_oshield_wide>
+  <TM_Mastery_k_oshield_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_oshield_anima>
+  <TM_Mastery_k_chantam_calm>静寂調律 (マナ+6)</TM_Mastery_k_chantam_calm>
+  <TM_Mastery_k_chantam_ley>霊脈共鳴 (CT-22%, マナ+4, エーテル吸収)</TM_Mastery_k_chantam_ley>
+  <TM_Mastery_k_chantam_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_chantam_anima>
+  <TM_Mastery_k_vtrav_light>軽快な歩み (マナ25%還元)</TM_Mastery_k_vtrav_light>
+  <TM_Mastery_k_vtrav_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_vtrav_swift>
+  <TM_Mastery_k_vtrav_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_vtrav_anima>
+  <TM_Mastery_k_vtravb_light>軽快な歩み (マナ25%還元)</TM_Mastery_k_vtravb_light>
+  <TM_Mastery_k_vtravb_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_vtravb_swift>
+  <TM_Mastery_k_vtravb_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_vtravb_anima>
+  <TM_Mastery_k_eorig_frugal>省力制御 (マナ20%還元)</TM_Mastery_k_eorig_frugal>
+  <TM_Mastery_k_eorig_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_eorig_swift>
+  <TM_Mastery_k_eorig_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_eorig_wild>
+  <TM_Mastery_k_hberry_bloom>生命の開花 (マナ20%還元)</TM_Mastery_k_hberry_bloom>
+  <TM_Mastery_k_hberry_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_hberry_swift>
+  <TM_Mastery_k_hberry_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_hberry_anima>
+  <TM_Mastery_k_htrap_lure>幻影牽引 (範囲+25%)</TM_Mastery_k_htrap_lure>
+  <TM_Mastery_k_htrap_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_htrap_swift>
+  <TM_Mastery_k_htrap_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_htrap_anima>
+  <TM_Mastery_k_suncall_wide>広域拡散 (範囲+20%)</TM_Mastery_k_suncall_wide>
+  <TM_Mastery_k_suncall_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_suncall_swift>
+  <TM_Mastery_k_suncall_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_suncall_anima>
+  <TM_Mastery_k_bsoak_rich>豊潤なる還元 (マナ22%還元)</TM_Mastery_k_bsoak_rich>
+  <TM_Mastery_k_bsoak_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_bsoak_swift>
+  <TM_Mastery_k_bsoak_miasma>死霊の霧 (死霊エーテル 放出)</TM_Mastery_k_bsoak_miasma>
+  <TM_Mastery_k_combust_blast>爆轟強化 (ダメージ+30%)</TM_Mastery_k_combust_blast>
+  <TM_Mastery_k_combust_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_combust_wide>
+  <TM_Mastery_k_combust_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_combust_wild>
+  <TM_Mastery_k_tprac_frugal>省力制御 (マナ20%還元)</TM_Mastery_k_tprac_frugal>
+  <TM_Mastery_k_tprac_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_tprac_swift>
+  <TM_Mastery_k_tprac_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_tprac_wild>
+  <TM_Mastery_k_sgaze_dread>畏怖の力 (マナ20%還元)</TM_Mastery_k_sgaze_dread>
+  <TM_Mastery_k_sgaze_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_sgaze_swift>
+  <TM_Mastery_k_sgaze_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_sgaze_void>
+  <TM_Mastery_k_echan_prime>精錬装薬 (ダメージ+25%)</TM_Mastery_k_echan_prime>
+  <TM_Mastery_k_echan_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_echan_swift>
+  <TM_Mastery_k_echan_ley>霊脈共鳴 (エーテル吸収, 野生エーテル 放出)</TM_Mastery_k_echan_ley>
+  <TM_Mastery_k_ghands_deft>巧みな手 (マナ22%還元)</TM_Mastery_k_ghands_deft>
+  <TM_Mastery_k_ghands_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_ghands_swift>
+  <TM_Mastery_k_ghands_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_ghands_anima>
+  <TM_Mastery_k_csup_frugal>省力制御 (マナ20%還元)</TM_Mastery_k_csup_frugal>
+  <TM_Mastery_k_csup_swift>迅速な律動 (マナ-20%, CT-30%)</TM_Mastery_k_csup_swift>
+  <TM_Mastery_k_csup_ley>霊脈共鳴 (エーテル60%以上でマナ25%還元, 生気エーテル 放出)</TM_Mastery_k_csup_ley>
+  <TM_Mastery_k_cwall_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_cwall_frugal>
+  <TM_Mastery_k_cwall_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_cwall_swift>
+  <TM_Mastery_k_cwall_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_cwall_ley>
+  <TM_Mastery_k_cdoor_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_cdoor_frugal>
+  <TM_Mastery_k_cdoor_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_cdoor_swift>
+  <TM_Mastery_k_cdoor_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_cdoor_ley>
+  <TM_Mastery_k_clight_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_clight_frugal>
+  <TM_Mastery_k_clight_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_clight_swift>
+  <TM_Mastery_k_clight_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_clight_anima>
+  <TM_Mastery_k_demo_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_demo_heavy>
+  <TM_Mastery_k_demo_wide>広域拡散 (範囲+30%, CT-25%)</TM_Mastery_k_demo_wide>
+  <TM_Mastery_k_demo_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_demo_wild>
+  <TM_Mastery_k_cmine_prime>精錬装薬 (ダメージ+25%)</TM_Mastery_k_cmine_prime>
+  <TM_Mastery_k_cmine_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_cmine_swift>
+  <TM_Mastery_k_cmine_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_cmine_wild>
+  <TM_Mastery_k_cturret_prime>精錬装薬 (マナ18%還元)</TM_Mastery_k_cturret_prime>
+  <TM_Mastery_k_cturret_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_cturret_swift>
+  <TM_Mastery_k_cturret_ley>霊脈共鳴 (野生エーテル 放出)</TM_Mastery_k_cturret_ley>
+  <TM_Mastery_k_rvines_sharp>剃刀の刃 (ダメージ+30%)</TM_Mastery_k_rvines_sharp>
+  <TM_Mastery_k_rvines_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_rvines_wide>
+  <TM_Mastery_k_rvines_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_rvines_wild>
+  <TM_Mastery_k_enflame_scorch>灼熱の力 (ダメージ+30%)</TM_Mastery_k_enflame_scorch>
+  <TM_Mastery_k_enflame_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_enflame_wide>
+  <TM_Mastery_k_enflame_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_enflame_wild>
+  <TM_Mastery_k_wdrop_heavy>重撃の極み (ダメージ+25%, 範囲+15%)</TM_Mastery_k_wdrop_heavy>
+  <TM_Mastery_k_wdrop_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_wdrop_swift>
+  <TM_Mastery_k_wdrop_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_wdrop_ley>
+  <TM_Mastery_k_destab_deep>深層集中 (マナ18%還元)</TM_Mastery_k_destab_deep>
+  <TM_Mastery_k_destab_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_destab_swift>
+  <TM_Mastery_k_destab_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_destab_void>
+  <TM_Mastery_k_fort_wide>広域拡散 (範囲+20%)</TM_Mastery_k_fort_wide>
+  <TM_Mastery_k_fort_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_fort_swift>
+  <TM_Mastery_k_fort_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_fort_anima>
+  <TM_Mastery_k_aminef_wide>広域拡散 (範囲+25%)</TM_Mastery_k_aminef_wide>
+  <TM_Mastery_k_aminef_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_aminef_swift>
+  <TM_Mastery_k_aminef_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_aminef_wild>
+  <TM_Mastery_k_erift_frugal>省力制御 (マナ22%還元)</TM_Mastery_k_erift_frugal>
+  <TM_Mastery_k_erift_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_erift_swift>
+  <TM_Mastery_k_erift_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_erift_wild>
+  <TM_Mastery_k_ecchan_frugal>省力制御 (マナ20%還元)</TM_Mastery_k_ecchan_frugal>
+  <TM_Mastery_k_ecchan_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_ecchan_swift>
+  <TM_Mastery_k_ecchan_ley>霊脈共鳴 (エーテル60%以上でマナ22%還元, 野生エーテル 放出)</TM_Mastery_k_ecchan_ley>
+  <TM_Mastery_k_aschan_frugal>省力制御 (マナ20%還元)</TM_Mastery_k_aschan_frugal>
+  <TM_Mastery_k_aschan_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_aschan_swift>
+  <TM_Mastery_k_aschan_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_aschan_wild>
+  <TM_Mastery_k_lshow_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_lshow_frugal>
+  <TM_Mastery_k_lshow_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_lshow_swift>
+  <TM_Mastery_k_lshow_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_lshow_wild>
+  <TM_Mastery_k_ptrick_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_ptrick_frugal>
+  <TM_Mastery_k_ptrick_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_ptrick_swift>
+  <TM_Mastery_k_ptrick_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_ptrick_void>
+  <TM_Mastery_k_owchant_frugal>省力制御 (マナ22%還元)</TM_Mastery_k_owchant_frugal>
+  <TM_Mastery_k_owchant_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_owchant_swift>
+  <TM_Mastery_k_owchant_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_owchant_anima>
+  <TM_Mastery_k_llfb_spark>灼熱火花 (ダメージ+40%)</TM_Mastery_k_llfb_spark>
+  <TM_Mastery_k_llfb_swift>迅速な律動 (マナ-30%, CT-30%)</TM_Mastery_k_llfb_swift>
+  <TM_Mastery_k_llfb_wild>野生エーテル (ダメージ+15%, 野生エーテル 放出)</TM_Mastery_k_llfb_wild>
+  <TM_Mastery_k_whiteout_chill>極寒の牙 (マナ+4)</TM_Mastery_k_whiteout_chill>
+  <TM_Mastery_k_whiteout_swift>迅速な律動 (CT-30%)</TM_Mastery_k_whiteout_swift>
+  <TM_Mastery_k_whiteout_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_whiteout_void>
+  <TM_Mastery_k_sshock_zap>電弧衝撃 (ダメージ+50%)</TM_Mastery_k_sshock_zap>
+  <TM_Mastery_k_sshock_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_sshock_swift>
+  <TM_Mastery_k_sshock_wild>野生エーテル (ダメージ+20%, 野生エーテル 放出)</TM_Mastery_k_sshock_wild>
+  <TM_Mastery_k_ddream_lucid>明晰な心 (マナ+5)</TM_Mastery_k_ddream_lucid>
+  <TM_Mastery_k_ddream_swift>迅速な律動 (CT-25%)</TM_Mastery_k_ddream_swift>
+  <TM_Mastery_k_ddream_ley>霊脈共鳴 (マナ+3, 生気エーテル 放出)</TM_Mastery_k_ddream_ley>
+  <TM_Mastery_k_mdrain_deep>深層集中 (マナ30%還元)</TM_Mastery_k_mdrain_deep>
+  <TM_Mastery_k_mdrain_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_mdrain_swift>
+  <TM_Mastery_k_mdrain_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_mdrain_void>
+  <TM_Mastery_k_atouch_siphon>生命虹吸 (マナ+6)</TM_Mastery_k_atouch_siphon>
+  <TM_Mastery_k_atouch_swift>迅速な律動 (CT-25%)</TM_Mastery_k_atouch_swift>
+  <TM_Mastery_k_atouch_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_atouch_void>
+  <TM_Mastery_k_gritual_harvest>魂の収穫 (マナ+8)</TM_Mastery_k_gritual_harvest>
+  <TM_Mastery_k_gritual_swift>迅速な律動 (CT-25%)</TM_Mastery_k_gritual_swift>
+  <TM_Mastery_k_gritual_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_gritual_necro>
+  <TM_Mastery_k_ovmana_blast>爆轟強化 (ダメージ+25%)</TM_Mastery_k_ovmana_blast>
+  <TM_Mastery_k_ovmana_wide>広域拡散 (範囲+22%, CT-20%)</TM_Mastery_k_ovmana_wide>
+  <TM_Mastery_k_ovmana_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_ovmana_wild>
+  <TM_Mastery_k_cotro_deep>深層集中 (マナ22%還元)</TM_Mastery_k_cotro_deep>
+  <TM_Mastery_k_cotro_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_cotro_swift>
+  <TM_Mastery_k_cotro_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_cotro_void>
+  <TM_Mastery_k_cleanse_pure>純粋凝縮 (マナ25%還元)</TM_Mastery_k_cleanse_pure>
+  <TM_Mastery_k_cleanse_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_cleanse_swift>
+  <TM_Mastery_k_cleanse_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_cleanse_anima>
+  <TM_Mastery_k_ashstep_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_ashstep_frugal>
+  <TM_Mastery_k_ashstep_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_ashstep_swift>
+  <TM_Mastery_k_ashstep_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_ashstep_void>
+  <TM_Mastery_k_mblast_rend>裂断の力 (ダメージ+28%)</TM_Mastery_k_mblast_rend>
+  <TM_Mastery_k_mblast_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_mblast_swift>
+  <TM_Mastery_k_mblast_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_mblast_void>
+  <TM_Mastery_k_ebarr_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_ebarr_heavy>
+  <TM_Mastery_k_ebarr_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_ebarr_wide>
+  <TM_Mastery_k_ebarr_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_ebarr_void>
+  <TM_Mastery_k_ocharge_frugal>省力制御 (マナ22%還元)</TM_Mastery_k_ocharge_frugal>
+  <TM_Mastery_k_ocharge_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_ocharge_swift>
+  <TM_Mastery_k_ocharge_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_ocharge_wild>
+  <TM_Mastery_k_farmor_firm>堅固維持 (マナ20%還元)</TM_Mastery_k_farmor_firm>
+  <TM_Mastery_k_farmor_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_farmor_swift>
+  <TM_Mastery_k_farmor_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_farmor_void>
+  <TM_Mastery_k_incin_sear>焦熱 (ダメージ+28%)</TM_Mastery_k_incin_sear>
+  <TM_Mastery_k_incin_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_incin_swift>
+  <TM_Mastery_k_incin_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_incin_wild>
+  <TM_Mastery_k_mtrain_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_mtrain_frugal>
+  <TM_Mastery_k_mtrain_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_mtrain_swift>
+  <TM_Mastery_k_mtrain_ley>霊脈共鳴 (エーテル60%以上でマナ25%還元, 生気エーテル 放出)</TM_Mastery_k_mtrain_ley>
+  <TM_Mastery_k_cflash_frugal>省力制御 (マナ22%還元)</TM_Mastery_k_cflash_frugal>
+  <TM_Mastery_k_cflash_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_cflash_swift>
+  <TM_Mastery_k_cflash_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_cflash_wild>
+  <TM_Mastery_k_effulg_surge>活性奔流 (マナ+12)</TM_Mastery_k_effulg_surge>
+  <TM_Mastery_k_effulg_swift>迅速な律動 (CT-25%)</TM_Mastery_k_effulg_swift>
+  <TM_Mastery_k_effulg_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_effulg_anima>
+  <TM_Mastery_k_aflames_sear>焦熱 (ダメージ+30%)</TM_Mastery_k_aflames_sear>
+  <TM_Mastery_k_aflames_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_aflames_wide>
+  <TM_Mastery_k_aflames_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_aflames_wild>
+  <TM_Mastery_k_bstar_deep>深層集中 (マナ22%還元)</TM_Mastery_k_bstar_deep>
+  <TM_Mastery_k_bstar_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_bstar_swift>
+  <TM_Mastery_k_bstar_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_bstar_void>
+  <TM_Mastery_k_hseal_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_hseal_heavy>
+  <TM_Mastery_k_hseal_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_hseal_swift>
+  <TM_Mastery_k_hseal_anima>生気エーテル (ダメージ+10%, 生気エーテル 放出)</TM_Mastery_k_hseal_anima>
+  <TM_Mastery_k_horo_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_horo_frugal>
+  <TM_Mastery_k_horo_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_horo_swift>
+  <TM_Mastery_k_horo_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_horo_anima>
+  <TM_Mastery_k_divin_frugal>省力制御 (マナ22%還元)</TM_Mastery_k_divin_frugal>
+  <TM_Mastery_k_divin_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_divin_swift>
+  <TM_Mastery_k_divin_ley>霊脈共鳴 (エーテル60%以上でマナ25%還元, 生気エーテル 放出)</TM_Mastery_k_divin_ley>
+  <TM_Mastery_k_cguid_pure>純粋凝縮 (マナ22%還元)</TM_Mastery_k_cguid_pure>
+  <TM_Mastery_k_cguid_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_cguid_swift>
+  <TM_Mastery_k_cguid_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_cguid_anima>
+  <TM_Mastery_k_pforce_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_pforce_frugal>
+  <TM_Mastery_k_pforce_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_pforce_swift>
+  <TM_Mastery_k_pforce_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_pforce_anima>
+  <TM_Mastery_k_gexp_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_gexp_frugal>
+  <TM_Mastery_k_gexp_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_gexp_swift>
+  <TM_Mastery_k_gexp_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_gexp_anima>
+  <TM_Mastery_k_disarm_deft>巧みな手 (マナ25%還元)</TM_Mastery_k_disarm_deft>
+  <TM_Mastery_k_disarm_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_disarm_swift>
+  <TM_Mastery_k_disarm_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_disarm_void>
+  <TM_Mastery_k_spact_deep>深層集中 (マナ25%還元)</TM_Mastery_k_spact_deep>
+  <TM_Mastery_k_spact_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_spact_swift>
+  <TM_Mastery_k_spact_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_spact_necro>
+  <TM_Mastery_k_flheal_pure>純粋凝縮 (マナ22%還元)</TM_Mastery_k_flheal_pure>
+  <TM_Mastery_k_flheal_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_flheal_swift>
+  <TM_Mastery_k_flheal_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_flheal_anima>
+  <TM_Mastery_k_flight_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_flight_frugal>
+  <TM_Mastery_k_flight_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_flight_swift>
+  <TM_Mastery_k_flight_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_flight_anima>
+  <TM_Mastery_k_radi_flare>閃光爆発 (ダメージ+30%)</TM_Mastery_k_radi_flare>
+  <TM_Mastery_k_radi_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_radi_swift>
+  <TM_Mastery_k_radi_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_radi_anima>
+  <TM_Mastery_k_refulg_beam>収束光線 (ダメージ+28%)</TM_Mastery_k_refulg_beam>
+  <TM_Mastery_k_refulg_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_refulg_swift>
+  <TM_Mastery_k_refulg_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_refulg_wild>
+  <TM_Mastery_k_dbreak_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_dbreak_heavy>
+  <TM_Mastery_k_dbreak_wide>広域拡散 (範囲+22%, CT-20%)</TM_Mastery_k_dbreak_wide>
+  <TM_Mastery_k_dbreak_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_dbreak_anima>
+  <TM_Mastery_k_renew_frugal>省力制御 (マナ28%還元)</TM_Mastery_k_renew_frugal>
+  <TM_Mastery_k_renew_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_renew_swift>
+  <TM_Mastery_k_renew_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_renew_anima>
+  <TM_Mastery_k_bitem_frugal>省力制御 (マナ28%還元)</TM_Mastery_k_bitem_frugal>
+  <TM_Mastery_k_bitem_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_bitem_swift>
+  <TM_Mastery_k_bitem_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_bitem_anima>
+  <TM_Mastery_k_fmiss_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_fmiss_heavy>
+  <TM_Mastery_k_fmiss_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_fmiss_swift>
+  <TM_Mastery_k_fmiss_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_fmiss_wild>
+  <TM_Mastery_k_3rburst_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_3rburst_heavy>
+  <TM_Mastery_k_3rburst_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_3rburst_swift>
+  <TM_Mastery_k_3rburst_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_3rburst_void>
+  <TM_Mastery_k_gshot_pierce>貫通撃 (ダメージ+28%)</TM_Mastery_k_gshot_pierce>
+  <TM_Mastery_k_gshot_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_gshot_swift>
+  <TM_Mastery_k_gshot_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_gshot_void>
+  <TM_Mastery_k_tmark_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_tmark_heavy>
+  <TM_Mastery_k_tmark_wide>広域拡散 (範囲+30%, CT-20%)</TM_Mastery_k_tmark_wide>
+  <TM_Mastery_k_tmark_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_tmark_wild>
+  <TM_Mastery_k_pshot_volt>高圧雷撃 (ダメージ+25%)</TM_Mastery_k_pshot_volt>
+  <TM_Mastery_k_pshot_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_pshot_swift>
+  <TM_Mastery_k_pshot_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_pshot_wild>
+  <TM_Mastery_k_btime_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_btime_frugal>
+  <TM_Mastery_k_btime_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_btime_swift>
+  <TM_Mastery_k_btime_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_btime_ley>
+  <TM_Mastery_k_imbue_deep>深層集中 (マナ+10)</TM_Mastery_k_imbue_deep>
+  <TM_Mastery_k_imbue_swift>迅速な律動 (CT-25%)</TM_Mastery_k_imbue_swift>
+  <TM_Mastery_k_imbue_ley>霊脈共鳴 (マナ+5, 生気エーテル 放出)</TM_Mastery_k_imbue_ley>
+  <TM_Mastery_k_iopain_deep>深層集中 (マナ22%還元)</TM_Mastery_k_iopain_deep>
+  <TM_Mastery_k_iopain_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_iopain_swift>
+  <TM_Mastery_k_iopain_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_iopain_void>
+  <TM_Mastery_k_aovld_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_aovld_frugal>
+  <TM_Mastery_k_aovld_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_aovld_swift>
+  <TM_Mastery_k_aovld_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_aovld_void>
+  <TM_Mastery_k_sblade_keen>鋭刃の極み (ダメージ+28%)</TM_Mastery_k_sblade_keen>
+  <TM_Mastery_k_sblade_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_sblade_wide>
+  <TM_Mastery_k_sblade_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_sblade_void>
+  <TM_Mastery_k_bkout_deep>深層集中 (マナ22%還元)</TM_Mastery_k_bkout_deep>
+  <TM_Mastery_k_bkout_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_bkout_swift>
+  <TM_Mastery_k_bkout_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_bkout_void>
+  <TM_Mastery_k_distort_frugal>省力制御 (マナ22%還元)</TM_Mastery_k_distort_frugal>
+  <TM_Mastery_k_distort_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_distort_swift>
+  <TM_Mastery_k_distort_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_distort_void>
+  <TM_Mastery_k_doton_wide>広域拡散 (範囲+25%)</TM_Mastery_k_doton_wide>
+  <TM_Mastery_k_doton_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_doton_swift>
+  <TM_Mastery_k_doton_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_doton_anima>
+  <TM_Mastery_k_bbliz_chill>極寒の牙 (ダメージ+30%)</TM_Mastery_k_bbliz_chill>
+  <TM_Mastery_k_bbliz_wide>広域拡散 (範囲+28%, マナ-20%)</TM_Mastery_k_bbliz_wide>
+  <TM_Mastery_k_bbliz_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_bbliz_void>
+  <TM_Mastery_k_bfire_sear>焦熱 (ダメージ+28%)</TM_Mastery_k_bfire_sear>
+  <TM_Mastery_k_bfire_wide>広域拡散 (範囲+25%, マナ-20%)</TM_Mastery_k_bfire_wide>
+  <TM_Mastery_k_bfire_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_bfire_wild>
+  <TM_Mastery_k_bthun_bolt>凝縮雷弾 (ダメージ+28%)</TM_Mastery_k_bthun_bolt>
+  <TM_Mastery_k_bthun_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_bthun_swift>
+  <TM_Mastery_k_bthun_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_bthun_wild>
+  <TM_Mastery_k_blizga_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_blizga_heavy>
+  <TM_Mastery_k_blizga_wide>広域拡散 (範囲+22%, CT-20%)</TM_Mastery_k_blizga_wide>
+  <TM_Mastery_k_blizga_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_blizga_void>
+  <TM_Mastery_k_firga_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_firga_heavy>
+  <TM_Mastery_k_firga_wide>広域拡散 (範囲+22%, CT-20%)</TM_Mastery_k_firga_wide>
+  <TM_Mastery_k_firga_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_firga_wild>
+  <TM_Mastery_k_thunga_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_thunga_heavy>
+  <TM_Mastery_k_thunga_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_thunga_swift>
+  <TM_Mastery_k_thunga_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_thunga_wild>
+  <TM_Mastery_k_flare_nova>超新星 (ダメージ+25%)</TM_Mastery_k_flare_nova>
+  <TM_Mastery_k_flare_wide>広域拡散 (範囲+20%, CT-20%)</TM_Mastery_k_flare_wide>
+  <TM_Mastery_k_flare_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_flare_wild>
+  <TM_Mastery_k_usoul_chill>極寒の牙 (マナ+8)</TM_Mastery_k_usoul_chill>
+  <TM_Mastery_k_usoul_swift>迅速な律動 (CT-25%)</TM_Mastery_k_usoul_swift>
+  <TM_Mastery_k_usoul_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_usoul_void>
+  <TM_Mastery_k_amanip_frugal>省力制御 (マナ+5)</TM_Mastery_k_amanip_frugal>
+  <TM_Mastery_k_amanip_swift>迅速な律動 (CT-28%)</TM_Mastery_k_amanip_swift>
+  <TM_Mastery_k_amanip_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_amanip_ley>
+  <TM_Mastery_k_mward_firm>堅固維持 (マナ22%還元)</TM_Mastery_k_mward_firm>
+  <TM_Mastery_k_mward_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_mward_swift>
+  <TM_Mastery_k_mward_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_mward_ley>
+  <TM_Mastery_k_despair_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_despair_heavy>
+  <TM_Mastery_k_despair_swift>迅速な律動 (CT-25%)</TM_Mastery_k_despair_swift>
+  <TM_Mastery_k_despair_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_despair_wild>
+  <TM_Mastery_k_scast_frugal>省力制御 (マナ30%還元)</TM_Mastery_k_scast_frugal>
+  <TM_Mastery_k_scast_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_scast_swift>
+  <TM_Mastery_k_scast_ley>霊脈共鳴 (野生エーテル 放出)</TM_Mastery_k_scast_ley>
+  <TM_Mastery_k_xeno_catac>災厄の力 (ダメージ+25%)</TM_Mastery_k_xeno_catac>
+  <TM_Mastery_k_xeno_wide>広域拡散 (範囲+20%, CT-20%)</TM_Mastery_k_xeno_wide>
+  <TM_Mastery_k_xeno_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_xeno_void>
+  <TM_Mastery_k_csixte_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_csixte_heavy>
+  <TM_Mastery_k_csixte_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_csixte_swift>
+  <TM_Mastery_k_csixte_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_csixte_wild>
+  <TM_Mastery_k_adloq_firm>堅固維持 (マナ22%還元)</TM_Mastery_k_adloq_firm>
+  <TM_Mastery_k_adloq_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_adloq_swift>
+  <TM_Mastery_k_adloq_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_adloq_anima>
+  <TM_Mastery_k_deptac_firm>堅固維持 (マナ22%還元)</TM_Mastery_k_deptac_firm>
+  <TM_Mastery_k_deptac_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_deptac_swift>
+  <TM_Mastery_k_deptac_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_deptac_anima>
+  <TM_Mastery_k_sshield_firm>堅固維持 (マナ22%還元)</TM_Mastery_k_sshield_firm>
+  <TM_Mastery_k_sshield_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_sshield_swift>
+  <TM_Mastery_k_sshield_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_sshield_anima>
+  <TM_Mastery_k_lumin_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_lumin_frugal>
+  <TM_Mastery_k_lumin_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_lumin_swift>
+  <TM_Mastery_k_lumin_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_lumin_anima>
+  <TM_Mastery_k_bio_deep>深層集中 (マナ25%還元)</TM_Mastery_k_bio_deep>
+  <TM_Mastery_k_bio_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_bio_swift>
+  <TM_Mastery_k_bio_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_bio_necro>
+  <TM_Mastery_k_broil_sear>焦熱 (ダメージ+30%)</TM_Mastery_k_broil_sear>
+  <TM_Mastery_k_broil_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_broil_swift>
+  <TM_Mastery_k_broil_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_broil_wild>
+  <TM_Mastery_k_cstrat_frugal>省力制御 (マナ28%還元)</TM_Mastery_k_cstrat_frugal>
+  <TM_Mastery_k_cstrat_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_cstrat_swift>
+  <TM_Mastery_k_cstrat_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_cstrat_void>
+  <TM_Mastery_k_sseraph_frugal>省力制御 (マナ+8)</TM_Mastery_k_sseraph_frugal>
+  <TM_Mastery_k_sseraph_swift>迅速な律動 (CT-28%)</TM_Mastery_k_sseraph_swift>
+  <TM_Mastery_k_sseraph_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_sseraph_anima>
+  <TM_Mastery_k_feybl_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_feybl_frugal>
+  <TM_Mastery_k_feybl_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_feybl_swift>
+  <TM_Mastery_k_feybl_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_feybl_anima>
+  <TM_Mastery_k_glight_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_glight_frugal>
+  <TM_Mastery_k_glight_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_glight_swift>
+  <TM_Mastery_k_glight_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_glight_anima>
+  <TM_Mastery_k_soath_frugal>省力制御 (マナ22%還元)</TM_Mastery_k_soath_frugal>
+  <TM_Mastery_k_soath_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_soath_swift>
+  <TM_Mastery_k_soath_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_soath_anima>
+  <TM_Mastery_k_gheart_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_gheart_heavy>
+  <TM_Mastery_k_gheart_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_gheart_wide>
+  <TM_Mastery_k_gheart_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_gheart_void>
+  <TM_Mastery_k_bulwark_firm>堅固維持 (マナ22%還元)</TM_Mastery_k_bulwark_firm>
+  <TM_Mastery_k_bulwark_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_bulwark_swift>
+  <TM_Mastery_k_bulwark_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_bulwark_anima>
+  <TM_Mastery_k_ovwhg_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_ovwhg_heavy>
+  <TM_Mastery_k_ovwhg_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_ovwhg_swift>
+  <TM_Mastery_k_ovwhg_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_ovwhg_anima>
+  <TM_Mastery_k_coscorn_deep>深層集中 (マナ22%還元)</TM_Mastery_k_coscorn_deep>
+  <TM_Mastery_k_coscorn_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_coscorn_swift>
+  <TM_Mastery_k_coscorn_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_coscorn_wild>
+  <TM_Mastery_k_pperf_frugal>省力制御 (マナ22%還元)</TM_Mastery_k_pperf_frugal>
+  <TM_Mastery_k_pperf_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_pperf_swift>
+  <TM_Mastery_k_pperf_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_pperf_ley>
+  <TM_Mastery_k_sbite_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_sbite_heavy>
+  <TM_Mastery_k_sbite_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_sbite_swift>
+  <TM_Mastery_k_sbite_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_sbite_void>
+  <TM_Mastery_k_rodeath_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_rodeath_heavy>
+  <TM_Mastery_k_rodeath_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_rodeath_swift>
+  <TM_Mastery_k_rodeath_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_rodeath_void>
+  <TM_Mastery_k_seren_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_seren_frugal>
+  <TM_Mastery_k_seren_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_seren_swift>
+  <TM_Mastery_k_seren_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_seren_anima>
+  <TM_Mastery_k_wpaean_firm>堅固維持 (マナ22%還元)</TM_Mastery_k_wpaean_firm>
+  <TM_Mastery_k_wpaean_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_wpaean_swift>
+  <TM_Mastery_k_wpaean_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_wpaean_anima>
+  <TM_Mastery_k_improm_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_improm_frugal>
+  <TM_Mastery_k_improm_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_improm_swift>
+  <TM_Mastery_k_improm_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_improm_ley>
+  <TM_Mastery_k_tewer_frugal>省力制御 (マナ30%還元)</TM_Mastery_k_tewer_frugal>
+  <TM_Mastery_k_tewer_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_tewer_swift>
+  <TM_Mastery_k_tewer_ley>霊脈共鳴 (エーテル60%以上でマナ25%還元, 生気エーテル 放出)</TM_Mastery_k_tewer_ley>
+  <TM_Mastery_k_locrowns_pure>純粋凝縮 (マナ22%還元)</TM_Mastery_k_locrowns_pure>
+  <TM_Mastery_k_locrowns_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_locrowns_swift>
+  <TM_Mastery_k_locrowns_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_locrowns_anima>
+  <TM_Mastery_k_holdem_wide>広域拡散 (範囲+25%)</TM_Mastery_k_holdem_wide>
+  <TM_Mastery_k_holdem_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_holdem_swift>
+  <TM_Mastery_k_holdem_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_holdem_anima>
+  <TM_Mastery_k_sohand_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_sohand_frugal>
+  <TM_Mastery_k_sohand_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_sohand_swift>
+  <TM_Mastery_k_sohand_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_sohand_wild>
+  <TM_Mastery_k_spread_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_spread_heavy>
+  <TM_Mastery_k_spread_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_spread_wide>
+  <TM_Mastery_k_spread_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_spread_wild>
+  <TM_Mastery_k_destiny_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_destiny_frugal>
+  <TM_Mastery_k_destiny_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_destiny_swift>
+  <TM_Mastery_k_destiny_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_destiny_void>
+  <TM_Mastery_k_sdraw_surge>活性奔流 (マナ+10)</TM_Mastery_k_sdraw_surge>
+  <TM_Mastery_k_sdraw_swift>迅速な律動 (CT-25%)</TM_Mastery_k_sdraw_swift>
+  <TM_Mastery_k_sdraw_ley>霊脈共鳴 (マナ+5, 生気エーテル 放出)</TM_Mastery_k_sdraw_ley>
+  <TM_Mastery_k_erase_pure>純粋凝縮 (マナ25%還元)</TM_Mastery_k_erase_pure>
+  <TM_Mastery_k_erase_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_erase_swift>
+  <TM_Mastery_k_erase_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_erase_anima>
+  <TM_Mastery_k_hyosho_keen>鋭刃の極み (ダメージ+28%)</TM_Mastery_k_hyosho_keen>
+  <TM_Mastery_k_hyosho_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_hyosho_swift>
+  <TM_Mastery_k_hyosho_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_hyosho_void>
+  <TM_Mastery_k_using_deep>深層集中 (マナ22%還元)</TM_Mastery_k_using_deep>
+  <TM_Mastery_k_using_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_using_swift>
+  <TM_Mastery_k_using_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_using_void>
+  <TM_Mastery_k_crune_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_crune_frugal>
+  <TM_Mastery_k_crune_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_crune_swift>
+  <TM_Mastery_k_crune_ley>霊脈共鳴 (エーテル60%以上でマナ25%還元, 生気エーテル 放出)</TM_Mastery_k_crune_ley>
+  <TM_Mastery_k_rkblink_surge>活性奔流 (マナ+4)</TM_Mastery_k_rkblink_surge>
+  <TM_Mastery_k_rkblink_swift>迅速な律動 (CT-30%)</TM_Mastery_k_rkblink_swift>
+  <TM_Mastery_k_rkblink_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_rkblink_anima>
+  <TM_Mastery_k_rkchain_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_rkchain_heavy>
+  <TM_Mastery_k_rkchain_swift>迅速な律動 (CT-30%, マナ+3)</TM_Mastery_k_rkchain_swift>
+  <TM_Mastery_k_rkchain_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_rkchain_anima>
+  <TM_Mastery_k_rkbest_surge>活性奔流 (マナ+6)</TM_Mastery_k_rkbest_surge>
+  <TM_Mastery_k_rkbest_swift>迅速な律動 (CT-28%)</TM_Mastery_k_rkbest_swift>
+  <TM_Mastery_k_rkbest_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_rkbest_anima>
+  <TM_Mastery_k_rkdrain_surge>活性奔流 (マナ+8)</TM_Mastery_k_rkdrain_surge>
+  <TM_Mastery_k_rkdrain_swift>迅速な律動 (CT-28%)</TM_Mastery_k_rkdrain_swift>
+  <TM_Mastery_k_rkdrain_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_rkdrain_void>
+  <TM_Mastery_k_rkbfury_surge>活性奔流 (マナ+6)</TM_Mastery_k_rkbfury_surge>
+  <TM_Mastery_k_rkbfury_swift>迅速な律動 (CT-30%, マナ+3)</TM_Mastery_k_rkbfury_swift>
+  <TM_Mastery_k_rkbfury_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_rkbfury_wild>
+  <TM_Mastery_k_rkblight_surge>活性奔流 (マナ+6)</TM_Mastery_k_rkblight_surge>
+  <TM_Mastery_k_rkblight_swift>迅速な律動 (CT-30%, マナ+3)</TM_Mastery_k_rkblight_swift>
+  <TM_Mastery_k_rkblight_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_rkblight_anima>
+  <TM_Mastery_k_rkbcour_surge>活性奔流 (マナ+6)</TM_Mastery_k_rkbcour_surge>
+  <TM_Mastery_k_rkbcour_swift>迅速な律動 (CT-30%, マナ+3)</TM_Mastery_k_rkbcour_swift>
+  <TM_Mastery_k_rkbcour_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_rkbcour_anima>
+  <TM_Mastery_k_rkorb_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_rkorb_heavy>
+  <TM_Mastery_k_rkorb_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_rkorb_wide>
+  <TM_Mastery_k_rkorb_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_rkorb_anima>
+  <TM_Mastery_k_rkrefl_surge>活性奔流 (マナ+8)</TM_Mastery_k_rkrefl_surge>
+  <TM_Mastery_k_rkrefl_swift>迅速な律動 (CT-30%, マナ+4)</TM_Mastery_k_rkrefl_swift>
+  <TM_Mastery_k_rkrefl_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_rkrefl_anima>
+  <TM_Mastery_k_rkbale_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_rkbale_heavy>
+  <TM_Mastery_k_rkbale_wide>広域拡散 (範囲+25%, CT-25%)</TM_Mastery_k_rkbale_wide>
+  <TM_Mastery_k_rkbale_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_rkbale_wild>
+  <TM_Mastery_k_devc_harvest>魂の収穫 (マナ+8)</TM_Mastery_k_devc_harvest>
+  <TM_Mastery_k_devc_swift>迅速な律動 (CT-30%, マナ+4)</TM_Mastery_k_devc_swift>
+  <TM_Mastery_k_devc_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_devc_necro>
+  <TM_Mastery_k_devm_siphon>生命虹吸 (マナ30%還元)</TM_Mastery_k_devm_siphon>
+  <TM_Mastery_k_devm_swift>迅速な律動 (マナ-25%, CT-25%)</TM_Mastery_k_devm_swift>
+  <TM_Mastery_k_devm_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_devm_necro>
+  <TM_Mastery_k_devcr_rend>裂断の力 (マナ+6)</TM_Mastery_k_devcr_rend>
+  <TM_Mastery_k_devcr_swift>迅速な律動 (CT-28%)</TM_Mastery_k_devcr_swift>
+  <TM_Mastery_k_devcr_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_devcr_necro>
+  <TM_Mastery_k_barkc_firm>堅固維持 (マナ22%還元)</TM_Mastery_k_barkc_firm>
+  <TM_Mastery_k_barkc_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_barkc_swift>
+  <TM_Mastery_k_barkc_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_barkc_anima>
+  <TM_Mastery_k_twindc_surge>活性奔流 (マナ22%還元)</TM_Mastery_k_twindc_surge>
+  <TM_Mastery_k_twindc_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_twindc_swift>
+  <TM_Mastery_k_twindc_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_twindc_wild>
+  <TM_Mastery_k_awallc_firm>堅固維持 (マナ25%還元)</TM_Mastery_k_awallc_firm>
+  <TM_Mastery_k_awallc_swift>迅速な律動 (マナ-25%, CT-28%)</TM_Mastery_k_awallc_swift>
+  <TM_Mastery_k_awallc_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_awallc_ley>
+  <TM_Mastery_k_clrmc_lucid>明晰な心 (マナ+8)</TM_Mastery_k_clrmc_lucid>
+  <TM_Mastery_k_clrmc_swift>迅速な律動 (CT-25%)</TM_Mastery_k_clrmc_swift>
+  <TM_Mastery_k_clrmc_ley>霊脈共鳴 (マナ+4, 生気エーテル 放出)</TM_Mastery_k_clrmc_ley>
+  <TM_Mastery_k_lstar_draw>定常吸引 (マナ+8)</TM_Mastery_k_lstar_draw>
+  <TM_Mastery_k_lstar_swift>迅速な律動 (CT-25%)</TM_Mastery_k_lstar_swift>
+  <TM_Mastery_k_lstar_ley>霊脈共鳴 (マナ+4, 生気エーテル 放出)</TM_Mastery_k_lstar_ley>
+  <TM_Mastery_k_hboltc_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_hboltc_heavy>
+  <TM_Mastery_k_hboltc_swift>迅速な律動 (マナ-25%, CT-28%)</TM_Mastery_k_hboltc_swift>
+  <TM_Mastery_k_hboltc_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_hboltc_anima>
+  <TM_Mastery_k_retribc_firm>堅固維持 (マナ22%還元)</TM_Mastery_k_retribc_firm>
+  <TM_Mastery_k_retribc_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_retribc_swift>
+  <TM_Mastery_k_retribc_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_retribc_anima>
+  <TM_Mastery_k_tauntc_frugal>省力制御 (マナ25%還元)</TM_Mastery_k_tauntc_frugal>
+  <TM_Mastery_k_tauntc_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_tauntc_swift>
+  <TM_Mastery_k_tauntc_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_tauntc_wild>
+  <TM_Mastery_k_fshad_cleave>薙ぎ払い (ダメージ+28%)</TM_Mastery_k_fshad_cleave>
+  <TM_Mastery_k_fshad_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_fshad_swift>
+  <TM_Mastery_k_fshad_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_fshad_necro>
+  <TM_Mastery_k_delir_deep>深層集中 (マナ22%還元)</TM_Mastery_k_delir_deep>
+  <TM_Mastery_k_delir_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_delir_swift>
+  <TM_Mastery_k_delir_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_delir_necro>
+  <TM_Mastery_k_bsiph_drain>エーテル吸引 (マナ25%還元)</TM_Mastery_k_bsiph_drain>
+  <TM_Mastery_k_bsiph_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_bsiph_swift>
+  <TM_Mastery_k_bsiph_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_bsiph_necro>
+  <TM_Mastery_k_dnova_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_dnova_heavy>
+  <TM_Mastery_k_dnova_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_dnova_wide>
+  <TM_Mastery_k_dnova_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_dnova_necro>
+  <TM_Mastery_k_ssurv_harvest>魂の収穫 (マナ35%還元)</TM_Mastery_k_ssurv_harvest>
+  <TM_Mastery_k_ssurv_swift>迅速な律動 (マナ-25%, CT-30%)</TM_Mastery_k_ssurv_swift>
+  <TM_Mastery_k_ssurv_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_ssurv_necro>
+  <TM_Mastery_k_dmind_firm>堅固維持 (マナ25%還元)</TM_Mastery_k_dmind_firm>
+  <TM_Mastery_k_dmind_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_dmind_swift>
+  <TM_Mastery_k_dmind_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_dmind_necro>
+  <TM_Mastery_k_codark_frugal>省力制御 (マナ28%還元)</TM_Mastery_k_codark_frugal>
+  <TM_Mastery_k_codark_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_codark_swift>
+  <TM_Mastery_k_codark_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_codark_necro>
+  <TM_Mastery_k_oblat_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_oblat_heavy>
+  <TM_Mastery_k_oblat_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_oblat_wide>
+  <TM_Mastery_k_oblat_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_oblat_necro>
+  <TM_Mastery_k_ssheath_firm>堅固維持 (マナ22%還元)</TM_Mastery_k_ssheath_firm>
+  <TM_Mastery_k_ssheath_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_ssheath_swift>
+  <TM_Mastery_k_ssheath_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_ssheath_anima>
+  <TM_Mastery_k_mwave_wide>広域拡散 (範囲+25%)</TM_Mastery_k_mwave_wide>
+  <TM_Mastery_k_mwave_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_mwave_swift>
+  <TM_Mastery_k_mwave_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_mwave_wild>
+  <TM_Mastery_k_msurge_wide>広域拡散 (範囲+22%)</TM_Mastery_k_msurge_wide>
+  <TM_Mastery_k_msurge_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_msurge_swift>
+  <TM_Mastery_k_msurge_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_msurge_wild>
+  <TM_Mastery_k_pdriv_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_pdriv_heavy>
+  <TM_Mastery_k_pdriv_swift>迅速な律動 (マナ-20%, CT-25%)</TM_Mastery_k_pdriv_swift>
+  <TM_Mastery_k_pdriv_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_pdriv_wild>
+  <TM_Mastery_k_maura_firm>堅固維持 (マナ25%還元)</TM_Mastery_k_maura_firm>
+  <TM_Mastery_k_maura_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_maura_swift>
+  <TM_Mastery_k_maura_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_maura_anima>
+  <TM_Mastery_k_erupt_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_erupt_heavy>
+  <TM_Mastery_k_erupt_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_erupt_wide>
+  <TM_Mastery_k_erupt_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_erupt_wild>
+  <TM_Mastery_k_cearth_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_cearth_heavy>
+  <TM_Mastery_k_cearth_wide>広域拡散 (範囲+22%, CT-20%)</TM_Mastery_k_cearth_wide>
+  <TM_Mastery_k_cearth_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_cearth_wild>
+  <TM_Mastery_k_flightw_frugal>省力制御 (マナ28%還元)</TM_Mastery_k_flightw_frugal>
+  <TM_Mastery_k_flightw_swift>迅速な律動 (マナ-25%, CT-28%)</TM_Mastery_k_flightw_swift>
+  <TM_Mastery_k_flightw_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_flightw_wild>
+  <TM_Mastery_k_scat_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_scat_heavy>
+  <TM_Mastery_k_scat_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_scat_swift>
+  <TM_Mastery_k_scat_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_scat_wild>
+  <TM_Mastery_k_pblank_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_pblank_heavy>
+  <TM_Mastery_k_pblank_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_pblank_swift>
+  <TM_Mastery_k_pblank_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_pblank_wild>
+  <TM_Mastery_k_fpsh_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_fpsh_heavy>
+  <TM_Mastery_k_fpsh_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_fpsh_wide>
+  <TM_Mastery_k_fpsh_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_fpsh_wild>
+  <TM_Mastery_k_dbsh_scorch>灼熱の力 (ダメージ+28%)</TM_Mastery_k_dbsh_scorch>
+  <TM_Mastery_k_dbsh_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_dbsh_wide>
+  <TM_Mastery_k_dbsh_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_dbsh_wild>
+  <TM_Mastery_k_hesh_blast>爆轟強化 (ダメージ+28%)</TM_Mastery_k_hesh_blast>
+  <TM_Mastery_k_hesh_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_hesh_wide>
+  <TM_Mastery_k_hesh_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_hesh_wild>
+  <TM_Mastery_k_mgel1_frugal>省力制御 (スタミナ+16)</TM_Mastery_k_mgel1_frugal>
+  <TM_Mastery_k_mgel1_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_mgel1_swift>
+  <TM_Mastery_k_mgel1_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_mgel1_anima>
+  <TM_Mastery_k_emerg1_frugal>省力制御 (スタミナ+16)</TM_Mastery_k_emerg1_frugal>
+  <TM_Mastery_k_emerg1_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_emerg1_swift>
+  <TM_Mastery_k_emerg1_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_emerg1_anima>
+  <TM_Mastery_k_cdpain_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_cdpain_frugal>
+  <TM_Mastery_k_cdpain_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_cdpain_swift>
+  <TM_Mastery_k_cdpain_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_cdpain_anima>
+  <TM_Mastery_k_cdmov_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_cdmov_frugal>
+  <TM_Mastery_k_cdmov_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_cdmov_swift>
+  <TM_Mastery_k_cdmov_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_cdmov_wild>
+  <TM_Mastery_k_cdawa_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_cdawa_frugal>
+  <TM_Mastery_k_cdawa_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_cdawa_swift>
+  <TM_Mastery_k_cdawa_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_cdawa_ley>
+  <TM_Mastery_k_cdacc_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_cdacc_frugal>
+  <TM_Mastery_k_cdacc_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_cdacc_swift>
+  <TM_Mastery_k_cdacc_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_cdacc_ley>
+  <TM_Mastery_k_purity_firm>堅固維持 (スタミナ+18)</TM_Mastery_k_purity_firm>
+  <TM_Mastery_k_purity_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_purity_swift>
+  <TM_Mastery_k_purity_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_purity_anima>
+  <TM_Mastery_k_equal_firm>堅固維持 (スタミナ+18)</TM_Mastery_k_equal_firm>
+  <TM_Mastery_k_equal_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_equal_swift>
+  <TM_Mastery_k_equal_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_equal_anima>
+  <TM_Mastery_k_malice_rend>裂断の力 (ダメージ+25%)</TM_Mastery_k_malice_rend>
+  <TM_Mastery_k_malice_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_malice_swift>
+  <TM_Mastery_k_malice_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_malice_necro>
+  <TM_Mastery_k_mbomb_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_mbomb_heavy>
+  <TM_Mastery_k_mbomb_wide>広域拡散 (範囲+28%, CT-22%)</TM_Mastery_k_mbomb_wide>
+  <TM_Mastery_k_mbomb_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_mbomb_wild>
+  <TM_Mastery_k_cchg_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_cchg_heavy>
+  <TM_Mastery_k_cchg_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_cchg_wide>
+  <TM_Mastery_k_cchg_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_cchg_wild>
+  <TM_Mastery_k_ichg_scorch>灼熱の力 (ダメージ+28%)</TM_Mastery_k_ichg_scorch>
+  <TM_Mastery_k_ichg_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_ichg_wide>
+  <TM_Mastery_k_ichg_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_ichg_wild>
+  <TM_Mastery_k_fchg_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_fchg_heavy>
+  <TM_Mastery_k_fchg_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_fchg_wide>
+  <TM_Mastery_k_fchg_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_fchg_wild>
+  <TM_Mastery_k_empchg_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_empchg_heavy>
+  <TM_Mastery_k_empchg_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_empchg_wide>
+  <TM_Mastery_k_empchg_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_empchg_wild>
+  <TM_Mastery_k_siege_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_siege_heavy>
+  <TM_Mastery_k_siege_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_siege_wide>
+  <TM_Mastery_k_siege_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_siege_wild>
+  <TM_Mastery_k_cbomb_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_cbomb_heavy>
+  <TM_Mastery_k_cbomb_wide>広域拡散 (範囲+22%, CT-20%)</TM_Mastery_k_cbomb_wide>
+  <TM_Mastery_k_cbomb_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_cbomb_wild>
+  <TM_Mastery_k_somnol_deep>深層集中 (スタミナ+10)</TM_Mastery_k_somnol_deep>
+  <TM_Mastery_k_somnol_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_somnol_swift>
+  <TM_Mastery_k_somnol_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_somnol_void>
+  <TM_Mastery_k_dement_deep>深層集中 (スタミナ+10)</TM_Mastery_k_dement_deep>
+  <TM_Mastery_k_dement_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_dement_swift>
+  <TM_Mastery_k_dement_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_dement_void>
+  <TM_Mastery_k_pshape_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_pshape_frugal>
+  <TM_Mastery_k_pshape_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_pshape_swift>
+  <TM_Mastery_k_pshape_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_pshape_wild>
+  <TM_Mastery_k_antid_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_antid_frugal>
+  <TM_Mastery_k_antid_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_antid_swift>
+  <TM_Mastery_k_antid_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_antid_anima>
+  <TM_Mastery_k_tpills_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_tpills_frugal>
+  <TM_Mastery_k_tpills_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_tpills_swift>
+  <TM_Mastery_k_tpills_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_tpills_anima>
+  <TM_Mastery_k_iai_keen>鋭刃の極み (ダメージ+28%)</TM_Mastery_k_iai_keen>
+  <TM_Mastery_k_iai_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_iai_swift>
+  <TM_Mastery_k_iai_gale>烈風エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_iai_gale>
+  <TM_Mastery_k_bshot_frugal>省力制御 (スタミナ+18)</TM_Mastery_k_bshot_frugal>
+  <TM_Mastery_k_bshot_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_bshot_swift>
+  <TM_Mastery_k_bshot_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_bshot_ley>
+  <TM_Mastery_k_btrans_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_btrans_frugal>
+  <TM_Mastery_k_btrans_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_btrans_swift>
+  <TM_Mastery_k_btrans_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_btrans_anima>
+  <TM_Mastery_k_atox_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_atox_frugal>
+  <TM_Mastery_k_atox_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_atox_swift>
+  <TM_Mastery_k_atox_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_atox_anima>
+  <TM_Mastery_k_bgren_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_bgren_heavy>
+  <TM_Mastery_k_bgren_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_bgren_wide>
+  <TM_Mastery_k_bgren_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_bgren_wild>
+  <TM_Mastery_k_empb_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_empb_heavy>
+  <TM_Mastery_k_empb_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_empb_wide>
+  <TM_Mastery_k_empb_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_empb_wild>
+  <TM_Mastery_k_ssatch_wide>広域拡散 (範囲+28%)</TM_Mastery_k_ssatch_wide>
+  <TM_Mastery_k_ssatch_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_ssatch_swift>
+  <TM_Mastery_k_ssatch_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_ssatch_anima>
+  <TM_Mastery_k_rejuv_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_rejuv_frugal>
+  <TM_Mastery_k_rejuv_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_rejuv_swift>
+  <TM_Mastery_k_rejuv_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_rejuv_anima>
+  <TM_Mastery_k_serenm_calm>静寂調律 (スタミナ+8)</TM_Mastery_k_serenm_calm>
+  <TM_Mastery_k_serenm_swift>迅速な律動 (CT-25%)</TM_Mastery_k_serenm_swift>
+  <TM_Mastery_k_serenm_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_serenm_anima>
+  <TM_Mastery_k_glare_frugal>省力制御 (スタミナ+6)</TM_Mastery_k_glare_frugal>
+  <TM_Mastery_k_glare_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_glare_swift>
+  <TM_Mastery_k_glare_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_glare_void>
+  <TM_Mastery_k_tod_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_tod_surge>
+  <TM_Mastery_k_tod_swift>迅速な律動 (CT-28%)</TM_Mastery_k_tod_swift>
+  <TM_Mastery_k_tod_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_tod_necro>
+  <TM_Mastery_k_bers_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_bers_frugal>
+  <TM_Mastery_k_bers_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_bers_swift>
+  <TM_Mastery_k_bers_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_bers_wild>
+  <TM_Mastery_k_throb_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_throb_frugal>
+  <TM_Mastery_k_throb_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_throb_swift>
+  <TM_Mastery_k_throb_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_throb_wild>
+  <TM_Mastery_k_rchg_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_rchg_frugal>
+  <TM_Mastery_k_rchg_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_rchg_swift>
+  <TM_Mastery_k_rchg_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_rchg_wild>
+  <TM_Mastery_k_provk_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_provk_frugal>
+  <TM_Mastery_k_provk_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_provk_swift>
+  <TM_Mastery_k_provk_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_provk_void>
+  <TM_Mastery_k_eleap_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_eleap_frugal>
+  <TM_Mastery_k_eleap_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_eleap_swift>
+  <TM_Mastery_k_eleap_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_eleap_gale>
+  <TM_Mastery_k_haste_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_haste_frugal>
+  <TM_Mastery_k_haste_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_haste_swift>
+  <TM_Mastery_k_haste_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_haste_wild>
+  <TM_Mastery_k_faw_frugal>省力制御 (スタミナ+18)</TM_Mastery_k_faw_frugal>
+  <TM_Mastery_k_faw_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_faw_swift>
+  <TM_Mastery_k_faw_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_faw_wild>
+  <TM_Mastery_k_eincis_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_eincis_frugal>
+  <TM_Mastery_k_eincis_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_eincis_swift>
+  <TM_Mastery_k_eincis_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_eincis_necro>
+  <TM_Mastery_k_iinoc_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_iinoc_frugal>
+  <TM_Mastery_k_iinoc_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_iinoc_swift>
+  <TM_Mastery_k_iinoc_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_iinoc_necro>
+  <TM_Mastery_k_csurg_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_csurg_frugal>
+  <TM_Mastery_k_csurg_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_csurg_swift>
+  <TM_Mastery_k_csurg_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_csurg_anima>
+  <TM_Mastery_k_vtrans_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_vtrans_frugal>
+  <TM_Mastery_k_vtrans_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_vtrans_swift>
+  <TM_Mastery_k_vtrans_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_vtrans_necro>
+  <TM_Mastery_k_blet_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_blet_frugal>
+  <TM_Mastery_k_blet_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_blet_swift>
+  <TM_Mastery_k_blet_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_blet_necro>
+  <TM_Mastery_k_pknife_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_pknife_frugal>
+  <TM_Mastery_k_pknife_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_pknife_swift>
+  <TM_Mastery_k_pknife_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_pknife_necro>
+  <TM_Mastery_k_gbutch_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_gbutch_heavy>
+  <TM_Mastery_k_gbutch_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_gbutch_swift>
+  <TM_Mastery_k_gbutch_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_gbutch_necro>
+  <TM_Mastery_k_ffumes_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_ffumes_frugal>
+  <TM_Mastery_k_ffumes_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_ffumes_swift>
+  <TM_Mastery_k_ffumes_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_ffumes_necro>
+  <TM_Mastery_k_pdisp_frugal>省力制御 (スタミナ+6)</TM_Mastery_k_pdisp_frugal>
+  <TM_Mastery_k_pdisp_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_pdisp_swift>
+  <TM_Mastery_k_pdisp_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_pdisp_wild>
+  <TM_Mastery_k_psyb_firm>堅固維持 (スタミナ+10)</TM_Mastery_k_psyb_firm>
+  <TM_Mastery_k_psyb_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_psyb_swift>
+  <TM_Mastery_k_psyb_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_psyb_void>
+  <TM_Mastery_k_dchg_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_dchg_frugal>
+  <TM_Mastery_k_dchg_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_dchg_swift>
+  <TM_Mastery_k_dchg_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_dchg_void>
+  <TM_Mastery_k_evisc_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_evisc_heavy>
+  <TM_Mastery_k_evisc_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_evisc_swift>
+  <TM_Mastery_k_evisc_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_evisc_void>
+  <TM_Mastery_k_cloak_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_cloak_frugal>
+  <TM_Mastery_k_cloak_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_cloak_swift>
+  <TM_Mastery_k_cloak_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_cloak_void>
+  <TM_Mastery_k_ccloak_ease>円滑回復 (スタミナ+5)</TM_Mastery_k_ccloak_ease>
+  <TM_Mastery_k_ccloak_swift>迅速な律動 (CT-30%)</TM_Mastery_k_ccloak_swift>
+  <TM_Mastery_k_ccloak_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_ccloak_void>
+  <TM_Mastery_k_intentb_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_intentb_frugal>
+  <TM_Mastery_k_intentb_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_intentb_swift>
+  <TM_Mastery_k_intentb_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_intentb_ley>
+  <TM_Mastery_k_flowb_firm>堅固維持 (スタミナ+14)</TM_Mastery_k_flowb_firm>
+  <TM_Mastery_k_flowb_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_flowb_swift>
+  <TM_Mastery_k_flowb_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_flowb_anima>
+  <TM_Mastery_k_larcb_heavy>重撃の極み (スタミナ+14)</TM_Mastery_k_larcb_heavy>
+  <TM_Mastery_k_larcb_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_larcb_swift>
+  <TM_Mastery_k_larcb_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_larcb_gale>
+  <TM_Mastery_k_yukik_keen>鋭刃の極み (ダメージ+28%)</TM_Mastery_k_yukik_keen>
+  <TM_Mastery_k_yukik_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_yukik_swift>
+  <TM_Mastery_k_yukik_gale>烈風エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_yukik_gale>
+  <TM_Mastery_k_temper_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_temper_frugal>
+  <TM_Mastery_k_temper_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_temper_swift>
+  <TM_Mastery_k_temper_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_temper_anima>
+  <TM_Mastery_k_bparry_firm>堅固維持 (スタミナ+15)</TM_Mastery_k_bparry_firm>
+  <TM_Mastery_k_bparry_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_bparry_swift>
+  <TM_Mastery_k_bparry_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_bparry_gale>
+  <TM_Mastery_k_dtap_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_dtap_heavy>
+  <TM_Mastery_k_dtap_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_dtap_swift>
+  <TM_Mastery_k_dtap_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_dtap_void>
+  <TM_Mastery_k_ishot_scorch>灼熱の力 (ダメージ+28%)</TM_Mastery_k_ishot_scorch>
+  <TM_Mastery_k_ishot_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_ishot_swift>
+  <TM_Mastery_k_ishot_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_ishot_wild>
+  <TM_Mastery_k_fshot_chill>極寒の牙 (ダメージ+28%)</TM_Mastery_k_fshot_chill>
+  <TM_Mastery_k_fshot_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_fshot_swift>
+  <TM_Mastery_k_fshot_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_fshot_void>
+  <TM_Mastery_k_lshot_volt>高圧雷撃 (ダメージ+28%)</TM_Mastery_k_lshot_volt>
+  <TM_Mastery_k_lshot_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_lshot_swift>
+  <TM_Mastery_k_lshot_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_lshot_wild>
+  <TM_Mastery_k_lucsh_flare>閃光爆発 (ダメージ+28%)</TM_Mastery_k_lucsh_flare>
+  <TM_Mastery_k_lucsh_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_lucsh_wide>
+  <TM_Mastery_k_lucsh_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_lucsh_anima>
+  <TM_Mastery_k_eent_heavy>重撃の極み (スタミナ+8)</TM_Mastery_k_eent_heavy>
+  <TM_Mastery_k_eent_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_eent_swift>
+  <TM_Mastery_k_eent_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_eent_wild>
+  <TM_Mastery_k_bdrft_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_bdrft_heavy>
+  <TM_Mastery_k_bdrft_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_bdrft_wide>
+  <TM_Mastery_k_bdrft_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_bdrft_wild>
+  <TM_Mastery_k_szone_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_szone_heavy>
+  <TM_Mastery_k_szone_wide>広域拡散 (範囲+22%, CT-22%)</TM_Mastery_k_szone_wide>
+  <TM_Mastery_k_szone_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_szone_wild>
+  <TM_Mastery_k_ibrek_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_ibrek_heavy>
+  <TM_Mastery_k_ibrek_wide>広域拡散 (範囲+22%, CT-20%)</TM_Mastery_k_ibrek_wide>
+  <TM_Mastery_k_ibrek_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_ibrek_wild>
+  <TM_Mastery_k_redpt_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_redpt_heavy>
+  <TM_Mastery_k_redpt_wide>広域拡散 (範囲+20%, CT-22%)</TM_Mastery_k_redpt_wide>
+  <TM_Mastery_k_redpt_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_redpt_wild>
+  <TM_Mastery_k_bchgr_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_bchgr_heavy>
+  <TM_Mastery_k_bchgr_wide>広域拡散 (範囲+22%, CT-20%)</TM_Mastery_k_bchgr_wide>
+  <TM_Mastery_k_bchgr_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_bchgr_wild>
+  <TM_Mastery_k_bshld_firm>堅固維持 (スタミナ+14)</TM_Mastery_k_bshld_firm>
+  <TM_Mastery_k_bshld_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_bshld_swift>
+  <TM_Mastery_k_bshld_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_bshld_wild>
+  <TM_Mastery_k_qilin_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_qilin_frugal>
+  <TM_Mastery_k_qilin_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_qilin_swift>
+  <TM_Mastery_k_qilin_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_qilin_anima>
+  <TM_Mastery_k_turtle_firm>堅固維持 (スタミナ+12)</TM_Mastery_k_turtle_firm>
+  <TM_Mastery_k_turtle_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_turtle_swift>
+  <TM_Mastery_k_turtle_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_turtle_anima>
+  <TM_Mastery_k_phoen_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_phoen_frugal>
+  <TM_Mastery_k_phoen_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_phoen_swift>
+  <TM_Mastery_k_phoen_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_phoen_wild>
+  <TM_Mastery_k_drags_firm>堅固維持 (スタミナ+12)</TM_Mastery_k_drags_firm>
+  <TM_Mastery_k_drags_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_drags_swift>
+  <TM_Mastery_k_drags_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_drags_void>
+  <TM_Mastery_k_ascst_frugal>省力制御 (スタミナ+25)</TM_Mastery_k_ascst_frugal>
+  <TM_Mastery_k_ascst_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_ascst_swift>
+  <TM_Mastery_k_ascst_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_ascst_anima>
+  <TM_Mastery_k_cstnc_ease>円滑回復 (スタミナ+5)</TM_Mastery_k_cstnc_ease>
+  <TM_Mastery_k_cstnc_swift>迅速な律動 (CT-30%)</TM_Mastery_k_cstnc_swift>
+  <TM_Mastery_k_cstnc_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_cstnc_anima>
+  <TM_Mastery_k_scan_frugal>省力制御 (スタミナ+6)</TM_Mastery_k_scan_frugal>
+  <TM_Mastery_k_scan_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_scan_swift>
+  <TM_Mastery_k_scan_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_scan_void>
+  <TM_Mastery_k_hwater_wide>広域拡散 (範囲+25%)</TM_Mastery_k_hwater_wide>
+  <TM_Mastery_k_hwater_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_hwater_swift>
+  <TM_Mastery_k_hwater_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_hwater_anima>
+  <TM_Mastery_k_psand_wide>広域拡散 (範囲+25%)</TM_Mastery_k_psand_wide>
+  <TM_Mastery_k_psand_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_psand_swift>
+  <TM_Mastery_k_psand_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_psand_wild>
+  <TM_Mastery_k_sbatt_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_sbatt_frugal>
+  <TM_Mastery_k_sbatt_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_sbatt_swift>
+  <TM_Mastery_k_sbatt_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_sbatt_wild>
+  <TM_Mastery_k_ohlight_wide>広域拡散 (範囲+20%)</TM_Mastery_k_ohlight_wide>
+  <TM_Mastery_k_ohlight_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_ohlight_swift>
+  <TM_Mastery_k_ohlight_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_ohlight_anima>
+  <TM_Mastery_k_aspan_frugal>省力制御 (スタミナ+18)</TM_Mastery_k_aspan_frugal>
+  <TM_Mastery_k_aspan_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_aspan_swift>
+  <TM_Mastery_k_aspan_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_aspan_anima>
+  <TM_Mastery_k_mamul_frugal>省力制御 (スタミナ+20)</TM_Mastery_k_mamul_frugal>
+  <TM_Mastery_k_mamul_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_mamul_swift>
+  <TM_Mastery_k_mamul_ley>霊脈共鳴 (エーテル60%以上でスタミナ+15, 生気エーテル 放出)</TM_Mastery_k_mamul_ley>
+  <TM_Mastery_k_dkit_frugal>省力制御 (スタミナ+6)</TM_Mastery_k_dkit_frugal>
+  <TM_Mastery_k_dkit_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_dkit_swift>
+  <TM_Mastery_k_dkit_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_dkit_void>
+  <TM_Mastery_k_sbombs_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_sbombs_heavy>
+  <TM_Mastery_k_sbombs_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_sbombs_wide>
+  <TM_Mastery_k_sbombs_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_sbombs_wild>
+  <TM_Mastery_k_c45_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_c45_heavy>
+  <TM_Mastery_k_c45_wide>広域拡散 (範囲+22%, CT-20%)</TM_Mastery_k_c45_wide>
+  <TM_Mastery_k_c45_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_c45_wild>
+  <TM_Mastery_k_tchg_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_tchg_heavy>
+  <TM_Mastery_k_tchg_wide>広域拡散 (範囲+22%, CT-20%)</TM_Mastery_k_tchg_wide>
+  <TM_Mastery_k_tchg_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_tchg_wild>
+  <TM_Mastery_k_fbang_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_fbang_heavy>
+  <TM_Mastery_k_fbang_wide>広域拡散 (範囲+20%, CT-20%)</TM_Mastery_k_fbang_wide>
+  <TM_Mastery_k_fbang_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_fbang_wild>
+  <TM_Mastery_k_cdev_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_cdev_frugal>
+  <TM_Mastery_k_cdev_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_cdev_swift>
+  <TM_Mastery_k_cdev_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_cdev_void>
+  <TM_Mastery_k_buheat_frugal>省力制御 (スタミナ+6)</TM_Mastery_k_buheat_frugal>
+  <TM_Mastery_k_buheat_swift>迅速な律動 (スタミナ-25%)</TM_Mastery_k_buheat_swift>
+  <TM_Mastery_k_buheat_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_buheat_wild>
+  <TM_Mastery_k_rustac_frugal>省力制御 (スタミナ+6)</TM_Mastery_k_rustac_frugal>
+  <TM_Mastery_k_rustac_swift>迅速な律動 (スタミナ-25%)</TM_Mastery_k_rustac_swift>
+  <TM_Mastery_k_rustac_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_rustac_anima>
+  <TM_Mastery_k_flamp_frugal>省力制御 (スタミナ+4)</TM_Mastery_k_flamp_frugal>
+  <TM_Mastery_k_flamp_swift>迅速な律動 (スタミナ-25%, CT-30%)</TM_Mastery_k_flamp_swift>
+  <TM_Mastery_k_flamp_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_flamp_anima>
+  <TM_Mastery_k_pext_wide>広域拡散 (範囲+22%)</TM_Mastery_k_pext_wide>
+  <TM_Mastery_k_pext_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_pext_swift>
+  <TM_Mastery_k_pext_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_pext_anima>
+  <TM_Mastery_k_gmagn_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_gmagn_frugal>
+  <TM_Mastery_k_gmagn_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_gmagn_swift>
+  <TM_Mastery_k_gmagn_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_gmagn_wild>
+  <TM_Mastery_k_sgram_tune>精密調律 (スタミナ+4)</TM_Mastery_k_sgram_tune>
+  <TM_Mastery_k_sgram_swift>迅速な律動 (CT-30%)</TM_Mastery_k_sgram_swift>
+  <TM_Mastery_k_sgram_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_sgram_anima>
+  <TM_Mastery_k_bwatch_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_bwatch_frugal>
+  <TM_Mastery_k_bwatch_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_bwatch_swift>
+  <TM_Mastery_k_bwatch_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_bwatch_ley>
+  <TM_Mastery_k_rboots_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_rboots_frugal>
+  <TM_Mastery_k_rboots_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_rboots_swift>
+  <TM_Mastery_k_rboots_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_rboots_wild>
+  <TM_Mastery_k_dgog_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_dgog_frugal>
+  <TM_Mastery_k_dgog_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_dgog_swift>
+  <TM_Mastery_k_dgog_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_dgog_ley>
+  <TM_Mastery_k_djudg_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_djudg_heavy>
+  <TM_Mastery_k_djudg_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_djudg_swift>
+  <TM_Mastery_k_djudg_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_djudg_void>
+  <TM_Mastery_k_hpier_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_hpier_heavy>
+  <TM_Mastery_k_hpier_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_hpier_swift>
+  <TM_Mastery_k_hpier_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_hpier_void>
+  <TM_Mastery_k_stimsh_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_stimsh_frugal>
+  <TM_Mastery_k_stimsh_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_stimsh_swift>
+  <TM_Mastery_k_stimsh_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_stimsh_anima>
+  <TM_Mastery_k_iwall_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_iwall_frugal>
+  <TM_Mastery_k_iwall_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_iwall_swift>
+  <TM_Mastery_k_iwall_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_iwall_anima>
+  <TM_Mastery_k_bbram_wide>広域拡散 (範囲+25%)</TM_Mastery_k_bbram_wide>
+  <TM_Mastery_k_bbram_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_bbram_swift>
+  <TM_Mastery_k_bbram_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_bbram_anima>
+  <TM_Mastery_k_jpack_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_jpack_frugal>
+  <TM_Mastery_k_jpack_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_jpack_swift>
+  <TM_Mastery_k_jpack_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_jpack_wild>
+  <TM_Mastery_k_spbat_frugal>省力制御 (スタミナ+6)</TM_Mastery_k_spbat_frugal>
+  <TM_Mastery_k_spbat_swift>迅速な律動 (スタミナ-25%)</TM_Mastery_k_spbat_swift>
+  <TM_Mastery_k_spbat_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_spbat_wild>
+  <TM_Mastery_k_hsnow_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_hsnow_frugal>
+  <TM_Mastery_k_hsnow_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_hsnow_swift>
+  <TM_Mastery_k_hsnow_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_hsnow_void>
+  <TM_Mastery_k_gmag_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_gmag_frugal>
+  <TM_Mastery_k_gmag_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_gmag_swift>
+  <TM_Mastery_k_gmag_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_gmag_wild>
+  <TM_Mastery_k_taser_volt>高圧雷撃 (ダメージ+40%)</TM_Mastery_k_taser_volt>
+  <TM_Mastery_k_taser_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_taser_swift>
+  <TM_Mastery_k_taser_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_taser_wild>
+  <TM_Mastery_k_dburst_frugal>省力制御 (スタミナ+5)</TM_Mastery_k_dburst_frugal>
+  <TM_Mastery_k_dburst_swift>迅速な律動 (スタミナ-25%)</TM_Mastery_k_dburst_swift>
+  <TM_Mastery_k_dburst_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_dburst_void>
+  <TM_Mastery_k_chan_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_chan_frugal>
+  <TM_Mastery_k_chan_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_chan_swift>
+  <TM_Mastery_k_chan_ley>霊脈共鳴 (エーテル60%以上でスタミナ+12, 生気エーテル 放出)</TM_Mastery_k_chan_ley>
+  <TM_Mastery_k_coupe_keen>鋭刃の極み (ダメージ+35%)</TM_Mastery_k_coupe_keen>
+  <TM_Mastery_k_coupe_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_coupe_swift>
+  <TM_Mastery_k_coupe_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_coupe_void>
+  <TM_Mastery_k_fleche_keen>鋭刃の極み (ダメージ+30%)</TM_Mastery_k_fleche_keen>
+  <TM_Mastery_k_fleche_swift>迅速な律動 (スタミナ-22%, CT-30%)</TM_Mastery_k_fleche_swift>
+  <TM_Mastery_k_fleche_gale>烈風エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_fleche_gale>
+  <TM_Mastery_k_engage_keen>鋭刃の極み (ダメージ+35%)</TM_Mastery_k_engage_keen>
+  <TM_Mastery_k_engage_swift>迅速な律動 (スタミナ-22%, CT-30%)</TM_Mastery_k_engage_swift>
+  <TM_Mastery_k_engage_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_engage_gale>
+  <TM_Mastery_k_parry_firm>堅固維持 (スタミナ+12)</TM_Mastery_k_parry_firm>
+  <TM_Mastery_k_parry_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_parry_swift>
+  <TM_Mastery_k_parry_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_parry_gale>
+  <TM_Mastery_k_garr_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_garr_heavy>
+  <TM_Mastery_k_garr_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_garr_swift>
+  <TM_Mastery_k_garr_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_garr_void>
+  <TM_Mastery_k_jagg_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_jagg_heavy>
+  <TM_Mastery_k_jagg_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_jagg_swift>
+  <TM_Mastery_k_jagg_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_jagg_necro>
+  <TM_Mastery_k_venom_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_venom_heavy>
+  <TM_Mastery_k_venom_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_venom_swift>
+  <TM_Mastery_k_venom_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_venom_necro>
+  <TM_Mastery_k_chst_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_chst_heavy>
+  <TM_Mastery_k_chst_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_chst_swift>
+  <TM_Mastery_k_chst_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_chst_wild>
+  <TM_Mastery_k_chdsh_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_chdsh_frugal>
+  <TM_Mastery_k_chdsh_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_chdsh_swift>
+  <TM_Mastery_k_chdsh_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_chdsh_gale>
+  <TM_Mastery_k_chcl_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_chcl_frugal>
+  <TM_Mastery_k_chcl_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_chcl_swift>
+  <TM_Mastery_k_chcl_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_chcl_gale>
+  <TM_Mastery_k_chjl_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_chjl_heavy>
+  <TM_Mastery_k_chjl_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_chjl_swift>
+  <TM_Mastery_k_chjl_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_chjl_void>
+  <TM_Mastery_k_cond_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_cond_heavy>
+  <TM_Mastery_k_cond_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_cond_swift>
+  <TM_Mastery_k_cond_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_cond_void>
+  <TM_Mastery_k_chfl_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_chfl_heavy>
+  <TM_Mastery_k_chfl_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_chfl_swift>
+  <TM_Mastery_k_chfl_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_chfl_wild>
+  <TM_Mastery_k_chwd_firm>堅固維持 (スタミナ+8)</TM_Mastery_k_chwd_firm>
+  <TM_Mastery_k_chwd_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_chwd_swift>
+  <TM_Mastery_k_chwd_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_chwd_anima>
+  <TM_Mastery_k_mgelw_frugal>省力制御 (スタミナ+16)</TM_Mastery_k_mgelw_frugal>
+  <TM_Mastery_k_mgelw_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_mgelw_swift>
+  <TM_Mastery_k_mgelw_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_mgelw_anima>
+  <TM_Mastery_k_cdpw_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_cdpw_frugal>
+  <TM_Mastery_k_cdpw_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_cdpw_swift>
+  <TM_Mastery_k_cdpw_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_cdpw_anima>
+  <TM_Mastery_k_tpilw_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_tpilw_frugal>
+  <TM_Mastery_k_tpilw_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_tpilw_swift>
+  <TM_Mastery_k_tpilw_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_tpilw_anima>
+  <TM_Mastery_k_cdevw_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_cdevw_frugal>
+  <TM_Mastery_k_cdevw_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_cdevw_swift>
+  <TM_Mastery_k_cdevw_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_cdevw_void>
+  <TM_Mastery_k_rexp_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_rexp_heavy>
+  <TM_Mastery_k_rexp_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_rexp_wide>
+  <TM_Mastery_k_rexp_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_rexp_wild>
+  <TM_Mastery_k_ftrap_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_ftrap_heavy>
+  <TM_Mastery_k_ftrap_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_ftrap_wide>
+  <TM_Mastery_k_ftrap_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_ftrap_wild>
+  <TM_Mastery_k_etrap_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_etrap_frugal>
+  <TM_Mastery_k_etrap_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_etrap_swift>
+  <TM_Mastery_k_etrap_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_etrap_wild>
+  <TM_Mastery_k_fltrp_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_fltrp_frugal>
+  <TM_Mastery_k_fltrp_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_fltrp_swift>
+  <TM_Mastery_k_fltrp_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_fltrp_wild>
+  <TM_Mastery_k_strp_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_strp_frugal>
+  <TM_Mastery_k_strp_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_strp_swift>
+  <TM_Mastery_k_strp_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_strp_wild>
+  <TM_Mastery_k_mnmine_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_mnmine_frugal>
+  <TM_Mastery_k_mnmine_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_mnmine_swift>
+  <TM_Mastery_k_mnmine_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_mnmine_wild>
+  <TM_Mastery_k_ghook_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_ghook_frugal>
+  <TM_Mastery_k_ghook_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_ghook_swift>
+  <TM_Mastery_k_ghook_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_ghook_gale>
+  <TM_Mastery_k_assas_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_assas_heavy>
+  <TM_Mastery_k_assas_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_assas_swift>
+  <TM_Mastery_k_assas_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_assas_void>
+  <TM_Mastery_k_clarn_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_clarn_frugal>
+  <TM_Mastery_k_clarn_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_clarn_swift>
+  <TM_Mastery_k_clarn_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_clarn_anima>
+  <TM_Mastery_k_barba_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_barba_heavy>
+  <TM_Mastery_k_barba_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_barba_swift>
+  <TM_Mastery_k_barba_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_barba_necro>
+  <TM_Mastery_k_poisa_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_poisa_heavy>
+  <TM_Mastery_k_poisa_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_poisa_swift>
+  <TM_Mastery_k_poisa_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_poisa_necro>
+  <TM_Mastery_k_firea_scorch>灼熱の力 (ダメージ+28%)</TM_Mastery_k_firea_scorch>
+  <TM_Mastery_k_firea_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_firea_swift>
+  <TM_Mastery_k_firea_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_firea_wild>
+  <TM_Mastery_k_arca_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_arca_heavy>
+  <TM_Mastery_k_arca_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_arca_swift>
+  <TM_Mastery_k_arca_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_arca_wild>
+  <TM_Mastery_k_cgas_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_cgas_heavy>
+  <TM_Mastery_k_cgas_wide>広域拡散 (範囲+28%, CT-20%)</TM_Mastery_k_cgas_wide>
+  <TM_Mastery_k_cgas_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_cgas_necro>
+  <TM_Mastery_k_needl_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_needl_heavy>
+  <TM_Mastery_k_needl_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_needl_swift>
+  <TM_Mastery_k_needl_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_needl_void>
+  <TM_Mastery_k_calld_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_calld_heavy>
+  <TM_Mastery_k_calld_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_calld_swift>
+  <TM_Mastery_k_calld_ley>霊脈共鳴 (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_calld_ley>
+  <TM_Mastery_k_cripp_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_cripp_heavy>
+  <TM_Mastery_k_cripp_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_cripp_swift>
+  <TM_Mastery_k_cripp_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_cripp_void>
+  <TM_Mastery_k_qshot_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_qshot_heavy>
+  <TM_Mastery_k_qshot_swift>迅速な律動 (スタミナ-25%, CT-30%)</TM_Mastery_k_qshot_swift>
+  <TM_Mastery_k_qshot_gale>烈風エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_qshot_gale>
+  <TM_Mastery_k_mshot_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_mshot_heavy>
+  <TM_Mastery_k_mshot_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_mshot_swift>
+  <TM_Mastery_k_mshot_gale>烈風エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_mshot_gale>
+  <TM_Mastery_k_barrg_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_barrg_heavy>
+  <TM_Mastery_k_barrg_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_barrg_swift>
+  <TM_Mastery_k_barrg_gale>烈風エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_barrg_gale>
+  <TM_Mastery_k_garrw_frugal>省力制御 (スタミナ+5)</TM_Mastery_k_garrw_frugal>
+  <TM_Mastery_k_garrw_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_garrw_swift>
+  <TM_Mastery_k_garrw_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_garrw_gale>
+  <TM_Mastery_k_mvow_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_mvow_frugal>
+  <TM_Mastery_k_mvow_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_mvow_swift>
+  <TM_Mastery_k_mvow_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_mvow_ley>
+  <TM_Mastery_k_thwak_heavy>重撃の極み (ダメージ+50%)</TM_Mastery_k_thwak_heavy>
+  <TM_Mastery_k_thwak_swift>迅速な律動 (スタミナ-25%, CT-30%)</TM_Mastery_k_thwak_swift>
+  <TM_Mastery_k_thwak_wild>野生エーテル (ダメージ+20%, 野生エーテル 放出)</TM_Mastery_k_thwak_wild>
+  <TM_Mastery_k_tstep_heavy>重撃の極み (ダメージ+50%)</TM_Mastery_k_tstep_heavy>
+  <TM_Mastery_k_tstep_swift>迅速な律動 (スタミナ-25%, CT-30%)</TM_Mastery_k_tstep_swift>
+  <TM_Mastery_k_tstep_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_tstep_gale>
+  <TM_Mastery_k_ptoss_heavy>重撃の極み (ダメージ+50%)</TM_Mastery_k_ptoss_heavy>
+  <TM_Mastery_k_ptoss_swift>迅速な律動 (スタミナ-25%, CT-30%)</TM_Mastery_k_ptoss_swift>
+  <TM_Mastery_k_ptoss_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_ptoss_wild>
+  <TM_Mastery_k_kword_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_kword_frugal>
+  <TM_Mastery_k_kword_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_kword_swift>
+  <TM_Mastery_k_kword_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_kword_anima>
+  <TM_Mastery_k_mword_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_mword_frugal>
+  <TM_Mastery_k_mword_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_mword_swift>
+  <TM_Mastery_k_mword_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_mword_void>
+  <TM_Mastery_k_fpose_frugal>省力制御 (スタミナ+18)</TM_Mastery_k_fpose_frugal>
+  <TM_Mastery_k_fpose_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_fpose_swift>
+  <TM_Mastery_k_fpose_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_fpose_anima>
+  <TM_Mastery_k_tband_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_tband_frugal>
+  <TM_Mastery_k_tband_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_tband_swift>
+  <TM_Mastery_k_tband_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_tband_anima>
+  <TM_Mastery_k_bblk_firm>堅固維持 (スタミナ+8)</TM_Mastery_k_bblk_firm>
+  <TM_Mastery_k_bblk_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_bblk_swift>
+  <TM_Mastery_k_bblk_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_bblk_anima>
+  <TM_Mastery_k_jab_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_jab_heavy>
+  <TM_Mastery_k_jab_swift>迅速な律動 (スタミナ-25%, CT-30%)</TM_Mastery_k_jab_swift>
+  <TM_Mastery_k_jab_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_jab_wild>
+  <TM_Mastery_k_lhook_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_lhook_heavy>
+  <TM_Mastery_k_lhook_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_lhook_swift>
+  <TM_Mastery_k_lhook_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_lhook_wild>
+  <TM_Mastery_k_ucut_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_ucut_heavy>
+  <TM_Mastery_k_ucut_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_ucut_swift>
+  <TM_Mastery_k_ucut_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_ucut_wild>
+  <TM_Mastery_k_bslam_heavy>重撃の極み (スタミナ+14)</TM_Mastery_k_bslam_heavy>
+  <TM_Mastery_k_bslam_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_bslam_swift>
+  <TM_Mastery_k_bslam_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_bslam_wild>
+  <TM_Mastery_k_hbutt_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_hbutt_heavy>
+  <TM_Mastery_k_hbutt_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_hbutt_swift>
+  <TM_Mastery_k_hbutt_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_hbutt_wild>
+  <TM_Mastery_k_hmak_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_hmak_heavy>
+  <TM_Mastery_k_hmak_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_hmak_swift>
+  <TM_Mastery_k_hmak_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_hmak_wild>
+  <TM_Mastery_k_cblow_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_cblow_heavy>
+  <TM_Mastery_k_cblow_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_cblow_swift>
+  <TM_Mastery_k_cblow_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_cblow_void>
+  <TM_Mastery_k_rthrw_heavy>重撃の極み (ダメージ+35%)</TM_Mastery_k_rthrw_heavy>
+  <TM_Mastery_k_rthrw_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_rthrw_swift>
+  <TM_Mastery_k_rthrw_wild>野生エーテル (ダメージ+15%, 野生エーテル 放出)</TM_Mastery_k_rthrw_wild>
+  <TM_Mastery_k_spnch_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_spnch_heavy>
+  <TM_Mastery_k_spnch_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_spnch_swift>
+  <TM_Mastery_k_spnch_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_spnch_void>
+  <TM_Mastery_k_tkdwn_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_tkdwn_heavy>
+  <TM_Mastery_k_tkdwn_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_tkdwn_swift>
+  <TM_Mastery_k_tkdwn_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_tkdwn_wild>
+  <TM_Mastery_k_fpnch_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_fpnch_heavy>
+  <TM_Mastery_k_fpnch_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_fpnch_swift>
+  <TM_Mastery_k_fpnch_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_fpnch_wild>
+  <TM_Mastery_k_sovld_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_sovld_frugal>
+  <TM_Mastery_k_sovld_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_sovld_swift>
+  <TM_Mastery_k_sovld_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_sovld_wild>
+  <TM_Mastery_k_dneg_frugal>省力制御 (スタミナ+22)</TM_Mastery_k_dneg_frugal>
+  <TM_Mastery_k_dneg_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_dneg_swift>
+  <TM_Mastery_k_dneg_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_dneg_anima>
+  <TM_Mastery_k_gchal_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_gchal_frugal>
+  <TM_Mastery_k_gchal_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_gchal_swift>
+  <TM_Mastery_k_gchal_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_gchal_void>
+  <TM_Mastery_k_shst_firm>堅固維持 (スタミナ+8)</TM_Mastery_k_shst_firm>
+  <TM_Mastery_k_shst_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_shst_swift>
+  <TM_Mastery_k_shst_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_shst_anima>
+  <TM_Mastery_k_hshot_heavy>重撃の極み (ダメージ+40%)</TM_Mastery_k_hshot_heavy>
+  <TM_Mastery_k_hshot_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_hshot_swift>
+  <TM_Mastery_k_hshot_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_hshot_void>
+  <TM_Mastery_k_tung_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_tung_frugal>
+  <TM_Mastery_k_tung_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_tung_swift>
+  <TM_Mastery_k_tung_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_tung_anima>
+  <TM_Mastery_k_pvol_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_pvol_heavy>
+  <TM_Mastery_k_pvol_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_pvol_wide>
+  <TM_Mastery_k_pvol_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_pvol_necro>
+  <TM_Mastery_k_bedge_frugal>省力制御 (スタミナ+6)</TM_Mastery_k_bedge_frugal>
+  <TM_Mastery_k_bedge_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_bedge_swift>
+  <TM_Mastery_k_bedge_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_bedge_gale>
+  <TM_Mastery_k_mtrn_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_mtrn_frugal>
+  <TM_Mastery_k_mtrn_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_mtrn_swift>
+  <TM_Mastery_k_mtrn_ley>霊脈共鳴 (エーテル60%以上でスタミナ+12, 生気エーテル 放出)</TM_Mastery_k_mtrn_ley>
+  <TM_Mastery_k_veng_surge>活性奔流 (スタミナ+18)</TM_Mastery_k_veng_surge>
+  <TM_Mastery_k_veng_swift>迅速な律動 (CT-25%)</TM_Mastery_k_veng_swift>
+  <TM_Mastery_k_veng_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_veng_wild>
+  <TM_Mastery_k_hbolt_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_hbolt_heavy>
+  <TM_Mastery_k_hbolt_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_hbolt_swift>
+  <TM_Mastery_k_hbolt_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_hbolt_anima>
+  <TM_Mastery_k_retrib_firm>堅固維持 (スタミナ+18)</TM_Mastery_k_retrib_firm>
+  <TM_Mastery_k_retrib_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_retrib_swift>
+  <TM_Mastery_k_retrib_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_retrib_anima>
+  <TM_Mastery_k_ohaj_heavy>重撃の極み (ダメージ+35%)</TM_Mastery_k_ohaj_heavy>
+  <TM_Mastery_k_ohaj_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_ohaj_swift>
+  <TM_Mastery_k_ohaj_anima>生気エーテル (ダメージ+15%, 生気エーテル 放出)</TM_Mastery_k_ohaj_anima>
+  <TM_Mastery_k_shizu_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_shizu_heavy>
+  <TM_Mastery_k_shizu_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_shizu_swift>
+  <TM_Mastery_k_shizu_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_shizu_anima>
+  <TM_Mastery_k_exorc_pure>純粋凝縮 (スタミナ+10)</TM_Mastery_k_exorc_pure>
+  <TM_Mastery_k_exorc_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_exorc_swift>
+  <TM_Mastery_k_exorc_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_exorc_anima>
+  <TM_Mastery_k_ssalt_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_ssalt_heavy>
+  <TM_Mastery_k_ssalt_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_ssalt_wide>
+  <TM_Mastery_k_ssalt_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_ssalt_anima>
+  <TM_Mastery_k_wdeval_firm>堅固維持 (スタミナ+8)</TM_Mastery_k_wdeval_firm>
+  <TM_Mastery_k_wdeval_swift>迅速な律動 (CT-28%)</TM_Mastery_k_wdeval_swift>
+  <TM_Mastery_k_wdeval_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_wdeval_anima>
+  <TM_Mastery_k_sealp_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_sealp_heavy>
+  <TM_Mastery_k_sealp_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_sealp_wide>
+  <TM_Mastery_k_sealp_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_sealp_anima>
+  <TM_Mastery_k_expsl_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_expsl_heavy>
+  <TM_Mastery_k_expsl_wide>広域拡散 (範囲+25%, CT-25%)</TM_Mastery_k_expsl_wide>
+  <TM_Mastery_k_expsl_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_expsl_wild>
+  <TM_Mastery_k_absol_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_absol_heavy>
+  <TM_Mastery_k_absol_wide>広域拡散 (範囲+22%, CT-20%)</TM_Mastery_k_absol_wide>
+  <TM_Mastery_k_absol_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_absol_anima>
+  <TM_Mastery_k_ofuda_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_ofuda_heavy>
+  <TM_Mastery_k_ofuda_wide>広域拡散 (範囲+22%, CT-20%)</TM_Mastery_k_ofuda_wide>
+  <TM_Mastery_k_ofuda_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_ofuda_anima>
+  <TM_Mastery_k_darmsh_heavy>重撃の極み (ダメージ+40%)</TM_Mastery_k_darmsh_heavy>
+  <TM_Mastery_k_darmsh_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_darmsh_swift>
+  <TM_Mastery_k_darmsh_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_darmsh_void>
+  <TM_Mastery_k_vowsil_ease>円滑回復 (スタミナ+6)</TM_Mastery_k_vowsil_ease>
+  <TM_Mastery_k_vowsil_swift>迅速な律動 (CT-30%)</TM_Mastery_k_vowsil_swift>
+  <TM_Mastery_k_vowsil_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_vowsil_void>
+  <TM_Mastery_k_shbind_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_shbind_frugal>
+  <TM_Mastery_k_shbind_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_shbind_swift>
+  <TM_Mastery_k_shbind_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_shbind_void>
+  <TM_Mastery_k_darmbl_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_darmbl_heavy>
+  <TM_Mastery_k_darmbl_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_darmbl_swift>
+  <TM_Mastery_k_darmbl_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_darmbl_void>
+  <TM_Mastery_k_chpsht_heavy>重撃の極み (ダメージ+40%)</TM_Mastery_k_chpsht_heavy>
+  <TM_Mastery_k_chpsht_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_chpsht_swift>
+  <TM_Mastery_k_chpsht_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_chpsht_void>
+  <TM_Mastery_k_mbane_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_mbane_frugal>
+  <TM_Mastery_k_mbane_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_mbane_swift>
+  <TM_Mastery_k_mbane_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_mbane_void>
+  <TM_Mastery_k_repos_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_repos_frugal>
+  <TM_Mastery_k_repos_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_repos_swift>
+  <TM_Mastery_k_repos_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_repos_void>
+  <TM_Mastery_k_ddagg_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_ddagg_heavy>
+  <TM_Mastery_k_ddagg_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_ddagg_swift>
+  <TM_Mastery_k_ddagg_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_ddagg_void>
+  <TM_Mastery_k_esurge_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_esurge_frugal>
+  <TM_Mastery_k_esurge_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_esurge_swift>
+  <TM_Mastery_k_esurge_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_esurge_void>
+  <TM_Mastery_k_expen_frugal>省力制御 (スタミナ+20)</TM_Mastery_k_expen_frugal>
+  <TM_Mastery_k_expen_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_expen_swift>
+  <TM_Mastery_k_expen_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_expen_ley>
+  <TM_Mastery_k_aolgt_surge>活性奔流 (スタミナ+6)</TM_Mastery_k_aolgt_surge>
+  <TM_Mastery_k_aolgt_swift>迅速な律動 (CT-30%)</TM_Mastery_k_aolgt_swift>
+  <TM_Mastery_k_aolgt_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_aolgt_anima>
+  <TM_Mastery_k_wdark_surge>活性奔流 (スタミナ+6)</TM_Mastery_k_wdark_surge>
+  <TM_Mastery_k_wdark_swift>迅速な律動 (CT-30%)</TM_Mastery_k_wdark_swift>
+  <TM_Mastery_k_wdark_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_wdark_void>
+  <TM_Mastery_k_twil_surge>活性奔流 (スタミナ+10)</TM_Mastery_k_twil_surge>
+  <TM_Mastery_k_twil_swift>迅速な律動 (CT-25%)</TM_Mastery_k_twil_swift>
+  <TM_Mastery_k_twil_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_twil_ley>
+  <TM_Mastery_k_dskst_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_dskst_frugal>
+  <TM_Mastery_k_dskst_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_dskst_swift>
+  <TM_Mastery_k_dskst_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_dskst_void>
+  <TM_Mastery_k_eclip_wide>広域拡散 (範囲+20%)</TM_Mastery_k_eclip_wide>
+  <TM_Mastery_k_eclip_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_eclip_swift>
+  <TM_Mastery_k_eclip_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_eclip_void>
+  <TM_Mastery_k_umbra_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_umbra_heavy>
+  <TM_Mastery_k_umbra_swift>迅速な律動 (スタミナ-22%, CT-30%)</TM_Mastery_k_umbra_swift>
+  <TM_Mastery_k_umbra_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_umbra_void>
+  <TM_Mastery_k_nfall_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_nfall_heavy>
+  <TM_Mastery_k_nfall_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_nfall_swift>
+  <TM_Mastery_k_nfall_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_nfall_void>
+  <TM_Mastery_k_labond_frugal>省力制御 (スタミナ+6)</TM_Mastery_k_labond_frugal>
+  <TM_Mastery_k_labond_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_labond_swift>
+  <TM_Mastery_k_labond_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_labond_anima>
+  <TM_Mastery_k_astorm_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_astorm_heavy>
+  <TM_Mastery_k_astorm_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_astorm_wide>
+  <TM_Mastery_k_astorm_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_astorm_wild>
+  <TM_Mastery_k_disch_volt>高圧雷撃 (ダメージ+28%)</TM_Mastery_k_disch_volt>
+  <TM_Mastery_k_disch_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_disch_swift>
+  <TM_Mastery_k_disch_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_disch_wild>
+  <TM_Mastery_k_levfl_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_levfl_frugal>
+  <TM_Mastery_k_levfl_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_levfl_swift>
+  <TM_Mastery_k_levfl_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_levfl_wild>
+  <TM_Mastery_k_tcall_volt>高圧雷撃 (ダメージ+30%)</TM_Mastery_k_tcall_volt>
+  <TM_Mastery_k_tcall_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_tcall_swift>
+  <TM_Mastery_k_tcall_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_tcall_wild>
+  <TM_Mastery_k_fulmi_volt>高圧雷撃 (ダメージ+28%)</TM_Mastery_k_fulmi_volt>
+  <TM_Mastery_k_fulmi_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_fulmi_swift>
+  <TM_Mastery_k_fulmi_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_fulmi_wild>
+  <TM_Mastery_k_taegs_firm>堅固維持 (スタミナ+14)</TM_Mastery_k_taegs_firm>
+  <TM_Mastery_k_taegs_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_taegs_swift>
+  <TM_Mastery_k_taegs_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_taegs_wild>
+  <TM_Mastery_k_chrsh_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_chrsh_heavy>
+  <TM_Mastery_k_chrsh_swift>迅速な律動 (マナ-22%, CT-25%)</TM_Mastery_k_chrsh_swift>
+  <TM_Mastery_k_chrsh_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_chrsh_void>
+  <TM_Mastery_k_kneel_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_kneel_frugal>
+  <TM_Mastery_k_kneel_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_kneel_swift>
+  <TM_Mastery_k_kneel_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_kneel_ley>
+  <TM_Mastery_k_fact_ease>円滑回復 (スタミナ+5)</TM_Mastery_k_fact_ease>
+  <TM_Mastery_k_fact_swift>迅速な律動 (CT-30%)</TM_Mastery_k_fact_swift>
+  <TM_Mastery_k_fact_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_fact_gale>
+  <TM_Mastery_k_drnsh_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_drnsh_frugal>
+  <TM_Mastery_k_drnsh_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_drnsh_swift>
+  <TM_Mastery_k_drnsh_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_drnsh_void>
+  <TM_Mastery_k_hfire_heavy>重撃の極み (ダメージ+40%)</TM_Mastery_k_hfire_heavy>
+  <TM_Mastery_k_hfire_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_hfire_swift>
+  <TM_Mastery_k_hfire_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_hfire_wild>
+  <TM_Mastery_k_unld_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_unld_heavy>
+  <TM_Mastery_k_unld_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_unld_swift>
+  <TM_Mastery_k_unld_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_unld_wild>
+  <TM_Mastery_k_djudgd_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_djudgd_heavy>
+  <TM_Mastery_k_djudgd_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_djudgd_swift>
+  <TM_Mastery_k_djudgd_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_djudgd_void>
+  <TM_Mastery_k_oitc_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_oitc_frugal>
+  <TM_Mastery_k_oitc_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_oitc_swift>
+  <TM_Mastery_k_oitc_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_oitc_ley>
+  <TM_Mastery_k_ghookd_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_ghookd_frugal>
+  <TM_Mastery_k_ghookd_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_ghookd_swift>
+  <TM_Mastery_k_ghookd_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_ghookd_gale>
+  <TM_Mastery_k_ssteal_frugal>省力制御 (スタミナ+4)</TM_Mastery_k_ssteal_frugal>
+  <TM_Mastery_k_ssteal_swift>迅速な律動 (スタミナ-25%)</TM_Mastery_k_ssteal_swift>
+  <TM_Mastery_k_ssteal_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_ssteal_void>
+  <TM_Mastery_k_absorb_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_absorb_frugal>
+  <TM_Mastery_k_absorb_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_absorb_swift>
+  <TM_Mastery_k_absorb_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_absorb_void>
+  <TM_Mastery_k_tease_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_tease_frugal>
+  <TM_Mastery_k_tease_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_tease_swift>
+  <TM_Mastery_k_tease_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_tease_void>
+  <TM_Mastery_k_scloak_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_scloak_frugal>
+  <TM_Mastery_k_scloak_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_scloak_swift>
+  <TM_Mastery_k_scloak_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_scloak_void>
+  <TM_Mastery_k_jump_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_jump_heavy>
+  <TM_Mastery_k_jump_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_jump_swift>
+  <TM_Mastery_k_jump_gale>烈風エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_jump_gale>
+  <TM_Mastery_k_spine_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_spine_heavy>
+  <TM_Mastery_k_spine_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_spine_swift>
+  <TM_Mastery_k_spine_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_spine_wild>
+  <TM_Mastery_k_dfdive_scorch>灼熱の力 (ダメージ+28%)</TM_Mastery_k_dfdive_scorch>
+  <TM_Mastery_k_dfdive_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_dfdive_wide>
+  <TM_Mastery_k_dfdive_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_dfdive_wild>
+  <TM_Mastery_k_spdive_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_spdive_frugal>
+  <TM_Mastery_k_spdive_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_spdive_swift>
+  <TM_Mastery_k_spdive_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_spdive_wild>
+  <TM_Mastery_k_mirdve_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_mirdve_heavy>
+  <TM_Mastery_k_mirdve_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_mirdve_wide>
+  <TM_Mastery_k_mirdve_gale>烈風エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_mirdve_gale>
+  <TM_Mastery_k_sthrst_heavy>重撃の極み (ダメージ+35%)</TM_Mastery_k_sthrst_heavy>
+  <TM_Mastery_k_sthrst_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_sthrst_swift>
+  <TM_Mastery_k_sthrst_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_sthrst_gale>
+  <TM_Mastery_k_disemb_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_disemb_heavy>
+  <TM_Mastery_k_disemb_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_disemb_swift>
+  <TM_Mastery_k_disemb_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_disemb_necro>
+  <TM_Mastery_k_geirs_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_geirs_frugal>
+  <TM_Mastery_k_geirs_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_geirs_swift>
+  <TM_Mastery_k_geirs_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_geirs_wild>
+  <TM_Mastery_k_ejump_frugal>省力制御 (スタミナ+5)</TM_Mastery_k_ejump_frugal>
+  <TM_Mastery_k_ejump_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_ejump_swift>
+  <TM_Mastery_k_ejump_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_ejump_gale>
+  <TM_Mastery_k_botd_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_botd_frugal>
+  <TM_Mastery_k_botd_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_botd_swift>
+  <TM_Mastery_k_botd_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_botd_wild>
+  <TM_Mastery_k_sdive_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_sdive_heavy>
+  <TM_Mastery_k_sdive_wide>広域拡散 (範囲+22%, CT-20%)</TM_Mastery_k_sdive_wide>
+  <TM_Mastery_k_sdive_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_sdive_wild>
+  <TM_Mastery_k_pickp_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_pickp_frugal>
+  <TM_Mastery_k_pickp_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_pickp_swift>
+  <TM_Mastery_k_pickp_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_pickp_void>
+  <TM_Mastery_k_reld_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_reld_frugal>
+  <TM_Mastery_k_reld_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_reld_swift>
+  <TM_Mastery_k_reld_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_reld_wild>
+  <TM_Mastery_k_acall_surge>活性奔流 (スタミナ+10)</TM_Mastery_k_acall_surge>
+  <TM_Mastery_k_acall_swift>迅速な律動 (CT-25%)</TM_Mastery_k_acall_swift>
+  <TM_Mastery_k_acall_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_acall_ley>
+  <TM_Mastery_k_dzone_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_dzone_heavy>
+  <TM_Mastery_k_dzone_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_dzone_swift>
+  <TM_Mastery_k_dzone_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_dzone_wild>
+  <TM_Mastery_k_brsh_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_brsh_heavy>
+  <TM_Mastery_k_brsh_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_brsh_swift>
+  <TM_Mastery_k_brsh_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_brsh_wild>
+  <TM_Mastery_k_rdiv_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_rdiv_frugal>
+  <TM_Mastery_k_rdiv_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_rdiv_swift>
+  <TM_Mastery_k_rdiv_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_rdiv_wild>
+  <TM_Mastery_k_sbrk_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_sbrk_heavy>
+  <TM_Mastery_k_sbrk_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_sbrk_wide>
+  <TM_Mastery_k_sbrk_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_sbrk_wild>
+  <TM_Mastery_k_bshk_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_bshk_heavy>
+  <TM_Mastery_k_bshk_wide>広域拡散 (範囲+25%, CT-25%)</TM_Mastery_k_bshk_wide>
+  <TM_Mastery_k_bshk_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_bshk_wild>
+  <TM_Mastery_k_jrip_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_jrip_heavy>
+  <TM_Mastery_k_jrip_swift>迅速な律動 (CT-30%, スタミナ+5)</TM_Mastery_k_jrip_swift>
+  <TM_Mastery_k_jrip_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_jrip_wild>
+  <TM_Mastery_k_nebula_firm>堅固維持 (スタミナ+8)</TM_Mastery_k_nebula_firm>
+  <TM_Mastery_k_nebula_swift>迅速な律動 (CT-25%)</TM_Mastery_k_nebula_swift>
+  <TM_Mastery_k_nebula_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_nebula_anima>
+  <TM_Mastery_k_hvel_surge>活性奔流 (スタミナ+6)</TM_Mastery_k_hvel_surge>
+  <TM_Mastery_k_hvel_swift>迅速な律動 (CT-30%)</TM_Mastery_k_hvel_swift>
+  <TM_Mastery_k_hvel_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_hvel_wild>
+  <TM_Mastery_k_contin_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_contin_heavy>
+  <TM_Mastery_k_contin_wide>広域拡散 (範囲+25%, スタミナ-25%)</TM_Mastery_k_contin_wide>
+  <TM_Mastery_k_contin_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_contin_wild>
+  <TM_Mastery_k_sbol_surge>活性奔流 (スタミナ+14)</TM_Mastery_k_sbol_surge>
+  <TM_Mastery_k_sbol_swift>迅速な律動 (CT-25%)</TM_Mastery_k_sbol_swift>
+  <TM_Mastery_k_sbol_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_sbol_anima>
+  <TM_Mastery_k_ddown_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_ddown_heavy>
+  <TM_Mastery_k_ddown_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_ddown_wide>
+  <TM_Mastery_k_ddown_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_ddown_wild>
+  <TM_Mastery_k_hksht_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_hksht_heavy>
+  <TM_Mastery_k_hksht_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_hksht_swift>
+  <TM_Mastery_k_hksht_gale>烈風エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_hksht_gale>
+  <TM_Mastery_k_sndst_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_sndst_heavy>
+  <TM_Mastery_k_sndst_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_sndst_swift>
+  <TM_Mastery_k_sndst_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_sndst_wild>
+  <TM_Mastery_k_ngrit_firm>堅固維持 (スタミナ+8)</TM_Mastery_k_ngrit_firm>
+  <TM_Mastery_k_ngrit_swift>迅速な律動 (CT-28%)</TM_Mastery_k_ngrit_swift>
+  <TM_Mastery_k_ngrit_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_ngrit_anima>
+  <TM_Mastery_k_offst_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_offst_heavy>
+  <TM_Mastery_k_offst_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_offst_swift>
+  <TM_Mastery_k_offst_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_offst_void>
+  <TM_Mastery_k_hstabs_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_hstabs_heavy>
+  <TM_Mastery_k_hstabs_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_hstabs_swift>
+  <TM_Mastery_k_hstabs_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_hstabs_void>
+  <TM_Mastery_k_pbshn_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_pbshn_heavy>
+  <TM_Mastery_k_pbshn_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_pbshn_swift>
+  <TM_Mastery_k_pbshn_gale>烈風エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_pbshn_gale>
+  <TM_Mastery_k_hobl_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_hobl_heavy>
+  <TM_Mastery_k_hobl_swift>迅速な律動 (CT-28%)</TM_Mastery_k_hobl_swift>
+  <TM_Mastery_k_hobl_gale>烈風エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_hobl_gale>
+  <TM_Mastery_k_brarr_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_brarr_heavy>
+  <TM_Mastery_k_brarr_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_brarr_swift>
+  <TM_Mastery_k_brarr_gale>烈風エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_brarr_gale>
+  <TM_Mastery_k_shsht_heavy>重撃の極み (ダメージ+35%)</TM_Mastery_k_shsht_heavy>
+  <TM_Mastery_k_shsht_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_shsht_swift>
+  <TM_Mastery_k_shsht_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_shsht_void>
+  <TM_Mastery_k_suns_scorch>灼熱の力 (ダメージ+28%)</TM_Mastery_k_suns_scorch>
+  <TM_Mastery_k_suns_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_suns_wide>
+  <TM_Mastery_k_suns_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_suns_wild>
+  <TM_Mastery_k_combs_scorch>灼熱の力 (ダメージ+25%)</TM_Mastery_k_combs_scorch>
+  <TM_Mastery_k_combs_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_combs_wide>
+  <TM_Mastery_k_combs_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_combs_wild>
+  <TM_Mastery_k_gusta_surge>活性奔流 (スタミナ+6)</TM_Mastery_k_gusta_surge>
+  <TM_Mastery_k_gusta_swift>迅速な律動 (CT-28%)</TM_Mastery_k_gusta_swift>
+  <TM_Mastery_k_gusta_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_gusta_gale>
+  <TM_Mastery_k_skirm_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_skirm_heavy>
+  <TM_Mastery_k_skirm_swift>迅速な律動 (CT-30%)</TM_Mastery_k_skirm_swift>
+  <TM_Mastery_k_skirm_gale>烈風エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_skirm_gale>
+  <TM_Mastery_k_rflame_surge>活性奔流 (スタミナ+10)</TM_Mastery_k_rflame_surge>
+  <TM_Mastery_k_rflame_swift>迅速な律動 (CT-25%)</TM_Mastery_k_rflame_swift>
+  <TM_Mastery_k_rflame_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_rflame_wild>
+  <TM_Mastery_k_larrw_flare>閃光爆発 (ダメージ+25%)</TM_Mastery_k_larrw_flare>
+  <TM_Mastery_k_larrw_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_larrw_wide>
+  <TM_Mastery_k_larrw_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_larrw_anima>
+  <TM_Mastery_k_hotsh_volt>高圧雷撃 (ダメージ+30%)</TM_Mastery_k_hotsh_volt>
+  <TM_Mastery_k_hotsh_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_hotsh_swift>
+  <TM_Mastery_k_hotsh_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_hotsh_wild>
+  <TM_Mastery_k_hblst_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_hblst_heavy>
+  <TM_Mastery_k_hblst_swift>迅速な律動 (スタミナ-25%)</TM_Mastery_k_hblst_swift>
+  <TM_Mastery_k_hblst_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_hblst_wild>
+  <TM_Mastery_k_gauss_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_gauss_heavy>
+  <TM_Mastery_k_gauss_swift>迅速な律動 (スタミナ-25%)</TM_Mastery_k_gauss_swift>
+  <TM_Mastery_k_gauss_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_gauss_void>
+  <TM_Mastery_k_drill_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_drill_heavy>
+  <TM_Mastery_k_drill_swift>迅速な律動 (CT-25%)</TM_Mastery_k_drill_swift>
+  <TM_Mastery_k_drill_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_drill_wild>
+  <TM_Mastery_k_dril2_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_dril2_heavy>
+  <TM_Mastery_k_dril2_wide>広域拡散 (範囲+28%, CT-20%)</TM_Mastery_k_dril2_wide>
+  <TM_Mastery_k_dril2_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_dril2_wild>
+  <TM_Mastery_k_splsh_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_splsh_heavy>
+  <TM_Mastery_k_splsh_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_splsh_swift>
+  <TM_Mastery_k_splsh_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_splsh_wild>
+  <TM_Mastery_k_reass_surge>活性奔流 (スタミナ+10)</TM_Mastery_k_reass_surge>
+  <TM_Mastery_k_reass_swift>迅速な律動 (CT-25%)</TM_Mastery_k_reass_swift>
+  <TM_Mastery_k_reass_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_reass_wild>
+  <TM_Mastery_k_creld_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_creld_surge>
+  <TM_Mastery_k_creld_swift>迅速な律動 (CT-28%)</TM_Mastery_k_creld_swift>
+  <TM_Mastery_k_creld_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_creld_wild>
+  <TM_Mastery_k_hgrz_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_hgrz_heavy>
+  <TM_Mastery_k_hgrz_swift>迅速な律動 (CT-28%)</TM_Mastery_k_hgrz_swift>
+  <TM_Mastery_k_hgrz_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_hgrz_void>
+  <TM_Mastery_k_deton_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_deton_heavy>
+  <TM_Mastery_k_deton_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_deton_wide>
+  <TM_Mastery_k_deton_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_deton_wild>
+  <TM_Mastery_k_nansht_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_nansht_surge>
+  <TM_Mastery_k_nansht_swift>迅速な律動 (CT-25%)</TM_Mastery_k_nansht_swift>
+  <TM_Mastery_k_nansht_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_nansht_anima>
+  <TM_Mastery_k_flspl_scorch>灼熱の力 (ダメージ+28%)</TM_Mastery_k_flspl_scorch>
+  <TM_Mastery_k_flspl_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_flspl_swift>
+  <TM_Mastery_k_flspl_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_flspl_wild>
+  <TM_Mastery_k_bstab_surge>活性奔流 (スタミナ+10)</TM_Mastery_k_bstab_surge>
+  <TM_Mastery_k_bstab_swift>迅速な律動 (CT-25%)</TM_Mastery_k_bstab_swift>
+  <TM_Mastery_k_bstab_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_bstab_wild>
+  <TM_Mastery_k_orit_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_orit_frugal>
+  <TM_Mastery_k_orit_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_orit_swift>
+  <TM_Mastery_k_orit_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_orit_necro>
+  <TM_Mastery_k_dgrsp_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_dgrsp_heavy>
+  <TM_Mastery_k_dgrsp_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_dgrsp_swift>
+  <TM_Mastery_k_dgrsp_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_dgrsp_necro>
+  <TM_Mastery_k_adran_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_adran_heavy>
+  <TM_Mastery_k_adran_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_adran_wide>
+  <TM_Mastery_k_adran_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_adran_necro>
+  <TM_Mastery_k_tbn_firm>堅固維持 (スタミナ+16)</TM_Mastery_k_tbn_firm>
+  <TM_Mastery_k_tbn_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_tbn_swift>
+  <TM_Mastery_k_tbn_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_tbn_necro>
+  <TM_Mastery_k_wwind_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_wwind_frugal>
+  <TM_Mastery_k_wwind_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_wwind_swift>
+  <TM_Mastery_k_wwind_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_wwind_gale>
+  <TM_Mastery_k_tomah_heavy>重撃の極み (ダメージ+32%)</TM_Mastery_k_tomah_heavy>
+  <TM_Mastery_k_tomah_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_tomah_swift>
+  <TM_Mastery_k_tomah_wild>野生エーテル (ダメージ+15%, 野生エーテル 放出)</TM_Mastery_k_tomah_wild>
+  <TM_Mastery_k_steye_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_steye_heavy>
+  <TM_Mastery_k_steye_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_steye_swift>
+  <TM_Mastery_k_steye_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_steye_wild>
+  <TM_Mastery_k_holmg_firm>堅固維持 (スタミナ+8)</TM_Mastery_k_holmg_firm>
+  <TM_Mastery_k_holmg_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_holmg_swift>
+  <TM_Mastery_k_holmg_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_holmg_anima>
+  <TM_Mastery_k_cfury_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_cfury_frugal>
+  <TM_Mastery_k_cfury_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_cfury_swift>
+  <TM_Mastery_k_cfury_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_cfury_void>
+  <TM_Mastery_k_equil_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_equil_frugal>
+  <TM_Mastery_k_equil_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_equil_swift>
+  <TM_Mastery_k_equil_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_equil_anima>
+  <TM_Mastery_k_rawin_firm>堅固維持 (スタミナ+8)</TM_Mastery_k_rawin_firm>
+  <TM_Mastery_k_rawin_swift>迅速な律動 (CT-28%)</TM_Mastery_k_rawin_swift>
+  <TM_Mastery_k_rawin_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_rawin_anima>
+  <TM_Mastery_k_repri_firm>堅固維持 (スタミナ+8)</TM_Mastery_k_repri_firm>
+  <TM_Mastery_k_repri_swift>迅速な律動 (CT-28%)</TM_Mastery_k_repri_swift>
+  <TM_Mastery_k_repri_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_repri_anima>
+  <TM_Mastery_k_fclv_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_fclv_heavy>
+  <TM_Mastery_k_fclv_swift>迅速な律動 (CT-25%, スタミナ+5)</TM_Mastery_k_fclv_swift>
+  <TM_Mastery_k_fclv_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_fclv_wild>
+  <TM_Mastery_k_upheav_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_upheav_heavy>
+  <TM_Mastery_k_upheav_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_upheav_wide>
+  <TM_Mastery_k_upheav_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_upheav_wild>
+  <TM_Mastery_k_shelt_firm>堅固維持 (スタミナ+8)</TM_Mastery_k_shelt_firm>
+  <TM_Mastery_k_shelt_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_shelt_swift>
+  <TM_Mastery_k_shelt_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_shelt_anima>
+  <TM_Mastery_k_onslt_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_onslt_heavy>
+  <TM_Mastery_k_onslt_wide>広域拡散 (範囲+25%, CT-28%)</TM_Mastery_k_onslt_wide>
+  <TM_Mastery_k_onslt_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_onslt_wild>
+  <TM_Mastery_k_infurw_surge>活性奔流 (スタミナ+10)</TM_Mastery_k_infurw_surge>
+  <TM_Mastery_k_infurw_swift>迅速な律動 (CT-25%)</TM_Mastery_k_infurw_swift>
+  <TM_Mastery_k_infurw_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_infurw_wild>
+  <TM_Mastery_k_ichaos_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_ichaos_heavy>
+  <TM_Mastery_k_ichaos_wide>広域拡散 (範囲+25%, CT-25%)</TM_Mastery_k_ichaos_wide>
+  <TM_Mastery_k_ichaos_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_ichaos_wild>
+  <TM_Mastery_k_sioff_surge>活性奔流 (スタミナ+12)</TM_Mastery_k_sioff_surge>
+  <TM_Mastery_k_sioff_swift>迅速な律動 (CT-25%)</TM_Mastery_k_sioff_swift>
+  <TM_Mastery_k_sioff_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_sioff_anima>
+  <TM_Mastery_k_interv_frugal>省力制御 (スタミナ+6)</TM_Mastery_k_interv_frugal>
+  <TM_Mastery_k_interv_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_interv_swift>
+  <TM_Mastery_k_interv_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_interv_anima>
+  <TM_Mastery_k_clem_pure>純粋凝縮 (スタミナ+14)</TM_Mastery_k_clem_pure>
+  <TM_Mastery_k_clem_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_clem_swift>
+  <TM_Mastery_k_clem_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_clem_anima>
+  <TM_Mastery_k_sentg_firm>堅固維持 (スタミナ+16)</TM_Mastery_k_sentg_firm>
+  <TM_Mastery_k_sentg_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_sentg_swift>
+  <TM_Mastery_k_sentg_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_sentg_anima>
+  <TM_Mastery_k_atone_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_atone_heavy>
+  <TM_Mastery_k_atone_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_atone_swift>
+  <TM_Mastery_k_atone_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_atone_anima>
+  <TM_Mastery_k_dveil_firm>堅固維持 (スタミナ+4)</TM_Mastery_k_dveil_firm>
+  <TM_Mastery_k_dveil_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_dveil_swift>
+  <TM_Mastery_k_dveil_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_dveil_anima>
+  <TM_Mastery_k_twill_surge>活性奔流 (スタミナ+10)</TM_Mastery_k_twill_surge>
+  <TM_Mastery_k_twill_swift>迅速な律動 (CT-25%)</TM_Mastery_k_twill_swift>
+  <TM_Mastery_k_twill_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_twill_anima>
+  <TM_Mastery_k_requi_frugal>省力制御 (スタミナ+16)</TM_Mastery_k_requi_frugal>
+  <TM_Mastery_k_requi_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_requi_swift>
+  <TM_Mastery_k_requi_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_requi_ley>
+  <TM_Mastery_k_confi_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_confi_heavy>
+  <TM_Mastery_k_confi_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_confi_wide>
+  <TM_Mastery_k_confi_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_confi_anima>
+  <TM_Mastery_k_epfrg_surge>活性奔流 (スタミナ+12)</TM_Mastery_k_epfrg_surge>
+  <TM_Mastery_k_epfrg_swift>迅速な律動 (CT-25%)</TM_Mastery_k_epfrg_swift>
+  <TM_Mastery_k_epfrg_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_epfrg_wild>
+  <TM_Mastery_k_flcut_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_flcut_heavy>
+  <TM_Mastery_k_flcut_swift>迅速な律動 (スタミナ-25%)</TM_Mastery_k_flcut_swift>
+  <TM_Mastery_k_flcut_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_flcut_wild>
+  <TM_Mastery_k_hlp_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_hlp_heavy>
+  <TM_Mastery_k_hlp_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_hlp_swift>
+  <TM_Mastery_k_hlp_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_hlp_wild>
+  <TM_Mastery_k_cburst_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_cburst_heavy>
+  <TM_Mastery_k_cburst_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_cburst_wide>
+  <TM_Mastery_k_cburst_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_cburst_wild>
+  <TM_Mastery_k_pblitz_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_pblitz_heavy>
+  <TM_Mastery_k_pblitz_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_pblitz_swift>
+  <TM_Mastery_k_pblitz_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_pblitz_wild>
+  <TM_Mastery_k_hshock_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_hshock_heavy>
+  <TM_Mastery_k_hshock_wide>広域拡散 (範囲+22%, CT-20%)</TM_Mastery_k_hshock_wide>
+  <TM_Mastery_k_hshock_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_hshock_wild>
+  <TM_Mastery_k_ldisk_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_ldisk_heavy>
+  <TM_Mastery_k_ldisk_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_ldisk_swift>
+  <TM_Mastery_k_ldisk_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_ldisk_wild>
+  <TM_Mastery_k_coolb_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_coolb_frugal>
+  <TM_Mastery_k_coolb_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_coolb_swift>
+  <TM_Mastery_k_coolb_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_coolb_anima>
+  <TM_Mastery_k_copen_surge>活性奔流 (スタミナ+10)</TM_Mastery_k_copen_surge>
+  <TM_Mastery_k_copen_swift>迅速な律動 (CT-25%)</TM_Mastery_k_copen_swift>
+  <TM_Mastery_k_copen_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_copen_wild>
+  <TM_Mastery_k_pwall_firm>堅固維持 (スタミナ+8)</TM_Mastery_k_pwall_firm>
+  <TM_Mastery_k_pwall_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_pwall_swift>
+  <TM_Mastery_k_pwall_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_pwall_anima>
+  <TM_Mastery_k_plcan_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_plcan_heavy>
+  <TM_Mastery_k_plcan_wide>広域拡散 (範囲+22%, CT-20%)</TM_Mastery_k_plcan_wide>
+  <TM_Mastery_k_plcan_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_plcan_wild>
+  <TM_Mastery_k_apae_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_apae_frugal>
+  <TM_Mastery_k_apae_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_apae_swift>
+  <TM_Mastery_k_apae_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_apae_anima>
+  <TM_Mastery_k_mball_frugal>省力制御 (スタミナ+20)</TM_Mastery_k_mball_frugal>
+  <TM_Mastery_k_mball_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_mball_swift>
+  <TM_Mastery_k_mball_ley>霊脈共鳴 (エーテル60%以上でスタミナ+15, 生気エーテル 放出)</TM_Mastery_k_mball_ley>
+  <TM_Mastery_k_wmin_frugal>省力制御 (スタミナ+20)</TM_Mastery_k_wmin_frugal>
+  <TM_Mastery_k_wmin_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_wmin_swift>
+  <TM_Mastery_k_wmin_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_wmin_gale>
+  <TM_Mastery_k_nminn_pure>純粋凝縮 (スタミナ+12)</TM_Mastery_k_nminn_pure>
+  <TM_Mastery_k_nminn_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_nminn_swift>
+  <TM_Mastery_k_nminn_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_nminn_anima>
+  <TM_Mastery_k_empa_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_empa_frugal>
+  <TM_Mastery_k_empa_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_empa_swift>
+  <TM_Mastery_k_empa_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_empa_anima>
+  <TM_Mastery_k_swsng_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_swsng_frugal>
+  <TM_Mastery_k_swsng_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_swsng_swift>
+  <TM_Mastery_k_swsng_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_swsng_gale>
+  <TM_Mastery_k_misry_frugal>省力制御 (スタミナ+4)</TM_Mastery_k_misry_frugal>
+  <TM_Mastery_k_misry_swift>迅速な律動 (スタミナ-25%)</TM_Mastery_k_misry_swift>
+  <TM_Mastery_k_misry_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_misry_void>
+  <TM_Mastery_k_bursht_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_bursht_heavy>
+  <TM_Mastery_k_bursht_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_bursht_swift>
+  <TM_Mastery_k_bursht_gale>烈風エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_bursht_gale>
+  <TM_Mastery_k_apexa_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_apexa_heavy>
+  <TM_Mastery_k_apexa_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_apexa_wide>
+  <TM_Mastery_k_apexa_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_apexa_anima>
+  <TM_Mastery_k_draw_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_draw_surge>
+  <TM_Mastery_k_draw_swift>迅速な律動 (CT-28%)</TM_Mastery_k_draw_swift>
+  <TM_Mastery_k_draw_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_draw_ley>
+  <TM_Mastery_k_spire_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_spire_surge>
+  <TM_Mastery_k_spire_swift>迅速な律動 (CT-28%)</TM_Mastery_k_spire_swift>
+  <TM_Mastery_k_spire_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_spire_wild>
+  <TM_Mastery_k_joker_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_joker_surge>
+  <TM_Mastery_k_joker_swift>迅速な律動 (CT-28%)</TM_Mastery_k_joker_swift>
+  <TM_Mastery_k_joker_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_joker_void>
+  <TM_Mastery_k_vcard_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_vcard_surge>
+  <TM_Mastery_k_vcard_swift>迅速な律動 (CT-25%)</TM_Mastery_k_vcard_swift>
+  <TM_Mastery_k_vcard_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_vcard_void>
+  <TM_Mastery_k_tbole_firm>堅固維持 (スタミナ+12)</TM_Mastery_k_tbole_firm>
+  <TM_Mastery_k_tbole_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_tbole_swift>
+  <TM_Mastery_k_tbole_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_tbole_anima>
+  <TM_Mastery_k_locr_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_locr_heavy>
+  <TM_Mastery_k_locr_wide>広域拡散 (範囲+28%, スタミナ-20%)</TM_Mastery_k_locr_wide>
+  <TM_Mastery_k_locr_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_locr_necro>
+  <TM_Mastery_k_rroad_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_rroad_heavy>
+  <TM_Mastery_k_rroad_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_rroad_wide>
+  <TM_Mastery_k_rroad_ley>霊脈共鳴 (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_rroad_ley>
+  <TM_Mastery_k_dblst_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_dblst_heavy>
+  <TM_Mastery_k_dblst_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_dblst_wide>
+  <TM_Mastery_k_dblst_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_dblst_wild>
+  <TM_Mastery_k_jsht_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_jsht_heavy>
+  <TM_Mastery_k_jsht_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_jsht_wide>
+  <TM_Mastery_k_jsht_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_jsht_wild>
+  <TM_Mastery_k_hrock_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_hrock_heavy>
+  <TM_Mastery_k_hrock_wide>広域拡散 (範囲+28%, CT-20%)</TM_Mastery_k_hrock_wide>
+  <TM_Mastery_k_hrock_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_hrock_wild>
+  <TM_Mastery_k_stifw_frugal>省力制御 (スタミナ+16)</TM_Mastery_k_stifw_frugal>
+  <TM_Mastery_k_stifw_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_stifw_swift>
+  <TM_Mastery_k_stifw_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_stifw_void>
+  <TM_Mastery_k_hcook_warm>温かな癒し (スタミナ+5)</TM_Mastery_k_hcook_warm>
+  <TM_Mastery_k_hcook_swift>迅速な律動 (CT-25%)</TM_Mastery_k_hcook_swift>
+  <TM_Mastery_k_hcook_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_hcook_anima>
+  <TM_Mastery_k_mcook_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_mcook_frugal>
+  <TM_Mastery_k_mcook_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_mcook_swift>
+  <TM_Mastery_k_mcook_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_mcook_anima>
+  <TM_Mastery_k_hroast_warm>温かな癒し (スタミナ+5)</TM_Mastery_k_hroast_warm>
+  <TM_Mastery_k_hroast_swift>迅速な律動 (CT-25%)</TM_Mastery_k_hroast_swift>
+  <TM_Mastery_k_hroast_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_hroast_anima>
+  <TM_Mastery_k_coffee_perk>活気高揚 (スタミナ+6)</TM_Mastery_k_coffee_perk>
+  <TM_Mastery_k_coffee_swift>迅速な律動 (CT-25%)</TM_Mastery_k_coffee_swift>
+  <TM_Mastery_k_coffee_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_coffee_ley>
+  <TM_Mastery_k_sich_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_sich_frugal>
+  <TM_Mastery_k_sich_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_sich_swift>
+  <TM_Mastery_k_sich_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_sich_wild>
+  <TM_Mastery_k_ktoss_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_ktoss_frugal>
+  <TM_Mastery_k_ktoss_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_ktoss_swift>
+  <TM_Mastery_k_ktoss_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_ktoss_necro>
+  <TM_Mastery_k_scook_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_scook_frugal>
+  <TM_Mastery_k_scook_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_scook_swift>
+  <TM_Mastery_k_scook_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_scook_wild>
+  <TM_Mastery_k_bpros_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_bpros_frugal>
+  <TM_Mastery_k_bpros_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_bpros_swift>
+  <TM_Mastery_k_bpros_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_bpros_wild>
+  <TM_Mastery_k_llant_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_llant_frugal>
+  <TM_Mastery_k_llant_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_llant_swift>
+  <TM_Mastery_k_llant_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_llant_anima>
+  <TM_Mastery_k_mexp_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_mexp_frugal>
+  <TM_Mastery_k_mexp_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_mexp_swift>
+  <TM_Mastery_k_mexp_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_mexp_wild>
+  <TM_Mastery_k_ssupp_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_ssupp_frugal>
+  <TM_Mastery_k_ssupp_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_ssupp_swift>
+  <TM_Mastery_k_ssupp_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_ssupp_anima>
+  <TM_Mastery_k_caltr_heavy>重撃の極み (ダメージ+35%)</TM_Mastery_k_caltr_heavy>
+  <TM_Mastery_k_caltr_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_caltr_wide>
+  <TM_Mastery_k_caltr_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_caltr_void>
+  <TM_Mastery_k_fsttr_scorch>灼熱の力 (ダメージ+30%)</TM_Mastery_k_fsttr_scorch>
+  <TM_Mastery_k_fsttr_wide>広域拡散 (範囲+28%, CT-22%)</TM_Mastery_k_fsttr_wide>
+  <TM_Mastery_k_fsttr_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_fsttr_wild>
+  <TM_Mastery_k_pclean_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_pclean_heavy>
+  <TM_Mastery_k_pclean_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_pclean_swift>
+  <TM_Mastery_k_pclean_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_pclean_void>
+  <TM_Mastery_k_calst_scorch>灼熱の力 (ダメージ+28%)</TM_Mastery_k_calst_scorch>
+  <TM_Mastery_k_calst_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_calst_swift>
+  <TM_Mastery_k_calst_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_calst_wild>
+  <TM_Mastery_k_ambush_frugal>省力制御 (スタミナ+22)</TM_Mastery_k_ambush_frugal>
+  <TM_Mastery_k_ambush_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_ambush_swift>
+  <TM_Mastery_k_ambush_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_ambush_void>
+  <TM_Mastery_k_ccol_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_ccol_frugal>
+  <TM_Mastery_k_ccol_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_ccol_swift>
+  <TM_Mastery_k_ccol_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_ccol_wild>
+  <TM_Mastery_k_tomnt_frugal>省力制御 (スタミナ+16)</TM_Mastery_k_tomnt_frugal>
+  <TM_Mastery_k_tomnt_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_tomnt_swift>
+  <TM_Mastery_k_tomnt_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_tomnt_anima>
+  <TM_Mastery_k_rolgt_frugal>省力制御 (スタミナ+16)</TM_Mastery_k_rolgt_frugal>
+  <TM_Mastery_k_rolgt_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_rolgt_swift>
+  <TM_Mastery_k_rolgt_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_rolgt_wild>
+  <TM_Mastery_k_pchg_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_pchg_frugal>
+  <TM_Mastery_k_pchg_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_pchg_swift>
+  <TM_Mastery_k_pchg_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_pchg_wild>
+  <TM_Mastery_k_aptrp_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_aptrp_frugal>
+  <TM_Mastery_k_aptrp_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_aptrp_swift>
+  <TM_Mastery_k_aptrp_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_aptrp_necro>
+  <TM_Mastery_k_bigone_frugal>省力制御 (スタミナ+20)</TM_Mastery_k_bigone_frugal>
+  <TM_Mastery_k_bigone_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_bigone_swift>
+  <TM_Mastery_k_bigone_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_bigone_wild>
+  <TM_Mastery_k_ambushc_frugal>省力制御 (スタミナ+16)</TM_Mastery_k_ambushc_frugal>
+  <TM_Mastery_k_ambushc_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_ambushc_swift>
+  <TM_Mastery_k_ambushc_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_ambushc_void>
+  <TM_Mastery_k_mspirt_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_mspirt_frugal>
+  <TM_Mastery_k_mspirt_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_mspirt_swift>
+  <TM_Mastery_k_mspirt_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_mspirt_anima>
+  <TM_Mastery_k_dmost_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_dmost_heavy>
+  <TM_Mastery_k_dmost_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_dmost_swift>
+  <TM_Mastery_k_dmost_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_dmost_wild>
+  <TM_Mastery_k_flup_scorch>灼熱の力 (ダメージ+28%)</TM_Mastery_k_flup_scorch>
+  <TM_Mastery_k_flup_swift>迅速な律動 (CT-28%)</TM_Mastery_k_flup_swift>
+  <TM_Mastery_k_flup_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_flup_wild>
+  <TM_Mastery_k_lkick_volt>高圧雷撃 (ダメージ+28%)</TM_Mastery_k_lkick_volt>
+  <TM_Mastery_k_lkick_swift>迅速な律動 (CT-28%)</TM_Mastery_k_lkick_swift>
+  <TM_Mastery_k_lkick_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_lkick_wild>
+  <TM_Mastery_k_tclap_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_tclap_heavy>
+  <TM_Mastery_k_tclap_wide>広域拡散 (範囲+25%, CT-25%)</TM_Mastery_k_tclap_wide>
+  <TM_Mastery_k_tclap_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_tclap_wild>
+  <TM_Mastery_k_dwave_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_dwave_heavy>
+  <TM_Mastery_k_dwave_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_dwave_wide>
+  <TM_Mastery_k_dwave_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_dwave_wild>
+  <TM_Mastery_k_broth_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_broth_surge>
+  <TM_Mastery_k_broth_swift>迅速な律動 (CT-25%)</TM_Mastery_k_broth_swift>
+  <TM_Mastery_k_broth_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_broth_anima>
+  <TM_Mastery_k_hfist_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_hfist_surge>
+  <TM_Mastery_k_hfist_swift>迅速な律動 (CT-25%)</TM_Mastery_k_hfist_swift>
+  <TM_Mastery_k_hfist_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_hfist_gale>
+  <TM_Mastery_k_rbrk_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_rbrk_heavy>
+  <TM_Mastery_k_rbrk_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_rbrk_wide>
+  <TM_Mastery_k_rbrk_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_rbrk_wild>
+  <TM_Mastery_k_lancet_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_lancet_frugal>
+  <TM_Mastery_k_lancet_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_lancet_swift>
+  <TM_Mastery_k_lancet_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_lancet_necro>
+  <TM_Mastery_k_hstng_surge>活性奔流 (スタミナ+6)</TM_Mastery_k_hstng_surge>
+  <TM_Mastery_k_hstng_swift>迅速な律動 (CT-28%)</TM_Mastery_k_hstng_swift>
+  <TM_Mastery_k_hstng_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_hstng_necro>
+  <TM_Mastery_k_darc_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_darc_heavy>
+  <TM_Mastery_k_darc_swift>迅速な律動 (CT-28%)</TM_Mastery_k_darc_swift>
+  <TM_Mastery_k_darc_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_darc_necro>
+  <TM_Mastery_k_gvine_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_gvine_heavy>
+  <TM_Mastery_k_gvine_swift>迅速な律動 (CT-28%)</TM_Mastery_k_gvine_swift>
+  <TM_Mastery_k_gvine_anima>生気エーテル (ダメージ+12%, 生気エーテル 放出)</TM_Mastery_k_gvine_anima>
+  <TM_Mastery_k_fleaf_surge>活性奔流 (スタミナ+6)</TM_Mastery_k_fleaf_surge>
+  <TM_Mastery_k_fleaf_swift>迅速な律動 (CT-28%)</TM_Mastery_k_fleaf_swift>
+  <TM_Mastery_k_fleaf_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_fleaf_anima>
+  <TM_Mastery_k_aswal_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_aswal_heavy>
+  <TM_Mastery_k_aswal_wide>広域拡散 (範囲+25%, CT-25%)</TM_Mastery_k_aswal_wide>
+  <TM_Mastery_k_aswal_gale>烈風エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_aswal_gale>
+  <TM_Mastery_k_vsurg_wide>広域拡散 (範囲+20%)</TM_Mastery_k_vsurg_wide>
+  <TM_Mastery_k_vsurg_swift>迅速な律動 (CT-25%)</TM_Mastery_k_vsurg_swift>
+  <TM_Mastery_k_vsurg_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_vsurg_anima>
+  <TM_Mastery_k_slife_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_slife_surge>
+  <TM_Mastery_k_slife_swift>迅速な律動 (CT-25%)</TM_Mastery_k_slife_swift>
+  <TM_Mastery_k_slife_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_slife_anima>
+  <TM_Mastery_k_bpch_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_bpch_surge>
+  <TM_Mastery_k_bpch_swift>迅速な律動 (CT-25%)</TM_Mastery_k_bpch_swift>
+  <TM_Mastery_k_bpch_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_bpch_anima>
+  <TM_Mastery_k_bstrm_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_bstrm_frugal>
+  <TM_Mastery_k_bstrm_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_bstrm_swift>
+  <TM_Mastery_k_bstrm_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_bstrm_gale>
+  <TM_Mastery_k_flnlf_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_flnlf_surge>
+  <TM_Mastery_k_flnlf_swift>迅速な律動 (CT-25%)</TM_Mastery_k_flnlf_swift>
+  <TM_Mastery_k_flnlf_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_flnlf_gale>
+  <TM_Mastery_k_rmpot_surge>活性奔流 (スタミナ+12)</TM_Mastery_k_rmpot_surge>
+  <TM_Mastery_k_rmpot_swift>迅速な律動 (CT-25%)</TM_Mastery_k_rmpot_swift>
+  <TM_Mastery_k_rmpot_ley>霊脈共鳴 (生気エーテル 放出)</TM_Mastery_k_rmpot_ley>
+  <TM_Mastery_k_cplant_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_cplant_frugal>
+  <TM_Mastery_k_cplant_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_cplant_swift>
+  <TM_Mastery_k_cplant_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_cplant_necro>
+  <TM_Mastery_k_cbldg_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_cbldg_frugal>
+  <TM_Mastery_k_cbldg_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_cbldg_swift>
+  <TM_Mastery_k_cbldg_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_cbldg_necro>
+  <TM_Mastery_k_digst_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_digst_surge>
+  <TM_Mastery_k_digst_swift>迅速な律動 (CT-28%)</TM_Mastery_k_digst_swift>
+  <TM_Mastery_k_digst_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_digst_necro>
+  <TM_Mastery_k_regur_surge>活性奔流 (スタミナ+6)</TM_Mastery_k_regur_surge>
+  <TM_Mastery_k_regur_swift>迅速な律動 (CT-30%)</TM_Mastery_k_regur_swift>
+  <TM_Mastery_k_regur_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_regur_necro>
+  <TM_Mastery_k_liqf_surge>活性奔流 (スタミナ+6)</TM_Mastery_k_liqf_surge>
+  <TM_Mastery_k_liqf_swift>迅速な律動 (CT-30%)</TM_Mastery_k_liqf_swift>
+  <TM_Mastery_k_liqf_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_liqf_necro>
+  <TM_Mastery_k_cspit_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_cspit_heavy>
+  <TM_Mastery_k_cspit_wide>広域拡散 (範囲+25%, CT-28%)</TM_Mastery_k_cspit_wide>
+  <TM_Mastery_k_cspit_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_cspit_necro>
+  <TM_Mastery_k_2stom_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_2stom_surge>
+  <TM_Mastery_k_2stom_swift>迅速な律動 (CT-25%)</TM_Mastery_k_2stom_swift>
+  <TM_Mastery_k_2stom_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_2stom_necro>
+  <TM_Mastery_k_lart_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_lart_heavy>
+  <TM_Mastery_k_lart_wide>広域拡散 (範囲+22%, CT-22%)</TM_Mastery_k_lart_wide>
+  <TM_Mastery_k_lart_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_lart_necro>
+  <TM_Mastery_k_toglut_surge>活性奔流 (スタミナ+5)</TM_Mastery_k_toglut_surge>
+  <TM_Mastery_k_toglut_swift>迅速な律動 (CT-30%)</TM_Mastery_k_toglut_swift>
+  <TM_Mastery_k_toglut_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_toglut_necro>
+  <TM_Mastery_k_eaps_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_eaps_heavy>
+  <TM_Mastery_k_eaps_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_eaps_swift>
+  <TM_Mastery_k_eaps_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_eaps_void>
+  <TM_Mastery_k_fshotm_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_fshotm_heavy>
+  <TM_Mastery_k_fshotm_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_fshotm_wide>
+  <TM_Mastery_k_fshotm_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_fshotm_wild>
+  <TM_Mastery_k_strsh_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_strsh_heavy>
+  <TM_Mastery_k_strsh_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_strsh_wide>
+  <TM_Mastery_k_strsh_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_strsh_wild>
+  <TM_Mastery_k_dstab_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_dstab_frugal>
+  <TM_Mastery_k_dstab_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_dstab_swift>
+  <TM_Mastery_k_dstab_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_dstab_void>
+  <TM_Mastery_k_hkshtb_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_hkshtb_frugal>
+  <TM_Mastery_k_hkshtb_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_hkshtb_swift>
+  <TM_Mastery_k_hkshtb_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_hkshtb_gale>
+  <TM_Mastery_k_nbull_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_nbull_heavy>
+  <TM_Mastery_k_nbull_swift>迅速な律動 (CT-30%, スタミナ+6)</TM_Mastery_k_nbull_swift>
+  <TM_Mastery_k_nbull_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_nbull_void>
+  <TM_Mastery_k_blkpwd_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_blkpwd_heavy>
+  <TM_Mastery_k_blkpwd_wide>広域拡散 (範囲+25%, CT-25%)</TM_Mastery_k_blkpwd_wide>
+  <TM_Mastery_k_blkpwd_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_blkpwd_wild>
+  <TM_Mastery_k_fsalvo_surge>活性奔流 (スタミナ+14)</TM_Mastery_k_fsalvo_surge>
+  <TM_Mastery_k_fsalvo_swift>迅速な律動 (CT-25%)</TM_Mastery_k_fsalvo_swift>
+  <TM_Mastery_k_fsalvo_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_fsalvo_wild>
+  <TM_Mastery_k_oemp_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_oemp_heavy>
+  <TM_Mastery_k_oemp_wide>広域拡散 (範囲+18%, CT-20%)</TM_Mastery_k_oemp_wide>
+  <TM_Mastery_k_oemp_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_oemp_wild>
+  <TM_Mastery_k_qreld_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_qreld_frugal>
+  <TM_Mastery_k_qreld_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_qreld_swift>
+  <TM_Mastery_k_qreld_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_qreld_gale>
+  <TM_Mastery_k_tdive_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_tdive_frugal>
+  <TM_Mastery_k_tdive_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_tdive_swift>
+  <TM_Mastery_k_tdive_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_tdive_gale>
+  <TM_Mastery_k_ggren_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_ggren_heavy>
+  <TM_Mastery_k_ggren_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_ggren_wide>
+  <TM_Mastery_k_ggren_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_ggren_necro>
+  <TM_Mastery_k_fmj_surge>活性奔流 (スタミナ+6)</TM_Mastery_k_fmj_surge>
+  <TM_Mastery_k_fmj_swift>迅速な律動 (CT-28%)</TM_Mastery_k_fmj_swift>
+  <TM_Mastery_k_fmj_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_fmj_void>
+  <TM_Mastery_k_volley_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_volley_heavy>
+  <TM_Mastery_k_volley_swift>迅速な律動 (CT-28%)</TM_Mastery_k_volley_swift>
+  <TM_Mastery_k_volley_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_volley_wild>
+  <TM_Mastery_k_bstrmg_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_bstrmg_heavy>
+  <TM_Mastery_k_bstrmg_swift>迅速な律動 (CT-25%)</TM_Mastery_k_bstrmg_swift>
+  <TM_Mastery_k_bstrmg_void>虚空の霧 (ダメージ+12%, 虚空エーテル 放出)</TM_Mastery_k_bstrmg_void>
+  <TM_Mastery_k_bzone_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_bzone_heavy>
+  <TM_Mastery_k_bzone_swift>迅速な律動 (CT-28%)</TM_Mastery_k_bzone_swift>
+  <TM_Mastery_k_bzone_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_bzone_wild>
+  <TM_Mastery_k_cfire_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_cfire_frugal>
+  <TM_Mastery_k_cfire_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_cfire_swift>
+  <TM_Mastery_k_cfire_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_cfire_wild>
+  <TM_Mastery_k_nseek_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_nseek_frugal>
+  <TM_Mastery_k_nseek_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_nseek_swift>
+  <TM_Mastery_k_nseek_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_nseek_void>
+  <TM_Mastery_k_gflm_scorch>灼熱の力 (ダメージ+30%)</TM_Mastery_k_gflm_scorch>
+  <TM_Mastery_k_gflm_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_gflm_wide>
+  <TM_Mastery_k_gflm_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_gflm_wild>
+  <TM_Mastery_k_brkstp_surge>活性奔流 (スタミナ+5)</TM_Mastery_k_brkstp_surge>
+  <TM_Mastery_k_brkstp_swift>迅速な律動 (CT-30%)</TM_Mastery_k_brkstp_swift>
+  <TM_Mastery_k_brkstp_gale>烈風エーテル (野生エーテル 放出)</TM_Mastery_k_brkstp_gale>
+  <TM_Mastery_k_brchfr_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_brchfr_heavy>
+  <TM_Mastery_k_brchfr_wide>広域拡散 (範囲+25%, CT-20%)</TM_Mastery_k_brchfr_wide>
+  <TM_Mastery_k_brchfr_wild>野生エーテル (ダメージ+12%, 野生エーテル 放出)</TM_Mastery_k_brchfr_wild>
+  <TM_Mastery_k_todc_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_todc_surge>
+  <TM_Mastery_k_todc_swift>迅速な律動 (CT-28%)</TM_Mastery_k_todc_swift>
+  <TM_Mastery_k_todc_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_todc_necro>
+  <TM_Mastery_k_serenc_calm>静寂調律 (スタミナ+8)</TM_Mastery_k_serenc_calm>
+  <TM_Mastery_k_serenc_swift>迅速な律動 (CT-25%)</TM_Mastery_k_serenc_swift>
+  <TM_Mastery_k_serenc_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_serenc_anima>
+  <TM_Mastery_k_fawc_frugal>省力制御 (スタミナ+18)</TM_Mastery_k_fawc_frugal>
+  <TM_Mastery_k_fawc_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_fawc_swift>
+  <TM_Mastery_k_fawc_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_fawc_wild>
+  <TM_Mastery_k_provkc_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_provkc_frugal>
+  <TM_Mastery_k_provkc_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_provkc_swift>
+  <TM_Mastery_k_provkc_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_provkc_void>
+  <TM_Mastery_k_dnegc_frugal>省力制御 (スタミナ+22)</TM_Mastery_k_dnegc_frugal>
+  <TM_Mastery_k_dnegc_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_dnegc_swift>
+  <TM_Mastery_k_dnegc_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_dnegc_anima>
+  <TM_Mastery_k_hastec_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_hastec_frugal>
+  <TM_Mastery_k_hastec_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_hastec_swift>
+  <TM_Mastery_k_hastec_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_hastec_wild>
+  <TM_Mastery_k_shroud_firm>堅固維持 (スタミナ+5)</TM_Mastery_k_shroud_firm>
+  <TM_Mastery_k_shroud_drain>エーテル吸引 (スタミナ+6, エーテル吸収)</TM_Mastery_k_shroud_drain>
+  <TM_Mastery_k_shroud_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_shroud_necro>
+  <TM_Mastery_k_cspitb_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_cspitb_heavy>
+  <TM_Mastery_k_cspitb_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_cspitb_swift>
+  <TM_Mastery_k_cspitb_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_cspitb_necro>
+  <TM_Mastery_k_unmend_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_unmend_surge>
+  <TM_Mastery_k_unmend_swift>迅速な律動 (CT-25%)</TM_Mastery_k_unmend_swift>
+  <TM_Mastery_k_unmend_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_unmend_necro>
+  <TM_Mastery_k_seatr_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_seatr_surge>
+  <TM_Mastery_k_seatr_swift>迅速な律動 (CT-28%)</TM_Mastery_k_seatr_swift>
+  <TM_Mastery_k_seatr_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_seatr_necro>
+  <TM_Mastery_k_plunge_heavy>重撃の極み (ダメージ+30%)</TM_Mastery_k_plunge_heavy>
+  <TM_Mastery_k_plunge_wide>広域拡散 (範囲+28%, CT-25%)</TM_Mastery_k_plunge_wide>
+  <TM_Mastery_k_plunge_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_plunge_necro>
+  <TM_Mastery_k_bweap_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_bweap_surge>
+  <TM_Mastery_k_bweap_swift>迅速な律動 (CT-25%)</TM_Mastery_k_bweap_swift>
+  <TM_Mastery_k_bweap_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_bweap_necro>
+  <TM_Mastery_k_syphs_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_syphs_heavy>
+  <TM_Mastery_k_syphs_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_syphs_wide>
+  <TM_Mastery_k_syphs_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_syphs_necro>
+  <TM_Mastery_k_ldead_firm>堅固維持 (スタミナ+12)</TM_Mastery_k_ldead_firm>
+  <TM_Mastery_k_ldead_swift>迅速な律動 (CT-25%)</TM_Mastery_k_ldead_swift>
+  <TM_Mastery_k_ldead_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_ldead_necro>
+  <TM_Mastery_k_quiet_wide>広域拡散 (範囲+30%)</TM_Mastery_k_quiet_wide>
+  <TM_Mastery_k_quiet_swift>迅速な律動 (CT-28%)</TM_Mastery_k_quiet_swift>
+  <TM_Mastery_k_quiet_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_quiet_necro>
+  <TM_Mastery_k_rfist_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_rfist_frugal>
+  <TM_Mastery_k_rfist_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_rfist_swift>
+  <TM_Mastery_k_rfist_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_rfist_wild>
+  <TM_Mastery_k_geart_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_geart_frugal>
+  <TM_Mastery_k_geart_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_geart_swift>
+  <TM_Mastery_k_geart_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_geart_wild>
+  <TM_Mastery_k_erush_wide>広域拡散 (範囲+25%)</TM_Mastery_k_erush_wide>
+  <TM_Mastery_k_erush_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_erush_swift>
+  <TM_Mastery_k_erush_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_erush_anima>
+  <TM_Mastery_k_aoert_firm>堅固維持 (スタミナ+12)</TM_Mastery_k_aoert_firm>
+  <TM_Mastery_k_aoert_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_aoert_swift>
+  <TM_Mastery_k_aoert_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_aoert_anima>
+  <TM_Mastery_k_mshld_firm>堅固維持 (スタミナ+4)</TM_Mastery_k_mshld_firm>
+  <TM_Mastery_k_mshld_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_mshld_swift>
+  <TM_Mastery_k_mshld_wild>野生エーテル (野生エーテル 放出)</TM_Mastery_k_mshld_wild>
+  <TM_Mastery_k_mgelc_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_mgelc_frugal>
+  <TM_Mastery_k_mgelc_swift>迅速な律動 (スタミナ-20%, CT-25%)</TM_Mastery_k_mgelc_swift>
+  <TM_Mastery_k_mgelc_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_mgelc_anima>
+  <TM_Mastery_k_vexh_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_vexh_surge>
+  <TM_Mastery_k_vexh_swift>迅速な律動 (CT-25%)</TM_Mastery_k_vexh_swift>
+  <TM_Mastery_k_vexh_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_vexh_necro>
+  <TM_Mastery_k_inj_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_inj_heavy>
+  <TM_Mastery_k_inj_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_inj_swift>
+  <TM_Mastery_k_inj_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_inj_necro>
+  <TM_Mastery_k_mhook_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_mhook_frugal>
+  <TM_Mastery_k_mhook_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_mhook_swift>
+  <TM_Mastery_k_mhook_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_mhook_necro>
+  <TM_Mastery_k_fumig_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_fumig_heavy>
+  <TM_Mastery_k_fumig_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_fumig_wide>
+  <TM_Mastery_k_fumig_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_fumig_necro>
+  <TM_Mastery_k_tbarr_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_tbarr_frugal>
+  <TM_Mastery_k_tbarr_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_tbarr_swift>
+  <TM_Mastery_k_tbarr_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_tbarr_necro>
+  <TM_Mastery_k_gcan_heavy>重撃の極み (ダメージ+28%)</TM_Mastery_k_gcan_heavy>
+  <TM_Mastery_k_gcan_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_gcan_wide>
+  <TM_Mastery_k_gcan_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_gcan_necro>
+  <TM_Mastery_k_cchg_heavy_ch>重撃の極み (ダメージ+28%)</TM_Mastery_k_cchg_heavy_ch>
+  <TM_Mastery_k_cchg_wide_ch>広域拡散 (範囲+25%, CT-25%)</TM_Mastery_k_cchg_wide_ch>
+  <TM_Mastery_k_cchg_necro_ch>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_cchg_necro_ch>
+  <TM_Mastery_k_shim_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_shim_frugal>
+  <TM_Mastery_k_shim_swift>迅速な律動 (スタミナ-25%, CT-25%)</TM_Mastery_k_shim_swift>
+  <TM_Mastery_k_shim_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_shim_necro>
+  <TM_Mastery_k_qvent_surge>活性奔流 (スタミナ+8)</TM_Mastery_k_qvent_surge>
+  <TM_Mastery_k_qvent_swift>迅速な律動 (CT-25%)</TM_Mastery_k_qvent_swift>
+  <TM_Mastery_k_qvent_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_qvent_necro>
+  <TM_Mastery_k_regul_surge>活性奔流 (スタミナ+10)</TM_Mastery_k_regul_surge>
+  <TM_Mastery_k_regul_swift>迅速な律動 (CT-25%)</TM_Mastery_k_regul_swift>
+  <TM_Mastery_k_regul_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_regul_anima>
+  <TM_Mastery_k_noxbl_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_noxbl_heavy>
+  <TM_Mastery_k_noxbl_wide>広域拡散 (範囲+22%, CT-22%)</TM_Mastery_k_noxbl_wide>
+  <TM_Mastery_k_noxbl_necro>死霊の瘴気 (ダメージ+12%, 死霊エーテル 放出)</TM_Mastery_k_noxbl_necro>
+  <TM_Mastery_k_juggr_firm>堅固維持 (スタミナ+14)</TM_Mastery_k_juggr_firm>
+  <TM_Mastery_k_juggr_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_juggr_swift>
+  <TM_Mastery_k_juggr_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_juggr_necro>
+  <TM_Mastery_k_rolgt_exp_f>省力制御 (スタミナ+12)</TM_Mastery_k_rolgt_exp_f>
+  <TM_Mastery_k_rolgt_exp_s>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_rolgt_exp_s>
+  <TM_Mastery_k_rolgt_exp_a>生気エーテル (生気エーテル 放出)</TM_Mastery_k_rolgt_exp_a>
+  <TM_Mastery_k_cure_frugal>省力制御 (スタミナ+14)</TM_Mastery_k_cure_frugal>
+  <TM_Mastery_k_cure_swift>迅速な律動 (スタミナ-22%, CT-25%)</TM_Mastery_k_cure_swift>
+  <TM_Mastery_k_cure_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_cure_anima>
+  <TM_Mastery_k_rodrk_frugal>省力制御 (スタミナ+12)</TM_Mastery_k_rodrk_frugal>
+  <TM_Mastery_k_rodrk_drain>エーテル吸引 (スタミナ-25%, エーテル吸収)</TM_Mastery_k_rodrk_drain>
+  <TM_Mastery_k_rodrk_necro>死霊の瘴気 (死霊エーテル 放出)</TM_Mastery_k_rodrk_necro>
+  <TM_Mastery_k_srush_frugal>省力制御 (スタミナ+10)</TM_Mastery_k_srush_frugal>
+  <TM_Mastery_k_srush_swift>迅速な律動 (スタミナ-25%, CT-28%)</TM_Mastery_k_srush_swift>
+  <TM_Mastery_k_srush_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_srush_void>
+  <TM_Mastery_k_forag_ease>円滑回復 (スタミナ+5)</TM_Mastery_k_forag_ease>
+  <TM_Mastery_k_forag_swift>迅速な律動 (CT-30%)</TM_Mastery_k_forag_swift>
+  <TM_Mastery_k_forag_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_forag_anima>
+  <TM_Mastery_k_sdrop_heavy>重撃の極み (ダメージ+25%)</TM_Mastery_k_sdrop_heavy>
+  <TM_Mastery_k_sdrop_wide>広域拡散 (範囲+25%, CT-25%)</TM_Mastery_k_sdrop_wide>
+  <TM_Mastery_k_sdrop_anima>生気エーテル (生気エーテル 放出)</TM_Mastery_k_sdrop_anima>
+  <TM_Mastery_k_caltr2_heavy>重撃の極み (ダメージ+35%)</TM_Mastery_k_caltr2_heavy>
+  <TM_Mastery_k_caltr2_wide>広域拡散 (範囲+25%, CT-22%)</TM_Mastery_k_caltr2_wide>
+  <TM_Mastery_k_caltr2_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_caltr2_void>
+  <TM_Mastery_k_kshstep_frugal>省力制御 (スタミナ+8)</TM_Mastery_k_kshstep_frugal>
+  <TM_Mastery_k_kshstep_swift>迅速な律動 (スタミナ-22%, CT-28%)</TM_Mastery_k_kshstep_swift>
+  <TM_Mastery_k_kshstep_void>虚空の霧 (虚空エーテル 放出)</TM_Mastery_k_kshstep_void>
+</LanguageData>

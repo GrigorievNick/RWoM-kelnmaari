@@ -105,7 +105,10 @@ namespace TorannMagic
                     verVal = 3;
                 }
             }
-            this.gravityPoints = this.baseGravityPoints + (pwrVal * 2);
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(projectedOwner ?? caster, "TM_EarthernHammer");
+            int bonusPts = mastery == "hammer_colossus" ? 4 : mastery == "hammer_wild" ? 2 : 0;
+            if (mastery == "hammer_colossus") this.arcaneDmg *= 1.20f;
+            this.gravityPoints = this.baseGravityPoints + (pwrVal * 2) + bonusPts;
 
             launchCells.Clear();
             foreach (var cell in GenRadial.RadialCellsAround(caster.Position, radius, false))
@@ -154,7 +157,8 @@ namespace TorannMagic
             if (!initialized)
             {
                 Initialize();
-                DamageInfo dinfo = new DamageInfo(DamageDefOf.Stun, (20 * (1 - (.2f * verVal))), 0, -1, this.caster, null, null, DamageInfo.SourceCategory.ThingOrUnknown, this.caster);
+                float stunFactor = ClassProgression.SpellMastery.ActiveIdForDefName(projectedOwner ?? caster, "TM_EarthernHammer") == "hammer_rapid" ? 0.5f : 1f;
+                DamageInfo dinfo = new DamageInfo(DamageDefOf.Stun, (20 * (1 - (.2f * verVal))) * stunFactor, 0, -1, this.caster, null, null, DamageInfo.SourceCategory.ThingOrUnknown, this.caster);
                 this.caster.TakeDamage(dinfo);
                 this.initialized = true;
             }
@@ -193,7 +197,8 @@ namespace TorannMagic
                         }
                     }
 
-                    this.nextStrike = this.age + Mathf.RoundToInt((ticksTillNextStrike * (1 - .15f * verVal)));
+                    float rapidMult = ClassProgression.SpellMastery.ActiveIdForDefName(projectedOwner ?? caster, "TM_EarthernHammer") == "hammer_rapid" ? 0.75f : 1f;
+                    this.nextStrike = this.age + Mathf.RoundToInt((ticksTillNextStrike * (1 - .15f * verVal)) * rapidMult);
                     this.gravityStep++;
                 }
             }

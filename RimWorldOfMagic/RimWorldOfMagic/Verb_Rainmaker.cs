@@ -29,7 +29,8 @@ namespace TorannMagic
                     return false;
                 }
 
-                if (comp.MagicData.MagicPowerSkill_Cantrips.FirstOrDefault((MagicPowerSkill x) => x.label == "TM_Cantrips_pwr").level >= 14)
+                string rm = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Rainmaker");
+                if (comp.MagicData.MagicPowerSkill_Cantrips.FirstOrDefault((MagicPowerSkill x) => x.label == "TM_Cantrips_pwr").level >= 14 || rm == "rainmaker_monsoon")
                 {
                     isViolent = true;
                 }

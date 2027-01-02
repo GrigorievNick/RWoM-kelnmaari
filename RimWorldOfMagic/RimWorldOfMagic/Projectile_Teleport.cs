@@ -83,7 +83,9 @@ namespace TorannMagic
                     return;
                 }
                 if (!projected) ReadPortalRanks(owner, magic);
-                destructTimer = Mathf.RoundToInt((4800 + 2400 * pwrVal) * arcaneDmg);
+                string tm = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Teleport");
+                float tDur = tm == "teleport_anchor" ? 1.40f : (tm == "teleport_ley" ? 1.20f : 1f);
+                destructTimer = Mathf.RoundToInt((4800 + 2400 * pwrVal) * arcaneDmg * tDur);
                 Thing platform = null, pod = null;
                 try
                 {
@@ -144,7 +146,8 @@ namespace TorannMagic
         protected void PortalCollapse(IntVec3 pos, Map map, float radius)
         {
             ThingDef def = this.def;
-            Explosion(pos, map, radius, DamageDefOf.Bomb, SpellInstigator, null, def, this.equipmentDef, TorannMagicDefOf.Mote_Base_Smoke, 0.4f, 1, false, null, 0f, 1);
+            float r = ClassProgression.SpellMastery.ActiveIdForDefName(SourcePawn, "TM_Teleport") == "teleport_ley" ? radius * 0.5f : radius;
+            Explosion(pos, map, r, DamageDefOf.Bomb, SpellInstigator, null, def, this.equipmentDef, TorannMagicDefOf.Mote_Base_Smoke, 0.4f, 1, false, null, 0f, 1);
 
         }
 

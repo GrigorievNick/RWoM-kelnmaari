@@ -146,9 +146,10 @@ namespace TorannMagic
                 frenzyBonus = 8;
             }
             CompAbilityUserMagic comp = pawn.GetCompAbilityUserMagic();
-            this.duration = Mathf.RoundToInt(this.duration * comp.arcaneDmg);
+            string stM = ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_SpiritStorm");
+            this.duration = Mathf.RoundToInt(this.duration * comp.arcaneDmg * (stM == "spstorm_endure" ? 1.35f : 1f));
             this.radius = this.def.projectile.explosionRadius + comp.MagicData.GetSkill_Versatility(TorannMagicDefOf.TM_SpiritStorm).level;
-            this.spellDamage = this.def.projectile.GetDamageAmount(1f, null) * (1f + (.12f * comp.MagicData.GetSkill_Power(TorannMagicDefOf.TM_SpiritStorm).level)) * comp.arcaneDmg;
+            this.spellDamage = this.def.projectile.GetDamageAmount(1f, null) * (1f + (.12f * comp.MagicData.GetSkill_Power(TorannMagicDefOf.TM_SpiritStorm).level)) * comp.arcaneDmg * (stM == "spstorm_fury" ? 1.30f : 1f);
             if (spawned)
             {
                 flyingThing.DeSpawn();

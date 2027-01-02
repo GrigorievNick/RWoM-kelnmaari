@@ -22,7 +22,7 @@ namespace TorannMagic
             else
             {
                 TorannMagicDefOf.TM_BattleHymnSD?.PlayOneShot(new TargetInfo(body.Position, body.Map));
-                HealthUtility.AdjustSeverity(owner, def, .95f);
+                HealthUtility.AdjustSeverity(owner, def, SpellMastery.ActiveIdForDefName(owner, "TM_BattleHymn") == "battlehymn_fervor" ? 1.5f : .95f);
                 TM_MoteMaker.ThrowNoteMote(body.DrawPos, body.Map, .8f);
                 TM_MoteMaker.ThrowNoteMote(body.DrawPos, body.Map, .6f);
                 TM_MoteMaker.ThrowNoteMote(body.DrawPos, body.Map, .4f);

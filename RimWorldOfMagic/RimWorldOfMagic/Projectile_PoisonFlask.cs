@@ -30,6 +30,9 @@ namespace TorannMagic
             int power=source!=null ? TM_Calc.GetSkillPowerLevel(source,TorannMagicDefOf.TM_PoisonFlask,false) : 0;
             radius=def.projectile.explosionRadius+.8f*versatility;
             duration=360+60*power;
+            string pfM = ClassProgression.SpellMastery.ActiveIdForDefName(source, "TM_PoisonFlask");
+            if (pfM == "poisonflask_wide") radius *= 1.25f;
+            else if (pfM == "poisonflask_linger") duration = UnityEngine.Mathf.RoundToInt(duration * 1.35f);
             trainingCaptured=true;
         }
 

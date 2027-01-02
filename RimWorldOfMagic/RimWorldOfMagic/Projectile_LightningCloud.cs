@@ -92,13 +92,17 @@ namespace TorannMagic
                     verVal = 3;
                 }
             }
-            radius = (int)this.def.projectile.explosionRadius + (1 * verVal);
+            string lcm = ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_LightningCloud");
+            float lcRad = lcm == "lcloud_squall" ? 1.25f : 1f;
+            float lcDur = lcm == "lcloud_squall" ? 1.30f : 1f;
+            float lcDmg = lcm == "lcloud_voltage" ? 1.30f : (lcm == "lcloud_wild" ? 1.15f : 1f);
+            radius = Mathf.RoundToInt((this.def.projectile.explosionRadius + (1 * verVal)) * lcRad);
 
-            CellRect cellRect = CellRect.CenteredOn(base.Position, radius - 3);
+            CellRect cellRect = CellRect.CenteredOn(base.Position, Mathf.Max(1, radius - 3));
             cellRect.ClipInsideMap(map);
             IntVec3 randomCell = cellRect.RandomCell;
 
-            duration = 900 + (verVal * 120);
+            duration = Mathf.RoundToInt((900 + (verVal * 120)) * lcDur);
 
             if (this.primed == true)
             {
@@ -114,7 +118,7 @@ namespace TorannMagic
                             {
                                 if (pawn != null && Rand.Chance(TM_Calc.GetSpellSuccessChance(pawn, victim) - .3f))
                                 {
-                                    damageEntities(victim, Mathf.RoundToInt((this.def.projectile.GetDamageAmount(1, null) + pwrVal) * this.arcaneDmg));
+                                    damageEntities(victim, Mathf.RoundToInt((this.def.projectile.GetDamageAmount(1, null) + pwrVal) * this.arcaneDmg * lcDmg));
                                 }
                             }
                         }

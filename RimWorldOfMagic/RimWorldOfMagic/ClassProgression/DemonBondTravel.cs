@@ -98,6 +98,9 @@ namespace TorannMagic.ClassProgression
                     !ManualTravelSafety.HasConsent(traveller,job,destination.Map,destination.Cell))) return false;
             }
             if (!Move(traveller,destination)) return false;
+            string dtM = SpellMastery.ActiveIdForDefName(power.Pawn, power.Def?.defName);
+            if (dtM == "shadowcall_ward" || dtM == "shadowstep_ward")
+                HealthUtility.AdjustSeverity(traveller, TorannMagicDefOf.TM_HediffInvulnerable, 0.03f);
             if (power.Pawn == body) ManualTravelSafety.Settle(power);
             else ManualTravelSafety.SettleHosted(power,body);
             return true;

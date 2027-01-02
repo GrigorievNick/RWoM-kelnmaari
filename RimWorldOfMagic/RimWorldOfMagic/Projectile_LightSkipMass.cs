@@ -101,7 +101,10 @@ namespace TorannMagic
             if (!launchedFlag)
             {
                 ModOptions.Constants.SetPawnInFlight(true);
-                List<Pawn> tmpList = TM_Calc.FindAllPawnsAround(this.Map, launcherPosition, 5f + .25f * ClassProgression.FiniteSkillTrees.Rank(pawn, "TM_LightSkipMass", 0), this.pawn.Faction, true);
+                float massR = 5f + .25f * ClassProgression.FiniteSkillTrees.Rank(pawn, "TM_LightSkipMass", 0);
+                if (ClassProgression.SpellMastery.ActiveIdForDefName(SourcePawn ?? pawn, "TM_LightSkipMass") == "lightskipmass_wide")
+                    massR += 3f;
+                List<Pawn> tmpList = TM_Calc.FindAllPawnsAround(this.Map, launcherPosition, massR, this.pawn.Faction, true);
                 if (tmpList != null)
                 {
                     for (int i = 0; i < tmpList.Count; i++)

@@ -39,12 +39,14 @@ namespace TorannMagic
             var magic = owner?.GetCompAbilityUserMagic();
             if (body?.Spawned != true || magic == null) return false;
             int strength = TM_Calc.GetSkillPowerLevel(owner,TorannMagicDefOf.TM_Hex);
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Hex");
+            float chanceBonus = mastery == "hex_potency" ? 0.25f : mastery == "hex_void" ? 0.10f : 0f;
             bool attempted = false;
             foreach (var target in Candidates(body).ToArray())
             {
                 if (!target.RaceProps.IsFlesh || TM_Calc.IsUndead(target)) continue;
                 attempted = true;
-                if (!Rand.Chance(.4f + .1f * strength * TM_Calc.GetSpellSuccessChance(owner,target,true)))
+                if (!Rand.Chance(.4f + chanceBonus + .1f * strength * TM_Calc.GetSpellSuccessChance(owner,target,true)))
                 {
                     MoteMaker.ThrowText(target.DrawPos,target.Map,"TM_ResistedSpell".Translate(),-1);
                     continue;

@@ -37,7 +37,8 @@ namespace TorannMagic
         public static int GetShotCount(Pawn pawn)
         {
             var source=ClassProgression.SuperSoldierMartialPath.Owner(pawn) ?? pawn;
-            return Mathf.RoundToInt((5 + TM_Calc.GetSkillEfficiencyLevel(source, TorannMagicDefOf.TM_ShotgunSpec, false)) * source.GetCompAbilityUserMight().mightPwr);
+            int extra = ClassProgression.SpellMastery.ActiveIdForDefName(source, "TM_Buckshot") == "buckshot_dense" ? 2 : 0;
+            return Mathf.RoundToInt((5 + extra + TM_Calc.GetSkillEfficiencyLevel(source, TorannMagicDefOf.TM_ShotgunSpec, false)) * source.GetCompAbilityUserMight().mightPwr);
         }
     }
 }

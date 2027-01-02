@@ -66,7 +66,9 @@ namespace TorannMagic
             CompAbilityUser comp = magic ? (CompAbilityUser)pawn.GetCompAbilityUserMagic() : pawn.GetCompAbilityUserMight();
             var power = comp?.AbilityData.Powers.FirstOrDefault(a => a.Def == def);
             if (power == null || power.CooldownTicksLeft > 0 || !power.CanCastPowerCheck(AbilityContext.Player, out _)) return false;
-            duration = Mathf.RoundToInt(1260 * ClassProgression.FiniteSkillEffects.Factor(pawn, def.defName, 0, -.05f));
+            string teachId = ClassProgression.SpellMastery.ActiveIdForDefName(pawn, def.defName);
+            float teachSpeed = (teachId == "teachm_fast" || teachId == "teachf_fast") ? 0.70f : 1f;
+            duration = Mathf.RoundToInt(1260 * ClassProgression.FiniteSkillEffects.Factor(pawn, def.defName, 0, -.05f) * teachSpeed);
             activationPaid = true;
             power.PostAbilityAttempt();
             return true;

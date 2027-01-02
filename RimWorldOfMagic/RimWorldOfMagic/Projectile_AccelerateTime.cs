@@ -65,7 +65,11 @@ namespace TorannMagic
                 var target = intendedTarget.Thing;
                 if (target != null && (!target.Spawned || target.Map != Map || target.Position != Position)) return;
                 if (target is Pawn friend && friend.Faction != null && friend.Faction == body.Faction)
-                    AgePawn(friend, Mathf.RoundToInt(60000 * (1 + .1f * verVal)), false);
+                {
+                    string accM = ClassProgression.SpellMastery.ActiveIdForDefName(projectedOwner ?? body, "TM_AccelerateTime");
+                    int friendDur = Mathf.RoundToInt(60000 * (1 + .1f * verVal) * (accM == "temporal_haste" ? 1.35f : 1f));
+                    AgePawn(friend, friendDur, false);
+                }
                 else
                 {
                     var itemTarget = ResolveItemTarget(target, Position.InBounds(Map) ? Position.GetThingList(Map) : null);
@@ -110,25 +114,31 @@ namespace TorannMagic
 
         private void AgeArea(Pawn body)
         {
-            float radius = def.projectile.explosionRadius;
+            string accM = ClassProgression.SpellMastery.ActiveIdForDefName(projectedOwner ?? body, "TM_AccelerateTime");
+            float radius = def.projectile.explosionRadius * (accM == "void_dilation" ? 1.25f : 1f);
+            float denseVoid = (accM == "void_dilation" && AetherFlow.MapComponent_AetherFlow.For(Map)?.SampleCell(Position).Density >= 0.85f) ? 1.25f : 1f;
             foreach (var target in TM_Calc.FindAllPawnsAround(Map,Position,radius,body.Faction,false)?.Take(2 + verVal) ?? Enumerable.Empty<Pawn>())
             {
                 if (target.Faction != null && target.Faction != body.Faction && body.Faction != null && !target.Faction.HostileTo(body.Faction))
                     target.Faction.TryAffectGoodwillWith(body.Faction,-25);
-                AgePawn(target,Mathf.RoundToInt(2500 * (1 + .1f * verVal)),true);
+                int badDur = Mathf.RoundToInt(2500 * (1 + .1f * verVal) * (accM == "chrono_anchor" ? 1.30f : denseVoid));
+                if (accM == "chrono_anchor") penetration += 0.25f;
+                AgePawn(target, badDur, true);
+                if (accM == "chrono_anchor") penetration -= 0.25f;
                 if (target.IsColonist && !body.IsColonist) TM_Action.SpellAffectedPlayerWarning(target);
             }
+            float worldScale = (accM == "temporal_haste" ? 1.35f : denseVoid);
             foreach (var cell in GenRadial.RadialCellsAround(Position,radius,true))
             {
                 if (!cell.InBounds(Map)) continue;
                 foreach (var thing in cell.GetThingList(Map))
                 {
                     if (thing is Plant plant && plant.def.plant.growDays > 0)
-                        plant.Growth += Rand.Range(2 + pwrVal,4 + pwrVal) * arcaneDmg / plant.def.plant.growDays;
+                        plant.Growth += Rand.Range(2 + pwrVal,4 + pwrVal) * arcaneDmg * worldScale / plant.def.plant.growDays;
                     if (thing.TryGetComp<CompHatcher>() is CompHatcher hatcher)
                     {
                         var progress = Traverse.Create(hatcher).Field("gestateProgress");
-                        progress.SetValue((progress.GetValue<float>() + Rand.Range(.3f + .1f * pwrVal,.7f + .1f * pwrVal)) * arcaneDmg);
+                        progress.SetValue((progress.GetValue<float>() + Rand.Range(.3f + .1f * pwrVal,.7f + .1f * pwrVal)) * arcaneDmg * worldScale);
                     }
                 }
             }
@@ -171,7 +181,8 @@ namespace TorannMagic
         private void AgeThing(Thing thing)
         {
 
-            thing.HitPoints -= Mathf.RoundToInt((200 + (100 * pwrVal)) * this.arcaneDmg);
+            float hasteScale = ClassProgression.SpellMastery.ActiveIdForDefName(projectedOwner ?? (launcher as Pawn), "TM_AccelerateTime") == "temporal_haste" ? 1.35f : 1f;
+            thing.HitPoints -= Mathf.RoundToInt((200 + (100 * pwrVal)) * this.arcaneDmg * hasteScale);
             if (thing.HitPoints <= 0)
             {
                 float fraction = .5f + .1f * pwrVal;

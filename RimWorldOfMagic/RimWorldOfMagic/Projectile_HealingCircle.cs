@@ -93,7 +93,8 @@ namespace TorannMagic
                 }
                 this.radius = this.def.projectile.explosionRadius;
                 this.angle = Rand.Range(-12, 12);
-                this.duration = this.duration + (180 * (pwrVal + verVal));
+                this.duration = Mathf.RoundToInt((this.duration + (180 * (pwrVal + verVal)))
+                    * (ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_HealingCircle") == "healcircle_endure" ? 1.35f : 1f));
                 //TM_MoteMaker.MakePowerBeamMote(base.Position, base.Map, this.radius * 8f, 1.2f, this.duration/60f);
                 this.initialized = true;
             }
@@ -185,7 +186,9 @@ namespace TorannMagic
                 .Where(injury => injury.CanHealNaturally())
                 .Take(1 + verVal).ToList();
 
-            float healAmount = (10.0f + pwrVal * 2f) * arcaneDmg * (1 + Mathf.Min(.25f, infinitePower)) * HardModeHealing.CurrentMultiplier(pawn);
+            string hcM = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_HealingCircle");
+            float hcMult = hcM == "healcircle_bloom" ? 1.35f : (hcM == "healcircle_anima" && AetherFlow.MapComponent_AetherFlow.For(Map)?.SampleCell(pawn.Position).Density >= 0.85f ? 1.15f : 1f);
+            float healAmount = (10.0f + pwrVal * 2f) * arcaneDmg * hcMult * (1 + Mathf.Min(.25f, infinitePower)) * HardModeHealing.CurrentMultiplier(pawn);
             bool anyHealed = false;
             foreach (Hediff_Injury injury in injuries)
             {

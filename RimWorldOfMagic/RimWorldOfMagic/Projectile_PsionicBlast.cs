@@ -15,9 +15,10 @@ namespace TorannMagic
             var might = owner?.GetCompAbilityUserMight();
             int rank = might == null ? 0 : TM_Calc.GetSkillPowerLevel(owner,
                 storm ? TorannMagicDefOf.TM_PsionicStorm : TorannMagicDefOf.TM_PsionicBlast, false);
+            float blastMastery = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_PsionicBlast") == "mind_shatter" ? 1.25f : 1f;
             damageFactor = (body?.GetStatValue(StatDefOf.PsychicSensitivity, false) ?? 1f) *
                 (1f + .15f * rank) * (might?.mightPwr ?? 1f) *
-                ClassProgression.PsionicMartialPath.BlastFactor(owner);
+                ClassProgression.PsionicMartialPath.BlastFactor(owner) * blastMastery;
         }
 
         public override void Launch(Thing launcher, Vector3 origin, LocalTargetInfo usedTarget,

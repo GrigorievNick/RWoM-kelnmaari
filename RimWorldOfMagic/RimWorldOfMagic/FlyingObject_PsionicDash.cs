@@ -519,7 +519,11 @@ namespace TorannMagic
         }
         public void ApplyDashDamage()
         {
-            DamageInfo dinfo = new DamageInfo(TMDamageDefOf.DamageDefOf.TM_PsionicInjury, Rand.Range(6,10) * (1 + .1f * pwrVal) * this.arcaneDmg, 0, (float)-1, pawn, null, null, DamageInfo.SourceCategory.ThingOrUnknown);
+            float pdMult = 1f;
+            string pdM = ClassProgression.SpellMastery.ActiveIdForDefName(skillOwner ?? pawn, "TM_PsionicDash");
+            if (pdM == "psidash_impact") pdMult = 1.30f;
+            else if (pdM == "psidash_void") pdMult = 1.12f;
+            DamageInfo dinfo = new DamageInfo(TMDamageDefOf.DamageDefOf.TM_PsionicInjury, Rand.Range(6,10) * (1 + .1f * pwrVal) * this.arcaneDmg * pdMult, 0, (float)-1, pawn, null, null, DamageInfo.SourceCategory.ThingOrUnknown);
 
             bool flag3 = base.Position != default(IntVec3);
             if (flag3)

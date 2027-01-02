@@ -42,14 +42,15 @@ namespace TorannMagic
             // the executing ability job survive without being reconstructed.
             try
             {
-                if (owner.IsColonist && owner.GetCompAbilityUserMagic()?.MagicData.MagicPowerSkill_Cantrips
-                    .FirstOrDefault(skill => skill.label == "TM_Cantrips_ver")?.level >= 1)
+                bool shockMastery = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_Blink") == "blink_shock";
+                if (shockMastery || (owner.IsColonist && owner.GetCompAbilityUserMagic()?.MagicData.MagicPowerSkill_Cantrips
+                    .FirstOrDefault(skill => skill.label == "TM_Cantrips_ver")?.level >= 1))
                 {
-                    var enemies = TM_Calc.FindPawnsNearTarget(pawn, 2, currentTarget.Cell, true);
+                    var enemies = TM_Calc.FindPawnsNearTarget(pawn, shockMastery ? 3 : 2, currentTarget.Cell, true);
                     if (enemies != null)
                     {
                         foreach (Pawn enemy in enemies)
-                            TM_Action.DamageEntities(enemy, null, 5f, DamageDefOf.Stun, pawn);
+                            TM_Action.DamageEntities(enemy, null, shockMastery ? 8f : 5f, DamageDefOf.Stun, pawn);
                     }
                 }
             }

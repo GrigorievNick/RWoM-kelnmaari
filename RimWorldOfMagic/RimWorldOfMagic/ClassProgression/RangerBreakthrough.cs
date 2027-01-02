@@ -78,7 +78,7 @@ namespace TorannMagic.ClassProgression
 
     public sealed class RangerHuntArrow : SniperWeaponBullet
     {
-        public override int DamageAmount => Mathf.Max(1, Mathf.RoundToInt(base.DamageAmount * .7f));
+        public override int DamageAmount => Mathf.Max(1, Mathf.RoundToInt(base.DamageAmount * .7f * (SpellMastery.ActiveIdForDefName(TechniqueOwner(launcher), "TM_RangerBreakthrough") == "rbreak_heavy" ? 1.25f : 1f)));
     }
 
     public sealed class JobDriver_RangerBreakthrough : JobDriver

@@ -104,7 +104,9 @@ namespace TorannMagic
             if (target is Pawn pawn)
             {
                 bool enemy = pawn.Faction == null || pawn.Faction != body.Faction;
-                AgePawn(pawn,Mathf.RoundToInt((enemy ? 2500 : 15000) * (1 + .1f * verVal)),enemy);
+                string rtM = ClassProgression.SpellMastery.ActiveIdForDefName(owner, "TM_ReverseTime");
+                float durMult = enemy ? (rtM == "reversetime_void" ? 1.25f : 1f) : (rtM == "reversetime_restore" ? 1.40f : 1f);
+                AgePawn(pawn,Mathf.RoundToInt((enemy ? 2500 : 15000) * (1 + .1f * verVal) * durMult),enemy);
             }
             else if (target is Corpse)
             {
@@ -170,7 +172,8 @@ namespace TorannMagic
         private void AgeThing(Thing thing)
         {
             var trial = ClassProgression.ChronomancerTrials.CaptureReverse(this.Ability, thing, false);
-            thing.HitPoints = Mathf.Clamp(thing.HitPoints + Mathf.RoundToInt((200 + (100 * pwrVal)) * this.arcaneDmg), 0, thing.MaxHitPoints);
+            float repMult = ClassProgression.SpellMastery.ActiveIdForDefName(ClassProgression.SpiritRebirthCasting.SkillOwner(CasterPawn, Ability), "TM_ReverseTime") == "reversetime_restore" ? 1.40f : 1f;
+            thing.HitPoints = Mathf.Clamp(thing.HitPoints + Mathf.RoundToInt((200 + (100 * pwrVal)) * this.arcaneDmg * repMult), 0, thing.MaxHitPoints);
             if (thing is Apparel apparelThing)
             {
                 if(apparelThing.WornByCorpse)
@@ -188,7 +191,10 @@ namespace TorannMagic
             CompRottable compRot = thing.TryGetComp<CompRottable>();
             if(compRot != null)
             {
-                compRot.RotProgress = compRot.RotProgress * Math.Max(0f,.4f - .125f * pwrVal);
+                float rotKeep = Math.Max(0f,.4f - .125f * pwrVal);
+                if (ClassProgression.SpellMastery.ActiveIdForDefName(ClassProgression.SpiritRebirthCasting.SkillOwner(CasterPawn, Ability), "TM_ReverseTime") == "reversetime_restore")
+                    rotKeep *= 0.60f;
+                compRot.RotProgress = compRot.RotProgress * rotKeep;
             }
             ClassProgression.ChronomancerTrials.CompleteReverse(trial);
         }

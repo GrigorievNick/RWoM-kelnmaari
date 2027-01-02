@@ -32,7 +32,8 @@ namespace TorannMagic
             affectedCells.Clear();
             affectedCells = ModOptions.Constants.GetGrowthCells();
             var existing = new HashSet<IntVec3>(affectedCells);
-            comp.fertileLands.AddRange(ClassProgression.FiniteSkillEffects.Area(Position, 6, map,
+            float flRad = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_FertileLands") == "flands_wide" ? 8f : 6f;
+            comp.fertileLands.AddRange(ClassProgression.FiniteSkillEffects.Area(Position, flRad, map,
                 ClassProgression.FiniteSkillTrees.Rank(caster, "TM_FertileLands", 0), cell => !existing.Contains(cell)));
             TM_MoteMaker.ThrowTwinkle(base.Position.ToVector3Shifted(), map, 1f);
             

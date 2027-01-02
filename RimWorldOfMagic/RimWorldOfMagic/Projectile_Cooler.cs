@@ -97,6 +97,10 @@ namespace TorannMagic
                     if (cooler != null)
                     {
                         cooler.SetPowerLevel(comp.MagicData.GetSkill_Power(TorannMagicDefOf.TM_Cooler)?.level ?? 0);
+                        if (ClassProgression.SpellMastery.ActiveIdForDefName(this.launcher as Pawn, "TM_Cooler") == "cooler_def")
+                        {
+                            cooler.defensive = true;
+                        }
                         if (comp.MagicData.MagicPowerSkill_Cantrips.FirstOrDefault((MagicPowerSkill x) => x.label == "TM_Cantrips_pwr").level >= 12)
                         {
                             cooler.defensive = true;

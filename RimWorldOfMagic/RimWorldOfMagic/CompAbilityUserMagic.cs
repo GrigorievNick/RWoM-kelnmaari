@@ -3739,7 +3739,19 @@ namespace TorannMagic
                 ? this.MagicData.GetSkill_Efficiency(ability)?.level ?? 0
                 : ClassProgression.SpiritRebirthRuntime.SavedRank(this.MagicData, ability, "_eff");
             float multiplier = 1f - ability.upkeepEfficiencyPercent * level;
-            return (ability.upkeepEnergyCost * multiplier, ability.upkeepRegenCost * multiplier);
+            float energyMult = 1f;
+            float regenMult = 1f;
+            if ((ability.defName != null && ability.defName.StartsWith("TM_RayofHope", System.StringComparison.Ordinal)
+                && ClassProgression.SpellMastery.ActiveIdForDefName(Pawn, "TM_RayofHope") == "innerfire_frugal")
+                || (ability.defName != null && ability.defName.StartsWith("TM_Soothe", System.StringComparison.Ordinal)
+                && ClassProgression.SpellMastery.ActiveIdForDefName(Pawn, "TM_Soothe") == "soothe_calm")
+                || (ability.defName != null && ability.defName.StartsWith("TM_Shadow", System.StringComparison.Ordinal)
+                && ClassProgression.SpellMastery.ActiveIdForDefName(Pawn, "TM_Shadow") == "shadow_veil"))
+            {
+                energyMult = 0.75f;
+                regenMult = 0.60f;
+            }
+            return (ability.upkeepEnergyCost * multiplier * energyMult, ability.upkeepRegenCost * multiplier * regenMult);
         }
 
         public float ActualManaCost(TMAbilityDef magicDef)
@@ -3829,6 +3841,14 @@ namespace TorannMagic
             }
             adjustedManaCost *= ClassProgression.FiniteSkillEffects.CastCost(Pawn, magicDef.defName);
             adjustedManaCost *= ClassProgression.SpellMastery.GetManaCostFactor(Pawn, magicDef);
+            if (magicDef.defName != null
+                && (magicDef.defName.StartsWith("TM_DeathBolt", System.StringComparison.Ordinal)
+                    || magicDef.defName.StartsWith("TM_RaiseUndead", System.StringComparison.Ordinal))
+                && Pawn.health?.hediffSet?.HasHediff(TorannMagicDefOf.TM_LichHD) == true
+                && ClassProgression.SpellMastery.ActiveIdForDefName(Pawn, "TM_LichForm") == "lich_fleet")
+            {
+                adjustedManaCost *= 0.70f;
+            }
             adjustedManaCost *= AetherFlow.AetherClassSynergy.GetOverchannelManaCostFactor(Pawn);
             if (this.Pawn.Map != null && this.Pawn.Map.gameConditionManager.ConditionIsActive(TorannMagicDefOf.TM_ManaStorm))
             {
@@ -5561,7 +5581,11 @@ namespace TorannMagic
             earthSprites = cell;
             earthSpriteType = mining ? 1 : 2;
             earthSpritesInArea = TM_Calc.GetSpriteArea(map)?[cell] == true;
-            nextEarthSpriteAction = Find.TickManager.TicksGame + (mining ? 300 : 20000);
+            string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(Pawn, "TM_EarthSprites");
+            int delay = mining
+                ? (mastery == "sprites_delve" ? 180 : 300)
+                : (mastery == "sprites_frugal" ? 12000 : 20000);
+            nextEarthSpriteAction = Find.TickManager.TicksGame + delay;
         }
 
         internal void ClearEarthSprites()

@@ -408,10 +408,20 @@ namespace TorannMagic
                 notes.Add("TM_ProgressionFoundationBook".Translate(ClassIdentity.DisciplineLabel(available.profileId), available.foundationBook.LabelCap).ToString());
             if (state.ElementalPair) notes.Add("TM_ElementalHybridAscension".Translate().ToString());
             if (state.NeedsLegacyElementChoice) notes.Add("TM_ImportedElementChoiceHint".Translate().ToString());
-            foreach (var mastery in SpellMastery.Choices)
-                if (SpellMastery.Eligible(pawn, mastery, out _) && SpellMastery.GetSelectedMastery(pawn, mastery.Spell) == mastery.Id)
-                    notes.Add("TM_MasteryCurrent".Translate(mastery.Ability.LabelCap, ("TM_Mastery_" + mastery.Id).Translate()).ToString());
-            if (SpellMastery.Choices.Any(c => SpellMastery.Eligible(pawn, c, out _)))
+            var eligibleGroups = SpellMastery.GetEligibleChoiceGroups(pawn);
+            for (int gi = 0; gi < eligibleGroups.Count; gi++)
+            {
+                var group = eligibleGroups[gi];
+                if (group.Length == 0) continue;
+                string sel = SpellMastery.GetSelectedMastery(pawn, group[0].Spell);
+                if (!string.IsNullOrEmpty(sel))
+                {
+                    var active = group.FirstOrDefault(m => m.Id == sel);
+                    if (active?.Ability != null)
+                        notes.Add("TM_MasteryCurrent".Translate(active.Ability.LabelCap, ("TM_Mastery_" + active.Id).Translate()).ToString());
+                }
+            }
+            if (eligibleGroups.Count > 0)
                 notes.Add("TM_MasteryHint".Translate().ToString());
             if (state.Find(JobDriver_GladiatorInitiation.ClassId)?.Ultimate == GladiatorUltimate.LastCircle)
                 notes.Add("TM_LastCircleDetails".Translate().ToString());
@@ -679,38 +689,339 @@ namespace TorannMagic
             return card;
         }
 
-        private float DrawOrMeasureDetailsPanel(float width, float startY, bool draw)
+        private long cachedDetailsKey = long.MinValue;
+        private int cachedDetailsAmbientTick = -99999;
+        private int cachedDetailsAmbientPawnId = -1;
+        private float cachedDetailsTotalHeight;
+        private List<DetailCardData> cachedDetailsCards;
+        private List<TMAbilityDef> cachedDetailsReqs;
+        private List<SpellMastery.Choice[]> cachedAetherGroups;
+        private List<float[]> cachedAetherRowHeights;
+        private List<string[]> cachedAetherRowLabels;
+        private List<float> cachedAetherGroupOffsets;
+        private List<float> cachedAetherGroupHeights;
+        private float cachedAetherHeight;
+        private float cachedAetherTopRowH;
+        private string cachedAetherStatusLine;
+        private Color cachedAetherDomColor;
+        private bool cachedAetherOcActive;
+        private string cachedAetherLockedText;
+        private bool cachedShowAetherPanel;
+        private string cachedProgRuleTitle;
+        private string cachedAetherRuleTitle;
+        private string cachedItemsRuleTitle;
+
+        private void RefreshDetailsAmbientReadout(float width)
         {
-            if (!ClassProgressionFeature.Enabled) return startY;
+            int curTick = SafeTickCount();
+            int pid = pawn?.thingIDNumber ?? -1;
+            if (cachedDetailsAmbientPawnId == pid && curTick - cachedDetailsAmbientTick >= 0 && curTick - cachedDetailsAmbientTick < 30 && !string.IsNullOrEmpty(cachedAetherStatusLine))
+                return;
+            cachedDetailsAmbientPawnId = pid;
+            cachedDetailsAmbientTick = curTick;
 
-            var cards = BuildProgressionCards();
-            var requirements = RequiredLearningItems();
-            float y = startY;
-
-            if (cards.Count > 0)
+            int densityPct = 0;
+            int domSlot = AetherFlow.AetherAffinityCounters.SlotPure;
+            if (pawn != null && pawn.Spawned && pawn.Map != null)
             {
-                y = DrawSectionRule(width, y, GrimoirePanelTr("TM_GrimoirePanel_Progression", "Progression"), null, draw);
-                foreach (var card in cards)
+                var flow = AetherFlow.MapComponent_AetherFlow.For(pawn.Map);
+                if (flow != null)
                 {
-                    y = DrawDetailCard(card, width, y, draw);
+                    densityPct = Mathf.RoundToInt(flow.SampleCell(pawn.Position).Density * 100f);
+                    domSlot = AetherFlow.AetherClassSynergy.ResolveDominantAmbientSlot(pawn.Map, pawn.Position, out _);
+                }
+            }
+            var tag = (AetherFlow.AetherAffinityTag)domSlot;
+            string domLabel = AetherFlow.AetherClassSynergy.GetTagLabel(tag);
+            cachedAetherDomColor = AetherFlow.AetherClassSynergy.GetTagColor(tag);
+            cachedAetherStatusLine = AetherFlow.AetherClassSynergy.Tr(
+                "TM_GrimoireAetherStatus",
+                "Local Aether: {0}% ({1})",
+                densityPct, domLabel);
+            float innerW = Mathf.Max(80f, width - 16f);
+            float btnW = Mathf.Min(110f, innerW * 0.44f);
+            float statusW = Mathf.Max(60f, innerW - btnW - 6f);
+            Text.Font = GameFont.Tiny;
+            cachedAetherTopRowH = Mathf.Max(cachedAetherTopRowH, Mathf.Max(22f, Text.CalcHeight(cachedAetherStatusLine, statusW) + 2f));
+        }
+
+        private void EnsureDetailsPanelCache(float width)
+        {
+            if (!ClassProgressionFeature.Enabled)
+            {
+                cachedDetailsTotalHeight = 0f;
+                cachedDetailsCards = null;
+                cachedDetailsReqs = null;
+                cachedShowAetherPanel = false;
+                return;
+            }
+
+            bool aetherOn = AetherFlow.AetherFlowToggleUtility.IsEnabled && pawn != null && (TM_Calc.IsMagicUser(pawn) || TM_Calc.IsMightUser(pawn));
+            bool ocActive = aetherOn && AetherFlow.AetherClassSynergy.IsOverchannelActive(pawn);
+            long key = (long)(width * 4f);
+            unchecked
+            {
+                key = key * 31 + (pawn?.thingIDNumber ?? 0);
+                key = key * 31 + filterEpoch;
+                key = key * 31 + progressionRevision;
+                key = key * 31 + SpellMastery.MasteryRevision;
+                key = key * 31 + (selectedTreeMagicAbility?.shortHash ?? 0);
+                key = key * 31 + (selectedTreeMightAbility?.shortHash ?? 0);
+                key = key * 31 + (aetherOn ? 1 : 0);
+                key = key * 31 + (ocActive ? 1 : 0);
+                key = key * 31 + (DebugSettings.godMode ? 2 : 0);
+                key = key * 31 + StringComparer.Ordinal.GetHashCode(LanguageDatabase.activeLanguage?.folderName ?? string.Empty);
+            }
+            if (cachedDetailsKey == key && cachedDetailsCards != null)
+            {
+                if (aetherOn) RefreshDetailsAmbientReadout(width);
+                return;
+            }
+
+            cachedDetailsKey = key;
+            cachedDetailsAmbientTick = -99999;
+            cachedDetailsCards = BuildProgressionCards();
+            cachedDetailsReqs = RequiredLearningItems();
+            cachedShowAetherPanel = aetherOn;
+            cachedProgRuleTitle = GrimoirePanelTr("TM_GrimoirePanel_Progression", "Progression");
+            cachedAetherRuleTitle = GrimoirePanelTr("TM_GrimoirePanel_AetherMastery", "Aether & Mastery");
+            cachedItemsRuleTitle = "TM_GrimoireLearningItems".Translate().ToString().TrimEnd(':');
+
+            float y = 0f;
+            if (cachedDetailsCards.Count > 0)
+            {
+                y = DrawSectionRule(width, y, cachedProgRuleTitle, null, draw: false);
+                for (int i = 0; i < cachedDetailsCards.Count; i++)
+                {
+                    y = DrawDetailCard(cachedDetailsCards[i], width, y, draw: false);
                     y += 8f;
                 }
             }
 
-            if (AetherFlow.AetherFlowToggleUtility.IsEnabled && pawn != null && (TM_Calc.IsMagicUser(pawn) || TM_Calc.IsMightUser(pawn)))
+            if (aetherOn)
             {
                 y += 2f;
-                y = DrawSectionRule(width, y, GrimoirePanelTr("TM_GrimoirePanel_AetherMastery", "Aether & Mastery"), null, draw);
-                y = DrawAetherMasteryPanel(width, y, draw);
+                y = DrawSectionRule(width, y, cachedAetherRuleTitle, null, draw: false);
+                PrepareAetherMasteryCache(width, ocActive);
+                y += cachedAetherHeight + 8f;
+            }
+
+            y += 2f;
+            y = DrawSectionRule(width, y, cachedItemsRuleTitle,
+                cachedDetailsReqs.Count > 0 ? cachedDetailsReqs.Count.ToString() : null, draw: false);
+            y = DrawLearningItemsCard(cachedDetailsReqs, width, y, draw: false);
+            cachedDetailsTotalHeight = y + 10f;
+        }
+
+        private void PrepareAetherMasteryCache(float width, bool ocActive)
+        {
+            const float pad = 8f;
+            const float rowH = 24f;
+            const float gap = 4f;
+            float innerW = Mathf.Max(80f, width - pad * 2f);
+
+            var groups = SpellMastery.GetEligibleChoiceGroups(pawn);
+            TMAbilityDef treeSel = selectedTreeMagicAbility ?? selectedTreeMightAbility;
+            if (treeSel != null)
+            {
+                DisciplineDomain sDom = (selectedTreeMagicAbility != null && treeSel == selectedTreeMagicAbility)
+                    ? DisciplineDomain.Magic
+                    : DisciplineDomain.Might;
+                var selChoices = SpellMastery.ChoicesForAbility(treeSel, sDom);
+                if (selChoices.Length > 0 && SpellMastery.Eligible(pawn, selChoices[0], out _))
+                {
+                    string spellKey = selChoices[0].Spell;
+                    if (!groups.Any(g => g.Length > 0 && g[0].Spell == spellKey))
+                        groups.Insert(0, selChoices);
+                }
+            }
+
+            cachedAetherOcActive = ocActive;
+            cachedAetherTopRowH = 22f;
+            RefreshDetailsAmbientReadout(width);
+            float h = pad + cachedAetherTopRowH + 4f;
+
+            var rowHeights = new List<float[]>(groups.Count);
+            var rowLabels = new List<string[]>(groups.Count);
+            var groupOffsets = new List<float>(groups.Count);
+            var groupHeights = new List<float>(groups.Count);
+            if (groups.Count > 0)
+            {
+                float textW = Mathf.Max(60f, innerW - 34f);
+                Text.Font = GameFont.Tiny;
+                for (int gi = 0; gi < groups.Count; gi++)
+                {
+                    var g = groups[gi];
+                    var hs = new float[g.Length];
+                    var ls = new string[g.Length];
+                    float gStart = h;
+                    h += 6f + 18f;
+                    for (int ci = 0; ci < g.Length; ci++)
+                    {
+                        string text = ("TM_Mastery_" + g[ci].Id).Translate().ToString();
+                        float ch = Mathf.Max(rowH, Text.CalcHeight(text, textW) + 8f);
+                        hs[ci] = ch;
+                        ls[ci] = text;
+                        h += ch + gap;
+                    }
+                    groupOffsets.Add(gStart);
+                    groupHeights.Add(h - gStart);
+                    rowHeights.Add(hs);
+                    rowLabels.Add(ls);
+                }
+                cachedAetherLockedText = null;
+            }
+            else
+            {
+                cachedAetherLockedText = GrimoirePanelTr("TM_GrimoireMasteryLocked", "Mastery branches (1 of 3) unlock at Master / Ascended stage.");
+                h += 6f + Text.CalcHeight(cachedAetherLockedText, innerW) + 4f;
+            }
+            h += pad;
+
+            cachedAetherGroups = groups;
+            cachedAetherRowHeights = rowHeights;
+            cachedAetherRowLabels = rowLabels;
+            cachedAetherGroupOffsets = groupOffsets;
+            cachedAetherGroupHeights = groupHeights;
+            cachedAetherHeight = h;
+        }
+
+        private float DrawCachedDetailsPanel(float width, float startY)
+        {
+            if (!ClassProgressionFeature.Enabled || cachedDetailsCards == null) return startY;
+
+            float y = startY;
+            if (cachedDetailsCards.Count > 0)
+            {
+                y = DrawSectionRule(width, y, cachedProgRuleTitle, null, draw: true);
+                for (int i = 0; i < cachedDetailsCards.Count; i++)
+                {
+                    y = DrawDetailCard(cachedDetailsCards[i], width, y, draw: true);
+                    y += 8f;
+                }
+            }
+
+            if (cachedShowAetherPanel)
+            {
+                y += 2f;
+                y = DrawSectionRule(width, y, cachedAetherRuleTitle, null, draw: true);
+                y = DrawCachedAetherMasteryPanel(width, y);
                 y += 8f;
             }
 
-            // Required learning items section with crisp divider & item list
             y += 2f;
-            y = DrawSectionRule(width, y, "TM_GrimoireLearningItems".Translate().ToString().TrimEnd(':'),
-                requirements.Count > 0 ? requirements.Count.ToString() : null, draw);
-            y = DrawLearningItemsCard(requirements, width, y, draw);
+            y = DrawSectionRule(width, y, cachedItemsRuleTitle,
+                cachedDetailsReqs.Count > 0 ? cachedDetailsReqs.Count.ToString() : null, draw: true);
+            y = DrawLearningItemsCard(cachedDetailsReqs, width, y, draw: true);
             return y + 10f;
+        }
+
+        private float DrawCachedAetherMasteryPanel(float width, float y)
+        {
+            const float pad = 8f;
+            const float gap = 4f;
+            float innerW = Mathf.Max(80f, width - pad * 2f);
+            float h = cachedAetherHeight;
+
+            Rect box = new Rect(0f, y, width, h);
+            TMIsekaiUI.Panel(box);
+            float cy = box.y + pad;
+
+            float btnW = Mathf.Min(110f, innerW * 0.44f);
+            float statusW = Mathf.Max(60f, innerW - btnW - 6f);
+            float topRowH = cachedAetherTopRowH;
+            Text.Font = GameFont.Tiny;
+            Label(new Rect(box.x + pad, cy, statusW, topRowH), cachedAetherStatusLine, TextAnchor.MiddleLeft, cachedAetherDomColor);
+
+            bool ocActive = cachedAetherOcActive;
+            Rect ocRect = new Rect(box.xMax - pad - btnW, cy + (topRowH - 22f) * 0.5f, btnW, 22f);
+            Widgets.DrawBoxSolid(ocRect, ocActive ? new Color(0.14f, 0.38f, 0.46f, 0.95f) : new Color(0.14f, 0.16f, 0.20f, 0.95f));
+            GUI.color = ocActive ? new Color(0.35f, 0.90f, 1f, 0.95f) : TrialDividerColor;
+            Widgets.DrawBox(ocRect, 1);
+            GUI.color = Color.white;
+            Label(ocRect,
+                AetherFlow.AetherClassSynergy.Tr("TM_GrimoireOverchannelBtn", "Overchannel: {0}", ocActive ? "ON" : "OFF"),
+                TextAnchor.MiddleCenter,
+                ocActive ? Color.white : TrialSubtleText);
+            if (Widgets.ButtonInvisible(ocRect))
+            {
+                AetherFlow.AetherClassSynergy.SetOverchannel(pawn, !ocActive);
+                cachedDetailsKey = long.MinValue;
+            }
+            cy += topRowH + 4f;
+
+            var groups = cachedAetherGroups;
+            if (groups == null || groups.Count == 0)
+            {
+                cy += 6f;
+                Text.Font = GameFont.Tiny;
+                Label(new Rect(box.x + pad, cy, innerW, h - (cy - box.y) - pad), cachedAetherLockedText ?? string.Empty, TextAnchor.UpperLeft, TrialSubtleText);
+                return y + h;
+            }
+
+            for (int gi = 0; gi < groups.Count; gi++)
+            {
+                float gY = box.y + cachedAetherGroupOffsets[gi];
+                float gH = cachedAetherGroupHeights[gi];
+                if (gY + gH < activeDetailsVisTop || gY > activeDetailsVisBottom)
+                    continue;
+                cy = gY;
+                var g = groups[gi];
+                var hs = cachedAetherRowHeights[gi];
+                var ls = cachedAetherRowLabels[gi];
+                cy += 6f;
+                var first = g[0];
+                string spellTitle = first.Ability != null ? first.Ability.LabelCap.ToString() : first.Spell;
+                Widgets.DrawBoxSolid(new Rect(box.x + pad, cy, innerW, 1f), TrialDividerColor);
+                cy += 2f;
+                Text.Font = GameFont.Tiny;
+                Label(new Rect(box.x + pad, cy, innerW, 16f), spellTitle, TextAnchor.MiddleLeft, TMIsekaiUI.LabelGold);
+                cy += 16f;
+
+                string activeId = SpellMastery.GetSelectedMastery(pawn, first.Spell);
+                for (int ci = 0; ci < g.Length; ci++)
+                {
+                    var c = g[ci];
+                    bool isCurrent = activeId == c.Id;
+                    string label = ls[ci];
+                    float ch = hs[ci];
+                    Rect rr = new Rect(box.x + pad, cy, innerW, ch);
+                    Color bg = isCurrent
+                        ? new Color(0.12f, 0.30f, 0.34f, 0.95f)
+                        : (c.IsAetherBranch ? new Color(0.12f, 0.16f, 0.24f, 0.88f) : new Color(0.10f, 0.11f, 0.14f, 0.85f));
+                    Widgets.DrawBoxSolid(rr, bg);
+                    Color border = isCurrent
+                        ? new Color(0.35f, 0.92f, 1.00f, 0.95f)
+                        : (c.IsAetherBranch ? new Color(0.35f, 0.72f, 0.95f, 0.55f) : TrialDividerColor);
+                    Widgets.DrawBoxSolid(new Rect(rr.x, rr.y, 3f, rr.height), border);
+                    bool hover = Mouse.IsOver(rr);
+                    if (hover) Widgets.DrawHighlight(rr);
+                    string mark = isCurrent ? "✓" : (c.IsAetherBranch ? "✦" : "•");
+                    Label(new Rect(rr.x + 7f, rr.y, 16f, rr.height), mark, TextAnchor.MiddleCenter, isCurrent ? Color.white : border);
+                    Label(new Rect(rr.x + 24f, rr.y + 3f, rr.width - 30f, rr.height - 6f), label, TextAnchor.MiddleLeft, isCurrent ? Color.white : new Color(0.86f, 0.89f, 0.92f));
+                    if (hover)
+                    {
+                        string tip = label + "\n\n" + (isCurrent
+                            ? AetherFlow.AetherClassSynergy.Tr("TM_SkillTree_MasteryActiveTip", "Currently active specialization.")
+                            : (string.IsNullOrEmpty(activeId)
+                                ? AetherFlow.AetherClassSynergy.Tr("TM_SkillTree_MasteryFreeTip", "Click to activate this specialization (first choice is free).")
+                                : AetherFlow.AetherClassSynergy.Tr("TM_SkillTree_MasterySwapTip", "Click to change specialization via Magic Circle ritual ({0} Raw Magicyte).", c.Magicyte)));
+                        TooltipHandler.TipRegion(rr, tip);
+                    }
+                    if (!isCurrent && Widgets.ButtonInvisible(rr))
+                        SelectOrRitualMastery(pawn, c);
+                    cy += ch + gap;
+                }
+            }
+            return y + h;
+        }
+
+        private float DrawOrMeasureDetailsPanel(float width, float startY, bool draw)
+        {
+            if (!ClassProgressionFeature.Enabled) return startY;
+            EnsureDetailsPanelCache(width);
+            if (!draw) return startY + cachedDetailsTotalHeight;
+            return DrawCachedDetailsPanel(width, startY);
         }
 
         private static float DrawSectionRule(float width, float y, string title, string countBadge, bool draw)
@@ -733,156 +1044,6 @@ namespace TorannMagic
                 Widgets.DrawBoxSolid(new Rect(0f, y + rowH, width, 1f), TrialDividerColor);
             }
             return y + rowH + 6f;
-        }
-
-        private float DrawAetherMasteryPanel(float width, float y, bool draw)
-        {
-            const float pad = 8f;
-            const float rowH = 24f;
-            const float gap = 4f;
-            float innerW = Mathf.Max(80f, width - pad * 2f);
-
-            var eligible = SpellMastery.Choices.Where(c => SpellMastery.Eligible(pawn, c, out _)).ToList();
-            var groups = eligible.GroupBy(c => c.Spell).ToList();
-
-            // Also include the currently selected Skill Tree ability (supports ALL skills + Kure!)
-            TMAbilityDef treeSel = selectedTreeMagicAbility ?? selectedTreeMightAbility;
-            if (treeSel != null)
-            {
-                DisciplineDomain sDom = (selectedTreeMagicAbility != null && treeSel == selectedTreeMagicAbility)
-                    ? DisciplineDomain.Magic
-                    : DisciplineDomain.Might;
-                var selChoices = SpellMastery.ChoicesForAbility(treeSel, sDom);
-                if (selChoices.Length > 0 && SpellMastery.Eligible(pawn, selChoices[0], out _))
-                {
-                    var selGrp = selChoices.GroupBy(c => c.Spell).FirstOrDefault();
-                    if (selGrp != null && groups.All(g => g.Key != selGrp.Key))
-                        groups.Insert(0, selGrp);
-                }
-            }
-
-            int densityPct = 0;
-            int domSlot = AetherFlow.AetherAffinityCounters.SlotPure;
-            if (pawn.Spawned && pawn.Map != null)
-            {
-                var flow = AetherFlow.MapComponent_AetherFlow.For(pawn.Map);
-                if (flow != null)
-                {
-                    densityPct = Mathf.RoundToInt(flow.SampleCell(pawn.Position).Density * 100f);
-                    domSlot = AetherFlow.AetherClassSynergy.ResolveDominantAmbientSlot(pawn.Map, pawn.Position, out _);
-                }
-            }
-            bool ocActive = AetherFlow.AetherClassSynergy.IsOverchannelActive(pawn);
-            var tag = (AetherFlow.AetherAffinityTag)domSlot;
-            string domLabel = AetherFlow.AetherClassSynergy.GetTagLabel(tag);
-            Color domColor = AetherFlow.AetherClassSynergy.GetTagColor(tag);
-
-            // Top row: ambient Aether + Overchannel toggle (height adapts so label never clips)
-            float btnW = Mathf.Min(110f, innerW * 0.44f);
-            float statusW = Mathf.Max(60f, innerW - btnW - 6f);
-            Text.Font = GameFont.Tiny;
-            string statusLine = AetherFlow.AetherClassSynergy.Tr(
-                "TM_GrimoireAetherStatus",
-                "Local Aether: {0}% ({1})",
-                densityPct, domLabel);
-            float topRowH = Mathf.Max(22f, Text.CalcHeight(statusLine, statusW) + 2f);
-            float h = pad + topRowH + 4f;
-            if (groups.Count > 0)
-            {
-                foreach (var g in groups)
-                {
-                    h += 6f + 18f;
-                    foreach (var c in g)
-                    {
-                        string text = ("TM_Mastery_" + c.Id).Translate().ToString();
-                        Text.Font = GameFont.Tiny;
-                        float ch = Mathf.Max(rowH, Text.CalcHeight(text, Mathf.Max(60f, innerW - 34f)) + 8f);
-                        h += ch + gap;
-                    }
-                }
-            }
-            else
-            {
-                string lockedText = GrimoirePanelTr("TM_GrimoireMasteryLocked", "Mastery branches (1 of 3) unlock at Master / Ascended stage.");
-                Text.Font = GameFont.Tiny;
-                h += 6f + Text.CalcHeight(lockedText, innerW) + 4f;
-            }
-            h += pad;
-
-            if (!draw) return y + h;
-
-            Rect box = new Rect(0f, y, width, h);
-            TMIsekaiUI.Panel(box);
-            float cy = box.y + pad;
-
-            // Top row: ambient Aether + Overchannel toggle
-            Label(new Rect(box.x + pad, cy, statusW, topRowH), statusLine, TextAnchor.MiddleLeft, domColor);
-
-            Rect ocRect = new Rect(box.xMax - pad - btnW, cy + (topRowH - 22f) * 0.5f, btnW, 22f);
-            Widgets.DrawBoxSolid(ocRect, ocActive ? new Color(0.14f, 0.38f, 0.46f, 0.95f) : new Color(0.14f, 0.16f, 0.20f, 0.95f));
-            GUI.color = ocActive ? new Color(0.35f, 0.90f, 1f, 0.95f) : TrialDividerColor;
-            Widgets.DrawBox(ocRect, 1);
-            GUI.color = Color.white;
-            Label(ocRect,
-                AetherFlow.AetherClassSynergy.Tr("TM_GrimoireOverchannelBtn", "Overchannel: {0}", ocActive ? "ON" : "OFF"),
-                TextAnchor.MiddleCenter,
-                ocActive ? Color.white : TrialSubtleText);
-            if (Widgets.ButtonInvisible(ocRect))
-                AetherFlow.AetherClassSynergy.SetOverchannel(pawn, !ocActive);
-            cy += topRowH + 4f;
-
-            if (groups.Count == 0)
-            {
-                cy += 6f;
-                string lockedText = GrimoirePanelTr("TM_GrimoireMasteryLocked", "Mastery branches (1 of 3) unlock at Master / Ascended stage.");
-                Text.Font = GameFont.Tiny;
-                Label(new Rect(box.x + pad, cy, innerW, h - (cy - box.y) - pad), lockedText, TextAnchor.UpperLeft, TrialSubtleText);
-                return y + h;
-            }
-
-            foreach (var g in groups)
-            {
-                cy += 6f;
-                var first = g.First();
-                string spellTitle = first.Ability != null ? first.Ability.LabelCap.ToString() : first.Spell;
-                Widgets.DrawBoxSolid(new Rect(box.x + pad, cy, innerW, 1f), TrialDividerColor);
-                cy += 2f;
-                Text.Font = GameFont.Tiny;
-                Label(new Rect(box.x + pad, cy, innerW, 16f), spellTitle, TextAnchor.MiddleLeft, TMIsekaiUI.LabelGold);
-                cy += 16f;
-
-                string activeId = SpellMastery.GetSelectedMastery(pawn, first.Spell);
-                foreach (var c in g)
-                {
-                    bool isCurrent = activeId == c.Id;
-                    string label = ("TM_Mastery_" + c.Id).Translate().ToString();
-                    Text.Font = GameFont.Tiny;
-                    float ch = Mathf.Max(rowH, Text.CalcHeight(label, Mathf.Max(60f, innerW - 34f)) + 8f);
-                    Rect rr = new Rect(box.x + pad, cy, innerW, ch);
-                    Color bg = isCurrent
-                        ? new Color(0.12f, 0.30f, 0.34f, 0.95f)
-                        : (c.IsAetherBranch ? new Color(0.12f, 0.16f, 0.24f, 0.88f) : new Color(0.10f, 0.11f, 0.14f, 0.85f));
-                    Widgets.DrawBoxSolid(rr, bg);
-                    Color border = isCurrent
-                        ? new Color(0.35f, 0.92f, 1.00f, 0.95f)
-                        : (c.IsAetherBranch ? new Color(0.35f, 0.72f, 0.95f, 0.55f) : TrialDividerColor);
-                    Widgets.DrawBoxSolid(new Rect(rr.x, rr.y, 3f, rr.height), border);
-                    if (Mouse.IsOver(rr)) Widgets.DrawHighlight(rr);
-                    string mark = isCurrent ? "✓" : (c.IsAetherBranch ? "✦" : "•");
-                    Label(new Rect(rr.x + 7f, rr.y, 16f, rr.height), mark, TextAnchor.MiddleCenter, isCurrent ? Color.white : border);
-                    Label(new Rect(rr.x + 24f, rr.y + 3f, rr.width - 30f, rr.height - 6f), label, TextAnchor.MiddleLeft, isCurrent ? Color.white : new Color(0.86f, 0.89f, 0.92f));
-                    string tip = label + "\n\n" + (isCurrent
-                        ? AetherFlow.AetherClassSynergy.Tr("TM_SkillTree_MasteryActiveTip", "Currently active specialization.")
-                        : (string.IsNullOrEmpty(activeId)
-                            ? AetherFlow.AetherClassSynergy.Tr("TM_SkillTree_MasteryFreeTip", "Click to activate this specialization (first choice is free).")
-                            : AetherFlow.AetherClassSynergy.Tr("TM_SkillTree_MasterySwapTip", "Click to change specialization via Magic Circle ritual ({0} Raw Magicyte).", c.Magicyte)));
-                    TooltipHandler.TipRegion(rr, tip);
-                    if (!isCurrent && Widgets.ButtonInvisible(rr))
-                        SelectOrRitualMastery(pawn, c);
-                    cy += ch + gap;
-                }
-            }
-            return y + h;
         }
 
         private static void SelectOrRitualMastery(Pawn targetPawn, SpellMastery.Choice choice)

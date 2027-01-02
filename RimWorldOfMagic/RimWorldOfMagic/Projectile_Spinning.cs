@@ -64,7 +64,8 @@ namespace TorannMagic
 
                     if (victim != null && comp != null && Rand.Chance(.8f))
                     {
-                        TM_Action.DamageEntities(victim, null, this.def.projectile.GetDamageAmount(1, null) * comp.mightPwr * (def.defName == "Projectile_ThrowingKnife" ? ClassProgression.FiniteSkillEffects.Factor(pawn, "TM_ThrowingKnife", 0, .03f) : 1f), DamageDefOf.Cut, pawn);
+                        float tkMult = (def.defName == "Projectile_ThrowingKnife" && ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_ThrowingKnife") == "tknife_keen") ? 1.30f : 1f;
+                        TM_Action.DamageEntities(victim, null, this.def.projectile.GetDamageAmount(1, null) * comp.mightPwr * tkMult * (def.defName == "Projectile_ThrowingKnife" ? ClassProgression.FiniteSkillEffects.Factor(pawn, "TM_ThrowingKnife", 0, .03f) : 1f), DamageDefOf.Cut, pawn);
                         TM_MoteMaker.ThrowBloodSquirt(victim.DrawPos, victim.Map, .8f);
                         if (comp.MightData.MightPowerSkill_FieldTraining.FirstOrDefault((MightPowerSkill x) => x.label == "TM_FieldTraining_pwr").level >= 3)
                         {

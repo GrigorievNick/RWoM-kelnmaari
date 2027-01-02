@@ -12,6 +12,7 @@ namespace TorannMagic
         internal static float Strength(Pawn caster, CompAbilityUserMight owner, int versatility)
         {
             float severity = Mathf.RoundToInt(30 + 8f * versatility * owner.mightPwr);
+            if (ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_Disguise") == "disguise_deep") severity *= 1.35f;
             return ClassProgression.FacelessMartialPath.Path(caster) is { MartialAlternate: false } ? severity * 1.2f : severity;
         }
         internal static HediffDef Effect(int power) => power switch {

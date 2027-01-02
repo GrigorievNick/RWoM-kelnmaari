@@ -37,7 +37,8 @@ namespace TorannMagic
                     TM_MoteMaker.ThrowManaPuff(pawn.DrawPos, pawn.Map, .75f);
                     List<Pawn> allPawns = this.CasterPawn.Map.mapPawns.AllPawnsSpawned.ToList();
                     var invisibility = pawn.health.hediffSet.GetFirstHediffOfDef(TorannMagicDefOf.TM_InvisibilityHD)?.TryGetComp<HediffComp_Invisibility>();
-                    if (invisibility != null) invisibility.DurationFactor = ClassProgression.FiniteSkillEffects.Factor(pawn, "TM_Invisibility", 0, .05f);
+                    if (invisibility != null)
+                        invisibility.DurationFactor = ClassProgression.FiniteSkillEffects.Factor(pawn, "TM_Invisibility", 0, .05f) * (ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_Invisibility") == "invis_long" ? 1.35f : 1f);
                     for(int i =0; i < allPawns.Count; i++)
                     {
                         if(allPawns[i].Faction != null && allPawns[i].HostileTo(this.CasterPawn.Faction) && allPawns[i].CurJob != null && allPawns[i].CurJob.targetA != null && allPawns[i].CurJob.targetA.Thing == this.CasterPawn)

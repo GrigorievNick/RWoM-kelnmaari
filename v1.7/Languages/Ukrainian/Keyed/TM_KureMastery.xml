@@ -1,0 +1,2007 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Mastery_k_mpossess_deep>Глибокий фокус (повертає 15% мани)</TM_Mastery_k_mpossess_deep>
+  <TM_Mastery_k_mpossess_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_mpossess_swift>
+  <TM_Mastery_k_mpossess_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_mpossess_void>
+  <TM_Mastery_k_imbuee_gen>Щедрий потік (повертає 25% мани)</TM_Mastery_k_imbuee_gen>
+  <TM_Mastery_k_imbuee_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_imbuee_swift>
+  <TM_Mastery_k_imbuee_ley>Резонанс лей-ліній (повертає 25% мани при ефірі ≥60%, сплеск: Аніма-ефір)</TM_Mastery_k_imbuee_ley>
+  <TM_Mastery_k_bark_firm>Стійкий бастіон (повертає 18% мани)</TM_Mastery_k_bark_firm>
+  <TM_Mastery_k_bark_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_bark_swift>
+  <TM_Mastery_k_bark_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_bark_anima>
+  <TM_Mastery_k_mnat_wide>Широке охоплення (+25% радіуса)</TM_Mastery_k_mnat_wide>
+  <TM_Mastery_k_mnat_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_mnat_swift>
+  <TM_Mastery_k_mnat_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_mnat_anima>
+  <TM_Mastery_k_infur_deep>Глибокий фокус (повертає 18% мани)</TM_Mastery_k_infur_deep>
+  <TM_Mastery_k_infur_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_infur_swift>
+  <TM_Mastery_k_infur_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_infur_void>
+  <TM_Mastery_k_bramble_wide>Широке охоплення (+25% шкоди, +20% радіуса)</TM_Mastery_k_bramble_wide>
+  <TM_Mastery_k_bramble_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_bramble_swift>
+  <TM_Mastery_k_bramble_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_bramble_anima>
+  <TM_Mastery_k_awall_firm>Стійкий бастіон (повертає 20% мани)</TM_Mastery_k_awall_firm>
+  <TM_Mastery_k_awall_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_awall_swift>
+  <TM_Mastery_k_awall_ley>Резонанс лей-ліній (повертає 25% мани при ефірі ≥60%, сплеск: Аніма-ефір)</TM_Mastery_k_awall_ley>
+  <TM_Mastery_k_clrmind_lucid>Ясний розум (повертає 30% мани)</TM_Mastery_k_clrmind_lucid>
+  <TM_Mastery_k_clrmind_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_clrmind_swift>
+  <TM_Mastery_k_clrmind_ley>Резонанс лей-ліній (повертає 30% мани при ефірі ≥55%, сплеск: Аніма-ефір)</TM_Mastery_k_clrmind_ley>
+  <TM_Mastery_k_twind_surge>Приплив сил (повертає 20% мани)</TM_Mastery_k_twind_surge>
+  <TM_Mastery_k_twind_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_twind_swift>
+  <TM_Mastery_k_twind_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_twind_gale>
+  <TM_Mastery_k_gfinale_grand>Грандіозний фінал (повертає 22% мани)</TM_Mastery_k_gfinale_grand>
+  <TM_Mastery_k_gfinale_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_gfinale_swift>
+  <TM_Mastery_k_gfinale_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_gfinale_anima>
+  <TM_Mastery_k_diffract_veil>Покрив імли (повертає 20% мани)</TM_Mastery_k_diffract_veil>
+  <TM_Mastery_k_diffract_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_diffract_swift>
+  <TM_Mastery_k_diffract_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_diffract_void>
+  <TM_Mastery_k_shadsong_hush>Тиха печатка (повертає 20% мани)</TM_Mastery_k_shadsong_hush>
+  <TM_Mastery_k_shadsong_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_shadsong_swift>
+  <TM_Mastery_k_shadsong_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_shadsong_void>
+  <TM_Mastery_k_sclone_echo>Відлуння резонансу (повертає 18% мани)</TM_Mastery_k_sclone_echo>
+  <TM_Mastery_k_sclone_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_sclone_swift>
+  <TM_Mastery_k_sclone_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_sclone_void>
+  <TM_Mastery_k_sshur_keen>Гостра грань (+30% шкоди)</TM_Mastery_k_sshur_keen>
+  <TM_Mastery_k_sshur_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_sshur_swift>
+  <TM_Mastery_k_sshur_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_sshur_void>
+  <TM_Mastery_k_hyoton_frost>Морозна хватка (+25% шкоди)</TM_Mastery_k_hyoton_frost>
+  <TM_Mastery_k_hyoton_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_hyoton_swift>
+  <TM_Mastery_k_hyoton_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_hyoton_anima>
+  <TM_Mastery_k_katon_scorch>Обпалююча міць (+30% шкоди)</TM_Mastery_k_katon_scorch>
+  <TM_Mastery_k_katon_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_katon_wide>
+  <TM_Mastery_k_katon_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_katon_wild>
+  <TM_Mastery_k_ketsueki_blast>Контузячий вибух (+30% шкоди)</TM_Mastery_k_ketsueki_blast>
+  <TM_Mastery_k_ketsueki_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_ketsueki_swift>
+  <TM_Mastery_k_ketsueki_miasma>Хмара міазми (сплеск: Некротичний ефір)</TM_Mastery_k_ketsueki_miasma>
+  <TM_Mastery_k_dispel_clean>Чистий канал (повертає 25% мани)</TM_Mastery_k_dispel_clean>
+  <TM_Mastery_k_dispel_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_dispel_swift>
+  <TM_Mastery_k_dispel_ley>Резонанс лей-ліній (поглинає ефір, сплеск: Аніма-ефір)</TM_Mastery_k_dispel_ley>
+  <TM_Mastery_k_fheal_potent>Посилена форма (повертає 18% мани)</TM_Mastery_k_fheal_potent>
+  <TM_Mastery_k_fheal_swift>Швидкий ритм (-22% мани, -30% перезарядки)</TM_Mastery_k_fheal_swift>
+  <TM_Mastery_k_fheal_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_fheal_anima>
+  <TM_Mastery_k_protect_ward>Стійкий оберіг (повертає 20% мани)</TM_Mastery_k_protect_ward>
+  <TM_Mastery_k_protect_swift>Швидкий ритм (-22% мани, -30% перезарядки)</TM_Mastery_k_protect_swift>
+  <TM_Mastery_k_protect_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_protect_anima>
+  <TM_Mastery_k_sap_pierce>Пробивний удар (+28% шкоди)</TM_Mastery_k_sap_pierce>
+  <TM_Mastery_k_sap_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_sap_swift>
+  <TM_Mastery_k_sap_void>Серпанок Порожнечі (+10% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_sap_void>
+  <TM_Mastery_k_lumen_beam>Сфокусований промінь (+25% шкоди, +20% радіуса)</TM_Mastery_k_lumen_beam>
+  <TM_Mastery_k_lumen_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_lumen_swift>
+  <TM_Mastery_k_lumen_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_lumen_anima>
+  <TM_Mastery_k_mshock_deep>Глибокий фокус (повертає 20% мани)</TM_Mastery_k_mshock_deep>
+  <TM_Mastery_k_mshock_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_mshock_swift>
+  <TM_Mastery_k_mshock_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_mshock_void>
+  <TM_Mastery_k_gdispel_pure>Чиста посудина (повертає 25% мани)</TM_Mastery_k_gdispel_pure>
+  <TM_Mastery_k_gdispel_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_gdispel_swift>
+  <TM_Mastery_k_gdispel_ley>Резонанс лей-ліній (поглинає ефір, сплеск: Аніма-ефір)</TM_Mastery_k_gdispel_ley>
+  <TM_Mastery_k_nzone_deep>Глибокий фокус (повертає 20% мани)</TM_Mastery_k_nzone_deep>
+  <TM_Mastery_k_nzone_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_nzone_swift>
+  <TM_Mastery_k_nzone_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_nzone_void>
+  <TM_Mastery_k_dflight_light>Легкий крок (повертає 20% мани)</TM_Mastery_k_dflight_light>
+  <TM_Mastery_k_dflight_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_dflight_swift>
+  <TM_Mastery_k_dflight_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_dflight_void>
+  <TM_Mastery_k_aflight_light>Легкий крок (повертає 20% мани)</TM_Mastery_k_aflight_light>
+  <TM_Mastery_k_aflight_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_aflight_swift>
+  <TM_Mastery_k_aflight_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_aflight_gale>
+  <TM_Mastery_k_stifle_choke>Задушлива хватка (повертає 18% мани)</TM_Mastery_k_stifle_choke>
+  <TM_Mastery_k_stifle_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_stifle_swift>
+  <TM_Mastery_k_stifle_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_stifle_void>
+  <TM_Mastery_k_updraft_pull>Точне захоплення (повертає 20% мани)</TM_Mastery_k_updraft_pull>
+  <TM_Mastery_k_updraft_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_updraft_swift>
+  <TM_Mastery_k_updraft_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_updraft_gale>
+  <TM_Mastery_k_wstep_surge>Приплив сил (повертає 20% мани)</TM_Mastery_k_wstep_surge>
+  <TM_Mastery_k_wstep_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_wstep_swift>
+  <TM_Mastery_k_wstep_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_wstep_gale>
+  <TM_Mastery_k_gust_blast>Контузячий вибух (+25% шкоди)</TM_Mastery_k_gust_blast>
+  <TM_Mastery_k_gust_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_gust_swift>
+  <TM_Mastery_k_gust_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_gust_gale>
+  <TM_Mastery_k_feyw_calm>Спокійний темп (повертає 22% мани)</TM_Mastery_k_feyw_calm>
+  <TM_Mastery_k_feyw_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_feyw_swift>
+  <TM_Mastery_k_feyw_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_feyw_gale>
+  <TM_Mastery_k_feywl_calm>Спокійний темп (повертає 22% мани)</TM_Mastery_k_feywl_calm>
+  <TM_Mastery_k_feywl_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_feywl_swift>
+  <TM_Mastery_k_feywl_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_feywl_gale>
+  <TM_Mastery_k_gale_tempest>Вихровий натиск (+25% шкоди)</TM_Mastery_k_gale_tempest>
+  <TM_Mastery_k_gale_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_gale_swift>
+  <TM_Mastery_k_gale_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_gale_wild>
+  <TM_Mastery_k_pbile_vile>Їдка скверна (повертає 18% мани)</TM_Mastery_k_pbile_vile>
+  <TM_Mastery_k_pbile_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_pbile_swift>
+  <TM_Mastery_k_pbile_miasma>Хмара міазми (сплеск: Некротичний ефір)</TM_Mastery_k_pbile_miasma>
+  <TM_Mastery_k_sfetter_bind>Міцні пута (повертає 18% мани)</TM_Mastery_k_sfetter_bind>
+  <TM_Mastery_k_sfetter_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_sfetter_swift>
+  <TM_Mastery_k_sfetter_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_sfetter_void>
+  <TM_Mastery_k_paranoia_dread>Страхітлива міць (повертає 18% мани)</TM_Mastery_k_paranoia_dread>
+  <TM_Mastery_k_paranoia_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_paranoia_swift>
+  <TM_Mastery_k_paranoia_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_paranoia_void>
+  <TM_Mastery_k_bcurse_bleed>Глибока рана (повертає 18% мани)</TM_Mastery_k_bcurse_bleed>
+  <TM_Mastery_k_bcurse_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_bcurse_swift>
+  <TM_Mastery_k_bcurse_miasma>Хмара міазми (сплеск: Некротичний ефір)</TM_Mastery_k_bcurse_miasma>
+  <TM_Mastery_k_rsoul_doom>Знамення фатуму (повертає 20% мани)</TM_Mastery_k_rsoul_doom>
+  <TM_Mastery_k_rsoul_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_rsoul_swift>
+  <TM_Mastery_k_rsoul_miasma>Хмара міазми (сплеск: Некротичний ефір)</TM_Mastery_k_rsoul_miasma>
+  <TM_Mastery_k_wail_shriek>Пронизливий крик (повертає 22% мани)</TM_Mastery_k_wail_shriek>
+  <TM_Mastery_k_wail_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_wail_swift>
+  <TM_Mastery_k_wail_miasma>Хмара міазми (сплеск: Некротичний ефір)</TM_Mastery_k_wail_miasma>
+  <TM_Mastery_k_zdev_fury>Лютісний натиск (+30% шкоди)</TM_Mastery_k_zdev_fury>
+  <TM_Mastery_k_zdev_calm>Спокійний темп (+5 мани)</TM_Mastery_k_zdev_calm>
+  <TM_Mastery_k_zdev_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_zdev_anima>
+  <TM_Mastery_k_bfaith_firm>Стійкий бастіон (+5 мани)</TM_Mastery_k_bfaith_firm>
+  <TM_Mastery_k_bfaith_swift>Швидкий ритм (-30% перезарядки)</TM_Mastery_k_bfaith_swift>
+  <TM_Mastery_k_bfaith_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_bfaith_anima>
+  <TM_Mastery_k_tbolt_arc>Блискавична дуга (+30% шкоди)</TM_Mastery_k_tbolt_arc>
+  <TM_Mastery_k_tbolt_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_tbolt_swift>
+  <TM_Mastery_k_tbolt_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_tbolt_wild>
+  <TM_Mastery_k_mmine_prime>Вивірений заряд (+25% шкоди)</TM_Mastery_k_mmine_prime>
+  <TM_Mastery_k_mmine_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_mmine_swift>
+  <TM_Mastery_k_mmine_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_mmine_wild>
+  <TM_Mastery_k_oshield_fort>Оплот стійкості (+6 мани)</TM_Mastery_k_oshield_fort>
+  <TM_Mastery_k_oshield_wide>Широке охоплення (+25% радіуса)</TM_Mastery_k_oshield_wide>
+  <TM_Mastery_k_oshield_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_oshield_anima>
+  <TM_Mastery_k_chantam_calm>Спокійний темп (+6 мани)</TM_Mastery_k_chantam_calm>
+  <TM_Mastery_k_chantam_ley>Резонанс лей-ліній (-22% перезарядки, +4 мани, поглинає ефір)</TM_Mastery_k_chantam_ley>
+  <TM_Mastery_k_chantam_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_chantam_anima>
+  <TM_Mastery_k_vtrav_light>Легкий крок (повертає 25% мани)</TM_Mastery_k_vtrav_light>
+  <TM_Mastery_k_vtrav_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_vtrav_swift>
+  <TM_Mastery_k_vtrav_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_vtrav_anima>
+  <TM_Mastery_k_vtravb_light>Легкий крок (повертає 25% мани)</TM_Mastery_k_vtravb_light>
+  <TM_Mastery_k_vtravb_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_vtravb_swift>
+  <TM_Mastery_k_vtravb_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_vtravb_anima>
+  <TM_Mastery_k_eorig_frugal>Економна витрата (повертає 20% мани)</TM_Mastery_k_eorig_frugal>
+  <TM_Mastery_k_eorig_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_eorig_swift>
+  <TM_Mastery_k_eorig_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_eorig_wild>
+  <TM_Mastery_k_hberry_bloom>Пишний цвіт (повертає 20% мани)</TM_Mastery_k_hberry_bloom>
+  <TM_Mastery_k_hberry_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_hberry_swift>
+  <TM_Mastery_k_hberry_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_hberry_anima>
+  <TM_Mastery_k_htrap_lure>В'язкий поклик (+25% радіуса)</TM_Mastery_k_htrap_lure>
+  <TM_Mastery_k_htrap_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_htrap_swift>
+  <TM_Mastery_k_htrap_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_htrap_anima>
+  <TM_Mastery_k_suncall_wide>Широке охоплення (+20% радіуса)</TM_Mastery_k_suncall_wide>
+  <TM_Mastery_k_suncall_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_suncall_swift>
+  <TM_Mastery_k_suncall_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_suncall_anima>
+  <TM_Mastery_k_bsoak_rich>Багата віддача (повертає 22% мани)</TM_Mastery_k_bsoak_rich>
+  <TM_Mastery_k_bsoak_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_bsoak_swift>
+  <TM_Mastery_k_bsoak_miasma>Хмара міазми (сплеск: Некротичний ефір)</TM_Mastery_k_bsoak_miasma>
+  <TM_Mastery_k_combust_blast>Контузячий вибух (+30% шкоди)</TM_Mastery_k_combust_blast>
+  <TM_Mastery_k_combust_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_combust_wide>
+  <TM_Mastery_k_combust_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_combust_wild>
+  <TM_Mastery_k_tprac_frugal>Економна витрата (повертає 20% мани)</TM_Mastery_k_tprac_frugal>
+  <TM_Mastery_k_tprac_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_tprac_swift>
+  <TM_Mastery_k_tprac_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_tprac_wild>
+  <TM_Mastery_k_sgaze_dread>Страхітлива міць (повертає 20% мани)</TM_Mastery_k_sgaze_dread>
+  <TM_Mastery_k_sgaze_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_sgaze_swift>
+  <TM_Mastery_k_sgaze_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_sgaze_void>
+  <TM_Mastery_k_echan_prime>Вивірений заряд (+25% шкоди)</TM_Mastery_k_echan_prime>
+  <TM_Mastery_k_echan_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_echan_swift>
+  <TM_Mastery_k_echan_ley>Резонанс лей-ліній (поглинає ефір, сплеск: Дикий ефір)</TM_Mastery_k_echan_ley>
+  <TM_Mastery_k_ghands_deft>Вправна хватка (повертає 22% мани)</TM_Mastery_k_ghands_deft>
+  <TM_Mastery_k_ghands_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_ghands_swift>
+  <TM_Mastery_k_ghands_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_ghands_anima>
+  <TM_Mastery_k_csup_frugal>Економна витрата (повертає 20% мани)</TM_Mastery_k_csup_frugal>
+  <TM_Mastery_k_csup_swift>Швидкий ритм (-20% мани, -30% перезарядки)</TM_Mastery_k_csup_swift>
+  <TM_Mastery_k_csup_ley>Резонанс лей-ліній (повертає 25% мани при ефірі ≥60%, сплеск: Аніма-ефір)</TM_Mastery_k_csup_ley>
+  <TM_Mastery_k_cwall_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_cwall_frugal>
+  <TM_Mastery_k_cwall_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_cwall_swift>
+  <TM_Mastery_k_cwall_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_cwall_ley>
+  <TM_Mastery_k_cdoor_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_cdoor_frugal>
+  <TM_Mastery_k_cdoor_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_cdoor_swift>
+  <TM_Mastery_k_cdoor_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_cdoor_ley>
+  <TM_Mastery_k_clight_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_clight_frugal>
+  <TM_Mastery_k_clight_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_clight_swift>
+  <TM_Mastery_k_clight_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_clight_anima>
+  <TM_Mastery_k_demo_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_demo_heavy>
+  <TM_Mastery_k_demo_wide>Широке охоплення (+30% радіуса, -25% перезарядки)</TM_Mastery_k_demo_wide>
+  <TM_Mastery_k_demo_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_demo_wild>
+  <TM_Mastery_k_cmine_prime>Вивірений заряд (+25% шкоди)</TM_Mastery_k_cmine_prime>
+  <TM_Mastery_k_cmine_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_cmine_swift>
+  <TM_Mastery_k_cmine_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_cmine_wild>
+  <TM_Mastery_k_cturret_prime>Вивірений заряд (повертає 18% мани)</TM_Mastery_k_cturret_prime>
+  <TM_Mastery_k_cturret_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_cturret_swift>
+  <TM_Mastery_k_cturret_ley>Резонанс лей-ліній (сплеск: Дикий ефір)</TM_Mastery_k_cturret_ley>
+  <TM_Mastery_k_rvines_sharp>Бритвене лезо (+30% шкоди)</TM_Mastery_k_rvines_sharp>
+  <TM_Mastery_k_rvines_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_rvines_wide>
+  <TM_Mastery_k_rvines_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_rvines_wild>
+  <TM_Mastery_k_enflame_scorch>Обпалююча міць (+30% шкоди)</TM_Mastery_k_enflame_scorch>
+  <TM_Mastery_k_enflame_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_enflame_wide>
+  <TM_Mastery_k_enflame_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_enflame_wild>
+  <TM_Mastery_k_wdrop_heavy>Потужний удар (+25% шкоди, +15% радіуса)</TM_Mastery_k_wdrop_heavy>
+  <TM_Mastery_k_wdrop_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_wdrop_swift>
+  <TM_Mastery_k_wdrop_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_wdrop_ley>
+  <TM_Mastery_k_destab_deep>Глибокий фокус (повертає 18% мани)</TM_Mastery_k_destab_deep>
+  <TM_Mastery_k_destab_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_destab_swift>
+  <TM_Mastery_k_destab_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_destab_void>
+  <TM_Mastery_k_fort_wide>Широке охоплення (+20% радіуса)</TM_Mastery_k_fort_wide>
+  <TM_Mastery_k_fort_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_fort_swift>
+  <TM_Mastery_k_fort_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_fort_anima>
+  <TM_Mastery_k_aminef_wide>Широке охоплення (+25% радіуса)</TM_Mastery_k_aminef_wide>
+  <TM_Mastery_k_aminef_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_aminef_swift>
+  <TM_Mastery_k_aminef_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_aminef_wild>
+  <TM_Mastery_k_erift_frugal>Економна витрата (повертає 22% мани)</TM_Mastery_k_erift_frugal>
+  <TM_Mastery_k_erift_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_erift_swift>
+  <TM_Mastery_k_erift_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_erift_wild>
+  <TM_Mastery_k_ecchan_frugal>Економна витрата (повертає 20% мани)</TM_Mastery_k_ecchan_frugal>
+  <TM_Mastery_k_ecchan_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_ecchan_swift>
+  <TM_Mastery_k_ecchan_ley>Резонанс лей-ліній (повертає 22% мани при ефірі ≥60%, сплеск: Дикий ефір)</TM_Mastery_k_ecchan_ley>
+  <TM_Mastery_k_aschan_frugal>Економна витрата (повертає 20% мани)</TM_Mastery_k_aschan_frugal>
+  <TM_Mastery_k_aschan_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_aschan_swift>
+  <TM_Mastery_k_aschan_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_aschan_wild>
+  <TM_Mastery_k_lshow_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_lshow_frugal>
+  <TM_Mastery_k_lshow_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_lshow_swift>
+  <TM_Mastery_k_lshow_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_lshow_wild>
+  <TM_Mastery_k_ptrick_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_ptrick_frugal>
+  <TM_Mastery_k_ptrick_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_ptrick_swift>
+  <TM_Mastery_k_ptrick_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_ptrick_void>
+  <TM_Mastery_k_owchant_frugal>Економна витрата (повертає 22% мани)</TM_Mastery_k_owchant_frugal>
+  <TM_Mastery_k_owchant_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_owchant_swift>
+  <TM_Mastery_k_owchant_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_owchant_anima>
+  <TM_Mastery_k_llfb_spark>Гаряча іскра (+40% шкоди)</TM_Mastery_k_llfb_spark>
+  <TM_Mastery_k_llfb_swift>Швидкий ритм (-30% мани, -30% перезарядки)</TM_Mastery_k_llfb_swift>
+  <TM_Mastery_k_llfb_wild>Дикий сплеск (+15% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_llfb_wild>
+  <TM_Mastery_k_whiteout_chill>Лютий холод (+4 мани)</TM_Mastery_k_whiteout_chill>
+  <TM_Mastery_k_whiteout_swift>Швидкий ритм (-30% перезарядки)</TM_Mastery_k_whiteout_swift>
+  <TM_Mastery_k_whiteout_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_whiteout_void>
+  <TM_Mastery_k_sshock_zap>Дуговий розряд (+50% шкоди)</TM_Mastery_k_sshock_zap>
+  <TM_Mastery_k_sshock_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_sshock_swift>
+  <TM_Mastery_k_sshock_wild>Дикий сплеск (+20% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_sshock_wild>
+  <TM_Mastery_k_ddream_lucid>Ясний розум (+5 мани)</TM_Mastery_k_ddream_lucid>
+  <TM_Mastery_k_ddream_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_ddream_swift>
+  <TM_Mastery_k_ddream_ley>Резонанс лей-ліній (+3 мани, сплеск: Аніма-ефір)</TM_Mastery_k_ddream_ley>
+  <TM_Mastery_k_mdrain_deep>Глибокий фокус (повертає 30% мани)</TM_Mastery_k_mdrain_deep>
+  <TM_Mastery_k_mdrain_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_mdrain_swift>
+  <TM_Mastery_k_mdrain_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_mdrain_void>
+  <TM_Mastery_k_atouch_siphon>Живий сифон (+6 мани)</TM_Mastery_k_atouch_siphon>
+  <TM_Mastery_k_atouch_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_atouch_swift>
+  <TM_Mastery_k_atouch_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_atouch_void>
+  <TM_Mastery_k_gritual_harvest>Жнива енергії (+8 мани)</TM_Mastery_k_gritual_harvest>
+  <TM_Mastery_k_gritual_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_gritual_swift>
+  <TM_Mastery_k_gritual_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_gritual_necro>
+  <TM_Mastery_k_ovmana_blast>Контузячий вибух (+25% шкоди)</TM_Mastery_k_ovmana_blast>
+  <TM_Mastery_k_ovmana_wide>Широке охоплення (+22% радіуса, -20% перезарядки)</TM_Mastery_k_ovmana_wide>
+  <TM_Mastery_k_ovmana_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_ovmana_wild>
+  <TM_Mastery_k_cotro_deep>Глибокий фокус (повертає 22% мани)</TM_Mastery_k_cotro_deep>
+  <TM_Mastery_k_cotro_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_cotro_swift>
+  <TM_Mastery_k_cotro_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_cotro_void>
+  <TM_Mastery_k_cleanse_pure>Чиста посудина (повертає 25% мани)</TM_Mastery_k_cleanse_pure>
+  <TM_Mastery_k_cleanse_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_cleanse_swift>
+  <TM_Mastery_k_cleanse_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_cleanse_anima>
+  <TM_Mastery_k_ashstep_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_ashstep_frugal>
+  <TM_Mastery_k_ashstep_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_ashstep_swift>
+  <TM_Mastery_k_ashstep_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_ashstep_void>
+  <TM_Mastery_k_mblast_rend>Рвучка сила (+28% шкоди)</TM_Mastery_k_mblast_rend>
+  <TM_Mastery_k_mblast_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_mblast_swift>
+  <TM_Mastery_k_mblast_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_mblast_void>
+  <TM_Mastery_k_ebarr_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_ebarr_heavy>
+  <TM_Mastery_k_ebarr_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_ebarr_wide>
+  <TM_Mastery_k_ebarr_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_ebarr_void>
+  <TM_Mastery_k_ocharge_frugal>Економна витрата (повертає 22% мани)</TM_Mastery_k_ocharge_frugal>
+  <TM_Mastery_k_ocharge_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_ocharge_swift>
+  <TM_Mastery_k_ocharge_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_ocharge_wild>
+  <TM_Mastery_k_farmor_firm>Стійкий бастіон (повертає 20% мани)</TM_Mastery_k_farmor_firm>
+  <TM_Mastery_k_farmor_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_farmor_swift>
+  <TM_Mastery_k_farmor_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_farmor_void>
+  <TM_Mastery_k_incin_sear>Спопеляючий жар (+28% шкоди)</TM_Mastery_k_incin_sear>
+  <TM_Mastery_k_incin_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_incin_swift>
+  <TM_Mastery_k_incin_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_incin_wild>
+  <TM_Mastery_k_mtrain_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_mtrain_frugal>
+  <TM_Mastery_k_mtrain_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_mtrain_swift>
+  <TM_Mastery_k_mtrain_ley>Резонанс лей-ліній (повертає 25% мани при ефірі ≥60%, сплеск: Аніма-ефір)</TM_Mastery_k_mtrain_ley>
+  <TM_Mastery_k_cflash_frugal>Економна витрата (повертає 22% мани)</TM_Mastery_k_cflash_frugal>
+  <TM_Mastery_k_cflash_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_cflash_swift>
+  <TM_Mastery_k_cflash_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_cflash_wild>
+  <TM_Mastery_k_effulg_surge>Приплив сил (+12 мани)</TM_Mastery_k_effulg_surge>
+  <TM_Mastery_k_effulg_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_effulg_swift>
+  <TM_Mastery_k_effulg_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_effulg_anima>
+  <TM_Mastery_k_aflames_sear>Спопеляючий жар (+30% шкоди)</TM_Mastery_k_aflames_sear>
+  <TM_Mastery_k_aflames_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_aflames_wide>
+  <TM_Mastery_k_aflames_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_aflames_wild>
+  <TM_Mastery_k_bstar_deep>Глибокий фокус (повертає 22% мани)</TM_Mastery_k_bstar_deep>
+  <TM_Mastery_k_bstar_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_bstar_swift>
+  <TM_Mastery_k_bstar_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_bstar_void>
+  <TM_Mastery_k_hseal_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_hseal_heavy>
+  <TM_Mastery_k_hseal_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_hseal_swift>
+  <TM_Mastery_k_hseal_anima>Милість Аніми (+10% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_hseal_anima>
+  <TM_Mastery_k_horo_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_horo_frugal>
+  <TM_Mastery_k_horo_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_horo_swift>
+  <TM_Mastery_k_horo_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_horo_anima>
+  <TM_Mastery_k_divin_frugal>Економна витрата (повертає 22% мани)</TM_Mastery_k_divin_frugal>
+  <TM_Mastery_k_divin_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_divin_swift>
+  <TM_Mastery_k_divin_ley>Резонанс лей-ліній (повертає 25% мани при ефірі ≥60%, сплеск: Аніма-ефір)</TM_Mastery_k_divin_ley>
+  <TM_Mastery_k_cguid_pure>Чиста посудина (повертає 22% мани)</TM_Mastery_k_cguid_pure>
+  <TM_Mastery_k_cguid_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_cguid_swift>
+  <TM_Mastery_k_cguid_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_cguid_anima>
+  <TM_Mastery_k_pforce_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_pforce_frugal>
+  <TM_Mastery_k_pforce_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_pforce_swift>
+  <TM_Mastery_k_pforce_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_pforce_anima>
+  <TM_Mastery_k_gexp_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_gexp_frugal>
+  <TM_Mastery_k_gexp_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_gexp_swift>
+  <TM_Mastery_k_gexp_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_gexp_anima>
+  <TM_Mastery_k_disarm_deft>Вправна хватка (повертає 25% мани)</TM_Mastery_k_disarm_deft>
+  <TM_Mastery_k_disarm_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_disarm_swift>
+  <TM_Mastery_k_disarm_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_disarm_void>
+  <TM_Mastery_k_spact_deep>Глибокий фокус (повертає 25% мани)</TM_Mastery_k_spact_deep>
+  <TM_Mastery_k_spact_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_spact_swift>
+  <TM_Mastery_k_spact_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_spact_necro>
+  <TM_Mastery_k_flheal_pure>Чиста посудина (повертає 22% мани)</TM_Mastery_k_flheal_pure>
+  <TM_Mastery_k_flheal_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_flheal_swift>
+  <TM_Mastery_k_flheal_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_flheal_anima>
+  <TM_Mastery_k_flight_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_flight_frugal>
+  <TM_Mastery_k_flight_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_flight_swift>
+  <TM_Mastery_k_flight_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_flight_anima>
+  <TM_Mastery_k_radi_flare>Сяючий спалах (+30% шкоди)</TM_Mastery_k_radi_flare>
+  <TM_Mastery_k_radi_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_radi_swift>
+  <TM_Mastery_k_radi_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_radi_anima>
+  <TM_Mastery_k_refulg_beam>Сфокусований промінь (+28% шкоди)</TM_Mastery_k_refulg_beam>
+  <TM_Mastery_k_refulg_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_refulg_swift>
+  <TM_Mastery_k_refulg_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_refulg_wild>
+  <TM_Mastery_k_dbreak_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_dbreak_heavy>
+  <TM_Mastery_k_dbreak_wide>Широке охоплення (+22% радіуса, -20% перезарядки)</TM_Mastery_k_dbreak_wide>
+  <TM_Mastery_k_dbreak_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_dbreak_anima>
+  <TM_Mastery_k_renew_frugal>Економна витрата (повертає 28% мани)</TM_Mastery_k_renew_frugal>
+  <TM_Mastery_k_renew_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_renew_swift>
+  <TM_Mastery_k_renew_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_renew_anima>
+  <TM_Mastery_k_bitem_frugal>Економна витрата (повертає 28% мани)</TM_Mastery_k_bitem_frugal>
+  <TM_Mastery_k_bitem_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_bitem_swift>
+  <TM_Mastery_k_bitem_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_bitem_anima>
+  <TM_Mastery_k_fmiss_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_fmiss_heavy>
+  <TM_Mastery_k_fmiss_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_fmiss_swift>
+  <TM_Mastery_k_fmiss_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_fmiss_wild>
+  <TM_Mastery_k_3rburst_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_3rburst_heavy>
+  <TM_Mastery_k_3rburst_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_3rburst_swift>
+  <TM_Mastery_k_3rburst_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_3rburst_void>
+  <TM_Mastery_k_gshot_pierce>Пробивний удар (+28% шкоди)</TM_Mastery_k_gshot_pierce>
+  <TM_Mastery_k_gshot_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_gshot_swift>
+  <TM_Mastery_k_gshot_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_gshot_void>
+  <TM_Mastery_k_tmark_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_tmark_heavy>
+  <TM_Mastery_k_tmark_wide>Широке охоплення (+30% радіуса, -20% перезарядки)</TM_Mastery_k_tmark_wide>
+  <TM_Mastery_k_tmark_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_tmark_wild>
+  <TM_Mastery_k_pshot_volt>Високий розряд (+25% шкоди)</TM_Mastery_k_pshot_volt>
+  <TM_Mastery_k_pshot_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_pshot_swift>
+  <TM_Mastery_k_pshot_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_pshot_wild>
+  <TM_Mastery_k_btime_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_btime_frugal>
+  <TM_Mastery_k_btime_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_btime_swift>
+  <TM_Mastery_k_btime_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_btime_ley>
+  <TM_Mastery_k_imbue_deep>Глибокий фокус (+10 мани)</TM_Mastery_k_imbue_deep>
+  <TM_Mastery_k_imbue_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_imbue_swift>
+  <TM_Mastery_k_imbue_ley>Резонанс лей-ліній (+5 мани, сплеск: Аніма-ефір)</TM_Mastery_k_imbue_ley>
+  <TM_Mastery_k_iopain_deep>Глибокий фокус (повертає 22% мани)</TM_Mastery_k_iopain_deep>
+  <TM_Mastery_k_iopain_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_iopain_swift>
+  <TM_Mastery_k_iopain_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_iopain_void>
+  <TM_Mastery_k_aovld_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_aovld_frugal>
+  <TM_Mastery_k_aovld_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_aovld_swift>
+  <TM_Mastery_k_aovld_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_aovld_void>
+  <TM_Mastery_k_sblade_keen>Гостра грань (+28% шкоди)</TM_Mastery_k_sblade_keen>
+  <TM_Mastery_k_sblade_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_sblade_wide>
+  <TM_Mastery_k_sblade_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_sblade_void>
+  <TM_Mastery_k_bkout_deep>Глибокий фокус (повертає 22% мани)</TM_Mastery_k_bkout_deep>
+  <TM_Mastery_k_bkout_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_bkout_swift>
+  <TM_Mastery_k_bkout_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_bkout_void>
+  <TM_Mastery_k_distort_frugal>Економна витрата (повертає 22% мани)</TM_Mastery_k_distort_frugal>
+  <TM_Mastery_k_distort_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_distort_swift>
+  <TM_Mastery_k_distort_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_distort_void>
+  <TM_Mastery_k_doton_wide>Широке охоплення (+25% радіуса)</TM_Mastery_k_doton_wide>
+  <TM_Mastery_k_doton_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_doton_swift>
+  <TM_Mastery_k_doton_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_doton_anima>
+  <TM_Mastery_k_bbliz_chill>Лютий холод (+30% шкоди)</TM_Mastery_k_bbliz_chill>
+  <TM_Mastery_k_bbliz_wide>Широке охоплення (+28% радіуса, -20% мани)</TM_Mastery_k_bbliz_wide>
+  <TM_Mastery_k_bbliz_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_bbliz_void>
+  <TM_Mastery_k_bfire_sear>Спопеляючий жар (+28% шкоди)</TM_Mastery_k_bfire_sear>
+  <TM_Mastery_k_bfire_wide>Широке охоплення (+25% радіуса, -20% мани)</TM_Mastery_k_bfire_wide>
+  <TM_Mastery_k_bfire_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_bfire_wild>
+  <TM_Mastery_k_bthun_bolt>Стиснений розряд (+28% шкоди)</TM_Mastery_k_bthun_bolt>
+  <TM_Mastery_k_bthun_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_bthun_swift>
+  <TM_Mastery_k_bthun_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_bthun_wild>
+  <TM_Mastery_k_blizga_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_blizga_heavy>
+  <TM_Mastery_k_blizga_wide>Широке охоплення (+22% радіуса, -20% перезарядки)</TM_Mastery_k_blizga_wide>
+  <TM_Mastery_k_blizga_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_blizga_void>
+  <TM_Mastery_k_firga_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_firga_heavy>
+  <TM_Mastery_k_firga_wide>Широке охоплення (+22% радіуса, -20% перезарядки)</TM_Mastery_k_firga_wide>
+  <TM_Mastery_k_firga_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_firga_wild>
+  <TM_Mastery_k_thunga_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_thunga_heavy>
+  <TM_Mastery_k_thunga_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_thunga_swift>
+  <TM_Mastery_k_thunga_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_thunga_wild>
+  <TM_Mastery_k_flare_nova>Наднова (+25% шкоди)</TM_Mastery_k_flare_nova>
+  <TM_Mastery_k_flare_wide>Широке охоплення (+20% радіуса, -20% перезарядки)</TM_Mastery_k_flare_wide>
+  <TM_Mastery_k_flare_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_flare_wild>
+  <TM_Mastery_k_usoul_chill>Лютий холод (+8 мани)</TM_Mastery_k_usoul_chill>
+  <TM_Mastery_k_usoul_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_usoul_swift>
+  <TM_Mastery_k_usoul_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_usoul_void>
+  <TM_Mastery_k_amanip_frugal>Економна витрата (+5 мани)</TM_Mastery_k_amanip_frugal>
+  <TM_Mastery_k_amanip_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_amanip_swift>
+  <TM_Mastery_k_amanip_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_amanip_ley>
+  <TM_Mastery_k_mward_firm>Стійкий бастіон (повертає 22% мани)</TM_Mastery_k_mward_firm>
+  <TM_Mastery_k_mward_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_mward_swift>
+  <TM_Mastery_k_mward_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_mward_ley>
+  <TM_Mastery_k_despair_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_despair_heavy>
+  <TM_Mastery_k_despair_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_despair_swift>
+  <TM_Mastery_k_despair_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_despair_wild>
+  <TM_Mastery_k_scast_frugal>Економна витрата (повертає 30% мани)</TM_Mastery_k_scast_frugal>
+  <TM_Mastery_k_scast_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_scast_swift>
+  <TM_Mastery_k_scast_ley>Резонанс лей-ліній (сплеск: Дикий ефір)</TM_Mastery_k_scast_ley>
+  <TM_Mastery_k_xeno_catac>Катаклізм (+25% шкоди)</TM_Mastery_k_xeno_catac>
+  <TM_Mastery_k_xeno_wide>Широке охоплення (+20% радіуса, -20% перезарядки)</TM_Mastery_k_xeno_wide>
+  <TM_Mastery_k_xeno_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_xeno_void>
+  <TM_Mastery_k_csixte_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_csixte_heavy>
+  <TM_Mastery_k_csixte_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_csixte_swift>
+  <TM_Mastery_k_csixte_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_csixte_wild>
+  <TM_Mastery_k_adloq_firm>Стійкий бастіон (повертає 22% мани)</TM_Mastery_k_adloq_firm>
+  <TM_Mastery_k_adloq_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_adloq_swift>
+  <TM_Mastery_k_adloq_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_adloq_anima>
+  <TM_Mastery_k_deptac_firm>Стійкий бастіон (повертає 22% мани)</TM_Mastery_k_deptac_firm>
+  <TM_Mastery_k_deptac_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_deptac_swift>
+  <TM_Mastery_k_deptac_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_deptac_anima>
+  <TM_Mastery_k_sshield_firm>Стійкий бастіон (повертає 22% мани)</TM_Mastery_k_sshield_firm>
+  <TM_Mastery_k_sshield_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_sshield_swift>
+  <TM_Mastery_k_sshield_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_sshield_anima>
+  <TM_Mastery_k_lumin_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_lumin_frugal>
+  <TM_Mastery_k_lumin_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_lumin_swift>
+  <TM_Mastery_k_lumin_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_lumin_anima>
+  <TM_Mastery_k_bio_deep>Глибокий фокус (повертає 25% мани)</TM_Mastery_k_bio_deep>
+  <TM_Mastery_k_bio_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_bio_swift>
+  <TM_Mastery_k_bio_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_bio_necro>
+  <TM_Mastery_k_broil_sear>Спопеляючий жар (+30% шкоди)</TM_Mastery_k_broil_sear>
+  <TM_Mastery_k_broil_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_broil_swift>
+  <TM_Mastery_k_broil_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_broil_wild>
+  <TM_Mastery_k_cstrat_frugal>Економна витрата (повертає 28% мани)</TM_Mastery_k_cstrat_frugal>
+  <TM_Mastery_k_cstrat_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_cstrat_swift>
+  <TM_Mastery_k_cstrat_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_cstrat_void>
+  <TM_Mastery_k_sseraph_frugal>Економна витрата (+8 мани)</TM_Mastery_k_sseraph_frugal>
+  <TM_Mastery_k_sseraph_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_sseraph_swift>
+  <TM_Mastery_k_sseraph_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_sseraph_anima>
+  <TM_Mastery_k_feybl_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_feybl_frugal>
+  <TM_Mastery_k_feybl_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_feybl_swift>
+  <TM_Mastery_k_feybl_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_feybl_anima>
+  <TM_Mastery_k_glight_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_glight_frugal>
+  <TM_Mastery_k_glight_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_glight_swift>
+  <TM_Mastery_k_glight_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_glight_anima>
+  <TM_Mastery_k_soath_frugal>Економна витрата (повертає 22% мани)</TM_Mastery_k_soath_frugal>
+  <TM_Mastery_k_soath_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_soath_swift>
+  <TM_Mastery_k_soath_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_soath_anima>
+  <TM_Mastery_k_gheart_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_gheart_heavy>
+  <TM_Mastery_k_gheart_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_gheart_wide>
+  <TM_Mastery_k_gheart_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_gheart_void>
+  <TM_Mastery_k_bulwark_firm>Стійкий бастіон (повертає 22% мани)</TM_Mastery_k_bulwark_firm>
+  <TM_Mastery_k_bulwark_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_bulwark_swift>
+  <TM_Mastery_k_bulwark_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_bulwark_anima>
+  <TM_Mastery_k_ovwhg_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_ovwhg_heavy>
+  <TM_Mastery_k_ovwhg_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_ovwhg_swift>
+  <TM_Mastery_k_ovwhg_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_ovwhg_anima>
+  <TM_Mastery_k_coscorn_deep>Глибокий фокус (повертає 22% мани)</TM_Mastery_k_coscorn_deep>
+  <TM_Mastery_k_coscorn_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_coscorn_swift>
+  <TM_Mastery_k_coscorn_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_coscorn_wild>
+  <TM_Mastery_k_pperf_frugal>Економна витрата (повертає 22% мани)</TM_Mastery_k_pperf_frugal>
+  <TM_Mastery_k_pperf_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_pperf_swift>
+  <TM_Mastery_k_pperf_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_pperf_ley>
+  <TM_Mastery_k_sbite_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_sbite_heavy>
+  <TM_Mastery_k_sbite_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_sbite_swift>
+  <TM_Mastery_k_sbite_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_sbite_void>
+  <TM_Mastery_k_rodeath_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_rodeath_heavy>
+  <TM_Mastery_k_rodeath_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_rodeath_swift>
+  <TM_Mastery_k_rodeath_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_rodeath_void>
+  <TM_Mastery_k_seren_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_seren_frugal>
+  <TM_Mastery_k_seren_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_seren_swift>
+  <TM_Mastery_k_seren_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_seren_anima>
+  <TM_Mastery_k_wpaean_firm>Стійкий бастіон (повертає 22% мани)</TM_Mastery_k_wpaean_firm>
+  <TM_Mastery_k_wpaean_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_wpaean_swift>
+  <TM_Mastery_k_wpaean_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_wpaean_anima>
+  <TM_Mastery_k_improm_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_improm_frugal>
+  <TM_Mastery_k_improm_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_improm_swift>
+  <TM_Mastery_k_improm_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_improm_ley>
+  <TM_Mastery_k_tewer_frugal>Економна витрата (повертає 30% мани)</TM_Mastery_k_tewer_frugal>
+  <TM_Mastery_k_tewer_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_tewer_swift>
+  <TM_Mastery_k_tewer_ley>Резонанс лей-ліній (повертає 25% мани при ефірі ≥60%, сплеск: Аніма-ефір)</TM_Mastery_k_tewer_ley>
+  <TM_Mastery_k_locrowns_pure>Чиста посудина (повертає 22% мани)</TM_Mastery_k_locrowns_pure>
+  <TM_Mastery_k_locrowns_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_locrowns_swift>
+  <TM_Mastery_k_locrowns_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_locrowns_anima>
+  <TM_Mastery_k_holdem_wide>Широке охоплення (+25% радіуса)</TM_Mastery_k_holdem_wide>
+  <TM_Mastery_k_holdem_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_holdem_swift>
+  <TM_Mastery_k_holdem_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_holdem_anima>
+  <TM_Mastery_k_sohand_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_sohand_frugal>
+  <TM_Mastery_k_sohand_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_sohand_swift>
+  <TM_Mastery_k_sohand_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_sohand_wild>
+  <TM_Mastery_k_spread_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_spread_heavy>
+  <TM_Mastery_k_spread_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_spread_wide>
+  <TM_Mastery_k_spread_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_spread_wild>
+  <TM_Mastery_k_destiny_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_destiny_frugal>
+  <TM_Mastery_k_destiny_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_destiny_swift>
+  <TM_Mastery_k_destiny_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_destiny_void>
+  <TM_Mastery_k_sdraw_surge>Приплив сил (+10 мани)</TM_Mastery_k_sdraw_surge>
+  <TM_Mastery_k_sdraw_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_sdraw_swift>
+  <TM_Mastery_k_sdraw_ley>Резонанс лей-ліній (+5 мани, сплеск: Аніма-ефір)</TM_Mastery_k_sdraw_ley>
+  <TM_Mastery_k_erase_pure>Чиста посудина (повертає 25% мани)</TM_Mastery_k_erase_pure>
+  <TM_Mastery_k_erase_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_erase_swift>
+  <TM_Mastery_k_erase_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_erase_anima>
+  <TM_Mastery_k_hyosho_keen>Гостра грань (+28% шкоди)</TM_Mastery_k_hyosho_keen>
+  <TM_Mastery_k_hyosho_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_hyosho_swift>
+  <TM_Mastery_k_hyosho_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_hyosho_void>
+  <TM_Mastery_k_using_deep>Глибокий фокус (повертає 22% мани)</TM_Mastery_k_using_deep>
+  <TM_Mastery_k_using_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_using_swift>
+  <TM_Mastery_k_using_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_using_void>
+  <TM_Mastery_k_crune_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_crune_frugal>
+  <TM_Mastery_k_crune_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_crune_swift>
+  <TM_Mastery_k_crune_ley>Резонанс лей-ліній (повертає 25% мани при ефірі ≥60%, сплеск: Аніма-ефір)</TM_Mastery_k_crune_ley>
+  <TM_Mastery_k_rkblink_surge>Приплив сил (+4 мани)</TM_Mastery_k_rkblink_surge>
+  <TM_Mastery_k_rkblink_swift>Швидкий ритм (-30% перезарядки)</TM_Mastery_k_rkblink_swift>
+  <TM_Mastery_k_rkblink_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_rkblink_anima>
+  <TM_Mastery_k_rkchain_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_rkchain_heavy>
+  <TM_Mastery_k_rkchain_swift>Швидкий ритм (-30% перезарядки, +3 мани)</TM_Mastery_k_rkchain_swift>
+  <TM_Mastery_k_rkchain_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_rkchain_anima>
+  <TM_Mastery_k_rkbest_surge>Приплив сил (+6 мани)</TM_Mastery_k_rkbest_surge>
+  <TM_Mastery_k_rkbest_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_rkbest_swift>
+  <TM_Mastery_k_rkbest_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_rkbest_anima>
+  <TM_Mastery_k_rkdrain_surge>Приплив сил (+8 мани)</TM_Mastery_k_rkdrain_surge>
+  <TM_Mastery_k_rkdrain_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_rkdrain_swift>
+  <TM_Mastery_k_rkdrain_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_rkdrain_void>
+  <TM_Mastery_k_rkbfury_surge>Приплив сил (+6 мани)</TM_Mastery_k_rkbfury_surge>
+  <TM_Mastery_k_rkbfury_swift>Швидкий ритм (-30% перезарядки, +3 мани)</TM_Mastery_k_rkbfury_swift>
+  <TM_Mastery_k_rkbfury_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_rkbfury_wild>
+  <TM_Mastery_k_rkblight_surge>Приплив сил (+6 мани)</TM_Mastery_k_rkblight_surge>
+  <TM_Mastery_k_rkblight_swift>Швидкий ритм (-30% перезарядки, +3 мани)</TM_Mastery_k_rkblight_swift>
+  <TM_Mastery_k_rkblight_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_rkblight_anima>
+  <TM_Mastery_k_rkbcour_surge>Приплив сил (+6 мани)</TM_Mastery_k_rkbcour_surge>
+  <TM_Mastery_k_rkbcour_swift>Швидкий ритм (-30% перезарядки, +3 мани)</TM_Mastery_k_rkbcour_swift>
+  <TM_Mastery_k_rkbcour_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_rkbcour_anima>
+  <TM_Mastery_k_rkorb_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_rkorb_heavy>
+  <TM_Mastery_k_rkorb_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_rkorb_wide>
+  <TM_Mastery_k_rkorb_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_rkorb_anima>
+  <TM_Mastery_k_rkrefl_surge>Приплив сил (+8 мани)</TM_Mastery_k_rkrefl_surge>
+  <TM_Mastery_k_rkrefl_swift>Швидкий ритм (-30% перезарядки, +4 мани)</TM_Mastery_k_rkrefl_swift>
+  <TM_Mastery_k_rkrefl_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_rkrefl_anima>
+  <TM_Mastery_k_rkbale_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_rkbale_heavy>
+  <TM_Mastery_k_rkbale_wide>Широке охоплення (+25% радіуса, -25% перезарядки)</TM_Mastery_k_rkbale_wide>
+  <TM_Mastery_k_rkbale_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_rkbale_wild>
+  <TM_Mastery_k_devc_harvest>Жнива енергії (+8 мани)</TM_Mastery_k_devc_harvest>
+  <TM_Mastery_k_devc_swift>Швидкий ритм (-30% перезарядки, +4 мани)</TM_Mastery_k_devc_swift>
+  <TM_Mastery_k_devc_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_devc_necro>
+  <TM_Mastery_k_devm_siphon>Живий сифон (повертає 30% мани)</TM_Mastery_k_devm_siphon>
+  <TM_Mastery_k_devm_swift>Швидкий ритм (-25% мани, -25% перезарядки)</TM_Mastery_k_devm_swift>
+  <TM_Mastery_k_devm_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_devm_necro>
+  <TM_Mastery_k_devcr_rend>Рвучка сила (+6 мани)</TM_Mastery_k_devcr_rend>
+  <TM_Mastery_k_devcr_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_devcr_swift>
+  <TM_Mastery_k_devcr_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_devcr_necro>
+  <TM_Mastery_k_barkc_firm>Стійкий бастіон (повертає 22% мани)</TM_Mastery_k_barkc_firm>
+  <TM_Mastery_k_barkc_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_barkc_swift>
+  <TM_Mastery_k_barkc_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_barkc_anima>
+  <TM_Mastery_k_twindc_surge>Приплив сил (повертає 22% мани)</TM_Mastery_k_twindc_surge>
+  <TM_Mastery_k_twindc_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_twindc_swift>
+  <TM_Mastery_k_twindc_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_twindc_wild>
+  <TM_Mastery_k_awallc_firm>Стійкий бастіон (повертає 25% мани)</TM_Mastery_k_awallc_firm>
+  <TM_Mastery_k_awallc_swift>Швидкий ритм (-25% мани, -28% перезарядки)</TM_Mastery_k_awallc_swift>
+  <TM_Mastery_k_awallc_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_awallc_ley>
+  <TM_Mastery_k_clrmc_lucid>Ясний розум (+8 мани)</TM_Mastery_k_clrmc_lucid>
+  <TM_Mastery_k_clrmc_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_clrmc_swift>
+  <TM_Mastery_k_clrmc_ley>Резонанс лей-ліній (+4 мани, сплеск: Аніма-ефір)</TM_Mastery_k_clrmc_ley>
+  <TM_Mastery_k_lstar_draw>Рівна тяга (+8 мани)</TM_Mastery_k_lstar_draw>
+  <TM_Mastery_k_lstar_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_lstar_swift>
+  <TM_Mastery_k_lstar_ley>Резонанс лей-ліній (+4 мани, сплеск: Аніма-ефір)</TM_Mastery_k_lstar_ley>
+  <TM_Mastery_k_hboltc_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_hboltc_heavy>
+  <TM_Mastery_k_hboltc_swift>Швидкий ритм (-25% мани, -28% перезарядки)</TM_Mastery_k_hboltc_swift>
+  <TM_Mastery_k_hboltc_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_hboltc_anima>
+  <TM_Mastery_k_retribc_firm>Стійкий бастіон (повертає 22% мани)</TM_Mastery_k_retribc_firm>
+  <TM_Mastery_k_retribc_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_retribc_swift>
+  <TM_Mastery_k_retribc_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_retribc_anima>
+  <TM_Mastery_k_tauntc_frugal>Економна витрата (повертає 25% мани)</TM_Mastery_k_tauntc_frugal>
+  <TM_Mastery_k_tauntc_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_tauntc_swift>
+  <TM_Mastery_k_tauntc_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_tauntc_wild>
+  <TM_Mastery_k_fshad_cleave>Розсікаючий помах (+28% шкоди)</TM_Mastery_k_fshad_cleave>
+  <TM_Mastery_k_fshad_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_fshad_swift>
+  <TM_Mastery_k_fshad_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_fshad_necro>
+  <TM_Mastery_k_delir_deep>Глибокий фокус (повертає 22% мани)</TM_Mastery_k_delir_deep>
+  <TM_Mastery_k_delir_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_delir_swift>
+  <TM_Mastery_k_delir_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_delir_necro>
+  <TM_Mastery_k_bsiph_drain>Підживлення ефіром (повертає 25% мани)</TM_Mastery_k_bsiph_drain>
+  <TM_Mastery_k_bsiph_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_bsiph_swift>
+  <TM_Mastery_k_bsiph_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_bsiph_necro>
+  <TM_Mastery_k_dnova_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_dnova_heavy>
+  <TM_Mastery_k_dnova_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_dnova_wide>
+  <TM_Mastery_k_dnova_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_dnova_necro>
+  <TM_Mastery_k_ssurv_harvest>Жнива енергії (повертає 35% мани)</TM_Mastery_k_ssurv_harvest>
+  <TM_Mastery_k_ssurv_swift>Швидкий ритм (-25% мани, -30% перезарядки)</TM_Mastery_k_ssurv_swift>
+  <TM_Mastery_k_ssurv_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_ssurv_necro>
+  <TM_Mastery_k_dmind_firm>Стійкий бастіон (повертає 25% мани)</TM_Mastery_k_dmind_firm>
+  <TM_Mastery_k_dmind_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_dmind_swift>
+  <TM_Mastery_k_dmind_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_dmind_necro>
+  <TM_Mastery_k_codark_frugal>Економна витрата (повертає 28% мани)</TM_Mastery_k_codark_frugal>
+  <TM_Mastery_k_codark_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_codark_swift>
+  <TM_Mastery_k_codark_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_codark_necro>
+  <TM_Mastery_k_oblat_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_oblat_heavy>
+  <TM_Mastery_k_oblat_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_oblat_wide>
+  <TM_Mastery_k_oblat_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_oblat_necro>
+  <TM_Mastery_k_ssheath_firm>Стійкий бастіон (повертає 22% мани)</TM_Mastery_k_ssheath_firm>
+  <TM_Mastery_k_ssheath_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_ssheath_swift>
+  <TM_Mastery_k_ssheath_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_ssheath_anima>
+  <TM_Mastery_k_mwave_wide>Широке охоплення (+25% радіуса)</TM_Mastery_k_mwave_wide>
+  <TM_Mastery_k_mwave_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_mwave_swift>
+  <TM_Mastery_k_mwave_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_mwave_wild>
+  <TM_Mastery_k_msurge_wide>Широке охоплення (+22% радіуса)</TM_Mastery_k_msurge_wide>
+  <TM_Mastery_k_msurge_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_msurge_swift>
+  <TM_Mastery_k_msurge_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_msurge_wild>
+  <TM_Mastery_k_pdriv_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_pdriv_heavy>
+  <TM_Mastery_k_pdriv_swift>Швидкий ритм (-20% мани, -25% перезарядки)</TM_Mastery_k_pdriv_swift>
+  <TM_Mastery_k_pdriv_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_pdriv_wild>
+  <TM_Mastery_k_maura_firm>Стійкий бастіон (повертає 25% мани)</TM_Mastery_k_maura_firm>
+  <TM_Mastery_k_maura_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_maura_swift>
+  <TM_Mastery_k_maura_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_maura_anima>
+  <TM_Mastery_k_erupt_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_erupt_heavy>
+  <TM_Mastery_k_erupt_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_erupt_wide>
+  <TM_Mastery_k_erupt_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_erupt_wild>
+  <TM_Mastery_k_cearth_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_cearth_heavy>
+  <TM_Mastery_k_cearth_wide>Широке охоплення (+22% радіуса, -20% перезарядки)</TM_Mastery_k_cearth_wide>
+  <TM_Mastery_k_cearth_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_cearth_wild>
+  <TM_Mastery_k_flightw_frugal>Економна витрата (повертає 28% мани)</TM_Mastery_k_flightw_frugal>
+  <TM_Mastery_k_flightw_swift>Швидкий ритм (-25% мани, -28% перезарядки)</TM_Mastery_k_flightw_swift>
+  <TM_Mastery_k_flightw_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_flightw_wild>
+  <TM_Mastery_k_scat_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_scat_heavy>
+  <TM_Mastery_k_scat_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_scat_swift>
+  <TM_Mastery_k_scat_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_scat_wild>
+  <TM_Mastery_k_pblank_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_pblank_heavy>
+  <TM_Mastery_k_pblank_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_pblank_swift>
+  <TM_Mastery_k_pblank_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_pblank_wild>
+  <TM_Mastery_k_fpsh_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_fpsh_heavy>
+  <TM_Mastery_k_fpsh_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_fpsh_wide>
+  <TM_Mastery_k_fpsh_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_fpsh_wild>
+  <TM_Mastery_k_dbsh_scorch>Обпалююча міць (+28% шкоди)</TM_Mastery_k_dbsh_scorch>
+  <TM_Mastery_k_dbsh_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_dbsh_wide>
+  <TM_Mastery_k_dbsh_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_dbsh_wild>
+  <TM_Mastery_k_hesh_blast>Контузячий вибух (+28% шкоди)</TM_Mastery_k_hesh_blast>
+  <TM_Mastery_k_hesh_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_hesh_wide>
+  <TM_Mastery_k_hesh_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_hesh_wild>
+  <TM_Mastery_k_mgel1_frugal>Економна витрата (+16 витрив.)</TM_Mastery_k_mgel1_frugal>
+  <TM_Mastery_k_mgel1_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_mgel1_swift>
+  <TM_Mastery_k_mgel1_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_mgel1_anima>
+  <TM_Mastery_k_emerg1_frugal>Економна витрата (+16 витрив.)</TM_Mastery_k_emerg1_frugal>
+  <TM_Mastery_k_emerg1_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_emerg1_swift>
+  <TM_Mastery_k_emerg1_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_emerg1_anima>
+  <TM_Mastery_k_cdpain_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_cdpain_frugal>
+  <TM_Mastery_k_cdpain_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_cdpain_swift>
+  <TM_Mastery_k_cdpain_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_cdpain_anima>
+  <TM_Mastery_k_cdmov_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_cdmov_frugal>
+  <TM_Mastery_k_cdmov_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_cdmov_swift>
+  <TM_Mastery_k_cdmov_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_cdmov_wild>
+  <TM_Mastery_k_cdawa_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_cdawa_frugal>
+  <TM_Mastery_k_cdawa_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_cdawa_swift>
+  <TM_Mastery_k_cdawa_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_cdawa_ley>
+  <TM_Mastery_k_cdacc_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_cdacc_frugal>
+  <TM_Mastery_k_cdacc_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_cdacc_swift>
+  <TM_Mastery_k_cdacc_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_cdacc_ley>
+  <TM_Mastery_k_purity_firm>Стійкий бастіон (+18 витрив.)</TM_Mastery_k_purity_firm>
+  <TM_Mastery_k_purity_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_purity_swift>
+  <TM_Mastery_k_purity_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_purity_anima>
+  <TM_Mastery_k_equal_firm>Стійкий бастіон (+18 витрив.)</TM_Mastery_k_equal_firm>
+  <TM_Mastery_k_equal_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_equal_swift>
+  <TM_Mastery_k_equal_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_equal_anima>
+  <TM_Mastery_k_malice_rend>Рвучка сила (+25% шкоди)</TM_Mastery_k_malice_rend>
+  <TM_Mastery_k_malice_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_malice_swift>
+  <TM_Mastery_k_malice_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_malice_necro>
+  <TM_Mastery_k_mbomb_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_mbomb_heavy>
+  <TM_Mastery_k_mbomb_wide>Широке охоплення (+28% радіуса, -22% перезарядки)</TM_Mastery_k_mbomb_wide>
+  <TM_Mastery_k_mbomb_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_mbomb_wild>
+  <TM_Mastery_k_cchg_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_cchg_heavy>
+  <TM_Mastery_k_cchg_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_cchg_wide>
+  <TM_Mastery_k_cchg_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_cchg_wild>
+  <TM_Mastery_k_ichg_scorch>Обпалююча міць (+28% шкоди)</TM_Mastery_k_ichg_scorch>
+  <TM_Mastery_k_ichg_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_ichg_wide>
+  <TM_Mastery_k_ichg_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_ichg_wild>
+  <TM_Mastery_k_fchg_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_fchg_heavy>
+  <TM_Mastery_k_fchg_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_fchg_wide>
+  <TM_Mastery_k_fchg_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_fchg_wild>
+  <TM_Mastery_k_empchg_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_empchg_heavy>
+  <TM_Mastery_k_empchg_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_empchg_wide>
+  <TM_Mastery_k_empchg_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_empchg_wild>
+  <TM_Mastery_k_siege_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_siege_heavy>
+  <TM_Mastery_k_siege_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_siege_wide>
+  <TM_Mastery_k_siege_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_siege_wild>
+  <TM_Mastery_k_cbomb_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_cbomb_heavy>
+  <TM_Mastery_k_cbomb_wide>Широке охоплення (+22% радіуса, -20% перезарядки)</TM_Mastery_k_cbomb_wide>
+  <TM_Mastery_k_cbomb_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_cbomb_wild>
+  <TM_Mastery_k_somnol_deep>Глибокий фокус (+10 витрив.)</TM_Mastery_k_somnol_deep>
+  <TM_Mastery_k_somnol_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_somnol_swift>
+  <TM_Mastery_k_somnol_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_somnol_void>
+  <TM_Mastery_k_dement_deep>Глибокий фокус (+10 витрив.)</TM_Mastery_k_dement_deep>
+  <TM_Mastery_k_dement_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_dement_swift>
+  <TM_Mastery_k_dement_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_dement_void>
+  <TM_Mastery_k_pshape_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_pshape_frugal>
+  <TM_Mastery_k_pshape_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_pshape_swift>
+  <TM_Mastery_k_pshape_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_pshape_wild>
+  <TM_Mastery_k_antid_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_antid_frugal>
+  <TM_Mastery_k_antid_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_antid_swift>
+  <TM_Mastery_k_antid_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_antid_anima>
+  <TM_Mastery_k_tpills_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_tpills_frugal>
+  <TM_Mastery_k_tpills_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_tpills_swift>
+  <TM_Mastery_k_tpills_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_tpills_anima>
+  <TM_Mastery_k_iai_keen>Гостра грань (+28% шкоди)</TM_Mastery_k_iai_keen>
+  <TM_Mastery_k_iai_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_iai_swift>
+  <TM_Mastery_k_iai_gale>Вихор ефіру (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_iai_gale>
+  <TM_Mastery_k_bshot_frugal>Економна витрата (+18 витрив.)</TM_Mastery_k_bshot_frugal>
+  <TM_Mastery_k_bshot_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_bshot_swift>
+  <TM_Mastery_k_bshot_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_bshot_ley>
+  <TM_Mastery_k_btrans_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_btrans_frugal>
+  <TM_Mastery_k_btrans_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_btrans_swift>
+  <TM_Mastery_k_btrans_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_btrans_anima>
+  <TM_Mastery_k_atox_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_atox_frugal>
+  <TM_Mastery_k_atox_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_atox_swift>
+  <TM_Mastery_k_atox_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_atox_anima>
+  <TM_Mastery_k_bgren_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_bgren_heavy>
+  <TM_Mastery_k_bgren_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_bgren_wide>
+  <TM_Mastery_k_bgren_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_bgren_wild>
+  <TM_Mastery_k_empb_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_empb_heavy>
+  <TM_Mastery_k_empb_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_empb_wide>
+  <TM_Mastery_k_empb_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_empb_wild>
+  <TM_Mastery_k_ssatch_wide>Широке охоплення (+28% радіуса)</TM_Mastery_k_ssatch_wide>
+  <TM_Mastery_k_ssatch_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_ssatch_swift>
+  <TM_Mastery_k_ssatch_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_ssatch_anima>
+  <TM_Mastery_k_rejuv_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_rejuv_frugal>
+  <TM_Mastery_k_rejuv_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_rejuv_swift>
+  <TM_Mastery_k_rejuv_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_rejuv_anima>
+  <TM_Mastery_k_serenm_calm>Спокійний темп (+8 витрив.)</TM_Mastery_k_serenm_calm>
+  <TM_Mastery_k_serenm_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_serenm_swift>
+  <TM_Mastery_k_serenm_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_serenm_anima>
+  <TM_Mastery_k_glare_frugal>Економна витрата (+6 витрив.)</TM_Mastery_k_glare_frugal>
+  <TM_Mastery_k_glare_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_glare_swift>
+  <TM_Mastery_k_glare_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_glare_void>
+  <TM_Mastery_k_tod_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_tod_surge>
+  <TM_Mastery_k_tod_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_tod_swift>
+  <TM_Mastery_k_tod_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_tod_necro>
+  <TM_Mastery_k_bers_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_bers_frugal>
+  <TM_Mastery_k_bers_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_bers_swift>
+  <TM_Mastery_k_bers_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_bers_wild>
+  <TM_Mastery_k_throb_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_throb_frugal>
+  <TM_Mastery_k_throb_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_throb_swift>
+  <TM_Mastery_k_throb_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_throb_wild>
+  <TM_Mastery_k_rchg_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_rchg_frugal>
+  <TM_Mastery_k_rchg_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_rchg_swift>
+  <TM_Mastery_k_rchg_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_rchg_wild>
+  <TM_Mastery_k_provk_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_provk_frugal>
+  <TM_Mastery_k_provk_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_provk_swift>
+  <TM_Mastery_k_provk_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_provk_void>
+  <TM_Mastery_k_eleap_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_eleap_frugal>
+  <TM_Mastery_k_eleap_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_eleap_swift>
+  <TM_Mastery_k_eleap_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_eleap_gale>
+  <TM_Mastery_k_haste_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_haste_frugal>
+  <TM_Mastery_k_haste_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_haste_swift>
+  <TM_Mastery_k_haste_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_haste_wild>
+  <TM_Mastery_k_faw_frugal>Економна витрата (+18 витрив.)</TM_Mastery_k_faw_frugal>
+  <TM_Mastery_k_faw_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_faw_swift>
+  <TM_Mastery_k_faw_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_faw_wild>
+  <TM_Mastery_k_eincis_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_eincis_frugal>
+  <TM_Mastery_k_eincis_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_eincis_swift>
+  <TM_Mastery_k_eincis_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_eincis_necro>
+  <TM_Mastery_k_iinoc_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_iinoc_frugal>
+  <TM_Mastery_k_iinoc_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_iinoc_swift>
+  <TM_Mastery_k_iinoc_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_iinoc_necro>
+  <TM_Mastery_k_csurg_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_csurg_frugal>
+  <TM_Mastery_k_csurg_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_csurg_swift>
+  <TM_Mastery_k_csurg_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_csurg_anima>
+  <TM_Mastery_k_vtrans_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_vtrans_frugal>
+  <TM_Mastery_k_vtrans_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_vtrans_swift>
+  <TM_Mastery_k_vtrans_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_vtrans_necro>
+  <TM_Mastery_k_blet_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_blet_frugal>
+  <TM_Mastery_k_blet_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_blet_swift>
+  <TM_Mastery_k_blet_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_blet_necro>
+  <TM_Mastery_k_pknife_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_pknife_frugal>
+  <TM_Mastery_k_pknife_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_pknife_swift>
+  <TM_Mastery_k_pknife_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_pknife_necro>
+  <TM_Mastery_k_gbutch_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_gbutch_heavy>
+  <TM_Mastery_k_gbutch_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_gbutch_swift>
+  <TM_Mastery_k_gbutch_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_gbutch_necro>
+  <TM_Mastery_k_ffumes_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_ffumes_frugal>
+  <TM_Mastery_k_ffumes_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_ffumes_swift>
+  <TM_Mastery_k_ffumes_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_ffumes_necro>
+  <TM_Mastery_k_pdisp_frugal>Економна витрата (+6 витрив.)</TM_Mastery_k_pdisp_frugal>
+  <TM_Mastery_k_pdisp_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_pdisp_swift>
+  <TM_Mastery_k_pdisp_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_pdisp_wild>
+  <TM_Mastery_k_psyb_firm>Стійкий бастіон (+10 витрив.)</TM_Mastery_k_psyb_firm>
+  <TM_Mastery_k_psyb_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_psyb_swift>
+  <TM_Mastery_k_psyb_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_psyb_void>
+  <TM_Mastery_k_dchg_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_dchg_frugal>
+  <TM_Mastery_k_dchg_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_dchg_swift>
+  <TM_Mastery_k_dchg_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_dchg_void>
+  <TM_Mastery_k_evisc_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_evisc_heavy>
+  <TM_Mastery_k_evisc_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_evisc_swift>
+  <TM_Mastery_k_evisc_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_evisc_void>
+  <TM_Mastery_k_cloak_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_cloak_frugal>
+  <TM_Mastery_k_cloak_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_cloak_swift>
+  <TM_Mastery_k_cloak_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_cloak_void>
+  <TM_Mastery_k_ccloak_ease>Легкий вихід (+5 витрив.)</TM_Mastery_k_ccloak_ease>
+  <TM_Mastery_k_ccloak_swift>Швидкий ритм (-30% перезарядки)</TM_Mastery_k_ccloak_swift>
+  <TM_Mastery_k_ccloak_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_ccloak_void>
+  <TM_Mastery_k_intentb_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_intentb_frugal>
+  <TM_Mastery_k_intentb_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_intentb_swift>
+  <TM_Mastery_k_intentb_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_intentb_ley>
+  <TM_Mastery_k_flowb_firm>Стійкий бастіон (+14 витрив.)</TM_Mastery_k_flowb_firm>
+  <TM_Mastery_k_flowb_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_flowb_swift>
+  <TM_Mastery_k_flowb_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_flowb_anima>
+  <TM_Mastery_k_larcb_heavy>Потужний удар (+14 витрив.)</TM_Mastery_k_larcb_heavy>
+  <TM_Mastery_k_larcb_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_larcb_swift>
+  <TM_Mastery_k_larcb_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_larcb_gale>
+  <TM_Mastery_k_yukik_keen>Гостра грань (+28% шкоди)</TM_Mastery_k_yukik_keen>
+  <TM_Mastery_k_yukik_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_yukik_swift>
+  <TM_Mastery_k_yukik_gale>Вихор ефіру (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_yukik_gale>
+  <TM_Mastery_k_temper_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_temper_frugal>
+  <TM_Mastery_k_temper_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_temper_swift>
+  <TM_Mastery_k_temper_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_temper_anima>
+  <TM_Mastery_k_bparry_firm>Стійкий бастіон (+15 витрив.)</TM_Mastery_k_bparry_firm>
+  <TM_Mastery_k_bparry_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_bparry_swift>
+  <TM_Mastery_k_bparry_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_bparry_gale>
+  <TM_Mastery_k_dtap_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_dtap_heavy>
+  <TM_Mastery_k_dtap_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_dtap_swift>
+  <TM_Mastery_k_dtap_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_dtap_void>
+  <TM_Mastery_k_ishot_scorch>Обпалююча міць (+28% шкоди)</TM_Mastery_k_ishot_scorch>
+  <TM_Mastery_k_ishot_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_ishot_swift>
+  <TM_Mastery_k_ishot_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_ishot_wild>
+  <TM_Mastery_k_fshot_chill>Лютий холод (+28% шкоди)</TM_Mastery_k_fshot_chill>
+  <TM_Mastery_k_fshot_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_fshot_swift>
+  <TM_Mastery_k_fshot_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_fshot_void>
+  <TM_Mastery_k_lshot_volt>Високий розряд (+28% шкоди)</TM_Mastery_k_lshot_volt>
+  <TM_Mastery_k_lshot_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_lshot_swift>
+  <TM_Mastery_k_lshot_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_lshot_wild>
+  <TM_Mastery_k_lucsh_flare>Сяючий спалах (+28% шкоди)</TM_Mastery_k_lucsh_flare>
+  <TM_Mastery_k_lucsh_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_lucsh_wide>
+  <TM_Mastery_k_lucsh_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_lucsh_anima>
+  <TM_Mastery_k_eent_heavy>Потужний удар (+8 витрив.)</TM_Mastery_k_eent_heavy>
+  <TM_Mastery_k_eent_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_eent_swift>
+  <TM_Mastery_k_eent_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_eent_wild>
+  <TM_Mastery_k_bdrft_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_bdrft_heavy>
+  <TM_Mastery_k_bdrft_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_bdrft_wide>
+  <TM_Mastery_k_bdrft_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_bdrft_wild>
+  <TM_Mastery_k_szone_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_szone_heavy>
+  <TM_Mastery_k_szone_wide>Широке охоплення (+22% радіуса, -22% перезарядки)</TM_Mastery_k_szone_wide>
+  <TM_Mastery_k_szone_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_szone_wild>
+  <TM_Mastery_k_ibrek_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_ibrek_heavy>
+  <TM_Mastery_k_ibrek_wide>Широке охоплення (+22% радіуса, -20% перезарядки)</TM_Mastery_k_ibrek_wide>
+  <TM_Mastery_k_ibrek_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_ibrek_wild>
+  <TM_Mastery_k_redpt_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_redpt_heavy>
+  <TM_Mastery_k_redpt_wide>Широке охоплення (+20% радіуса, -22% перезарядки)</TM_Mastery_k_redpt_wide>
+  <TM_Mastery_k_redpt_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_redpt_wild>
+  <TM_Mastery_k_bchgr_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_bchgr_heavy>
+  <TM_Mastery_k_bchgr_wide>Широке охоплення (+22% радіуса, -20% перезарядки)</TM_Mastery_k_bchgr_wide>
+  <TM_Mastery_k_bchgr_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_bchgr_wild>
+  <TM_Mastery_k_bshld_firm>Стійкий бастіон (+14 витрив.)</TM_Mastery_k_bshld_firm>
+  <TM_Mastery_k_bshld_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_bshld_swift>
+  <TM_Mastery_k_bshld_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_bshld_wild>
+  <TM_Mastery_k_qilin_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_qilin_frugal>
+  <TM_Mastery_k_qilin_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_qilin_swift>
+  <TM_Mastery_k_qilin_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_qilin_anima>
+  <TM_Mastery_k_turtle_firm>Стійкий бастіон (+12 витрив.)</TM_Mastery_k_turtle_firm>
+  <TM_Mastery_k_turtle_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_turtle_swift>
+  <TM_Mastery_k_turtle_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_turtle_anima>
+  <TM_Mastery_k_phoen_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_phoen_frugal>
+  <TM_Mastery_k_phoen_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_phoen_swift>
+  <TM_Mastery_k_phoen_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_phoen_wild>
+  <TM_Mastery_k_drags_firm>Стійкий бастіон (+12 витрив.)</TM_Mastery_k_drags_firm>
+  <TM_Mastery_k_drags_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_drags_swift>
+  <TM_Mastery_k_drags_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_drags_void>
+  <TM_Mastery_k_ascst_frugal>Економна витрата (+25 витрив.)</TM_Mastery_k_ascst_frugal>
+  <TM_Mastery_k_ascst_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_ascst_swift>
+  <TM_Mastery_k_ascst_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_ascst_anima>
+  <TM_Mastery_k_cstnc_ease>Легкий вихід (+5 витрив.)</TM_Mastery_k_cstnc_ease>
+  <TM_Mastery_k_cstnc_swift>Швидкий ритм (-30% перезарядки)</TM_Mastery_k_cstnc_swift>
+  <TM_Mastery_k_cstnc_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_cstnc_anima>
+  <TM_Mastery_k_scan_frugal>Економна витрата (+6 витрив.)</TM_Mastery_k_scan_frugal>
+  <TM_Mastery_k_scan_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_scan_swift>
+  <TM_Mastery_k_scan_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_scan_void>
+  <TM_Mastery_k_hwater_wide>Широке охоплення (+25% радіуса)</TM_Mastery_k_hwater_wide>
+  <TM_Mastery_k_hwater_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_hwater_swift>
+  <TM_Mastery_k_hwater_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_hwater_anima>
+  <TM_Mastery_k_psand_wide>Широке охоплення (+25% радіуса)</TM_Mastery_k_psand_wide>
+  <TM_Mastery_k_psand_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_psand_swift>
+  <TM_Mastery_k_psand_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_psand_wild>
+  <TM_Mastery_k_sbatt_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_sbatt_frugal>
+  <TM_Mastery_k_sbatt_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_sbatt_swift>
+  <TM_Mastery_k_sbatt_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_sbatt_wild>
+  <TM_Mastery_k_ohlight_wide>Широке охоплення (+20% радіуса)</TM_Mastery_k_ohlight_wide>
+  <TM_Mastery_k_ohlight_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_ohlight_swift>
+  <TM_Mastery_k_ohlight_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_ohlight_anima>
+  <TM_Mastery_k_aspan_frugal>Економна витрата (+18 витрив.)</TM_Mastery_k_aspan_frugal>
+  <TM_Mastery_k_aspan_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_aspan_swift>
+  <TM_Mastery_k_aspan_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_aspan_anima>
+  <TM_Mastery_k_mamul_frugal>Економна витрата (+20 витрив.)</TM_Mastery_k_mamul_frugal>
+  <TM_Mastery_k_mamul_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_mamul_swift>
+  <TM_Mastery_k_mamul_ley>Резонанс лей-ліній (+15 витрив. при ефірі ≥60%, сплеск: Аніма-ефір)</TM_Mastery_k_mamul_ley>
+  <TM_Mastery_k_dkit_frugal>Економна витрата (+6 витрив.)</TM_Mastery_k_dkit_frugal>
+  <TM_Mastery_k_dkit_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_dkit_swift>
+  <TM_Mastery_k_dkit_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_dkit_void>
+  <TM_Mastery_k_sbombs_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_sbombs_heavy>
+  <TM_Mastery_k_sbombs_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_sbombs_wide>
+  <TM_Mastery_k_sbombs_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_sbombs_wild>
+  <TM_Mastery_k_c45_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_c45_heavy>
+  <TM_Mastery_k_c45_wide>Широке охоплення (+22% радіуса, -20% перезарядки)</TM_Mastery_k_c45_wide>
+  <TM_Mastery_k_c45_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_c45_wild>
+  <TM_Mastery_k_tchg_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_tchg_heavy>
+  <TM_Mastery_k_tchg_wide>Широке охоплення (+22% радіуса, -20% перезарядки)</TM_Mastery_k_tchg_wide>
+  <TM_Mastery_k_tchg_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_tchg_wild>
+  <TM_Mastery_k_fbang_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_fbang_heavy>
+  <TM_Mastery_k_fbang_wide>Широке охоплення (+20% радіуса, -20% перезарядки)</TM_Mastery_k_fbang_wide>
+  <TM_Mastery_k_fbang_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_fbang_wild>
+  <TM_Mastery_k_cdev_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_cdev_frugal>
+  <TM_Mastery_k_cdev_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_cdev_swift>
+  <TM_Mastery_k_cdev_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_cdev_void>
+  <TM_Mastery_k_buheat_frugal>Економна витрата (+6 витрив.)</TM_Mastery_k_buheat_frugal>
+  <TM_Mastery_k_buheat_swift>Швидкий ритм (-25% витрив.)</TM_Mastery_k_buheat_swift>
+  <TM_Mastery_k_buheat_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_buheat_wild>
+  <TM_Mastery_k_rustac_frugal>Економна витрата (+6 витрив.)</TM_Mastery_k_rustac_frugal>
+  <TM_Mastery_k_rustac_swift>Швидкий ритм (-25% витрив.)</TM_Mastery_k_rustac_swift>
+  <TM_Mastery_k_rustac_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_rustac_anima>
+  <TM_Mastery_k_flamp_frugal>Економна витрата (+4 витрив.)</TM_Mastery_k_flamp_frugal>
+  <TM_Mastery_k_flamp_swift>Швидкий ритм (-25% витрив., -30% перезарядки)</TM_Mastery_k_flamp_swift>
+  <TM_Mastery_k_flamp_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_flamp_anima>
+  <TM_Mastery_k_pext_wide>Широке охоплення (+22% радіуса)</TM_Mastery_k_pext_wide>
+  <TM_Mastery_k_pext_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_pext_swift>
+  <TM_Mastery_k_pext_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_pext_anima>
+  <TM_Mastery_k_gmagn_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_gmagn_frugal>
+  <TM_Mastery_k_gmagn_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_gmagn_swift>
+  <TM_Mastery_k_gmagn_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_gmagn_wild>
+  <TM_Mastery_k_sgram_tune>Тонке налаштування (+4 витрив.)</TM_Mastery_k_sgram_tune>
+  <TM_Mastery_k_sgram_swift>Швидкий ритм (-30% перезарядки)</TM_Mastery_k_sgram_swift>
+  <TM_Mastery_k_sgram_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_sgram_anima>
+  <TM_Mastery_k_bwatch_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_bwatch_frugal>
+  <TM_Mastery_k_bwatch_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_bwatch_swift>
+  <TM_Mastery_k_bwatch_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_bwatch_ley>
+  <TM_Mastery_k_rboots_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_rboots_frugal>
+  <TM_Mastery_k_rboots_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_rboots_swift>
+  <TM_Mastery_k_rboots_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_rboots_wild>
+  <TM_Mastery_k_dgog_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_dgog_frugal>
+  <TM_Mastery_k_dgog_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_dgog_swift>
+  <TM_Mastery_k_dgog_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_dgog_ley>
+  <TM_Mastery_k_djudg_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_djudg_heavy>
+  <TM_Mastery_k_djudg_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_djudg_swift>
+  <TM_Mastery_k_djudg_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_djudg_void>
+  <TM_Mastery_k_hpier_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_hpier_heavy>
+  <TM_Mastery_k_hpier_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_hpier_swift>
+  <TM_Mastery_k_hpier_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_hpier_void>
+  <TM_Mastery_k_stimsh_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_stimsh_frugal>
+  <TM_Mastery_k_stimsh_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_stimsh_swift>
+  <TM_Mastery_k_stimsh_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_stimsh_anima>
+  <TM_Mastery_k_iwall_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_iwall_frugal>
+  <TM_Mastery_k_iwall_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_iwall_swift>
+  <TM_Mastery_k_iwall_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_iwall_anima>
+  <TM_Mastery_k_bbram_wide>Широке охоплення (+25% радіуса)</TM_Mastery_k_bbram_wide>
+  <TM_Mastery_k_bbram_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_bbram_swift>
+  <TM_Mastery_k_bbram_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_bbram_anima>
+  <TM_Mastery_k_jpack_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_jpack_frugal>
+  <TM_Mastery_k_jpack_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_jpack_swift>
+  <TM_Mastery_k_jpack_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_jpack_wild>
+  <TM_Mastery_k_spbat_frugal>Економна витрата (+6 витрив.)</TM_Mastery_k_spbat_frugal>
+  <TM_Mastery_k_spbat_swift>Швидкий ритм (-25% витрив.)</TM_Mastery_k_spbat_swift>
+  <TM_Mastery_k_spbat_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_spbat_wild>
+  <TM_Mastery_k_hsnow_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_hsnow_frugal>
+  <TM_Mastery_k_hsnow_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_hsnow_swift>
+  <TM_Mastery_k_hsnow_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_hsnow_void>
+  <TM_Mastery_k_gmag_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_gmag_frugal>
+  <TM_Mastery_k_gmag_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_gmag_swift>
+  <TM_Mastery_k_gmag_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_gmag_wild>
+  <TM_Mastery_k_taser_volt>Високий розряд (+40% шкоди)</TM_Mastery_k_taser_volt>
+  <TM_Mastery_k_taser_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_taser_swift>
+  <TM_Mastery_k_taser_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_taser_wild>
+  <TM_Mastery_k_dburst_frugal>Економна витрата (+5 витрив.)</TM_Mastery_k_dburst_frugal>
+  <TM_Mastery_k_dburst_swift>Швидкий ритм (-25% витрив.)</TM_Mastery_k_dburst_swift>
+  <TM_Mastery_k_dburst_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_dburst_void>
+  <TM_Mastery_k_chan_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_chan_frugal>
+  <TM_Mastery_k_chan_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_chan_swift>
+  <TM_Mastery_k_chan_ley>Резонанс лей-ліній (+12 витрив. при ефірі ≥60%, сплеск: Аніма-ефір)</TM_Mastery_k_chan_ley>
+  <TM_Mastery_k_coupe_keen>Гостра грань (+35% шкоди)</TM_Mastery_k_coupe_keen>
+  <TM_Mastery_k_coupe_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_coupe_swift>
+  <TM_Mastery_k_coupe_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_coupe_void>
+  <TM_Mastery_k_fleche_keen>Гостра грань (+30% шкоди)</TM_Mastery_k_fleche_keen>
+  <TM_Mastery_k_fleche_swift>Швидкий ритм (-22% витрив., -30% перезарядки)</TM_Mastery_k_fleche_swift>
+  <TM_Mastery_k_fleche_gale>Вихор ефіру (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_fleche_gale>
+  <TM_Mastery_k_engage_keen>Гостра грань (+35% шкоди)</TM_Mastery_k_engage_keen>
+  <TM_Mastery_k_engage_swift>Швидкий ритм (-22% витрив., -30% перезарядки)</TM_Mastery_k_engage_swift>
+  <TM_Mastery_k_engage_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_engage_gale>
+  <TM_Mastery_k_parry_firm>Стійкий бастіон (+12 витрив.)</TM_Mastery_k_parry_firm>
+  <TM_Mastery_k_parry_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_parry_swift>
+  <TM_Mastery_k_parry_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_parry_gale>
+  <TM_Mastery_k_garr_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_garr_heavy>
+  <TM_Mastery_k_garr_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_garr_swift>
+  <TM_Mastery_k_garr_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_garr_void>
+  <TM_Mastery_k_jagg_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_jagg_heavy>
+  <TM_Mastery_k_jagg_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_jagg_swift>
+  <TM_Mastery_k_jagg_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_jagg_necro>
+  <TM_Mastery_k_venom_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_venom_heavy>
+  <TM_Mastery_k_venom_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_venom_swift>
+  <TM_Mastery_k_venom_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_venom_necro>
+  <TM_Mastery_k_chst_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_chst_heavy>
+  <TM_Mastery_k_chst_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_chst_swift>
+  <TM_Mastery_k_chst_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_chst_wild>
+  <TM_Mastery_k_chdsh_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_chdsh_frugal>
+  <TM_Mastery_k_chdsh_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_chdsh_swift>
+  <TM_Mastery_k_chdsh_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_chdsh_gale>
+  <TM_Mastery_k_chcl_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_chcl_frugal>
+  <TM_Mastery_k_chcl_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_chcl_swift>
+  <TM_Mastery_k_chcl_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_chcl_gale>
+  <TM_Mastery_k_chjl_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_chjl_heavy>
+  <TM_Mastery_k_chjl_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_chjl_swift>
+  <TM_Mastery_k_chjl_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_chjl_void>
+  <TM_Mastery_k_cond_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_cond_heavy>
+  <TM_Mastery_k_cond_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_cond_swift>
+  <TM_Mastery_k_cond_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_cond_void>
+  <TM_Mastery_k_chfl_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_chfl_heavy>
+  <TM_Mastery_k_chfl_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_chfl_swift>
+  <TM_Mastery_k_chfl_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_chfl_wild>
+  <TM_Mastery_k_chwd_firm>Стійкий бастіон (+8 витрив.)</TM_Mastery_k_chwd_firm>
+  <TM_Mastery_k_chwd_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_chwd_swift>
+  <TM_Mastery_k_chwd_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_chwd_anima>
+  <TM_Mastery_k_mgelw_frugal>Економна витрата (+16 витрив.)</TM_Mastery_k_mgelw_frugal>
+  <TM_Mastery_k_mgelw_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_mgelw_swift>
+  <TM_Mastery_k_mgelw_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_mgelw_anima>
+  <TM_Mastery_k_cdpw_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_cdpw_frugal>
+  <TM_Mastery_k_cdpw_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_cdpw_swift>
+  <TM_Mastery_k_cdpw_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_cdpw_anima>
+  <TM_Mastery_k_tpilw_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_tpilw_frugal>
+  <TM_Mastery_k_tpilw_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_tpilw_swift>
+  <TM_Mastery_k_tpilw_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_tpilw_anima>
+  <TM_Mastery_k_cdevw_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_cdevw_frugal>
+  <TM_Mastery_k_cdevw_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_cdevw_swift>
+  <TM_Mastery_k_cdevw_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_cdevw_void>
+  <TM_Mastery_k_rexp_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_rexp_heavy>
+  <TM_Mastery_k_rexp_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_rexp_wide>
+  <TM_Mastery_k_rexp_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_rexp_wild>
+  <TM_Mastery_k_ftrap_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_ftrap_heavy>
+  <TM_Mastery_k_ftrap_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_ftrap_wide>
+  <TM_Mastery_k_ftrap_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_ftrap_wild>
+  <TM_Mastery_k_etrap_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_etrap_frugal>
+  <TM_Mastery_k_etrap_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_etrap_swift>
+  <TM_Mastery_k_etrap_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_etrap_wild>
+  <TM_Mastery_k_fltrp_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_fltrp_frugal>
+  <TM_Mastery_k_fltrp_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_fltrp_swift>
+  <TM_Mastery_k_fltrp_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_fltrp_wild>
+  <TM_Mastery_k_strp_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_strp_frugal>
+  <TM_Mastery_k_strp_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_strp_swift>
+  <TM_Mastery_k_strp_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_strp_wild>
+  <TM_Mastery_k_mnmine_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_mnmine_frugal>
+  <TM_Mastery_k_mnmine_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_mnmine_swift>
+  <TM_Mastery_k_mnmine_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_mnmine_wild>
+  <TM_Mastery_k_ghook_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_ghook_frugal>
+  <TM_Mastery_k_ghook_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_ghook_swift>
+  <TM_Mastery_k_ghook_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_ghook_gale>
+  <TM_Mastery_k_assas_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_assas_heavy>
+  <TM_Mastery_k_assas_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_assas_swift>
+  <TM_Mastery_k_assas_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_assas_void>
+  <TM_Mastery_k_clarn_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_clarn_frugal>
+  <TM_Mastery_k_clarn_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_clarn_swift>
+  <TM_Mastery_k_clarn_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_clarn_anima>
+  <TM_Mastery_k_barba_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_barba_heavy>
+  <TM_Mastery_k_barba_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_barba_swift>
+  <TM_Mastery_k_barba_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_barba_necro>
+  <TM_Mastery_k_poisa_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_poisa_heavy>
+  <TM_Mastery_k_poisa_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_poisa_swift>
+  <TM_Mastery_k_poisa_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_poisa_necro>
+  <TM_Mastery_k_firea_scorch>Обпалююча міць (+28% шкоди)</TM_Mastery_k_firea_scorch>
+  <TM_Mastery_k_firea_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_firea_swift>
+  <TM_Mastery_k_firea_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_firea_wild>
+  <TM_Mastery_k_arca_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_arca_heavy>
+  <TM_Mastery_k_arca_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_arca_swift>
+  <TM_Mastery_k_arca_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_arca_wild>
+  <TM_Mastery_k_cgas_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_cgas_heavy>
+  <TM_Mastery_k_cgas_wide>Широке охоплення (+28% радіуса, -20% перезарядки)</TM_Mastery_k_cgas_wide>
+  <TM_Mastery_k_cgas_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_cgas_necro>
+  <TM_Mastery_k_needl_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_needl_heavy>
+  <TM_Mastery_k_needl_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_needl_swift>
+  <TM_Mastery_k_needl_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_needl_void>
+  <TM_Mastery_k_calld_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_calld_heavy>
+  <TM_Mastery_k_calld_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_calld_swift>
+  <TM_Mastery_k_calld_ley>Резонанс лей-ліній (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_calld_ley>
+  <TM_Mastery_k_cripp_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_cripp_heavy>
+  <TM_Mastery_k_cripp_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_cripp_swift>
+  <TM_Mastery_k_cripp_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_cripp_void>
+  <TM_Mastery_k_qshot_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_qshot_heavy>
+  <TM_Mastery_k_qshot_swift>Швидкий ритм (-25% витрив., -30% перезарядки)</TM_Mastery_k_qshot_swift>
+  <TM_Mastery_k_qshot_gale>Вихор ефіру (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_qshot_gale>
+  <TM_Mastery_k_mshot_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_mshot_heavy>
+  <TM_Mastery_k_mshot_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_mshot_swift>
+  <TM_Mastery_k_mshot_gale>Вихор ефіру (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_mshot_gale>
+  <TM_Mastery_k_barrg_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_barrg_heavy>
+  <TM_Mastery_k_barrg_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_barrg_swift>
+  <TM_Mastery_k_barrg_gale>Вихор ефіру (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_barrg_gale>
+  <TM_Mastery_k_garrw_frugal>Економна витрата (+5 витрив.)</TM_Mastery_k_garrw_frugal>
+  <TM_Mastery_k_garrw_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_garrw_swift>
+  <TM_Mastery_k_garrw_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_garrw_gale>
+  <TM_Mastery_k_mvow_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_mvow_frugal>
+  <TM_Mastery_k_mvow_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_mvow_swift>
+  <TM_Mastery_k_mvow_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_mvow_ley>
+  <TM_Mastery_k_thwak_heavy>Потужний удар (+50% шкоди)</TM_Mastery_k_thwak_heavy>
+  <TM_Mastery_k_thwak_swift>Швидкий ритм (-25% витрив., -30% перезарядки)</TM_Mastery_k_thwak_swift>
+  <TM_Mastery_k_thwak_wild>Дикий сплеск (+20% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_thwak_wild>
+  <TM_Mastery_k_tstep_heavy>Потужний удар (+50% шкоди)</TM_Mastery_k_tstep_heavy>
+  <TM_Mastery_k_tstep_swift>Швидкий ритм (-25% витрив., -30% перезарядки)</TM_Mastery_k_tstep_swift>
+  <TM_Mastery_k_tstep_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_tstep_gale>
+  <TM_Mastery_k_ptoss_heavy>Потужний удар (+50% шкоди)</TM_Mastery_k_ptoss_heavy>
+  <TM_Mastery_k_ptoss_swift>Швидкий ритм (-25% витрив., -30% перезарядки)</TM_Mastery_k_ptoss_swift>
+  <TM_Mastery_k_ptoss_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_ptoss_wild>
+  <TM_Mastery_k_kword_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_kword_frugal>
+  <TM_Mastery_k_kword_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_kword_swift>
+  <TM_Mastery_k_kword_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_kword_anima>
+  <TM_Mastery_k_mword_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_mword_frugal>
+  <TM_Mastery_k_mword_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_mword_swift>
+  <TM_Mastery_k_mword_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_mword_void>
+  <TM_Mastery_k_fpose_frugal>Економна витрата (+18 витрив.)</TM_Mastery_k_fpose_frugal>
+  <TM_Mastery_k_fpose_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_fpose_swift>
+  <TM_Mastery_k_fpose_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_fpose_anima>
+  <TM_Mastery_k_tband_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_tband_frugal>
+  <TM_Mastery_k_tband_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_tband_swift>
+  <TM_Mastery_k_tband_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_tband_anima>
+  <TM_Mastery_k_bblk_firm>Стійкий бастіон (+8 витрив.)</TM_Mastery_k_bblk_firm>
+  <TM_Mastery_k_bblk_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_bblk_swift>
+  <TM_Mastery_k_bblk_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_bblk_anima>
+  <TM_Mastery_k_jab_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_jab_heavy>
+  <TM_Mastery_k_jab_swift>Швидкий ритм (-25% витрив., -30% перезарядки)</TM_Mastery_k_jab_swift>
+  <TM_Mastery_k_jab_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_jab_wild>
+  <TM_Mastery_k_lhook_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_lhook_heavy>
+  <TM_Mastery_k_lhook_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_lhook_swift>
+  <TM_Mastery_k_lhook_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_lhook_wild>
+  <TM_Mastery_k_ucut_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_ucut_heavy>
+  <TM_Mastery_k_ucut_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_ucut_swift>
+  <TM_Mastery_k_ucut_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_ucut_wild>
+  <TM_Mastery_k_bslam_heavy>Потужний удар (+14 витрив.)</TM_Mastery_k_bslam_heavy>
+  <TM_Mastery_k_bslam_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_bslam_swift>
+  <TM_Mastery_k_bslam_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_bslam_wild>
+  <TM_Mastery_k_hbutt_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_hbutt_heavy>
+  <TM_Mastery_k_hbutt_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_hbutt_swift>
+  <TM_Mastery_k_hbutt_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_hbutt_wild>
+  <TM_Mastery_k_hmak_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_hmak_heavy>
+  <TM_Mastery_k_hmak_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_hmak_swift>
+  <TM_Mastery_k_hmak_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_hmak_wild>
+  <TM_Mastery_k_cblow_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_cblow_heavy>
+  <TM_Mastery_k_cblow_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_cblow_swift>
+  <TM_Mastery_k_cblow_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_cblow_void>
+  <TM_Mastery_k_rthrw_heavy>Потужний удар (+35% шкоди)</TM_Mastery_k_rthrw_heavy>
+  <TM_Mastery_k_rthrw_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_rthrw_swift>
+  <TM_Mastery_k_rthrw_wild>Дикий сплеск (+15% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_rthrw_wild>
+  <TM_Mastery_k_spnch_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_spnch_heavy>
+  <TM_Mastery_k_spnch_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_spnch_swift>
+  <TM_Mastery_k_spnch_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_spnch_void>
+  <TM_Mastery_k_tkdwn_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_tkdwn_heavy>
+  <TM_Mastery_k_tkdwn_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_tkdwn_swift>
+  <TM_Mastery_k_tkdwn_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_tkdwn_wild>
+  <TM_Mastery_k_fpnch_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_fpnch_heavy>
+  <TM_Mastery_k_fpnch_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_fpnch_swift>
+  <TM_Mastery_k_fpnch_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_fpnch_wild>
+  <TM_Mastery_k_sovld_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_sovld_frugal>
+  <TM_Mastery_k_sovld_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_sovld_swift>
+  <TM_Mastery_k_sovld_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_sovld_wild>
+  <TM_Mastery_k_dneg_frugal>Економна витрата (+22 витрив.)</TM_Mastery_k_dneg_frugal>
+  <TM_Mastery_k_dneg_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_dneg_swift>
+  <TM_Mastery_k_dneg_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_dneg_anima>
+  <TM_Mastery_k_gchal_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_gchal_frugal>
+  <TM_Mastery_k_gchal_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_gchal_swift>
+  <TM_Mastery_k_gchal_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_gchal_void>
+  <TM_Mastery_k_shst_firm>Стійкий бастіон (+8 витрив.)</TM_Mastery_k_shst_firm>
+  <TM_Mastery_k_shst_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_shst_swift>
+  <TM_Mastery_k_shst_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_shst_anima>
+  <TM_Mastery_k_hshot_heavy>Потужний удар (+40% шкоди)</TM_Mastery_k_hshot_heavy>
+  <TM_Mastery_k_hshot_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_hshot_swift>
+  <TM_Mastery_k_hshot_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_hshot_void>
+  <TM_Mastery_k_tung_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_tung_frugal>
+  <TM_Mastery_k_tung_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_tung_swift>
+  <TM_Mastery_k_tung_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_tung_anima>
+  <TM_Mastery_k_pvol_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_pvol_heavy>
+  <TM_Mastery_k_pvol_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_pvol_wide>
+  <TM_Mastery_k_pvol_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_pvol_necro>
+  <TM_Mastery_k_bedge_frugal>Економна витрата (+6 витрив.)</TM_Mastery_k_bedge_frugal>
+  <TM_Mastery_k_bedge_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_bedge_swift>
+  <TM_Mastery_k_bedge_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_bedge_gale>
+  <TM_Mastery_k_mtrn_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_mtrn_frugal>
+  <TM_Mastery_k_mtrn_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_mtrn_swift>
+  <TM_Mastery_k_mtrn_ley>Резонанс лей-ліній (+12 витрив. при ефірі ≥60%, сплеск: Аніма-ефір)</TM_Mastery_k_mtrn_ley>
+  <TM_Mastery_k_veng_surge>Приплив сил (+18 витрив.)</TM_Mastery_k_veng_surge>
+  <TM_Mastery_k_veng_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_veng_swift>
+  <TM_Mastery_k_veng_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_veng_wild>
+  <TM_Mastery_k_hbolt_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_hbolt_heavy>
+  <TM_Mastery_k_hbolt_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_hbolt_swift>
+  <TM_Mastery_k_hbolt_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_hbolt_anima>
+  <TM_Mastery_k_retrib_firm>Стійкий бастіон (+18 витрив.)</TM_Mastery_k_retrib_firm>
+  <TM_Mastery_k_retrib_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_retrib_swift>
+  <TM_Mastery_k_retrib_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_retrib_anima>
+  <TM_Mastery_k_ohaj_heavy>Потужний удар (+35% шкоди)</TM_Mastery_k_ohaj_heavy>
+  <TM_Mastery_k_ohaj_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_ohaj_swift>
+  <TM_Mastery_k_ohaj_anima>Милість Аніми (+15% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_ohaj_anima>
+  <TM_Mastery_k_shizu_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_shizu_heavy>
+  <TM_Mastery_k_shizu_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_shizu_swift>
+  <TM_Mastery_k_shizu_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_shizu_anima>
+  <TM_Mastery_k_exorc_pure>Чиста посудина (+10 витрив.)</TM_Mastery_k_exorc_pure>
+  <TM_Mastery_k_exorc_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_exorc_swift>
+  <TM_Mastery_k_exorc_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_exorc_anima>
+  <TM_Mastery_k_ssalt_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_ssalt_heavy>
+  <TM_Mastery_k_ssalt_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_ssalt_wide>
+  <TM_Mastery_k_ssalt_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_ssalt_anima>
+  <TM_Mastery_k_wdeval_firm>Стійкий бастіон (+8 витрив.)</TM_Mastery_k_wdeval_firm>
+  <TM_Mastery_k_wdeval_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_wdeval_swift>
+  <TM_Mastery_k_wdeval_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_wdeval_anima>
+  <TM_Mastery_k_sealp_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_sealp_heavy>
+  <TM_Mastery_k_sealp_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_sealp_wide>
+  <TM_Mastery_k_sealp_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_sealp_anima>
+  <TM_Mastery_k_expsl_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_expsl_heavy>
+  <TM_Mastery_k_expsl_wide>Широке охоплення (+25% радіуса, -25% перезарядки)</TM_Mastery_k_expsl_wide>
+  <TM_Mastery_k_expsl_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_expsl_wild>
+  <TM_Mastery_k_absol_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_absol_heavy>
+  <TM_Mastery_k_absol_wide>Широке охоплення (+22% радіуса, -20% перезарядки)</TM_Mastery_k_absol_wide>
+  <TM_Mastery_k_absol_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_absol_anima>
+  <TM_Mastery_k_ofuda_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_ofuda_heavy>
+  <TM_Mastery_k_ofuda_wide>Широке охоплення (+22% радіуса, -20% перезарядки)</TM_Mastery_k_ofuda_wide>
+  <TM_Mastery_k_ofuda_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_ofuda_anima>
+  <TM_Mastery_k_darmsh_heavy>Потужний удар (+40% шкоди)</TM_Mastery_k_darmsh_heavy>
+  <TM_Mastery_k_darmsh_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_darmsh_swift>
+  <TM_Mastery_k_darmsh_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_darmsh_void>
+  <TM_Mastery_k_vowsil_ease>Легкий вихід (+6 витрив.)</TM_Mastery_k_vowsil_ease>
+  <TM_Mastery_k_vowsil_swift>Швидкий ритм (-30% перезарядки)</TM_Mastery_k_vowsil_swift>
+  <TM_Mastery_k_vowsil_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_vowsil_void>
+  <TM_Mastery_k_shbind_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_shbind_frugal>
+  <TM_Mastery_k_shbind_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_shbind_swift>
+  <TM_Mastery_k_shbind_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_shbind_void>
+  <TM_Mastery_k_darmbl_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_darmbl_heavy>
+  <TM_Mastery_k_darmbl_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_darmbl_swift>
+  <TM_Mastery_k_darmbl_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_darmbl_void>
+  <TM_Mastery_k_chpsht_heavy>Потужний удар (+40% шкоди)</TM_Mastery_k_chpsht_heavy>
+  <TM_Mastery_k_chpsht_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_chpsht_swift>
+  <TM_Mastery_k_chpsht_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_chpsht_void>
+  <TM_Mastery_k_mbane_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_mbane_frugal>
+  <TM_Mastery_k_mbane_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_mbane_swift>
+  <TM_Mastery_k_mbane_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_mbane_void>
+  <TM_Mastery_k_repos_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_repos_frugal>
+  <TM_Mastery_k_repos_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_repos_swift>
+  <TM_Mastery_k_repos_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_repos_void>
+  <TM_Mastery_k_ddagg_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_ddagg_heavy>
+  <TM_Mastery_k_ddagg_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_ddagg_swift>
+  <TM_Mastery_k_ddagg_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_ddagg_void>
+  <TM_Mastery_k_esurge_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_esurge_frugal>
+  <TM_Mastery_k_esurge_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_esurge_swift>
+  <TM_Mastery_k_esurge_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_esurge_void>
+  <TM_Mastery_k_expen_frugal>Економна витрата (+20 витрив.)</TM_Mastery_k_expen_frugal>
+  <TM_Mastery_k_expen_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_expen_swift>
+  <TM_Mastery_k_expen_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_expen_ley>
+  <TM_Mastery_k_aolgt_surge>Приплив сил (+6 витрив.)</TM_Mastery_k_aolgt_surge>
+  <TM_Mastery_k_aolgt_swift>Швидкий ритм (-30% перезарядки)</TM_Mastery_k_aolgt_swift>
+  <TM_Mastery_k_aolgt_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_aolgt_anima>
+  <TM_Mastery_k_wdark_surge>Приплив сил (+6 витрив.)</TM_Mastery_k_wdark_surge>
+  <TM_Mastery_k_wdark_swift>Швидкий ритм (-30% перезарядки)</TM_Mastery_k_wdark_swift>
+  <TM_Mastery_k_wdark_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_wdark_void>
+  <TM_Mastery_k_twil_surge>Приплив сил (+10 витрив.)</TM_Mastery_k_twil_surge>
+  <TM_Mastery_k_twil_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_twil_swift>
+  <TM_Mastery_k_twil_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_twil_ley>
+  <TM_Mastery_k_dskst_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_dskst_frugal>
+  <TM_Mastery_k_dskst_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_dskst_swift>
+  <TM_Mastery_k_dskst_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_dskst_void>
+  <TM_Mastery_k_eclip_wide>Широке охоплення (+20% радіуса)</TM_Mastery_k_eclip_wide>
+  <TM_Mastery_k_eclip_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_eclip_swift>
+  <TM_Mastery_k_eclip_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_eclip_void>
+  <TM_Mastery_k_umbra_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_umbra_heavy>
+  <TM_Mastery_k_umbra_swift>Швидкий ритм (-22% витрив., -30% перезарядки)</TM_Mastery_k_umbra_swift>
+  <TM_Mastery_k_umbra_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_umbra_void>
+  <TM_Mastery_k_nfall_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_nfall_heavy>
+  <TM_Mastery_k_nfall_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_nfall_swift>
+  <TM_Mastery_k_nfall_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_nfall_void>
+  <TM_Mastery_k_labond_frugal>Економна витрата (+6 витрив.)</TM_Mastery_k_labond_frugal>
+  <TM_Mastery_k_labond_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_labond_swift>
+  <TM_Mastery_k_labond_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_labond_anima>
+  <TM_Mastery_k_astorm_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_astorm_heavy>
+  <TM_Mastery_k_astorm_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_astorm_wide>
+  <TM_Mastery_k_astorm_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_astorm_wild>
+  <TM_Mastery_k_disch_volt>Високий розряд (+28% шкоди)</TM_Mastery_k_disch_volt>
+  <TM_Mastery_k_disch_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_disch_swift>
+  <TM_Mastery_k_disch_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_disch_wild>
+  <TM_Mastery_k_levfl_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_levfl_frugal>
+  <TM_Mastery_k_levfl_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_levfl_swift>
+  <TM_Mastery_k_levfl_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_levfl_wild>
+  <TM_Mastery_k_tcall_volt>Високий розряд (+30% шкоди)</TM_Mastery_k_tcall_volt>
+  <TM_Mastery_k_tcall_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_tcall_swift>
+  <TM_Mastery_k_tcall_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_tcall_wild>
+  <TM_Mastery_k_fulmi_volt>Високий розряд (+28% шкоди)</TM_Mastery_k_fulmi_volt>
+  <TM_Mastery_k_fulmi_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_fulmi_swift>
+  <TM_Mastery_k_fulmi_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_fulmi_wild>
+  <TM_Mastery_k_taegs_firm>Стійкий бастіон (+14 витрив.)</TM_Mastery_k_taegs_firm>
+  <TM_Mastery_k_taegs_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_taegs_swift>
+  <TM_Mastery_k_taegs_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_taegs_wild>
+  <TM_Mastery_k_chrsh_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_chrsh_heavy>
+  <TM_Mastery_k_chrsh_swift>Швидкий ритм (-22% мани, -25% перезарядки)</TM_Mastery_k_chrsh_swift>
+  <TM_Mastery_k_chrsh_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_chrsh_void>
+  <TM_Mastery_k_kneel_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_kneel_frugal>
+  <TM_Mastery_k_kneel_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_kneel_swift>
+  <TM_Mastery_k_kneel_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_kneel_ley>
+  <TM_Mastery_k_fact_ease>Легкий вихід (+5 витрив.)</TM_Mastery_k_fact_ease>
+  <TM_Mastery_k_fact_swift>Швидкий ритм (-30% перезарядки)</TM_Mastery_k_fact_swift>
+  <TM_Mastery_k_fact_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_fact_gale>
+  <TM_Mastery_k_drnsh_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_drnsh_frugal>
+  <TM_Mastery_k_drnsh_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_drnsh_swift>
+  <TM_Mastery_k_drnsh_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_drnsh_void>
+  <TM_Mastery_k_hfire_heavy>Потужний удар (+40% шкоди)</TM_Mastery_k_hfire_heavy>
+  <TM_Mastery_k_hfire_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_hfire_swift>
+  <TM_Mastery_k_hfire_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_hfire_wild>
+  <TM_Mastery_k_unld_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_unld_heavy>
+  <TM_Mastery_k_unld_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_unld_swift>
+  <TM_Mastery_k_unld_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_unld_wild>
+  <TM_Mastery_k_djudgd_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_djudgd_heavy>
+  <TM_Mastery_k_djudgd_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_djudgd_swift>
+  <TM_Mastery_k_djudgd_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_djudgd_void>
+  <TM_Mastery_k_oitc_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_oitc_frugal>
+  <TM_Mastery_k_oitc_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_oitc_swift>
+  <TM_Mastery_k_oitc_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_oitc_ley>
+  <TM_Mastery_k_ghookd_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_ghookd_frugal>
+  <TM_Mastery_k_ghookd_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_ghookd_swift>
+  <TM_Mastery_k_ghookd_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_ghookd_gale>
+  <TM_Mastery_k_ssteal_frugal>Економна витрата (+4 витрив.)</TM_Mastery_k_ssteal_frugal>
+  <TM_Mastery_k_ssteal_swift>Швидкий ритм (-25% витрив.)</TM_Mastery_k_ssteal_swift>
+  <TM_Mastery_k_ssteal_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_ssteal_void>
+  <TM_Mastery_k_absorb_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_absorb_frugal>
+  <TM_Mastery_k_absorb_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_absorb_swift>
+  <TM_Mastery_k_absorb_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_absorb_void>
+  <TM_Mastery_k_tease_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_tease_frugal>
+  <TM_Mastery_k_tease_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_tease_swift>
+  <TM_Mastery_k_tease_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_tease_void>
+  <TM_Mastery_k_scloak_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_scloak_frugal>
+  <TM_Mastery_k_scloak_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_scloak_swift>
+  <TM_Mastery_k_scloak_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_scloak_void>
+  <TM_Mastery_k_jump_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_jump_heavy>
+  <TM_Mastery_k_jump_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_jump_swift>
+  <TM_Mastery_k_jump_gale>Вихор ефіру (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_jump_gale>
+  <TM_Mastery_k_spine_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_spine_heavy>
+  <TM_Mastery_k_spine_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_spine_swift>
+  <TM_Mastery_k_spine_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_spine_wild>
+  <TM_Mastery_k_dfdive_scorch>Обпалююча міць (+28% шкоди)</TM_Mastery_k_dfdive_scorch>
+  <TM_Mastery_k_dfdive_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_dfdive_wide>
+  <TM_Mastery_k_dfdive_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_dfdive_wild>
+  <TM_Mastery_k_spdive_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_spdive_frugal>
+  <TM_Mastery_k_spdive_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_spdive_swift>
+  <TM_Mastery_k_spdive_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_spdive_wild>
+  <TM_Mastery_k_mirdve_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_mirdve_heavy>
+  <TM_Mastery_k_mirdve_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_mirdve_wide>
+  <TM_Mastery_k_mirdve_gale>Вихор ефіру (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_mirdve_gale>
+  <TM_Mastery_k_sthrst_heavy>Потужний удар (+35% шкоди)</TM_Mastery_k_sthrst_heavy>
+  <TM_Mastery_k_sthrst_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_sthrst_swift>
+  <TM_Mastery_k_sthrst_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_sthrst_gale>
+  <TM_Mastery_k_disemb_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_disemb_heavy>
+  <TM_Mastery_k_disemb_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_disemb_swift>
+  <TM_Mastery_k_disemb_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_disemb_necro>
+  <TM_Mastery_k_geirs_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_geirs_frugal>
+  <TM_Mastery_k_geirs_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_geirs_swift>
+  <TM_Mastery_k_geirs_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_geirs_wild>
+  <TM_Mastery_k_ejump_frugal>Економна витрата (+5 витрив.)</TM_Mastery_k_ejump_frugal>
+  <TM_Mastery_k_ejump_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_ejump_swift>
+  <TM_Mastery_k_ejump_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_ejump_gale>
+  <TM_Mastery_k_botd_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_botd_frugal>
+  <TM_Mastery_k_botd_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_botd_swift>
+  <TM_Mastery_k_botd_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_botd_wild>
+  <TM_Mastery_k_sdive_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_sdive_heavy>
+  <TM_Mastery_k_sdive_wide>Широке охоплення (+22% радіуса, -20% перезарядки)</TM_Mastery_k_sdive_wide>
+  <TM_Mastery_k_sdive_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_sdive_wild>
+  <TM_Mastery_k_pickp_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_pickp_frugal>
+  <TM_Mastery_k_pickp_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_pickp_swift>
+  <TM_Mastery_k_pickp_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_pickp_void>
+  <TM_Mastery_k_reld_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_reld_frugal>
+  <TM_Mastery_k_reld_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_reld_swift>
+  <TM_Mastery_k_reld_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_reld_wild>
+  <TM_Mastery_k_acall_surge>Приплив сил (+10 витрив.)</TM_Mastery_k_acall_surge>
+  <TM_Mastery_k_acall_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_acall_swift>
+  <TM_Mastery_k_acall_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_acall_ley>
+  <TM_Mastery_k_dzone_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_dzone_heavy>
+  <TM_Mastery_k_dzone_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_dzone_swift>
+  <TM_Mastery_k_dzone_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_dzone_wild>
+  <TM_Mastery_k_brsh_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_brsh_heavy>
+  <TM_Mastery_k_brsh_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_brsh_swift>
+  <TM_Mastery_k_brsh_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_brsh_wild>
+  <TM_Mastery_k_rdiv_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_rdiv_frugal>
+  <TM_Mastery_k_rdiv_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_rdiv_swift>
+  <TM_Mastery_k_rdiv_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_rdiv_wild>
+  <TM_Mastery_k_sbrk_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_sbrk_heavy>
+  <TM_Mastery_k_sbrk_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_sbrk_wide>
+  <TM_Mastery_k_sbrk_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_sbrk_wild>
+  <TM_Mastery_k_bshk_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_bshk_heavy>
+  <TM_Mastery_k_bshk_wide>Широке охоплення (+25% радіуса, -25% перезарядки)</TM_Mastery_k_bshk_wide>
+  <TM_Mastery_k_bshk_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_bshk_wild>
+  <TM_Mastery_k_jrip_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_jrip_heavy>
+  <TM_Mastery_k_jrip_swift>Швидкий ритм (-30% перезарядки, +5 витрив.)</TM_Mastery_k_jrip_swift>
+  <TM_Mastery_k_jrip_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_jrip_wild>
+  <TM_Mastery_k_nebula_firm>Стійкий бастіон (+8 витрив.)</TM_Mastery_k_nebula_firm>
+  <TM_Mastery_k_nebula_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_nebula_swift>
+  <TM_Mastery_k_nebula_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_nebula_anima>
+  <TM_Mastery_k_hvel_surge>Приплив сил (+6 витрив.)</TM_Mastery_k_hvel_surge>
+  <TM_Mastery_k_hvel_swift>Швидкий ритм (-30% перезарядки)</TM_Mastery_k_hvel_swift>
+  <TM_Mastery_k_hvel_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_hvel_wild>
+  <TM_Mastery_k_contin_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_contin_heavy>
+  <TM_Mastery_k_contin_wide>Широке охоплення (+25% радіуса, -25% витрив.)</TM_Mastery_k_contin_wide>
+  <TM_Mastery_k_contin_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_contin_wild>
+  <TM_Mastery_k_sbol_surge>Приплив сил (+14 витрив.)</TM_Mastery_k_sbol_surge>
+  <TM_Mastery_k_sbol_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_sbol_swift>
+  <TM_Mastery_k_sbol_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_sbol_anima>
+  <TM_Mastery_k_ddown_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_ddown_heavy>
+  <TM_Mastery_k_ddown_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_ddown_wide>
+  <TM_Mastery_k_ddown_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_ddown_wild>
+  <TM_Mastery_k_hksht_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_hksht_heavy>
+  <TM_Mastery_k_hksht_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_hksht_swift>
+  <TM_Mastery_k_hksht_gale>Вихор ефіру (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_hksht_gale>
+  <TM_Mastery_k_sndst_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_sndst_heavy>
+  <TM_Mastery_k_sndst_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_sndst_swift>
+  <TM_Mastery_k_sndst_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_sndst_wild>
+  <TM_Mastery_k_ngrit_firm>Стійкий бастіон (+8 витрив.)</TM_Mastery_k_ngrit_firm>
+  <TM_Mastery_k_ngrit_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_ngrit_swift>
+  <TM_Mastery_k_ngrit_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_ngrit_anima>
+  <TM_Mastery_k_offst_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_offst_heavy>
+  <TM_Mastery_k_offst_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_offst_swift>
+  <TM_Mastery_k_offst_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_offst_void>
+  <TM_Mastery_k_hstabs_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_hstabs_heavy>
+  <TM_Mastery_k_hstabs_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_hstabs_swift>
+  <TM_Mastery_k_hstabs_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_hstabs_void>
+  <TM_Mastery_k_pbshn_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_pbshn_heavy>
+  <TM_Mastery_k_pbshn_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_pbshn_swift>
+  <TM_Mastery_k_pbshn_gale>Вихор ефіру (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_pbshn_gale>
+  <TM_Mastery_k_hobl_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_hobl_heavy>
+  <TM_Mastery_k_hobl_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_hobl_swift>
+  <TM_Mastery_k_hobl_gale>Вихор ефіру (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_hobl_gale>
+  <TM_Mastery_k_brarr_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_brarr_heavy>
+  <TM_Mastery_k_brarr_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_brarr_swift>
+  <TM_Mastery_k_brarr_gale>Вихор ефіру (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_brarr_gale>
+  <TM_Mastery_k_shsht_heavy>Потужний удар (+35% шкоди)</TM_Mastery_k_shsht_heavy>
+  <TM_Mastery_k_shsht_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_shsht_swift>
+  <TM_Mastery_k_shsht_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_shsht_void>
+  <TM_Mastery_k_suns_scorch>Обпалююча міць (+28% шкоди)</TM_Mastery_k_suns_scorch>
+  <TM_Mastery_k_suns_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_suns_wide>
+  <TM_Mastery_k_suns_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_suns_wild>
+  <TM_Mastery_k_combs_scorch>Обпалююча міць (+25% шкоди)</TM_Mastery_k_combs_scorch>
+  <TM_Mastery_k_combs_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_combs_wide>
+  <TM_Mastery_k_combs_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_combs_wild>
+  <TM_Mastery_k_gusta_surge>Приплив сил (+6 витрив.)</TM_Mastery_k_gusta_surge>
+  <TM_Mastery_k_gusta_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_gusta_swift>
+  <TM_Mastery_k_gusta_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_gusta_gale>
+  <TM_Mastery_k_skirm_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_skirm_heavy>
+  <TM_Mastery_k_skirm_swift>Швидкий ритм (-30% перезарядки)</TM_Mastery_k_skirm_swift>
+  <TM_Mastery_k_skirm_gale>Вихор ефіру (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_skirm_gale>
+  <TM_Mastery_k_rflame_surge>Приплив сил (+10 витрив.)</TM_Mastery_k_rflame_surge>
+  <TM_Mastery_k_rflame_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_rflame_swift>
+  <TM_Mastery_k_rflame_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_rflame_wild>
+  <TM_Mastery_k_larrw_flare>Сяючий спалах (+25% шкоди)</TM_Mastery_k_larrw_flare>
+  <TM_Mastery_k_larrw_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_larrw_wide>
+  <TM_Mastery_k_larrw_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_larrw_anima>
+  <TM_Mastery_k_hotsh_volt>Високий розряд (+30% шкоди)</TM_Mastery_k_hotsh_volt>
+  <TM_Mastery_k_hotsh_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_hotsh_swift>
+  <TM_Mastery_k_hotsh_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_hotsh_wild>
+  <TM_Mastery_k_hblst_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_hblst_heavy>
+  <TM_Mastery_k_hblst_swift>Швидкий ритм (-25% витрив.)</TM_Mastery_k_hblst_swift>
+  <TM_Mastery_k_hblst_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_hblst_wild>
+  <TM_Mastery_k_gauss_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_gauss_heavy>
+  <TM_Mastery_k_gauss_swift>Швидкий ритм (-25% витрив.)</TM_Mastery_k_gauss_swift>
+  <TM_Mastery_k_gauss_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_gauss_void>
+  <TM_Mastery_k_drill_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_drill_heavy>
+  <TM_Mastery_k_drill_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_drill_swift>
+  <TM_Mastery_k_drill_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_drill_wild>
+  <TM_Mastery_k_dril2_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_dril2_heavy>
+  <TM_Mastery_k_dril2_wide>Широке охоплення (+28% радіуса, -20% перезарядки)</TM_Mastery_k_dril2_wide>
+  <TM_Mastery_k_dril2_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_dril2_wild>
+  <TM_Mastery_k_splsh_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_splsh_heavy>
+  <TM_Mastery_k_splsh_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_splsh_swift>
+  <TM_Mastery_k_splsh_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_splsh_wild>
+  <TM_Mastery_k_reass_surge>Приплив сил (+10 витрив.)</TM_Mastery_k_reass_surge>
+  <TM_Mastery_k_reass_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_reass_swift>
+  <TM_Mastery_k_reass_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_reass_wild>
+  <TM_Mastery_k_creld_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_creld_surge>
+  <TM_Mastery_k_creld_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_creld_swift>
+  <TM_Mastery_k_creld_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_creld_wild>
+  <TM_Mastery_k_hgrz_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_hgrz_heavy>
+  <TM_Mastery_k_hgrz_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_hgrz_swift>
+  <TM_Mastery_k_hgrz_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_hgrz_void>
+  <TM_Mastery_k_deton_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_deton_heavy>
+  <TM_Mastery_k_deton_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_deton_wide>
+  <TM_Mastery_k_deton_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_deton_wild>
+  <TM_Mastery_k_nansht_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_nansht_surge>
+  <TM_Mastery_k_nansht_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_nansht_swift>
+  <TM_Mastery_k_nansht_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_nansht_anima>
+  <TM_Mastery_k_flspl_scorch>Обпалююча міць (+28% шкоди)</TM_Mastery_k_flspl_scorch>
+  <TM_Mastery_k_flspl_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_flspl_swift>
+  <TM_Mastery_k_flspl_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_flspl_wild>
+  <TM_Mastery_k_bstab_surge>Приплив сил (+10 витрив.)</TM_Mastery_k_bstab_surge>
+  <TM_Mastery_k_bstab_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_bstab_swift>
+  <TM_Mastery_k_bstab_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_bstab_wild>
+  <TM_Mastery_k_orit_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_orit_frugal>
+  <TM_Mastery_k_orit_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_orit_swift>
+  <TM_Mastery_k_orit_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_orit_necro>
+  <TM_Mastery_k_dgrsp_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_dgrsp_heavy>
+  <TM_Mastery_k_dgrsp_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_dgrsp_swift>
+  <TM_Mastery_k_dgrsp_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_dgrsp_necro>
+  <TM_Mastery_k_adran_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_adran_heavy>
+  <TM_Mastery_k_adran_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_adran_wide>
+  <TM_Mastery_k_adran_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_adran_necro>
+  <TM_Mastery_k_tbn_firm>Стійкий бастіон (+16 витрив.)</TM_Mastery_k_tbn_firm>
+  <TM_Mastery_k_tbn_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_tbn_swift>
+  <TM_Mastery_k_tbn_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_tbn_necro>
+  <TM_Mastery_k_wwind_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_wwind_frugal>
+  <TM_Mastery_k_wwind_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_wwind_swift>
+  <TM_Mastery_k_wwind_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_wwind_gale>
+  <TM_Mastery_k_tomah_heavy>Потужний удар (+32% шкоди)</TM_Mastery_k_tomah_heavy>
+  <TM_Mastery_k_tomah_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_tomah_swift>
+  <TM_Mastery_k_tomah_wild>Дикий сплеск (+15% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_tomah_wild>
+  <TM_Mastery_k_steye_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_steye_heavy>
+  <TM_Mastery_k_steye_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_steye_swift>
+  <TM_Mastery_k_steye_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_steye_wild>
+  <TM_Mastery_k_holmg_firm>Стійкий бастіон (+8 витрив.)</TM_Mastery_k_holmg_firm>
+  <TM_Mastery_k_holmg_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_holmg_swift>
+  <TM_Mastery_k_holmg_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_holmg_anima>
+  <TM_Mastery_k_cfury_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_cfury_frugal>
+  <TM_Mastery_k_cfury_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_cfury_swift>
+  <TM_Mastery_k_cfury_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_cfury_void>
+  <TM_Mastery_k_equil_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_equil_frugal>
+  <TM_Mastery_k_equil_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_equil_swift>
+  <TM_Mastery_k_equil_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_equil_anima>
+  <TM_Mastery_k_rawin_firm>Стійкий бастіон (+8 витрив.)</TM_Mastery_k_rawin_firm>
+  <TM_Mastery_k_rawin_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_rawin_swift>
+  <TM_Mastery_k_rawin_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_rawin_anima>
+  <TM_Mastery_k_repri_firm>Стійкий бастіон (+8 витрив.)</TM_Mastery_k_repri_firm>
+  <TM_Mastery_k_repri_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_repri_swift>
+  <TM_Mastery_k_repri_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_repri_anima>
+  <TM_Mastery_k_fclv_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_fclv_heavy>
+  <TM_Mastery_k_fclv_swift>Швидкий ритм (-25% перезарядки, +5 витрив.)</TM_Mastery_k_fclv_swift>
+  <TM_Mastery_k_fclv_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_fclv_wild>
+  <TM_Mastery_k_upheav_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_upheav_heavy>
+  <TM_Mastery_k_upheav_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_upheav_wide>
+  <TM_Mastery_k_upheav_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_upheav_wild>
+  <TM_Mastery_k_shelt_firm>Стійкий бастіон (+8 витрив.)</TM_Mastery_k_shelt_firm>
+  <TM_Mastery_k_shelt_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_shelt_swift>
+  <TM_Mastery_k_shelt_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_shelt_anima>
+  <TM_Mastery_k_onslt_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_onslt_heavy>
+  <TM_Mastery_k_onslt_wide>Широке охоплення (+25% радіуса, -28% перезарядки)</TM_Mastery_k_onslt_wide>
+  <TM_Mastery_k_onslt_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_onslt_wild>
+  <TM_Mastery_k_infurw_surge>Приплив сил (+10 витрив.)</TM_Mastery_k_infurw_surge>
+  <TM_Mastery_k_infurw_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_infurw_swift>
+  <TM_Mastery_k_infurw_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_infurw_wild>
+  <TM_Mastery_k_ichaos_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_ichaos_heavy>
+  <TM_Mastery_k_ichaos_wide>Широке охоплення (+25% радіуса, -25% перезарядки)</TM_Mastery_k_ichaos_wide>
+  <TM_Mastery_k_ichaos_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_ichaos_wild>
+  <TM_Mastery_k_sioff_surge>Приплив сил (+12 витрив.)</TM_Mastery_k_sioff_surge>
+  <TM_Mastery_k_sioff_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_sioff_swift>
+  <TM_Mastery_k_sioff_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_sioff_anima>
+  <TM_Mastery_k_interv_frugal>Економна витрата (+6 витрив.)</TM_Mastery_k_interv_frugal>
+  <TM_Mastery_k_interv_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_interv_swift>
+  <TM_Mastery_k_interv_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_interv_anima>
+  <TM_Mastery_k_clem_pure>Чиста посудина (+14 витрив.)</TM_Mastery_k_clem_pure>
+  <TM_Mastery_k_clem_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_clem_swift>
+  <TM_Mastery_k_clem_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_clem_anima>
+  <TM_Mastery_k_sentg_firm>Стійкий бастіон (+16 витрив.)</TM_Mastery_k_sentg_firm>
+  <TM_Mastery_k_sentg_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_sentg_swift>
+  <TM_Mastery_k_sentg_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_sentg_anima>
+  <TM_Mastery_k_atone_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_atone_heavy>
+  <TM_Mastery_k_atone_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_atone_swift>
+  <TM_Mastery_k_atone_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_atone_anima>
+  <TM_Mastery_k_dveil_firm>Стійкий бастіон (+4 витрив.)</TM_Mastery_k_dveil_firm>
+  <TM_Mastery_k_dveil_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_dveil_swift>
+  <TM_Mastery_k_dveil_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_dveil_anima>
+  <TM_Mastery_k_twill_surge>Приплив сил (+10 витрив.)</TM_Mastery_k_twill_surge>
+  <TM_Mastery_k_twill_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_twill_swift>
+  <TM_Mastery_k_twill_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_twill_anima>
+  <TM_Mastery_k_requi_frugal>Економна витрата (+16 витрив.)</TM_Mastery_k_requi_frugal>
+  <TM_Mastery_k_requi_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_requi_swift>
+  <TM_Mastery_k_requi_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_requi_ley>
+  <TM_Mastery_k_confi_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_confi_heavy>
+  <TM_Mastery_k_confi_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_confi_wide>
+  <TM_Mastery_k_confi_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_confi_anima>
+  <TM_Mastery_k_epfrg_surge>Приплив сил (+12 витрив.)</TM_Mastery_k_epfrg_surge>
+  <TM_Mastery_k_epfrg_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_epfrg_swift>
+  <TM_Mastery_k_epfrg_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_epfrg_wild>
+  <TM_Mastery_k_flcut_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_flcut_heavy>
+  <TM_Mastery_k_flcut_swift>Швидкий ритм (-25% витрив.)</TM_Mastery_k_flcut_swift>
+  <TM_Mastery_k_flcut_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_flcut_wild>
+  <TM_Mastery_k_hlp_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_hlp_heavy>
+  <TM_Mastery_k_hlp_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_hlp_swift>
+  <TM_Mastery_k_hlp_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_hlp_wild>
+  <TM_Mastery_k_cburst_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_cburst_heavy>
+  <TM_Mastery_k_cburst_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_cburst_wide>
+  <TM_Mastery_k_cburst_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_cburst_wild>
+  <TM_Mastery_k_pblitz_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_pblitz_heavy>
+  <TM_Mastery_k_pblitz_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_pblitz_swift>
+  <TM_Mastery_k_pblitz_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_pblitz_wild>
+  <TM_Mastery_k_hshock_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_hshock_heavy>
+  <TM_Mastery_k_hshock_wide>Широке охоплення (+22% радіуса, -20% перезарядки)</TM_Mastery_k_hshock_wide>
+  <TM_Mastery_k_hshock_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_hshock_wild>
+  <TM_Mastery_k_ldisk_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_ldisk_heavy>
+  <TM_Mastery_k_ldisk_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_ldisk_swift>
+  <TM_Mastery_k_ldisk_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_ldisk_wild>
+  <TM_Mastery_k_coolb_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_coolb_frugal>
+  <TM_Mastery_k_coolb_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_coolb_swift>
+  <TM_Mastery_k_coolb_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_coolb_anima>
+  <TM_Mastery_k_copen_surge>Приплив сил (+10 витрив.)</TM_Mastery_k_copen_surge>
+  <TM_Mastery_k_copen_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_copen_swift>
+  <TM_Mastery_k_copen_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_copen_wild>
+  <TM_Mastery_k_pwall_firm>Стійкий бастіон (+8 витрив.)</TM_Mastery_k_pwall_firm>
+  <TM_Mastery_k_pwall_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_pwall_swift>
+  <TM_Mastery_k_pwall_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_pwall_anima>
+  <TM_Mastery_k_plcan_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_plcan_heavy>
+  <TM_Mastery_k_plcan_wide>Широке охоплення (+22% радіуса, -20% перезарядки)</TM_Mastery_k_plcan_wide>
+  <TM_Mastery_k_plcan_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_plcan_wild>
+  <TM_Mastery_k_apae_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_apae_frugal>
+  <TM_Mastery_k_apae_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_apae_swift>
+  <TM_Mastery_k_apae_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_apae_anima>
+  <TM_Mastery_k_mball_frugal>Економна витрата (+20 витрив.)</TM_Mastery_k_mball_frugal>
+  <TM_Mastery_k_mball_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_mball_swift>
+  <TM_Mastery_k_mball_ley>Резонанс лей-ліній (+15 витрив. при ефірі ≥60%, сплеск: Аніма-ефір)</TM_Mastery_k_mball_ley>
+  <TM_Mastery_k_wmin_frugal>Економна витрата (+20 витрив.)</TM_Mastery_k_wmin_frugal>
+  <TM_Mastery_k_wmin_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_wmin_swift>
+  <TM_Mastery_k_wmin_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_wmin_gale>
+  <TM_Mastery_k_nminn_pure>Чиста посудина (+12 витрив.)</TM_Mastery_k_nminn_pure>
+  <TM_Mastery_k_nminn_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_nminn_swift>
+  <TM_Mastery_k_nminn_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_nminn_anima>
+  <TM_Mastery_k_empa_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_empa_frugal>
+  <TM_Mastery_k_empa_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_empa_swift>
+  <TM_Mastery_k_empa_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_empa_anima>
+  <TM_Mastery_k_swsng_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_swsng_frugal>
+  <TM_Mastery_k_swsng_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_swsng_swift>
+  <TM_Mastery_k_swsng_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_swsng_gale>
+  <TM_Mastery_k_misry_frugal>Економна витрата (+4 витрив.)</TM_Mastery_k_misry_frugal>
+  <TM_Mastery_k_misry_swift>Швидкий ритм (-25% витрив.)</TM_Mastery_k_misry_swift>
+  <TM_Mastery_k_misry_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_misry_void>
+  <TM_Mastery_k_bursht_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_bursht_heavy>
+  <TM_Mastery_k_bursht_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_bursht_swift>
+  <TM_Mastery_k_bursht_gale>Вихор ефіру (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_bursht_gale>
+  <TM_Mastery_k_apexa_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_apexa_heavy>
+  <TM_Mastery_k_apexa_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_apexa_wide>
+  <TM_Mastery_k_apexa_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_apexa_anima>
+  <TM_Mastery_k_draw_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_draw_surge>
+  <TM_Mastery_k_draw_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_draw_swift>
+  <TM_Mastery_k_draw_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_draw_ley>
+  <TM_Mastery_k_spire_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_spire_surge>
+  <TM_Mastery_k_spire_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_spire_swift>
+  <TM_Mastery_k_spire_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_spire_wild>
+  <TM_Mastery_k_joker_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_joker_surge>
+  <TM_Mastery_k_joker_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_joker_swift>
+  <TM_Mastery_k_joker_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_joker_void>
+  <TM_Mastery_k_vcard_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_vcard_surge>
+  <TM_Mastery_k_vcard_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_vcard_swift>
+  <TM_Mastery_k_vcard_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_vcard_void>
+  <TM_Mastery_k_tbole_firm>Стійкий бастіон (+12 витрив.)</TM_Mastery_k_tbole_firm>
+  <TM_Mastery_k_tbole_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_tbole_swift>
+  <TM_Mastery_k_tbole_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_tbole_anima>
+  <TM_Mastery_k_locr_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_locr_heavy>
+  <TM_Mastery_k_locr_wide>Широке охоплення (+28% радіуса, -20% витрив.)</TM_Mastery_k_locr_wide>
+  <TM_Mastery_k_locr_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_locr_necro>
+  <TM_Mastery_k_rroad_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_rroad_heavy>
+  <TM_Mastery_k_rroad_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_rroad_wide>
+  <TM_Mastery_k_rroad_ley>Резонанс лей-ліній (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_rroad_ley>
+  <TM_Mastery_k_dblst_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_dblst_heavy>
+  <TM_Mastery_k_dblst_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_dblst_wide>
+  <TM_Mastery_k_dblst_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_dblst_wild>
+  <TM_Mastery_k_jsht_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_jsht_heavy>
+  <TM_Mastery_k_jsht_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_jsht_wide>
+  <TM_Mastery_k_jsht_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_jsht_wild>
+  <TM_Mastery_k_hrock_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_hrock_heavy>
+  <TM_Mastery_k_hrock_wide>Широке охоплення (+28% радіуса, -20% перезарядки)</TM_Mastery_k_hrock_wide>
+  <TM_Mastery_k_hrock_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_hrock_wild>
+  <TM_Mastery_k_stifw_frugal>Економна витрата (+16 витрив.)</TM_Mastery_k_stifw_frugal>
+  <TM_Mastery_k_stifw_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_stifw_swift>
+  <TM_Mastery_k_stifw_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_stifw_void>
+  <TM_Mastery_k_hcook_warm>Теплий затишок (+5 витрив.)</TM_Mastery_k_hcook_warm>
+  <TM_Mastery_k_hcook_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_hcook_swift>
+  <TM_Mastery_k_hcook_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_hcook_anima>
+  <TM_Mastery_k_mcook_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_mcook_frugal>
+  <TM_Mastery_k_mcook_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_mcook_swift>
+  <TM_Mastery_k_mcook_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_mcook_anima>
+  <TM_Mastery_k_hroast_warm>Теплий затишок (+5 витрив.)</TM_Mastery_k_hroast_warm>
+  <TM_Mastery_k_hroast_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_hroast_swift>
+  <TM_Mastery_k_hroast_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_hroast_anima>
+  <TM_Mastery_k_coffee_perk>Бадьорий імпульс (+6 витрив.)</TM_Mastery_k_coffee_perk>
+  <TM_Mastery_k_coffee_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_coffee_swift>
+  <TM_Mastery_k_coffee_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_coffee_ley>
+  <TM_Mastery_k_sich_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_sich_frugal>
+  <TM_Mastery_k_sich_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_sich_swift>
+  <TM_Mastery_k_sich_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_sich_wild>
+  <TM_Mastery_k_ktoss_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_ktoss_frugal>
+  <TM_Mastery_k_ktoss_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_ktoss_swift>
+  <TM_Mastery_k_ktoss_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_ktoss_necro>
+  <TM_Mastery_k_scook_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_scook_frugal>
+  <TM_Mastery_k_scook_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_scook_swift>
+  <TM_Mastery_k_scook_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_scook_wild>
+  <TM_Mastery_k_bpros_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_bpros_frugal>
+  <TM_Mastery_k_bpros_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_bpros_swift>
+  <TM_Mastery_k_bpros_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_bpros_wild>
+  <TM_Mastery_k_llant_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_llant_frugal>
+  <TM_Mastery_k_llant_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_llant_swift>
+  <TM_Mastery_k_llant_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_llant_anima>
+  <TM_Mastery_k_mexp_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_mexp_frugal>
+  <TM_Mastery_k_mexp_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_mexp_swift>
+  <TM_Mastery_k_mexp_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_mexp_wild>
+  <TM_Mastery_k_ssupp_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_ssupp_frugal>
+  <TM_Mastery_k_ssupp_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_ssupp_swift>
+  <TM_Mastery_k_ssupp_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_ssupp_anima>
+  <TM_Mastery_k_caltr_heavy>Потужний удар (+35% шкоди)</TM_Mastery_k_caltr_heavy>
+  <TM_Mastery_k_caltr_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_caltr_wide>
+  <TM_Mastery_k_caltr_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_caltr_void>
+  <TM_Mastery_k_fsttr_scorch>Обпалююча міць (+30% шкоди)</TM_Mastery_k_fsttr_scorch>
+  <TM_Mastery_k_fsttr_wide>Широке охоплення (+28% радіуса, -22% перезарядки)</TM_Mastery_k_fsttr_wide>
+  <TM_Mastery_k_fsttr_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_fsttr_wild>
+  <TM_Mastery_k_pclean_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_pclean_heavy>
+  <TM_Mastery_k_pclean_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_pclean_swift>
+  <TM_Mastery_k_pclean_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_pclean_void>
+  <TM_Mastery_k_calst_scorch>Обпалююча міць (+28% шкоди)</TM_Mastery_k_calst_scorch>
+  <TM_Mastery_k_calst_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_calst_swift>
+  <TM_Mastery_k_calst_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_calst_wild>
+  <TM_Mastery_k_ambush_frugal>Економна витрата (+22 витрив.)</TM_Mastery_k_ambush_frugal>
+  <TM_Mastery_k_ambush_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_ambush_swift>
+  <TM_Mastery_k_ambush_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_ambush_void>
+  <TM_Mastery_k_ccol_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_ccol_frugal>
+  <TM_Mastery_k_ccol_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_ccol_swift>
+  <TM_Mastery_k_ccol_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_ccol_wild>
+  <TM_Mastery_k_tomnt_frugal>Економна витрата (+16 витрив.)</TM_Mastery_k_tomnt_frugal>
+  <TM_Mastery_k_tomnt_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_tomnt_swift>
+  <TM_Mastery_k_tomnt_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_tomnt_anima>
+  <TM_Mastery_k_rolgt_frugal>Економна витрата (+16 витрив.)</TM_Mastery_k_rolgt_frugal>
+  <TM_Mastery_k_rolgt_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_rolgt_swift>
+  <TM_Mastery_k_rolgt_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_rolgt_wild>
+  <TM_Mastery_k_pchg_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_pchg_frugal>
+  <TM_Mastery_k_pchg_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_pchg_swift>
+  <TM_Mastery_k_pchg_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_pchg_wild>
+  <TM_Mastery_k_aptrp_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_aptrp_frugal>
+  <TM_Mastery_k_aptrp_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_aptrp_swift>
+  <TM_Mastery_k_aptrp_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_aptrp_necro>
+  <TM_Mastery_k_bigone_frugal>Економна витрата (+20 витрив.)</TM_Mastery_k_bigone_frugal>
+  <TM_Mastery_k_bigone_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_bigone_swift>
+  <TM_Mastery_k_bigone_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_bigone_wild>
+  <TM_Mastery_k_ambushc_frugal>Економна витрата (+16 витрив.)</TM_Mastery_k_ambushc_frugal>
+  <TM_Mastery_k_ambushc_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_ambushc_swift>
+  <TM_Mastery_k_ambushc_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_ambushc_void>
+  <TM_Mastery_k_mspirt_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_mspirt_frugal>
+  <TM_Mastery_k_mspirt_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_mspirt_swift>
+  <TM_Mastery_k_mspirt_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_mspirt_anima>
+  <TM_Mastery_k_dmost_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_dmost_heavy>
+  <TM_Mastery_k_dmost_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_dmost_swift>
+  <TM_Mastery_k_dmost_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_dmost_wild>
+  <TM_Mastery_k_flup_scorch>Обпалююча міць (+28% шкоди)</TM_Mastery_k_flup_scorch>
+  <TM_Mastery_k_flup_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_flup_swift>
+  <TM_Mastery_k_flup_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_flup_wild>
+  <TM_Mastery_k_lkick_volt>Високий розряд (+28% шкоди)</TM_Mastery_k_lkick_volt>
+  <TM_Mastery_k_lkick_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_lkick_swift>
+  <TM_Mastery_k_lkick_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_lkick_wild>
+  <TM_Mastery_k_tclap_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_tclap_heavy>
+  <TM_Mastery_k_tclap_wide>Широке охоплення (+25% радіуса, -25% перезарядки)</TM_Mastery_k_tclap_wide>
+  <TM_Mastery_k_tclap_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_tclap_wild>
+  <TM_Mastery_k_dwave_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_dwave_heavy>
+  <TM_Mastery_k_dwave_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_dwave_wide>
+  <TM_Mastery_k_dwave_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_dwave_wild>
+  <TM_Mastery_k_broth_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_broth_surge>
+  <TM_Mastery_k_broth_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_broth_swift>
+  <TM_Mastery_k_broth_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_broth_anima>
+  <TM_Mastery_k_hfist_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_hfist_surge>
+  <TM_Mastery_k_hfist_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_hfist_swift>
+  <TM_Mastery_k_hfist_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_hfist_gale>
+  <TM_Mastery_k_rbrk_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_rbrk_heavy>
+  <TM_Mastery_k_rbrk_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_rbrk_wide>
+  <TM_Mastery_k_rbrk_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_rbrk_wild>
+  <TM_Mastery_k_lancet_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_lancet_frugal>
+  <TM_Mastery_k_lancet_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_lancet_swift>
+  <TM_Mastery_k_lancet_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_lancet_necro>
+  <TM_Mastery_k_hstng_surge>Приплив сил (+6 витрив.)</TM_Mastery_k_hstng_surge>
+  <TM_Mastery_k_hstng_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_hstng_swift>
+  <TM_Mastery_k_hstng_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_hstng_necro>
+  <TM_Mastery_k_darc_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_darc_heavy>
+  <TM_Mastery_k_darc_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_darc_swift>
+  <TM_Mastery_k_darc_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_darc_necro>
+  <TM_Mastery_k_gvine_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_gvine_heavy>
+  <TM_Mastery_k_gvine_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_gvine_swift>
+  <TM_Mastery_k_gvine_anima>Милість Аніми (+12% шкоди, сплеск: Аніма-ефір)</TM_Mastery_k_gvine_anima>
+  <TM_Mastery_k_fleaf_surge>Приплив сил (+6 витрив.)</TM_Mastery_k_fleaf_surge>
+  <TM_Mastery_k_fleaf_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_fleaf_swift>
+  <TM_Mastery_k_fleaf_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_fleaf_anima>
+  <TM_Mastery_k_aswal_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_aswal_heavy>
+  <TM_Mastery_k_aswal_wide>Широке охоплення (+25% радіуса, -25% перезарядки)</TM_Mastery_k_aswal_wide>
+  <TM_Mastery_k_aswal_gale>Вихор ефіру (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_aswal_gale>
+  <TM_Mastery_k_vsurg_wide>Широке охоплення (+20% радіуса)</TM_Mastery_k_vsurg_wide>
+  <TM_Mastery_k_vsurg_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_vsurg_swift>
+  <TM_Mastery_k_vsurg_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_vsurg_anima>
+  <TM_Mastery_k_slife_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_slife_surge>
+  <TM_Mastery_k_slife_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_slife_swift>
+  <TM_Mastery_k_slife_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_slife_anima>
+  <TM_Mastery_k_bpch_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_bpch_surge>
+  <TM_Mastery_k_bpch_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_bpch_swift>
+  <TM_Mastery_k_bpch_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_bpch_anima>
+  <TM_Mastery_k_bstrm_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_bstrm_frugal>
+  <TM_Mastery_k_bstrm_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_bstrm_swift>
+  <TM_Mastery_k_bstrm_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_bstrm_gale>
+  <TM_Mastery_k_flnlf_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_flnlf_surge>
+  <TM_Mastery_k_flnlf_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_flnlf_swift>
+  <TM_Mastery_k_flnlf_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_flnlf_gale>
+  <TM_Mastery_k_rmpot_surge>Приплив сил (+12 витрив.)</TM_Mastery_k_rmpot_surge>
+  <TM_Mastery_k_rmpot_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_rmpot_swift>
+  <TM_Mastery_k_rmpot_ley>Резонанс лей-ліній (сплеск: Аніма-ефір)</TM_Mastery_k_rmpot_ley>
+  <TM_Mastery_k_cplant_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_cplant_frugal>
+  <TM_Mastery_k_cplant_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_cplant_swift>
+  <TM_Mastery_k_cplant_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_cplant_necro>
+  <TM_Mastery_k_cbldg_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_cbldg_frugal>
+  <TM_Mastery_k_cbldg_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_cbldg_swift>
+  <TM_Mastery_k_cbldg_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_cbldg_necro>
+  <TM_Mastery_k_digst_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_digst_surge>
+  <TM_Mastery_k_digst_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_digst_swift>
+  <TM_Mastery_k_digst_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_digst_necro>
+  <TM_Mastery_k_regur_surge>Приплив сил (+6 витрив.)</TM_Mastery_k_regur_surge>
+  <TM_Mastery_k_regur_swift>Швидкий ритм (-30% перезарядки)</TM_Mastery_k_regur_swift>
+  <TM_Mastery_k_regur_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_regur_necro>
+  <TM_Mastery_k_liqf_surge>Приплив сил (+6 витрив.)</TM_Mastery_k_liqf_surge>
+  <TM_Mastery_k_liqf_swift>Швидкий ритм (-30% перезарядки)</TM_Mastery_k_liqf_swift>
+  <TM_Mastery_k_liqf_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_liqf_necro>
+  <TM_Mastery_k_cspit_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_cspit_heavy>
+  <TM_Mastery_k_cspit_wide>Широке охоплення (+25% радіуса, -28% перезарядки)</TM_Mastery_k_cspit_wide>
+  <TM_Mastery_k_cspit_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_cspit_necro>
+  <TM_Mastery_k_2stom_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_2stom_surge>
+  <TM_Mastery_k_2stom_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_2stom_swift>
+  <TM_Mastery_k_2stom_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_2stom_necro>
+  <TM_Mastery_k_lart_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_lart_heavy>
+  <TM_Mastery_k_lart_wide>Широке охоплення (+22% радіуса, -22% перезарядки)</TM_Mastery_k_lart_wide>
+  <TM_Mastery_k_lart_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_lart_necro>
+  <TM_Mastery_k_toglut_surge>Приплив сил (+5 витрив.)</TM_Mastery_k_toglut_surge>
+  <TM_Mastery_k_toglut_swift>Швидкий ритм (-30% перезарядки)</TM_Mastery_k_toglut_swift>
+  <TM_Mastery_k_toglut_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_toglut_necro>
+  <TM_Mastery_k_eaps_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_eaps_heavy>
+  <TM_Mastery_k_eaps_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_eaps_swift>
+  <TM_Mastery_k_eaps_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_eaps_void>
+  <TM_Mastery_k_fshotm_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_fshotm_heavy>
+  <TM_Mastery_k_fshotm_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_fshotm_wide>
+  <TM_Mastery_k_fshotm_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_fshotm_wild>
+  <TM_Mastery_k_strsh_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_strsh_heavy>
+  <TM_Mastery_k_strsh_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_strsh_wide>
+  <TM_Mastery_k_strsh_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_strsh_wild>
+  <TM_Mastery_k_dstab_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_dstab_frugal>
+  <TM_Mastery_k_dstab_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_dstab_swift>
+  <TM_Mastery_k_dstab_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_dstab_void>
+  <TM_Mastery_k_hkshtb_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_hkshtb_frugal>
+  <TM_Mastery_k_hkshtb_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_hkshtb_swift>
+  <TM_Mastery_k_hkshtb_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_hkshtb_gale>
+  <TM_Mastery_k_nbull_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_nbull_heavy>
+  <TM_Mastery_k_nbull_swift>Швидкий ритм (-30% перезарядки, +6 витрив.)</TM_Mastery_k_nbull_swift>
+  <TM_Mastery_k_nbull_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_nbull_void>
+  <TM_Mastery_k_blkpwd_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_blkpwd_heavy>
+  <TM_Mastery_k_blkpwd_wide>Широке охоплення (+25% радіуса, -25% перезарядки)</TM_Mastery_k_blkpwd_wide>
+  <TM_Mastery_k_blkpwd_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_blkpwd_wild>
+  <TM_Mastery_k_fsalvo_surge>Приплив сил (+14 витрив.)</TM_Mastery_k_fsalvo_surge>
+  <TM_Mastery_k_fsalvo_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_fsalvo_swift>
+  <TM_Mastery_k_fsalvo_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_fsalvo_wild>
+  <TM_Mastery_k_oemp_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_oemp_heavy>
+  <TM_Mastery_k_oemp_wide>Широке охоплення (+18% радіуса, -20% перезарядки)</TM_Mastery_k_oemp_wide>
+  <TM_Mastery_k_oemp_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_oemp_wild>
+  <TM_Mastery_k_qreld_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_qreld_frugal>
+  <TM_Mastery_k_qreld_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_qreld_swift>
+  <TM_Mastery_k_qreld_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_qreld_gale>
+  <TM_Mastery_k_tdive_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_tdive_frugal>
+  <TM_Mastery_k_tdive_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_tdive_swift>
+  <TM_Mastery_k_tdive_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_tdive_gale>
+  <TM_Mastery_k_ggren_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_ggren_heavy>
+  <TM_Mastery_k_ggren_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_ggren_wide>
+  <TM_Mastery_k_ggren_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_ggren_necro>
+  <TM_Mastery_k_fmj_surge>Приплив сил (+6 витрив.)</TM_Mastery_k_fmj_surge>
+  <TM_Mastery_k_fmj_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_fmj_swift>
+  <TM_Mastery_k_fmj_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_fmj_void>
+  <TM_Mastery_k_volley_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_volley_heavy>
+  <TM_Mastery_k_volley_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_volley_swift>
+  <TM_Mastery_k_volley_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_volley_wild>
+  <TM_Mastery_k_bstrmg_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_bstrmg_heavy>
+  <TM_Mastery_k_bstrmg_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_bstrmg_swift>
+  <TM_Mastery_k_bstrmg_void>Серпанок Порожнечі (+12% шкоди, сплеск: Ефір Порожнечі)</TM_Mastery_k_bstrmg_void>
+  <TM_Mastery_k_bzone_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_bzone_heavy>
+  <TM_Mastery_k_bzone_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_bzone_swift>
+  <TM_Mastery_k_bzone_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_bzone_wild>
+  <TM_Mastery_k_cfire_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_cfire_frugal>
+  <TM_Mastery_k_cfire_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_cfire_swift>
+  <TM_Mastery_k_cfire_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_cfire_wild>
+  <TM_Mastery_k_nseek_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_nseek_frugal>
+  <TM_Mastery_k_nseek_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_nseek_swift>
+  <TM_Mastery_k_nseek_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_nseek_void>
+  <TM_Mastery_k_gflm_scorch>Обпалююча міць (+30% шкоди)</TM_Mastery_k_gflm_scorch>
+  <TM_Mastery_k_gflm_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_gflm_wide>
+  <TM_Mastery_k_gflm_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_gflm_wild>
+  <TM_Mastery_k_brkstp_surge>Приплив сил (+5 витрив.)</TM_Mastery_k_brkstp_surge>
+  <TM_Mastery_k_brkstp_swift>Швидкий ритм (-30% перезарядки)</TM_Mastery_k_brkstp_swift>
+  <TM_Mastery_k_brkstp_gale>Вихор ефіру (сплеск: Дикий ефір)</TM_Mastery_k_brkstp_gale>
+  <TM_Mastery_k_brchfr_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_brchfr_heavy>
+  <TM_Mastery_k_brchfr_wide>Широке охоплення (+25% радіуса, -20% перезарядки)</TM_Mastery_k_brchfr_wide>
+  <TM_Mastery_k_brchfr_wild>Дикий сплеск (+12% шкоди, сплеск: Дикий ефір)</TM_Mastery_k_brchfr_wild>
+  <TM_Mastery_k_todc_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_todc_surge>
+  <TM_Mastery_k_todc_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_todc_swift>
+  <TM_Mastery_k_todc_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_todc_necro>
+  <TM_Mastery_k_serenc_calm>Спокійний темп (+8 витрив.)</TM_Mastery_k_serenc_calm>
+  <TM_Mastery_k_serenc_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_serenc_swift>
+  <TM_Mastery_k_serenc_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_serenc_anima>
+  <TM_Mastery_k_fawc_frugal>Економна витрата (+18 витрив.)</TM_Mastery_k_fawc_frugal>
+  <TM_Mastery_k_fawc_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_fawc_swift>
+  <TM_Mastery_k_fawc_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_fawc_wild>
+  <TM_Mastery_k_provkc_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_provkc_frugal>
+  <TM_Mastery_k_provkc_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_provkc_swift>
+  <TM_Mastery_k_provkc_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_provkc_void>
+  <TM_Mastery_k_dnegc_frugal>Економна витрата (+22 витрив.)</TM_Mastery_k_dnegc_frugal>
+  <TM_Mastery_k_dnegc_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_dnegc_swift>
+  <TM_Mastery_k_dnegc_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_dnegc_anima>
+  <TM_Mastery_k_hastec_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_hastec_frugal>
+  <TM_Mastery_k_hastec_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_hastec_swift>
+  <TM_Mastery_k_hastec_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_hastec_wild>
+  <TM_Mastery_k_shroud_firm>Стійкий бастіон (+5 витрив.)</TM_Mastery_k_shroud_firm>
+  <TM_Mastery_k_shroud_drain>Підживлення ефіром (+6 витрив., поглинає ефір)</TM_Mastery_k_shroud_drain>
+  <TM_Mastery_k_shroud_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_shroud_necro>
+  <TM_Mastery_k_cspitb_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_cspitb_heavy>
+  <TM_Mastery_k_cspitb_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_cspitb_swift>
+  <TM_Mastery_k_cspitb_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_cspitb_necro>
+  <TM_Mastery_k_unmend_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_unmend_surge>
+  <TM_Mastery_k_unmend_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_unmend_swift>
+  <TM_Mastery_k_unmend_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_unmend_necro>
+  <TM_Mastery_k_seatr_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_seatr_surge>
+  <TM_Mastery_k_seatr_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_seatr_swift>
+  <TM_Mastery_k_seatr_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_seatr_necro>
+  <TM_Mastery_k_plunge_heavy>Потужний удар (+30% шкоди)</TM_Mastery_k_plunge_heavy>
+  <TM_Mastery_k_plunge_wide>Широке охоплення (+28% радіуса, -25% перезарядки)</TM_Mastery_k_plunge_wide>
+  <TM_Mastery_k_plunge_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_plunge_necro>
+  <TM_Mastery_k_bweap_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_bweap_surge>
+  <TM_Mastery_k_bweap_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_bweap_swift>
+  <TM_Mastery_k_bweap_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_bweap_necro>
+  <TM_Mastery_k_syphs_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_syphs_heavy>
+  <TM_Mastery_k_syphs_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_syphs_wide>
+  <TM_Mastery_k_syphs_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_syphs_necro>
+  <TM_Mastery_k_ldead_firm>Стійкий бастіон (+12 витрив.)</TM_Mastery_k_ldead_firm>
+  <TM_Mastery_k_ldead_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_ldead_swift>
+  <TM_Mastery_k_ldead_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_ldead_necro>
+  <TM_Mastery_k_quiet_wide>Широке охоплення (+30% радіуса)</TM_Mastery_k_quiet_wide>
+  <TM_Mastery_k_quiet_swift>Швидкий ритм (-28% перезарядки)</TM_Mastery_k_quiet_swift>
+  <TM_Mastery_k_quiet_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_quiet_necro>
+  <TM_Mastery_k_rfist_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_rfist_frugal>
+  <TM_Mastery_k_rfist_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_rfist_swift>
+  <TM_Mastery_k_rfist_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_rfist_wild>
+  <TM_Mastery_k_geart_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_geart_frugal>
+  <TM_Mastery_k_geart_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_geart_swift>
+  <TM_Mastery_k_geart_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_geart_wild>
+  <TM_Mastery_k_erush_wide>Широке охоплення (+25% радіуса)</TM_Mastery_k_erush_wide>
+  <TM_Mastery_k_erush_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_erush_swift>
+  <TM_Mastery_k_erush_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_erush_anima>
+  <TM_Mastery_k_aoert_firm>Стійкий бастіон (+12 витрив.)</TM_Mastery_k_aoert_firm>
+  <TM_Mastery_k_aoert_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_aoert_swift>
+  <TM_Mastery_k_aoert_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_aoert_anima>
+  <TM_Mastery_k_mshld_firm>Стійкий бастіон (+4 витрив.)</TM_Mastery_k_mshld_firm>
+  <TM_Mastery_k_mshld_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_mshld_swift>
+  <TM_Mastery_k_mshld_wild>Дикий сплеск (сплеск: Дикий ефір)</TM_Mastery_k_mshld_wild>
+  <TM_Mastery_k_mgelc_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_mgelc_frugal>
+  <TM_Mastery_k_mgelc_swift>Швидкий ритм (-20% витрив., -25% перезарядки)</TM_Mastery_k_mgelc_swift>
+  <TM_Mastery_k_mgelc_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_mgelc_anima>
+  <TM_Mastery_k_vexh_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_vexh_surge>
+  <TM_Mastery_k_vexh_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_vexh_swift>
+  <TM_Mastery_k_vexh_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_vexh_necro>
+  <TM_Mastery_k_inj_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_inj_heavy>
+  <TM_Mastery_k_inj_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_inj_swift>
+  <TM_Mastery_k_inj_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_inj_necro>
+  <TM_Mastery_k_mhook_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_mhook_frugal>
+  <TM_Mastery_k_mhook_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_mhook_swift>
+  <TM_Mastery_k_mhook_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_mhook_necro>
+  <TM_Mastery_k_fumig_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_fumig_heavy>
+  <TM_Mastery_k_fumig_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_fumig_wide>
+  <TM_Mastery_k_fumig_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_fumig_necro>
+  <TM_Mastery_k_tbarr_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_tbarr_frugal>
+  <TM_Mastery_k_tbarr_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_tbarr_swift>
+  <TM_Mastery_k_tbarr_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_tbarr_necro>
+  <TM_Mastery_k_gcan_heavy>Потужний удар (+28% шкоди)</TM_Mastery_k_gcan_heavy>
+  <TM_Mastery_k_gcan_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_gcan_wide>
+  <TM_Mastery_k_gcan_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_gcan_necro>
+  <TM_Mastery_k_cchg_heavy_ch>Потужний удар (+28% шкоди)</TM_Mastery_k_cchg_heavy_ch>
+  <TM_Mastery_k_cchg_wide_ch>Широке охоплення (+25% радіуса, -25% перезарядки)</TM_Mastery_k_cchg_wide_ch>
+  <TM_Mastery_k_cchg_necro_ch>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_cchg_necro_ch>
+  <TM_Mastery_k_shim_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_shim_frugal>
+  <TM_Mastery_k_shim_swift>Швидкий ритм (-25% витрив., -25% перезарядки)</TM_Mastery_k_shim_swift>
+  <TM_Mastery_k_shim_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_shim_necro>
+  <TM_Mastery_k_qvent_surge>Приплив сил (+8 витрив.)</TM_Mastery_k_qvent_surge>
+  <TM_Mastery_k_qvent_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_qvent_swift>
+  <TM_Mastery_k_qvent_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_qvent_necro>
+  <TM_Mastery_k_regul_surge>Приплив сил (+10 витрив.)</TM_Mastery_k_regul_surge>
+  <TM_Mastery_k_regul_swift>Швидкий ритм (-25% перезарядки)</TM_Mastery_k_regul_swift>
+  <TM_Mastery_k_regul_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_regul_anima>
+  <TM_Mastery_k_noxbl_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_noxbl_heavy>
+  <TM_Mastery_k_noxbl_wide>Широке охоплення (+22% радіуса, -22% перезарядки)</TM_Mastery_k_noxbl_wide>
+  <TM_Mastery_k_noxbl_necro>Некротична міазма (+12% шкоди, сплеск: Некротичний ефір)</TM_Mastery_k_noxbl_necro>
+  <TM_Mastery_k_juggr_firm>Стійкий бастіон (+14 витрив.)</TM_Mastery_k_juggr_firm>
+  <TM_Mastery_k_juggr_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_juggr_swift>
+  <TM_Mastery_k_juggr_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_juggr_necro>
+  <TM_Mastery_k_rolgt_exp_f>Економна витрата (+12 витрив.)</TM_Mastery_k_rolgt_exp_f>
+  <TM_Mastery_k_rolgt_exp_s>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_rolgt_exp_s>
+  <TM_Mastery_k_rolgt_exp_a>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_rolgt_exp_a>
+  <TM_Mastery_k_cure_frugal>Економна витрата (+14 витрив.)</TM_Mastery_k_cure_frugal>
+  <TM_Mastery_k_cure_swift>Швидкий ритм (-22% витрив., -25% перезарядки)</TM_Mastery_k_cure_swift>
+  <TM_Mastery_k_cure_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_cure_anima>
+  <TM_Mastery_k_rodrk_frugal>Економна витрата (+12 витрив.)</TM_Mastery_k_rodrk_frugal>
+  <TM_Mastery_k_rodrk_drain>Підживлення ефіром (-25% витрив., поглинає ефір)</TM_Mastery_k_rodrk_drain>
+  <TM_Mastery_k_rodrk_necro>Некротична міазма (сплеск: Некротичний ефір)</TM_Mastery_k_rodrk_necro>
+  <TM_Mastery_k_srush_frugal>Економна витрата (+10 витрив.)</TM_Mastery_k_srush_frugal>
+  <TM_Mastery_k_srush_swift>Швидкий ритм (-25% витрив., -28% перезарядки)</TM_Mastery_k_srush_swift>
+  <TM_Mastery_k_srush_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_srush_void>
+  <TM_Mastery_k_forag_ease>Легкий вихід (+5 витрив.)</TM_Mastery_k_forag_ease>
+  <TM_Mastery_k_forag_swift>Швидкий ритм (-30% перезарядки)</TM_Mastery_k_forag_swift>
+  <TM_Mastery_k_forag_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_forag_anima>
+  <TM_Mastery_k_sdrop_heavy>Потужний удар (+25% шкоди)</TM_Mastery_k_sdrop_heavy>
+  <TM_Mastery_k_sdrop_wide>Широке охоплення (+25% радіуса, -25% перезарядки)</TM_Mastery_k_sdrop_wide>
+  <TM_Mastery_k_sdrop_anima>Милість Аніми (сплеск: Аніма-ефір)</TM_Mastery_k_sdrop_anima>
+  <TM_Mastery_k_caltr2_heavy>Потужний удар (+35% шкоди)</TM_Mastery_k_caltr2_heavy>
+  <TM_Mastery_k_caltr2_wide>Широке охоплення (+25% радіуса, -22% перезарядки)</TM_Mastery_k_caltr2_wide>
+  <TM_Mastery_k_caltr2_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_caltr2_void>
+  <TM_Mastery_k_kshstep_frugal>Економна витрата (+8 витрив.)</TM_Mastery_k_kshstep_frugal>
+  <TM_Mastery_k_kshstep_swift>Швидкий ритм (-22% витрив., -28% перезарядки)</TM_Mastery_k_kshstep_swift>
+  <TM_Mastery_k_kshstep_void>Серпанок Порожнечі (сплеск: Ефір Порожнечі)</TM_Mastery_k_kshstep_void>
+</LanguageData>

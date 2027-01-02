@@ -134,10 +134,14 @@ namespace TorannMagic
                     pwrVal = TM_Calc.GetSkillPowerLevel(pawn, TorannMagicDefOf.TM_LightLance, true);
                     verVal = TM_Calc.GetSkillVersatilityLevel(pawn, TorannMagicDefOf.TM_LightLance, true);
                     this.radius += (verVal * .2f);
+                    string llM = ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_LightLance");
+                    if (llM == "lightlance_wide") this.radius += 0.6f;
                     if (pawn.health.hediffSet.HasHediff(TorannMagicDefOf.TM_LightCapacitanceHD))
                     {
                         HediffComp_LightCapacitance hd = pawn.health.hediffSet.GetFirstHediffOfDef(TorannMagicDefOf.TM_LightCapacitanceHD).TryGetComp<HediffComp_LightCapacitance>();
                         this.lightPotency = hd.LightPotency;
+                        if (llM == "lightlance_anima" && AetherFlow.MapComponent_AetherFlow.For(Map)?.SampleCell(origin.ToIntVec3()).Density >= 0.85f)
+                            hd.LightEnergy += 5f;
                     }
 
                 }
@@ -268,9 +272,10 @@ namespace TorannMagic
                 for(int k =0; k < targets.Count; k++)
                 {
                     var trialScope = ClassProgression.BrightmageTrials.EnterEmitter(this, targets[k]);
+                    float lanceMult = ClassProgression.SpellMastery.ActiveIdForDefName(pawn, "TM_LightLance") == "lightlance_pierce" ? 1.30f : 1f;
                     try
                     {
-                        TM_Action.DamageEntities(targets[k], null, (4 + (.6f*pwrVal)) * arcaneDmg * this.lightPotency, TMDamageDefOf.DamageDefOf.TM_BurningLight, pawn);
+                        TM_Action.DamageEntities(targets[k], null, (4 + (.6f*pwrVal)) * arcaneDmg * this.lightPotency * lanceMult, TMDamageDefOf.DamageDefOf.TM_BurningLight, pawn);
                     }
                     finally { ClassProgression.BrightmageTrials.ExitEmitter(trialScope); }
                 }           

@@ -124,7 +124,7 @@ internal static class GrimoireTests
             ((System.Collections.IEnumerable)instructions.Invoke(null,
                 [typeof(Window_TMGrimoire).GetMethod(method, Flags)!, null])!).Cast<object>()
                 .Select(op => op.GetType().GetField("operand")!.GetValue(op)).ToList();
-        foreach (var pair in new[] { ("DrawMagicPowerCard", "MagicTitle"), ("DrawMightPowerCard", "MightTitle") })
+        foreach (var pair in new[] { ("EnsureMagicListCache", "MagicTitle"), ("EnsureMightListCache", "MightTitle") })
         {
             Check.Equal(1, Operands(pair.Item1).Count(op => Equals(op,
                 typeof(Window_TMGrimoire).GetMethod(pair.Item2, Flags))), pair.Item1 + " uses stage/rank title");

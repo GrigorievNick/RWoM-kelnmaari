@@ -40,8 +40,12 @@ namespace TorannMagic
             var wall = (FlyingObject_LivingWall)GenSpawn.Spawn(TorannMagicDefOf.FlyingObject_LivingWall,segment.Position,body.Map);
             try
             {
+                string lwM = SpellMastery.ActiveIdForDefName(owner, "TM_LivingWall");
+                int lwHp = 15 + 3 * versatility + (lwM == "adamant_bastion" ? 8 : (lwM == "rune_artillery" ? 3 : 0));
                 wall.ExactLaunch(null,0,false,new List<Vector3> {position,position},owner,position,segment,
-                    new Thing { def = TorannMagicDefOf.FlyingObject_LivingWall },15+3*versatility,0);
+                    new Thing { def = TorannMagicDefOf.FlyingObject_LivingWall },lwHp,0);
+                if (lwM == "rune_conduit" && magic.Mana != null && AetherFlow.MapComponent_AetherFlow.For(body.Map)?.SampleCell(body.Position).Density >= 0.85f)
+                    magic.Mana.CurLevel = Mathf.Min(magic.Mana.MaxLevel, magic.Mana.CurLevel + magic.Mana.MaxLevel * 0.08f);
                 wall.BindToCasterBody(body);
             }
             catch

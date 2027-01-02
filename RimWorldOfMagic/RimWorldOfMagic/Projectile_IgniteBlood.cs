@@ -121,7 +121,10 @@ namespace TorannMagic
                     int gift = data?.MagicPowerSkill_BloodGift.FirstOrDefault(x => x.label == "TM_BloodGift_pwr")?.level ?? 0;
                     arcaneDmg = (comp?.arcaneDmg ?? 1f) * (1f + .1f * gift);
                 }
-                spreadRate = Math.Max(1,12 - 2 * verVal);
+                string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(SpellOwner, "TM_IgniteBlood");
+                spreadRate = Math.Max(1, Mathf.RoundToInt((12 - 2 * verVal) * (mastery == "sanguine_siphon" ? 0.70f : 1f)));
+                if (mastery == "sanguine_siphon" && SpellOwner != null)
+                    HealthUtility.AdjustSeverity(SpellOwner, HediffDef.Named("TM_BloodHD"), 2.5f);
                 if (pawn != null && ModOptions.Settings.Instance.AIHardMode && !pawn.IsColonist)
                 {
                     pwrVal = 3;
@@ -185,13 +188,17 @@ namespace TorannMagic
                     }
                 }
                 this.BF[i] = new BloodFire(this.BF[i].position, this.BF[i].pulseCount + 1);
+                string mastery = ClassProgression.SpellMastery.ActiveIdForDefName(SpellOwner, "TM_IgniteBlood");
+                float dmgMult = mastery == "crimson_pyre" ? 1.30f : mastery == "necrotic_boil" ? 1.15f : 1f;
+                float extraRad = mastery == "necrotic_boil" ? 0.35f : 0f;
+                int maxPulses = mastery == "crimson_pyre" ? 4 : 3;
                 var trial = ClassProgression.BloodMageTrials.BeginExplosion(this, this.BF[i].position);
                 try
                 {
-                    GenExplosion.DoExplosion(this.BF[i].position, this.Map, .2f + (.4f * BF[i].pulseCount), TMDamageDefOf.DamageDefOf.TM_BloodBurn, SpellOwner, Mathf.RoundToInt((Rand.Range(2.8f, 4.5f) * (1 + (.12f * pwrVal))) * this.arcaneDmg), .5f, TorannMagicDefOf.TM_FireWooshSD, null, null, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0.0f, false);
+                    GenExplosion.DoExplosion(this.BF[i].position, this.Map, .2f + (.4f * BF[i].pulseCount) + extraRad, TMDamageDefOf.DamageDefOf.TM_BloodBurn, SpellOwner, Mathf.RoundToInt((Rand.Range(2.8f, 4.5f) * (1 + (.12f * pwrVal))) * this.arcaneDmg * dmgMult), .5f, TorannMagicDefOf.TM_FireWooshSD, null, null, null, null, 0f, 1, null, null, 0, false, null, 0f, 1, 0.0f, false);
                 }
                 finally { ClassProgression.BloodMageTrials.EndExplosion(trial); }
-                if(this.BF[i].pulseCount >= 3)
+                if(this.BF[i].pulseCount >= maxPulses)
                 {                    
                     this.BF.RemoveAt(i--);
                 }                

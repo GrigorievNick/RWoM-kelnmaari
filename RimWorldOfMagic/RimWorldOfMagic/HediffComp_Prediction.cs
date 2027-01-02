@@ -60,7 +60,8 @@ namespace TorannMagic
                 if (comp != null)
                 {
                     pwrVal = ClassProgression.SpiritRebirthRuntime.SavedRank(comp.MagicData,"TM_Prediction_pwr");
-                    this.parent.Severity = .5f + pwrVal;
+                    float sharpBonus = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_Prediction") == "prediction_sharp" ? 1f : 0f;
+                    this.parent.Severity = .5f + pwrVal + sharpBonus;
                 }
             }
         }
@@ -126,6 +127,7 @@ namespace TorannMagic
             if (comp != null)
             {
                 pwrVal = ClassProgression.SpiritRebirthRuntime.SavedRank(comp.MagicData,"TM_Prediction_pwr");
+                float sharpBonus = ClassProgression.SpellMastery.ActiveIdForDefName(caster, "TM_Prediction") == "prediction_sharp" ? 1f : 0f;
                 if (sev <= 0)
                 {
                     this.removeNow = true;
@@ -134,9 +136,9 @@ namespace TorannMagic
                 {
                     this.parent.Severity = 5;
                 }
-                else if(sev != pwrVal + .5f)
+                else if(sev != pwrVal + .5f + sharpBonus)
                 {
-                    this.parent.Severity = pwrVal + .5f;
+                    this.parent.Severity = pwrVal + .5f + sharpBonus;
                 }
             }
             else
